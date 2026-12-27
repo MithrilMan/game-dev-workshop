@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "With the door closed both panels are dark. A wider opening adds warm light on the side wall as well as extending the floor spill.",
+      "reason": "The closed shutter leaves both surfaces dim. Opening it reveals a floor footprint and an orange second segment reaching the shaded card, separate from the direct path.",
       "version": 1,
-      "fingerprint": "1142c768237400aded7c9f187e787eac847c7dc9df09fd29a4f00eb21797ca6e",
+      "fingerprint": "241b3a518206aa98332fd5683f45ecbe6e106f18108f2a6e1ac3cf5f3dc12f29",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Door opening changes the indirect patch on a side wall. The test with the shaded card connects this immediate illustration to the lag possible with reused lighting samples.",
+      "reason": "At 320 px touch and keyboard fully closed and reopened the shutter. Both path segments disappeared together and reset restored the partial opening. Brightness is illustrative.",
       "version": 1,
-      "fingerprint": "939b17d3415cd2c42c24194e6fec65052d063c93cdc03d8e3f736a6e8bfa7753",
+      "fingerprint": "eeb55e710ca7ecbca9e3b31a5154b7a34d72374f2b2ed58055da9f91a9bf9c07",
       "reviewed": "2026-12-27"
     },
     "sources": {

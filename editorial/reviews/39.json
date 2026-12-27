@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Parallel normals and a uniform strip become alternating tilts with matching red-channel shifts. Their bases stay on one flat line even at full strength.",
+      "reason": "Both normal strips start uniform. Increasing strength changes the encoded direction, arrows and alternating bright and dark regions together while the gold baseline stays straight.",
       "version": 1,
-      "fingerprint": "715460bbb695dece1cf2f0b4aaf3c9a6a369c8286f1c509080e5962411f32a4c",
+      "fingerprint": "42267df2f6e30016e205a48f7f344231acbba061858cb04b0761efc602bf263b",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The sun becomes visible as the normal scale rises. Tilting the tile still exposes only a flat edge.",
+      "reason": "At 320 and 1240 px, keyboard adjustments took the diagram from upright arrows to opposing tilts. The brightness strip followed the tilts under fixed light and the reset button restored the intermediate strength.",
       "version": 1,
-      "fingerprint": "6aebcf02bf97da7d1119bac776829a73837abf706e35ba641fec9e007b713eb7",
+      "fingerprint": "50e2661d2862b8537b3d178b084dca8920a3aa971fb94504bff02f6201626c7b",
       "reviewed": "2026-12-27"
     },
     "sources": {

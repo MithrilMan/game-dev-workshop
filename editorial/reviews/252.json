@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The overlapping colored layers align with ordered depth bands. The nearest rectangle is labeled even after the farther layers disappear.",
+      "reason": "The four colored rows show shading work for each pane. Full overlap leaves one row in the prepass example and all four in back-to-front order.",
       "version": 1,
-      "fingerprint": "bacb0925287de019874296c39b062d60e3079582346e4d4e9921151aacc525f3",
+      "fingerprint": "cc5d6905a6e22bbd63010f503918d476a4a1520eacb704519994f59b17c4272a",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Bringing the rectangles into register hides successively larger areas. The model exposes potential savings without claiming to measure the cost of a prepass.",
+      "reason": "With disjoint panes both paths counted 192 shaded fragments per row. End reduced the prepass case to 48 and kept the bounds in frame.",
       "version": 1,
-      "fingerprint": "65b4afb125415743798b74fd4351db95878b03ae827b261c69992eafe8cac9c7",
+      "fingerprint": "3a9d00508362fa2ab3cb35428a55b54e80e8c9bdbcb79744e9cce6f8a05e3a1e",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "The depth view makes foreground rejection visible. The wireframe example uses an earlier depth write to remove hidden edges, without timing the pass.",
+      "reason": "The resized depth comparison and isolated scene depth still respond to clip changes. The wireframe example demonstrates visibility from a prior depth write without estimating its cost.",
       "version": 1,
-      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
+      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
       "reviewed": "2026-12-27"
     }
   }

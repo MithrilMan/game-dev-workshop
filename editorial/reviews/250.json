@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "A full query line and a shortened line with a white hit point separate the candidate path from its nearest opaque intersection.",
+      "reason": "A white marker on the short ray identifies the nearer hit. The candidate view preserves the farther box intersection when the sphere blocks it.",
       "version": 1,
-      "fingerprint": "410c4056a4d0d9ce66c97e91462ae5b0cf387d569ce580e47d44f3725dea748f",
+      "fingerprint": "d77c39121ba18c4f47424351af80df990b4e5c70fac6749c7d6b6ae9003a2f1f",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,9 +32,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving the sphere into the line switches the first hit from the box to the sphere. The marked intersection tracks the changing chord.",
+      "reason": "Both ends missed the sphere and hit the box at 7.85 m. Reset placed the sphere across the ray and the hit moved to about 3.29 m.",
       "version": 1,
-      "fingerprint": "b1631fb91f0b3f9ec53659540c225bbd296bc3b726d783fba9d287640c45d007",
+      "fingerprint": "f56aea864ca53451b2ff85ba7b56085ade2db58d98e7eb98d39055912f946432",
       "reviewed": "2026-12-27"
     },
     "study": {

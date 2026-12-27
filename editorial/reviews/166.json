@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At both target heights the beam pivots from the same source and terminates in the moving target center.",
+      "reason": "The dotted sightline and the bright beam both meet the gold target at the bottom and top of the rail. The muzzle turns around a stationary white pin.",
       "version": 1,
-      "fingerprint": "5c5919be49689b895fec67d61d94c5617f2dee69f366980952680dc536cdca2f",
+      "fingerprint": "920f384a81795d7607312b5a2b6986f3917abaa3bfc1db14a136ad5fcc33058e",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Target height changes the slope and length of a connected beam. The sightline test exposes the viewing direction where the simple strip can disappear.",
+      "reason": "Target height changed the slope from downward to upward at the phone and keyboard limits. Reset returned the beam to the same intermediate point on the rail.",
       "version": 1,
-      "fingerprint": "b174d3224d8a9a3b41d96ba9ea670e81c962ce915091e2b3ebbc4069f536acbb",
+      "fingerprint": "0ce5221d66b021fa645e06c656bbafa7efc75fa4e327e10f2230caa02b530480",
       "reviewed": "2026-12-27"
     },
     "sources": {

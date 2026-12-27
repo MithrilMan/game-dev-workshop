@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The ordered and equally weighted rectangles have matching outer regions. Their shared patch diverges clearly at high opacity.",
+      "reason": "Reversing layer order changes the two standard overlaps at high opacity. The equal-weight pair keeps matching mixed centers.",
       "version": 1,
-      "fingerprint": "5ee6afc4d08d352e77cf77ecd169ad618a6db69f5eb152e7b326dbc12073c89a",
+      "fingerprint": "813d08802f5fe8767bc3eba9973155a191a77dc237d8939175230fd37c3b8301",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,9 +32,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Raising both opacities makes cyan dominate the ordered result. The equal-weight approximation retains both colors, demonstrating its limit near opacity.",
+      "reason": "Both stacks vanish at zero. At full opacity the last color hides the first in the reference while the equal-weight result retains both contributions.",
       "version": 1,
-      "fingerprint": "11c07f83b875174fa4dac7ad4b05b69ad651ea1d1285bc3effcd48cebd4d5b29",
+      "fingerprint": "f5649a0dcb71e52ab8a6f6acbc3618cf1e6f79f3f5a8bf76310487a110bc9b87",
       "reviewed": "2026-12-27"
     },
     "study": {

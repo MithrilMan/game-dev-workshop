@@ -39,9 +39,9 @@
     },
     "accessibility": {
       "status": "verified",
-      "reason": "With the offline access control in the footer, keyboard endpoints and reset still work on the pod-spacing diagram. At 375 and 1440 px the two study controls and the canvas description distinguish module count from component separation under reduced motion.",
+      "reason": "The new header preserved keyboard adjustment and reset for pod spacing at 375 and 1440 px. The study distinguishes engine pair count from exploded separation and describes the ship parts under reduced motion.",
       "version": 1,
-      "fingerprint": "b9adc6332425a79c5d5358d68585f8ea0ab2da20e637879ef219ceacd7cc523b",
+      "fingerprint": "99a0b791a9ab57cadafdefa6a4c2d69dc28dd44db5be7973ec44b87bb436bfc7",
       "reviewed": "2026-12-27"
     },
     "study": {

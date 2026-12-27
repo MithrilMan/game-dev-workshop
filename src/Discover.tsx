@@ -1,17 +1,7 @@
+import { PathCards } from './Learn'
 import { useState, type CSSProperties } from 'react'
-import {
-  ArrowRight,
-  ArrowUpRight,
-  BookOpen,
-  Compass,
-  Scan,
-  Search,
-  Sparkles,
-  Plus,
-  ChevronRight,
-  Layers3,
-} from 'lucide-react'
-import { base, entries, studioPath, indexPath, groups, labsPath, term, repo } from './catalog'
+import { ArrowRight, ArrowUpRight, Compass, Scan, Search, Sparkles, Plus, Layers3 } from 'lucide-react'
+import { base, entries, studioPath, labsPath, term, repo } from './catalog'
 import { SearchDialog } from './Navigation'
 import { comparisons, comparisonPath } from './comparisons'
 
@@ -22,12 +12,6 @@ const points = [
   [211, 54, 60, 'Specks of warm light make the still air feel alive.'],
   [94, 75, 80, 'Small waves break the reflection into bright streaks.'],
 ] as const
-const paths = [
-  { image: 209, title: 'Light a scene', ids: [117, 118, 112, 208, 219] },
-  { image: 55, title: 'Build a material', ids: [33, 35, 37, 39, 54] },
-  { image: 167, title: 'Design an effect', ids: [163, 164, 167, 172, 170] },
-  { image: 61, title: 'Render a world', ids: [61, 79, 273, 276, 281] },
-]
 function Observatory() {
   const [active, select] = useState<number>()
   const [find, show] = useState(false)
@@ -118,58 +102,12 @@ function Observatory() {
   )
 }
 
-function Trails() {
-  const [active, set] = useState<number>()
-  return (
-    <section className="trailSection">
-      <div className="shelfTitle">
-        <h2>Learning paths</h2>
-        <a href={indexPath}>
-          All {groups.length} topics <ArrowRight />
-        </a>
-      </div>
-      <div className="trails">
-        {paths.map(({ title, image, ids }, i) => (
-          <div className="trail" key={image}>
-            <button
-              aria-pressed={active === i}
-              aria-expanded={active === i}
-              aria-controls={'trail-' + i}
-              onClick={() => set(active === i ? undefined : i)}
-            >
-              <img alt="" width="744" height="496" src={base + '/studies/' + image + '.webp'} />
-              <span>
-                <small>
-                  <BookOpen />
-                  {ids.length} entries
-                </small>
-                {title}
-              </span>
-              <ChevronRight />
-            </button>
-            <ol id={'trail-' + i} hidden={active !== i}>
-              {ids.map((n, j) => (
-                <li key={n}>
-                  <a href={term(n).path}>
-                    <small>0{j + 1}</small>
-                    {term(n).title}
-                    <ArrowUpRight />
-                  </a>
-                </li>
-              ))}
-            </ol>
-          </div>
-        ))}
-      </div>
-    </section>
-  )
-}
 export function Discover() {
   return (
     <>
       <Observatory />
       <div className="shelves">
-        <Trails />
+        <PathCards home />
         <div className="exploreMore">
           <section>
             <div className="shelfTitle">

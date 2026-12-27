@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The zero-falloff bars are identical across views. At maximum falloff the floor bar keeps its original length while higher bars shorten rapidly.",
+      "reason": "The tower roof is visible above the fog at strong falloff. The horizontal bars share its altitude scale and the lowest bar stays full.",
       "version": 1,
-      "fingerprint": "784f5b0e696e6e12832ba6c39feaa077672ebae8d3627aa07da9822a53920a4b",
+      "fingerprint": "8fe03fb14dfe3fbd695bfad2b7393c2df9f9b07d444cbdd38221c9beec939a72",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Falloff changes the upper bars without changing the base density. The path-length example explains why these plotted densities alone cannot give a pixel brightness.",
+      "reason": "Home produced uniform density. End reduced the top bar to about seven percent of its starting width. The high windows emerged first.",
       "version": 1,
-      "fingerprint": "0b6e41a91f8f2d5eeb4885ad71e95e1ff79dd99611d001c55ca9eb66af2e76d1",
+      "fingerprint": "5ff6980fda75934648b8cba2d69c813f1881d34f786c467088b8eb1f2c3c3a67",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Varying falloff changes how quickly the low mist clears with height. Orbiting shows different transmission along low and high sight lines.",
+      "reason": "The offline falloff control changed the vertical distribution of the mist. The transmission pass still varied between high and low sight lines after re-entry.",
       "version": 1,
-      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
+      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The wrist reaches both the near and far target. The cyan elbow folds downward for the near goal and opens for the far goal without changing the solved lengths.",
+      "reason": "For a nearby target the elbow sits on the lower intersection of the two reach circles. At maximum distance the circles touch and both links align with the goal.",
       "version": 1,
-      "fingerprint": "770dac2a19bf4ad92e6768764aafb5c56bbcf8ae9a5c4981256ce125794aa648",
+      "fingerprint": "d75f9c9dff95cf45fa403fe4f30555b7d1115139163d87cb665d8ea9e8d5fb92",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving the target changes the elbow bend while keeping solved segment lengths fixed. The two-circle argument identifies the chosen branch and the limit of reachable positions.",
+      "reason": "Moving the target with touch and keyboard extended the solved arm without changing the reference wrist. Both end poses and the reset pose kept the solved wrist centred on the target.",
       "version": 1,
-      "fingerprint": "d502eb97cea7fd27ef1e9f5b2f66192d7b5b4ceb73fe4499b2a651c318f5703b",
+      "fingerprint": "8aec99bb6c9b50e1bf8a392eb25869852aaaa56a92dd3c25668f69680797de6d",
       "reviewed": "2026-12-27"
     },
     "sources": {

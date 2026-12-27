@@ -1,5 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="40" height="42" viewBox="0 0 40 42">
-<path fill="#C5AEFF" d="M20 0 39 10.5 31.7 14.6 20 8.2 12.5 12.3 24.3 18.8 17.1 22.8 1 13.9 1 10.5Z"/>
-<path fill="#9266FB" d="M1 16.8 8.2 20.7V28L16.9 32.8V25.5L24.1 21.5V37L17 41 1 32Z"/>
-<path fill="#AE8BFF" d="M39 13.5 39 31.6 26.8 38.3V30.2L32 27.3V21.7L26.8 24.5V20.2Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <title>Game Dev Workshop</title>
+  <path fill="#231148" stroke="#231148" stroke-width="2" stroke-linejoin="round" d="M24 2l6 10-4 9 7-5 9 4 5 16-5 8-5 1-9-9h-8l-9 9-5-1-5-8 5-16 9-4 7 5-4-9Z"/>
+  <path fill="#40edf7" d="M24 3l5 9-5 11-5-11Z"/>
+  <path fill="#ebfbff" d="M24 3v13l-5-4Z"/>
+  <path fill="#159bb9" d="M29 12l-5 4v7Z"/>
+  <path fill="#cedefb" d="M6 21l9-4 9 8 9-8 9 4 4 15-5 7-4 1-9-10h-8l-9 10-5-1-4-7Z"/>
+  <path fill="#fff" d="M6 21l9-4 9 8 9-8 9 4-9-1-9 9-9-9Z"/>
+  <path fill="#7894bf" d="M6 21 5 35l6 5 9-6-9 10-5-1-4-7Zm36 0 1 14-6 5-9-6 9 10 5-1 4-7Z"/>
+  <path fill="#200c44" d="M10 23h5v4h4v5h-4v4h-5v-4H6v-5h4Z"/>
+  <path d="M35 25l5 8H30Z" stroke="#210c49" stroke-width="2" fill="none"/>
+  <g fill="#b13aff" stroke="#210c49" stroke-width="1.5"><circle cx="35" cy="25" r="3"/><circle cx="30" cy="33" r="3"/><circle cx="40" cy="33" r="3"/></g>
 </svg>

@@ -1,3 +1,4 @@
+import { poses } from './motion-poses'
 import {
   pic,
   loop,
@@ -36,26 +37,8 @@ import {
   D,
   S,
   R,
-  hue,
   type Plates,
 } from './ink'
-const arm = (a: number, c = V, w = 10) =>
-  line(39, 81, 114, 81, c, w) +
-  group(114, 81, line(0, 0, 66, 0, c, w) + dot(66, 0, 5, O), 1, -a) +
-  dot(114, 81, 6, C)
-const face = (smile: number, eyes = 1) =>
-  dot(120, 68, 49, '#9277d5') +
-  oval(100, 58, 5, 1 + eyes * 8, B) +
-  oval(140, 58, 5, 1 + eyes * 8, B) +
-  path('M98 85Q120 ' + (85 + 24 * smile) + ' 142 85', B, 5)
-const rig = (x: number, y: number, a: number, c = V) =>
-  group(
-    x,
-    y,
-    dot(0, -71, 10, c) +
-      path('M0 -59V-26M-20 -34L0 -53 20 -35M0 -26L' + (-9 - a) + ' 0M0 -26L' + (9 + a) + ' 0', c, 6),
-  )
-const ground = path('M11 112H227', S, 2)
 const target = (x: number, y: number) => dot(x, y, 11, O, 2) + dot(x, y, 4, O)
 const arc = (a: number, r: number) => [67 + r * cos(a), 109 - r * sin(a)]
 const rock = (x: number, y: number, k = 1) =>
@@ -67,68 +50,7 @@ const rock = (x: number, y: number, k = 1) =>
   )
 const spark = (x: number, y: number) => star(x, y, 0.75, O) + glow(x, y, 9)
 export const motion: Plates = {
-  147: pic(
-    'Parent at rest',
-    'Rotate parent bone',
-    'The elbow and wrist inherit shoulder rotation. The angle between the two bones stays fixed.',
-    (b, p) =>
-      group(
-        54,
-        99,
-        group(
-          0,
-          0,
-          line(0, 0, 70, 0, V, 9) + line(70, 0, 128, 26, C, 8) + dot(70, 0, 6, W) + dot(128, 26, 6, O),
-          1,
-          b ? -44 * p : 0,
-        ) + dot(0, 0, 7, W),
-      ),
-    'Shoulder angle',
-  ),
-  148: pic(
-    'Joint weights',
-    'Blended deformation',
-    'Violet vertices follow the upper arm. Cyan vertices follow the forearm and intermediate weights soften the joint.',
-    (b, p) =>
-      arm(b ? 67 * p : 0, S, 6) +
-      grid(20, 2, (i, j) => {
-        const a = b ? -p * 1.17 * Math.min(1, Math.max(0, (i - 7) / 5)) : 0
-        return group(
-          114,
-          81,
-          dot((i - 10) * 7, (j * 2 - 1) * 13, 3, hue(267 - 83 * Math.min(1, Math.max(0, (i - 7) / 5)))),
-          1,
-          (a * 180) / pi,
-        )
-      }),
-    'Elbow bend',
-  ),
-  149: pic(
-    'Neutral mesh',
-    'Smile target',
-    'Corresponding mouth vertices slide into the target pose as its weight rises.',
-    (b, p) => face(b ? p : 0),
-    'Smile weight',
-  ),
-  150: pic(
-    'Pinched elbow',
-    'Volume correction',
-    'A pose-linked adjustment restores the missing volume around the elbow.',
-    (b, p) =>
-      arm(68, V, 23) +
-      (b ? dot(115, 82, 11 + 7 * p, V) + path('M98 93Q124 115 131 72', C, 2) + dot(114, 81, 6, C) : ''),
-    'Correction',
-  ),
-  151: pic(
-    'Eye and mouth controls',
-    'Blink and smile',
-    'Independent control handles drive eyelid closure and lip curvature.',
-    (b, p) =>
-      face(b ? 0.7 : 0, b ? 1 - p : 1) +
-      loop(2, (i) => dot(100 + 40 * i, 46 + (b ? p * 7 : 0), 3.8, C)) +
-      dot(120, b ? 94 : 85, 3.8, C),
-    'Blink',
-  ),
+  ...poses,
   152: pic(
     'Tracked markers',
     'Reconstructed joints',
@@ -180,54 +102,6 @@ export const motion: Plates = {
     },
     'Desired turn',
   ),
-  154: pic(
-    'Unsolved reach',
-    'Two-bone IK',
-    'Slide the goal. The elbow moves to keep both segments at a constant length.',
-    (b, p) => {
-      const x = 69 + p * 108,
-        y = 53,
-        h = Math.sqrt(78 ** 2 - ((x - 37) / 2) ** 2)
-      return (
-        target(x, y) +
-        path(
-          'M37 53L' +
-            (b ? (37 + x) / 2 : 89) +
-            ' ' +
-            (b ? y + h : 111) +
-            ' ' +
-            (b ? x : 159) +
-            ' ' +
-            (b ? y : 78),
-          V,
-          6,
-        ) +
-        dot(b ? (37 + x) / 2 : 89, b ? y + h : 111, 5, C)
-      )
-    },
-    'Target position',
-  ),
-  155: pic(
-    'Arm alone',
-    'Whole body reach',
-    'The feet stay pinned while the hips and shoulders shift toward the same goal.',
-    (b, p) => {
-      const a = b ? p * 36 : 0
-      return (
-        ground +
-        target(190, 33) +
-        path(
-          'M72 110L' + (94 + a * 0.6) + ' 76 117 110M' + (94 + a * 0.6) + ' 76L' + (96 + a) + ' 48l58 -15',
-          V,
-          7,
-        ) +
-        dot(96 + a, 32, 12, V) +
-        dot(72, 110, 5, C) +
-        dot(117, 110, 5, C)
-      )
-    },
-    'Body shift',
-  ),
   156: pic(
     'Unadjusted stride',
     'Ground-corrected pose',
@@ -255,39 +129,6 @@ export const motion: Plates = {
     },
     'Step height',
     (p) => Math.round(45 * p) + ' cm',
-  ),
-  157: pic(
-    'Forward stride',
-    'Warped direction',
-    'The aiming line stays vertical. The footprints rotate toward the travel direction.',
-    (b, p) =>
-      arrow(120, 72, 120, 14, O) +
-      oval(120, 70, 30, 11, V) +
-      group(
-        120,
-        70,
-        oval(-16, -28, 6, 14, C) + oval(16, 28, 6, 14, C) + arrow(0, 35, 0, -43, C),
-        1,
-        b ? 85 * p : 0,
-      ),
-    'Travel angle',
-  ),
-  158: pic(
-    'Walk and run poses',
-    'Weighted pose',
-    'The step length interpolates between the two silhouettes at the same gait phase.',
-    (b, p) => ground + (b ? rig(120, 110, 26 * p) : rig(63, 110, 0, S) + rig(174, 110, 26, C)),
-    'Run weight',
-  ),
-  159: pic(
-    'Moving right',
-    'Abrupt stop',
-    'The torso stops first. The scarf catches up and swings past its resting direction.',
-    (b, p) =>
-      rig(121, 117, 6) +
-      path('M120 61Q91 62 ' + (b ? 103 + 80 * p : 42) + ' ' + (b ? 96 : 43), P, 10) +
-      (b ? '' : arrow(157, 50, 207, 50, W)),
-    'Follow-through',
   ),
   160: pic(
     'Pinned fabric',
@@ -382,23 +223,69 @@ export const motion: Plates = {
   165: pic(
     'Approach',
     'Contact frame',
-    'Expand the burst around the collision. A high-contrast mark replaces fine detail for a single pose, held still here for inspection.',
-    (b, p) =>
-      b
-        ? rect(4, 4, 232, 132, W) +
-          loop(9, (i) => group(120, 70, solid('M-8 0L0 -65 8 0Z', B), 0.35 + p * 0.65, i * 40)) +
-          star(120, 70, 0.85 + p, O)
-        : line(43, 111, 113, 68, V, 9) + line(195, 115, 126, 69, C, 9),
+    'Follow both sword tips to the centre. On contact the blades turn to silhouettes and a burst replaces the gap. This single frame is held still for inspection.',
+    (contact, p) => {
+      const blade = (sign: number, tint: string) =>
+        group(
+          120 + (contact ? 0 : 10 * sign),
+          62,
+          rect(-107, -4, 30, 8, contact ? B : S) +
+            rect(-87, -18, 7, 36, contact ? B : O, 3) +
+            dot(-108, 0, 6, contact ? B : O) +
+            solid('M-80 -8H-16L0 0 -16 8H-80Z', contact ? B : tint) +
+            (contact ? '' : solid('M-80 -8H-16L0 0H-80Z', W)) +
+            dot(-83, 0, 5, contact ? W : D),
+          1,
+          sign < 0 ? -31 : 211,
+        )
+      const burst =
+        loop(12, (i) =>
+          group(120, 62, solid('M-7 0L0 -54 7 0Z', B), (0.44 + 0.56 * p) * (i % 2 ? 0.61 : 1), i * 30),
+        ) +
+        star(120, 62, 1.1 + p * 1.6, O) +
+        star(120, 62, 0.6 + p, W)
+      return (contact ? rect(4, 4, 232, 132, W) : '') + blade(-1, V) + blade(1, C) + (contact ? burst : '')
+    },
     'Burst size',
   ),
   166: pic(
     'Source and target',
     'Connected beam',
-    'The beam terminates at the moving contact point and updates its angle with the target.',
-    (b, p) =>
-      rect(22, 68, 35, 20, S) +
-      target(191, 26 + p * 86) +
-      (b ? soft(4, line(54, 78, 191, 26 + p * 86, C, 8)) + line(54, 78, 191, 26 + p * 86, W, 2) : ''),
+    'Raise the gold target along the rail. The muzzle pivots around its fixed pin, keeping the bright core on the target centre.',
+    (firing, p) => {
+      const y = 114 - p * 88
+      const angle = (Math.atan2(y - 78, 156) * 180) / pi
+      const length = Math.hypot(y - 78, 156)
+      return (
+        rect(189, 15, 12, 110, D) +
+        loop(11, (i) => line(202, 20 + i * 10, 210 + (i % 5 === 0 ? 8 : 0), 20 + i * 10, S, 2)) +
+        path('M17 117H62M25 117L39 78 53 117', S, 7) +
+        group(
+          39,
+          78,
+          rect(-12, -13, 36, 26, V, 5) +
+            rect(18, -10, 17, 20, S, 3) +
+            rect(29, -12, 7, 24, C, 2) +
+            dot(0, 0, 9, D) +
+            dot(0, 0, 4, W),
+          1,
+          angle,
+        ) +
+        (firing
+          ? group(
+              39,
+              78,
+              soft(4, line(35, 0, length, 0, C, 10)) +
+                line(35, 0, length, 0, C, 6) +
+                line(35, 0, length, 0, W, 2),
+              1,
+              angle,
+            )
+          : loop(12, (i) => dot(39 + ((i + 4) * 156) / 16, 78 + ((i + 4) * (y - 78)) / 16, 1.5, S))) +
+        target(195, y) +
+        (firing ? glow(195, y, 24, O) + star(195, y, 1.5, W) : '')
+      )
+    },
     'Target height',
   ),
   167: pic(
@@ -479,12 +366,31 @@ export const motion: Plates = {
   174: pic(
     'Incoming velocity',
     'Outgoing velocity',
-    'The horizontal component stays fixed. Restitution sets the fraction of vertical speed returned, from none to a full rebound.',
-    (b, p) =>
-      ground +
-      arrow(49, 31, 116, 110, O, 3) +
-      (b ? arrow(116, 110, 183, 110 - 79 * p, C, 3) : '') +
-      dot(116, 109, 5, W),
+    'On this frictionless floor the horizontal speed stays fixed. The cyan arrow gains height as restitution returns more of the incoming vertical speed.',
+    (after, p) => {
+      const y = 106 - 79 * p
+      return (
+        rect(12, 110, 216, 17, D) +
+        loop(15, (i) => line(15 + i * 14, 123, 24 + i * 14, 114, S, 1.8)) +
+        line(11, 110, 229, 110, W, 2) +
+        loop(12, (i) => dot(116, 12 + i * 8, 1.6, S)) +
+        alpha(
+          after ? 0.33 : 1,
+          solid('M49 27V106H116Z', '#644739') +
+            path('M49 27V106H116', O, 1.8) +
+            line(49, 27, 116, 106, O, 4) +
+            group(114, 104, solid('M0 0L-14 -7V7Z', O), 1, (Math.atan2(79, 67) * 180) / pi),
+        ) +
+        (after
+          ? solid('M116 106H183V' + y + 'Z', '#16536a') +
+            path('M116 106H183V' + y, C, 1.8) +
+            line(116, 106, 183, y, C, 4) +
+            group(183, y, solid('M0 0L-14 -7V7Z', C), 1, (Math.atan2(y - 106, 67) * 180) / pi) +
+            dot(183, 106, 2.4, W)
+          : '') +
+        dot(116, 106, 5, W)
+      )
+    },
     'Restitution',
   ),
   175: pic(
@@ -524,17 +430,30 @@ export const motion: Plates = {
   177: pic(
     'One octave',
     'Layered gradient noise',
-    'Smaller octaves add ridges without moving the broad hills far from their original positions.',
-    (b, p) =>
-      plot(
-        151,
-        (j) => [
-          15 + 1.4 * j,
-          74 - 43 * (perlin(j / 50) + (b ? p * (0.55 * perlin(j / 20) + 0.28 * perlin(j / 8)) : 0)),
-        ],
-        G,
-        3,
-      ),
+    'Add two shorter wavelengths to the same hill profile. The dotted white trace preserves the original slopes so you can pick out the new ridges.',
+    (layered, p) => {
+      const height = (j: number, t: number) =>
+        74 - 43 * (perlin(j / 50) + t * (0.55 * perlin(j / 20) + 0.28 * perlin(j / 8)))
+      const t = layered ? p : 0
+      return (
+        loop(3, (i) =>
+          plot(
+            153,
+            (j) =>
+              j === 0
+                ? [15, 126]
+                : j === 152
+                  ? [225, 126]
+                  : [15 + 1.4 * (j - 1), height(j - 1, t) + (126 - height(j - 1, t)) * 0.31 * i],
+            [G, '#44aeab', '#5e6da3'][i],
+            2,
+            ['#247c75', '#245375', '#383860'][i],
+          ),
+        ) +
+        plot(151, (j) => [15 + 1.4 * j, height(j, t)], G, 3) +
+        (layered ? loop(31, (i) => dot(15 + 7 * i, height(i * 5, 0), 1.6, W)) : '')
+      )
+    },
     'Fine detail',
   ),
   178: pic(
@@ -623,32 +542,55 @@ export const motion: Plates = {
   183: pic(
     'Starting coordinates',
     'Moving with flow',
-    'The same rows advance at different speeds, bending the streaks around the central current.',
-    (b, p) =>
-      grid(8, 7, (x, y) => {
-        const a = 14 + ((x * 26 + (b ? p * 58 * sin(y * 0.49) : 0)) % 208)
-        return line(a, 24 + y * 15, a + 14, 21 + y * 15, x === 3 ? O : C, 3)
-      }),
+    'Follow the gold marks that start in one column. The middle of the current carries them farther than the slow water along both banks.',
+    (moving, p) => {
+      const shift = (i: number) => (moving ? p * (7 + 92 * sin((i * pi) / 6)) : 0)
+      const bank = (y: number) =>
+        loop(12, (i) => rock(14 + i * 19.2, y + noise(i + y) * 2 - 1, 0.64 + 0.21 * noise(i)))
+      return (
+        rect(9, 15, 222, 110, '#183b57') +
+        rect(9, 38, 222, 64, '#174965') +
+        rect(9, 56, 222, 27, '#155776') +
+        grid(8, 7, (i, j) => {
+          const x = 12 + ((i * 26 + shift(j) + 14 * noise(j)) % 202)
+          return alpha(0.65, line(x, 31 + j * 13, x + 9 + 7 * sin((j * pi) / 6), 31 + j * 13, C, 2))
+        }) +
+        bank(13) +
+        bank(127) +
+        (moving ? loop(14, (i) => dot(72, 28 + i * 6.5, 1.4, W)) : '') +
+        plot(7, (i) => [72 + shift(i), 31 + i * 13], O, 2) +
+        loop(
+          7,
+          (i) =>
+            line(66 + shift(i), 31 + i * 13, 78 + shift(i), 31 + i * 13, B, 7) +
+            line(66 + shift(i), 31 + i * 13, 78 + shift(i), 31 + i * 13, O, 4),
+        )
+      )
+    },
     'Advection time',
   ),
   184: pic(
     'Cool air',
     'Rising heat',
-    'Only the region directly above the hot vent bends the background lines.',
-    (b, p) =>
-      loop(10, (i) =>
-        plot(
-          28,
-          (j) => [
-            28 + i * 20 + (b ? Math.exp(-((i - 4.5) ** 2) / 3) * p * 13 * sin(j * 0.67 + i) : 0),
-            10 + j * 4,
-          ],
-          S,
-          3,
-        ),
-      ) +
-      rect(81, 118, 78, 9, O) +
-      glow(120, 115, 21),
+    'Watch the vertical rails over the grille. Heat shifts the sampled background sideways in a narrow plume, leaving the outer rails and their supports still.',
+    (heated, p) => {
+      const k = heated ? p : 0
+      return (
+        rect(13, 15, 214, 99, D) +
+        rect(13, 51, 214, 12, '#405176') +
+        loop(11, (i) => {
+          const x = 20 + i * 20
+          const amp = Math.exp(-((i - 5) ** 2) / 4) * k * 13
+          const rail = (j: number) => [x + amp * sin((j * pi) / 48) * sin(j * 0.37 + i * 0.67), 17 + 2 * j]
+          return plot(49, rail, B, 9) + plot(49, rail, i % 2 ? C : W, 3)
+        }) +
+        rect(9, 10, 222, 9, S) +
+        rect(9, 109, 222, 9, S) +
+        (k ? alpha(k, soft(8, rect(84, 90, 72, 29, O))) : '') +
+        rect(74, 108, 92, 21, B) +
+        loop(8, (i) => rect(78 + i * 11, 112, 7, 13, S) + alpha(k, rect(78 + i * 11, 112, 7, 13, O)))
+      )
+    },
     'Heat strength',
   ),
   185: pic(

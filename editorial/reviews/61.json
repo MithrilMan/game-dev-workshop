@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Three fixed-size kit pieces assemble into a two-row corridor. The doorway occupies the first, third and last slots in the inspected views.",
+      "reason": "Each kit part occupies one bay. Moving the door between the outer slots swaps it with a panel without breaking the joints under the upper windows.",
       "version": 1,
-      "fingerprint": "da6ea3e96ee16d57c1530a12b82d1d6f0968774a7557b36296790946f24042dc",
+      "fingerprint": "9c33929c5d2d559c4bc8035165cf3a22f6b13034580992dbdb8bfa9fad7a31f9",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,9 +32,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing the entrance slot exchanges two equal-width modules without displacing neighbors. The example isolates grid compatibility in one elevation.",
+      "reason": "Home placed the entrance in slot 1 and End in slot 4. Reset returned it to slot 3 on both viewport widths. The pointer and readout followed the doorway.",
       "version": 1,
-      "fingerprint": "b87b54ee99906771730dc6d928f66c6203c228159599e7889fb5d0e56fff6d74",
+      "fingerprint": "649ff7e567d3de878e6b90e6107acbd8090796175133e5c341bedad46d98ea49",
       "reviewed": "2026-12-27"
     },
     "study": {

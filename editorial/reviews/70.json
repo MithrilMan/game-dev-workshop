@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero scale the cross-section stays level. At full scale its highest point corresponds to the brightest samples near the center of the unchanged strip.",
+      "reason": "With zero scale all three numbered points share a height. At full scale the brightest sample rises highest. The grayscale source and sample positions remain fixed.",
       "version": 1,
-      "fingerprint": "b6a99a9a6a7c3fb3ee43cdbb24f587f4d17a5dcdba4ddbfc3006b625e5720379",
+      "fingerprint": "155b7833dbf8e8c9227a3c2c275e2c823213fb581c6f39e9a5bee583d60a2fb8",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Four divisions collapse the island into broad planes. At the high end a second summit resolves under the wire grid.",
+      "reason": "Keyboard endpoints collapsed and raised the terrain profile. Point 2 rose farther than either foothill. Reset restored the intermediate scale at phone and desktop widths.",
       "version": 1,
-      "fingerprint": "2ab64cf46cf7041529e10456c91d398dd1529e62a4ad69b36dccb643bbf0d206",
+      "fingerprint": "4ebcfd9ff710b423fc37c016155623f8d00b3a9792a87663a6e0becb3ad8e1fc",
       "reviewed": "2026-12-27"
     },
     "sources": {

@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero separation both shadows match. Raising the same blocker keeps the footprint on the ground while its edges spread and soften.",
+      "reason": "At contact the limiting rays meet at the same floor position. Raising the card separates those positions, framing the partial shadow beside the dark center. The panel width stays constant.",
       "version": 1,
-      "fingerprint": "0abecb235df1eeb9fb27fac151d3535edca024b39a30eee22348413e40421ec2",
+      "fingerprint": "8ed913a23a346965385149b58405b04736540d8ab87c097690fc32421cb42bbe",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Separation softens the footprint under the rising box. The desk-lamp test ties softness to distance and explains the failure of a single depth for layered blockers.",
+      "reason": "On the mobile layout taps and Home/End changed the separation from contact to the widest penumbra. Reset restored the intermediate ramp and ray spacing.",
       "version": 1,
-      "fingerprint": "90e17aeee2927918cbb38d91be3e484af0fe623a0f9d4233f0fbe23d0136e5c8",
+      "fingerprint": "15f642c8ac5abf984d9bf028494201f37544386de0ad00fa69cb93b638a1da71",
       "reviewed": "2026-12-27"
     },
     "sources": {

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The camera, wall and blocked wedge share a plan view. Even at the widest setting the two outer bounds extend beyond the wedge.",
+      "reason": "The plan view shows the wall and its two extreme sight lines. The partially exposed outer boxes remain candidates even at maximum width.",
       "version": 1,
-      "fingerprint": "8f612b5981ac9ac740ee88be05f59ea0cde88289f2ee247a496d1b4d0c28bc26",
+      "fingerprint": "1a6773ba8b212af63fa68e8064997e06663709d0178fc418a420c7ca80222a0a",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,9 +32,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Widening the wall rejects the middle boxes only after the wedge encloses their complete bounds. Partial coverage alone keeps a candidate.",
+      "reason": "Increasing wall width changed the hidden count from zero to three. The two outer bounds still extend past the exclusion region.",
       "version": 1,
-      "fingerprint": "051930bf5fb897416a195ff2afd83521b3e4074e5ddd7bd540e7b64e372fd9e6",
+      "fingerprint": "2c3c0307e709150ac721371365527f5408d68401c9ab6da9361b33e4d66111a8",
       "reviewed": "2026-12-27"
     },
     "study": {

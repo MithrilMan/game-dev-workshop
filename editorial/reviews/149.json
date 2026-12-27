@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The neutral mouth matches at zero weight. At full weight its middle curves down into a smile while both endpoints and the eyes stay fixed.",
+      "reason": "The seven white mouth vertices form a straight line at zero. At full smile the outer pair sits above the rest dots and the middle point below. The face shell stays unchanged.",
       "version": 1,
-      "fingerprint": "f8193625bc2e3bc791dd7e66fb44059c6d5c8a8ff0cdc490767b70faf2b069d0",
+      "fingerprint": "ae764c15efbf822c3fb9eaefb5a2465b365f198c28df879ee3e2b83758db1f14",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Smile weight changes only the mouth curve. The numerical vertex example explains partial offsets and the eyelid example shows why a straight interpolation path may need help.",
+      "reason": "Smile weight moved the same mouth points between their rest and target positions at 320 px by touch and at 1440 px by keyboard. Reset restored the partial smile.",
       "version": 1,
-      "fingerprint": "1de903e301c3c7846074a5cf8b4554ee5365456fb484b26c7d88baf66a8cfd44",
+      "fingerprint": "4b693e1a57670e136cfe71bd6e3d0db5f24af1a12a856bc6bacd2d3107d1caff",
       "reviewed": "2026-12-27"
     },
     "sources": {

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The casing silhouette stays fixed while a recessed frame, four fasteners and a row of inset vents divide the second housing into rigid parts.",
+      "reason": "The plain shell and the assembled panel share a silhouette. The angled inset, separated screws, clear hinge line and diagonal vents each mark a different functional part of the casing.",
       "version": 1,
-      "fingerprint": "8bd0ee94dae0510511a6f3d0d8b06cc0e348d33a5a68ed46abd0b6a2a879eb99",
+      "fingerprint": "c542fe3b459d52afafbcf1d47d64d079a4d12e6f467053915119332c2b891672",
       "reviewed": "2026-12-27"
     },
     "artwork": {

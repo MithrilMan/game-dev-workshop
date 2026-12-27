@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At nearly perpendicular incidence the transmitted path dominates. At grazing incidence the reflected arrow broadens and the underwater path becomes much thinner.",
+      "reason": "At normal incidence the two air paths coincide. At 85 degrees the reflected path skims the surface and carries 64%, with the remaining 36% entering the water in this Fresnel approximation.",
       "version": 1,
-      "fingerprint": "dddeceb263c1b148b1f1aa6f95fe7605ee496d2abdb5e3204fae8c8f7895d78b",
+      "fingerprint": "1c3c48e1165f24085012739c481371f1f80d725324f3d181a7f762b3516f39cd",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Raising Incidence angle strengthens the reflected path as transmission weakens. The text identifies the curve as qualitative and relates the head-on response to the pair of materials.",
+      "reason": "Checked both 320 px touch targets, keyboard endpoints and reset. The angle readout moves from 0 to 85 degrees as the reflected share rises from 2% to 64%.",
       "version": 1,
-      "fingerprint": "6257ad0a0c3dc87971beabaace3276045fd08662bd07feb449e503a75b1f6a08",
+      "fingerprint": "4a1e9723f3a7d9742647b668638d2d90eb393c9d0fbad210a20ad1684bd7d0f9",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Moving the view changes which surfaces light up in the grazing mask. The method identifies the angle term as a simplified response.",
+      "reason": "The isolated grazing signal moves with the camera after re-entry. Cutoff and exponent adjust this stylized angular response independently of the temple material.",
       "version": 1,
-      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
+      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The amber column starts straight. At full advection its middle rows travel farther than the outer rows, revealing the faster central flow.",
+      "reason": "The seven gold marks begin in the same column. At full advection the centre mark has moved much farther downstream than the two along the banks. Dots retain the starting column.",
       "version": 1,
-      "fingerprint": "25c8293b5859e358f853854651d37618c805367bfc3e99ae420fce926cdc9ab6",
+      "fingerprint": "cacec10a2750cc1e141030fe85066c94fdb889ba3fdd1822227791480bec85c7",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Advection time bends the amber column as rows travel at different speeds. The chapter connects this single offset interval to the stretching and reset problem in repeated flow.",
+      "reason": "Moving Advection time between its limits by touch and keyboard bent the marked column downstream. Reset returned the marks to an intermediate bend.",
       "version": 1,
-      "fingerprint": "73609a8861b449460b86b1548035c395fa6e918915e78f90a65513cd831ccf70",
+      "fingerprint": "2c9fa7588ea2dfc00ad1c7af72dd77fc06a09187ac3dd5b2022b372d1a2cae78",
       "reviewed": "2026-12-27"
     },
     "sources": {

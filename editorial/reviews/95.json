@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At minimum contrast the path continues straight through the boundary. At maximum the lower ray turns toward the vertical normal and reaches the floor closer to it.",
+      "reason": "The fixed 45 degree incident ray gives a common reference. Matching media have one floor mark. At n = 2.20 the solid ray exits at 19 degrees from the normal and the dotted continuation lands farther right.",
       "version": 1,
-      "fingerprint": "c384d14afc882db1c045d7307559e5e7bea2f3f2c978deae8084dd8827675dae",
+      "fingerprint": "7729a13fbe4f1453d67150f301df2d9915f377a2328bf9409ed91668204bb557",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Index contrast draws the transmitted ray toward the normal. The lesson identifies the fixed-angle sketch as schematic and explains what an exact Snell calculation requires.",
+      "reason": "At 320 px both touch and keyboard moved the transmitted floor mark inward as the index rose, leaving the original target in place. Reset restored the intermediate bend.",
       "version": 1,
-      "fingerprint": "300c432a2d37db046f9846e2a928e2308ebd8dc617d4b3d7e916d957191d9360",
+      "fingerprint": "721aa1fa7d70d14093e25b63778894519eafc68316452e37d42968e5cb599911",
       "reviewed": "2026-12-27"
     },
     "sources": {

@@ -39,8 +39,6 @@ import {
   hue,
   type Plates,
 } from './ink'
-const layers = (n: number) =>
-  loop(n, (i) => group(36 + i * 35, 70, solid('M-16 -32L12 -46V30L-16 45Z', [V, C, O, S][i])))
 const nodes = (list: string[]) =>
   loop(list.length, (i) =>
     group(
@@ -91,56 +89,68 @@ const sign = (x: number, y: number) => {
 const buildingsPerProxy = (p: number) => [1, 2, 3, 6][Math.round(3 * p)]
 const clusterWidth = (p: number) => 2 ** Math.round(3 * p)
 const fullRateWidth = (p: number) => 2 + 2 * Math.round(4 * p)
-const fine = (x: number, k: number) =>
-  group(
-    x,
-    70,
-    poly(0, 0, 46, 16, V) + loop(16, (i) => group(0, 0, path('M0 0L0 -46 13 -25Z', D, 1), 1, i * 22.5)),
-    k,
+
+function coveragePixel(samples: number[][], left: number, right: number, unit: 'tests' | 'frames') {
+  const edge = (x: number) => left + (x * (right - left)) / 104
+  const hits = samples.filter(([x, y]) => y >= edge(x)).length
+  const fraction = hits / samples.length
+  const dots = samples
+    .map(
+      ([x, y], i) =>
+        dot(x, y, 4, y >= edge(x) ? W : B) +
+        dot(x, y, 4, S, 0.9) +
+        (unit === 'frames' && i === samples.length - 1 ? dot(x, y, 6, O, 1.5) : ''),
+    )
+    .join('')
+  return (
+    group(14, 18, rect(0, 0, 104, 104, D, 0) + solid('M0 ' + left + 'L104 ' + right + 'V104H0Z', V) + dots) +
+    text(179, 27, hits + ' of ' + samples.length + ' covered', W) +
+    rect(151, 41, 56, 52, D) +
+    alpha(fraction, rect(151, 41, 56, 52, V)) +
+    text(179, 114, Math.round(100 * fraction) + '%', C)
   )
+}
 const scaledRows = (p: number) => 5 + Math.round(p * 17)
 export const rendering: Plates = {
   246: pic(
-    'Per-object inputs',
-    'Shade while drawing',
-    'Add local lights one by one. In this example each lamp reaches one object, which takes its light color during drawing.',
+    'Local light assignment',
+    'Shade each surface',
+    'Each lamp reaches one sphere here. Switch the lamps on in sequence and follow the arrows. The draw for each object evaluates its lights and writes the shaded color.',
     (b, p) =>
-      loop(3, (i) =>
-        i < Math.round(p * 3) ? lamp(41 + 53 * i, 24, 5, [P, C, O][i]) : dot(41 + 53 * i, 24, 5, S, 1),
-      ) +
-      loop(
-        3,
-        (i) =>
-          (b && i < Math.round(p * 3) ? arrow(41 + i * 53, 36, 87 + i * 34, 60, O) : '') +
-          sphere(87 + i * 34, 91, 28, b && i < Math.round(p * 3) ? [P, C, O][i] : S),
-      ),
+      loop(3, (i) => {
+        const x = 46 + i * 74,
+          on = i < Math.round(3 * p),
+          c = [P, C, O][i]
+        return (
+          (on ? lamp(x, 19, 6, c) + arrow(x, 31, x, 52, c) : dot(x, 19, 6, S, 1)) +
+          sphere(x, 82, 27, b ? (on ? c : D) : S) +
+          text(x, 128, b ? 'Draw ' + (i + 1) : on ? 'Light ' + (i + 1) : 'Off', on ? c : W)
+        )
+      }),
     'Active lamps',
     (p) => Math.round(p * 3) + ' of 3',
   ),
   247: pic(
-    'Write surface data',
-    'Light the visible pixels',
-    'Vary the light after recording color, normals and depth. The lit sphere changes while the same surface buffers feed the lighting pass.',
-    (b, p) =>
-      b
-        ? layers(3) +
-          arrow(123, 70, 158, 70) +
-          lamp(193, 20, 3 + p * 8) +
-          '<g style="filter:brightness(' +
-          (0.18 + p * 1.1) +
-          ')">' +
-          sphere(193, 71, 29, V) +
-          '</g>'
+    'Record visible surfaces',
+    'Light from the buffers',
+    'The three buffers at left survive a change in lighting. Follow their thumbnails into the lighting pass. Vary the intensity and compare the finished pixel colors with the unchanged inputs.',
+    (b, p) => {
+      const sample = (i: number, x: number, y: number, r: number) =>
+        i === 1
+          ? normalMap(x, y, r)
+          : i === 0
+            ? dot(x, y, r, V)
+            : loop(12, (j) => dot(x, y, r * (1 - j / 12), color(0.42 + j * 0.04)))
+      return b
+        ? loop(3, (i) => sample(i, 32, 28 + i * 42, 17) + arrow(56, 28 + i * 42, 111, 70, [V, C, W][i])) +
+            lamp(165, 15, 3 + 5 * p) +
+            alpha(0.12 + 0.88 * p, sphere(165, 73, 40, V)) +
+            text(165, 131, Math.round(p * 100) + '% light', O)
         : loop(
             3,
-            (i) =>
-              (i === 1
-                ? normalMap(121, 67, 29)
-                : i === 0
-                  ? dot(51, 67, 29, V)
-                  : loop(12, (j) => dot(191, 67, 29 - j * 2.4, color(0.42 + j * 0.04)))) +
-              text(51 + i * 70, 123, ['Color', 'Normal', 'Depth'][i]),
-          ),
+            (i) => sample(i, 46 + 74 * i, 64, 31) + text(46 + 74 * i, 118, ['Color', 'Normal', 'Depth'][i]),
+          )
+    },
     'Light intensity',
   ),
   248: pic(
@@ -182,17 +192,31 @@ export const rendering: Plates = {
       }),
   ),
   250: pic(
-    'Ray query',
-    'Closest intersection',
-    'Slide the sphere across the ray. The white hit marker switches from the box to the sphere as soon as the nearer surface blocks the path.',
+    'Candidate intersections',
+    'Nearest opaque hit',
+    'Move the sphere down through the ray and out again. The box is always a candidate, but the nearer intersection wins. Distance is measured from the gold origin.',
     (b, p) => {
-      const dy = 38 - 47 * p
-      const hit = Math.abs(dy) <= 27 ? 107 - Math.sqrt(27 ** 2 - dy ** 2) : 180 - 21 * 1.2
+      const dy = 30 - 60 * p,
+        near = Math.abs(dy) <= 24
+      const hit = near ? 102 - Math.sqrt(24 ** 2 - dy ** 2) : 175
       return (
-        dot(107, 70 - dy, 27, V) +
-        box(180, 70, 1.2, C) +
-        arrow(20, 70, b ? hit : 222, 70, O, 3) +
-        (b ? dot(hit, 70, 5, W) : '')
+        rect(175, 46, 43, 48, C) +
+        dot(102, 58 - dy, 24, V) +
+        line(18, 58, 222, 58, S, 1) +
+        dot(18, 58, 5, O) +
+        arrow(18, 58, b ? hit : 222, 58, O, 3) +
+        dot(hit, 58, 5, W) +
+        (!b && near ? dot(175, 58, 4, W) : '') +
+        text(
+          120,
+          130,
+          b
+            ? (near ? 'Sphere' : 'Box') + ' at ' + ((hit - 18) / 20).toFixed(2) + ' m'
+            : near
+              ? '2 objects'
+              : '1 object',
+          W,
+        )
       )
     },
     'Sphere position',
@@ -217,31 +241,41 @@ export const rendering: Plates = {
     'Ray slope',
   ),
   252: pic(
-    'Overlapping objects',
-    'Depth first',
-    'Stack the four rectangles. Brighter means nearer in this depth sketch. The larger the overlap, the more hidden shading a prepass can avoid.',
-    (b, p) =>
-      loop(4, (i) =>
-        rect(
-          15 + 42 * i * (1 - p),
-          10 + i * 15 * (1 - p),
-          95,
-          72,
-          b ? color(0.3 + i * 0.2) : [P, C, O, V][i],
-        ),
-      ) + (b ? text(62 + 126 * (1 - p), 50 + 45 * (1 - p), 'Nearest', B) : ''),
+    'Back-to-front shading',
+    'Prepass then depth test',
+    'Each pane is 48 units wide. Align all four and compare the shading counts for one row. The prepass can reject hidden fragments before expensive shading, but it adds its own geometry and depth work.',
+    (b, p) => {
+      const stride = Math.round(48 * (1 - p)),
+        width = 48 + 3 * stride,
+        left = 120 - width / 2,
+        shaded = b ? width : 192
+      return (
+        loop(4, (i) => rect(left + i * stride, 13, 48, 61, b ? color(0.32 + i * 0.21) : [P, C, O, V][i], 0)) +
+        loop(4, (i) => rect(left + i * stride, 80 + 7 * i, b && i < 3 ? stride : 48, 5, [P, C, O, V][i], 0)) +
+        text(120, 127, shaded + ' shaded per row', W)
+      )
+    },
     'Stack alignment',
+    (p) => 48 + 3 * Math.round(48 * (1 - p)) + ' visible per row',
   ),
   253: pic(
-    'Color buffer',
-    'Depth bands',
-    'Move the crate in front of the tree. Its brighter depth replaces the trunk only at the pixels it covers. Each object has one depth band here.',
+    'Visible fragment',
+    'Depth at the reticle',
+    'Move the crate over the tree. At the reticle, the nearer fragment replaces the farther one. The diagram shows linear distances with near values in white. A hardware buffer can encode depth differently.',
     (b, p) => {
-      const pine = tree(92, 105, 1.68, G)
-      const crate = box(190 - 121 * p, 88, 1.6, O)
-      const band = (shape: string, value: number) =>
-        '<g style="filter:brightness(0) invert(' + value + ')">' + shape + '</g>'
-      return b ? hill(42, '#444') + band(pine, 0.57) + band(crate, 0.95) : hill(42, V) + pine + crate
+      const x = 189 - 117 * p,
+        near = x - 28 <= 89
+      const pine = tree(89, 101, 1.9, G)
+      return (
+        hill(72, b ? '#393944' : D) +
+        (b ? '<g style="filter:brightness(0) invert(0.57)">' + pine + '</g>' : pine) +
+        rect(x - 28, 48, 56, 55, b ? W : O, 0) +
+        (b ? '' : path('M' + (x - 25) + ' 51l50 49m0 -49l-50 49', '#ad6433', 4)) +
+        dot(89, 70, 10, B, 4) +
+        dot(89, 70, 9, P, 2) +
+        dot(89, 70, 2, B) +
+        text(120, 125, b ? (near ? '3 m' : '8 m') + ' stored' : near ? 'Crate wins' : 'Tree wins', W)
+      )
     },
     'Crate travel',
   ),
@@ -264,41 +298,63 @@ export const rendering: Plates = {
     'Sample position',
   ),
   255: pic(
-    'Previous position',
-    'Screen displacement',
-    'A motion vector connects corresponding surface points, including the movement of the camera.',
-    (b, p) =>
-      alpha(0.4, box(56, 74, 1.4)) +
-      (b ? box(56 + 136 * p, 74 - 24 * p, 1.4) + arrow(56, 74, 56 + 136 * p, 74 - 24 * p, O, 3) : ''),
+    'Previous frame',
+    'Previous → current',
+    'Track the white mark on the crate. The arrow shows its screen displacement, measured here in pixels with positive Y downward. Some engines store the reverse direction.',
+    (b, p) => {
+      const dx = b ? Math.round(p * 134) : 0,
+        dy = b ? -Math.round(p * 37) : 0
+      return (
+        alpha(0.4, box(50, 81, 1.38)) +
+        (b
+          ? box(50 + dx, 81 + dy, 1.38) +
+            path('M50 81h' + dx + 'v' + dy, S, 1) +
+            arrow(50, 81, 50 + dx, 81 + dy, O, 3)
+          : '') +
+        dot(50, 81, 4, W) +
+        dot(50 + dx, 81 + dy, 4, W) +
+        text(120, 128, b ? 'Δx ' + dx + ' px     Δy ' + dy + ' px' : 'Reference point', W)
+      )
+    },
     'Motion',
   ),
   256: pic(
-    'Cyan drawn last',
-    'Equal layer weights',
-    'Raise both opacities. Ordered blending favors cyan, while this equal-weight approximation keeps both colors visible in the overlap. Compare them near full opacity.',
-    (b, p) => {
-      const red = rect(42, 19, 89, 80, R, 0),
-        cyan = rect(97, 46, 99, 75, C, 0)
-      if (!b) return alpha(p, red) + alpha(p, cyan)
-      return (
-        alpha(p, solid('M42 19H131V46H97V99H42Z', R) + solid('M131 46H196V121H97V99H131Z', C)) +
-        alpha(1 - (1 - p) ** 2, rect(97, 46, 34, 53, '#9ba295', 0))
-      )
-    },
+    'Standard alpha blending',
+    'Equal-weight accumulation',
+    'The two stacks reverse draw order. Compare their centers as opacity rises. The approximation on the right averages both colors with equal weights and combines opacity separately. It loses which layer is in front.',
+    (b, p) =>
+      loop(2, (i) => {
+        const red = rect(0, 0, 66, 61, R, 0),
+          cyan = rect(31, 26, 66, 61, C, 0)
+        const mixed =
+          alpha(p, solid('M0 0H66V26H31V61H0Z', R) + solid('M66 26H97V87H31V61H66Z', C)) +
+          alpha(1 - (1 - p) ** 2, rect(31, 26, 35, 35, '#9ba295', 0))
+        return (
+          group(
+            14 + 115 * i,
+            18,
+            b ? mixed : i ? alpha(p, cyan) + alpha(p, red) : alpha(p, red) + alpha(p, cyan),
+          ) + text(62 + 115 * i, 125, i ? 'Red last' : 'Cyan last', W, 10)
+        )
+      }),
     'Layer opacity',
   ),
   257: pic(
-    'Previous sample',
-    'Reprojected history',
-    'The old sample follows the moving cube. Newly uncovered pixels need fresh data.',
+    'Previous frame',
+    'Reproject or reject',
+    'The white sample belongs to the moving tile. Follow it to the new position. The striped region reveals background that was hidden last frame, so it needs fresh shading.',
     (b, p) => {
-      const d = 96 * p
+      const d = b ? Math.round(p * 118) : 0,
+        w = Math.min(62, d)
       return (
-        rect(24, 22, 191, 96, D) +
-        (b && d > 0 ? alpha(0.55, box(70, 74, 1.45, O)) : '') +
-        box(70 + (b ? d : 0), 74, 1.45) +
-        (b ? arrow(73, 72, 73 + d, 72, O) : '') +
-        dot(73 + (b ? d : 0), 72, 4, W)
+        grid(12, 5, (i, j) => rect(12 + i * 18, 16 + j * 18, 17, 17, (i + j) % 2 ? D : '#242744', 0)) +
+        rect(29, 29, w, 63, '#613c31', 0) +
+        loop(Math.floor(w / 6), (i) => line(31 + 6 * i, 30, 31 + 6 * i, 91, O, 2)) +
+        rect(29 + d, 29, 62, 63, V, 0) +
+        dot(60, 61, 4, W) +
+        (d > 0 ? arrow(60, 61, 60 + d, 61, C, 3) : '') +
+        dot(60 + d, 61, 5, W) +
+        text(120, 126, b ? w + ' px newly exposed' : 'Saved surface sample', b ? O : W)
       )
     },
     'Displacement',
@@ -330,13 +386,25 @@ export const rendering: Plates = {
     'Viewing angle',
   ),
   260: pic(
-    'Center sample',
-    'Four coverage tests',
-    'The diagonal crosses one pixel. Counting covered sample positions gives intermediate coverage at the edge.',
-    (b, p) =>
-      rect(60, 12, 120, 116, D) +
-      solid('M60 ' + (26 + 83 * p) + 'L180 ' + (16 + 24 * p) + 'V128H60Z', V) +
-      (b ? grid(2, 2, (i, j) => dot(90 + 60 * i, 41 + 58 * j, 5, W)) : dot(120, 70, 5, W)),
+    'One center test',
+    '4× MSAA',
+    'Move one edge across a pixel. White dots are covered and dark dots are outside. The swatch shows the resolved color. All four coverage tests happen within the same frame.',
+    (b, p) => {
+      const v = 22 + 60 * p
+      return coveragePixel(
+        b
+          ? [
+              [39, 13],
+              [91, 39],
+              [13, 65],
+              [65, 91],
+            ]
+          : [[52, 52]],
+        v + 22,
+        v - 22,
+        'tests',
+      )
+    },
     'Edge position',
   ),
   261: pic(
@@ -366,16 +434,18 @@ export const rendering: Plates = {
     (p) => 2 + Math.round(4 * p) + ' pixels',
   ),
   263: pic(
-    'Single pixel sample',
-    'Jitter across frames',
-    'The sample location changes every frame. History supplies subpixel coverage that one center sample misses.',
-    (b, p) =>
-      rect(64, 15, 112, 110, D) +
-      solid('M64 49L176 107V125H64Z', V) +
-      loop(b ? 2 + Math.floor(23 * p) : 1, (i) =>
-        dot(i ? 72 + noise(i) * 96 : 120, i ? 23 + noise(68 + i) * 94 : 70, 3, O),
-      ),
+    'Current center test',
+    'Jitter over time',
+    'Collect one sample per frame at a static edge. The gold ring marks the latest sample. The swatch averages the history equally here. Motion and rejection are omitted.',
+    (b, p) => {
+      const count = b ? 1 + Math.round(15 * p) : 1
+      const samples = Array.from({ length: count }, (_, i) =>
+        i === 0 ? [52, 52] : [7 + ((i * 47) % 92), 7 + ((i * 29) % 92)],
+      )
+      return coveragePixel(samples, 29, 86, 'frames')
+    },
     'History length',
+    (p) => 1 + Math.round(15 * p) + (p < 1 / 30 ? ' frame' : ' frames'),
   ),
   264: pic(
     'Low-resolution input',
@@ -444,20 +514,22 @@ export const rendering: Plates = {
     (p) => (0.75 * p).toFixed(2) + ' px',
   ),
   268: pic(
-    'Native pixel count',
-    'Scaled rendering',
-    'Reduce the number of internal samples when a frame is over budget. The display rectangle keeps the same size.',
+    'Native sample grid',
+    'Internal resolution',
+    'Cut the width and height in half. The area falls to a quarter even though the image fills the same display. Pixel count alone does not predict total frame time.',
     (b, p) => {
       const n = b ? scaledRows(p) : 22
-      return tiles(
-        2 * n,
-        n,
-        (x, y) => (Math.hypot((x + 0.5) / n - 1, (y + 0.5) / n - 0.5) < 0.37 ? V : D),
-        0.8,
+      return (
+        group(
+          24,
+          0,
+          tiles(2 * n, n, (x, y) => (Math.hypot((x + 0.5) / n - 1, (y + 0.5) / n - 0.5) < 0.37 ? V : D), 0.8),
+          0.8,
+        ) + text(120, 125, 2 * n + ' × ' + n + '   ·   ' + Math.round(100 * (n / 22) ** 2) + '% of pixels', W)
       )
     },
     'Render scale',
-    (p) => 2 * scaledRows(p) + ' × ' + scaledRows(p),
+    (p) => Math.round((scaledRows(p) / 22) * 100) + '% per axis',
   ),
   270: pic(
     'Base texture',
@@ -511,10 +583,18 @@ export const rendering: Plates = {
     'Resident detail',
   ),
   273: pic(
-    'Near silhouette',
-    'Distant proxy',
-    'The distant model drops internal detail and uses fewer sides. Check the outline at the smaller size.',
-    (b, p) => (b ? poly(120, 70, 46 - 31 * p, Math.round(12 - 7 * p), V) : fine(120, 1)),
+    'Full mesh',
+    'Distance-based LOD',
+    'Move both objects away. Their projected size shrinks together, but only the right mesh drops triangles at thresholds. Compare the outline each time the count changes.',
+    (b, p) => {
+      const n = !b || p < 0.34 ? 24 : p < 0.72 ? 12 : 6,
+        r = 46 - 29 * p
+      return (
+        poly(120, 60, r, n, V) +
+        loop(n, (i) => group(120, 60, line(0, 0, 0, -r, D, 1), 1, (i * 360) / n)) +
+        text(120, 129, n + ' triangles', W)
+      )
+    },
     'Distance',
   ),
   274: pic(
@@ -537,46 +617,67 @@ export const rendering: Plates = {
     (p) => String(buildingsPerProxy(p)),
   ),
   275: pic(
-    'Camera frustum',
-    'Outside bounds rejected',
-    'The angled lines bound the camera view from above. Objects touching the boundary must stay visible.',
+    'All candidates',
+    'Intersecting bounds',
+    'Widen the camera cone. A tower stays in the list as long as part of its circular bound intersects the view. A center-only test would discard some towers too soon.',
     (b, p) => {
-      const slope = 0.22 + p * 0.5
+      const slope = 0.17 + p * 0.43
+      let count = 0
+      const towers = grid(5, 4, (i, j) => {
+        const x = 50 + i * 40,
+          y = 18 + j * 26
+        const keep = Math.abs(y - 57) <= (x - 17) * slope + 8 * Math.hypot(1, slope)
+        if (keep) count++
+        return alpha(!b || keep ? 1 : 0.18, dot(x, y, 8, b ? C : V) + rect(x - 4, y - 4, 8, 8, D))
+      })
       return (
-        solid('M20 70L211 ' + (70 - 191 * slope) + 'V' + (70 + 191 * slope) + 'Z', D) +
-        grid(5, 4, (i, j) => {
-          const x = 43 + i * 39,
-            y = 18 + j * 35
-          return alpha(
-            b && Math.abs(y - 70) > (x - 20) * slope + 7 * Math.hypot(1, slope) ? 0.09 : 1,
-            dot(x, y, 7, V),
-          )
-        }) +
-        poly(18, 70, 10, 3, W, 90)
+        solid('M17 57L225 ' + (57 - 208 * slope) + 'V' + (57 + 208 * slope) + 'Z', D) +
+        path('M225 ' + (57 - 208 * slope) + 'L17 57L225 ' + (57 + 208 * slope), O, 1.6) +
+        towers +
+        poly(17, 57, 9, 3, W, 90) +
+        rect(0, 111, 240, 29, B) +
+        text(120, 130, b ? count + ' of 20 retained' : '20 towers', W)
       )
     },
     'View angle',
+    (p) => Math.round((360 * Math.atan(0.17 + p * 0.43)) / Math.PI) + '°',
   ),
   276: pic(
-    'Inside the view',
-    'Behind the wall',
-    'Widen the wall in this overhead view. A box fades only when its whole bounding rectangle lies inside the blocked wedge. Watch the two outer boxes at the widest setting.',
+    'Candidates behind the wall',
+    'Completely hidden bounds',
+    'Widen the wall in plan view. A box can be skipped only when both of its near corners are inside the shadow of the wall. The two outer boxes remain partly exposed.',
     (b, p) => {
-      const half = 4 + 26 * p
-      const slope = half / (92 - 21)
-      const extent = 201 * slope
+      const half = 3 + 23 * p,
+        slope = half / 70
+      let count = 0
+      const boxes = loop(5, (i) => {
+        const y = 15 + i * 22,
+          hidden = Math.abs(y - 59) + 8 <= 133 * slope
+        if (hidden) count++
+        return alpha(
+          b && hidden ? 0.17 : 1,
+          rect(153, y - 8, 16, 16, C, 1) + path('M155 ' + (y + 6) + 'l12 -12', D),
+        )
+      })
       return (
-        poly(21, 70, 10, 3, W, 90) +
         solid(
-          'M92 ' + (70 - half) + 'L222 ' + (70 - extent) + 'V' + (70 + extent) + 'L92 ' + (70 + half) + 'Z',
+          'M90 ' +
+            (59 - half) +
+            'L219 ' +
+            (59 - 199 * slope) +
+            'V' +
+            (59 + 199 * slope) +
+            'L90 ' +
+            (59 + half) +
+            'Z',
           D,
         ) +
-        rect(92, 70 - half, 8, 2 * half, O, 0) +
-        loop(5, (i) => {
-          const y = 18 + i * 26
-          const hidden = Math.abs(y - 70) + 11 <= (151 - 10 - 21) * slope
-          return alpha(b && hidden ? 0.12 : 1, box(151, y, 0.45, C))
-        })
+        loop(2, (i) => line(20, 59, 219, 59 + (i ? 1 : -1) * 199 * slope, S, 1)) +
+        poly(20, 59, 9, 3, W, 90) +
+        rect(90, 59 - half, 6, 2 * half, O, 0) +
+        boxes +
+        rect(0, 115, 240, 25, B) +
+        text(120, 131, b ? count + ' hidden · ' + (5 - count) + ' kept' : '5 candidates', W)
       )
     },
     'Wall width',
@@ -737,14 +838,32 @@ export const rendering: Plates = {
     'Rain',
   ),
   287: pic(
-    'Write footprints',
-    'Sample on ground',
-    'An offscreen texture records each step. The terrain reads the accumulated pattern as a mask.',
-    (b, p) =>
-      rect(29, 14, 182, 112, b ? G : D) +
-      (b ? loop(16, (i) => line(30 + 11 * i, 15, 30 + 11 * i, 125, '#153f2833', 1)) : '') +
-      loop(Math.round(p * 9), (i) => oval(48 + 17 * i, 46 + (i % 2) * 21 + i * 4, 5, 11, b ? '#30544c' : W)),
+    'Offscreen texture',
+    'Terrain samples the mask',
+    'Add footsteps one at a time. Each new print joins the existing mask. The terrain reads the white areas as compressed grass. The texture must retain earlier writes between steps.',
+    (b, p) => {
+      const n = Math.round(9 * p)
+      return (
+        rect(17, 11, 206, 96, b ? '#569665' : D) +
+        grid(16, 7, (i, j) =>
+          b
+            ? line(21 + 13 * i, 21 + 13 * j, 24 + 13 * i, 16 + 13 * j, '#b3dc804d', 1.5)
+            : dot(22 + 13 * i, 21 + 13 * j, 0.9, S),
+        ) +
+        loop(n, (i) =>
+          group(
+            37 + 21 * i,
+            30 + i * 7 + (i % 2 ? 10 : -3),
+            rect(-11, -5, 6, 10, b ? '#213c36' : W) + rect(-3, -6, 12, 12, b ? '#213c36' : W, 4),
+            1,
+            15 + (i % 2) * 12,
+          ),
+        ) +
+        text(120, 128, n + (b ? ' visible on grass' : ' stored in texture'), W)
+      )
+    },
     'Steps',
+    (p) => String(Math.round(p * 9)),
   ),
   288: pic(
     'Cluster held together',

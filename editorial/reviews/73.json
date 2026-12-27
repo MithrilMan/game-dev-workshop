@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The same rows of blades acquire large diagonal regions of warmer and cooler greens as variation increases. Blade spacing remains independent of the color pattern.",
+      "reason": "The zero setting shows matching rows of repeated grass. At full strength straw-colored patches span several clumps while their size, shape and spacing remain unchanged.",
       "version": 1,
-      "fingerprint": "0f8c90c07f6fb368c12e65b1c6f328e4049349f8d990c29a1d9302d92988556e",
+      "fingerprint": "1bfacc19d23892e9fe9352d944d42c4da41701bfa1be94f0c15fab9335b72780",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Variation changes broad groups of blade colors independently of their positions. The repeated flower example identifies the regular spacing a color mask alone cannot hide.",
+      "reason": "The 0% and 100% keyboard settings revealed how a broad tint pattern can cross tile boundaries while the individual grass blades keep repeating. Reset worked at phone and desktop widths.",
       "version": 1,
-      "fingerprint": "89da5eb4d41a2775702b06b39e69b0179b5f629333c33a35671119ba1ce0f71b",
+      "fingerprint": "4cab9b0f40d6b903ad8651f26cf4ca6761800545313265bd4d493ba3b19d5112",
       "reviewed": "2026-12-27"
     },
     "sources": {

@@ -8,6 +8,8 @@ export async function publishWorker(prefix: string, ids: number[]) {
   const core = [
     '/offline.html',
     '/mark.svg',
+    '/mithril.webp',
+    '/api/paths.json',
     '/credits.txt',
     '/three-LICENSE.txt',
     '/llms.txt',

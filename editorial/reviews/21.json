@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The sparse fan holds a simple polygon. More closely spaced triangles terminate at alternating inner and outer radii to form actual notches along the second outline.",
+      "reason": "The two gear blanks have equal hub and outer radii. Twelve rim vertices form a polygon, while four samples per tooth let the denser source alternate between root and tip.",
       "version": 1,
-      "fingerprint": "0428be5ce328f288bfd72eb55ce1340359b19399dc8619e938f0c0ebd23dff9e",
+      "fingerprint": "b69f0c85ab58b66f9174cd739407d5c5aa07b8c20e3d535e551d11c6b90dc716",
       "reviewed": "2026-12-27"
     },
     "artwork": {

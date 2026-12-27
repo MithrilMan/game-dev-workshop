@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Bright soft bands build beside the dark channels of the cloth. The folds remain in the same places as the sheen grows.",
+      "reason": "With sheen disabled the folds match. At full strength the pink highlights follow the turning edges of the right-hand cloth, leaving most of each fold dark.",
       "version": 1,
-      "fingerprint": "8038b7abeda87976ac4da8596d94748df718a0f1f938f2569707790ad25d1e9a",
+      "fingerprint": "208a95824667853877d18473c07666d2fabd194487df05b73c22838ac94cbaa5",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Sheen produces a pink halo along the outer silhouette while the unadjusted piece stays dark.",
+      "reason": "Using Home and End removed and restored the grazing highlights without changing the shape or base color of the folds. Reset restored a weaker sheen on the desktop and phone layouts.",
       "version": 1,
-      "fingerprint": "e89828d98d1a71cfa984ab5604599667349b4a919ada46bcb82cabf3ef030448",
+      "fingerprint": "4794122c9ea386604347685c949532f71d1c302749097ff6952d7ea922be0234",
       "reviewed": "2026-12-27"
     },
     "sources": {

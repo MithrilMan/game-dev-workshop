@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The first threshold moves from the start to just before the final orange band. The arrow and sampled strip stay aligned across both views.",
+      "reason": "The grayscale fan keeps the same light input as the ramp changes. At an 80% cutoff, violet covers the darker facets while the gold group still occupies the brightest part of the fan.",
       "version": 1,
-      "fingerprint": "74675177e5e5c4bc02610f1a38ee42bbdf5d5b47fcbdf5faa548ac0df5e6c017",
+      "fingerprint": "c68fb860d56a27c0f27f3a1aab2f672a8574ae033e79d2d6fb69125a4a17f801",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Sweeping the first threshold past one fixed position changes its sampled color while distant positions retain theirs. The lesson identifies the shader's input range as a separate choice.",
+      "reason": "Keyboard endpoints moved the lookup marker from 0% to 80% at both viewport widths. I could track pink facets turning violet against the unchanged grayscale reference and reset the marker.",
       "version": 1,
-      "fingerprint": "6e92894a244c74636bca845447dd6826f7321d07ee46a9f9f44835bfef45a46f",
+      "fingerprint": "7e6f6825a0227a83758640bdbaf0b6b15471b983a15956425630eeffd976bd0c",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Shifting the threshold moves the transition across the stone at a fixed light angle. This is a discrete ramp example.",
+      "reason": "Changing the ramp threshold affected the visible result after the mobile layout. Compare and the base-color view keep this discrete ramp example interpretable.",
       "version": 1,
-      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
+      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
       "reviewed": "2026-12-27"
     }
   }

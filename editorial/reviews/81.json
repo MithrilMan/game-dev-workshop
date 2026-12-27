@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The initially level branches rotate to opposing slopes with the orange joint positions fixed on the trunk, preserving each local attachment.",
+      "reason": "All four branches start in the rest pose. At 38° the white tips follow separate arcs around the fixed trunk sockets. The dashed rest positions expose each rotation.",
       "version": 1,
-      "fingerprint": "bac1ed27e7d9182e7b4c6160c12b4389bfac76e3240b224b215af89a83b53682",
+      "fingerprint": "053f4039e58e74929fc81a5f282e19cba5d3684082afbb8a535610bc7ddd73af",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Branch rotation traces a tip arc about each stationary attachment. The moving trunk example explains the parent motion a fixed set of pivots leaves out.",
+      "reason": "Home aligned the branches with their rest positions and End swept the tips through 38° without translating the sockets. Reset returned to an intermediate angle on the 320 and 1240 px layouts.",
       "version": 1,
-      "fingerprint": "090f57a5f38426dbbccebc99e361b16c8c6afc527d70335135eb2a8f5c222269",
+      "fingerprint": "d8e05b742640eff8c881c901d03f4c2362926244a09cf34fb225856e87f8ddb4",
       "reviewed": "2026-12-27"
     },
     "sources": {

@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The clipped reference has a single white plateau. The compressed side keeps visible steps over a longer interval as the curve changes, with no gaps between the bars.",
+      "reason": "Three high inputs collapse to 100 percent in the clamped view. The display values remain distinguishable on the compressed side.",
       "version": 1,
-      "fingerprint": "3a9cf4f57ef48aaa7b2e1718e1aab0fe17d88314d94f69d6b2bea066adabe8ee",
+      "fingerprint": "6a999d30e38d167721f09615a82a0d00d7be68ed6077d373d9cfccd304e84317",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Compression reallocates contrast across the ramp as the reference whites remain clipped. The chapter identifies its numerical example as one possible curve and explains what a prior cutoff permanently removes.",
+      "reason": "Increasing compression moved the four-times-white swatch from about 95 to 77 percent. The five input labels and the clamped reference remained fixed.",
       "version": 1,
-      "fingerprint": "2e949457509623978ed8429878b6bf6c042433a1f2849b358a969784a44843ef",
+      "fingerprint": "dad3af38f4196403eeb5050dc917fd64d0ebc84c62a447da2e31d8513f6e832a",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Compare shows detail on the mapped side lost to hard clipping on the other. The channel mask grows as the input brightens.",
+      "reason": "The split still contrasts hard clipping and compressed highlights after re-entry. Isolate showed which channels clipped and exposure changed their extent.",
       "version": 1,
-      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
+      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
       "reviewed": "2026-12-27"
     }
   }

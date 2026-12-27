@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The shortest setting matches the shallow reference. Red fades first as length increases, with a much longer surviving blue band.",
+      "reason": "The half-scale ticks make red transmission directly comparable to green and blue. The one-meter reference stays at 50%, 70% and 90% while the five-meter case falls to 3%, 17% and 59%.",
       "version": 1,
-      "fingerprint": "3e03dc66d46e84659ab7b69d45250735b7cd521ef3302d86caf5873b2dfbc5c5",
+      "fingerprint": "d598f0e759c1a416858420aa311ebd111a5fad17e23edf95a4d90efdb8be3fb3",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing Path length makes the red channel fade earliest. The two-meter calculation gives a multiplicative model and explicitly sets aside interface reflections.",
+      "reason": "Touch and keyboard took the mobile path length from 1 to 5 m. The red bar nearly vanished while blue remained above half. Reset restored the shorter path.",
       "version": 1,
-      "fingerprint": "4259e71e467d5e955eb1b70e00b5dd4e4f2e021855187a0105758dba8573c7d7",
+      "fingerprint": "3d5a2ea25b20796961a8526263885909a98269f45b7d9fedd414015bdf5fae7f",
       "reviewed": "2026-12-27"
     },
     "sources": {

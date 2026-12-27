@@ -7,6 +7,7 @@ import './temple/studio.css'
 import './labs/lessons.css'
 import './agents.css'
 import './offline.css'
+import './learn.css'
 const root = document.getElementById('root')!
 const pathname = location.pathname.replace(/index\.html$/, '').replace(/\/?$/, '/')
 const path = redirects[pathname] ?? pathname

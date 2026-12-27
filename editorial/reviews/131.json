@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Additional samples connect one floor point to many different wall locations and the same lamp. The reference retains one indirect route.",
+      "reason": "One fixed ray misses the bright wall strip. The sampled fan finds one hit out of two at minimum and four out of fourteen at maximum, keeping the estimate visibly dependent on sampling.",
       "version": 1,
-      "fingerprint": "3b4710c1c737b8c72534b6ea21b3b42cc99d1cec9b3c75aebbe8fbaebb54251a",
+      "fingerprint": "d8e554364e05d17f4cb8b14c9473ca967a046b84cc62bfee57c992bd0d5be7b0",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing Samples adds candidate wall hits for one floor location. A small bright patch illustrates what sparse sampling may miss and why the paths alone do not measure convergence.",
+      "reason": "Taps and Home/End at mobile width varied the wall sample count from 2 to 14. Reset restored the intermediate fan while the receiver stayed still.",
       "version": 1,
-      "fingerprint": "ef6b79ef4b6f2d8a88ed58b3a4aa5275307cfeb3d48f276ffed71073e5f2a0db",
+      "fingerprint": "7da8602891c6955fe113cbdc820067cfb06a4c0b7bf8c4d208fc277067c65571",
       "reviewed": "2026-12-27"
     },
     "sources": {

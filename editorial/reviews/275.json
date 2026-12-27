@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The narrow wedge rejects both outer rows. The wider wedge retains even the circles intersecting its oblique edges while the far outside corners remain dim.",
+      "reason": "The angled boundary cuts through some surviving rings. Visible candidates are counted separately from the twenty original towers.",
       "version": 1,
-      "fingerprint": "ef7913e6d258a791e21fba3f21a812cd9f239e19141cc4fb4dbc48e899880359",
+      "fingerprint": "6532e08396c3da3f5df96ba082fab1a7d812fb2900c0adcb4e830554f2a8912a",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The walkthrough follows the rim of a circle at an angled boundary. Increasing View angle keeps partially overlapping circles visible while fading the fully excluded ones.",
+      "reason": "The narrow view retained twelve towers. Widening the cone admitted additional outer towers. Reset reported eighteen retained at 53 degrees.",
       "version": 1,
-      "fingerprint": "1216ac1eb433db8d35c716f1b542d955c226f9000c1fa010a1022717e456b00a",
+      "fingerprint": "bfbe2d72db0a2dd0235e1779cf493e2d59d258a0c3f2837995669a8b097b8ce1",
       "reviewed": "2026-12-27"
     },
     "sources": {

@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The empty and full comparison grids give black and white averages with matching 0/16 and 16/16 readouts.",
+      "reason": "The sixteen binary tests change from all blocked to all lit. At the default 12 lit cells the middle swatch is intermediate and the arithmetic shows 12 divided by 16 giving 0.750.",
       "version": 1,
-      "fingerprint": "e3484177eb49e086ef322695652cd8fec7327c623f59800e3918e7bfafa2ea75",
+      "fingerprint": "76550200ef46f4da942c30096c1f8f608f2c4df1091c10ca707d064d5a0f8f22",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At fixed light angle the roof shadow becomes diffuse as the filter radius grows. Narrow post shadows fade first.",
+      "reason": "At phone width the count, swatch and quotient reached 0 and 1 together via touch and keyboard. Reset returned to twelve passes. The two reference patches stayed black and white.",
       "version": 1,
-      "fingerprint": "9ad6740dc3c2bd773e4432b8fb403bf0de73b73d51615cae7a0ec65ce23413bb",
+      "fingerprint": "022967097a80a22b7df50d05a0613e2351b21dc7e31852c770a8ddefac52ef61",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "At constant map size the filter changes transition width in the attenuation image. Map level separately changes the spacing of samples.",
+      "reason": "Filter radius and map size produced separate changes in the resized shadow comparison. Isolate exposes the filtered result rather than the original shadow map.",
       "version": 1,
-      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
+      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
       "reviewed": "2026-12-27"
     }
   }

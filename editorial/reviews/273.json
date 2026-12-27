@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The proxy starts close to the reference diameter without its internal divisions. At maximum distance it shrinks to a five-sided silhouette.",
+      "reason": "The two silhouettes shrink together. Radial faces are countable and their labels distinguish geometry reduction from a simple change in projection.",
       "version": 1,
-      "fingerprint": "395d84099fa5cd42732f12162b20613e0fe3496b62d147a1a42ea6c2cc185852",
+      "fingerprint": "2ca2a3adf72cff9556d7b3d2c6fe9436c941f1cace31c78bfd5e2d9240b0b33d",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Distance shrinks the polygon as its side count falls. The wheel example explains why projected size and recent switch history can be more useful than distance alone.",
+      "reason": "Both meshes started with 24 faces. At maximum distance the right outline became a six-triangle hexagon while the reference retained its divisions.",
       "version": 1,
-      "fingerprint": "eccf691a21453b3e77550a22556fc6d980d4fd67779d448acfbaac0061da62e4",
+      "fingerprint": "71a08fa01dff81a9afed07a8230390166f8b945c248c78c7f0cdef53f4a286f6",
       "reviewed": "2026-12-27"
     },
     "sources": {

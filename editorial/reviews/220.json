@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Opening the aperture expands defocused highlights. The radius view shows where the single-layer disk gather can blend across depth edges.",
+      "reason": "The aperture control still changed the spread of defocused highlights after resizing. The isolated radius image shows where the single-layer gather can cross an edge.",
       "version": 1,
-      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
+      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
       "reviewed": "2026-12-27"
     }
   }

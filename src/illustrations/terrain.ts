@@ -57,20 +57,38 @@ const plank = (x: number, y: number) => rect(x, y, 42, 29, V) + rect(x + 5, y + 
 const winding = (v: number) => plot(80, (i) => [20 + i * 2.52, 69 + 29 * sin(i * 0.112 + v)], V, 22)
 export const terrainPlates: Plates = {
   61: pic(
-    'Three kit pieces',
-    'Snapped corridor',
-    'Move the entrance along the bottom row. A wall and a doorway swap slots without changing the width of the corridor.',
+    'Reusable wall kit',
+    'Snapped facade',
+    'The window, panel and doorway span equal widths. Swap the entrance with any lower panel. Check that the joints still meet the same grid lines.',
     (b, p) => {
       const door = Math.round(3 * p)
-      const pieces = [plank(0, 6), rect(11, 10, 20, 32, B), rect(9, 8, 24, 18, C)]
-      return loop(b ? 8 : 3, (i) => {
-        const index = !b ? i : i < 4 ? (i % 2) * 2 : i - 4 === door ? 1 : 0
-        return group(
-          b ? 33 + (i % 4) * 44 : 33 + i * 66,
-          b ? 26 + Math.floor(i / 4) * 44 : 49,
-          rect(0, 0, 42, 42, S) + pieces[index],
-        )
-      })
+      return (
+        (b
+          ? rect(20, 21, 200, 101, D, 1) +
+            loop(4, (j) => rect(21 + j * 50, 16, 48, 7, V)) +
+            line(12, 122, 228, 122, S, 3)
+          : '') +
+        loop(b ? 8 : 3, (i) => {
+          const index = !b ? i : i < 4 ? (i % 2) * 2 : i - 4 === door ? 1 : 0
+          const front =
+            index === 0
+              ? plank(3, 10) + path('M12 30L36 18', S, 3)
+              : index === 1
+                ? path('M9 49V24A15 15 0 0 1 39 24V49Z', O, 3, B) + dot(33, 34, 2.4, O)
+                : rect(8, 8, 32, 28, D, 1) +
+                  rect(11, 11, 26, 22, C, 1) +
+                  path('M24 10V34M10 22H37', D, 2) +
+                  rect(7, 35, 34, 4, V)
+          return group(
+            b ? 21 + (i % 4) * 50 : 25 + i * 71,
+            b ? 23 + Math.floor(i / 4) * 50 : 45,
+            rect(0, 0, 48, 48, S) +
+              front +
+              (b ? '' : path('M0 56V63M0 60H48M48 56V63', C, 1.7) + text(24, 74, '1 bay', W, 11)),
+          )
+        }) +
+        (b ? arrow(46 + door * 50, 137, 46 + door * 50, 117, O, 2.7) : '')
+      )
     },
     'Entrance position',
     (p) => 'Slot ' + (1 + Math.round(3 * p)),
@@ -96,15 +114,34 @@ export const terrainPlates: Plates = {
     'Paint weight',
   ),
   63: pic(
-    'Object coordinates',
-    'World coordinates',
-    'Move the block. The world stripes stay aligned with the grid as the object slides through them.',
+    'Moves with the block',
+    'Locked to the world',
+    'Follow the gold stripe. At left it rides with the bolts. At right it stays under the fixed pointer as the block slides past. Narrow stripes may enter or leave either side.',
     (b, p) => {
-      const x = 20 + 105 * p
+      const x = 26 + 84 * p,
+        w = 104
+      const ref = b ? 120 : x + 52
       return (
-        loop(14, (i) => line(15 + i * 16, 14, 15 + i * 16, 126, D)) +
-        rect(x, 33, 94, 74, S) +
-        loop(5, (i) => rect(x + (b ? (31 - (x % 16)) % 16 : 5) + i * 16, 33, 6, 74, G))
+        loop(11, (i) => line(20 + i * 20, 24, 20 + i * 20, 120, '#464d6e', 1.25)) +
+        rect(14, 101, 212, 15, D, 2) +
+        path('M17 105H223', S, 2) +
+        rect(x, 39, w, 64, '#3f5676', 3) +
+        loop(11, (i) => {
+          const center = ref + (i - 5) * 20
+          const left = Math.max(x, center - 4),
+            right = Math.min(x + w, center + 4)
+          return right > left ? rect(left, 41, right - left, 60, i === 5 ? O : C, 0) : ''
+        }) +
+        loop(
+          4,
+          (i) =>
+            dot(x + (i % 2 ? 96 : 8), i < 2 ? 48 : 95, 3.8, B) +
+            dot(x + (i % 2 ? 96 : 8), i < 2 ? 48 : 95, 1.5, W),
+        ) +
+        arrow(120, 12, 120, 35, O, 3) +
+        line(x + 51, 112, x + 51, 129, W, 2) +
+        line(77, 124, 161, 124, S, 2) +
+        dot(x + 51, 124, 4, W)
       )
     },
     'Block position',
@@ -188,50 +225,94 @@ export const terrainPlates: Plates = {
       ),
   ),
   69: pic(
-    'Surface slope',
-    'Snow mask',
-    'Snow collects on the summit and low plain. Raising the slope limit also covers steeper flanks.',
-    (b, p) =>
-      terrain(mountain, S) +
-      (b
-        ? loop(49, (i) =>
-            Math.abs(mountain(i + 2) - mountain(i)) / 2 < 0.4 + p * 6.1
-              ? line(20 + i * 4, mountain(i + 1), 24 + i * 4, mountain(i + 2), W, 5)
-              : '',
+    'Slope relative to level',
+    'Snow on accepted faces',
+    'Compare the turquoise and amber segments. As the cutoff rises, flatter areas qualify first. The same turquoise segments receive snow on the right.',
+    (b, p) => {
+      const limit = 3 + 55 * p
+      const y = (i: number) => mountain(i) - 0.6
+      return (
+        terrain(mountain, S) +
+        loop(49, (i) => {
+          const x = 20 + i * 4
+          const isFlat = (Math.atan(Math.abs(y(i + 2) - y(i + 1)) / 4) * 180) / pi <= limit
+          return line(
+            x,
+            y(i + 1),
+            x + 4,
+            y(i + 2),
+            b ? (isFlat ? W : S) : isFlat ? C : O,
+            b && isFlat ? 6 : 3,
           )
-        : ''),
+        }) +
+        (b
+          ? loop(3, (i) => tree(30 + i * 12, 95, 0.29, G))
+          : group(
+              116,
+              109,
+              line(0, 0, 54, 0, S, 1.5) +
+                line(0, 0, 50 * cos((limit * pi) / 180), -50 * sin((limit * pi) / 180), O, 2) +
+                dot(0, 0, 3, W) +
+                text(-21, 4, Math.round(limit) + '°', W, 13),
+            ))
+      )
+    },
     'Slope limit',
+    (p) => Math.round(3 + 55 * p) + '°',
   ),
   70: pic(
-    'Height samples',
-    'Elevation profile',
-    'The bright center of this grayscale strip becomes the highest point in the cross-section.',
-    (b, p) =>
-      b
-        ? terrain((i) => 108 - p * (108 - mountain(i)))
-        : loop(50, (i) => rect(20 + i * 4, 40, 4.2, 60, color((108 - mountain(i)) / 76), 0)),
+    'Brightness along the cut',
+    'Height above the base',
+    'Match the numbered samples between views. White stores a larger value. Raising the vertical scale lifts the summit farther than the dark foothills.',
+    (b, p) => {
+      const value = (i: number) => (108 - mountain(i)) / 76
+      const y = (i: number) => 106 - 74 * p * value(i)
+      const cut = b
+        ? terrain(y, G) + line(20, 108, 220, 108, S, 1.4)
+        : loop(50, (i) => rect(20 + i * 4, 29, 4.1, 74, color(value(i + 1)), 0)) +
+          line(20, 68, 220, 68, O, 1.5)
+      return (
+        cut +
+        loop(3, (j) => {
+          const i = [8, 24, 37][j],
+            x = 16 + 4 * i,
+            yy = b ? y(i) : 68
+          return (
+            line(x, yy, x, 120, O, 1.5) +
+            dot(x, yy, 4.2, O) +
+            dot(x, yy, 1.7, B) +
+            dot(x, 122, 9, B) +
+            text(x, 126, j + 1, W, 12)
+          )
+        })
+      )
+    },
     'Vertical scale',
   ),
   71: pic(
-    'Local coordinates',
-    'Continuous world noise',
-    'Change the frequency of this example signal. Local samples restart at every divider while the world sample continues across all three tiles.',
-    (b, p) =>
-      loop(3, (i) =>
+    'Restart per tile',
+    'Sample across joins',
+    'Read each strip and the graph above it together. In local space, the pattern restarts at each divider. World coordinates preserve the value on both sides of the join.',
+    (b, p) => {
+      const sample = (j: number) =>
+        0.5 + 0.32 * sin(j * (1 + 2 * p) * 0.045) + 0.13 * sin(j * (1 + 2 * p) * 0.105)
+      return loop(3, (i) =>
         group(
-          20 + i * 67,
+          15 + i * 70,
           0,
-          plot(
-            45,
-            (j) => {
-              const x = (b ? i * 44 + j : j) * (0.35 + 1.5 * p)
-              return [(67 * j) / 44, 69 + 20 * sin(x * 0.12) + 7 * sin(x * 0.31)]
-            },
-            C,
-          ) + line(0, 25, 0, 116, S, 1),
+          rect(0, 18, 70, 68, D, 0) +
+            loop(35, (j) => rect(2 * j, 93, 2.25, 24, hue(185, 13 + 70 * sample((b ? 35 * i : 0) + j)), 0)) +
+            plot(36, (j) => [j * 2, 83 - 64 * sample((b ? 35 * i : 0) + j)], C, 2.4) +
+            line(0, 16, 0, 121, S, 1.3) +
+            (i === 0
+              ? ''
+              : dot(0, 83 - 64 * sample(b ? 35 * i : 35), 4, O) +
+                dot(0, 83 - 64 * sample(b ? 35 * i : 0), 3.7, W, 1.4)),
         ),
-      ),
+      )
+    },
     'Noise frequency',
+    (p) => (1 + 2 * p).toFixed(1) + '×',
   ),
   72: pic(
     'Repeated tile',
@@ -250,18 +331,24 @@ export const terrainPlates: Plates = {
     'Patch variation',
   ),
   73: pic(
-    'Uniform repeats',
-    'Broad color variation',
-    'The blade pattern stays identical. A much larger color pattern crosses tile boundaries.',
-    (b, p) =>
-      grid(15, 6, (x, y) =>
-        group(
-          20 + 14 * x,
-          28 + 17 * y,
-          grass(0, 0, 13, b ? hue(114 + 38 * p * sin(x * 0.45 + y * 0.6)) : G),
-          0.28,
-        ),
-      ),
+    'Repeated grass clump',
+    'Large-scale tint field',
+    'Watch the straw-colored patches cross several clumps. The small leaves still repeat at the same intervals. Color alone cannot hide every repeated shape.',
+    (b, p) => {
+      const tint = (i: number, j: number) => (b ? p * (0.5 + 0.5 * cos(0.7 * i + 0.94 * j)) : 0)
+      return grid(10, 4, (i, j) => {
+        const t = tint(i, j)
+        const color = hue(145 - 109 * t, 36 + 21 * t)
+        return group(
+          21 + 22 * i,
+          36 + 27 * j,
+          rect(-11, -20, 22.3, 27, '#153f40', 0) +
+            alpha(0.34, rect(-11, -20, 22.3, 27, color, 0)) +
+            solid('M-3 5Q-4 -5 -10 -10Q-2 -8 0 1Q-1 -9 3 -18Q6 -8 2 3Q4 -6 10 -7Q6 -1 4 5Z', color) +
+            path('M0 4L2 -7M-2 2L-5 -3', hue(130 - 90 * t, 74), 1.3),
+        )
+      })
+    },
     'Variation',
   ),
   74: pic(
@@ -298,18 +385,34 @@ export const terrainPlates: Plates = {
     'Page selection',
   ),
   76: pic(
-    'Intact ground',
-    'Deformed collision surface',
-    'The outline drops into the crater and rises at its lip. Collision must follow the new height.',
-    (b, p) =>
-      terrain(
-        (i) =>
-          67 +
-          (b
-            ? p * (52 * Math.exp(-((i - 25) ** 2) / 34) - 10 * Math.exp(-((Math.abs(i - 25) - 11) ** 2) / 8))
-            : 0),
-        O,
-      ),
+    'Before impact',
+    'Updated ground and contact',
+    'Follow the wheel down into the crater. The dashed line preserves the old height. A stale collision mesh would leave the wheel floating at that level.',
+    (b, p) => {
+      const f = (i: number) =>
+        66 +
+        (b
+          ? p * (48 * Math.exp(-((i - 25) ** 2) / 132) - 13 * Math.exp(-((Math.abs(i - 25) - 17) ** 2) / 9))
+          : 0)
+      const y = f(25)
+      return (
+        terrain(f, O) +
+        loop(50, (i) => line(20 + i * 4, f(i + 1) + 4, 24 + i * 4, f(i + 2) + 4, '#60463a', 4)) +
+        loop(20, (i) => rect(20 + 10 * i, 65, 6, 2, S, 0)) +
+        group(
+          116,
+          y - 19,
+          dot(0, 0, 19, B) +
+            dot(0, 0, 16, S, 3) +
+            dot(0, 0, 10, C) +
+            dot(0, 0, 5, D) +
+            loop(6, (i) => dot(8 * cos((pi * i) / 3), 8 * sin((pi * i) / 3), 1.5, B)),
+        ) +
+        dot(116, y, 3.4, O) +
+        (b && p > 0.12 ? arrow(141, 65, 141, y, O, 2.2) : '') +
+        (b && p > 0.2 ? alpha(0.44, dot(116, 47, 19, W, 1.4)) : '')
+      )
+    },
     'Crater depth',
   ),
   77: pic(
@@ -355,44 +458,95 @@ export const terrainPlates: Plates = {
         : tree(120, 125, 2.5),
   ),
   80: pic(
-    'Crossed branches',
-    'Camera-facing card',
-    'The distant substitute keeps a flat rectangular support facing the viewer as the camera moves.',
+    'Branch geometry from above',
+    'Flat substitute from above',
+    'Orbit the camera at the bottom. The original crown stays fixed. The thin green card turns to keep its front perpendicular to the gold viewing ray.',
     (b, p) => {
-      const a = (p - 0.5) * 2
-      return (
-        arrow(120 + 99 * sin(a), 75 + 56 * cos(a), 120, 65, O) +
-        group(
-          120,
-          60,
-          b ? rect(-36, -3, 72, 6, G) : loop(5, (i) => group(0, 0, oval(0, 0, 33, 5, G), 1, i * 36)),
-          1,
-          b ? (-a * 180) / pi : 0,
-        )
-      )
-    },
-    'Camera orbit',
-  ),
-  81: pic(
-    'Pivot positions',
-    'Local rotations',
-    'Each branch turns about its own orange attachment point on the trunk.',
-    (b, p) =>
-      line(120, 118, 120, 23, S, 8) +
-      loop(4, (i) =>
-        group(
-          120,
-          32 + 20 * i,
+      const a = (p - 0.5) * 1.95
+      const target = b
+        ? group(
+            0,
+            0,
+            rect(-41, -4, 82, 8, G, 2) + rect(-41, 1, 82, 3, C, 1) + line(-27, -9, 27, -9, S, 1),
+            1,
+            (-a * 180) / pi,
+          )
+        : loop(7, (i) =>
+            group(
+              0,
+              0,
+              line(0, 0, 0, -29, O, 2) +
+                oval(0, -27, 9, 16, i % 2 ? G : '#57ab80') +
+                line(0, -16, 0, -38, '#1d6b62', 1.5),
+              1,
+              (i * 360) / 7,
+            ),
+          ) + dot(0, 0, 7, '#cd7745')
+      return group(
+        120,
+        51,
+        plot(61, (i) => [74 * sin((i - 30) * 0.0325), 74 * cos((i - 30) * 0.0325)], S, 1.2) +
           group(
             0,
             0,
-            line(0, 0, 42, 0, G, 5) + oval(41, 0, 15, 7, G),
+            solid('M0 73L-38 0H38Z', '#f4bd5120') +
+              arrow(0, 68, 0, 9, O, 2.3) +
+              rect(-10, 68, 20, 12, C, 2) +
+              solid('M-6 68L-9 61H9L6 68Z', S),
             1,
-            (i % 2 ? 180 : 0) + (b ? 48 * p : 0),
-          ) + dot(0, 0, 4, O),
-        ),
-      ),
+            (-a * 180) / pi,
+          ) +
+          target,
+      )
+    },
+    'Camera orbit',
+    (p) => Math.round(((p - 0.5) * 1.95 * 180) / pi) + '°',
+  ),
+  81: pic(
+    'Four branch origins',
+    'Rotate around each origin',
+    'The dashed positions show the rest pose. Rotate the branches. Their tips sweep arcs while the gold sockets stay pinned to the trunk.',
+    (b, p) => {
+      const angle = b ? 38 * p : 0
+      return (
+        rect(113, 12, 14, 113, '#956147', 5) +
+        rect(117, 15, 4, 106, O, 2) +
+        loop(4, (i) =>
+          group(
+            120,
+            25 + 23 * i,
+            group(
+              0,
+              0,
+              (b
+                ? loop(7, (j) => rect(8 * j + 5, -1, 4, 2, S, 0)) +
+                  plot(
+                    12,
+                    (j) => [55 * cos((angle * j * pi) / 1980), 55 * sin((angle * j * pi) / 1980)],
+                    O,
+                    1.4,
+                  )
+                : '') +
+                group(
+                  0,
+                  0,
+                  line(0, 0, 55, 0, '#52b69c', 4) +
+                    loop(4, (j) => group(15 + j * 10, 0, oval(4, -5, 9, 4, G), 1, -25)) +
+                    dot(55, 0, 3.5, W),
+                  1,
+                  angle,
+                ) +
+                dot(0, 0, 5, O) +
+                dot(0, 0, 2, B),
+              1,
+              i % 2 ? 180 : 0,
+            ),
+          ),
+        )
+      )
+    },
     'Branch rotation',
+    (p) => Math.round(38 * p) + '°',
   ),
   82: pic(
     'Frames × vertices',
@@ -409,19 +563,72 @@ export const terrainPlates: Plates = {
     'Frame',
   ),
   84: pic(
-    'Dry surface',
-    'Growing blend mask',
-    'The blue material replaces the original one as the mask expands across the ground.',
-    (b, p) => brighter(b ? p : 0),
+    'Dry paving',
+    'A mask reveals wet stone',
+    'Increase Coverage. Look at the outlined tile while the blue wetness mask spreads outward. The tile changes only when the boundary reaches it. The joints never move.',
+    (b, p) => {
+      const radius = b ? p * 5.25 : 0
+      const wet = (x: number, y: number) =>
+        Math.min(1, Math.max(0, (radius - Math.hypot(x - 4, y - 2)) / 0.76))
+      return (
+        grid(9, 5, (x, y, i) => {
+          const left = 21 + x * 22,
+            top = 10 + y * 21,
+            m = wet(x, y)
+          return (
+            rect(left, top, 20, 19, color(0.32 + 0.19 * noise(i)), 2) +
+            alpha(
+              m,
+              rect(left, top, 20, 19, '#15677f', 2) + line(left + 4, top + 6, left + 13, top + 3, C, 1.4),
+            )
+          )
+        }) +
+        path('M174 51H196V72H174Z', O, 1.8) +
+        text(120, 130, 'Selected tile · ' + Math.round(wet(7, 2) * 100) + '% wet', O, 10)
+      )
+    },
     'Coverage',
   ),
   85: pic(
-    'Uniform blend',
-    'Relief-aware blend',
-    'Mud fills low joints first. The tall stones remain visible longer.',
-    (b, p) =>
-      loop(8, (i) => rect(24 + 24 * i, 46 + 14 * sin(i), 22, 64 - 14 * sin(i), S, 6)) +
-      (b ? rect(21, 113 - p * 81, 198, p * 81, '#a76540') : alpha(p, rect(21, 32, 198, 81, '#a76540'))),
+    'Uniform color mix',
+    'Height threshold',
+    'Follow the numbered stones. Uniform mixing tints every stone at once. The rising sediment buries the lower crown before the taller one. Only the right panel uses the height of each stone.',
+    (b, p) => {
+      const top = 113 - p * 86
+      const mineral = loop(7, (i) => {
+        const x = 22 + 28 * i,
+          y = [47, 79, 61, 72, 35, 48, 66][i]
+        return (
+          rect(x, y, 25, 113 - y, S, 4) +
+          rect(x + 1, y + 1, 23, 5, '#b3c9df', 3) +
+          line(x + 21, y + 9, x + 21, 109, '#56618b', 2)
+        )
+      })
+      return (
+        rect(18, 26, 204, 88, B, 3) +
+        mineral +
+        (b
+          ? rect(18, top, 204, p * 86, '#ab6544', 0) + line(18, top, 222, top, O, 1.7)
+          : alpha(p, rect(18, 26, 204, 88, '#ab6544'))) +
+        text(62, 17, '1 · Low', W, 10) +
+        text(147, 17, '2 · High', W, 10) +
+        text(62, 103, '1', W, 11) +
+        text(147, 103, '2', W, 11) +
+        text(
+          120,
+          131,
+          b
+            ? top <= 35
+              ? 'Both buried'
+              : top <= 79
+                ? 'Only 2 exposed'
+                : 'Both exposed'
+            : 'Same tint everywhere',
+          b ? O : W,
+          10,
+        )
+      )
+    },
     'Mud level',
   ),
   86: pic(
@@ -461,20 +668,28 @@ export const terrainPlates: Plates = {
     'Amplitude',
   ),
   88: pic(
-    'Dry paving',
-    'Wet patches',
-    'The dark areas gain narrow bright reflections while the dry stone remains rough.',
-    (b, p) =>
-      grid(
-        5,
-        3,
-        (x, y, i) =>
-          rect(18 + x * 41, 18 + y * 35, 39, 33, S, 4) +
-          (b && noise(i) < p
-            ? rect(18 + x * 41, 18 + y * 35, 39, 33, '#354362', 4) +
-              path('M' + (22 + x * 41) + ' ' + (26 + y * 35) + 'l27 -4', C, 2)
-            : ''),
-      ),
+    'Dry, rough stone',
+    'Darkened, glossy patches',
+    'Compare the reflections of the same pale sky. A wet tile is darker between highlights, but the strip of light is narrower and brighter. Increasing coverage changes which stones receive both effects.',
+    (b, p) => {
+      let wetCount = 0
+      const ground = grid(5, 3, (x, y, i) => {
+        const wet = b && noise(i) < p
+        if (wet) wetCount++
+        const left = 17 + x * 42,
+          top = 11 + y * 33
+        return (
+          rect(left, top, 39, 30, wet ? '#273555' : color(0.35 + 0.14 * noise(i)), 4) +
+          line(left + 3, top + 3, left + 36, top + 3, wet ? '#536581' : '#94a0bd', 1) +
+          alpha(
+            wet ? 0.93 : 0.22,
+            soft(wet ? 0.35 : 3.1, line(left + 6, top + 20, left + 32, top + 12, wet ? C : W, wet ? 2.2 : 7)),
+          ) +
+          (wet ? line(left + 19, top + 16, left + 29, top + 13, W, 1.5) : '')
+        )
+      })
+      return ground + text(120, 128, wetCount + ' / 15 stones wet', wetCount ? C : W, 11)
+    },
     'Rain coverage',
   ),
   89: pic(
@@ -493,22 +708,30 @@ export const terrainPlates: Plates = {
     'Projector position',
   ),
   90: pic(
-    'Near normal',
-    'Grazing reflection',
-    'The reflected share grows toward a grazing angle while less light enters the water.',
+    'Facing the surface',
+    'Tilt the ray',
+    'The vertical line is the surface normal. Measure the incoming angle from it. At grazing angles a much larger fraction reflects above the surface. The percentages use a Fresnel approximation for water and assume no absorption.',
     (b, p) => {
-      const a = b ? p * 1.49 : 0.17,
-        x = 92 * sin(a),
-        y = 55 * cos(a),
-        f = 0.04 + 0.96 * (1 - cos(a)) ** 5
+      const degrees = b ? Math.round(p * 85) : 0,
+        theta = (degrees * pi) / 180
+      const reflect = 0.02 + 0.98 * (1 - cos(theta)) ** 5
+      const share = Math.round(100 * reflect)
+      const x = 54 * sin(theta),
+        y = 54 * cos(theta)
       return (
-        rect(12, 70, 216, 58, '#21495e') +
-        arrow(120 - x, 70 - y, 120, 70, O, 3) +
-        arrow(120, 70, 120 + x, 70 - y, O, 1 + 6 * f) +
-        arrow(120, 70, 120 + 40 * sin(a), 115, C, 4 * (1 - f))
+        rect(12, 75, 216, 51, '#174559') +
+        line(12, 75, 228, 75, C, 1.5) +
+        line(120, 8, 120, 125, S, 1) +
+        arrow(120 - x, 75 - y, 120, 75, O, 2) +
+        arrow(120, 75, 120 + x, 75 - y, O, 1 + 5 * reflect) +
+        arrow(120, 75, 120 + 37 * Math.tan(Math.asin(sin(theta) / 1.33)), 112, C, 1 + 4 * (1 - reflect)) +
+        text(44, 23, degrees + '° in', W, 11) +
+        text(189, 23, share + '% back', O, 10) +
+        text(61, 106, 100 - share + '% enters', C, 10)
       )
     },
     'Incidence angle',
+    (p) => Math.round(p * 85) + '°',
   ),
   91: pic(
     'Uniform finish',
@@ -528,15 +751,27 @@ export const terrainPlates: Plates = {
     'Scuff roughness',
   ),
   92: pic(
-    'Hard intersection',
-    'Depth fade',
-    'The cyan water layer fades where the visible depth gap closes at the shore.',
-    (b, p) =>
-      solid('M15 31L225 118H15Z', S) +
-      loop(100, (i) =>
-        alpha(b ? Math.min(1, i / (1 + p * 80)) : 1, rect(88 + i * 1.36, 61, 1.42, i * 0.55, C, 0)),
-      ),
+    'Hard water edge',
+    'Soft intersection',
+    'At the shoreline the depth gap is zero. The marked column has a 10 cm gap. Increase the fade distance to 20 cm and that column contributes half the water color. At zero distance this model skips the fade.',
+    (b, p) => {
+      const dist = b ? Math.round(40 * p) : 0
+      const opacity = (gap: number) => (dist ? Math.min(1, gap / dist) : 1)
+      return (
+        solid('M13 21L225 114H13Z', '#535f88') +
+        loop(140, (i) => alpha(opacity((i * 40) / 139), rect(85 + i, 53, 1.1, (61 * i) / 139, C, 0))) +
+        line(85, 53, 225, 53, C, 1.5) +
+        line(120, 52, 120, 68, W, 2) +
+        line(115, 52, 125, 52, W, 1.4) +
+        line(115, 68, 125, 68, W, 1.4) +
+        arrow(151, 33, 125, 52, W, 1.4) +
+        text(172, 29, '10 cm', W, 11) +
+        text(55, 97, 'Rock', W, 11) +
+        text(120, 133, 'Water at marker · ' + Math.round(100 * opacity(10)) + '%', C, 10)
+      )
+    },
     'Fade distance',
+    (p) => Math.round(40 * p) + ' cm',
   ),
   93: pic(
     'Red and green channels',
@@ -569,15 +804,30 @@ export const terrainPlates: Plates = {
     'Wave phase',
   ),
   95: pic(
-    'Straight sightline',
-    'Bent ray',
-    'Entering a denser medium turns the ray toward the vertical normal. The apparent bottom position moves.',
-    (b, p) =>
-      rect(12, 66, 216, 60, '#235073') +
-      line(111, 12, 111, 125, S, 1) +
-      arrow(46, 19, 111, 66, O) +
-      arrow(111, 66, 111 + 68 * (b ? 1 / (1 + 2 * p) : 1), 116, C),
+    'Same medium',
+    'Higher index below',
+    'Follow the turquoise ray to its floor mark. The dotted line keeps the original direction. Increase the refractive index below the surface. The transmitted ray turns toward the vertical normal and the two floor marks separate.',
+    (b, p) => {
+      const index = 1 + (b ? 1.2 * p : 0),
+        angle = Math.asin(sin(pi / 4) / index)
+      const x = 110 + 55 * Math.tan(angle)
+      return (
+        rect(12, 66, 216, 58, '#214762') +
+        line(12, 66, 228, 66, C, 1.4) +
+        line(110, 9, 110, 121, S, 1.3) +
+        arrow(56, 12, 110, 66, O, 2.4) +
+        loop(9, (i) => line(110 + 6 * i, 66 + 6 * i, 113 + 6 * i, 69 + 6 * i, W, 1.5)) +
+        line(22, 121, 217, 121, S) +
+        dot(165, 121, 3, W) +
+        arrow(110, 66, x, 121, C, 2) +
+        dot(x, 121, 3, C) +
+        text(163, 25, 'Air · 45°', O, 11) +
+        text(59, 95, 'n = ' + index.toFixed(2), W, 11) +
+        text(59, 110, Math.round((angle * 180) / pi) + '° out', C, 10)
+      )
+    },
     'Index contrast',
+    (p) => 'n ' + (1 + p * 1.2).toFixed(2),
   ),
   96: pic(
     'Object in view',
@@ -600,15 +850,29 @@ export const terrainPlates: Plates = {
     'Pan',
   ),
   97: pic(
-    'Large waves',
-    'Microstructure',
-    'Fine normals add a second scale of variation on top of the broad wave direction.',
-    (b, p) =>
-      loop(36, (i) => {
-        const x = 15 + 6 * i,
-          y = 81 + 16 * sin(i * 0.26)
-        return line(x, y, x + 12 * cos(i * 0.26) + (b ? p * 11 * sin(i * 2.4) : 0), y - 23, C, 2)
-      }),
+    'Broad slopes',
+    'Added microstructure',
+    'Each turquoise arrow starts on the same broad wave. The gold lines preserve the original normals for comparison. Add fine detail and watch the arrows tilt locally without moving their bases.',
+    (b, p) => {
+      const curve = (u: number) => 84 + 14 * sin(u * 0.057)
+      return (
+        plot(101, (i) => [20 + i * 2, curve(i * 2)], S, 2) +
+        loop(14, (i) => {
+          const u = i * 15,
+            x = 20 + u,
+            y = curve(u)
+          const base = Math.atan(14 * 0.057 * cos(u * 0.057))
+          const t = base + (b ? p * 0.46 * sin(2.4 * i) : 0)
+          return (
+            line(x, y, x + 25 * sin(base), y - 25 * cos(base), O, 1.8) +
+            arrow(x, y, x + 19 * sin(t), y - 19 * cos(t), C, 1.8) +
+            dot(x, y, 1.65, W)
+          )
+        }) +
+        text(120, 16, b ? 'Fine tilt over the base' : 'Base normals', W, 10) +
+        text(120, 126, 'Same surface profile', W, 10)
+      )
+    },
     'Detail',
   ),
   98: pic(
@@ -710,36 +974,56 @@ export const terrainPlates: Plates = {
     'Roughness',
   ),
   103: pic(
-    'Shallow path',
-    'Adjustable path',
-    'The red channel loses energy faster along this path. More blue survives at depth.',
-    (b, p) =>
-      rect(10, 8, 220, 124, '#163a53') +
-      loop(3, (i) =>
-        loop(40, (j) =>
-          alpha(
-            Math.exp(-j * (b ? 0.1 + 0.9 * p : 0.1) * [0.12, 0.052, 0.02][i]),
-            rect(19 + j * 5, 30 + i * 32, 5.1, 13, [R, G, '#76baff'][i], 0),
-          ),
-        ),
-      ),
+    'After one meter',
+    'After a longer path',
+    'This example glass transmits 50% of red, 70% of green and 90% of blue per meter. Extend the path to 2 m. Red reaches one quarter of its starting value, while blue stays at 81%.',
+    (b, p) => {
+      const d = b ? 1 + 4 * p : 1
+      return (
+        text(120, 16, d.toFixed(2) + ' m of glass', W, 11) +
+        loop(3, (i) => {
+          const c = [R, G, '#76baff'][i],
+            y = 38 + i * 36,
+            amount = [0.5, 0.7, 0.9][i] ** d
+          return (
+            text(21, y + 4, ['R', 'G', 'B'][i], c, 12) +
+            rect(35, y - 7, 141, 14, D, 2) +
+            rect(35, y - 7, 141 * amount, 14, c, 2) +
+            line(105.5, y - 10, 105.5, y + 10, '#ffffff8a', 1) +
+            text(205, y + 4, Math.round(amount * 100) + '%', c, 11)
+          )
+        })
+      )
+    },
     'Path length',
+    (p) => (1 + 4 * p).toFixed(2) + ' m',
   ),
   104: pic(
-    'Clear medium',
-    'Scattering particles',
-    'Small particles redirect part of the central beam into new directions.',
-    (b, p) =>
-      line(15, 70, 225, 70, O, 4) +
-      (b
-        ? loop(
-            Math.round(14 * p),
-            (i) =>
-              arrow(28 + i * 13, 70, 55 + i * 13, 70 + (i % 2 ? -1 : 1) * (14 + noise(i) * 40), C, 1.4) +
-              dot(28 + i * 13, 70, 3, W),
-          )
-        : ''),
+    'Unscattered beam',
+    'Redirected light',
+    'The amber beam heads toward the card. Turquoise arrows leave at the particles. As density increases, more light leaves the direct path and the spot on the card dims. This slice omits light scattered back into the beam.',
+    (b, p) => {
+      const count = b ? Math.round(p * 11) : 0
+      const trans = 0.83 ** count
+      return (
+        rect(11, 26, 218, 87, '#143047', 5) +
+        rect(213, 45, 8, 50, S, 1) +
+        loop(count + 1, (i) =>
+          alpha(0.83 ** i, line(i ? 21 + i * 15 : 17, 70, i === count ? 213 : 36 + i * 15, 70, O, 4)),
+        ) +
+        loop(count, (i) => {
+          const x = 36 + i * 15,
+            y = 70 + (i % 2 ? -1 : 1) * (19 + noise(i) * 20)
+          return arrow(x, 70, x + 19, y, C, 1.4) + dot(x, 70, 2.7, W)
+        }) +
+        alpha(trans, glow(213, 70, 22, O) + rect(211, 64, 7, 12, W)) +
+        text(53, 16, 'Lamp →', O, 10) +
+        text(202, 16, 'Card', W, 10) +
+        text(120, 130, Math.round(100 * trans) + '% direct light left', O, 10)
+      )
+    },
     'Density',
+    (p) => Math.round(p * 11) + ' particles',
   ),
   105: pic(
     'Parallel light',
@@ -803,21 +1087,28 @@ export const terrainPlates: Plates = {
     'Steepness',
   ),
   109: pic(
-    'Frequency amplitudes',
-    'Reconstructed surface',
-    'Several wave components add to one profile. Changing the short-wave component adds small crests.',
-    (b, p) =>
-      b
-        ? plot(
-            101,
-            (i) => [20 + i * 2, 69 + 22 * sin(i * 0.1) + 13 * sin(i * 0.25) + 9 * p * sin(i * 0.92)],
-            C,
-            3,
-          )
-        : floor +
-          loop(3, (i) =>
-            rect(43 + 59 * i, 116 - [87, 51, 36 * p][i], 24, [87, 51, 36 * p][i], i === 2 ? O : V),
-          ),
+    'Wave amplitudes',
+    'Combined wave height',
+    'The long and mid waves build the turquoise swell. Increasing the short-wave amplitude adds the gold chop around that baseline. This is a sum of three waves. The live study uses an inverse FFT.',
+    (b, p) => {
+      const swell = (i: number) => 70 + 22 * sin(i * 0.1) + 13 * sin(i * 0.25)
+      return b
+        ? plot(101, (i) => [20 + i * 2, swell(i)], C, 2.5) +
+            plot(101, (i) => [20 + i * 2, swell(i) + 9 * p * sin(i * 0.92)], O, 1.6) +
+            text(120, 16, 'Swell + chop', W, 10) +
+            text(120, 131, 'Distance along the water', W, 10)
+        : line(17, 108, 223, 108, S, 1.4) +
+            loop(3, (i) => {
+              const x = 54 + 66 * i,
+                h = [22, 13, 9 * p][i],
+                c = i === 2 ? O : C
+              return (
+                rect(x - 13, 108 - h * 3.1, 26, h * 3.1, c, 2) +
+                text(x, 98 - h * 3.1, h.toFixed(1), c, 10) +
+                text(x, 125, ['Long', 'Mid', 'Short'][i], W, 10)
+              )
+            })
+    },
     'Short waves',
   ),
   110: pic(
@@ -836,7 +1127,4 @@ export const terrainPlates: Plates = {
         : dot(120, 70, 7, W)),
     'Time',
   ),
-}
-function brighter(k: number) {
-  return wall(22, 16, 196, 110, S) + alpha(0.8, oval(120, 71, k * 98, k * 53, C))
 }

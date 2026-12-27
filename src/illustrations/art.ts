@@ -115,15 +115,34 @@ export const art: Plates = {
     'Palette shift',
   ),
   5: pic(
-    'Three competing doors',
-    'A clear destination',
-    'The brightest contrast moves to the usable arch, drawing the eye even at thumbnail size.',
-    (b, p) =>
-      floor +
-      loop(3, (i) =>
-        alpha(!b ? 1 : i === 1 ? 1 : 1 - 0.88 * p, gate(54 + i * 66, 110, i === 1 && b ? O : V)),
-      ) +
-      (b ? alpha(p, glow(120, 88, 28, O) + gem(120, 88, 0.43, O)) : ''),
+    'Equal emphasis',
+    'Guided route',
+    'Three portals compete at first. Follow the gold path as the outside doorways lose contrast. The center entrance stays in the same place.',
+    (b, p) => {
+      const k = b ? p : 0
+      return (
+        rect(0, 0, 240, 140, '#252441', 0) +
+        wall(2, 8, 238, 84, '#3b3c63') +
+        solid('M0 94H240V140H0Z', '#1b2038') +
+        loop(7, (i) => line(120 + (i - 3) * 29, 94, 120 + (i - 3) * 59, 140, S, 0.65)) +
+        path('M0 106H240 M0 126H240', S, 0.65) +
+        alpha(k, solid('M103 94H137L162 140H78Z', '#e7a84888') + glow(120, 76, 53)) +
+        loop(3, (i) =>
+          group(
+            54 + i * 66,
+            94,
+            path('M-18 0V-35A18 18 0 0 1 18 -35V0Z', B, 5, B) +
+              alpha(
+                i === 1 ? 1 : 1 - 0.88 * k,
+                gate(0, 0, i === 1 && k ? O : V) +
+                  rect(-24, -3, 48, 5, W, 1) +
+                  poly(0, -54, 8, 4, i === 1 && k ? O : V) +
+                  (i === 1 ? alpha(k, glow(0, -24, 24) + gem(0, -24, 0.64, O)) : ''),
+              ),
+          ),
+        )
+      )
+    },
     'Emphasis',
   ),
   6: pic(
@@ -189,13 +208,33 @@ export const art: Plates = {
   10: pic(
     'Light input',
     'Color lookup',
-    'Each shade below the strip comes from the same horizontal position in the ramp.',
-    (b, p) =>
-      loop(80, (i) => {
-        const c = b ? (i < 65 * p ? V : i < 70 ? P : O) : color(i / 79)
-        return rect(20 + 2.5 * i, 20, 2.7, 18, c, 0) + rect(20 + 2.5 * i, 55, 2.7, 62, c, 0)
-      }) + arrow(20 + 162 * p, 40, 20 + 162 * p, 55, W),
+    'Each facet samples the strip above it. Move the white marker. In the lookup view, values before the marker turn violet while the brightest facets stay gold.',
+    (b, p) => {
+      const threshold = 0.8 * p
+      const c = (k: number) => (!b ? color(0.14 + 0.86 * k) : k < threshold ? V : k < 0.87 ? P : O)
+      return (
+        loop(40, (i) => rect(15 + i * 5.25, 16, 5.5, 17, c((i + 0.5) / 40), 0)) +
+        group(
+          15 + threshold * 210,
+          0,
+          path('M0 10V38', B, 6) + path('M0 10V38', W, 2) + solid('M-5 38H5L0 44Z', W),
+        ) +
+        loop(11, (i) => {
+          const a = pi * (1 - i / 11),
+            d = pi * (1 - (i + 1) / 11)
+          const x = 120 + 85 * cos(a),
+            y = 117 - 65 * sin(a),
+            x2 = 120 + 85 * cos(d),
+            y2 = 117 - 65 * sin(d)
+          const m = Math.max(0, cos((a + d) / 2 - 1.08))
+          return path(`M120 117L${x} ${y}L${x2} ${y2}Z`, B, 1, c(m))
+        }) +
+        path('M35 119H205', S, 3) +
+        arrow(195, 51, 172, 78, C, 2.4)
+      )
+    },
     'First threshold',
+    (p) => Math.round(p * 80) + '%',
   ),
   11: pic(
     'Flat wood',
@@ -355,10 +394,30 @@ export const art: Plates = {
     'Target position',
   ),
   21: pic(
-    'Base topology',
+    'Sparse rim',
     'Dense source',
-    'Closely spaced triangles hold the small cuts along the outside edge.',
-    (b) => mesh(b ? 48 : 10, b),
+    'Compare the gold vertices along the rim. With four vertices per tooth, the dense source keeps narrow notches that the coarse silhouette loses.',
+    (b) => {
+      const n = b ? 48 : 12
+      const rim = (i: number, r: number) => [120 + r * sin((2 * pi * i) / n), 70 - r * cos((2 * pi * i) / n)]
+      const point = (i: number) => rim(i, b && i % 4 < 2 ? 45 : 55)
+      return (
+        oval(120, 122, 68, 6, '#090d1f') +
+        loop(n, (i) => {
+          const [x, y] = point(i),
+            [u, v] = point(i + 1),
+            [h, j] = rim(i, 23),
+            [k, l] = rim(i + 1, 23)
+          return (
+            path(`M${h} ${j}L${x} ${y}L${u} ${v}L${k} ${l}Z`, '#48427a', 0.9, i % 2 ? V : '#8667dc') +
+            line(h, j, u, v, '#5b529c', 0.8) +
+            dot(x, y, b ? 1.5 : 2.5, O)
+          )
+        }) +
+        dot(120, 70, 23, C, 2.5) +
+        dot(120, 70, 16, S, 2)
+      )
+    },
   ),
   22: pic(
     'Detailed outline',
@@ -432,32 +491,82 @@ export const art: Plates = {
   26: pic(
     'Sharp corner',
     'Beveled edge',
-    'A new face catches a strip of light along the corner.',
-    (b, p) => bevel(b ? 3 + p * 47 : 0),
+    'Widen the diagonal face between the top and side panels. The new strip faces the gold light, while the cyan guide marks the original corner.',
+    (b, p) => {
+      const d = b ? p * 42 : 0
+      return (
+        bevel(d) +
+        path('M53 63H107M53 70H107M53 77H107', D, 3) +
+        loop(2, (i) => dot(55 + i * 113, 100, 5, D) + line(53 + i * 113, 102, 57 + i * 113, 98, W, 1)) +
+        (d
+          ? path(`M${185 - d} 45H185V${45 + d}`, C, 1.4) +
+            alpha(0.4, soft(4, line(185 - d, 45, 185, 45 + d, O, 10)))
+          : '') +
+        loop(3, (i) => {
+          const x = 185 - d / 2 + (i - 1) * 11,
+            y = 45 + d / 2 + (i - 1) * 11
+          return arrow(x + 19, y - 22, x + 4, y - 5, O, 1.8)
+        })
+      )
+    },
     'Bevel width',
   ),
   27: pic(
-    'Averaged normals',
-    'Face-weighted normals',
-    'At the left end of the bevel the normal leans toward the large top face, keeping the panel reflection flat.',
+    'Equal face weights',
+    'Larger face wins',
+    'Follow the gold arrows at the bevel. With face weighting, they turn toward the cyan normals of the long flat panels. The outline is unchanged.',
     (b) =>
       bevel(25) +
-      arrow(96, 45, 96, 12) +
-      arrow(160, 45, b ? 163 : 176, 12) +
-      arrow(185, 70, 219, b ? 68 : 54),
+      loop(8, (i) => line(48 + i * 13, 45, 48 + i * 13, 51, S, 1)) +
+      arrow(94, 45, 94, 11, C, 2.5) +
+      arrow(185, 99, 220, 99, C, 2.5) +
+      arrow(160, 45, b ? 163 : 175, 11, O, 2.8) +
+      arrow(185, 70, 219, b ? 67 : 55, O, 2.8) +
+      dot(160, 45, 4, W) +
+      dot(185, 70, 4, W) +
+      path('M65 72H130L141 83V100H65Z', '#55458b', 2, '#443778') +
+      loop(4, (i) => rect(75 + i * 15, 79, 8, 14, V, 2)),
   ),
   28: pic(
     'Solid casing',
-    'Panel cuts and vents',
-    'Inset seams separate the rigid cover from the frame. Narrow vents cut across the center panel.',
-    (b) =>
-      rect(35, 21, 170, 98, S, 13) +
-      (b
-        ? rect(45, 28, 150, 84, B, 10) +
-          rect(49, 31, 142, 78, V, 9) +
-          loop(6, (i) => rect(72 + 18 * i, 48, 8, 44, D, 4)) +
-          loop(4, (i) => dot(i % 2 ? 182 : 57, i < 2 ? 40 : 100, 3, D))
-        : ''),
+    'Serviceable panel',
+    'Read the angled front seam around the cover. The fasteners stay outside the vents, and the orange hinge sits along the top edge.',
+    (b) => {
+      const panel = 'M40 43L53 30H187L200 43V103L187 116H53L40 103Z'
+      return (
+        solid('M29 40L46 19H187L211 40V107L195 126H46L29 107Z', '#26294b') +
+        path('M29 41L45 23H195L211 41V100L195 118H45L29 100Z', S, 3, '#636fa1') +
+        path('M31 40L46 24H194L209 40', W, 2) +
+        path('M44 117L30 101M196 117L210 101', D, 4) +
+        (!b
+          ? ''
+          : path(panel, B, 3, V) +
+            path('M60 106H181L190 97V80', '#7e63c1', 3) +
+            loop(7, (i) =>
+              group(
+                74 + 14 * i,
+                71,
+                rect(-4, -21, 9, 44, W, 4) + rect(-4, -22, 9, 42, B, 4) + rect(-2, -18, 3, 33, D, 2),
+                1,
+                15,
+              ),
+            ) +
+            loop(4, (i) =>
+              group(
+                i % 2 ? 182 : 58,
+                i < 2 ? 43 : 99,
+                dot(0, 0, 6, D) + dot(0, 0, 4, S) + line(-2, 1, 2, -1, W, 1.5),
+              ),
+            ) +
+            loop(
+              2,
+              (i) =>
+                rect(71 + 68 * i, 17, 29, 17, B, 4) +
+                rect(72 + 68 * i, 19, 27, 11, O, 3) +
+                line(75 + 68 * i, 22, 95 + 68 * i, 22, W, 1.3),
+            ))
+      )
+    },
   ),
   29: pic(
     'Overlapping views',

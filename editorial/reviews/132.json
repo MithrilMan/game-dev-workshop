@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The single path runs from the viewer to the floor, wall face and lamp. More paths vary both surface hits without passing through the wall.",
+      "reason": "The highlighted camera route reaches a floor point, a wall point and then the light. Fainter paths vary their wall contacts while passing through the same floor point. The caption separates path geometry from radiance.",
       "version": 1,
-      "fingerprint": "5f14113898ad6773b6049841abb614be7719f45d17dab290f18727d84b2995f1",
+      "fingerprint": "093b63b02ff44e90d804792d164e8df9852855ec6047d2c7077f0addc5b76588",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing Paths produces more estimates at the same bounce count. The chapter separates averaging away noise from allowing enough bounces to reach a dark corner.",
+      "reason": "On the 320 px plate the path count moved from 2 to 14 by touch and keyboard. The additional routes appeared behind the highlighted path and reset restored the intermediate bundle.",
       "version": 1,
-      "fingerprint": "4c739591620993f05f4049378e1780631fc451774e05afbca46b58f55a6e0af9",
+      "fingerprint": "04051ce815079f07f024a799969a69401da6703090302d9b2651d0fa23e0f30e",
       "reviewed": "2026-12-27"
     },
     "sources": {

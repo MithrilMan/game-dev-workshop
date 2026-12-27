@@ -59,6 +59,7 @@ for source in lesson["furtherReading"]:
   return (
     <div className="agentsPage">
       <div className="agentHero">
+        <img className="agentBadge" src={base + '/mithril.webp'} alt="" width="212" height="212" />
         <div className="agentKicker">
           <Bot aria-hidden="true" /> Game Dev Workshop
         </div>

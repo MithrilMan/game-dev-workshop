@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "A tight screen radius keeps all samples on the open side. At maximum radius amber candidates lie behind the nearer step seen by the camera.",
+      "reason": "The same eleven columns connect camera depth to candidate points in the second view. At full radius four squares fall behind the step. The other seven markers remain in open space.",
       "version": 1,
-      "fingerprint": "d039ff8e83252214573e38820b86bd323dcb5a6fbbc06f7d2f5c1808cc9607ca",
+      "fingerprint": "f5fe8a933b819d047d4aa19d2b812db4b70bfc4d603f6309b5b14384f3f894f6",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Screen radius brings depth comparisons across the step. The camera-depth explanation limits the inference to visible fronts and identifies missing off-screen occluders.",
+      "reason": "Mobile taps and Home/End enlarged the radius from zero blocked candidates to four out of eleven. Reset restored three. The caption notes the omitted depth rejection step.",
       "version": 1,
-      "fingerprint": "abba24f81a6d5c484f01a63d77e7fd56c83d9b441080415d4c6bbac2e5538d08",
+      "fingerprint": "22ac4420c9eba0ac601e0dd14fbeba60dae469a71ad1d894e8ca7e2b3e5b31b2",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "The screen-space mask concentrates at depth breaks and changes under camera motion. Radius and tap count affect the estimate from visible surfaces.",
+      "reason": "The screen-space visibility signal changed under camera motion after resize. Sample count, radius and strength all affected the estimate from visible depth.",
       "version": 1,
-      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
+      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
       "reviewed": "2026-12-27"
     }
   }

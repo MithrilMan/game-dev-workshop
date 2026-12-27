@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The write and sample views start empty. At maximum steps all nine bright marks correspond spatially to dark footprints on the green surface.",
+      "reason": "Boot prints have matching heels and toes in the offscreen mask and on the grass. Light mask values become dark compressed patches.",
       "version": 1,
-      "fingerprint": "3071e60c92b7f47994809b3a555f593c5cc014a28b3653ae04e3406e890198e6",
+      "fingerprint": "27f82953240f93058425186d19d8578396e6fef534ac70258439ca8bad6046c5",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Steps adds corresponding marks to the offscreen target and ground. The chapter distinguishes the recorded mask from the final material response and discusses preserving or decaying old marks.",
+      "reason": "Both surfaces start empty and finish with nine matching marks. Reset restored a seven-print trail in each view.",
       "version": 1,
-      "fingerprint": "e38d74d1c79d95d3644b89e9ddbd71db5c5e035d931020c1a08f0df61a64bb72",
+      "fingerprint": "ef62445b3725afba14391e4e76c6ccaad8746b11646935fab71f91e5abd9fb86",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Lowering target dimensions leaves framing unchanged. The isolated source grid and the reconstruction filter make the intermediate image visible.",
+      "reason": "The isolated source grid loaded after re-entry. Target size and reconstruction filtering changed the rendered image while the temple kept its framing.",
       "version": 1,
-      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
+      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
       "reviewed": "2026-12-27"
     }
   }

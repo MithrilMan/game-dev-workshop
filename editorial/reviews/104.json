@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Clear water shows a straight beam at zero density. The denser beam adds lateral arrows beginning at the marked particle locations.",
+      "reason": "The measuring card aligns with a bright continuous beam at zero density. At maximum density side arrows branch at particles and only 13% of the direct beam remains at the card.",
       "version": 1,
-      "fingerprint": "40437da608abb1278f7835f61b029c5b448ec2280fa604815fcf284ae051c463",
+      "fingerprint": "71027e892632737b8d90d77d1b788c58b4542f3ad25b67e925ca3d4b06ede5a2",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Density adds visible opportunities to redirect light. The tank and silt examples distinguish this single-event picture from repeated scattering in cloudy water.",
+      "reason": "Touch and keyboard endpoints on a 320 px viewport switched scattering sites from zero to eleven. Reset restored the intermediate direct spot. The plate explicitly omits light scattered back.",
       "version": 1,
-      "fingerprint": "9c672b8ab781ff9589d7995dad24c0941ca115ff9d7bd5c43169f1efacb85525",
+      "fingerprint": "eeb7d814a619adc930405e237eac54f8239d6997b24754f9a5a2da4751b97283",
       "reviewed": "2026-12-27"
     },
     "sources": {

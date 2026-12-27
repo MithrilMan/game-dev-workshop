@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Intact and modified profiles coincide at zero. At full depth the center sinks below the original level and two raised lips frame the depression.",
+      "reason": "The two wheels touch level ground at zero. At maximum depth the right wheel meets the crater floor below a ghost of the old wheel position, separating updated contact from the stale level.",
       "version": 1,
-      "fingerprint": "149b104e82d1e022ea0721123e383f10a4d7b1d1989f29316551eae4df6c0bda",
+      "fingerprint": "21a0c0cf6b25f33e9765d9f33363129e49bc7ff8bbbda7361f5b05cbffef6722",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "At high rutting two parallel grooves cross the same hill visible beneath the smooth path at zero.",
+      "reason": "Home flattened the ground and End lowered the contact marker and wheel into the crater. The old level stayed visible as a dashed line. Reset restored partial deformation at both viewport widths.",
       "version": 1,
-      "fingerprint": "837b12c286f2af4e800a68eb6337cfd126dee0e0c5c6d010c6ce29e15477c206",
+      "fingerprint": "f4a26b812108e77374aead86346e039e07544e75186ecab964b05d4f35c34aa5",
       "reviewed": "2026-12-27"
     },
     "sources": {

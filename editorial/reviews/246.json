@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Three local lamps have separate connections to overlapping spheres. Arrows point to affected objects and inactive lights have hollow outlines.",
+      "reason": "Three separate draw labels align with the three lamp assignments. An inactive source has a hollow marker and no downward arrow.",
       "version": 1,
-      "fingerprint": "bd0c2826e59f42fdeff32f0110440db4d8c7f113ac25a4cdc69824f34f6171d6",
+      "fingerprint": "9d3d670e57a3d3951df4c7bdafada41ecd8caed873d12951e827f137f37df402",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,9 +32,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Activating the lamps in sequence connects each local input to the color produced while drawing one sphere. This example restricts each light to a single object.",
+      "reason": "The controls changed from no lamps to three colored responses. Reset restored the pink and cyan lamps with the third sphere still dim.",
       "version": 1,
-      "fingerprint": "a8c82895dbae4bbdc958fb8be303d148b3b98b03ce77e5ae9e7494476cac40b2",
+      "fingerprint": "49f21938ceee37ee1b7f5d5f16477719ec7fc10389dfd2ffcc773aa110ca2f2e",
       "reviewed": "2026-12-27"
     },
     "study": {

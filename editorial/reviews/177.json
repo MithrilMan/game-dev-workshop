@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At minimum detail the two profiles match. The fine layers add short ridges while keeping the main trough and broader hills identifiable.",
+      "reason": "With fine detail off the surface follows the dotted base profile. At full strength the additional octaves introduce small ridges across the same broad valley.",
       "version": 1,
-      "fingerprint": "64231a612ebc02744e954a6d4c640f19f244d1fb5d3871c42225205c40701c45",
+      "fingerprint": "d194a1082c7bc5c4103f12bc82e688a23567615bc903d75cbeeb747e1f015dc2",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Fine detail changes the shorter ridges while retaining the main depression. The text connects the one-dimensional profile to a sampling limit when viewed at distance.",
+      "reason": "The Fine detail slider added and removed the shorter wavelengths with taps at 320 px and Home/End at 1440 px. Reset restored the layered profile against the same reference.",
       "version": 1,
-      "fingerprint": "25585c3da433ec82df4ad4b178a8d33a9adb33299a56a1148eb270a847744a33",
+      "fingerprint": "afc7e866aa08d4f57059d065d63bdf4975ce94a0868fbeb5ebf405660af65f34",
       "reviewed": "2026-12-27"
     },
     "sources": {

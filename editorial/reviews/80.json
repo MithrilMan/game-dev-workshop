@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "From above the crossed branches stay fixed while the single card pivots to face the incoming camera arrow from either side.",
+      "reason": "At both ends of the camera orbit the green card is perpendicular to the viewing ray. The original crown does not rotate. The overhead view isolates orientation from image selection.",
       "version": 1,
-      "fingerprint": "8d9c3b9792a0addc67371cbd8cfc4f470b41ed4569fba0311627d1a90a18daa0",
+      "fingerprint": "f2eca98ceab1c7535e6135fabf2d5eeef2e2363c51afc0758104c820509a5212",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving the viewing arrow turns the card while the original branches stay fixed. The chapter distinguishes facing the viewer from choosing the matching image of a tree.",
+      "reason": "The camera moved from −56° to 56° with Home and End, rotating the card to face it while the crown stayed fixed. Reset returned to the intermediate view on both screen sizes.",
       "version": 1,
-      "fingerprint": "10cabb5af1bf9f4c234a07777cbab2ab863210f90db0bbb1473f782510c6f2b9",
+      "fingerprint": "042fbb681510144374f2f8ab867c85508f5c3e0f73d1a0047406572793a34707",
       "reviewed": "2026-12-27"
     },
     "sources": {

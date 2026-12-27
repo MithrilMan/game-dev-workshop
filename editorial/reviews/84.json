@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "A cyan oval grows from nothing over the tiled ground, covering the central joints first while preserving the original tile layout underneath.",
+      "reason": "On the 320 px plate the outlined tile stays fixed while coverage changes its blue tint and local wetness from 0% to 100%. The grout lines still line up with the dry panel.",
       "version": 1,
-      "fingerprint": "8ff646b07b38a46dab766e4f4fd5b16549843e4ac35a1e3dd1f103930dcc3e0e",
+      "fingerprint": "f147488740326509a2b0c1884a97ebe3946e069491bcc69b8d303f97c845a46e",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Snow retreats up the island as the shared thaw value rises. The observation distinguishes the mask from a heat simulation.",
+      "reason": "Touch and Home/End reached both coverage limits. Reset restored the wet center, dry outer columns and fully wetted marker in this spreading mask.",
       "version": 1,
-      "fingerprint": "7f2e0e97216b67d229d13bb2f2f6ca1ad0ea5112947ffe80514a916dc0c99e2f",
+      "fingerprint": "e7c03a58236e217a39e76b95fde4c86c4eef8805e25e60a0f8357f28fe9d2063",
       "reviewed": "2026-12-27"
     },
     "sources": {

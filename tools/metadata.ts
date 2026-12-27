@@ -1,3 +1,4 @@
+import { paths } from '../src/learning'
 import { lessons } from '../src/labs/registry'
 import { findExperiment, experiment } from '../src/temple/experiments'
 import { scenes } from '../src/worlds/lessons'
@@ -118,6 +119,24 @@ export function exportCatalog(origin: string) {
     JSON.stringify({ version: 1, language: 'en', entries: entries.map(summary) }),
   )
   writeFileSync(
+    'dist/api/paths.json',
+    JSON.stringify({
+      version: 1,
+      language: 'en',
+      paths: paths.map((course) => ({
+        ...course,
+        url: origin + course.url,
+        image: site + '/studies/' + course.image + '.webp',
+        stages: course.stages.map((stage) => ({
+          ...stage,
+          url: origin + stage.url,
+          title: entries[stage.id - 1].title,
+          json: origin + termJSON(entries[stage.id - 1]),
+        })),
+      })),
+    }),
+  )
+  writeFileSync(
     'dist/llms.txt',
     `# Game Dev Workshop
 
@@ -132,6 +151,7 @@ export function exportCatalog(origin: string) {
 
 ## Read
 - [Catalog](${site}/api/catalog.json) gives stable IDs, titles, aliases, topics, permalinks and JSON links.
+- [Learning paths](${site}/api/paths.json) connect techniques to practical questions, experiments and observable results. Use the stage json links for technical details.
 - [Browse](${site}/browse/) lists the human-readable entries.
 - Follow the json field for full sections, examples, limitations, visual descriptions and further reading. Resolve relative links against the catalog URL. Cite the term URL and the original source for specific claims.
 - The liveExample field opens the experiment. Read its method and limitations before explaining what it demonstrates.

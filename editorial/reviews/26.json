@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The thin gold diagonal on the modified corner expands into a broad bevel as width increases, clearly showing where the new face replaces the tip.",
+      "reason": "The housings match at zero width. The right housing loses a corner as the diagonal grows, with a bright strip facing the incident arrows and a cyan trace of the original edge.",
       "version": 1,
-      "fingerprint": "c67a6e62475053308eab0bbe31360c87f55b1f27b659c4539543befd1d893c5e",
+      "fingerprint": "77f9e2a658055bd5a929382797d13a09e7c04e2746648c17afced6fd5d1910c7",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The same housing appears twice at zero. At maximum only the right case catches a broad highlight along its rounded edge.",
+      "reason": "Home removed the diagonal, End exposed a broad extra face and Reset returned to an intermediate chamfer. The same corner remained in view on both the 320 and 1240 px layouts.",
       "version": 1,
-      "fingerprint": "b017c0eb47888af1cc9b6bbb6a718c89238bb8cdfc4a98303b862b8004c2d175",
+      "fingerprint": "fc693a0bbc7908ec171bb0e3aed53563661fdf57a83c8fa1c832fd94a721dc8b",
       "reviewed": "2026-12-27"
     },
     "sources": {

@@ -69,6 +69,7 @@ const articleCode = scriptDigest(
   'agents.css',
   'Offline.tsx',
   'offline.css',
+  'learn.css',
   'labs/Illustration.tsx',
 )
 const assets = readdirSync('public/studies')

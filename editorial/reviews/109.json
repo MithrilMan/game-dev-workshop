@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The short-wave bar begins absent. Raising it adds fine oscillations while retaining the two long components and their broad profile.",
+      "reason": "The two long-wave bars stay fixed while the short amplitude goes from 0 to 9. The gold sum coincides with the smooth baseline at zero and develops fine alternating crests at full strength.",
       "version": 1,
-      "fingerprint": "73faaa0c57d291ca0a697122aa687276771c0ac2b49669569f4d07f02c7bf6e6",
+      "fingerprint": "702463ba2e65d5ee178a58ec6680cae3a114fe6693aa72af8485a71eb1ad6b8e",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Short waves adds chop while the main swell remains legible. The few visible components explain summation before the text introduces the much larger spectrum used at sea.",
+      "reason": "Tapping the range ends or using Home/End at phone width changed the amplitude and corresponding chop. Reset restored the intermediate three-wave sum.",
       "version": 1,
-      "fingerprint": "c82a4ff6603304cfe91a1cbfed23b9573eb30f903773f4829058075ed3b18c0f",
+      "fingerprint": "b62f18a346cffdb6b3cff8f6971e80d2a65d25af17c371073913e800e4bc17ed",
       "reviewed": "2026-12-27"
     },
     "sources": {

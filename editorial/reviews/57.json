@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Increasing thickness lengthens both internal segments at constant angle. The lower reflection exits farther along the film and stays parallel to the top reflection.",
+      "reason": "The cyan ray reflects from the lower interface while the gold ray reflects from the upper one. A thicker film increases the internal detour and shifts the cyan wave relative to the gold reference.",
       "version": 1,
-      "fingerprint": "01d7f355355533cd4c71b1220e3d002b59ee504bd3c0e030b67b4513bae799d2",
+      "fingerprint": "09a0e7fecdb403880ec9bbb94f76983e8c8d9c4d86a6dcbd2122cd272ec50133",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The readout spans 100 to 900 nm. Warm glints shift to cool on the adjustable sphere under the same light.",
+      "reason": "The thickness readout moved from 1.0× to 4.3× on both tested widths. The bottom interface and wave phase responded to the keys. Reset returned to the shorter path. The caption identifies the single-wavelength simplification.",
       "version": 1,
-      "fingerprint": "43d40044d5fa6c0920971fc58de1a78588fae28dfd696f618a7fcc519e6936d0",
+      "fingerprint": "2d58d51d0507951c2394f7aaca2c8ed36d07898b98948a8dbfc84755bb0e01a6",
       "reviewed": "2026-12-27"
     },
     "sources": {

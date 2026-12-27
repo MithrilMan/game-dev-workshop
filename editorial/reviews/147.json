@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "From rest to full rotation the elbow and hand follow the shoulder while the angle between the violet and turquoise bones stays fixed.",
+      "reason": "At rest the claw lines up with its reference. At 44° the elbow follows the dotted arc and the claw remains inside the frame. The angle between the two links stays fixed.",
       "version": 1,
-      "fingerprint": "4c763d9153d6401ee1eb0fa07131de39ff259cdf5de804dbbd8b1944482f6e75",
+      "fingerprint": "c2698cb546e2f079ba8be2619e80abac60dfd40013c35184e84eed339c24aafe",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Shoulder angle moves the wrist without an extra elbow rotation. The retargeting example explains why inherited rotation alone cannot guarantee contact on a longer arm.",
+      "reason": "Touch at 320 px and Home/End at 1440 px took the shoulder from 0° to 44°. Both links rotated together around the base. Reset restored the intermediate pose.",
       "version": 1,
-      "fingerprint": "f429fb058a6a5e22251212737c37f2a398ca3661a4c221a132112900f3a6095f",
+      "fingerprint": "e58a6a6bc39fb5cc84201e366cbf90456206bf788198f9281735ebdfdb3c825b",
       "reviewed": "2026-12-27"
     },
     "sources": {

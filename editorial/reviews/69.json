@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The strictest mask leaves thin white marks on both low plains and the summit. With increasing slope tolerance the bands extend until they meet across the steep flanks.",
+      "reason": "At 3° the nearly level foot of the hill receives snow. At 58° the steeper flanks qualify too. The accepted cyan segments correspond to snow in the second view.",
       "version": 1,
-      "fingerprint": "b9352f9e8c5d91bb3ffa6d61e838b22a0d5676068075c49db367a0ae69b9fc26",
+      "fingerprint": "9cd40a763650854052f8998c822eddcb4414b13cfaae220de1e35e4eca0e5321",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "A restrictive slope test leaves the hills bare. Opening it admits snow down the steep flanks.",
+      "reason": "Home and End changed the cutoff guide from 3° to 58° and expanded the snow coverage on both layouts. Reset restored the 45° threshold, leaving the steepest slopes exposed.",
       "version": 1,
-      "fingerprint": "b5a25f19f3fd434f27b822232f0584870dce659867e844d1a5389fa8fa9eaead",
+      "fingerprint": "899e1e7129f7b258bf12e53631b7e7cda575d90a1fc451b0cf89e3d90e35f9d4",
       "reviewed": "2026-12-27"
     },
     "sources": {

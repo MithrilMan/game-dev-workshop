@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "A cyan crop boundary can pass the purple wall while the wall, floor and receiving patch stay fixed in world space.",
+      "reason": "The full-scene reference keeps its violet strip and floor tint. At the narrow crop the strip remains visible outside the cyan frame but contributes no color to the screen-only result.",
       "version": 1,
-      "fingerprint": "eefc7978ec3c2322778578ce92eb4b13359eeb6dff4577adb9ac4af5402bee66",
+      "fingerprint": "8fccc171e986ec94af0c66e35e5d71c613670d6cdda9e5b118e9261b33f26edf",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,9 +32,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Narrowing the crop gradually removes the bounce when the wall leaves the available image. The estimate illustrates screen dependence without a history buffer.",
+      "reason": "The 320 px crop control went from 100% to 0% source visibility with touch and keys. The floor lost its tint as the source left the frame. Reset restored the starting crop.",
       "version": 1,
-      "fingerprint": "33bfa7b011ea076894678431dba222dc41b3377d3e1805009c09079bd2b84731",
+      "fingerprint": "0e5296e43a69f9588703903ae0d8891f8af146357876ebbe8c27ad0c93e0d2d8",
       "reviewed": "2026-12-27"
     },
     "study": {

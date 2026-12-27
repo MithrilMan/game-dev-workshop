@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The pattern shifts across the pool at the two offsets while the source, cone and outer footprint keep the same size and position.",
+      "reason": "The white center mark stays within one floor tile as the projected bands shift. The center goes from bright to dim inside a fixed cone while the reference footprint remains uniform.",
       "version": 1,
-      "fingerprint": "e89ca5ee3f621a1f0eb313ca92de87decd3531bf0113e2b1ca00ef51be9f68ee",
+      "fingerprint": "80ce112d8a241279032f1f4ee8c3748981e808bc3bcc9d78dec232f1d8d66c31",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Pattern offset changes the projected pattern inside a stationary footprint. The water example explains why a projection can drift away from the simulated current.",
+      "reason": "At phone width both taps and Home/End shifted the band pattern without moving the cone or the floor joints. Reset restored the offset between the two extremes.",
       "version": 1,
-      "fingerprint": "5290dfdfa68165ef7e98ba2b2034acaec396fc865594bc4d8b660b4e953e7f14",
+      "fingerprint": "1969183ae3c600567bbc070bc67d1b6504fa8eb8c36dfa0e68768fb4cb5b4813",
       "reviewed": "2026-12-27"
     },
     "sources": {

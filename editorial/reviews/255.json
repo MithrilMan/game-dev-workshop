@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "No appreciable vector remains at zero motion. At maximum the arrow connects the same corner on the previous and current cube positions.",
+      "reason": "The displacement connects matching markers. The component guides and signed readout show the downward-positive screen convention.",
       "version": 1,
-      "fingerprint": "33bd305c0ec92aa5cf9418c028fbedc9a1a386be404797c465e09b4af3c46d1a",
+      "fingerprint": "cc54e54e18b1c619373a42ece6cc7c2645286e9f1bb82d92c6c9414aaf3b7500",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Motion grows a vector between corresponding cube corners. The button example explains sign conventions and why geometry tracking alone cannot describe a moving glint.",
+      "reason": "Home collapsed the vector to the starting marker. End moved the crate right 134 pixels and up 37 pixels in the illustrated coordinate system.",
       "version": 1,
-      "fingerprint": "80834ab1d756551797cc71357b6ae821970b05b5562d0dda9987b524d1ce14bd",
+      "fingerprint": "bf743f3c75925127fa5f5a475e3e63bf9c060822728b12901920d3ea5568610e",
       "reviewed": "2026-12-27"
     },
     "sources": {

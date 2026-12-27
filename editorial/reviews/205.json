@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "With no haze all ridges match. At maximum haze the furthest joins the sky before the middle ridge while the front ridge remains dark.",
+      "reason": "The tower fades into the sky at full haze. The foreground pines stay dark with sharp edges, distinguishing aerial perspective from blur.",
       "version": 1,
-      "fingerprint": "011986db3964caafd57fcd0a68b784ae060deb8377150887027e0e96ffaa94a0",
+      "fingerprint": "65b13fb3226f9874a5e386b8ff804f04a40e46daa0f00ac07e27fd11d0b4aa84",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Haze makes the far ridge vanish before the foreground. Following its still-sharp silhouette distinguishes contrast loss from a camera blur, and the chapter discusses when the tint changes.",
+      "reason": "Home matched both valley views. End removed the distant ridge. Reset restored the pale tower behind the middle ridge.",
       "version": 1,
-      "fingerprint": "844a345f7b1abae47677a3767a91e457e6408f50056641d4130c348d46979f39",
+      "fingerprint": "0ba3cf1032f4741080d5ad0550d7f4d2b5d4bcc472db98ebb6944c8d7c1f3405",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "The distant arch loses contrast while closer geometry stays clearer. Isolated transmission shows path attenuation in this limited atmosphere model.",
+      "reason": "The mist comparison kept distance-dependent contrast loss visible after the viewport change. The isolated transmission image still reflected the path length through this layer.",
       "version": 1,
-      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
+      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
       "reviewed": "2026-12-27"
     }
   }

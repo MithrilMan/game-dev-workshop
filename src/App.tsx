@@ -1,3 +1,4 @@
+import { Learn } from './Learn'
 import { Offline } from './Offline'
 import { Agents } from './Agents'
 import { StudioHome } from './labs/StudioHome'
@@ -81,7 +82,7 @@ export function App({ path }: { path: string }) {
       return () => clearTimeout(timeout)
     }
   }, [message])
-  const wide = current.landing || current.studio || current.agents
+  const wide = current.landing || current.studio || current.agents || !!current.learning
   const item = current.item
   return (
     <>
@@ -94,6 +95,8 @@ export function App({ path }: { path: string }) {
       <main id="content" className={wide ? 'landing' : undefined}>
         {current.landing ? (
           <Discover />
+        ) : current.learning ? (
+          <Learn page={current.learning} notify={setMessage} />
         ) : current.agents ? (
           <Agents />
         ) : current.studio ? (

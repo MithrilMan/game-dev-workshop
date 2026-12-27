@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The vertical lines start straight. Full heat distorts the central lines above the vent while the outer lines remain nearly straight.",
+      "reason": "At zero heat the two sets of rails match. At full heat the strongest displacement sits over the glowing grille and fades at the supports and outer rails.",
       "version": 1,
-      "fingerprint": "ce096f85bf5c2e182e9824ec2caab9611a0019bf902b2aa2ed07cfb587c3d8b6",
+      "fingerprint": "f7bf219faa445c8a17a697eabeaa909d3e7d462aa00cf0d91b17fbb9364389ff",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Heat strength bends the background near the vent more than at the margins. The accompanying depth and screen-edge tests identify limitations of a projected distortion.",
+      "reason": "Touch at 320 px and Home/End at 1440 px varied the sideways distortion above the grille. Reset restored the intermediate plume with the supports still aligned.",
       "version": 1,
-      "fingerprint": "a25adb2161fd5bc9f8a8f5b76abb8ad91601f0502671fd76cf755ea10f9dc9d1",
+      "fingerprint": "c4339dff499b1fd9e8c9b8b8547c1627be1c28cd5a13fd85a0ae37b1437ab4fb",
       "reviewed": "2026-12-27"
     },
     "sources": {

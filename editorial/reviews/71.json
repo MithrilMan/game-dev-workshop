@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Local traces repeat at the dividers while the world trace continues across them. The difference survives both broad and fine variations.",
+      "reason": "At 1× and 3× the left graph restarts at each divider. At the same positions in the right graph the endpoints coincide and the strip continues across the tile boundaries.",
       "version": 1,
-      "fingerprint": "a1803b23286f127c3c94040c81ac01c52dbee2904937209e6004ddafbe91f011",
+      "fingerprint": "925c289449c8923d21016f040dccae1774309c176b8df767cf7726302bdb32f2",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,9 +32,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing frequency makes the restarts easier to spot at tile joins. The shared example signal illustrates a coordinate choice without generating a full noise texture.",
+      "reason": "The 320 and 1240 px controls changed the example signal from 1.0× to 3.0× frequency. The local seam markers separated while world-space markers stayed together. Reset restored the intermediate signal.",
       "version": 1,
-      "fingerprint": "be9e20785d3fff2f4e614c4339b788b1cbf0d7bcf9b3a2a439cf72228a88aa83",
+      "fingerprint": "5db6821a21bdea72eb6e68697b21c3fc3d02c2414c6176af0d6613901109e68d",
       "reviewed": "2026-12-27"
     },
     "study": {

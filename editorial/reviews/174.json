@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero restitution the outgoing vector lies along the floor. At full restitution the vertical speed returns in reverse with equal horizontal travel.",
+      "reason": "At zero restitution the cyan velocity lies along the floor. At full restitution the two triangles have equal height and opposite vertical directions, with equal horizontal spans.",
       "version": 1,
-      "fingerprint": "47c29ac428b43091411795806ab359403a147c5d537072b9d5e0dc4660606b65",
+      "fingerprint": "03fa5d5f9fc4745b430d3b169b07cd629edd70bb3df928ffc50aa565f358b4a9",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Bounce changes how high sparks return from the floor. The single CPU simulation isolates rebounds from the emission rate.",
+      "reason": "Both touch and Home/End changed the vertical rebound while the horizontal component stayed fixed. Reset restored a partial rebound in the frictionless example.",
       "version": 1,
-      "fingerprint": "0246486103c35a7aa99c7438c9f1eb6056835d72a31ae469fe174b7210355eaf",
+      "fingerprint": "b307efe5bd898b24120a52bd1dcf2290c68480363e658b01952c0eaab55a81be",
       "reviewed": "2026-12-27"
     },
     "sources": {

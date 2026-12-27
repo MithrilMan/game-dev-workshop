@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Tree, ground and crate silhouettes occupy matching positions in the color view and the three-level depth visualization.",
+      "reason": "Matching reticles mark a single sample in color and depth. The caption separates the displayed linear distance from the hardware representation.",
       "version": 1,
-      "fingerprint": "b54902a15207898d9c21b030e7aa102675777cb871b55d13c47b00abd6d447b3",
+      "fingerprint": "19cd5223c4fa10e2c19520c485b8cbed59607fc4c4cb4d23e22164a91745a3aa",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Sliding the nearer crate across the tree replaces only covered depth samples. The single shade per object is a deliberate simplification.",
+      "reason": "The selected surface changed from the tree at 8 m to the crate at 3 m as its leading edge covered the reticle.",
       "version": 1,
-      "fingerprint": "3a9c4976e8eb5799d0b82993f51ed4445fdab00e5fc45aac453b51b4b93ed48f",
+      "fingerprint": "59ad0ed728ddb3949fb9308f92e812a973ff00bf1b2676696a7df369f1af9ce0",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "Compare places axial and projected depth side by side. Near and far clips redistribute the visible values while the exponent changes their display.",
+      "reason": "The linear and perspective images stayed aligned as the view widened. Changing the near plane and display exponent produced different frames. Isolate still exposes depth.",
       "version": 1,
-      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
+      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
       "reviewed": "2026-12-27"
     }
   }

@@ -4,6 +4,8 @@ The editorial catalog is based on the author's independent study index.
 The procedural ruins in tools/ruins.py and their Blender Cycles renders,
 the real-time temple.glb exported by tools/export-temple.py,
 the vector studies and the simulations were created for this project.
+The mithril controller emblem (mithril.webp) was created for the workshop
+with OpenAI ImageGen. The compact vector mark is an original adaptation.
 The observatory panorama and the concept illustrations in studies/ were generated with OpenAI ImageGen.
 They are artistic interpretations. The controls and vector comparisons
 illustrate principles independently of these paintings.

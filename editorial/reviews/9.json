@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Simplified planes persist across the masonry as the light turns. The isolated base colors separate this lighting style from drawn outlines.",
+      "reason": "The cel example responds to light angle after returning into view. The isolated material shows that the bands come from quantized lighting, independent of outline treatment.",
       "version": 1,
-      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
+      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
       "reviewed": "2026-12-27"
     }
   }

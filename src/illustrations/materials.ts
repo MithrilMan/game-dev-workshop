@@ -127,50 +127,110 @@ export const materials: Plates = {
     'Source length',
   ),
   39: pic(
-    'Geometric normals',
-    'Normal texture',
-    'A normal map tilts the lighting directions along a flat surface. The outline stays straight.',
-    (b, p) =>
-      relief(0) +
-      loop(18, (i) => {
-        const x = 26 + 11 * i
-        const tilt = b ? p * 0.52 * sin(i * 0.57) : 0
-        return arrow(x, 82, x + 20 * tilt, 62, C, 1.5) + rect(x - 5, 93, 11, 15, encodedNormal(tilt), 0)
-      }),
+    'Flat normal · even light',
+    'Mapped normal · changing light',
+    'Cyan arrows are shading normals. The purple strip stores their direction and the blue strip shows the resulting light. The gold surface never moves.',
+    (b, p) => {
+      const count = 21,
+        dx = 210 / count
+      return (
+        loop(count, (i) => {
+          const x = 20 + i * dx,
+            k = b ? 1.42 * p * sin(i * 0.62) : 0
+          const l = Math.hypot(1, k),
+            intensity = Math.max(0, ((1 - k) * 0.7071) / l)
+          return (
+            rect(x - dx / 2, 36, dx + 0.1, 21, hue(194, 19 + intensity * 61), 0) +
+            rect(x - dx / 2, 101, dx + 0.1, 21, encodedNormal(k), 0) +
+            (i % 2 ? '' : arrow(x, 93, x + (21 * k) / l, 93 - 21 / l, C, 2) + dot(x, 94, 2.4, W))
+          )
+        }) +
+        line(15, 96, 225, 96, O, 3) +
+        loop(4, (i) => arrow(52 * i + 20, 10, 52 * i + 39, 29, O, 2))
+      )
+    },
     'Normal strength',
   ),
   40: pic(
     'Height samples',
-    'Local slopes',
-    'The difference between neighboring heights controls which way the shading normal leans.',
-    (b) =>
-      relief(0) +
-      loop(17, (i) => {
-        const x = 24 + i * 12,
-          h = 23 + 20 * sin(i * 0.69)
-        return b ? arrow(x, 81, x - 17 * cos(i * 0.69), 54) : rect(x, 82 - h, 10, h, color(h / 47))
-      }),
+    'Slope changes direction',
+    'Gold dots mark rising, level and falling areas. Compare the three arrows on the right. A rising slope tilts the normal left. The base mesh stays flat.',
+    (b) => {
+      const y = (i: number) => 98 - 62 * Math.exp(-((i - 6) ** 2) / 9)
+      const x = (i: number) => 24 + i * 16
+      return (
+        loop(13, (i) =>
+          rect(x(i) - 7, y(i), 14, 113 - y(i), b ? '#39395b' : color(0.15 + (0.81 * (107 - y(i))) / 78), 2),
+        ) +
+        plot(13, (i) => [x(i), y(i)], V, 2) +
+        line(16, 115, 224, 115, S, 3) +
+        loop(3, (j) => {
+          const i = 3 + 3 * j,
+            k = (y(i + 1) - y(i - 1)) / 32,
+            l = Math.hypot(1, k)
+          return (
+            (b ? arrow(x(i), y(i), x(i) + (31 * k) / l, y(i) - 31 / l, C, 3) : '') +
+            dot(x(i), y(i), 4, O) +
+            text(x(i), 132, ['Rise', 'Peak', 'Fall'][j], W, 11)
+          )
+        })
+      )
+    },
   ),
   41: pic(
-    'Flat silhouette',
-    'Displaced points',
-    'Surface points move up and down along the original normal. The outline follows the height field.',
-    (b, p) =>
-      relief(b ? 31 * p : 0) +
-      loop(17, (i) => dot(20 + i * 12.5, 83 - (b ? 31 * p * cos((i * pi) / 2) : 0), 3, O)),
+    'Flat mesh',
+    'Displaced mesh',
+    'Raise the displacement and compare the gold vertices with the dashed starting contour. Both the mesh and its outer edge move.',
+    (b, p) => {
+      const y = (i: number) => 74 - (b ? p * 34 * cos((i * pi) / 2) : 0)
+      return (
+        plot(
+          19,
+          (i) => (i === 0 ? [20, 119] : i === 18 ? [220, 119] : [20 + (i - 1) * 12.5, y(i - 1)]),
+          S,
+          1.3,
+          '#423774',
+        ) +
+        loop(16, (i) => {
+          const x = 20 + i * 12.5
+          return (
+            line(x, 119, x, y(i), S, 1.1) +
+            line(x, 119, x + 12.5, y(i + 1), S, 1.1) +
+            line(x, 74, x + 6, 74, W, 1.2)
+          )
+        }) +
+        plot(17, (i) => [20 + i * 12.5, y(i)], V, 3) +
+        loop(17, (i) => dot(20 + i * 12.5, y(i), 3.1, O)) +
+        (b && p > 0.1 ? loop(7, (i) => arrow(45 + 25 * i, 74, 45 + 25 * i, y(2 + i * 2), C, 1.8)) : '')
+      )
+    },
     'Height',
   ),
   42: pic(
     'Flat UV lookup',
-    'Height intersection',
-    'The view ray first hits the top plane, then walks through the height map to pick a shifted texture sample.',
-    (b, p) =>
-      line(15, 59, 225, 59, S, 1) +
-      path('M15 65H76V107H205V65H225', V, 4) +
-      arrow(93 - (58 * p * 47) / 48, 12, b ? 93 + 58 * p : 93, b ? 107 : 59, O) +
-      dot(93, 59, 4, C) +
-      (b ? arrow(93, 117, 93 + 58 * p, 117, C) : ''),
+    'Recessed lookup',
+    'Follow the gold view ray to the cyan entry. The right view continues through the empty layers to the pink hit. The bracket measures how far the texture lookup shifts.',
+    (b, p) => {
+      const dx = 76 * p,
+        x = 96 + dx
+      return (
+        solid('M12 52H79V104H194V52H228V134H12Z', '#47416b') +
+        path('M12 52H79V104H194V52H228', V, 3) +
+        loop(6, (i) => line(82, 52 + i * 8.6, 191, 52 + i * 8.6, S, 0.7)) +
+        line(12, 52, 228, 52, C, 1.3) +
+        arrow(96 - (dx * 36) / 52, 16, 96, 52, O, 2.8) +
+        (b
+          ? line(96, 52, x, 104, O, 2.5) +
+            loop(5, (i) => dot(96 + (dx * (i + 1)) / 6, 52 + (52 * (i + 1)) / 6, 2.5, W)) +
+            dot(x, 104, 4.7, P) +
+            path(`M96 115V126M96 121H${x}M${x} 115V126`, C, 2)
+          : line(96, 52, 96, 104, S, 1.8)) +
+        dot(96, 52, 4.7, C) +
+        dot(96, 52, 2.2, B)
+      )
+    },
     'Viewing angle',
+    (p) => Math.round((Math.atan((76 * p) / 52) * 180) / pi) + '°',
   ),
   43: pic(
     'Coarse triangle',
@@ -256,22 +316,29 @@ export const materials: Plates = {
     'Left patch roughness',
   ),
   47: pic(
-    'Dense source',
-    'Baked normals',
-    'Increase the number of samples across the flat target. Each ray records the ridge orientation in one texel. Sparse samples can miss entire slopes.',
+    'Dense source · projection rays',
+    'Reconstructed light above the map',
+    'Start at four texels. All four samples land in matching troughs, so the strip loses the ridges. Increase resolution to recover their alternating slopes.',
     (b, p) => {
-      const n = 4 + Math.round(p * 26)
-      const w = 200 / n
+      const n = 4 + Math.round(p * 26),
+        w = 200 / n
       return (
-        relief(24) +
         loop(n, (i) => {
-          const x = 20 + (i + 0.5) * w
-          const phase = ((x - 20) * pi) / 25
-          return b
-            ? rect(x - w / 2, 115, w, 13, encodedNormal((24 * pi * sin(phase)) / 25), 0)
-            : arrow(x, 115, x, 83 - 24 * cos(phase), C, 1)
+          const x = 20 + (i + 0.5) * w,
+            phase = ((x - 20) * pi) / 25
+          const y = 76 - 23 * cos(phase)
+          const k = (23 * pi * sin(phase)) / 25
+          const lit = Math.max(0, ((1 - k) * 0.7071) / Math.hypot(1, k))
+          return (
+            (b
+              ? rect(x - w / 2, 13, w + 0.1, 22, hue(190, 17 + lit * 66), 0)
+              : arrow(x, 113, x, y, C, 1.4) + dot(x, y, 2.6, O)) +
+            rect(x - w / 2, 114, w + 0.1, 13, b ? encodedNormal(k) : D, 0)
+          )
         }) +
-        line(20, 114, 220, 114, O)
+        group(0, -7, relief(23)) +
+        line(20, 113, 220, 113, O, 2.4) +
+        (!b ? text(120, 27, n + ' rays', C, 14) : '')
       )
     },
     'Bake resolution',
@@ -316,32 +383,63 @@ export const materials: Plates = {
     'Knot strength',
   ),
   50: pic(
-    'Surface bounce',
-    'Subsurface exit',
-    'After scattering inside the material, light can leave at a range of points around its entry point.',
-    (b, p) =>
-      rect(12, 66, 216, 62, '#9b4865', 8) +
-      arrow(45, 18, 98, 66, O) +
-      (b
-        ? loop(5, (i) => {
-            const end = 98 + (i - 1.5) * (8 + 37 * p)
-            return path(`M98 66Q103 ${92 + i * 14} ${end} 66`, P, 1.7) + arrow(end, 66, end + 5, 41, P, 1.5)
-          }) + alpha(0.45, soft(8, oval(102 + 18 * p, 69, 12 + 73 * p, 16, P)))
-        : arrow(98, 66, 150, 18, O)),
+    'Bounce at entry',
+    'Light leaves nearby',
+    'Trace the gold ray to the white entry point. Pink paths scatter below the surface and reappear at separate exits. The radius spreads the exits in this simplified cross-section.',
+    (b, p) => {
+      const x = 112
+      return (
+        rect(12, 62, 216, 66, '#7c3459', 8) +
+        loop(4, (i) => line(19, 81 + 12 * i, 221, 81 + 12 * i, '#98456a', 1)) +
+        rect(12, 61, 216, 8, '#ca6980', 3) +
+        (b
+          ? alpha(0.75, soft(5, oval(x, 65, 13 + 78 * p, 6, P))) +
+            loop(4, (i) => {
+              const dx = (i < 2 ? -1 : 1) * (i % 2 === 0 ? 1 : 0.5) * (17 + 70 * p)
+              const depth = i % 2 === 0 ? 114 : 88
+              return (
+                path(
+                  `M112 63L${112 + 0.36 * dx} ${depth - 9}L${112 + 0.63 * dx} ${depth}L${112 + dx} 63`,
+                  P,
+                  2,
+                ) +
+                dot(112 + 0.63 * dx, depth, 2.4, W) +
+                dot(112 + dx, 63, 3.8, P) +
+                arrow(112 + dx, 63, 112 + 1.12 * dx, 32, P, 2.3)
+              )
+            })
+          : arrow(x, 63, 173, 15, O, 2.8)) +
+        arrow(51, 15, x, 63, O, 2.8) +
+        dot(x, 63, 4.2, W)
+      )
+    },
     'Scatter radius',
+    (p) => ((17 + 70 * p) / 17).toFixed(1) + '×',
   ),
   51: pic(
-    'Opaque slab',
-    'Transmitting slab',
-    'The opaque slab stops the beams. On the right, the outgoing brightness indicates the fraction of light that gets through.',
-    (b, p) =>
-      rect(92, 14, 52, 112, b ? '#396072' : S, 5) +
-      loop(
-        5,
-        (i) =>
-          arrow(18, 34 + i * 18, 91, 34 + i * 18, O) +
-          (b ? alpha(p, arrow(92, 34 + i * 18, 222, 34 + i * 18, O)) : ''),
-      ),
+    'Opaque reference',
+    'Transmitted fraction',
+    'Compare the incoming and outgoing gold beams. The meter shows the transmitted fraction for this one-pass model. The remainder may be absorbed or reflected.',
+    (b, p) => {
+      const f = b ? p : 0
+      return (
+        solid('M95 27L108 16H158L145 27Z', b ? C : S) +
+        solid('M145 27L158 16V90L145 101Z', b ? '#398ba7' : '#4c597a') +
+        rect(95, 27, 50, 74, b ? '#286580' : S, 0) +
+        (b ? path('M98 39L108 29M130 98L142 86', C, 2) : '') +
+        loop(3, (i) => {
+          const y = 44 + 20 * i
+          return (
+            arrow(14, y, 95, y, O, 2.8) +
+            dot(95, y, 3.6, W) +
+            alpha(f, line(95, y, 145, y, O, 2.6) + arrow(145, y, 224, y, O, 2.8) + dot(145, y, 3.6, W))
+          )
+        }) +
+        rect(20, 115, 144, 9, D, 4) +
+        rect(20, 115, 144 * f, 9, O, 4) +
+        text(195, 124, Math.round(f * 100) + '%', W, 14)
+      )
+    },
     'Transmission',
   ),
   52: pic(
@@ -388,37 +486,47 @@ export const materials: Plates = {
     'Viewing angle',
   ),
   56: pic(
-    'Plain fabric',
-    'Fiber sheen',
-    'A soft band of grazing light brings out the folds near their edges.',
+    'Plain folds',
+    'Velvet sheen',
+    'Look for the thin pink light following the turn of each fold. Increasing sheen lifts these grazing edges first, leaving the broad faces dark.',
     (b, p) =>
       loop(5, (i) =>
         group(
           20 + i * 40,
-          16,
-          rect(0, 0, 41, 108, '#752752') +
-            soft(4, rect(3, 0, 12, 106, D)) +
-            (b ? alpha(p, soft(4, rect(28, 1, 7, 105, P))) : ''),
+          0,
+          solid('M0 22Q20 9 40 22V117Q20 130 0 117Z', '#782450') +
+            loop(10, (j) => line(3 + j * 2, 22, 3 + j * 2, 116, `hsl(315 44% ${14 + 1.8 * j}%)`, 2.1)) +
+            path('M0 22Q20 9 40 22 M0 117Q20 130 40 117', '#a9416a', 2) +
+            (b ? alpha(p, soft(3, rect(29, 20, 7, 98, P, 3)) + line(33, 22, 33, 117, '#ffb6cf', 1.8)) : ''),
         ),
       ),
     'Sheen',
   ),
   57: pic(
     'Top reflection',
-    'Two light paths',
-    'The second reflection travels farther inside the film. Thickness changes the phase difference.',
+    'Longer path inside the film',
+    'Vary the thickness. The cyan detour grows between the two interfaces. The waves below compare phase for one wavelength and omit phase shifts at reflection.',
     (b, p) => {
-      const d = 13 + p * 37
+      const d = 9 + 30 * p
       return (
-        rect(24, 62, 192, d, '#45808b') +
-        arrow(57, 16, 101, 62, O) +
-        arrow(101, 62, 145, 16, O) +
+        rect(15, 48, 210, d, '#265873', 0) +
+        line(15, 48, 225, 48, C, 2) +
+        line(15, 48 + d, 225, 48 + d, S, 2) +
+        arrow(53, 9, 92, 48, O, 2.5) +
+        arrow(92, 48, 131, 9, O, 2.5) +
         (b
-          ? path(`M101 62l${d / 2} ${d} ${d / 2} ${-d}`, C) + arrow(101 + d, 62, 145 + d, 16, hue(p * 280))
-          : '')
+          ? path(`M92 48l${d * 0.65} ${d} ${d * 0.65} ${-d}`, C, 2.5) +
+            arrow(92 + 1.3 * d, 48, 131 + 1.3 * d, 9, C, 2.5) +
+            dot(92 + d * 0.65, 48 + d, 3.4, W)
+          : '') +
+        dot(92, 48, 3.5, W) +
+        rect(15, 96, 210, 35, B, 6) +
+        plot(91, (i) => [24 + i * 2.15, 113 + 10 * sin(i * 0.3)], O, 2.1) +
+        (b ? plot(91, (i) => [24 + i * 2.15, 113 + 10 * sin(i * 0.3 - d * 0.12)], C, 2.1) : '')
       )
     },
     'Film thickness',
+    (p) => ((9 + 30 * p) / 9).toFixed(1) + '×',
   ),
   58: pic(
     'Unlit sign',

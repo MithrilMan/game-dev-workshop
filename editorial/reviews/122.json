@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The sphere moves between the warm and cool probe groups, adopting the corresponding diffuse color at each end while all sample positions stay fixed.",
+      "reason": "The endpoint probe weights swap between 100/0 and 0/100. The sphere moves to the active sample and changes from warm to cool while the two probe positions stay fixed.",
       "version": 1,
-      "fingerprint": "581a5d4e69a319bdc092998fbb3c3fa157b0a7768816dacd0d003695f0388b55",
+      "fingerprint": "57fd65220bca59daaa7fe4fc3b07def6786b62d845a4bc33715b1ab66a256e38",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Object position mixes the two sets of diffuse samples. The chapter contrasts the simple color blend with directional probe data and highlights interpolation through walls.",
+      "reason": "Touch and Home/End moved the object to both probe centers on the phone layout. Reset restored a mixed color and two nonzero weights in the one-dimensional blend.",
       "version": 1,
-      "fingerprint": "4b127d4d10ebf67bce7ccae22d7f6ff29f7ea5c2aed870ddcb301c3a593f2058",
+      "fingerprint": "750d0b38df38e5cc57508b5ca9ee3a0d5af4de48b50aed45c6841bdc06944252",
       "reviewed": "2026-12-27"
     },
     "sources": {

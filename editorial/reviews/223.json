@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The initial impact displaces the trees and cube below the reticle. A smaller sideways offset remains halfway through. The final image aligns exactly with the steady view.",
+      "reason": "The displacement plot has a moving time marker. Its decaying oscillations distinguish impact shake from steady camera drift even near a crossing.",
       "version": 1,
-      "fingerprint": "cff15becff4a4fdf8ac4de526ce2435a290fd0fe905ae36ac58488c8dbbcd34e",
+      "fingerprint": "b466d2b70666dbea6706a5b2cb922276277d9b49694e6867174c57a58927cee3",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Scrubbing Time after hit shows an initial offset, a smaller sideways swing and final alignment with the reticle. The railing example explains how actual translation would add parallax.",
+      "reason": "At impact the amber target sits to the right of the crosshair. After one second the reticle is centered and the trace reaches zero.",
       "version": 1,
-      "fingerprint": "4f4487b69215b4219b6dc9725c3a4a31535caf3af1fceac9889f4eb9322d3db8",
+      "fingerprint": "94eb0d3ae74a5170e3d1a5ccc9f48fd20747f611685ca69c8c1306d577d84e5c",
       "reviewed": "2026-12-27"
     },
     "sources": {

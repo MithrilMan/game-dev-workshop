@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The central gap between two incoming shapes aligns with the bright center of the high-contrast contact pose.",
+      "reason": "Approaching sword tips leave a gap. The held contact frame brings them together in silhouette, keeping the burst centred on the tips even at its largest size.",
       "version": 1,
-      "fingerprint": "0fc8206e202c129c481527918745880583d81ba90f4d77aee603e7f9e4654959",
+      "fingerprint": "def6ee570dff44834f15b982a04eba8e7642f9c34094e07b4d8ed7553630731e",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,9 +32,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Expanding the impact mark increases its visual emphasis around a fixed point. Holding the frame allows inspection without flashing or changing playback timing.",
+      "reason": "Phone taps and Home/End resized the burst around a stationary contact point. Reset returned to the intermediate burst without playing a flashing sequence.",
       "version": 1,
-      "fingerprint": "6a2ebd953d1775052d786378e92f4383f43311083a5e513f4405e7cd3e178bf6",
+      "fingerprint": "44df0e34cbe0d14b99590a68a076546c0b80ebbdafcfce79573699393a27bb0a",
       "reviewed": "2026-12-27"
     },
     "study": {

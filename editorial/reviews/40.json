@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The cyan arrows lean left on rising sample runs, stand nearly upright around the crests and lean right on falling runs, separating slope from height.",
+      "reason": "The rise, peak and fall use the same height profile. The arrows point left, straight up and right respectively, illustrating the slope calculation separately from the flat base.",
       "version": 1,
-      "fingerprint": "5ccbe950fe4c4c1b2709b136fb1f18315f8fce025f8e85fa07f1d9b62424e4af",
+      "fingerprint": "6ad65f1b024302ffdc58da3a273bcd77057a8e9c8cb34cfec19f48fb82dfd607",
       "reviewed": "2026-12-27"
     },
     "interaction": {

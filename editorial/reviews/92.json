@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The hard cyan edge at the shore becomes a gradual fade as the distance setting rises. Water farther from the sloping bank keeps its color.",
+      "reason": "The fixed 10 cm column makes it possible to read the depth fade without guessing the slope. A hard edge retains all the water color while the 40 cm fade leaves 25% there.",
       "version": 1,
-      "fingerprint": "99ecdcd24cbf10f4893f15b0d8d1d287d8939e85a4b3ca443541bb1112d51b11",
+      "fingerprint": "9ba41fd835d298c27b73e86b1fbb3cd84b855a0e508ffa021e25e2b1c948e412",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Fade distance widens the transition without moving the bank. The step example explains why the effect depends on visible depth samples and can differ from actual vertical depth.",
+      "reason": "Taps and Home/End on the mobile range switched from no fade to a 40 cm ramp. The gradient spread toward deeper water and reset returned to the intermediate ramp.",
       "version": 1,
-      "fingerprint": "be6ca5269cb782241c36d589e193c72613c103dd39decb93fad54a1da869b3c3",
+      "fingerprint": "fd00b04d186e70c2fcc3bc1aa01381b1513f75cfbde6f32c37e27f2d0c17a0f9",
       "reviewed": "2026-12-27"
     },
     "sources": {

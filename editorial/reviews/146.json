@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The central test hits the blocker. The sparse pair reaches the source edges and the dense fan shows both blocked orange paths and clear turquoise paths.",
+      "reason": "The single central ray ends at the blocker. Two edge samples miss it completely, while 22 samples produce eight blocked paths and fourteen clear ones. The visible fraction reads 64%.",
       "version": 1,
-      "fingerprint": "d3275004bf82693a0afd615fb4cb790bd97c797500e975b587b5f065ca560e8e",
+      "fingerprint": "27e0ea85e7c37a3a981ca4c3437380ea51dd15d4a83cd2ba7fb1dd2d12c54a9a",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Ray count replaces a single blocked test with a mixture of visible and blocked emitter samples. The chair-leg example explains why sparse sampling can miss narrow openings.",
+      "reason": "At 320 px touch and keyboard varied emitter sampling from 2 to 22 rays. The estimated visibility fell from 100% to 64% with unchanged geometry. Reset restored the intermediate sample count.",
       "version": 1,
-      "fingerprint": "7b8232dfe629ba483c3bb2dba455fb643b83c57bfa0ce9fc53df8338d98d1529",
+      "fingerprint": "9d8abc0168d90532a94207669c0beeafbc59d009ae7e08093c845e969564928a",
       "reviewed": "2026-12-27"
     },
     "sources": {

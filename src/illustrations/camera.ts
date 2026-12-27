@@ -49,11 +49,6 @@ const fog = (y: number, c = C) => soft(11, oval(120, y, 137, 33, c))
 const cone = solid('M108 22L42 117H198L132 22Z', '#ffcb614c')
 const sky = (b: boolean) =>
   rect(0, 0, 240, 140, b ? '#754d80' : '#4878ae', 0) + lamp(169, b ? 84 : 34, 16, O) + hill(100, D)
-const axes = path('M25 14V118H219', S, 1)
-const levels = (fn: (x: number) => number) =>
-  '<g shape-rendering="crispEdges">' +
-  loop(20, (i) => rect(20 + i * 10, 33, 10, 74, color(fn(i / 19)), 0)) +
-  '</g>'
 const marks = (offset = 0) => loop(7, (i) => tree(26 + i * 32 - offset, 110, 0.8, i % 2 ? S : V))
 const windowScene = (gain: number, light: number) =>
   rect(12, 13, 216, 114, color(0.14 * gain)) +
@@ -244,14 +239,33 @@ export const camera: Plates = {
     (p) => ['Left', 'Middle', 'Right'][Math.round(2 * p)],
   ),
   205: pic(
-    'Clear view',
-    'Distance haze',
-    'Distant ridges merge into the sky first. The nearby ridge keeps its contrast.',
-    (b, p) =>
-      rect(0, 0, 240, 140, '#b3d6fd') +
-      loop(3, (i) =>
-        alpha(b ? 1 - p * (1 - i * 0.46) : 1, hill(40 + i * 32, ['#465678', '#284b64', '#12273e'][i], i * 2)),
-      ),
+    'Clear valley',
+    'With aerial perspective',
+    'Follow the tower on the far ridge as the air thickens. Its edges stay sharp but lose contrast much faster than the trees in front.',
+    (b, p) => {
+      const skyColor = '#b3d6fd',
+        haze = b ? p : 0
+      return (
+        rect(0, 0, 240, 140, skyColor) +
+        dot(55, 30, 16, '#fff6d8') +
+        alpha(
+          1 - haze,
+          solid('M0 83L72 30 104 57 161 40 185 40 240 72V140H0Z', '#475775') +
+            path('M165 42V23H181V42M165 23V19M173 23V19M181 23V19', '#475775', 4, '#475775'),
+        ) +
+        alpha(
+          1 - haze * 0.6,
+          hill(82, '#284b64', 2) + loop(4, (i) => tree(62 + i * 13, 91, 0.65, '#284b64')),
+        ) +
+        alpha(
+          1 - haze * 0.09,
+          hill(125, '#10293b', 1) +
+            tree(26, 133, 1.9, '#12273e') +
+            tree(199, 131, 1.45, '#12273e') +
+            tree(219, 133, 1.05, '#12273e'),
+        )
+      )
+    },
     'Haze',
   ),
   206: pic(
@@ -269,10 +283,27 @@ export const camera: Plates = {
     'Volume radius',
   ),
   208: pic(
-    'Lit surface only',
-    'Scattered light',
-    'The pool on the ground is visible in both views. Haze makes the path to the lamp visible too.',
-    (b, p) => rect(105, 16, 30, 7, W) + oval(120, 117, 78, 9, O) + (b ? alpha(p, cone) : ''),
+    'Clear air',
+    'Scattering toward the eye',
+    'Keep the ground illumination fixed. In hazy air, some light changes direction before reaching the floor. Follow the cyan path from the marked point to the observer.',
+    (b, p) => {
+      const amount = b ? p : 0
+      return (
+        rect(14, 113, 212, 11, D) +
+        oval(89, 113, 63, 7, O) +
+        rect(72, 14, 34, 7, W) +
+        alpha(
+          amount,
+          solid('M72 21H106L152 113H26Z', '#ffd57488') +
+            loop(22, (i) => dot(89 + (noise(i) - 0.5) * (29 + i * 3.4), 25 + i * 4, 1.6, W)),
+        ) +
+        arrow(89, 24, 89, 109, O) +
+        alpha(amount, arrow(89, 61, 185, 76, C, 3) + dot(89, 61, 5, W) + text(152, 49, 'Scattered', C)) +
+        path('M188 77Q205 60 222 77Q205 94 188 77Z', W, 1.5, D) +
+        dot(205, 77, 5, C) +
+        text(205, 102, 'Eye', W, 10)
+      )
+    },
     'Scattering',
   ),
   209: pic(
@@ -338,12 +369,28 @@ export const camera: Plates = {
     'Shadow weight',
   ),
   214: pic(
-    'Constant density',
-    'Exponential falloff',
-    'The length of each band shows density at that height. Higher falloff leaves mist close to the floor.',
-    (b, p) =>
-      floor + loop(15, (i) => rect(23, 110 - i * 6.6, b ? 188 * Math.exp(-i * 0.38 * p) : 188, 4.4, C, 1)),
+    'Uniform fog',
+    'Density with altitude',
+    'Read the horizontal bars from the ground up. Each equal climb multiplies density by the same fraction. The tower emerges at the top even while the base stays buried.',
+    (b, p) => {
+      const density = (i: number) => (b ? Math.exp(-i * 0.26 * p) : 1)
+      return (
+        hill(104, D) +
+        rect(47, 30, 34, 85, S) +
+        solid('M38 31L64 10 90 31Z', V) +
+        loop(4, (i) => rect(60, 40 + 18 * i, 8, 11, O)) +
+        loop(
+          11,
+          (i) =>
+            alpha(0.82 * density(i), rect(0, 105 - i * 10, 118, 10.3, C, 0)) +
+            rect(132, 106 - i * 10, 91 * density(i), 6, C, 1),
+        ) +
+        text(63, 131, 'Fog layer', W, 10) +
+        text(177, 131, 'Density →', C, 10)
+      )
+    },
     'Falloff',
+    (p) => Math.round(100 * Math.exp(-10 * 0.26 * p)) + '% at the top',
   ),
   215: pic(
     'Cloud outline',
@@ -362,20 +409,25 @@ export const camera: Plates = {
   ),
   216: pic(
     'Short air path',
-    'Through more air',
-    'Lengthen the path. Blue leaves the direct beam faster than red in this simplified three-color sketch, warming the light at the far end.',
+    'Light left in the beam',
+    'Blue scatters out of the direct beam more readily than red. Lengthen the path and compare the surviving channels. The numbers are illustrative, not measured spectra.',
     (b, p) => {
-      const t = b ? p : 0
+      const t = b ? p : 0,
+        end = 98 + t * 107
+      const values = [0.12, 0.4, 2.4].map((k) => Math.exp(-k * t))
       return (
-        lamp(32, 69) +
-        loop(3, (i) =>
-          alpha(
-            Math.exp(-t * [0.12, 0.4, 2.4][i]),
-            line(48, 64 + i * 6, 106 + 100 * t, 64 + i * 6, [P, G, '#5895fc'][i], 3),
-          ),
-        ) +
-        loop(Math.round(t * 6), (i) => arrow(73 + i * 22, 76, 91 + i * 22, i % 2 ? 111 : 29, '#5895fc')) +
-        dot(110 + t * 100, 70, 12, 'rgb(246,' + (244 - 54 * t) + ',' + (255 - 164 * t) + ')')
+        lamp(23, 47) +
+        loop(3, (i) => alpha(values[i], line(38, 40 + 7 * i, end, 40 + 7 * i, [P, G, '#649fff'][i], 4))) +
+        loop(Math.round(t * 5), (i) => arrow(55 + i * 26, 54, 67 + i * 26, i % 2 ? 18 : 78, '#649fff')) +
+        dot(end + 8, 47, 14, 'rgb(' + values.map((v) => Math.round(255 * v)).join(',') + ')') +
+        loop(
+          3,
+          (i) =>
+            text(19, 95 + 16 * i, 'RGB'[i]) +
+            rect(35, 87 + 16 * i, 143, 8, D) +
+            rect(35, 87 + 16 * i, 143 * values[i], 8, [P, G, '#649fff'][i]) +
+            text(204, 95 + 16 * i, Math.round(100 * values[i]) + '%', W, 10),
+        )
       )
     },
     'Extra path length',
@@ -490,31 +542,53 @@ export const camera: Plates = {
     'Object speed',
   ),
   223: pic(
-    'Steady camera',
+    'Fixed crosshair',
     'Damped impulse',
-    'Scrub the impact. The entire scene oscillates relative to the stationary crosshair and then settles.',
-    (b, p) =>
-      group(
-        b ? 27 * sin(p * 27) * (1 - p) * Math.exp(-p) : 0,
-        b ? 20 * cos(p * 21) * (1 - p) * Math.exp(-p) : 0,
-        ruins(),
-      ) + path('M106 68H134M120 54V82', W, 2),
+    'Scrub through one second after impact. The crosshair stays fixed as the target swings past it. The graph below tracks horizontal displacement, including the returns through zero.',
+    (b, p) => {
+      const delta = (t: number) => (b ? Math.cos(22 * t) * (1 - t) ** 2 : 0)
+      return (
+        rect(4, 4, 232, 82, B) +
+        group(
+          40 * delta(p),
+          0,
+          loop(5, (i) => rect(46 + 36 * i, 17, 3, 56, D)) +
+            dot(120, 45, 24, O, 3) +
+            dot(120, 45, 14, O, 2) +
+            dot(120, 45, 5, O),
+        ) +
+        path('M107 45H133M120 32V58', W, 2) +
+        line(14, 112, 226, 112, S, 1) +
+        plot(107, (i) => [14 + 2 * i, 112 - 20 * delta(i / 106)], C, 2) +
+        line(14 + 212 * p, 89, 14 + 212 * p, 135, O, 1) +
+        dot(14 + 212 * p, 112 - 20 * delta(p), 4, W)
+      )
+    },
     'Time after hit',
+    (p) => p.toFixed(2) + ' s',
   ),
   224: pic(
-    'Instant tracking',
-    'Camera catches up',
-    'The amber target changes position immediately. The view center follows a curved approach in time.',
+    'Snap to target',
+    'Gradual follow',
+    'The amber target jumps to its new position. The cyan view center closes a fraction of the remaining gap each moment. Compare how far it travels in the first and last quarter.',
     (b, p) => {
-      const x = b ? 177 - 119 * Math.exp(-p * 3) : 177
+      const center = (t: number) => (b ? 189 - 145 * Math.exp(-4 * t) : 189)
+      const x = center(p)
       return (
-        actor(177, 96, 1, O) +
-        rect(x - 43, 29, 86, 75, '#68deee22') +
-        dot(x, 66, 21, C, 2) +
-        arrow(x, 66, 177, 66, W)
+        line(44, 55, 189, 55, D, 2) +
+        rect(x - 34, 20, 68, 70, '#56ded822') +
+        dot(x, 55, 25, C, 2) +
+        path('M' + (x - 10) + ' 55h20m-10 -10v20', C) +
+        dot(189, 55, 8, O) +
+        (b && 189 - x > 13 ? arrow(x + 4, 55, 180, 55, W) : '') +
+        loop(5, (i) => line(44 + 36.25 * i, 99, 44 + 36.25 * i, 113, S, 1)) +
+        line(44, 106, 189, 106, S, 1) +
+        loop(5, (i) => dot(center(i / 4), 106, 4, C)) +
+        text(120, 130, 'Center every 0.25 s', W, 10)
       )
     },
     'Elapsed time',
+    (p) => p.toFixed(2) + ' s',
   ),
   225: pic(
     'Narrow view',
@@ -583,10 +657,22 @@ export const camera: Plates = {
     'Glare position',
   ),
   232: pic(
-    'Clipped highlights',
-    'Compressed highlights',
-    'White steps merge on the left. A smooth compression curve keeps them distinct on the right.',
-    (b, p) => levels((x) => (b ? (x * 4) / (x * 4 + 0.2 + p) : x * 4)),
+    'Clamp to white',
+    'Map to display range',
+    'Each column starts at the same scene value on both sides. Compare the output percentages. Clamping loses all distinction above white. The simple curve on the right trades brightness for highlight separation.',
+    (b, p) =>
+      text(120, 17, 'Scene brightness', O, 10) +
+      loop(5, (i) => {
+        const x = 2 ** (i - 2),
+          out = b ? x / (x + 0.2 + p) : Math.min(1, x),
+          cx = 34 + i * 43
+        return (
+          text(cx, 34, x + '×', O) +
+          rect(cx - 20, 42, 40, 52, color(out), 2) +
+          text(cx, 110, Math.round(out * 100) + '%', W, 10)
+        )
+      }) +
+      text(120, 129, 'Display output', C, 10),
     'Compression',
   ),
   234: pic(
@@ -598,18 +684,28 @@ export const camera: Plates = {
     'Grade amount',
   ),
   236: pic(
-    'Display-limited range',
-    'Extended range',
-    'Raise the peak limit above reference white. More differences survive between the brightest bars. Heights represent brightness, independent of this display.',
-    (b, p) =>
-      axes +
-      loop(7, (i) => {
-        const h = 12 * 1.4 ** i,
-          v = Math.min(33 + (b ? p * 60 : 0), h)
-        return rect(36 + i * 25, 117 - v, 18, v, h > 33 ? O : S)
-      }) +
-      line(23, 84, 219, 84, W, 1),
+    'Limit at reference white',
     'Highlight headroom',
+    'Bars represent brightness relative to a white surface, even on a standard display. Raise the limit to see which highlights separate first. Dark values stay put.',
+    (b, p) => {
+      const ceiling = b ? 1 + 3 * p : 1
+      return (
+        loop(
+          4,
+          (i) =>
+            line(35, 114 - 24 * (i + 1), 222, 114 - 24 * (i + 1), i ? D : W, 1) +
+            text(19, 118 - 24 * (i + 1), i + 1 + '×', W, 10),
+        ) +
+        loop(7, (i) => {
+          const x = [0.2, 0.5, 1, 1.5, 2, 3, 4][i],
+            v = Math.min(ceiling, x)
+          return rect(41 + i * 26, 114 - v * 24, 18, v * 24, x > 1 ? O : C) + text(50 + i * 26, 130, x, W, 10)
+        }) +
+        line(35, 114 - 24 * ceiling, 222, 114 - 24 * ceiling, O, 1)
+      )
+    },
+    'Highlight headroom',
+    (p) => (1 + 3 * p).toFixed(2) + '× white',
   ),
   237: pic(
     'Encoded values',
@@ -635,19 +731,25 @@ export const camera: Plates = {
   238: pic(
     'Linear clipping',
     'Filmic roll-off',
-    'The toe eases out of black. The shoulder flattens near white instead of cutting abruptly.',
-    (b, p) =>
-      axes +
-      plot(
-        91,
-        (i) => {
-          const x = i / 90,
-            k = 4 + 7 * p
-          return [26 + 2 * i, 116 - 99 * (b ? 1 / (1 + Math.exp(-k * (x - 0.44))) : Math.min(1, 1.6 * x))]
-        },
-        O,
-        3,
-      ),
+    'Follow increasing brightness from left to right. The straight response hits a flat ceiling. A filmic response bends gradually near black and white. This example uses a normalized sigmoid.',
+    (b, p) => {
+      const sigmoid = (x: number) => 1 / (1 + Math.exp(-(5 + 7 * p) * (x - 0.45)))
+      const y = (x: number) =>
+        112 - 91 * (b ? (sigmoid(x) - sigmoid(0)) / (sigmoid(1) - sigmoid(0)) : Math.min(1, 1.6 * x))
+      return (
+        path('M22 18V112H222', S, 1) +
+        line(22, 21, 222, 21, S, 1) +
+        text(48, 15, 'White', W, 10) +
+        plot(101, (i) => [22 + i * 2, y(i / 100)], O, 3) +
+        text(120, 130, 'Scene brightness →', W, 10) +
+        (b
+          ? dot(46, y(0.12), 4, C) +
+            text(40, 66, 'Toe', C) +
+            dot(182, y(0.8), 4, C) +
+            text(189, 65, 'Shoulder', C)
+          : text(182, 46, 'Clipped', W))
+      )
+    },
     'Curve slope',
   ),
   239: pic(

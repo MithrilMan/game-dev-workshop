@@ -32,9 +32,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Aperture changes the blur around the sharp sword. The isolated radius image separates near and far regions with a dark in-focus band.",
+      "reason": "Aperture width and focus distance changed the rendered image after resizing. The isolated blur radius retains a dark focused band between the near and far regions.",
       "version": 1,
-      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
+      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At minimum correction the outside of the elbow falls short of the cyan contour. At full correction it fills out while the elbow and wrist markers remain fixed.",
+      "reason": "At zero the white seam cuts across the cyan outer fold. At full correction it reaches that outline without moving either joint or changing the angle between the bones.",
       "version": 1,
-      "fingerprint": "915b03e635f42575aac1ad6d5cc81a84208ffdafedb1d30da2493601a61c757b",
+      "fingerprint": "6cf1d04ac8bdcdc7e2782e403ee0b8a156ac2bbbddae19af015976af88b3ecb9",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Correction fills the bent sleeve without moving the wrist. The chapter describes the manual amount as a stand-in for a pose-driven adjustment and warns about overlapping shapes.",
+      "reason": "The Correction range changed the sleeve silhouette independently of the skeleton. Touch and keyboard reached both limits, and reset brought the seam back between the outlines.",
       "version": 1,
-      "fingerprint": "542f3fca6c87963471fee91185a78bf9887d51501fc3ee59e99d20c2e97b4222",
+      "fingerprint": "c3f6d1a19d2461317a67bc6fac30c93ea3c51ab0760714ea4621f53d0d18fac6",
       "reviewed": "2026-12-27"
     },
     "sources": {

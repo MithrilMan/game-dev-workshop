@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "With identical bevel geometry the weighted arrows approach the vertical top normal and horizontal side normal at their respective ends.",
+      "reason": "The bevel endpoints are in the same positions on both housings. Only the gold joint normals rotate toward the cyan directions of the larger faces, separating weighting from a geometry edit.",
       "version": 1,
-      "fingerprint": "8996cfa45ff8b2cb11f1e657fc75bc98c6179a79757bef6329bbc3452c8213a3",
+      "fingerprint": "55e606537b7b743a63deface8fc94b13d0220559cd8c61529327abd664dfe12d",
       "reviewed": "2026-12-27"
     },
     "interaction": {

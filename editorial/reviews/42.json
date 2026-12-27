@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "A perpendicular ray gives no lateral shift. The oblique ray passes the same cyan entry point and lands farther along the recessed bottom, with the offset marked below.",
+      "reason": "At normal incidence the floor hit aligns with the cyan entry. The 56° view moves the pink hit across the recess, and the bracket measures the horizontal offset from the same entry.",
       "version": 1,
-      "fingerprint": "9e5ac43fad2e3f53e5482071ed5180dba434e11ace4766ad2c65843d318ecf1e",
+      "fingerprint": "ea2d7fedef013c69987b830e6b86d70938d4bbae8d65580e0df42d9baa6c681a",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Tilting the view separates the entry point from the sample on the recessed floor. The exercise isolates the lookup offset and the chapter explains the fixed outer silhouette and separate light search.",
+      "reason": "The keyboard sweep from 0° to 56° lengthened the offset bracket while five intermediate samples followed the ray through the depth layers. Reset worked at 320 and 1240 px.",
       "version": 1,
-      "fingerprint": "2758a435122cb5c494af238426ad19795a42121908d5b385659797cebb191cd2",
+      "fingerprint": "d9ab8073349c123223a654325ac486dcd9168ef4c2cc7597b8b2b411f831ea77",
       "reviewed": "2026-12-27"
     },
     "sources": {

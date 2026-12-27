@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At four samples the rays hit matching troughs and the stored row is uniform. At higher counts alternating slopes produce different normal colors on the flat target.",
+      "reason": "At four texels every projection lands in a trough. The resulting map and light are uniform. At thirty texels the sampled slopes recover the alternating bright and dark bands.",
       "version": 1,
-      "fingerprint": "6cbdbe20caa4f8d4fb3777ff0e5037409b60d9e5f57ddc46ee0d039f1f82b6e6",
+      "fingerprint": "bb761728cda902e3651e7394d45307390dead7b73742bdf666000cb260d2149f",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,9 +32,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Bake resolution changes the number and spacing of actual samples of the drawn ridge. The low setting demonstrates aliasing in a one-dimensional normal bake.",
+      "reason": "Home, End and Reset selected 4, 30 and 24 samples in the one-dimensional bake. The ray count, normal strip and resulting light changed together on both phone and desktop layouts.",
       "version": 1,
-      "fingerprint": "fb4fdd76d68efb4e8f4d048161ebfaa19af07cdc6e754ac9c3875f845f924fb2",
+      "fingerprint": "ae4d0142655ba8b0639205873b4f5d525f50d7fcebc39ec313577ce2240b46c0",
       "reviewed": "2026-12-27"
     },
     "study": {

@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero the two rows of normals agree. At full detail neighboring strokes tilt independently while following the same large wave.",
+      "reason": "The gold normals stay attached to the original wave. The cyan tips match at zero detail and visibly diverge at full detail while the white bases and silhouette stay put.",
       "version": 1,
-      "fingerprint": "e629e1f594b0145e8c21c54b6c9a56b34b2b59317f260630fb87bd684d176317",
+      "fingerprint": "668fff045ee9ea346488edcf922cc52b22f1058af3761491d3cc7451f0bcbfaf",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Reducing Detail to zero restores the base wave. The neutral-map experiment clarifies that the strokes represent directional perturbations and do not move surface geometry.",
+      "reason": "Verified both touch and Home/End at phone width. The detail control changes local direction on the same broad curve and reset brings the arrows back to partial tilt.",
       "version": 1,
-      "fingerprint": "ae2dea8ce0576b4d3f7a55eea2bd28e89f46a8ff3d56b279adf2dd1af969a74a",
+      "fingerprint": "f72c73a58b85adc98a9682a22e96e6b8ad948cca1089412f94f3f92e2e75e416",
       "reviewed": "2026-12-27"
     },
     "sources": {

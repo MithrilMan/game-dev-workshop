@@ -32,16 +32,16 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "With reduced motion, keyboard input changes the population controls and wind after the offline update. Check announcement timing across the interactive examples with a screen reader.",
+      "reason": "Under reduced motion, birth rate, lifetime and wind responded on both layouts. The second lab also accepted emission and lifetime changes. Live announcement timing remains untested.",
       "version": 1,
-      "fingerprint": "6a273dc3ce0e0d5a9aab1076afae194a11c7b4d64a510d9a5ead0529be0a65f8",
+      "fingerprint": "65ddde7d780818e5b94125285d59e5a1b2a7be6c82b8c7a36cb3dece0d8e97cb",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "With reduced motion the spark cloud stays paused while lifetime and birth rate change its extent. Wind displaces older particles in the emission view.",
+      "reason": "The paused spark field still responded to birth rate, lifetime and wind after resizing. The isolated emission view changed with the camera under reduced motion.",
       "version": 1,
-      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
+      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
       "reviewed": "2026-12-27"
     }
   }

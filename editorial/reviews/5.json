@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At minimum a warm central arch competes with two strong purple ones. At maximum the flanking arches dim and a bright central marker concentrates the contrast.",
+      "reason": "The three doorways have equal contrast at zero. At maximum the side doors recede into the masonry as a lit floor path and a diamond draw the eye toward the same central opening.",
       "version": 1,
-      "fingerprint": "2d03ed114093ee8b2c90a3b4494ec5572d43bd250d325d8735d4c8294e0374ed",
+      "fingerprint": "1668960c0690a10ff4d136eca16fb29ca8b5b84437e12e3bed21144758325ab2",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing Emphasis shows how dimming the neighboring doors helps the center read at a glance. The locked-door example separates visual prominence from the action a player needs.",
+      "reason": "Emphasis responded to Home and End on the 320 and 1240 px layouts. The route and competing portals changed together without moving any entrance. Reset restored the original balance.",
       "version": 1,
-      "fingerprint": "3893c49aaf030980247f36c4c74fc3a89eb114a937e2a50692cf15c5e8506485",
+      "fingerprint": "d8f5d4c7a48d3bb0a49ef91e9e9aa4160b13d7a0100332f48ed536d04d6e9043",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "The transmission mask keeps the sword in the clear central region. Darkening the outer foliage changes focal emphasis without moving the subject.",
+      "reason": "After resizing offline, the vignette comparison again darkened the periphery around a clear sword. The isolated transmission pattern has a bright center with dark corners.",
       "version": 1,
-      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
+      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
       "reviewed": "2026-12-27"
     }
   }

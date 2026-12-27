@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero shift the hand falls short. At full shift it reaches the amber target while both foot markers stay planted.",
+      "reason": "The arm alone stops short of the target. At maximum shift the hand reaches the gold ring, while the two knees adjust over unchanged foot anchors.",
       "version": 1,
-      "fingerprint": "53eb6d3dd473937b0bdc5b27afb4a73069b63fc8458ae9f0df1031e88a3a1577",
+      "fingerprint": "7ea23b04089ea12cfc7ebd23b6a03aa706b6a7fda7926d5869c13c798ab763ab",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Body shift closes the gap to the target without moving either foot. The text explains how bent knees and ankles can preserve actual limb lengths in a full solve.",
+      "reason": "Tapping both ends at 320 px and pressing Home/End at 1440 px closed the pink reach gap by moving the hips and shoulder. Reset reopened a small gap.",
       "version": 1,
-      "fingerprint": "b2103708334ce9620fd52849b4a41931e97504f83b5cd78d7f7255764ca78b2f",
+      "fingerprint": "38e8f714b92ec696ffa804fb0ab62b924bf45d3faa20eab509b07b71521d1bdc",
       "reviewed": "2026-12-27"
     },
     "sources": {

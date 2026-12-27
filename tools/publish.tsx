@@ -56,7 +56,7 @@ function lessons(items: typeof entries) {
 }
 const list = []
 for (const path of [...routes, '/404/']) {
-  const { item, title, description } = page(path)
+  const { item, title, description, learning } = page(path)
   const canonical = origin + (item?.path ?? path)
   const name = escape(
     [title, item?.acronym ? '(' + item.acronym + ')' : ''].join(' ').trim() + ' · Game Dev Workshop',
@@ -78,9 +78,11 @@ for (const path of [...routes, '/404/']) {
         base +
         (path === home
           ? '/art/observatory.webp">'
-          : item?.study
-            ? '/studies/' + item.id + '.webp">'
-            : '/art/far-1000.webp">')
+          : learning?.course
+            ? '/studies/' + learning.course.image + '.webp">'
+            : item?.study
+              ? '/studies/' + item.id + '.webp">'
+              : '/art/far-1000.webp">')
       : '',
     item
       ? '<script type="application/ld+json">' +

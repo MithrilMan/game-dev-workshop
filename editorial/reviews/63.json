@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The object moves relative to the background grid. At both ends its local stripe inset is fixed, while the world stripes line up with the vertical grid.",
+      "reason": "The gold stripe rides between the bolts on the left block. On the right it remains aligned with the stationary pointer at both ends of the travel, exposing the coordinate difference.",
       "version": 1,
-      "fingerprint": "7e253848886b49d0588e52a2a71858a9d89d0bf0c66c929e2bcc87a14e9c0755",
+      "fingerprint": "764e3c2f363732ff1b5ca458ad2914c0a4103a794d4b221f1d48c5e848181ccf",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Sliding the block separates the stripes following its local origin from those registered to the background grid. The tide mark and inventory number illustrate when each frame is useful.",
+      "reason": "The keyboard moved both blocks across the same grid at 320 and 1240 px. I could follow the world stripe from the right edge to the left edge of the moving block, then reset it.",
       "version": 1,
-      "fingerprint": "d31b77353ac3c6c076187c521e048437076c516386f92248afe364ba76367d12",
+      "fingerprint": "b0ad98ae52a17988f77d17eabc04e7e2123cbf317ceb75b4a62ba582bab52d02",
       "reviewed": "2026-12-27"
     },
     "sources": {

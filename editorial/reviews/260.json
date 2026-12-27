@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Four samples lie inside the low-setting triangle. At the opposite limit two lie inside even though the single center sample misses it.",
+      "reason": "The single center sample and four simultaneous tests use the same diagonal. Each panel includes a count and a resolved color patch.",
       "version": 1,
-      "fingerprint": "369430743859471cc6c42d0a1cec2c6994d5d9f4389cb12f7230abfede1d3514",
+      "fingerprint": "656bd948f6b5331579b6cfa91d54568e50ad91c3a11db220f246392d4ce31020",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Edge position lets the reader count covered dots and compare the fraction with one center test. The chapter describes the enlarged equal-weight example and the limits of real sample patterns on thin geometry.",
+      "reason": "The center test changed from full coverage to none. The four-test patch went from three hits to one, with intermediate color retained.",
       "version": 1,
-      "fingerprint": "0169ca70b893a54e515879761be1fc40395dc782d562cc6d53493f64eec39521",
+      "fingerprint": "31cfe4e7b3ab698733f776e24e599b7f19ad598feb0b85d3f8e8a38ad83e4309",
       "reviewed": "2026-12-27"
     },
     "sources": {

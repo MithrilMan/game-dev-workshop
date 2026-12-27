@@ -87,7 +87,6 @@ header.front {
   pointer-events: none;
 }
 .eyebrow,
-.trail small,
 .sceneLabel {
   display: flex;
   gap: 8px;
@@ -245,94 +244,6 @@ header.front {
 .shelfTitle a:hover,
 .welcome a:hover {
   color: var(--ink);
-}
-.trails {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: clamp(14px, 1.4vw, 22px);
-  align-items: start;
-}
-.trail {
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  overflow: hidden;
-  background: var(--panel);
-}
-.trail button {
-  position: relative;
-  isolation: isolate;
-  display: flex;
-  width: 100%;
-  height: 100%;
-  aspect-ratio: 1.35;
-  align-items: end;
-  text-align: left;
-  padding: clamp(12px, 1.4vw, 26px);
-  justify-content: space-between;
-  color: #fff;
-  line-height: 1.13;
-  font-family: Space, sans-serif;
-  font-weight: 640;
-  letter-spacing: -0.04em;
-  font-size: clamp(19px, 1.7vw, 32px);
-}
-.trail button:focus-visible {
-  outline-offset: -4px;
-}
-.trail button img,
-.trail button:after {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  z-index: -1;
-}
-.trail button:after {
-  content: '';
-  background: linear-gradient(0deg, #070919fa, #09081770 40%, transparent 70%);
-}
-.trail button > svg {
-  margin-bottom: 3px;
-}
-.trail button:hover:after,
-.trail button[aria-expanded='true']:after {
-  background: linear-gradient(0deg, #3b2060, #291a5270 46%, transparent 78%);
-}
-.trail button[aria-expanded='true'] > svg {
-  transform: rotate(90deg);
-}
-.trail small {
-  font-family: Inter, sans-serif;
-  font-size: 11px;
-  color: #e8e0ff;
-  margin-bottom: 8px;
-  letter-spacing: 0.08em;
-}
-.trail small svg {
-  width: 15px;
-  height: 15px;
-}
-.trail ol {
-  padding: 0 14px;
-  margin: 0;
-  list-style: none;
-}
-.trail li a {
-  padding: 12px 0;
-  font-size: 14px;
-  border-bottom: 1px solid var(--line);
-}
-.trail li:last-child a {
-  border: none;
-}
-.trail li small {
-  margin: 0;
-  color: var(--accent);
-}
-.trail li svg {
-  margin-left: auto;
-  width: 14px;
 }
 .exploreMore,
 .duo {
@@ -506,12 +417,6 @@ header.front {
   #scene-note a {
     justify-content: space-between;
   }
-  .trails {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .trail button {
-    font-size: 21px;
-  }
   .front .search kbd {
     display: none;
   }
@@ -552,27 +457,6 @@ header.front {
   .shelfTitle h2 {
     font-size: 24px;
   }
-  .trail button {
-    aspect-ratio: 0.96;
-    padding: 12px;
-    font-size: 19px;
-    gap: 1px;
-  }
-  .trail button > svg {
-    width: 15px;
-  }
-  .trail small {
-    font-size: 10px;
-    gap: 4px;
-  }
-  .trail li a {
-    flex-wrap: wrap;
-    gap: 3px;
-    font-size: 13px;
-  }
-  .trail li svg {
-    display: none;
-  }
   .suggestions {
     gap: 8px;
     font-size: 11px;
@@ -582,15 +466,8 @@ header.front {
   }
 }
 @media (max-width: 365px) {
-  .trail button {
-    font-size: 17px;
-    padding: 9px;
-  }
   .shelfTitle a svg {
     display: none;
-  }
-  .trails {
-    gap: 8px;
   }
 }
 #scene-note:has(a) {

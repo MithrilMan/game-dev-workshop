@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Three named surface records feed a later lighting result. The normal view and depth bands remain recognizable at both intensity extremes.",
+      "reason": "Color, normal and depth images are repeated as small inputs pointing at the later lighting result. They remain distinct from the intensity control.",
       "version": 1,
-      "fingerprint": "bc83863386640ad1079d8617aa783af17a91520068e69d86deb3418e64e9eeab",
+      "fingerprint": "dfa205c8e9d1d7949df17c64d3817fba3e7f5f871d4973b1aa047c1bec3e9e46",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,9 +32,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing light intensity brightens the resolved sphere without modifying the stored surface records. This isolates the lighting step within a frame.",
+      "reason": "The lit sphere darkened at zero and brightened at full strength. All three buffer images stayed constant as the light changed.",
       "version": 1,
-      "fingerprint": "486cbf3d668b9841935327b851bef7ae8826026a1f19d7b625b279a2f22f1deb",
+      "fingerprint": "970578dd782155086f077eff892078a1f144bbeb3b0df05d9835968f96323c41",
       "reviewed": "2026-12-27"
     },
     "study": {

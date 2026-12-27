@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The two straight rows coincide at rest. With the elbow bent, violet points stay on the upper arm and cyan points rotate with the forearm across graded weights.",
+      "reason": "The straight sleeve shows a violet-to-cyan transition across the elbow. At 67° its ribs fan out on the outside of the bend, with both end sections following their own bones.",
       "version": 1,
-      "fingerprint": "b31154999113ca6162377e9b8f4f4501e5b8702b948af1fb4612deb84b9c3dd3",
+      "fingerprint": "f2621c16364485933cf51635309d75560b8b0cd97763f75b77213f4de56037b0",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Elbow bend reveals how different weights follow each bone. The lesson explicitly distinguishes the drawn progression of angles from linear blending of transformed positions.",
+      "reason": "Tapping the phone slider ends and pressing Home/End on desktop bent the forearm while the violet rows stayed fixed. Reset recovered the smaller bend.",
       "version": 1,
-      "fingerprint": "d9e2edc9140bcbafe5e450d37d20193c5d654830c55c1af071a4b48830278e9b",
+      "fingerprint": "10bf7729f5e8a8a9d1425f1379ad108398cec67e3b4fcdafa30a5e52d18c450c",
       "reviewed": "2026-12-27"
     },
     "sources": {

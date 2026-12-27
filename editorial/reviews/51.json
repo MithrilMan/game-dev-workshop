@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "No beam emerges at zero transmission. As the transmitted fraction rises the five outgoing paths brighten while the opaque reference stops every beam.",
+      "reason": "Zero transmission stops the beams at the front of both slabs. At 100% the right slab passes all three beams and the meter is full, illustrating one pass through the material.",
       "version": 1,
-      "fingerprint": "6205522d71234bded6beaadbaa30062e3e8178b593631283a756920d74211b3c",
+      "fingerprint": "5d1792e97910857f3975a13eb97f66cc675c49ef8edcd9ebbd540eaa752c631f",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Varying Transmission changes how much of each beam emerges at the far side. The lesson explicitly leaves repeated internal reflections and wavelength-dependent absorption outside the simplified beam.",
+      "reason": "The 320 and 1240 px controls drove the outgoing beams and meter through 0%, 100% and the 76% reset value. Incoming beams remained unchanged throughout.",
       "version": 1,
-      "fingerprint": "c38f0d22034c4079666eebb423cedd7a8e1bc77aa89e952e9c0122064284fb58",
+      "fingerprint": "7a734cafe0a544cb51bf77fd12fb7349c2789e91c6ef4001e5d398410a491690",
       "reviewed": "2026-12-27"
     },
     "sources": {

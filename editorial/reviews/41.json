@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The two rows of points coincide at zero height. At full height alternating peaks and troughs carry the marked sample points along the displaced outline.",
+      "reason": "At zero the upper mesh edges coincide. At full displacement the gold vertices and connecting triangles move above and below the dashed line, visibly changing the silhouette.",
       "version": 1,
-      "fingerprint": "89881b0144ffbb0a30c58e1cb2392b560d70a3cd003e42820cd152bbb7fa74b6",
+      "fingerprint": "f19194e77a3bac08379c373ddfad47c4a6567cb4f222a81bbbaacaa22aa210d3",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Raised rays pass above the tile when seen in profile. The method describes the actual change to vertex positions.",
+      "reason": "The height control flattened and then displaced the right mesh with Home and End at phone and desktop sizes. Reset brought back the smaller peaks. The left mesh stayed flat.",
       "version": 1,
-      "fingerprint": "924ce4490b4dc266b23154c8e8ea6af092d9d530b232bd4f67f2611394959a67",
+      "fingerprint": "455a68fcb9bb0884fd0e0b63901185eb56127cf97b813d06688c2cea55f43b50",
       "reviewed": "2026-12-27"
     },
     "sources": {

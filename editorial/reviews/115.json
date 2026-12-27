@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero sky intensity the sheltered sphere matches the sun-only panel. At full intensity cool fill arrives from the open side while the roof stays fixed.",
+      "reason": "The direct ray stops at the roof in both panels. Increasing the sky contribution brightens the exposed floor and the outer rim of the shaded sphere without moving the sun.",
       "version": 1,
-      "fingerprint": "899e443e19553e6fcb31b35b8098f8acb5f1412b83b95302d21e6597a8d78542",
+      "fingerprint": "f2dfc042b7cfd2d4e2c08809ed62b20f5025a7415ab7054f27a0bf3efb7ac8be",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Sky intensity reveals cool fill under a fixed roof. The courtyard and alley comparison explains why one ambient value cannot reproduce the varying amount of visible sky.",
+      "reason": "Touch and Home/End at mobile width removed and restored the blue sky rays and floor patch. Reset returned to the intermediate fill level.",
       "version": 1,
-      "fingerprint": "913076e289938c5f6b04b16867a84b8a0319f9f8284cdc9b29ea5de569061fa2",
+      "fingerprint": "c03053e2505ea6717998dd0708118cab8122146002694d2ad68ba01d17096091",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Removing direct light still leaves the hemisphere fill on the stone. The isolated direct term shows what the fill contributes by its absence.",
+      "reason": "Sky fill and sun power both affected the offline temple after the resize. The direct-only pass clarifies why the shaded areas still have light in Scene.",
       "version": 1,
-      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
+      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
       "reviewed": "2026-12-27"
     }
   }

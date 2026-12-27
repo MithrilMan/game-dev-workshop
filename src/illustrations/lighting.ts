@@ -35,7 +35,6 @@ import {
   S,
   type Plates,
 } from './ink'
-const wallScene = () => floor + rect(187, 16, 13, 100, V)
 const occluder = rect(141, 16, 47, 100, S, 3)
 function fan(n: number, r: number, gap = 29, weighted = false) {
   return loop(n, (i) => {
@@ -49,23 +48,9 @@ function fan(n: number, r: number, gap = 29, weighted = false) {
 }
 const patch = (blur: number, w = 57, x = 124) => soft(blur, oval(x, 110, w, 7, '#040510'))
 const base = rect(7, 87, 226, 41, D, 6)
-const portal = (light: number) =>
-  rect(22, 16, 196, 108, D) +
-  rect(80, 29, 80, 89, B) +
-  rect(80, 29, 80 * light, 89, O) +
-  alpha(light, soft(8, oval(125, 115, 82, 9, O)))
-const paths = (n: number) =>
-  loop(n, (i) =>
-    path(
-      'M23 56L' + (97 + noise(i) * 74) + ' 115L187 ' + (28 + noise(i + 9) * 64) + 'L61 23',
-      i % 2 ? O : C,
-      1.35,
-    ),
-  )
 const probe = (x: number, y: number, c = C) => dot(x, y, 8, c, 1) + dot(x, y, 3, c)
 const inner = rect(15, 13, 210, 115, '#292744', 5)
 const sun = lamp(120, 20, 7)
-const enclosure = rect(35, 21, 14, 92, S) + rect(35, 20, 109, 14, S) + floor
 const source = (w: number) => rect(120 - w / 2, 16, w, 6, O, 3)
 const cast = (w: number, h = 60) => {
   const span = 52 / (h - 20),
@@ -92,11 +77,35 @@ const cast = (w: number, h = 60) => {
 }
 export const lighting: Plates = {
   111: pic(
-    'Door closed',
-    'Indirect spill',
-    'Open the door to extend the warm spill into the shaded room. Indirect lighting changes even on the side wall.',
-    (b, p) => portal(b ? p : 0) + (b ? alpha(p, soft(8, rect(27, 52, 41, 56, '#b67753'))) : ''),
-    'Door opening',
+    'Shutter closed',
+    'Light returned to the card',
+    'Open the shutter. A strip of direct light lands on the floor and a weaker orange path reaches the shaded card. Both disappear when the opening closes. The arrows show the route and brightness is illustrative.',
+    (b, p) => {
+      const open = b ? p : 0,
+        edge = 111 + 91 * open
+      return (
+        rect(12, 21, 216, 96, '#27314d', 4) +
+        rect(111, 25, 91, 67, B, 0) +
+        rect(111, 25, 91 * open, 67, '#ffb963', 0) +
+        alpha(0.75 * open, solid('M111 92H' + edge + 'L' + (edge - 21) + ' 114H90Z', O)) +
+        rect(edge, 25, 91 * (1 - open), 67, '#495573', 0) +
+        line(edge, 26, edge, 91, W, 1.3) +
+        solid('M28 42H80L71 49H22Z', S) +
+        rect(34, 56, 28, 44, '#707a94') +
+        alpha(
+          open,
+          rect(34, 56, 28, 44, '#ff965e') +
+            soft(7, rect(34, 56, 28, 44, '#ff965e')) +
+            arrow(112 + 40 * open, 58, 102 + 33 * open, 103, W) +
+            arrow(102 + 33 * open, 103, 63, 78, O) +
+            dot(102 + 33 * open, 103, 3, W),
+        ) +
+        text(47, 32, 'Shade', W, 10) +
+        text(47, 130, 'Card', W, 10) +
+        text(151, 130, open ? 'Bounce' : 'No bounce', open ? O : W, 10)
+      )
+    },
+    'Shutter opening',
   ),
   112: pic(
     'Open sky · 15 clear paths',
@@ -134,10 +143,20 @@ export const lighting: Plates = {
         .length + ' hits',
   ),
   113: pic(
-    'Coarse shadow',
-    'Short contact trace',
-    'A small dark patch closes the bright gap between each boot and the ground.',
-    (b) => base + patch(4, 38, 172) + (b ? patch(1.5, 23, 106) : '') + actor(104, 112, 1.55),
+    'Missing contact',
+    'Near-field shadow',
+    'The long shadow starts a few pixels beyond the sole. The short trace restores the contact patch. Look at the bright gap just beyond the heel, where the main shadow begins.',
+    (b) =>
+      rect(12, 87, 216, 33, '#b3a68e', 4) +
+      alpha(0.84, soft(1.7, solid('M105 102L146 102L217 89H163Z', B))) +
+      (b ? alpha(0.9, soft(1.6, oval(77, 102, 44, 5, B))) : '') +
+      solid('M60 18H103L98 73L101 97H32Q29 81 53 76Z', '#9363d0') +
+      solid('M81 18H103L98 75L101 97H82Z', '#604392') +
+      rect(31, 94, 71, 7, '#29223f', 1) +
+      line(56, 63, 83, 67, W, 3) +
+      line(54, 73, 81, 77, W, 3) +
+      arrow(142, 42, 102, 99, b ? C : O, 2) +
+      text(168, 31, b ? 'Contact' : 'Gap', b ? C : O, 12),
   ),
   114: pic(
     'Point source',
@@ -147,21 +166,30 @@ export const lighting: Plates = {
     'Emitter size',
   ),
   115: pic(
-    'Direct sun only',
-    'Sky fill',
-    'The roof blocks the sun. Open directions on the right still contribute cool sky light.',
-    (b, p) =>
-      enclosure +
-      lamp(83, 13, 5) +
-      sphere(93, 92, 23, D, 0.05) +
-      (b
-        ? alpha(
-            p,
-            sphere(93, 92, 23, '#49689e', 0.05) +
-              loop(5, (i) => arrow(173 + 10 * i, 19, 108 + i * 9, 85, C)) +
-              soft(6, oval(136, 107, 51, 7, C)),
-          )
-        : ''),
+    'Sun blocked',
+    'Light from the open sky',
+    'The amber sun ray ends at the roof. Raise the sky intensity to light the exposed floor and the right side of the sheltered sphere. The roof and sun stay fixed.',
+    (b, p) => {
+      const sky = b ? p : 0
+      return (
+        rect(9, 115, 222, 10, S) +
+        rect(25, 33, 12, 82, S) +
+        rect(25, 29, 100, 10, S) +
+        lamp(72, 10, 5) +
+        arrow(72, 15, 72, 29, O) +
+        alpha(
+          sky,
+          rect(130, 115, 100, 10, C) +
+            soft(6, oval(170, 108, 52, 7, C)) +
+            loop(4, (i) => arrow(162 + i * 19, 28, 98 + i * 29, 84 + i * 9, C, 1.6)),
+        ) +
+        sphere(83, 88, 26, D, 0.05) +
+        alpha(sky, sphere(83, 88, 26, '#49689e', 0.05) + path('M96 66Q117 80 103 104', C, 3)) +
+        text(177, 17, 'Open sky', b ? C : W, 10) +
+        text(62, 136, 'Sheltered', W, 10) +
+        text(181, 136, 'Exposed', W, 10)
+      )
+    },
     'Sky intensity',
   ),
   116: pic(
@@ -175,20 +203,35 @@ export const lighting: Plates = {
     'Rim strength',
   ),
   117: pic(
-    'Facing the lamp',
-    'Surface turned away',
-    'With the same light, the projected area shrinks as the surface turns away.',
-    (b, p) =>
-      lamp(120, 16) +
-      loop(6, (i) => line(70 + 20 * i, 31, 70 + 20 * i, 67, '#ffb84966', 1.5)) +
-      group(
-        120,
-        77,
-        rect(-53, 0, 106, 9, color(b ? cos(p * 1.48) : 1)) + arrow(0, 0, 0, -42, C),
-        1,
-        b ? 85 * p : 0,
-      ),
+    'Facing the beam',
+    'Tilted card',
+    'All rays are parallel. Rotate the card and count the amber rays that still hit it. The cyan arrow is the surface normal. The percentage uses the cosine of the angle, independent of how many rays are drawn.',
+    (b, p) => {
+      const angle = b ? Math.round(p * 85) : 0,
+        t = (angle * pi) / 180,
+        half = 46 * cos(t)
+      return (
+        rect(66, 13, 108, 6, O) +
+        loop(13, (i) => {
+          const delta = (i - 6) * 8
+          const hit = Math.abs(delta) <= half
+          return hit
+            ? arrow(120 + delta, 20, 120 + delta, 74 + delta * Math.tan(t), O, 1.4)
+            : alpha(0.35, line(120 + delta, 20, 120 + delta, 121, S, 1))
+        }) +
+        group(
+          120,
+          74,
+          rect(-46, -2, 92, 7, color(0.15 + 0.85 * cos(t)), 1) + arrow(0, -2, 0, -38, C, 3),
+          1,
+          angle,
+        ) +
+        text(32, 45, angle + '°', W, 13) +
+        text(191, 133, Math.round(cos(t) * 100) + '% direct', O, 10)
+      )
+    },
     'Surface angle',
+    (p) => Math.round(85 * p) + '°',
   ),
   118: pic(
     'Direct path',
@@ -256,13 +299,28 @@ export const lighting: Plates = {
     (p) => String(4 + Math.round(12 * p)),
   ),
   122: pic(
-    'Probe samples',
-    'Interpolated lighting',
-    'The moving object receives a mixture of the warm interior and cool exterior probes.',
-    (b, p) =>
-      inner +
-      loop(4, (i) => probe(42 + i * 52, 37, i < 2 ? O : C)) +
-      (b ? sphere(42 + 156 * p, 84, 28, 'rgb(' + (255 - p * 170) + ',181,' + (68 + 170 * p) + ')') : ''),
+    'Nearest samples',
+    'Mixed light',
+    'Move the white marker between the warm and cool probes. The lines show their weights. The right sphere and the two-color bar use that same mix. This one-dimensional blend ignores occluding walls.',
+    (b, p) => {
+      const x = 41 + 158 * p
+      const mix = 'rgb(' + (255 - p * 169) + ',' + (177 + p * 45) + ',' + (78 + 138 * p) + ')'
+      return (
+        inner +
+        rect(16, 14, 104, 113, '#42303a') +
+        rect(120, 14, 104, 113, '#193d54') +
+        probe(41, 32, O) +
+        probe(199, 32, C) +
+        line(41, 32, x, 80, O, 1 + 4 * (1 - p)) +
+        line(199, 32, x, 80, C, 1 + 4 * p) +
+        line(33, 81, 207, 81, S, 1) +
+        (b ? sphere(x, 80, 19, mix) : dot(x, 80, 6, W) + dot(x, 80, 2, B)) +
+        rect(41, 108, 158, 6, C, 0) +
+        rect(41, 108, 158 * (1 - p), 6, O, 0) +
+        text(83, 32, Math.round(100 * (1 - p)) + '%', O, 10) +
+        text(157, 32, Math.round(p * 100) + '%', C, 10)
+      )
+    },
     'Object position',
   ),
   123: pic(
@@ -323,14 +381,28 @@ export const lighting: Plates = {
     'Panel width',
   ),
   127: pic(
-    'Uniform projection',
-    'Animated modulation',
-    'A moving pattern breaks up the same pool of light without adding physical blockers.',
-    (b, p) =>
-      lamp(120, 23) +
-      solid('M120 28L37 108H203Z', '#ffa74623') +
-      oval(120, 108, 84, 15, O) +
-      (b ? loop(8, (i) => oval(50 + ((18 * i + 73 * p) % 145), 108 + sin(i) * 5, 10, 5, '#655045')) : ''),
+    'Unfiltered spotlight',
+    'Moving light function',
+    'Follow the center tile while moving the pattern. Amber bands slide through a fixed cone. The dim bands represent a light multiplier near zero, with no geometry blocking the lamp.',
+    (b, p) => {
+      const marks = loop(104, (i) => {
+        const u = (i + 0.5) / 52 - 1
+        const half = 17 * Math.sqrt(1 - u * u)
+        const fraction = b ? 0.18 + 0.82 * (0.5 + 0.5 * cos(u * 13 + 9 * p)) : 1
+        return alpha(fraction, rect(16 + i * 2, 101 - half, 2.1, 2 * half, O, 0))
+      })
+      return (
+        rect(9, 74, 222, 54, D, 3) +
+        loop(8, (i) => line(29 + i * 26, 74, 29 + i * 26, 127, S, 1)) +
+        line(10, 101, 230, 101, S, 1) +
+        solid('M120 21L16 101H224Z', '#ffba551f') +
+        marks +
+        oval(120, 101, 104, 17, '#ffe5ae', 1.2) +
+        line(120, 83, 120, 119, W, 1.6) +
+        lamp(120, 21, 8) +
+        text(120, 137, 'Center tile', W, 10)
+      )
+    },
     'Pattern offset',
   ),
   128: pic(
@@ -364,64 +436,159 @@ export const lighting: Plates = {
     (p) => ['None', 'Right', 'Left', 'Both'][Math.round(3 * p)],
   ),
   130: pic(
-    'Visible bounce source',
-    'Screen-only estimate',
-    'Move the right edge of the camera crop past the violet wall. The scene stays fixed but the screen-only estimate loses its bounce source.',
+    'Full scene',
+    'Visible pixels only',
+    'Crop the violet strip out of the cyan frame. The wall is still there, but its contribution to the floor vanishes when no violet pixels remain. A screen-only estimate has no other record of that source.',
     (b, p) => {
-      const edge = b ? 219 - 62 * p : 219
+      const x = b ? 222 - 87 * p : 222
+      const visible = Math.min(1, Math.max(0, (x - 170) / 27))
       return (
-        wallScene() +
-        path('M26 17H' + edge + 'V125H26Z', C, 1.5) +
-        alpha((edge - 187) / 13, arrow(187, 64, 116, 111, V) + soft(6, oval(118, 109, 55, 7, V)))
+        rect(18, 27, 206, 95, '#23304c') +
+        rect(170, 38, 27, 67, V, 1) +
+        rect(18, 105, 206, 15, S, 0) +
+        alpha(
+          visible,
+          soft(5, oval(97, 105, 37, 8, V)) + oval(97, 105, 31, 4, V) + arrow(170, 63, 97, 102, V),
+        ) +
+        rect(222, 28, 2, 94, S) +
+        alpha(0.78, rect(x, 27, 224 - x, 95, B, 0)) +
+        path('M18 27H' + x + 'V122H18Z', C, 1.8) +
+        text(60, 17, 'Camera', C, 10) +
+        text(170, 17, Math.round(visible * 100) + '% visible', W, 10) +
+        text(92, 136, visible ? 'Indirect tint' : 'No tint', visible ? V : W, 10)
       )
     },
     'Crop from right',
   ),
   131: pic(
-    'One indirect sample',
-    'Multiple diffuse samples',
-    'Rays starting on the floor gather radiance from different points along the wall.',
-    (b, p) =>
-      wallScene() +
-      lamp(46, 27) +
-      loop(b ? 2 + 12 * p : 1, (i) => {
-        const y = 26 + noise(i) * 77
-        return line(46, 27, 187, y, O, 1) + line(187, y, 91, 115, V, 1.4)
-      }),
+    'One ray misses',
+    'Many wall samples',
+    'From a single floor point, each ray tests a wall location. Follow the gold rays to the bright strip. Raising the sample count can reveal a small light that the first ray missed, without guaranteeing an exact average.',
+    (b, p) => {
+      const n = b ? 2 + Math.round(p * 12) : 1
+      let hits = 0
+      const samples = loop(n, (i) => {
+        const y = 27 + ((i * 37 + 53) % 79)
+        const lit = y >= 38 && y <= 61
+        if (lit) hits++
+        return (
+          line(54, 111, 186, y, lit ? O : S, lit ? 1.8 : 1.2) +
+          (lit ? dot(186, y, 3, O) : rect(184, y - 2, 4, 4, W))
+        )
+      })
+      return (
+        rect(15, 111, 204, 9, S) +
+        rect(187, 21, 15, 90, D, 0) +
+        rect(187, 38, 15, 23, O, 0) +
+        soft(5, rect(186, 38, 14, 23, O)) +
+        alpha(hits / n, soft(5, oval(54, 110, 31, 11, O))) +
+        samples +
+        dot(54, 111, 4, W) +
+        text(51, 134, 'Receiver', W, 10) +
+        text(177, 14, 'Bright strip', O, 10) +
+        text(58, 20, hits + ' / ' + n + ' bright', hits ? O : W, 11)
+      )
+    },
     'Samples',
+    (p) => String(2 + Math.round(12 * p)),
   ),
   132: pic(
-    'Camera path',
-    'More paths to average',
-    'Paths start at the viewer, bounce between surfaces and reach the light along different routes.',
-    (b, p) => wallScene() + poly(24, 56, 11, 3, C, 90) + lamp(61, 23) + paths(b ? 2 + 12 * p : 1),
+    'Trace one route',
+    'Average many routes',
+    'Start at the camera and follow the bright route to the floor, then the wall, then the light. The faint routes also sample that pixel. This slice shows paths that reach the lamp, without computing their radiance.',
+    (b, p) => {
+      const n = b ? 2 + Math.round(12 * p) : 1
+      const first = [104, 64]
+      const background = loop(n - 1, (i) =>
+        alpha(0.35, path('M104 112L190 ' + (37 + noise(i + 9) * 61) + 'L74 21', S, 1.2)),
+      )
+      return (
+        rect(11, 112, 198, 8, S) +
+        rect(190, 26, 10, 87, V) +
+        background +
+        arrow(28, 66, first[0], 112, C, 2) +
+        arrow(first[0], 112, 190, first[1], V, 2) +
+        arrow(190, first[1], 74, 21, O, 2) +
+        poly(23, 66, 9, 3, C, 90) +
+        lamp(74, 21, 6) +
+        dot(first[0], 112, 3, W) +
+        dot(190, first[1], 3, W) +
+        text(33, 51, 'Camera', C, 10) +
+        text(75, 10, 'Light', O, 9) +
+        text(102, 134, '1 · Floor', W, 10) +
+        text(213, 21, '2 · Wall', V, 10) +
+        text(150, 16, n + (n > 1 ? ' paths' : ' path'), W, 10)
+      )
+    },
     'Paths',
+    (p) => String(2 + Math.round(12 * p)),
   ),
   133: pic(
-    'Camera depth',
-    'Local depth comparisons',
-    'Only depths visible to the camera participate. The highlighted samples lie behind the depth step.',
-    (b, p) =>
-      path('M20 97H135V38H219', S, 5) +
-      loop(11, (i) => {
-        const x = 107 + (i - 5) * (4 + 12 * p)
-        return b ? dot(x, 81 - 15 * cos(i), 3, x > 135 ? O : C) : line(x, 20, x, x > 135 ? 35 : 94, C, 1)
-      }) +
-      dot(107, 97, 5, W),
+    'First visible depth',
+    'Test nearby points',
+    'The camera looks down. Follow the same columns across both panels. A circle lies in open space. A gold square falls behind the first depth and counts as a possible blocker. This slice ignores distant-depth rejection.',
+    (b, p) => {
+      let blocked = 0
+      const taps = loop(11, (i) => {
+        const x = 107 + (i - 5) * (4 + 12 * p),
+          hit = x >= 135,
+          first = hit ? 37 : 103
+        if (hit) blocked++
+        const y = 99 - 30 * Math.sqrt(1 - ((i - 5) / 5) ** 2)
+        return b
+          ? hit
+            ? line(x, first, x, y, O, 1) + rect(x - 2.65, y - 2.65, 5.3, 5.3, O, 0)
+            : dot(x, y, 2.4, C)
+          : arrow(x, 19, x, first, hit ? O : C, 1.35)
+      })
+      return (
+        solid('M11 103H135V37H226V114H11Z', D) +
+        path('M11 103H135V37H226', S, 3) +
+        taps +
+        dot(107, 103, 4, W) +
+        text(120, 12, b ? blocked + ' of 11 behind surface' : 'Camera ↓', b && blocked ? O : W, 10) +
+        text(107, 132, 'Floor sample', W, 10)
+      )
+    },
     'Screen radius',
   ),
   134: pic(
-    'Sampled profile',
-    'Highest horizon',
-    'The steepest visible slope limits the open angle. The nearer ridge can hide a taller distant one.',
+    'Near and far ridges',
+    'Horizon angle',
+    'Raise the near ridge. The higher angle sets the horizon even when its peak is lower. The gold sector marks directions blocked in this one depth slice.',
     (b, p) => {
-      const h = 87 - p * 67
+      const h = 93 - 66 * p,
+        near = Math.atan2(112 - h, 61),
+        far = Math.atan2(86, 150),
+        t = Math.max(near, far)
+      const d = Math.min(179 / cos(t), 96 / sin(t))
+      const point = (r: number, a: number) => [40 + r * cos(a), 112 - r * sin(a)]
+      const q = point(44, t)
+      const end = point(d, t)
       return (
-        path('M17 112H70L101 ' + h + ' 131 89 190 26 220 21', S, 4) +
-        dot(40, 112, 4, W) +
+        solid('M15 112H70L101 ' + h + 'L131 89L190 26L220 21V122H15Z', D) +
+        path('M15 112H70L101 ' + h + 'L131 89L190 26L220 21', S, 3) +
         (b
-          ? line(40, 112, Math.min(190, 40 + 86 / Math.max(0.574, (112 - h) / 61)), 26, O, 3)
-          : loop(2, (i) => line(40, 112, i ? 190 : 101, i ? 26 : h, V, 1)))
+          ? path('M40 112L84 112A44 44 0 0 0 ' + q.join(' ') + 'Z', O, 1, '#ffb34755') +
+            arrow(40, 112, end[0], end[1], O, 2.2)
+          : line(40, 112, 101, h, V, 1.5) + line(40, 112, 190, 26, C, 1.5)) +
+        dot(101, h, 3, V) +
+        dot(190, 26, 3, C) +
+        dot(40, 112, 4, W) +
+        text(
+          56,
+          15,
+          b ? (near > far ? 'Near' : 'Far') + ' wins' : 'Near ' + Math.round((near * 180) / pi) + '°',
+          b ? O : V,
+          10,
+        ) +
+        text(
+          167,
+          135,
+          b ? Math.round((t * 180) / pi) + '° horizon' : 'Far ' + Math.round((far * 180) / pi) + '°',
+          b ? O : C,
+          10,
+        )
       )
     },
     'Ridge height',
@@ -578,22 +745,58 @@ export const lighting: Plates = {
     (p) => Math.round(18 + 27 * p) + ' m',
   ),
   142: pic(
-    'Binary comparisons',
-    'Average of test results',
-    'The white samples pass the depth test. Averaging the neighborhood produces a fractional shadow.',
+    '1 · Compare 16 depths',
+    '2 · Average visibility',
+    'Each white cell passes its own depth test. Count those cells, then divide by sixteen. The patch on the right shows the resulting light fraction. The filter averages the decisions after comparing depths.',
     (b, p) => {
-      const n = Math.round(16 * p)
+      const n = Math.round(16 * p),
+        rank = [0, 1, 3, 6, 2, 4, 7, 10, 5, 8, 11, 13, 9, 12, 14, 15]
+      const shade = color(n / 16)
       return b
-        ? rect(72, 20, 96, 96, color(n / 16)) + text(120, 132, n + ' / 16 lit')
-        : grid(4, 4, (x, y, i) => rect(72 + x * 24, 20 + y * 24, 22, 22, i < n ? W : D))
+        ? rect(25, 27, 190, 65, D, 4) +
+            rect(27, 29, 60, 61, color(0), 0) +
+            rect(87, 29, 66, 61, shade, 0) +
+            rect(153, 29, 60, 61, W, 0) +
+            path('M87 23V96M153 23V96', C, 1.5) +
+            text(120, 16, Math.round((100 * n) / 16) + '% lit', C, 11) +
+            text(57, 110, '0%', W) +
+            text(120, 110, 'Filtered', C, 10) +
+            text(183, 110, '100%', W) +
+            text(120, 132, n + ' ÷ 16 = ' + (n / 16).toFixed(3), W, 10)
+        : grid(4, 4, (x, y, i) => rect(72 + x * 24, 15 + y * 24, 22, 22, rank[i] < n ? W : D)) +
+            text(120, 129, n + ' lit · ' + (16 - n) + ' blocked', W, 10)
     },
     'Lit fraction',
+    (p) => Math.round(16 * p) + ' / 16',
   ),
   143: pic(
-    'At contact',
-    'Raised blocker',
-    'The same source produces a broader penumbra as the object lifts away from the ground.',
-    (b, p) => base + patch(b ? 1 + 10 * p : 1, 52, 139) + box(111, 88 - (b ? 55 * p : 0), 1.1),
+    'Touching the ground',
+    'Raised above ground',
+    'Follow the two rays that skim the right edge of the card. The floor between them sees only part of the panel. Lifting the card widens this transition, called the penumbra.',
+    (b, p) => {
+      const separation = b ? 46 * p : 0,
+        h = 102 - separation
+      const k = separation / (h - 18),
+        center = 24 * (1 + k),
+        blur = 32 * k
+      const inner = center - blur,
+        outer = center + blur
+      return (
+        rect(9, 102, 222, 16, '#e1ba86', 0) +
+        source(64) +
+        loop(36, (i) => {
+          const w = outer - ((outer - inner) * (i + 0.5)) / 36
+          return alpha(1 / (36 - i), rect(120 - w, 102, 2 * w, 16, B, 0))
+        }) +
+        line(88, 18, 120 + outer, 102, O, 1.5) +
+        line(152, 18, 120 + inner, 102, C, 1.5) +
+        rect(96, h - 6, 48, 6, S, 1) +
+        dot(144, h, 2.6, W) +
+        text(120, 11, 'Area light', O, 10) +
+        text(53, h - 1, 'Card', W, 10) +
+        text(120, 134, blur > 0.5 ? 'Partial light at each edge' : 'Sharp edge', W, 10)
+      )
+    },
     'Separation',
   ),
   144: pic(
@@ -644,18 +847,37 @@ export const lighting: Plates = {
     'Stance width',
   ),
   146: pic(
-    'One visibility ray',
-    'Sampled light area',
-    'The blocker stops orange rays. Turquoise rays reach the source. The fraction that arrive estimates visibility.',
-    (b, p) =>
-      floor +
-      source(146) +
-      rect(105, 60, 30, 8, V) +
-      loop(b ? Math.round(p * 20) + 2 : 1, (i) => {
-        const x = b ? 50 + (140 * i) / (Math.round(p * 20) + 1) : 120,
-          hit = Math.abs(x - 120) <= 30
-        return line(120, 114, hit ? 120 + (x - 120) * 0.5 : x, hit ? 68 : 22, hit ? O : C, 1.6)
-      }),
+    'One blocked ray',
+    'Sample visibility',
+    'Cast rays from the floor point toward equally spaced positions on the light. A square marks a blocked ray. Each turquoise dot reaches the emitter. The visible fraction is an estimate, so a sparse sample can miss the blocker.',
+    (b, p) => {
+      const count = b ? Math.round(p * 20) + 2 : 1
+      let clear = 0
+      const rays = loop(count, (i) => {
+        const dx = b ? -78 + (156 * i) / (count - 1) : 0,
+          hit = Math.abs(0.5 * dx) <= 15
+        if (!hit) clear++
+        return hit
+          ? line(120, 114, 120 + dx / 2, 68, O, 1.2) + rect(118 + dx / 2, 66, 4, 4, O, 0)
+          : line(120, 114, 120 + dx, 22, C, 1.45) + dot(120 + dx, 22, 2.3, C)
+      })
+      return (
+        floor +
+        source(162) +
+        rect(105, 60, 30, 8, V) +
+        rays +
+        dot(120, 114, 3.8, W) +
+        text(120, 11, 'Emitter', O, 10) +
+        text(
+          120,
+          134,
+          clear + ' / ' + count + ' clear · ' + Math.round((clear * 100) / count) + '% visible',
+          clear ? C : W,
+          10,
+        )
+      )
+    },
     'Ray count',
+    (p) => String(Math.round(p * 20) + 2),
   ),
 }

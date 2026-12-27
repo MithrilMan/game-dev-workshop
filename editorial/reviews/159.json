@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The scarf trails the moving torso. The stopped figure stays fixed as the loose tip crosses from behind the neck to well ahead of it.",
+      "reason": "The stopped figure starts with the same trailing scarf as the runner. The gold tip passes below its white clasp before swinging ahead, with the clasp fixed at both extremes.",
       "version": 1,
-      "fingerprint": "ad611e6c3d7d8f8e7faa17e6e8002864cb1b3fe390d7eeeaeb2e7113e8cda0fc",
+      "fingerprint": "7f4131abdc8ba0506845d97db42ea1bae32f90967e65307be173152afb60ca4b",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Follow-through carries the scarf tip past the stopped torso. The lesson distinguishes this sequence of poses from their timing or a simulated spring response.",
+      "reason": "The Follow-through control carried the scarf tip from behind to ahead of the stationary torso. Touch and keyboard reached both ends and reset placed it partway along the arc.",
       "version": 1,
-      "fingerprint": "59d38071d493dbc2d3bee18a73f5baedf37fd9b0b74f6f337b7b710eda04bdc0",
+      "fingerprint": "b16b215bc4b555ff4d001172416dfb31fd58344ea0b45c97fe5235d4a4e4f517",
       "reviewed": "2026-12-27"
     },
     "sources": {

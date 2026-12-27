@@ -48,8 +48,9 @@ export function useEngine(setup: Setup, playing: boolean) {
       gone = true
     }
     const resize = new ResizeObserver(request)
-    const observer = new IntersectionObserver(([entry]) => {
-      visible = entry.isIntersecting
+    const observer = new IntersectionObserver((entries) => {
+      // A layout change can queue both an exit and a re-entry for this canvas.
+      visible = entries[entries.length - 1].isIntersecting
       request()
     })
     resize.observe(el)

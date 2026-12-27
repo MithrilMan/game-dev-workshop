@@ -32,16 +32,16 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Scout and map controls still respond to keyboard endpoints in the narrow and wide layouts. Listen to the order of revealed-area and patrol updates in a screen reader.",
+      "reason": "Checked scout position, radius and height plus the map sight range and observer count at both widths. The spoken order of map and visibility updates remains untested.",
       "version": 1,
-      "fingerprint": "fb76ef4846692257ec69a95934f08f700577a1793624b7c66f265f623322769a",
+      "fingerprint": "514f3a66d2e8e292a39ea6efa1a1e25316589e4ef3583ccf2699b883405058ae",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "The visibility mask moves with the scout and stops behind stone. This pass represents current sight. The map exercise adds exploration memory.",
+      "reason": "After leaving and re-entering the viewport the resized scene again showed different areas at opposite scout positions. The binary mask tracks current sight. Exploration memory is in the separate map lab.",
       "version": 1,
-      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
+      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
       "reviewed": "2026-12-27"
     }
   }

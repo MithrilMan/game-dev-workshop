@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The gold surface reflection leaves the entry point. Pink paths travel below the surface and emerge over an increasingly wide area as scatter radius grows.",
+      "reason": "The entry stays fixed. Four paths travel below the surface and leave at nearby positions, with visibly wider separation at the larger radius. The surface reflection still leaves at entry.",
       "version": 1,
-      "fingerprint": "76acb0a4a20757b2e6add468737b17c2522a05346d9fada12893158673546247",
+      "fingerprint": "0eafde645765ee0e3ec410fddc9160ef316190b30d4a7d8061a9b6f1a4d61e42",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "A wider scatter radius spreads exit positions around one incoming spot. The paths summarize a spatial distribution and the chapter distinguishes the separate sharp surface reflection.",
+      "reason": "At both widths the scatter radius went from 1.0× to 5.1× by keyboard. The exits spread while the reference reflection held still. Reset restored the intermediate distribution.",
       "version": 1,
-      "fingerprint": "8e23e0e30d24b3b2e16095bf3bc2378b7c00c837582860a730e9c899be3bf786",
+      "fingerprint": "6c1fb4188736773f96f55ef8bd1ebdb2cf3e8cb0b267189c6edeb1bbfee10cfa",
       "reviewed": "2026-12-27"
     },
     "sources": {

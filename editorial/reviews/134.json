@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The distant ridge sets the horizon at minimum height. Raising the near ridge shifts the limiting slope toward the observer.",
+      "reason": "The far ridge sets a 30 degree horizon when the near ridge subtends 17 degrees. Raising the near ridge makes its 54 degree direction win, shown by the angular sector from the same origin.",
       "version": 1,
-      "fingerprint": "bfac9114ede0161a5c63493117289fa5d7f5d13634145170db40da642e8b0000",
+      "fingerprint": "0020e554b8fa7f5e8372bb9fbcc74aef2a4a54db5c51a4580383a848ec33698b",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Raising the near ridge changes which line sets the horizon. The two-wall calculation explains the role of angle, then discusses thin blockers missed by coarse stepping.",
+      "reason": "The nearer peak crossed the far horizon with taps and Home/End at 320 px. The winning ridge and angle changed together and reset restored the intermediate height.",
       "version": 1,
-      "fingerprint": "9a4bfa42148f83f96b113e2d0c6347d46597779ea75689ed683e2eb3c0bfcc4e",
+      "fingerprint": "966c34334e6bb494a0c4101e55f8296c93d834364d95e7c2b2c917f57a8ddb3a",
       "reviewed": "2026-12-27"
     },
     "sources": {

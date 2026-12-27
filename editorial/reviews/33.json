@@ -39,16 +39,16 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Both widths retained keyboard adjustment of the metal response and the secondary pair. Check spoken order between the primary and secondary controls with a screen reader.",
+      "reason": "Checked metalness, environment and both roughness controls by keyboard on phone and desktop layouts. The spoken distinction between the two studies remains untested.",
       "version": 1,
-      "fingerprint": "b90caf21bc61e69f4b8556e64bbb996eacfb8cb0117f9cce9f11cc317ae4af01",
+      "fingerprint": "9c2eb0da5201f72aad0e414ad624356fa370978bebc1f48b769a6eb12d70b665",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "The guard loses diffuse yellow as the metallic response dominates. Room-only lighting separates the environment contribution from direct light.",
+      "reason": "The metal guard has a different response under the room-only view. Metalness, roughness and environment all changed the resized offline comparison.",
       "version": 1,
-      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
+      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
       "reviewed": "2026-12-27"
     }
   }

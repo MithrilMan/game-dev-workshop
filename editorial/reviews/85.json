@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both comparisons start clear and end covered. Between those extremes the uniform wash tints every stone while the rising mud leaves taller tops visible.",
+      "reason": "The numbered crowns remain identifiable even after burial. At the default mud level the high crown alone breaks the surface, while the uniform mix tints both.",
       "version": 1,
-      "fingerprint": "48e8db0cfe14434a9100c16f8fdbededbb97920a389c8966c0c722835387bd8d",
+      "fingerprint": "b0c26a6325aad6d3b392c3c42e73c0e0270e79667c538ee274ad5424af6ef4f2",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Raising Mud level reveals the order in which low and high stones disappear. The side view illustrates a material choice that may leave real collision and silhouette unchanged.",
+      "reason": "On a 320 px viewport the mud threshold went from both crowns exposed to both buried with keys and taps. Reset exposed only stone 2.",
       "version": 1,
-      "fingerprint": "e65810680c7a2c8d25c0fd0a48ce2e4beb44f83c249f4622804b1a08fec187c4",
+      "fingerprint": "76711bfe12fb5bf05c354f207300598100f1f2f359d39932019362deb4514910",
       "reviewed": "2026-12-27"
     },
     "sources": {

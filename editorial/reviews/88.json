@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The dry paving matches at zero coverage. The wet stones darken and develop short bright streaks while the reference keeps the original matte appearance.",
+      "reason": "Against the dry control, each wet stone has a dark body and a narrow bright reflection. The mobile tally agrees with the visible tiles at zero and full rain.",
       "version": 1,
-      "fingerprint": "540f121ca0a4b4e1c96c0c007ab92aeaa24d10cfb24cc6313e4e32249a68fca9",
+      "fingerprint": "3612b50be3c0d2a688c127f13566f1fdf026ca73f102dd972b98420106bf753e",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing Rain coverage selects more stones for both darkening and narrow reflections. The chapter explains why actual reflected marks depend on view direction and local drying needs stored water.",
+      "reason": "Tapping either end of the range or pressing Home/End changed the count from 0 to 15 wet stones. Reset restored the patchy pattern.",
       "version": 1,
-      "fingerprint": "71ad40442d7288a38042f88bbf33eb84b2d36159d533df403b6b26853b79511d",
+      "fingerprint": "ec3ca3c31283683638328fc7ff90e70f274683516321587161c5c5a7c8310e54",
       "reviewed": "2026-12-27"
     },
     "sources": {

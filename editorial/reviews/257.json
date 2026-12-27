@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The sample stays put at zero displacement. At maximum the white marker reaches the moved cube while the amber silhouette identifies the old footprint.",
+      "reason": "The white sample moves with the tile. The striped area marks background without valid previous-frame samples, separate from the cyan motion arrow.",
       "version": 1,
-      "fingerprint": "286b564a61cca711348ad93cd7857b194b297930973935da2b61b9991ecc334f",
+      "fingerprint": "4cca1e58e4b58ac4f33cb73f1f261e4552f93b279ece1d9f81c3ed590663e7a4",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Displacement reveals an amber footprint as the sample follows the cube. The chapter contrasts newly uncovered pixels with valid geometric matches that can still have outdated lighting.",
+      "reason": "At zero no background is revealed. At maximum the tile has moved beyond the old footprint and the newly visible width is capped at 62 pixels.",
       "version": 1,
-      "fingerprint": "17cd94d00f2389f8cc11407a002aab6474c2a061e9f23281acad35cf70604231",
+      "fingerprint": "07a2a2fc6c63c37922430a252a9cf2a5596390aa597fa8798edb40cdfea26ef3",
       "reviewed": "2026-12-27"
     },
     "sources": {

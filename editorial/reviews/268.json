@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The outer display rectangle stays fixed while the central disk becomes visibly blocky at minimum scale. Both grids match at full scale.",
+      "reason": "Identical display bounds frame both disks. The reduced grid and the pixel percentage show how two-dimensional resolution changes affect sample count.",
       "version": 1,
-      "fingerprint": "2e2f266fd9e4ca88e002b5191099aee77c109c5f17587edca191c110a82fb019",
+      "fingerprint": "bd43a40c5b9b579823e806569924f7fcd830936de33b7c97963239ce778ed517",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Render scale now reads out the grid dimensions from 10 × 5 to 44 × 22. At full scale both panels match and the example explains the quadratic change in sample count.",
+      "reason": "The internal grid ranged from 10 × 5 to 44 × 22. Reset restored 82 percent per axis and roughly 67 percent of the native pixel count.",
       "version": 1,
-      "fingerprint": "138cd334cbc8df7e559b1f6ad927846c92ae6592cb1d6cafd117206acb237d91",
+      "fingerprint": "b2e0eacc5c27ba2099053930ddec8ab68f4260ee46d00fbbe3ce2dbf58e11816",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "A lower scale shrinks the reported source grid while the reference stays full size. The adjustment is manual and measures no frame-time gain.",
+      "reason": "Scale and filter changes affected the resized comparison. The isolated grid identifies the source resolution. This manually selected scale is not a timing controller.",
       "version": 1,
-      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
+      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
       "reviewed": "2026-12-27"
     }
   }

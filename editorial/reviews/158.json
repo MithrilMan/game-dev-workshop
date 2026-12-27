@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The blended stride matches the narrow walk and wide run at opposite weights, with torso height and phase held steady.",
+      "reason": "The blended foot bracket matches the short walk bracket at zero and the long run bracket at full weight. The source figures stay side by side for comparison.",
       "version": 1,
-      "fingerprint": "67c5f62c9f8c1f695727b0382de5037b0e1b0d4db6d0be1feeea8f78db288721",
+      "fingerprint": "20d4a7dfeb309886cfc0f95b82971d96247b4aa738044ee3acbeac5754e651cf",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Run weight lets the reader compare the in-between stride with both extremes. The fixed phase is explicit, along with the sliding possible when two running clips lose sync.",
+      "reason": "Run weight changed the spacing of the feet at the same gait phase. Phone taps and desktop Home/End selected each source width and reset restored the intermediate stride.",
       "version": 1,
-      "fingerprint": "8c381132a517340277756eb4b00f090a4be8e267b7b8924cad3b1c835170bba3",
+      "fingerprint": "0e70ad357188cdd5c9ba729c3c34e232b28cb878324d78ed041530cf5fe3c22a",
       "reviewed": "2026-12-27"
     },
     "sources": {

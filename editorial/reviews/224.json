@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At the start the cyan center is far behind the amber target. The gap arrow nearly vanishes by the end, showing convergence rather than an instant cut.",
+      "reason": "The cyan center positions plotted at quarter seconds cluster near the goal. The instant reference collapses all five positions onto one point.",
       "version": 1,
-      "fingerprint": "983f55fc51498bbaa307b64d3f7f5f9b7daf12c92d4ea86f91953e5c592f56d1",
+      "fingerprint": "a850ac0a816c68ba9d3963687c8f9e4f8c5a00708cbf5ca8a6483732bab1979c",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Elapsed time shortens the gap rapidly at first and more slowly near the target. The text compares this non-overshooting approach with a spring response and explains elapsed time versus frame count.",
+      "reason": "Elapsed time moved the camera toward the stationary amber mark. The initial gap arrow disappeared as the two centers approached.",
       "version": 1,
-      "fingerprint": "3bb4c80e36c17d8ca2c67728bc4535b23f1771c95b6c1371e8fe138d4e5ef27e",
+      "fingerprint": "64d519af3ec1d03a877b973d46a28464fbff2822e3a0170ee76ff12e5b8817b2",
       "reviewed": "2026-12-27"
     },
     "sources": {

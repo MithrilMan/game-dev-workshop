@@ -13,6 +13,12 @@ The ruins are original geometry. To regenerate the six render pairs from the rep
 
 Production HTML includes only the lesson for its URL. The offline fallback contains all lessons. Keep `src/main.tsx`, the Vite catalog transform and `tools/publish.tsx` in sync when changing the lesson format.
 
+## Learning paths
+
+Edit `src/learning.ts` to connect a practical question to a sequence of existing lessons. Keep each course slug stable. Pick a cover by study ID. Use a lesson ID only once per course. Describe the decision at this stage, an experiment using controls the reader can actually see, and the result to look for. End the course with a new problem that combines those observations. Verify control names, ranges and limits against the live examples.
+
+The home page, `/learn/`, course overviews and individual steps use the same records. The publisher builds a static page for each step, using the course and term slugs, and exports `api/paths.json` for agents. The service worker caches the path index. Completion is explicit. The browser stores completed term IDs per course, so reordering steps preserves progress. Check direct navigation, skipping steps, resuming, resetting a single path and opening an unvisited step offline. Test the course shelf, a small study and an embedded studio pass at phone and desktop sizes.
+
 ## Inline examples
 
 Every term opens with a working example in `#playground`. The top-level build checks this contract. On wide screens the experiment stays beside the reading column. At smaller sizes the article stacks and provides a shortcut back to the controls. Keep the written explanation and diagram available with WebGL disabled. To check a deep link, change the controls, copy the article link and open it in a fresh tab. Also try `/studio/#lesson=221` and follow the link back to the article.
@@ -80,4 +86,4 @@ Test with a fresh browser profile. Open the home page and wait for worker contro
 
 ## Machine-readable access
 
-The [Agents guide](http://127.0.0.1:4173/agents/) builds an implementation brief from a player-facing goal, project constraints, an optional starting technique and a requested scope. The form runs locally. The Python example uses the selected stable ID (or the scout example). Use `related[].json` to navigate directly between technical references. Try the copied example against the local server. On a project subpath, check both the catalog URL and a term link before releasing. The static build includes `llms.txt`, `api/catalog.json` and `api/terms/<slug>.json`. Use the catalog for discovery. Follow the JSON link for the complete text, diagram observations, controls, limits, related entries, readings and any video. Local builds use root-relative links. Hosted builds use the configured origin. No access token or write endpoint is part of the site.
+The [Agents guide](http://127.0.0.1:4173/agents/) builds an implementation brief from a player-facing goal, project constraints, an optional starting technique and a requested scope. The form runs locally. The Python example uses the selected stable ID (or the scout example). Use `related[].json` to navigate directly between technical references. Try the copied example against the local server. On a project subpath, check both the catalog URL and a term link before releasing. The static build includes `llms.txt`, `api/catalog.json`, `api/paths.json` and `api/terms/<slug>.json`. Use the catalog for discovery. Follow the JSON link for the complete text, diagram observations, controls, limits, related entries, readings and any video. Local builds use root-relative links. Hosted builds use the configured origin. No access token or write endpoint is part of the site.

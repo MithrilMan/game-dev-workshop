@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At minimum scattering both lamps project the same pool. At maximum a cone joins the lamp to the existing pool in the second view.",
+      "reason": "The ground pool and source stay fixed. A labeled cyan ray connects a scattering point within the cone to the eye outside it.",
       "version": 1,
-      "fingerprint": "f731a82f10bacdd56071bdbc1a1736c57897370670eda1bd9cd6404af2a15801",
+      "fingerprint": "00ef9c97060b6106194bd7a9fc76f8f08c3a1256ecc97172c28b71b07c880ad6",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Scattering brings out the cone while holding the pool fixed. The text explicitly explains that dense smoke can also reduce the light reaching the ground.",
+      "reason": "At zero the clear-air panels match. Raising scattering adds both the shaft and the lateral contribution while the pool stays lit.",
       "version": 1,
-      "fingerprint": "881ebf237b13676ad30d655b94ebb9473204faac1503baa4d3b4da393cba465d",
+      "fingerprint": "e2c5e434be432b70e3494a533be48044377569a7fc32bb95fdbcfc3984296fa5",
       "reviewed": "2026-12-27"
     },
     "sources": {

@@ -5,6 +5,24 @@ import { readdirSync, readFileSync, existsSync, mkdirSync } from 'node:fs'
 import { serve } from './serve.mjs'
 
 const { entries, groups, base } = JSON.parse(readFileSync('src/generated.json', 'utf8'))
+const { paths } = JSON.parse(readFileSync('dist/api/paths.json', 'utf8'))
+const guided = ['/learn/']
+for (const course of paths) {
+  const image = new URL(course.image, 'https://localhost').pathname
+  assert.ok(course.stages.length && image.startsWith(base + '/studies/'))
+  assert.ok(existsSync('dist' + image.slice(base.length)), image)
+  for (const stage of [course, ...course.stages]) {
+    const url = new URL(stage.url, 'https://localhost').pathname
+    assert.ok(url.startsWith(base + '/learn/'))
+    guided.push(url.slice(base.length))
+    if ('id' in stage) {
+      const entry = entries[stage.id - 1]
+      assert.equal(stage.title, entry.title)
+      assert.ok(stage.json.endsWith(base + '/api' + entry.path.slice(base.length, -1) + '.json'))
+    }
+  }
+}
+assert.equal(new Set(guided).size, guided.length)
 const labs = [],
   studio = [],
   studies = []
@@ -19,6 +37,7 @@ for (const { path } of [
   { path: '/saved/' },
   { path: '/studio/' },
   { path: '/agents/' },
+  ...guided.map((path) => ({ path })),
 ]) {
   const html = readFileSync('dist' + path + 'index.html', 'utf8')
   assert.ok(
@@ -308,6 +327,24 @@ try {
   const firstFrame = await viewport.screenshot()
   await p.locator('.settingsPanel input').first().press('Home')
   assert.ok(!firstFrame.equals(await viewport.screenshot()), 'The offline distance field must respond')
+  // A step can move out of sight and back when its mobile stack becomes two columns.
+  await go('/learn/tactical-visibility/fog-of-war/')
+  await p.locator('#playground').scrollIntoViewIfNeeded()
+  await p.locator('.monitorLabel').waitFor()
+  await p.locator('.stepFollow summary').press('Enter')
+  const narrowWidth = await viewport.evaluate((canvas) => canvas.width)
+  await p.setViewportSize({ width: 1366, height: 830 })
+  await viewport.scrollIntoViewIfNeeded()
+  await p.waitForFunction(
+    (width) => document.querySelector('#playground canvas')?.width > width,
+    narrowWidth,
+  )
+  const scout = p.locator('#playground fieldset input').first()
+  await scout.press('Home')
+  const west = await viewport.screenshot()
+  await scout.press('End')
+  assert.ok(!west.equals(await viewport.screenshot()), 'The resized sight mask must respond offline')
+  await p.setViewportSize({ width: 320, height: 710 })
   await go('/terms/normal-mapping/')
   await p.locator('#part0 section h2').first().waitFor()
   await p.getByRole('heading', { name: 'Normal Mapping' }).waitFor()

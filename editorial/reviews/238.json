@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "A straight segment meets a hard plateau on the left. At both slope settings the right curve rounds into its shoulder, with a much steeper middle at maximum.",
+      "reason": "The toe and shoulder markers follow a continuous sigmoid. The linear reference has a sharp corner and a flat white plateau.",
       "version": 1,
-      "fingerprint": "dc41c406be068b4ba22614f92ac1ca11eba9f1d74e4de043b5595a3cfaee7c0b",
+      "fingerprint": "83c153d6092bf9e866f61261fe613484f3a885102ec849ed438d554672b43c8b",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Curve slope shifts the strength of the middle rise and rounds the approach to white. The embroidery example distinguishes a change of curve from moving every input through it by adjusting exposure.",
+      "reason": "Home and End changed midtone slope without moving the two endpoint levels. The steeper setting leaves more of the upper curve near white.",
       "version": 1,
-      "fingerprint": "53f39f170366db93f2b4edec727b7bdd623f00c035580319c08b1774fbdc2150",
+      "fingerprint": "dc2c73b25907adf79d0c4692dbad86cf44d8922c5d24bcfc4ca8eef1fa259a09",
       "reviewed": "2026-12-27"
     },
     "sources": {

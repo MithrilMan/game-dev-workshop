@@ -4,6 +4,8 @@ A collaborative visual wiki for game artists, developers and curious players. Lo
 
 Explore **288 entries across 25 topics**. Every article includes an interactive example, an original illustration and at least two references. Adjust the controls as you read, enlarge a diagram or copy a link with your settings.
 
+Try one of [six learning paths](http://127.0.0.1:4173/learn/) with 31 guided experiments. Start with [How does a game render a frame?](http://127.0.0.1:4173/learn/render-a-frame/), predict what will change, adjust the live scene and check the result. Progress stays in your browser.
+
 The [3D studio](http://127.0.0.1:4173/studio/) indexes all 288 examples. Of these, 233 are focused Three.js studies and 55 use one of 25 rendering experiments in a Blender-built temple. The site also includes 272 paired diagrams (256 adjustable), 21 effect labs and 301 sources with reading notes. Each study explains what it models and where the analogy ends.
 
 ## Run locally

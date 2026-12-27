@@ -19,10 +19,18 @@ This record describes local Chrome reviews of the English catalog. Use the indiv
 
 Chrome checks covered the header on the home page, a lesson and the Agents guide at 26 widths from 320 to 1600 CSS pixels. A tablet overflow and an undersized search target were corrected. The agent guide passed the same axe rules at 375 and 1440 pixels. The guide opened offline, the selector offered 288 lessons and the copied Python example retrieved Motion Blur and its live example from the running local site.
 
-Run `npm run build` and `npm run verify:all` to repeat the site checks and the narrow-screen reader pass. The visual comparisons, 3D parameter sweep and axe inspection were additional local checks. A screen reader session is still needed for live announcement timing and order. The browser results do not certify WCAG conformance.
+Run `npm run build` and `npm run verify:all` to repeat the site checks and the narrow-screen reader pass. The visual comparisons, 3D parameter sweep and axe inspection were additional local checks. A manual screen reader review of announcement timing and order remains optional and was not performed. The browser results do not certify WCAG conformance.
 
 ## Offline artwork and project briefs
 
 Fresh Chrome profiles opened unvisited lessons without a network connection. All 288 illustrations decoded with the compact cache. The full artwork transfer was interrupted, resumed and checked again offline. The reader and the interactive examples remained available. The first-install cache excludes original illustrations and high-resolution effect layers. Its size excludes previously viewed or explicitly saved images.
 
 The Agents form was exercised with no starting technique, the scout example, clearing the form and a project-specific brief. The copied Python example retrieved the selected entry, its limitations, related JSON links and original references. No project information was submitted to an external service.
+
+## Guided experiments and diagrams
+
+- The six paths use 31 existing interactive examples. A fresh Chrome profile loaded the steps offline, including narrow layouts at 320 CSS pixels. Checks included revealing observations with the keyboard, resuming a partial course, reaching the final challenge and confirming a course reset.
+- The primary control sweep covered 631 keyboard ranges across 288 lessons. Separate frame comparisons included direct light, ambient occlusion and scout visibility in Scene, Compare and Isolate. Allow the renderer to finish after a viewport resize before comparing frames.
+- A canvas leaving and returning to the viewport within one observer batch could stop rendering. After the fix, the updated mask responded to the scout controls offline in both builds. A separate 320 to 980 pixel sweep covered all 55 temple lessons offline. All 165 parameter ranges produced distinct endpoint frames. The check also exercised the comparison divider, isolated signals and camera motion. The mobile-to-desktop step check is part of `npm run verify`.
+- The illustration review changed 88 paired diagrams. All 83 adjustable revisions received endpoint and reset checks in Chrome at 320 CSS pixels and at a desktop width. The individual records distinguish the visual observation from the control behavior.
+- After a header correction at 390 CSS pixels, the 26-width check passed on the home page, Agents and Ambient Occlusion. The path index, frame overview, Frustum Culling and Depth Buffer steps had no axe findings in the tested desktop dark and phone light views.

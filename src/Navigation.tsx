@@ -1,3 +1,4 @@
+import { learningPath } from './learning'
 import { lessons } from './labs/registry'
 import { findExperiment } from './temple/experiments'
 import { StudioLink } from './temple/Studio'
@@ -6,6 +7,7 @@ import { surfaces } from './surfaces'
 import { useEffect, useRef, useState } from 'react'
 import {
   ArrowUpRight,
+  Route,
   BookOpen,
   Bot,
   Github,
@@ -107,6 +109,10 @@ export function Sidebar({ current }: { current: Page }) {
       <a className="section" href={indexPath} aria-current={current.path === indexPath ? 'page' : undefined}>
         <LibraryBig />
         All entries <small>{entries.length}</small>
+      </a>
+      <a className="section" href={learningPath} aria-current={current.learning ? 'page' : undefined}>
+        <Route />
+        Learning paths
       </a>
       <a className="section" href={labsPath} aria-current={current.lab ? 'page' : undefined}>
         <Grid2x2 />
@@ -254,7 +260,11 @@ export function Header({ current, count }: { current: Page; count: number }) {
   }, [])
   const label = light ? 'Use dark theme' : 'Use light theme'
   return (
-    <header className={current.landing || current.studio || current.agents ? 'front' : undefined}>
+    <header
+      className={
+        current.landing || current.studio || current.agents || current.learning ? 'front' : undefined
+      }
+    >
       <a className="skip" href="#content">
         Skip to content
       </a>
@@ -262,12 +272,15 @@ export function Header({ current, count }: { current: Page; count: number }) {
         <Menu />
       </button>
       <a className="logo" aria-label="Game Dev Workshop" href={home}>
-        <img src={base + '/mark.svg'} width="36" height="38" alt="" />
+        <img src={base + '/mark.svg'} width="44" height="44" alt="" />
         <span>Game Dev Workshop</span>
       </a>
-      {(current.landing || current.studio || current.agents) && (
+      {(current.landing || current.studio || current.agents || current.learning) && (
         <nav className="frontnav">
           <a href={indexPath}>Encyclopedia</a>
+          <a href={learningPath} aria-current={current.learning ? 'page' : undefined}>
+            Paths
+          </a>
           <a href={labsPath}>Interactive labs</a>
           <a href={studioPath}>3D studio</a>
         </nav>

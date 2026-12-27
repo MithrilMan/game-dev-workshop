@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The eyelid handles close the eyes between the two blink extremes. The mouth control and smile stay unchanged across that blink.",
+      "reason": "The open and closed positions move the two gold eyelid handles down to narrow slits. All three mouth controls keep the same smile in the right panel.",
       "version": 1,
-      "fingerprint": "f3b3e796876bc713e051fcb9ddf574ae7a77f5459031b2e827253bc147cd7d4b",
+      "fingerprint": "1b8678d181377bb00f991684b26e010429b0ab979198f02a758d858bf3ecac2e",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Blink closes the eyelids without releasing the smile. The facial acting example explains why independent controls are useful while allowing natural coupling in a full rig.",
+      "reason": "I closed and reopened the eyes with the mobile slider and desktop Home/End keys. Only the blink changed. Reset restored the partly closed eyes.",
       "version": 1,
-      "fingerprint": "6f1ed518596b6510b2699345ccefc71e19a2ac279c587d885e0db9892a8235ce",
+      "fingerprint": "8ceea170eb0782c707fd95a4c52566707fce917415844ed3c5e5edc86b88d893",
       "reviewed": "2026-12-27"
     },
     "sources": {

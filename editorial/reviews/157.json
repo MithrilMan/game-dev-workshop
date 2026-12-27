@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Footprints and the travel arrow begin aligned with the aim. They turn nearly sideways at maximum travel angle while the amber aim stays vertical.",
+      "reason": "The parallel arrows are individually visible at 0°. At 85° the cyan footprints and travel arrow turn almost sideways while the gold aim remains vertical.",
       "version": 1,
-      "fingerprint": "4784e942d8a971a5477047657f355e64e9db0cd4544145ba4ecb193dfb62206e",
+      "fingerprint": "ea9ce932f3e0cedfae0efb047e3c517c55bfb1fcb3f06b44b40b926939cc640f",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Travel angle turns the footprints independently of aim. The chapter relates the plan view to counterrotation along the spine and the practical limit of a large twist.",
+      "reason": "The Travel angle range turned the footprints independently from aim at both touch and keyboard limits. Reset restored a 65° travel direction.",
       "version": 1,
-      "fingerprint": "796dcccaac1aceb9b998a238d64f12f18994b65582abdcb12e153e4da4ecd68d",
+      "fingerprint": "038ad1fc3c25f716f6cc96f898f15d53bdb4fdc1105b3692b32a9e2784ef08f7",
       "reviewed": "2026-12-27"
     },
     "sources": {

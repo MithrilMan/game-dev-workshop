@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The center dot misses the purple region. The shortest history adds a hit below the edge and the longest spreads samples over both regions.",
+      "reason": "The newest temporal sample carries a gold ring. Unlike the MSAA diagram, this edge stays fixed while samples accumulate over time.",
       "version": 1,
-      "fingerprint": "88b2b78671b5361f899f201f09e48efab225374cbc67db4609064375ea41af74",
+      "fingerprint": "1ae505bcbbf4d9f70548c38bf6edc62d808310f145b60cf8f9ab11746a8c64fc",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "History length accumulates jittered samples on both sides of the edge. The text identifies the stationary-scene assumption and explains why an old sample from a changed sign must lose weight.",
+      "reason": "One frame missed the triangle. With sixteen frames eight samples were covered and the resulting color showed a half contribution.",
       "version": 1,
-      "fingerprint": "ca85107ee374b45a48175aad0f366f59e8e2140d39db12924532e61897849424",
+      "fingerprint": "26c7ef1bf784736a2d581bf23cd28b9805b351e5d07bc0070e51c6c279dba47c",
       "reviewed": "2026-12-27"
     },
     "sources": {
