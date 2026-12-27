@@ -272,7 +272,7 @@ export function Header({ current, count }: { current: Page; count: number }) {
         <Menu />
       </button>
       <a className="logo" aria-label="Game Dev Workshop" href={home}>
-        <img src={base + '/mark.svg'} width="44" height="44" alt="" />
+        <img src={base + '/mithril.webp'} width="56" height="56" alt="" />
         <span>Game Dev Workshop</span>
       </a>
       {(current.landing || current.studio || current.agents || current.learning) && (

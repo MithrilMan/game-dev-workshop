@@ -32,9 +32,9 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Checked scout position, radius and height plus the map sight range and observer count at both widths. The spoken order of map and visibility updates remains untested.",
+      "reason": "Verified keyboard endpoints for the scout and map settings with the updated header on phone and desktop. The order of spoken updates remains untested.",
       "version": 1,
-      "fingerprint": "514f3a66d2e8e292a39ea6efa1a1e25316589e4ef3583ccf2699b883405058ae",
+      "fingerprint": "d15c2695e34fb4f205b72823b46fb7122e5b33361ae2bb643b74ab752230fc4b",
       "reviewed": "2026-12-27"
     },
     "engine": {

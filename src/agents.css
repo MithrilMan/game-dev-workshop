@@ -104,6 +104,9 @@ header .search kbd {
   }
 }
 @media (max-width: 790px) {
+  header .logo img {
+    width: 42px;
+  }
   header:not(.front) .search {
     min-width: 36px;
     width: 36px;
@@ -120,10 +123,6 @@ header .search kbd {
 @media (max-width: 610px) {
   header .logo span {
     display: none;
-  }
-  header .logo img {
-    display: block;
-    width: 30px;
   }
 }
 @media (max-width: 425px) {
@@ -145,6 +144,11 @@ header .search kbd {
   }
   header .logo {
     margin-left: 1px;
+  }
+}
+@media (max-width: 355px) {
+  header .logo img {
+    width: 36px;
   }
 }
 .agentsPage {

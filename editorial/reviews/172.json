@@ -32,9 +32,9 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Under reduced motion, birth rate, lifetime and wind responded on both layouts. The second lab also accepted emission and lifetime changes. Live announcement timing remains untested.",
+      "reason": "Retested birth rate, lifetime, wind and the secondary lab under reduced motion in both layouts after the header change. Announcement timing remains untested.",
       "version": 1,
-      "fingerprint": "65ddde7d780818e5b94125285d59e5a1b2a7be6c82b8c7a36cb3dece0d8e97cb",
+      "fingerprint": "200eefb76dcaf18541804e18a51d3b17761c7e30fd089d4c246685e348f2375c",
       "reviewed": "2026-12-27"
     },
     "engine": {

@@ -39,9 +39,9 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Keyboard endpoints worked for the primary radius, strength and samples and for the secondary divider and effect controls. Spoken order across the two comparisons remains untested.",
+      "reason": "At 375 and 1440 px the comparison divider and both sets of occlusion controls reached the keyboard endpoints. The enlarged logo did not obstruct them. Spoken comparison order remains untested.",
       "version": 1,
-      "fingerprint": "72c622ddb56dbfd914068f4bbc6137708a05222955d15a4c2883021e044a884e",
+      "fingerprint": "b77b7c693af39ff9e4bb853a525e43824b4c13386b22587ef11e0743c1fcbff8",
       "reviewed": "2026-12-27"
     },
     "engine": {

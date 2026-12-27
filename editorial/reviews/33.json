@@ -39,9 +39,9 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Checked metalness, environment and both roughness controls by keyboard on phone and desktop layouts. The spoken distinction between the two studies remains untested.",
+      "reason": "Retested both widths after enlarging the header emblem. Metalness, environment and the two roughness controls remained operable by keyboard. Spoken differentiation of the two studies remains untested.",
       "version": 1,
-      "fingerprint": "9c2eb0da5201f72aad0e414ad624356fa370978bebc1f48b769a6eb12d70b665",
+      "fingerprint": "6805a30c1d399254772832053a7b4b78051d1bd68deefada44edbc6f6ed9e6e8",
       "reviewed": "2026-12-27"
     },
     "engine": {

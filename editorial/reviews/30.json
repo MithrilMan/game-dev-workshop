@@ -39,9 +39,9 @@
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The new header preserved keyboard adjustment and reset for pod spacing at 375 and 1440 px. The study distinguishes engine pair count from exploded separation and describes the ship parts under reduced motion.",
+      "reason": "At 375 and 1440 px, keyboard input still changed engine spacing, pair count and separation under reduced motion. Reset restored the diagram. Both the pod description and the ship study description remain available.",
       "version": 1,
-      "fingerprint": "99a0b791a9ab57cadafdefa6a4c2d69dc28dd44db5be7973ec44b87bb436bfc7",
+      "fingerprint": "f6ccdc19ac46a0716fda87c53b1ae241dd3d68c0abc7f6cc00a1a5c2c6ae64cf",
       "reviewed": "2026-12-27"
     },
     "study": {

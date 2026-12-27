@@ -183,6 +183,14 @@ header {
 .logo:hover {
   color: var(--ink);
 }
+.logo img {
+  width: 48px;
+  height: auto;
+  flex: none;
+}
+:where(.front) .logo img {
+  width: 56px;
+}
 .search,
 .field {
   height: 42px;
@@ -1099,10 +1107,6 @@ footer {
     letter-spacing: -0.7px;
     margin-left: 4px;
   }
-  .logo img {
-    width: 26px;
-    height: auto;
-  }
   .tools {
     gap: 0;
   }
@@ -1248,7 +1252,6 @@ footer {
 }
 @media (max-width: 385px) {
   .tabs svg,
-  .logo img,
   .filters button svg {
     display: none;
   }
