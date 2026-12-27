@@ -1,0 +1,42 @@
+name: Correct an entry
+description: Report a factual, visual, accessibility or navigation problem.
+title: "[Correction] "
+body:
+  - type: markdown
+    attributes:
+      value: "Please [search existing issues](https://github.com/MithrilMan/game-dev-workshop/issues?q=is%3Aissue) before submitting. Include public information only."
+  - type: input
+    id: entry
+    attributes:
+      label: "Entry"
+      description: "Name the term or affected page."
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Current problem"
+      description: "Describe the misleading statement, missing detail or behavior."
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: "Proposed change"
+      description: "What should a reader see or understand instead?"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Evidence"
+      description: "Include a public reference, timestamp or minimal reproduction."
+    validations:
+      required: true
+  - type: checkboxes
+    id: review
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked for duplicates and removed any private information.
+          required: true

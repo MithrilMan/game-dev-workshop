@@ -1,0 +1,42 @@
+name: Suggest a topic
+description: Propose a concept or missing distinction.
+title: "[Topic] "
+body:
+  - type: markdown
+    attributes:
+      value: "Please [search existing issues](https://github.com/MithrilMan/game-dev-workshop/issues?q=is%3Aissue) before submitting. Include public information only."
+  - type: input
+    id: term
+    attributes:
+      label: "Term and aliases"
+      description: "Include common spellings and acronyms."
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: "What would the reader learn?"
+      description: "Describe one concrete game development problem."
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: "Suggested visual example"
+      description: "What should change on screen?"
+    validations:
+      required: false
+  - type: textarea
+    id: source
+    attributes:
+      label: "Starting reference"
+      description: "Link to the original source or talk."
+    validations:
+      required: false
+  - type: checkboxes
+    id: review
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked for duplicates and removed any private information.
+          required: true

@@ -1,0 +1,42 @@
+name: Recommend a source
+description: Point to a primary reference or original video.
+title: "[Source] "
+body:
+  - type: markdown
+    attributes:
+      value: "Please [search existing issues](https://github.com/MithrilMan/game-dev-workshop/issues?q=is%3Aissue) before submitting. Include public information only."
+  - type: input
+    id: entry
+    attributes:
+      label: "Entry"
+      description: "Which term does it explain?"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: "Public source URL"
+      description: "Use a direct public link with no access tokens."
+    validations:
+      required: true
+  - type: textarea
+    id: support
+    attributes:
+      label: "What does the source establish?"
+      description: "Identify the relevant claim and section or timestamp."
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: "Author and version"
+      description: "Credit the original author or publisher."
+    validations:
+      required: false
+  - type: checkboxes
+    id: review
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked for duplicates and removed any private information.
+          required: true
