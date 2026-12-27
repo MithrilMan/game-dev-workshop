@@ -25,6 +25,8 @@ Every term opens with a working example in `#playground`. The top-level build ch
 
 Use `src/labs/registry.ts` to find the domain for a new study. Declare two bounded axes, an observation and a method in the domain's `index.ts`. Implement the matching ID in its `render.ts` or a dedicated module. Only the selected domain renderer is loaded. The runtime rebuilds the scene on parameter changes, reuses it for camera changes and owns resource disposal. Make a prediction the reader can test. Label simplified vendor and engine examples as models of specific behavior. Check for meaningful pixel differences at both extremes, then judge the actual result. A changed image alone says nothing about accuracy.
 
+For the Alpha-to-Coverage study, read the status line first: **GPU resolve** means the selected MSAA sample count was rendered and resolved by WebGL2, while **Simulated resolve** means that count is unsupported or the GPU path is unavailable, so both views use the CPU model. Sweep **Leaf shift** across one pixel and compare 2×, 4× and 8×: the cutoff side should pop at alpha 0.5, while alpha-to-coverage changes in sample-sized steps. The dots predict how many samples survive, not the GPU's exact coverage mask.
+
 `Bench` also mounts the original material and scene studies. When the main example is a temple pass, a related compact study can remain as a secondary exercise. The effect lab tab is independent. Use `Enlarge` on the diagram to check labels and keyboard controls at both sizes. Closing it must preserve the illustration settings.
 
 ## Real-time studio
