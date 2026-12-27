@@ -1,0 +1,18 @@
+Game Dev Workshop
+
+The editorial catalog is based on the author's independent study index.
+The procedural ruins in tools/ruins.py and their Blender Cycles renders,
+the vector studies and the simulations were created for this project.
+The concept illustrations in studies/ were generated with OpenAI ImageGen.
+They are artistic interpretations. The controls and vector comparisons
+illustrate principles independently of these paintings.
+
+Inter — The Inter Project Authors. SIL Open Font License 1.1, see inter-LICENSE.txt
+Space Grotesk — The Space Grotesk Project Authors. SIL Open Font License 1.1, see space-grotesk-LICENSE.txt
+Lucide and Feather icons — see lucide-LICENSE.txt
+Three.js — see three-LICENSE.txt
+React and React DOM — see react-LICENSE.txt
+
+Sources and videos belong to the credited authors. Videos are hosted externally.
+Opening a YouTube link or loading the optional player contacts YouTube.
+Bookmarks and preferences stay in your browser. The offline cache stores local assets.

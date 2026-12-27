@@ -1,0 +1,103 @@
+import data from './generated.json'
+import sources from '../content/sources.json'
+import { demos } from './demos'
+
+export const { groups, entries, base } = data
+export const repo = 'https://github.com/MithrilMan/game-dev-workshop'
+export const home = base + '/'
+export const redirects: Record<string, string> = Object.fromEntries(
+  Object.entries(data.redirections).map(([k, v]) => [base + k, base + v]),
+)
+export type Term = (typeof entries)[number]
+export const term = (id: number) => entries[id - 1]
+const examples = [112, 219, 197, 83, 172]
+export const interactive = [
+  ...examples,
+  ...Object.keys(demos)
+    .map(Number)
+    .filter((n) => !examples.includes(n)),
+].map(term)
+export const indexPath = base + '/browse/',
+  labsPath = base + '/demo/',
+  savedPath = base + '/saved/'
+export const routes = [home, indexPath, labsPath, savedPath, ...[...groups, ...entries].map((t) => t.path)]
+export function page(path: string) {
+  const item = path === home ? term(112) : entries.find((t) => t.path === path)
+  const group = item ? groups[item.group] : groups.find((g) => g.path === path)
+  const saved = path === savedPath
+  const lab = path === labsPath
+  const title =
+    item?.title ??
+    group?.name ??
+    (saved ? 'Bookmarks' : lab ? 'Effect labs' : path === indexPath ? 'All entries' : 'Page not found')
+  const description =
+    item?.intro ??
+    (lab
+      ? 'Explore game graphics with interactive comparisons and simulations.'
+      : 'A visual guide to game art and development. ' +
+        (group
+          ? group.ids
+              .map((id) => term(id).title)
+              .join(', ')
+              .slice(0, 100) + '…'
+          : 'Explore ' + entries.length + ' illustrated terms, with examples and sources.'))
+  return { path, item, group, saved, lab, title, description }
+}
+export type Page = ReturnType<typeof page>
+const normalize = (s: string) =>
+  s
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim()
+const index = entries.map((t) => {
+  const names = [t.title, ...t.aliases, t.search].map(normalize)
+  return { t, names, keys: [...names, groups[t.group].name].map(normalize).join(' ') }
+})
+export function search(input: string) {
+  const query = normalize(input)
+  if (!query) return entries
+  const words = query.split(' ')
+  return index
+    .filter(({ keys }) => words.every((w) => keys.includes(w)))
+    .map(({ t, names }) => ({
+      t,
+      rank:
+        names[0] === query
+          ? 0
+          : names.includes(query)
+            ? 1
+            : names.some((n) => n.startsWith(query))
+              ? 2
+              : names.some((n) => n.includes(query))
+                ? 3
+                : 4,
+    }))
+    .sort((a, b) => a.rank - b.rank)
+    .map(({ t }) => t)
+}
+
+export const readings = (t: Term) => sources.filter((s) => s.terms.includes(t.id))
+export const video: Record<number, [string, string, string]> = {
+  112: ['4P97Za7jHig', 'Easy Ambient Occlusion in Blender', 'Sina Sinaie'],
+  219: ['5M8lkcSaVng', 'Cinematic Depth of Field · Tips & Tricks', 'Unreal Engine'],
+  197: ['rQG9aUWarwE', 'Field of view visualisation (E01)', 'Sebastian Lague'],
+  83: ['71gny-kYRw0', 'Inigo Quilez · Unlocking Creativity with Signed Distance Fields', 'ACM SIGGRAPH'],
+  172: ['mgZ5GQXv0w8', 'GPUParticles3D (Godot 4)', 'Arcane Energy'],
+}
+export function preference(key: string, fallback = '') {
+  try {
+    return localStorage.getItem('gdw.' + key) ?? fallback
+  } catch {
+    return fallback
+  }
+}
+export function remember(key: string, value: string) {
+  try {
+    localStorage.setItem('gdw.' + key, value)
+    return true
+  } catch {
+    return false
+  }
+}

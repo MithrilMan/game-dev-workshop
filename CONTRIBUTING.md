@@ -13,7 +13,7 @@ Public reports must not contain credentials, personal data, private URLs or prop
 
 ## Pull requests
 
-Keep one teaching change per pull request. Describe the visual difference a reader should see and which reference supports it. Explain whether a demo is a rendering, a simulation or a simplified diagram. Supply evidence of rights for any new assets. Include small, sanitized screenshots when they clarify the change.
+See [the editing guide](docs/maintaining.md) for the entry format and local checks. Keep one teaching change per pull request. Describe the visual difference a reader should see and which reference supports it. Explain whether a demo is a rendering, a simulation or a simplified diagram. Supply evidence of rights for any new assets. Include small, sanitized screenshots when they clarify the change.
 
 ## For agents
 

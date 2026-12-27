@@ -1,0 +1,453 @@
+import { surfaces } from './surfaces'
+import { useEffect, useRef, useState } from 'react'
+import {
+  ArrowUpRight,
+  BookOpen,
+  Bookmark,
+  Box,
+  Boxes,
+  Brush,
+  ChevronRight,
+  Cloud,
+  Compass,
+  Contrast,
+  Diamond,
+  Eye,
+  Flame,
+  Focus,
+  Gamepad2,
+  Gauge,
+  Grid2x2,
+  Layers3,
+  Leaf,
+  LibraryBig,
+  Lightbulb,
+  Menu,
+  Moon,
+  Mountain,
+  Palette,
+  PersonStanding,
+  Search,
+  Sparkles,
+  Spline,
+  Sun,
+  SunMedium,
+  Swords,
+  TreePine,
+  Waves,
+  X,
+  Zap,
+  Monitor,
+  Scan,
+  Orbit,
+  SlidersHorizontal,
+} from 'lucide-react'
+import {
+  entries,
+  home,
+  base,
+  repo,
+  groups,
+  indexPath,
+  interactive,
+  labsPath,
+  preference,
+  remember,
+  savedPath,
+  search,
+  term,
+  video,
+  type Term,
+  type Page,
+} from './catalog'
+import { demos } from './demos'
+import { plates } from './illustrations'
+
+const symbols = [
+  Palette,
+  Brush,
+  Box,
+  Layers3,
+  Diamond,
+  TreePine,
+  Mountain,
+  Leaf,
+  Waves,
+  Orbit,
+  Sun,
+  Lightbulb,
+  Contrast,
+  PersonStanding,
+  Swords,
+  Sparkles,
+  Boxes,
+  Eye,
+  Cloud,
+  Focus,
+  SlidersHorizontal,
+  Monitor,
+  Scan,
+  Gauge,
+  Gamepad2,
+]
+export function Sidebar({ current }: { current: Page }) {
+  return (
+    <nav className="sidebar" aria-label="Encyclopedia">
+      <a className="section" href={indexPath} aria-current={current.path === indexPath ? 'page' : undefined}>
+        <LibraryBig />
+        All entries <small>{entries.length}</small>
+      </a>
+      <a className="section" href={labsPath} aria-current={current.lab ? 'page' : undefined}>
+        <Grid2x2 />
+        Effect labs <small>{interactive.length}</small>
+      </a>
+      <hr />
+      <h2>Topics</h2>
+      {groups.map((g, i) => {
+        const Icon = symbols[i] ?? BookOpen,
+          active = current.group === g
+        return (
+          <div key={g.name}>
+            <a
+              href={g.path}
+              className={'topic' + (active ? ' active' : '')}
+              aria-current={current.path === g.path ? 'page' : undefined}
+            >
+              <Icon />
+              {g.name}
+              <ChevronRight className="chev" />
+            </a>
+            {active && (
+              <div className="children">
+                {g.ids.map(term).map((t) => (
+                  <a key={t.id} href={t.path} aria-current={t === current.item ? 'page' : undefined}>
+                    {t.title}
+                  </a>
+                ))}
+              </div>
+            )}
+          </div>
+        )
+      })}
+    </nav>
+  )
+}
+function SearchDialog({ close }: { close: () => void }) {
+  const dialog = useRef<HTMLDialogElement>(null)
+  const [query, update] = useState(''),
+    [cursor, select] = useState(0)
+  const result = query.trim() ? search(query) : interactive.slice(0, 5)
+  useEffect(() => {
+    dialog.current?.showModal()
+  }, [])
+  useEffect(() => {
+    dialog.current?.querySelector('[aria-selected=true]')?.scrollIntoView({ block: 'nearest' })
+  }, [cursor, query])
+  return (
+    <dialog
+      ref={dialog}
+      onClose={close}
+      className="finder"
+      aria-label="Search the catalog"
+      onClick={(e) => {
+        if (e.target === e.currentTarget) close()
+      }}
+    >
+      <div>
+        <label className="field">
+          <Search />
+          <input
+            autoFocus
+            aria-label="Search by name or acronym"
+            role="combobox"
+            aria-controls="results"
+            aria-expanded="true"
+            aria-activedescendant={result.length ? 'row' + cursor : undefined}
+            value={query}
+            placeholder="Find a name or acronym…"
+            onChange={(e) => {
+              update(e.target.value)
+              select(0)
+            }}
+            onKeyDown={(e) => {
+              if (!result.length) return
+              if (e.key === 'Enter') {
+                e.preventDefault()
+                location.href = result[cursor].path
+              }
+              if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+                e.preventDefault()
+                select((cursor + (e.key === 'ArrowUp' ? -1 : 1) + result.length) % result.length)
+              }
+            }}
+          />
+          <button aria-label="Close search" onClick={close}>
+            <X />
+          </button>
+        </label>
+        <p className="overline" role="status">
+          {query.trim() ? result.length + ' results' : 'Start exploring'}
+        </p>
+        <div className="results" role="listbox" id="results" aria-label="Entries">
+          {result.map((t, i) => (
+            <a
+              key={t.id}
+              id={'row' + i}
+              href={t.path}
+              tabIndex={-1}
+              role="option"
+              aria-selected={cursor === i}
+            >
+              {demos[t.id] ? <Spline /> : <BookOpen />}
+              <span>
+                {t.title} <small>{t.acronym}</small>
+                <small className="sub">{t.aliases[0] ?? groups[t.group].name}</small>
+              </span>
+              <ChevronRight />
+            </a>
+          ))}
+        </div>
+        {!result.length && <p className="empty">No entries found. Try a name or an acronym like SDF.</p>}
+      </div>
+    </dialog>
+  )
+}
+export function Header({ current, count }: { current: Page; count: number }) {
+  const [light, setLight] = useState(false),
+    [finding, setFinding] = useState(false)
+  const drawer = useRef<HTMLDialogElement>(null)
+  const [menu, openMenu] = useState(false)
+  useEffect(() => {
+    if (menu) drawer.current?.showModal()
+  }, [menu])
+  useEffect(() => {
+    setLight(preference('theme') === 'light')
+    const onKey = (e: KeyboardEvent) => {
+      if (
+        ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') ||
+        (e.key === '/' &&
+          !e.ctrlKey &&
+          !e.metaKey &&
+          !['INPUT', 'TEXTAREA'].includes((e.target as HTMLElement).tagName))
+      ) {
+        e.preventDefault()
+        if (!document.querySelector('dialog[open]')) setFinding(true)
+      }
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [])
+  const label = light ? 'Use dark theme' : 'Use light theme'
+  return (
+    <header>
+      <a className="skip" href="#content">
+        Skip to content
+      </a>
+      <button className="mobile icon" aria-label="Open topics" onClick={() => openMenu(true)}>
+        <Menu />
+      </button>
+      <a className="logo" href={home}>
+        <img src={base + '/mark.svg'} width="36" height="38" alt="" />
+        Game Dev Workshop
+      </a>
+      <button
+        className="search"
+        aria-label="Search the catalog"
+        aria-keyshortcuts="Control+k Meta+k /"
+        onClick={() => setFinding(true)}
+      >
+        <Search />
+        <span>Search terms, acronyms, techniques…</span>
+        <kbd>Ctrl K</kbd>
+      </button>
+      <div className="tools">
+        <a className="saved" href={savedPath} aria-label={'Bookmarks, ' + count}>
+          <Bookmark />
+          <span>Bookmarks{count ? ' (' + count + ')' : ''}</span>
+        </a>
+        <i />
+        <button
+          className="icon"
+          aria-label={label}
+          title={label}
+          onClick={() => {
+            const mode = light ? 'dark' : 'light'
+            document.documentElement.dataset.theme = mode
+            remember('theme', mode)
+            setLight(!light)
+          }}
+        >
+          {light ? <Moon /> : <SunMedium />}
+        </button>
+      </div>
+      {menu && (
+        <dialog
+          ref={drawer}
+          className="drawer"
+          aria-label="Topics"
+          onClose={() => openMenu(false)}
+          onClick={(e) => {
+            if (e.target === drawer.current) drawer.current.close()
+          }}
+        >
+          <div>
+            <button className="icon" aria-label="Close topics" onClick={() => drawer.current?.close()}>
+              <X />
+            </button>
+            <Sidebar current={current} />
+          </div>
+        </dialog>
+      )}
+      {finding && <SearchDialog close={() => setFinding(false)} />}
+    </header>
+  )
+}
+export function Listing({ current, saved }: { current: Page; saved: number[] }) {
+  const [filter, setFilter] = useState('')
+  const [mode, filterBy] = useState('')
+  const found = search(filter)
+  const list = (
+    current.saved
+      ? saved.map(term)
+      : current.lab
+        ? interactive
+        : current.group
+          ? current.group.ids.map(term)
+          : current.path === indexPath
+            ? [...entries].sort((a, b) => a.title.localeCompare(b.title, 'en'))
+            : []
+  ).filter(
+    (t) =>
+      found.includes(t) &&
+      (!mode ||
+        (mode === 'demo' && demos[t.id]) ||
+        (mode === 'schema' && plates[t.id]?.control) ||
+        (mode === '3d' && surfaces[t.id]) ||
+        (mode === 'art' && t.study) ||
+        (mode === 'video' && video[t.id])),
+  )
+  if (filter.trim()) list.sort((a, b) => found.indexOf(a) - found.indexOf(b))
+  return (
+    <>
+      <a className="crumb" href={indexPath}>
+        <Compass /> Encyclopedia
+      </a>
+      <h1>{current.title}</h1>
+      {!current.saved && !current.lab && (
+        <p className="intro" role="status">
+          {list.length} {list.length === 1 ? 'entry' : 'entries'} · {list.filter((t) => demos[t.id]).length}{' '}
+          effect labs · {list.filter((t) => surfaces[t.id]).length} 3D studies ·{' '}
+          {list.filter((t) => plates[t.id]?.control).length} adjustable diagrams ·{' '}
+          {list.filter((t) => video[t.id]).length} videos
+        </p>
+      )}
+      {current.lab && (
+        <p className="intro">
+          Experiment with an effect. Some labs share a scene so you can compare different techniques.
+        </p>
+      )}
+      {current.saved && <p className="intro">Entries saved in this browser.</p>}
+      <div className="filters">
+        <label className="field">
+          <Search />
+          <input
+            type="search"
+            value={filter}
+            onChange={(e) => setFilter(e.target.value)}
+            aria-label="Filter entries"
+            placeholder="Filter entries…"
+          />
+        </label>
+        {!current.lab && (
+          <button aria-pressed={mode === 'demo'} onClick={() => filterBy(mode === 'demo' ? '' : 'demo')}>
+            <Zap />
+            Effect labs
+          </button>
+        )}
+        {!current.lab && (
+          <button
+            aria-pressed={mode === 'schema'}
+            onClick={() => filterBy(mode === 'schema' ? '' : 'schema')}
+          >
+            <Spline />
+            Diagram sliders
+          </button>
+        )}
+        {!current.lab && (
+          <button aria-pressed={mode === '3d'} onClick={() => filterBy(mode === '3d' ? '' : '3d')}>
+            <Box />
+            3D materials
+          </button>
+        )}
+        {!current.lab && (
+          <button aria-pressed={mode === 'art'} onClick={() => filterBy(mode === 'art' ? '' : 'art')}>
+            <Brush />
+            Concept art
+          </button>
+        )}
+        <button aria-pressed={mode === 'video'} onClick={() => filterBy(mode === 'video' ? '' : 'video')}>
+          <Monitor />
+          With video
+        </button>
+      </div>
+      {!list.length && (
+        <div className="empty">
+          {current.saved && !saved.length ? 'Bookmark an entry to find it here.' : 'No matching entries.'}{' '}
+          <a href={indexPath}>Browse all entries</a>
+        </div>
+      )}
+      <p className="request">
+        Missing a term? <a href={repo + '/issues/new?template=topic.yml'}>Suggest a topic on GitHub</a>
+      </p>
+      <div className="list">
+        {list.map((t) => (
+          <Entry key={t.id} t={t} />
+        ))}
+      </div>
+    </>
+  )
+}
+function Entry({ t }: { t: Term }) {
+  const Icon = symbols[t.group] ?? BookOpen
+  return (
+    <a className="entry" href={t.path}>
+      {t.study && (
+        <img className="thumbnail" src={base + '/studies/' + t.id + '.webp'} alt="" loading="lazy" />
+      )}
+      <span className="overline">
+        <Icon />
+        {groups[t.group].name}
+      </span>
+      <strong>
+        {t.title} <ArrowUpRight />
+      </strong>
+      <span>{t.aliases.find((name) => name !== t.acronym) ?? t.acronym}</span>
+      <div className="badges">
+        {demos[t.id] && (
+          <small>
+            <Flame />
+            Lab
+          </small>
+        )}
+        {plates[t.id] && (
+          <small>
+            <Spline />
+            {plates[t.id].control ? 'Adjustable' : 'Illustrated'}
+          </small>
+        )}
+        {surfaces[t.id] && (
+          <small>
+            <Box />
+            3D
+          </small>
+        )}
+        {video[t.id] && (
+          <small>
+            <Monitor />
+            Video
+          </small>
+        )}
+      </div>
+    </a>
+  )
+}

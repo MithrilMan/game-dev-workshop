@@ -1,0 +1,64 @@
+import { useSettings } from './settings'
+import { RotateCcw } from 'lucide-react'
+import { plates, drawing } from './illustrations'
+export { illustrated } from './illustrations'
+
+export function Diagram({ id }: { id: number }) {
+  const plate = plates[id]
+  const {
+    values: [value],
+    update,
+    reset,
+    share,
+  } = useSettings('diagram', [[0, 100, 76]])
+  if (!plate) return null
+  return (
+    <figure className="diagram" data-setting={plate.control ? share : undefined} aria-label={plate.caption}>
+      <svg width="0" height="0" className="defs" aria-hidden="true">
+        <defs>
+          <radialGradient id="shade" cx=".35" cy=".28" r=".74">
+            <stop offset="0" stopColor="#ffffff" stopOpacity=".14" />
+            <stop offset=".44" stopColor="#100e35" stopOpacity=".06" />
+            <stop offset="1" stopColor="#0d0e25" stopOpacity=".81" />
+          </radialGradient>
+        </defs>
+      </svg>
+      <section>
+        {plate.labels.map((label, i) => (
+          <div key={i}>
+            <svg
+              viewBox="0 0 240 140"
+              aria-hidden="true"
+              dangerouslySetInnerHTML={{ __html: drawing(id, !!i, value) }}
+            />
+            {label}
+          </div>
+        ))}
+      </section>
+      {plate.control && (
+        <div className="controls">
+          <label className="control">
+            {plate.control}
+            <input
+              aria-label={plate.control}
+              type="range"
+              min="0"
+              max="100"
+              value={value}
+              style={{ '--level': value + '%' } as React.CSSProperties}
+              onChange={(e) => update(0, +e.target.value)}
+            />
+            <output>{value}%</output>
+          </label>
+          <button aria-label="Reset illustration" className="icon reset" onClick={reset}>
+            <RotateCcw />
+          </button>
+        </div>
+      )}
+      <figcaption>
+        <b>Illustration · </b>
+        {plate.caption}
+      </figcaption>
+    </figure>
+  )
+}

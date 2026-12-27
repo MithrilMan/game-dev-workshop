@@ -1,0 +1,216 @@
+import { chromium } from 'playwright-core'
+import { once } from 'node:events'
+import assert from 'node:assert/strict'
+import { readFileSync, existsSync, mkdirSync } from 'node:fs'
+import { serve } from './serve.mjs'
+
+const { entries, groups, base } = JSON.parse(readFileSync('src/generated.json', 'utf8'))
+const labs = []
+let videoCount = 0
+let links = 0
+for (const { path } of [
+  ...[...entries, ...groups].map((t) => ({ path: t.path.slice(base.length) })),
+  { path: '/' },
+  { path: '/browse/' },
+  { path: '/demo/' },
+  { path: '/saved/' },
+]) {
+  const html = readFileSync('dist' + path + 'index.html', 'utf8')
+  assert.ok(
+    html.includes('<h1>') && html.includes('<meta name="description"') && html.includes('<title>'),
+    path,
+  )
+  if (path.startsWith('/terms/')) {
+    assert.ok(
+      html.includes('application/ld+json') && html.includes('Trade-off') && html.includes('In practice'),
+      path,
+    )
+    assert.ok(html.includes('class="lab"') || html.includes('class="diagram"'), path)
+    const data = JSON.parse(readFileSync('dist/api' + path.slice(0, -1) + '.json', 'utf8'))
+    if (data.video) videoCount++
+    assert.ok(data.url.endsWith(base + path) && data.furtherReading.length && data.explanation, path)
+    if (html.includes('class="lab"')) labs.push(path)
+  }
+  for (const [, url] of html.matchAll(/(?:href|src)="(\/[^"]*)"/g)) {
+    assert.ok(
+      url.startsWith(base + '/') &&
+        existsSync('dist' + url.slice(base.length) + (url.endsWith('/') ? 'index.html' : '')),
+      path + ' points to ' + url,
+    )
+    links++
+  }
+}
+console.log(
+  'Verified static files for ' +
+    entries.length +
+    ' terms, ' +
+    groups.length +
+    ' groups and ' +
+    links +
+    ' local links',
+)
+const server = serve()
+await once(server, 'listening')
+const origin = 'http://127.0.0.1:' + server.address().port
+const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL || 'chrome' })
+try {
+  const context = await browser.newContext({
+    viewport: { width: 1366, height: 850 },
+    reducedMotion: 'reduce',
+  })
+  const p = await context.newPage()
+  const errors = []
+  p.setDefaultTimeout(7500)
+  p.on('pageerror', (err) => errors.push(err.message))
+  p.on('console', (msg) => {
+    if (msg.type() === 'error') errors.push(msg.text())
+  })
+  p.on('response', (r) => {
+    if (!r.ok() && r.status() !== 304) errors.push(r.status() + ' ' + r.url())
+  })
+  p.on('request', (req) => {
+    if (!req.url().startsWith(origin + '/')) errors.push('External request ' + req.url())
+  })
+  const go = async (path) => {
+    await p.goto(origin + base + path)
+    await p.evaluate(() => document.fonts.ready)
+    assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), path + ' overflow')
+  }
+  const button = (name) => p.getByRole('button', { name, exact: true })
+  const key = (k) => p.keyboard.press(k)
+  const snap = async (name) => {
+    if (process.env.CAPTURE) await p.screenshot({ path: '.work/' + name + '.png' })
+  }
+  mkdirSync('.work', { recursive: true })
+  await go('/')
+  await p.evaluate(() => navigator.serviceWorker.ready)
+  await snap('final')
+  const scrubber = p.getByLabel('Compare images')
+  await scrubber.focus()
+  await key('End')
+  assert.equal(await scrubber.inputValue(), '100')
+  await button('Reset parameters').click()
+  assert.equal(await scrubber.inputValue(), '43')
+  await button('Expand lab').click()
+  await p.locator('dialog[open]').waitFor()
+  await key('Escape')
+  await button('Expand lab').waitFor()
+  await button('Bookmark entry').click()
+  await button('Sources & video').click()
+  await button('Load video').waitFor()
+  assert.equal(await p.locator('iframe').count(), 0)
+  await go('/saved/')
+  assert.equal(await p.locator('.entry').count(), 1)
+  await key('Control+k')
+  const search = p.getByRole('combobox')
+  await search.waitFor()
+  for (const [q, expected] of [
+    ['AO', 'Ambient Occlusion'],
+    ['occlusione ambientale', 'Ambient Occlusion'],
+    ['profondita di campo', 'Depth of Field'],
+    ['FoW', 'Fog of War'],
+    ['effetti particellari', 'GPU Particles'],
+    ['SDF', 'Signed Distance Fields'],
+  ]) {
+    await search.fill(q)
+    assert.ok((await p.locator('#row0').innerText()).includes(expected), q)
+  }
+  await key('Enter')
+  await p.waitForURL('**/terms/signed-distance-fields/')
+  await p.locator('canvas').focus()
+  const status = () => p.locator('.stage [role=status]').innerText()
+  const before = await status()
+  await key('ArrowRight')
+  await p.waitForFunction((old) => document.querySelector('.stage [role=status]').innerText !== old, before)
+  await go('/terms/roughness/#diagram=20')
+  const diagram = p.locator('.diagram input')
+  await p.waitForFunction(() => document.querySelector('.diagram input').value === '20')
+  await diagram.focus()
+  await key('End')
+  assert.equal(await diagram.inputValue(), '100')
+  await button('Open 3D material lab').click()
+  if (await p.evaluate(() => !!document.createElement('canvas').getContext('webgl2'))) {
+    await p.locator('.material canvas').waitFor({ timeout: 15000 })
+    const canvas = p.locator('.material canvas')
+    const before = await canvas.screenshot()
+    await p.locator('.material input').first().focus()
+    await key('Home')
+    const after = await canvas.screenshot()
+    assert.ok(!before.equals(after), '3D slider changes output')
+    await button('Reset material').click()
+    await canvas.scrollIntoViewIfNeeded()
+    await snap('material')
+  } else {
+    await p
+      .locator('.material')
+      .getByText(/unavailable/)
+      .waitFor()
+    console.log('WebGL 2 unavailable. Verified fallback.')
+  }
+  await go('/terms/fog-of-war/')
+  await p.locator('canvas').click({ position: { x: 200, y: 90 } })
+  await snap('map')
+  await go('/terms/ambient-occlusion/')
+  await p.locator('.diagram').scrollIntoViewIfNeeded()
+  await snap('diagram')
+  await p.setViewportSize({ width: 390, height: 844 })
+  await go('/')
+  await snap('phone')
+  await button('Open topics').click()
+  await p.locator('dialog[open] .topic').first().click()
+  await p.waitForURL('**/topics/art-direction/')
+  await p.locator('.entry').first().click()
+  await p.waitForURL('**/terms/shape-language/')
+  await button('Use light theme').click()
+  await snap('article')
+  await p.setViewportSize({ width: 320, height: 710 })
+  await go('/terms/hard-surface-modeling/')
+  assert.ok(await p.locator('.neighbors').evaluate((el) => el.scrollWidth <= el.clientWidth + 1))
+  await p.setViewportSize({ width: 390, height: 844 })
+  await go('/terms/roughness/')
+  await p.locator('.study img').scrollIntoViewIfNeeded()
+  await snap('study')
+  await go('/browse/')
+  assert.equal(await p.locator('.entry').count(), entries.length)
+  await button('Effect labs').click()
+  assert.equal(await p.locator('.entry').count(), labs.length)
+  await button('With video').click()
+  assert.equal(await p.locator('.entry').count(), videoCount)
+  await snap('collection')
+  await p.setViewportSize({ width: 320, height: 710 })
+  for (const path of labs) {
+    await go(path)
+    const control = p.locator('.control input').first()
+    await control.focus()
+    await key('Home')
+    await button('Reset parameters').click()
+    await p.waitForFunction(() => [...document.images].every((img) => img.complete && img.naturalWidth > 0))
+    await p.waitForFunction(() =>
+      [...document.querySelectorAll('canvas')].every(
+        (c) => c.getContext('2d').getImageData(c.width / 2, c.height / 2, 1, 1).data[3] > 0,
+      ),
+    )
+    assert.ok(
+      await p.evaluate(() =>
+        [...document.querySelectorAll('.controls,.control')].every(
+          (el) => el.scrollWidth <= el.clientWidth + 1,
+        ),
+      ),
+      path + ' controls',
+    )
+  }
+  console.log(
+    'Verified search, keyboard, saved entries, navigation and ' + labs.length + ' interactive pages',
+  )
+  await context.setOffline(true)
+  await go('/terms/normal-mapping/')
+  await p.getByRole('heading', { name: 'Normal Mapping' }).waitFor()
+  await go('/terms/depth-of-field/')
+  await p.getByLabel('Focus', { exact: true }).waitFor()
+  assert.ok(await p.evaluate(() => [...document.images].every((img) => img.complete && img.naturalWidth > 0)))
+  assert.deepEqual(errors, [])
+  console.log('Verified offline navigation, images, no external requests or script errors')
+} finally {
+  await browser.close()
+  server.close()
+}

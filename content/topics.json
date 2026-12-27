@@ -1,0 +1,1592 @@
+[
+  {
+    "name": "Art direction",
+    "legacy": "/argomenti/direzione-artistica/",
+    "terms": [
+      {
+        "id": 1,
+        "name": "Shape Language",
+        "search": "Linguaggio delle forme"
+      },
+      {
+        "id": 2,
+        "name": "Silhouette Design",
+        "search": "Disegno della silhouette"
+      },
+      {
+        "id": 3,
+        "name": "Value Grouping",
+        "search": "Raggruppamento dei valori"
+      },
+      {
+        "id": 4,
+        "name": "Color Scripting",
+        "search": "Sceneggiatura cromatica"
+      },
+      {
+        "id": 5,
+        "name": "Focal Hierarchy",
+        "search": "Gerarchia visiva"
+      },
+      {
+        "id": 6,
+        "name": "Negative Space",
+        "search": "Spazio negativo"
+      }
+    ]
+  },
+  {
+    "name": "Style & readability",
+    "legacy": "/argomenti/stilizzazione-e-lettura/",
+    "terms": [
+      {
+        "id": 7,
+        "name": "Non-Photorealistic Rendering",
+        "search": "Rendering non fotorealistico"
+      },
+      {
+        "id": 8,
+        "name": "Cel Shading",
+        "search": "Ombreggiatura a campiture"
+      },
+      {
+        "id": 9,
+        "name": "Toon Shading",
+        "search": "Ombreggiatura cartoon"
+      },
+      {
+        "id": 10,
+        "name": "Ramp Shading",
+        "search": "Ombreggiatura a gradiente"
+      },
+      {
+        "id": 11,
+        "name": "Hand-Painted Textures",
+        "search": "Texture dipinte a mano"
+      },
+      {
+        "id": 12,
+        "name": "Stylized Highlights",
+        "search": "Riflessi stilizzati"
+      },
+      {
+        "id": 13,
+        "name": "Fresnel Outlines",
+        "search": "Contorni Fresnel"
+      },
+      {
+        "id": 14,
+        "name": "Inverted Hull",
+        "search": "Guscio invertito"
+      },
+      {
+        "id": 15,
+        "name": "Edge Detection",
+        "search": "Rilevamento dei bordi"
+      },
+      {
+        "id": 16,
+        "name": "Depth Outlines",
+        "search": "Contorni di profondità"
+      },
+      {
+        "id": 17,
+        "name": "X-Ray Silhouettes",
+        "search": "Silhouette attraverso i muri"
+      },
+      {
+        "id": 18,
+        "name": "Team Colors",
+        "search": "Colori di squadra"
+      },
+      {
+        "id": 19,
+        "name": "Colorblind Modes",
+        "search": "Modalità per il daltonismo"
+      },
+      {
+        "id": 20,
+        "name": "Screen-Space Indicators",
+        "search": "Indicatori a schermo"
+      }
+    ]
+  },
+  {
+    "name": "Modeling",
+    "legacy": "/argomenti/modellazione/",
+    "terms": [
+      {
+        "id": 21,
+        "name": "High Poly",
+        "search": "Modello ad alta densità"
+      },
+      {
+        "id": 22,
+        "name": "Low Poly",
+        "search": "Modello a bassa densità"
+      },
+      {
+        "id": 23,
+        "name": "Sculpting",
+        "search": "Scultura digitale"
+      },
+      {
+        "id": 24,
+        "name": "Retopology",
+        "search": "Ritopologia"
+      },
+      {
+        "id": 25,
+        "name": "Subdivision Surfaces",
+        "search": "Superfici di suddivisione"
+      },
+      {
+        "id": 26,
+        "name": "Bevels",
+        "search": "Smussature"
+      },
+      {
+        "id": 27,
+        "name": "Weighted Normals",
+        "search": "Normali pesate"
+      },
+      {
+        "id": 28,
+        "name": "Hard Surface Modeling",
+        "search": "Modellazione di superfici rigide"
+      },
+      {
+        "id": 29,
+        "name": "Photogrammetry",
+        "search": "Fotogrammetria"
+      },
+      {
+        "id": 30,
+        "name": "Kitbashing",
+        "search": "Assemblaggio di moduli"
+      },
+      {
+        "id": 31,
+        "name": "Trim Sheets",
+        "search": "Fasce di texture"
+      },
+      {
+        "id": 32,
+        "name": "Texture Atlases",
+        "search": "Atlanti di texture"
+      }
+    ]
+  },
+  {
+    "name": "Materials",
+    "legacy": "/argomenti/materiali/",
+    "terms": [
+      {
+        "id": 33,
+        "name": "Physically Based Rendering (PBR)",
+        "search": "Rendering fisicamente basato"
+      },
+      {
+        "id": 34,
+        "name": "BRDF",
+        "search": "Funzione di distribuzione bidirezionale della riflettanza"
+      },
+      {
+        "id": 35,
+        "name": "Albedo",
+        "search": "Colore di base"
+      },
+      {
+        "id": 36,
+        "name": "Metallic",
+        "search": "Metallicità"
+      },
+      {
+        "id": 37,
+        "name": "Roughness",
+        "search": "Rugosità"
+      },
+      {
+        "id": 38,
+        "name": "Specular",
+        "search": "Riflessione speculare"
+      },
+      {
+        "id": 39,
+        "name": "Normal Mapping",
+        "search": "Mappatura delle normali"
+      },
+      {
+        "id": 40,
+        "name": "Bump Mapping",
+        "search": "Rilievo da altezza"
+      },
+      {
+        "id": 41,
+        "name": "Displacement Mapping",
+        "search": "Spostamento geometrico"
+      },
+      {
+        "id": 42,
+        "name": "Parallax Occlusion Mapping",
+        "search": "Parallasse con occlusione"
+      },
+      {
+        "id": 43,
+        "name": "Tessellation",
+        "search": "Tassellazione"
+      },
+      {
+        "id": 44,
+        "name": "Detail Mapping",
+        "search": "Mappatura dei dettagli"
+      },
+      {
+        "id": 45,
+        "name": "Triplanar Mapping",
+        "search": "Proiezione triplanare"
+      },
+      {
+        "id": 46,
+        "name": "Channel Packing",
+        "search": "Impacchettamento dei canali"
+      },
+      {
+        "id": 47,
+        "name": "Texture Baking",
+        "search": "Cottura delle texture"
+      },
+      {
+        "id": 48,
+        "name": "Material Layering",
+        "search": "Stratificazione dei materiali"
+      },
+      {
+        "id": 49,
+        "name": "Procedural Texturing",
+        "search": "Texture procedurali"
+      }
+    ]
+  },
+  {
+    "name": "Special surfaces",
+    "legacy": "/argomenti/superfici-speciali/",
+    "terms": [
+      {
+        "id": 50,
+        "name": "Subsurface Scattering",
+        "search": "Diffusione sottosuperficiale"
+      },
+      {
+        "id": 51,
+        "name": "Transmission",
+        "search": "Trasmissione"
+      },
+      {
+        "id": 52,
+        "name": "Translucency",
+        "search": "Traslucenza"
+      },
+      {
+        "id": 53,
+        "name": "Anisotropy",
+        "search": "Anisotropia"
+      },
+      {
+        "id": 54,
+        "name": "Clear Coat",
+        "search": "Vernice trasparente"
+      },
+      {
+        "id": 55,
+        "name": "Iridescence",
+        "search": "Iridescenza"
+      },
+      {
+        "id": 56,
+        "name": "Sheen",
+        "search": "Lucentezza tessile"
+      },
+      {
+        "id": 57,
+        "name": "Thin Film",
+        "search": "Film sottile"
+      },
+      {
+        "id": 58,
+        "name": "Emissive Materials",
+        "search": "Materiali emissivi"
+      },
+      {
+        "id": 59,
+        "name": "Opacity Masking",
+        "search": "Maschera di opacità"
+      },
+      {
+        "id": 60,
+        "name": "Dithering",
+        "search": "Retinatura"
+      }
+    ]
+  },
+  {
+    "name": "Environments",
+    "legacy": "/argomenti/ambienti/",
+    "terms": [
+      {
+        "id": 61,
+        "name": "Modular Environment Design",
+        "search": "Ambienti modulari"
+      },
+      {
+        "id": 62,
+        "name": "Vertex Painting",
+        "search": "Pittura sui vertici"
+      },
+      {
+        "id": 63,
+        "name": "World-Aligned Textures",
+        "search": "Texture in spazio mondo"
+      },
+      {
+        "id": 64,
+        "name": "Texture Bombing",
+        "search": "Dispersione di texture"
+      },
+      {
+        "id": 65,
+        "name": "Procedural Scattering",
+        "search": "Distribuzione procedurale"
+      },
+      {
+        "id": 66,
+        "name": "Wind Animation",
+        "search": "Animazione del vento"
+      },
+      {
+        "id": 67,
+        "name": "Interactive Foliage",
+        "search": "Vegetazione interattiva"
+      }
+    ]
+  },
+  {
+    "name": "Terrain & foliage",
+    "legacy": "/argomenti/terreno-e-vegetazione/",
+    "terms": [
+      {
+        "id": 68,
+        "name": "Splat Maps",
+        "search": "Mappe dei pesi"
+      },
+      {
+        "id": 69,
+        "name": "Slope Masks",
+        "search": "Maschere di pendenza"
+      },
+      {
+        "id": 70,
+        "name": "Heightmaps",
+        "search": "Mappe di altezza"
+      },
+      {
+        "id": 71,
+        "name": "World-Space Noise",
+        "search": "Rumore in spazio mondo"
+      },
+      {
+        "id": 72,
+        "name": "Stochastic Tiling",
+        "search": "Ripetizione stocastica"
+      },
+      {
+        "id": 73,
+        "name": "Macro Variation",
+        "search": "Variazione su larga scala"
+      },
+      {
+        "id": 74,
+        "name": "Mesh Decals",
+        "search": "Decalcomanie su mesh"
+      },
+      {
+        "id": 75,
+        "name": "Virtual Texturing",
+        "search": "Texture virtuali"
+      },
+      {
+        "id": 76,
+        "name": "Terrain Deformation",
+        "search": "Deformazione del terreno"
+      },
+      {
+        "id": 77,
+        "name": "Spline Meshes",
+        "search": "Mesh lungo spline"
+      },
+      {
+        "id": 78,
+        "name": "Procedural Content Generation",
+        "search": "Generazione procedurale di contenuti"
+      },
+      {
+        "id": 79,
+        "name": "Foliage Instancing",
+        "search": "Istanze di vegetazione"
+      },
+      {
+        "id": 80,
+        "name": "Billboard Impostors",
+        "search": "Impostori su piano"
+      },
+      {
+        "id": 81,
+        "name": "Pivot Painter",
+        "search": "Pivot dipinti"
+      },
+      {
+        "id": 82,
+        "name": "Vertex Animation Textures",
+        "search": "Texture di animazione dei vertici"
+      }
+    ]
+  },
+  {
+    "name": "Reactive surfaces",
+    "legacy": "/argomenti/terreno-reattivo/",
+    "terms": [
+      {
+        "id": 83,
+        "name": "Signed Distance Fields",
+        "search": "Campi di distanza con segno"
+      },
+      {
+        "id": 84,
+        "name": "Runtime Material Blending",
+        "search": "Fusione dinamica dei materiali"
+      },
+      {
+        "id": 85,
+        "name": "Height-Based Blending",
+        "search": "Fusione per altezza"
+      },
+      {
+        "id": 86,
+        "name": "Domain Warping",
+        "search": "Deformazione del dominio"
+      },
+      {
+        "id": 87,
+        "name": "Edge Noise",
+        "search": "Rumore sul bordo"
+      },
+      {
+        "id": 88,
+        "name": "Dynamic Wetness",
+        "search": "Bagnatura dinamica"
+      },
+      {
+        "id": 89,
+        "name": "Surface Decals",
+        "search": "Decalcomanie di superficie"
+      }
+    ]
+  },
+  {
+    "name": "Water, ice & mud",
+    "legacy": "/argomenti/acqua-ghiaccio-e-fango/",
+    "terms": [
+      {
+        "id": 90,
+        "name": "Fresnel",
+        "search": "Effetto Fresnel"
+      },
+      {
+        "id": 91,
+        "name": "Roughness Variation",
+        "search": "Variazione di rugosità"
+      },
+      {
+        "id": 92,
+        "name": "Depth Fade",
+        "search": "Dissolvenza in profondità"
+      },
+      {
+        "id": 93,
+        "name": "Flow Maps",
+        "search": "Mappe di flusso"
+      },
+      {
+        "id": 94,
+        "name": "Ripple Normals",
+        "search": "Normali per increspature"
+      },
+      {
+        "id": 95,
+        "name": "Refraction",
+        "search": "Rifrazione"
+      },
+      {
+        "id": 96,
+        "name": "Screen Space Reflections",
+        "search": "Riflessi in spazio schermo"
+      },
+      {
+        "id": 97,
+        "name": "Detail Normals",
+        "search": "Normali di dettaglio"
+      }
+    ]
+  },
+  {
+    "name": "Water & reflections",
+    "legacy": "/argomenti/riflessi-e-acqua/",
+    "terms": [
+      {
+        "id": 98,
+        "name": "Reflection Captures",
+        "search": "Catture dei riflessi"
+      },
+      {
+        "id": 99,
+        "name": "Reflection Probes",
+        "search": "Sonde di riflessione"
+      },
+      {
+        "id": 100,
+        "name": "Cubemaps",
+        "search": "Mappe cubiche"
+      },
+      {
+        "id": 101,
+        "name": "Planar Reflections",
+        "search": "Riflessi planari"
+      },
+      {
+        "id": 102,
+        "name": "Ray Traced Reflections",
+        "search": "Riflessi con raggi"
+      },
+      {
+        "id": 103,
+        "name": "Absorption",
+        "search": "Assorbimento"
+      },
+      {
+        "id": 104,
+        "name": "Scattering",
+        "search": "Diffusione"
+      },
+      {
+        "id": 105,
+        "name": "Caustics",
+        "search": "Caustiche"
+      },
+      {
+        "id": 106,
+        "name": "Foam Masks",
+        "search": "Maschere di schiuma"
+      },
+      {
+        "id": 107,
+        "name": "Shoreline Blending",
+        "search": "Raccordo con la riva"
+      },
+      {
+        "id": 108,
+        "name": "Gerstner Waves",
+        "search": "Onde di Gerstner"
+      },
+      {
+        "id": 109,
+        "name": "FFT Ocean",
+        "search": "Oceano spettrale"
+      },
+      {
+        "id": 110,
+        "name": "Water Ripples",
+        "search": "Increspature dell’acqua"
+      }
+    ]
+  },
+  {
+    "name": "Light & contact",
+    "legacy": "/argomenti/luce-e-contatto/",
+    "terms": [
+      {
+        "id": 111,
+        "name": "Dynamic Global Illumination",
+        "search": "Illuminazione globale dinamica"
+      },
+      {
+        "id": 112,
+        "name": "Ambient Occlusion",
+        "search": "Occlusione ambientale"
+      },
+      {
+        "id": 113,
+        "name": "Contact Shadows",
+        "search": "Ombre di contatto"
+      },
+      {
+        "id": 114,
+        "name": "Soft Shadows",
+        "search": "Ombre morbide"
+      },
+      {
+        "id": 115,
+        "name": "Skylight",
+        "search": "Luce del cielo"
+      },
+      {
+        "id": 116,
+        "name": "Rim Lighting",
+        "search": "Luce di contorno"
+      }
+    ]
+  },
+  {
+    "name": "Lighting",
+    "legacy": "/argomenti/illuminazione/",
+    "terms": [
+      {
+        "id": 117,
+        "name": "Direct Lighting",
+        "search": "Illuminazione diretta"
+      },
+      {
+        "id": 118,
+        "name": "Indirect Lighting",
+        "search": "Illuminazione indiretta"
+      },
+      {
+        "id": 119,
+        "name": "Global Illumination",
+        "search": "Illuminazione globale"
+      },
+      {
+        "id": 120,
+        "name": "Baked Lighting",
+        "search": "Illuminazione precalcolata"
+      },
+      {
+        "id": 121,
+        "name": "Lightmaps",
+        "search": "Mappe di luce"
+      },
+      {
+        "id": 122,
+        "name": "Irradiance Probes",
+        "search": "Sonde di irradianza"
+      },
+      {
+        "id": 123,
+        "name": "Volumetric Lightmaps",
+        "search": "Mappe di luce volumetriche"
+      },
+      {
+        "id": 124,
+        "name": "Image-Based Lighting",
+        "search": "Illuminazione basata su immagini"
+      },
+      {
+        "id": 125,
+        "name": "HDRI",
+        "search": "Immagine ad alta gamma dinamica"
+      },
+      {
+        "id": 126,
+        "name": "Area Lights",
+        "search": "Luci ad area"
+      },
+      {
+        "id": 127,
+        "name": "Light Functions",
+        "search": "Funzioni di luce"
+      },
+      {
+        "id": 128,
+        "name": "IES Profiles",
+        "search": "Profili fotometrici"
+      },
+      {
+        "id": 129,
+        "name": "Light Linking",
+        "search": "Collegamento selettivo delle luci"
+      },
+      {
+        "id": 130,
+        "name": "Screen Space Global Illumination",
+        "search": "Illuminazione globale in spazio schermo"
+      },
+      {
+        "id": 131,
+        "name": "Ray Traced Global Illumination",
+        "search": "Illuminazione globale con raggi"
+      },
+      {
+        "id": 132,
+        "name": "Path Tracing",
+        "search": "Tracciamento di cammini"
+      }
+    ]
+  },
+  {
+    "name": "Occlusion & shadows",
+    "legacy": "/argomenti/occlusione-e-ombre/",
+    "terms": [
+      {
+        "id": 133,
+        "name": "SSAO",
+        "search": "Occlusione ambientale in spazio schermo"
+      },
+      {
+        "id": 134,
+        "name": "HBAO",
+        "search": "Occlusione basata sull’orizzonte"
+      },
+      {
+        "id": 135,
+        "name": "GTAO",
+        "search": "Occlusione con integrazione per sezioni"
+      },
+      {
+        "id": 136,
+        "name": "RTAO",
+        "search": "Occlusione ambientale con raggi"
+      },
+      {
+        "id": 137,
+        "name": "Distance Field Ambient Occlusion",
+        "search": "Occlusione da campi di distanza"
+      },
+      {
+        "id": 138,
+        "name": "Bent Normals",
+        "search": "Normali di visibilità"
+      },
+      {
+        "id": 139,
+        "name": "Cavity Maps",
+        "search": "Mappe delle cavità"
+      },
+      {
+        "id": 140,
+        "name": "Shadow Mapping",
+        "search": "Mappatura delle ombre"
+      },
+      {
+        "id": 141,
+        "name": "Cascaded Shadow Maps",
+        "search": "Ombre a cascata"
+      },
+      {
+        "id": 142,
+        "name": "Percentage-Closer Filtering",
+        "search": "Filtraggio dei confronti di profondità"
+      },
+      {
+        "id": 143,
+        "name": "Contact Hardening Shadows",
+        "search": "Ombre più nette al contatto"
+      },
+      {
+        "id": 144,
+        "name": "Distance Field Shadows",
+        "search": "Ombre da campi di distanza"
+      },
+      {
+        "id": 145,
+        "name": "Capsule Shadows",
+        "search": "Ombre a capsule"
+      },
+      {
+        "id": 146,
+        "name": "Ray Traced Shadows",
+        "search": "Ombre con raggi"
+      }
+    ]
+  },
+  {
+    "name": "Character animation",
+    "legacy": "/argomenti/personaggi-e-animazione/",
+    "terms": [
+      {
+        "id": 147,
+        "name": "Skeletal Animation",
+        "search": "Animazione scheletrica"
+      },
+      {
+        "id": 148,
+        "name": "Skinning",
+        "search": "Deformazione scheletrica"
+      },
+      {
+        "id": 149,
+        "name": "Blend Shapes",
+        "search": "Forme di fusione"
+      },
+      {
+        "id": 150,
+        "name": "Corrective Morphs",
+        "search": "Correzioni di posa"
+      },
+      {
+        "id": 151,
+        "name": "Facial Rigging",
+        "search": "Rig facciale"
+      },
+      {
+        "id": 152,
+        "name": "Motion Capture",
+        "search": "Cattura del movimento"
+      },
+      {
+        "id": 153,
+        "name": "Motion Matching",
+        "search": "Ricerca della posa"
+      },
+      {
+        "id": 154,
+        "name": "Inverse Kinematics",
+        "search": "Cinematica inversa"
+      },
+      {
+        "id": 155,
+        "name": "Full Body IK",
+        "search": "Cinematica inversa a corpo intero"
+      },
+      {
+        "id": 156,
+        "name": "Foot Placement",
+        "search": "Appoggio dei piedi"
+      },
+      {
+        "id": 157,
+        "name": "Pose Warping",
+        "search": "Adattamento della posa"
+      },
+      {
+        "id": 158,
+        "name": "Animation Blending",
+        "search": "Miscelazione di animazioni"
+      },
+      {
+        "id": 159,
+        "name": "Secondary Motion",
+        "search": "Movimento secondario"
+      },
+      {
+        "id": 160,
+        "name": "Cloth Simulation",
+        "search": "Simulazione dei tessuti"
+      },
+      {
+        "id": 161,
+        "name": "Hair Grooming",
+        "search": "Pettinatura digitale"
+      },
+      {
+        "id": 162,
+        "name": "Hair Cards",
+        "search": "Ciocche su piani"
+      }
+    ]
+  },
+  {
+    "name": "Action & effects",
+    "legacy": "/argomenti/azioni-ed-effetti/",
+    "terms": [
+      {
+        "id": 163,
+        "name": "Anticipation",
+        "search": "Anticipazione"
+      },
+      {
+        "id": 164,
+        "name": "Telegraphing",
+        "search": "Preavviso dell’azione"
+      },
+      {
+        "id": 165,
+        "name": "Impact Frames",
+        "search": "Fotogrammi d’impatto"
+      },
+      {
+        "id": 166,
+        "name": "Beam Effects",
+        "search": "Effetti a fascio"
+      },
+      {
+        "id": 167,
+        "name": "Ribbon Trails",
+        "search": "Scie a nastro"
+      },
+      {
+        "id": 168,
+        "name": "Mesh Particles",
+        "search": "Particelle mesh"
+      },
+      {
+        "id": 169,
+        "name": "Flipbooks",
+        "search": "Animazioni a fotogrammi"
+      },
+      {
+        "id": 170,
+        "name": "Dissolve",
+        "search": "Dissoluzione progressiva"
+      },
+      {
+        "id": 171,
+        "name": "Selective Bloom",
+        "search": "Bagliore selettivo"
+      }
+    ]
+  },
+  {
+    "name": "Particles & shaders",
+    "legacy": "/argomenti/particelle-e-shader/",
+    "terms": [
+      {
+        "id": 172,
+        "name": "GPU Particles",
+        "search": "Particelle GPU, Effetti particellari, Sistema particellare"
+      },
+      {
+        "id": 173,
+        "name": "CPU Particles",
+        "search": "Particelle CPU"
+      },
+      {
+        "id": 174,
+        "name": "Particle Collision",
+        "search": "Collisione delle particelle"
+      },
+      {
+        "id": 175,
+        "name": "Vector Fields",
+        "search": "Campi vettoriali"
+      },
+      {
+        "id": 176,
+        "name": "Curl Noise",
+        "search": "Rumore rotazionale"
+      },
+      {
+        "id": 177,
+        "name": "Perlin Noise",
+        "search": "Rumore di Perlin"
+      },
+      {
+        "id": 178,
+        "name": "Voronoi Noise",
+        "search": "Rumore di Voronoi"
+      },
+      {
+        "id": 179,
+        "name": "Blue Noise",
+        "search": "Rumore blu"
+      },
+      {
+        "id": 180,
+        "name": "UV Distortion",
+        "search": "Distorsione UV"
+      },
+      {
+        "id": 181,
+        "name": "Polar Coordinates",
+        "search": "Coordinate polari"
+      },
+      {
+        "id": 182,
+        "name": "Soft Particles",
+        "search": "Particelle con bordi sfumati"
+      },
+      {
+        "id": 183,
+        "name": "Flow Mapping",
+        "search": "Animazione tramite flusso"
+      },
+      {
+        "id": 184,
+        "name": "Heat Haze",
+        "search": "Distorsione da calore"
+      },
+      {
+        "id": 185,
+        "name": "Shockwaves",
+        "search": "Onde d’urto"
+      },
+      {
+        "id": 186,
+        "name": "Light Cookies",
+        "search": "Maschere luminose"
+      },
+      {
+        "id": 187,
+        "name": "Particle Lights",
+        "search": "Luci delle particelle"
+      },
+      {
+        "id": 188,
+        "name": "Fluid Simulation",
+        "search": "Simulazione dei fluidi"
+      },
+      {
+        "id": 189,
+        "name": "Volume Textures",
+        "search": "Texture volumetriche"
+      }
+    ]
+  },
+  {
+    "name": "Destruction",
+    "legacy": "/argomenti/rotture-e-trasformazioni/",
+    "terms": [
+      {
+        "id": 190,
+        "name": "Pre-Fractured Meshes",
+        "search": "Mesh prefratturate"
+      },
+      {
+        "id": 191,
+        "name": "Geometry Collections",
+        "search": "Collezioni di geometrie"
+      },
+      {
+        "id": 192,
+        "name": "Rigid Body Dynamics",
+        "search": "Dinamica dei corpi rigidi"
+      },
+      {
+        "id": 193,
+        "name": "Debris Fields",
+        "search": "Campi di detriti"
+      },
+      {
+        "id": 194,
+        "name": "Mesh Swapping",
+        "search": "Sostituzione della mesh"
+      },
+      {
+        "id": 195,
+        "name": "World Position Offset",
+        "search": "Spostamento dei vertici nel mondo"
+      },
+      {
+        "id": 196,
+        "name": "Ground Scars",
+        "search": "Segni sul terreno"
+      }
+    ]
+  },
+  {
+    "name": "Tactical visibility",
+    "legacy": "/argomenti/visibilit-tattica/",
+    "terms": [
+      {
+        "id": 197,
+        "name": "Fog of War",
+        "search": "Nebbia di guerra"
+      },
+      {
+        "id": 198,
+        "name": "Line of Sight",
+        "search": "Linea di vista"
+      },
+      {
+        "id": 199,
+        "name": "Shared Vision",
+        "search": "Visione condivisa"
+      },
+      {
+        "id": 200,
+        "name": "Occluder Fading",
+        "search": "Dissolvenza degli ostacoli"
+      },
+      {
+        "id": 201,
+        "name": "Dithered Opacity",
+        "search": "Opacità retinata"
+      },
+      {
+        "id": 202,
+        "name": "Custom Depth",
+        "search": "Profondità personalizzata"
+      },
+      {
+        "id": 203,
+        "name": "Stencil Masks",
+        "search": "Maschere stencil"
+      },
+      {
+        "id": 204,
+        "name": "Selective Outlines",
+        "search": "Contorni selettivi"
+      }
+    ]
+  },
+  {
+    "name": "Atmosphere",
+    "legacy": "/argomenti/atmosfera/",
+    "terms": [
+      {
+        "id": 205,
+        "name": "Aerial Perspective",
+        "search": "Prospettiva aerea"
+      },
+      {
+        "id": 206,
+        "name": "Height Fog",
+        "search": "Nebbia in funzione della quota"
+      },
+      {
+        "id": 207,
+        "name": "Local Fog Volumes",
+        "search": "Volumi locali di nebbia"
+      },
+      {
+        "id": 208,
+        "name": "Volumetric Lighting",
+        "search": "Illuminazione volumetrica"
+      },
+      {
+        "id": 209,
+        "name": "Light Shafts",
+        "search": "Fasci di luce"
+      },
+      {
+        "id": 210,
+        "name": "Cloud Shadows",
+        "search": "Ombre delle nuvole"
+      },
+      {
+        "id": 211,
+        "name": "Atmospheric Particles",
+        "search": "Particelle atmosferiche"
+      },
+      {
+        "id": 212,
+        "name": "Sky Atmosphere",
+        "search": "Atmosfera del cielo"
+      },
+      {
+        "id": 213,
+        "name": "Volumetric Fog",
+        "search": "Nebbia volumetrica"
+      },
+      {
+        "id": 214,
+        "name": "Exponential Height Fog",
+        "search": "Nebbia esponenziale in altezza"
+      },
+      {
+        "id": 215,
+        "name": "Volumetric Clouds",
+        "search": "Nuvole volumetriche"
+      },
+      {
+        "id": 216,
+        "name": "Atmospheric Scattering",
+        "search": "Diffusione atmosferica"
+      },
+      {
+        "id": 217,
+        "name": "Light Scattering",
+        "search": "Diffusione della luce"
+      },
+      {
+        "id": 218,
+        "name": "God Rays",
+        "search": "Raggi crepuscolari"
+      }
+    ]
+  },
+  {
+    "name": "Camera & optics",
+    "legacy": "/argomenti/camera-e-ottica/",
+    "terms": [
+      {
+        "id": 219,
+        "name": "Depth of Field",
+        "search": "Profondità di campo"
+      },
+      {
+        "id": 220,
+        "name": "Bokeh",
+        "search": "Qualità dello sfocato"
+      },
+      {
+        "id": 221,
+        "name": "Motion Blur",
+        "search": "Sfocatura di movimento"
+      },
+      {
+        "id": 222,
+        "name": "Per-Object Motion Blur",
+        "search": "Sfocatura per oggetto"
+      },
+      {
+        "id": 223,
+        "name": "Camera Shake",
+        "search": "Scossa della camera"
+      },
+      {
+        "id": 224,
+        "name": "Camera Lag",
+        "search": "Ritardo della camera"
+      },
+      {
+        "id": 225,
+        "name": "Dynamic Field of View",
+        "search": "Campo visivo dinamico"
+      },
+      {
+        "id": 226,
+        "name": "Lens Flare",
+        "search": "Riflessi interni dell’obiettivo"
+      },
+      {
+        "id": 227,
+        "name": "Lens Distortion",
+        "search": "Distorsione dell’obiettivo"
+      },
+      {
+        "id": 228,
+        "name": "Chromatic Aberration",
+        "search": "Aberrazione cromatica"
+      },
+      {
+        "id": 229,
+        "name": "Vignette",
+        "search": "Vignettatura"
+      },
+      {
+        "id": 230,
+        "name": "Film Grain",
+        "search": "Grana della pellicola"
+      },
+      {
+        "id": 231,
+        "name": "Lens Dirt",
+        "search": "Sporco sull’obiettivo"
+      }
+    ]
+  },
+  {
+    "name": "Color & imaging",
+    "legacy": "/argomenti/colore-e-immagine/",
+    "terms": [
+      {
+        "id": 232,
+        "name": "Tone Mapping",
+        "search": "Mappatura dei toni"
+      },
+      {
+        "id": 233,
+        "name": "Color Grading",
+        "search": "Correzione creativa del colore"
+      },
+      {
+        "id": 234,
+        "name": "LUTs",
+        "search": "Tabelle di conversione"
+      },
+      {
+        "id": 235,
+        "name": "Exposure Compensation",
+        "search": "Compensazione dell’esposizione"
+      },
+      {
+        "id": 236,
+        "name": "HDR",
+        "search": "Alta gamma dinamica"
+      },
+      {
+        "id": 237,
+        "name": "ACES",
+        "search": "Academy Color Encoding System"
+      },
+      {
+        "id": 238,
+        "name": "Filmic Tone Mapping",
+        "search": "Curva tonale filmica"
+      },
+      {
+        "id": 239,
+        "name": "Auto Exposure",
+        "search": "Esposizione automatica"
+      },
+      {
+        "id": 240,
+        "name": "Local Exposure",
+        "search": "Esposizione locale"
+      },
+      {
+        "id": 241,
+        "name": "White Balance",
+        "search": "Bilanciamento del bianco"
+      },
+      {
+        "id": 242,
+        "name": "Bloom",
+        "search": "Bagliore diffuso"
+      },
+      {
+        "id": 243,
+        "name": "Glare",
+        "search": "Abbagliamento"
+      },
+      {
+        "id": 244,
+        "name": "Color Contrast",
+        "search": "Contrasto cromatico"
+      },
+      {
+        "id": 245,
+        "name": "Gamut Mapping",
+        "search": "Adattamento della gamma cromatica"
+      }
+    ]
+  },
+  {
+    "name": "Rendering",
+    "legacy": "/argomenti/rendering/",
+    "terms": [
+      {
+        "id": 246,
+        "name": "Forward Rendering",
+        "search": "Rendering diretto"
+      },
+      {
+        "id": 247,
+        "name": "Deferred Rendering",
+        "search": "Rendering differito"
+      },
+      {
+        "id": 248,
+        "name": "Clustered Shading",
+        "search": "Illuminazione per gruppi"
+      },
+      {
+        "id": 249,
+        "name": "Physically Based Shading",
+        "search": "Ombreggiatura fisicamente basata"
+      },
+      {
+        "id": 250,
+        "name": "Ray Tracing",
+        "search": "Tracciamento dei raggi"
+      },
+      {
+        "id": 251,
+        "name": "Screen Space Tracing",
+        "search": "Tracciamento in spazio schermo"
+      },
+      {
+        "id": 252,
+        "name": "Depth Prepass",
+        "search": "Prepassaggio di profondità"
+      },
+      {
+        "id": 253,
+        "name": "Depth Buffer",
+        "search": "Buffer di profondità"
+      },
+      {
+        "id": 254,
+        "name": "G-Buffer",
+        "search": "Buffer geometrici"
+      },
+      {
+        "id": 255,
+        "name": "Motion Vectors",
+        "search": "Vettori di movimento"
+      },
+      {
+        "id": 256,
+        "name": "Order-Independent Transparency",
+        "search": "Trasparenza indipendente dall’ordine"
+      },
+      {
+        "id": 257,
+        "name": "Temporal Reprojection",
+        "search": "Riproiezione temporale"
+      },
+      {
+        "id": 258,
+        "name": "Denoising",
+        "search": "Riduzione del rumore"
+      }
+    ]
+  },
+  {
+    "name": "Filtering & reconstruction",
+    "legacy": "/argomenti/filtraggio-e-ricostruzione/",
+    "terms": [
+      {
+        "id": 259,
+        "name": "Anisotropic Filtering",
+        "search": "Filtro anisotropico"
+      },
+      {
+        "id": 260,
+        "name": "MSAA",
+        "search": "Antialiasing multicampione"
+      },
+      {
+        "id": 261,
+        "name": "FXAA",
+        "search": "Antialiasing approssimato rapido"
+      },
+      {
+        "id": 262,
+        "name": "SMAA",
+        "search": "Antialiasing morfologico subpixel"
+      },
+      {
+        "id": 263,
+        "name": "Temporal Anti-Aliasing (TAA)",
+        "search": "Antialiasing temporale"
+      },
+      {
+        "id": 264,
+        "name": "Temporal Super Resolution (TSR)",
+        "search": "Super risoluzione temporale"
+      },
+      {
+        "id": 265,
+        "name": "DLSS",
+        "search": "Deep Learning Super Sampling"
+      },
+      {
+        "id": 266,
+        "name": "FSR",
+        "search": "FidelityFX Super Resolution"
+      },
+      {
+        "id": 267,
+        "name": "XeSS",
+        "search": "Xe Super Sampling"
+      },
+      {
+        "id": 268,
+        "name": "Dynamic Resolution",
+        "search": "Risoluzione dinamica"
+      },
+      {
+        "id": 269,
+        "name": "Sharpening",
+        "search": "Aumento della nitidezza"
+      },
+      {
+        "id": 270,
+        "name": "Mipmapping",
+        "search": "Piramide di texture"
+      }
+    ]
+  },
+  {
+    "name": "Performance",
+    "legacy": "/argomenti/prestazioni/",
+    "terms": [
+      {
+        "id": 271,
+        "name": "Texture Streaming",
+        "search": "Caricamento progressivo delle texture"
+      },
+      {
+        "id": 272,
+        "name": "Mesh Streaming",
+        "search": "Caricamento progressivo delle mesh"
+      },
+      {
+        "id": 273,
+        "name": "LOD",
+        "search": "Livello di dettaglio"
+      },
+      {
+        "id": 274,
+        "name": "HLOD",
+        "search": "Livello di dettaglio gerarchico"
+      },
+      {
+        "id": 275,
+        "name": "Frustum Culling",
+        "search": "Scarto fuori dal volume visivo"
+      },
+      {
+        "id": 276,
+        "name": "Occlusion Culling",
+        "search": "Scarto per occlusione"
+      },
+      {
+        "id": 277,
+        "name": "GPU Instancing",
+        "search": "Disegno per istanze"
+      },
+      {
+        "id": 278,
+        "name": "Meshlets",
+        "search": "Gruppi locali di triangoli"
+      },
+      {
+        "id": 279,
+        "name": "Variable Rate Shading",
+        "search": "Frequenza di ombreggiatura variabile"
+      },
+      {
+        "id": 280,
+        "name": "Frame Generation",
+        "search": "Generazione di fotogrammi"
+      }
+    ]
+  },
+  {
+    "name": "Unreal Engine",
+    "legacy": "/argomenti/unreal-engine/",
+    "terms": [
+      {
+        "id": 281,
+        "name": "Nanite",
+        "search": "Geometria virtualizzata Nanite"
+      },
+      {
+        "id": 282,
+        "name": "Virtual Shadow Maps",
+        "search": "Mappe d’ombra virtuali"
+      },
+      {
+        "id": 283,
+        "name": "Lumen",
+        "search": "Illuminazione e riflessi Lumen"
+      },
+      {
+        "id": 284,
+        "name": "Niagara",
+        "search": "Sistema di effetti Niagara"
+      },
+      {
+        "id": 285,
+        "name": "Runtime Virtual Textures",
+        "search": "Texture virtuali a runtime"
+      },
+      {
+        "id": 286,
+        "name": "Material Parameter Collections",
+        "search": "Raccolte di parametri dei materiali"
+      },
+      {
+        "id": 287,
+        "name": "Render Targets",
+        "search": "Destinazioni di rendering"
+      },
+      {
+        "id": 288,
+        "name": "Chaos",
+        "search": "Fisica Chaos"
+      }
+    ]
+  }
+]

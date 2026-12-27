@@ -1,0 +1,970 @@
+[
+  {
+    "title": "Polycount · Modular environments",
+    "url": "https://wiki.polycount.com/wiki/Modular_environments",
+    "terms": [30, 31, 61]
+  },
+  {
+    "title": "GPU Gems · Waving grass",
+    "url": "https://developer.nvidia.com/gpugems/gpugems/part-i-natural-effects/chapter-7-rendering-countless-blades-waving-grass",
+    "terms": [66, 67, 79]
+  },
+  {
+    "title": "Catlike Coding · Triplanar mapping",
+    "url": "https://catlikecoding.com/unity/tutorials/advanced-rendering/triplanar-mapping/",
+    "terms": [45, 63]
+  },
+  {
+    "title": "GPU Gems 2 · Tile-based texture mapping",
+    "url": "https://developer.nvidia.com/gpugems/gpugems2/part-ii-shading-lighting-and-shadows/chapter-12-tile-based-texture-mapping",
+    "terms": [64, 72]
+  },
+  {
+    "title": "Deliot & Heitz · Stochastic texture tiling",
+    "url": "https://eheitzresearch.wordpress.com/738-2/",
+    "terms": [72]
+  },
+  {
+    "title": "McGuire & Mara · Efficient GPU screen-space ray tracing",
+    "url": "https://jcgt.org/published/0003/04/04/",
+    "terms": [96, 251]
+  },
+  {
+    "title": "AMD GPUOpen · Contrast adaptive sharpening",
+    "url": "https://gpuopen.com/manuals/fidelityfx_sdk/techniques/contrast-adaptive-sharpening/",
+    "terms": [269]
+  },
+  {
+    "title": "VFXDoc · Particle systems",
+    "url": "https://vfxdoc.readthedocs.io/en/latest/vfx/particlesystems/",
+    "terms": [168, 169, 172, 173, 174, 175, 187, 211]
+  },
+  {
+    "title": "VFXDoc · Effects lexicon",
+    "url": "https://vfxdoc.readthedocs.io/en/latest/vfx/lexicon/",
+    "terms": [166, 167, 168, 169]
+  },
+  {
+    "title": "VFXDoc · Manipulating texture coordinates",
+    "url": "https://vfxdoc.readthedocs.io/en/latest/shaders/texcoord/",
+    "terms": [180, 181, 183, 184, 185]
+  },
+  {
+    "title": "VFXDoc · Alpha erosion",
+    "url": "https://vfxdoc.readthedocs.io/en/latest/shaders/alpha-erosion/",
+    "terms": [170]
+  },
+  {
+    "title": "GPU Gems · Facial animation and skinning",
+    "url": "https://developer.nvidia.com/gpugems/gpugems/part-i-natural-effects/chapter-4-animation-dawn-demo",
+    "terms": [148, 149, 151]
+  },
+  {
+    "title": "NVIDIA · Triton Ocean SDK",
+    "url": "https://developer.nvidia.com/triton-ocean-sdk",
+    "terms": [109]
+  },
+  {
+    "title": "Red Blob Games · 2D visibility",
+    "url": "https://www.redblobgames.com/articles/visibility/",
+    "terms": [197, 198, 199]
+  },
+  {
+    "title": "Polycount · Normal map",
+    "url": "https://wiki.polycount.com/wiki/Normal_map",
+    "terms": [39, 47]
+  },
+  {
+    "title": "The Book of Shaders · Shapes",
+    "url": "https://thebookofshaders.com/07/",
+    "terms": [83, 181]
+  },
+  {
+    "title": "Godot · 3D particle systems",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/3d/particles/index.html",
+    "terms": [172, 173, 174, 211]
+  },
+  {
+    "title": "Blender · Bevel modifier",
+    "url": "https://docs.blender.org/manual/en/4.5/modeling/modifiers/generate/bevel.html",
+    "terms": [26, 28]
+  },
+  {
+    "title": "Blender · Ambient Occlusion node",
+    "url": "https://docs.blender.org/manual/en/4.5/render/shader_nodes/input/ao.html",
+    "terms": [112, 139]
+  },
+  {
+    "title": "LearnOpenGL · Theory of PBR",
+    "url": "https://learnopengl.com/PBR/Theory",
+    "terms": [33, 34, 35, 36, 37, 38, 90, 91, 117, 118, 249]
+  },
+  {
+    "title": "LearnOpenGL · SSAO",
+    "url": "https://learnopengl.com/Advanced-Lighting/SSAO",
+    "terms": [112, 133, 135, 253]
+  },
+  {
+    "title": "LearnOpenGL · Depth testing",
+    "url": "https://learnopengl.com/Advanced-OpenGL/Depth-testing",
+    "terms": [200, 202, 252, 253, 276]
+  },
+  {
+    "title": "Godot · Spatial shaders",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/spatial_shader.html",
+    "terms": [8, 9, 13, 14, 39, 45, 53, 59, 60, 201]
+  },
+  {
+    "title": "GPU Gems · Rendering water caustics",
+    "url": "https://developer.nvidia.com/gpugems/gpugems/part-i-natural-effects/chapter-2-rendering-water-caustics",
+    "terms": [105]
+  },
+  {
+    "title": "GPU Gems 2 · Improved Perlin noise",
+    "url": "https://developer.nvidia.com/gpugems/gpugems2/part-iii-high-quality-rendering/chapter-26-implementing-improved-perlin-noise",
+    "terms": [177]
+  },
+  {
+    "title": "Epic Games · Rendering for Unity developers",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/introduction-to-rendering-in-unreal-engine-for-unity-developers",
+    "terms": [246, 247, 271, 272]
+  },
+  {
+    "title": "Epic Games · Game Animation Sample",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/game-animation-sample-project-in-unreal-engine",
+    "terms": [152, 153, 154, 156, 157, 158]
+  },
+  {
+    "title": "Epic Games · Anti-aliasing and upscaling",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/anti-aliasing-and-upscaling-in-unreal-engine",
+    "terms": [260, 261, 262, 263, 264, 265, 266, 267, 268, 269]
+  },
+  {
+    "title": "Epic Games · Optimizing real-time rendering",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/guidelines-for-optimizing-rendering-for-realtime-in-unreal-engine",
+    "terms": [32, 79, 246, 252, 271, 272, 273, 274, 275, 276, 277]
+  },
+  {
+    "title": "Epic Games · Physically based materials",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/physically-based-materials-in-unreal-engine",
+    "terms": [33, 35, 36, 37, 38, 54, 91, 249]
+  },
+  {
+    "title": "Epic Games · Sky Atmosphere properties",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/sky-atmosphere-component-properties-in-unreal-engine",
+    "terms": [205, 210, 212, 216, 217]
+  },
+  {
+    "title": "Epic Games · Destruction overview",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/destruction-overview",
+    "terms": [190, 191, 192, 193, 194, 196, 288]
+  },
+  {
+    "title": "Valve · Character art guide",
+    "url": "https://help.steampowered.com/en/faqs/view/0688-7692-4D5A-1935",
+    "terms": [1, 2, 3, 4, 5, 6, 7, 11, 12, 18, 116, 163, 164, 244]
+  },
+  {
+    "title": "Microsoft · Visual contrast",
+    "url": "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/102",
+    "terms": [5, 17, 18, 19, 20, 164, 204, 244]
+  },
+  {
+    "title": "Blender · Inverse kinematics",
+    "url": "https://docs.blender.org/manual/en/5.2/animation/armatures/posing/bone_constraints/inverse_kinematics/introduction.html",
+    "terms": [154, 155, 156]
+  },
+  {
+    "title": "Epic Games · Light a scene",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/artist-02-light-a-scene",
+    "terms": [113, 114, 115, 116, 117, 118, 119, 126]
+  },
+  {
+    "title": "LearnOpenGL · Deferred shading",
+    "url": "https://learnopengl.com/Advanced-Lighting/Deferred-Shading",
+    "terms": [246, 247, 248, 254]
+  },
+  {
+    "title": "Epic Games · Foliage mode",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/foliage-mode-in-unreal-engine",
+    "terms": [65, 66, 67, 79, 80]
+  },
+  {
+    "title": "Epic Games · Landscape materials",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-materials-in-unreal-engine",
+    "terms": [62, 68, 69, 70, 73, 84, 85, 107]
+  },
+  {
+    "title": "Blender · Retopology",
+    "url": "https://docs.blender.org/manual/en/4.5/modeling/meshes/retopology.html",
+    "terms": [21, 22, 23, 24, 47]
+  },
+  {
+    "title": "Epic Games · Niagara overview",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/overview-of-niagara-effects-for-unreal-engine?lang=en-US",
+    "terms": [166, 167, 168, 169, 170, 172, 173, 175, 184, 185, 187, 193, 211, 284]
+  },
+  {
+    "title": "Epic Games · Post-process effects",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/post-process-effects-in-unreal-engine",
+    "terms": [
+      96, 102, 130, 131, 133, 136, 171, 219, 220, 221, 222, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235,
+      238, 239, 240, 241, 242, 243
+    ]
+  },
+  {
+    "title": "Epic Games · Cinematic depth of field",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/cinematic-depth-of-field-in-unreal-engine",
+    "terms": [219, 220]
+  },
+  {
+    "title": "Epic Games · Mesh distance fields",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/mesh-distance-fields-in-unreal-engine",
+    "terms": [67, 83, 137, 144]
+  },
+  {
+    "title": "Brendan Keesing · Fog of War",
+    "url": "https://brendankeesing.com/blog/fog_of_war/",
+    "terms": [197, 198, 199]
+  },
+  {
+    "title": "GPU Gems · Water simulation with physical models",
+    "url": "https://developer.nvidia.com/gpugems/gpugems/part-i-natural-effects/chapter-1-effective-water-simulation-physical-models",
+    "terms": [93, 94, 97, 106, 108, 109, 110]
+  },
+  {
+    "title": "GPU Gems · Shadow map antialiasing",
+    "url": "https://developer.nvidia.com/gpugems/gpugems/part-ii-lighting-and-shadows/chapter-11-shadow-map-antialiasing",
+    "terms": [140, 142, 143]
+  },
+  {
+    "title": "NVIDIA · DLSS",
+    "url": "https://developer.nvidia.com/rtx/dlss",
+    "terms": [265, 280]
+  },
+  {
+    "title": "AMD GPUOpen · FSR Upscaling",
+    "url": "https://gpuopen.com/amd-fsr-upscaling/",
+    "terms": [266]
+  },
+  {
+    "title": "Intel · XeSS-SR developer guide",
+    "url": "https://www.intel.com/content/www/us/en/developer/articles/technical/xess-sr-developer-guide.html",
+    "terms": [267]
+  },
+  {
+    "title": "Epic Games · Nanite virtualized geometry",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/nanite-virtualized-geometry-in-unreal-engine",
+    "terms": [43, 272, 273, 278, 281]
+  },
+  {
+    "title": "Epic Games · Virtual Shadow Maps",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/virtual-shadow-maps-in-unreal-engine",
+    "terms": [141, 143, 282]
+  },
+  {
+    "title": "Epic Games · Lumen",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/lumen-global-illumination-and-reflections-in-unreal-engine",
+    "terms": [96, 102, 111, 119, 130, 131, 251, 283]
+  },
+  {
+    "title": "Academy · ACES documentation",
+    "url": "https://docs.acescentral.com/",
+    "terms": [236, 237, 238, 245]
+  },
+  {
+    "title": "Intel · XeGTAO",
+    "url": "https://github.com/GameTechDev/XeGTAO",
+    "terms": [135, 138, 258]
+  },
+  {
+    "title": "Blender · Line Set",
+    "url": "https://docs.blender.org/manual/en/3.0/render/freestyle/parameter_editor/line_set.html",
+    "terms": [7, 15]
+  },
+  {
+    "title": "Blender · Shader To RGB Node",
+    "url": "https://docs.blender.org/manual/id/5.2/render/shader_nodes/color/shader_to_rgb.html",
+    "terms": [8, 9, 10, 12]
+  },
+  {
+    "title": "Blender · Texture painting",
+    "url": "https://docs.blender.org/manual/en/4.3/sculpt_paint/texture_paint/introduction.html",
+    "terms": [11]
+  },
+  {
+    "title": "Blender · Layer Weight Node",
+    "url": "https://docs.blender.org/manual/en/4.0/render/shader_nodes/input/layer_weight.html",
+    "terms": [13, 90]
+  },
+  {
+    "title": "Epic Games · Post Process Materials",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/post-process-materials-in-unreal-engine?lang=en-US",
+    "terms": [15, 16, 17, 200, 202, 203, 204]
+  },
+  {
+    "title": "Unity · Camera.WorldToScreenPoint",
+    "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Camera.WorldToScreenPoint.html",
+    "terms": [20]
+  },
+  {
+    "title": "Blender · Sculpt brushes",
+    "url": "https://docs.blender.org/manual/en/latest/sculpt_paint/sculpting/introduction/brush.html",
+    "terms": [23]
+  },
+  {
+    "title": "Blender · Subdivision Surface Modifier",
+    "url": "https://docs.blender.org/manual/en/3.6/modeling/modifiers/generate/subdivision_surface.html",
+    "terms": [21, 25, 43]
+  },
+  {
+    "title": "Blender · Weighted Normal Modifier",
+    "url": "https://docs.blender.org/UATEST/manual/en/4.5/modeling/modifiers/normals/weighted_normal.html",
+    "terms": [27]
+  },
+  {
+    "title": "Blender · Boolean Modifier",
+    "url": "https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/booleans.html?highlight=boolean+union",
+    "terms": [28, 30]
+  },
+  {
+    "title": "Epic Games · Photogrammetry camera movement",
+    "url": "https://dev.epicgames.com/documentation/realityscan-mobile/Photogrammetry-Camera-Movement?lang=en-US",
+    "terms": [29]
+  },
+  {
+    "title": "Unity · SpriteAtlasPackingSettings",
+    "url": "https://docs.unity3d.com/ScriptReference/U2D.SpriteAtlasPackingSettings.html",
+    "terms": [32]
+  },
+  {
+    "title": "LearnOpenGL · Normal Mapping",
+    "url": "https://learnopengl.com/Advanced-Lighting/Normal-Mapping",
+    "terms": [39, 40, 44, 94, 97]
+  },
+  {
+    "title": "LearnOpenGL · Parallax Mapping",
+    "url": "https://learnopengl.com/Advanced-Lighting/Parallax-Mapping",
+    "terms": [41, 42]
+  },
+  {
+    "title": "Blender · Bump Node",
+    "url": "https://docs.blender.org/UATEST/manual/en/dev/render/shader_nodes/displacement/bump.html",
+    "terms": [40]
+  },
+  {
+    "title": "Epic Games · Texturing functions (UE 4.27)",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/texturing?application_version=4.27&lang=en-US",
+    "terms": [44, 45, 63]
+  },
+  {
+    "title": "Epic Games · Using Texture Masks",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-texture-masks-in-unreal-engine",
+    "terms": [46, 58, 59, 68, 84, 88, 106]
+  },
+  {
+    "title": "Blender · Render Baking",
+    "url": "https://docs.blender.org/manual/en/latest/render/cycles/baking.html?highlight=render+baking",
+    "terms": [21, 22, 31, 35, 47, 120, 121, 139]
+  },
+  {
+    "title": "Epic Games · Layered Materials",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/layered-materials-in-unreal-engine?lang=en-US",
+    "terms": [48, 62, 84, 85, 88]
+  },
+  {
+    "title": "Blender · Wave Texture Node",
+    "url": "https://docs.blender.org/UATEST/manual/en/dev/render/shader_nodes/textures/wave.html",
+    "terms": [49, 71, 86, 87, 180]
+  },
+  {
+    "title": "Blender · Principled BSDF",
+    "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/principled.html",
+    "terms": [33, 34, 50, 51, 52, 53, 54, 55, 56, 57, 58, 90]
+  },
+  {
+    "title": "Blender · Emission",
+    "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/emission.html",
+    "terms": [58]
+  },
+  {
+    "title": "Epic Games · Material Blend Modes",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/material-blend-modes-in-unreal-engine",
+    "terms": [51, 52, 59, 201]
+  },
+  {
+    "title": "Epic Games · Grid snapping in UEFN",
+    "url": "https://dev.epicgames.com/documentation/en-us/fortnite/using-grid-snapping-in-unreal-editor-for-fortnite",
+    "terms": [61]
+  },
+  {
+    "title": "Epic Games · Activating and Using Mesh Paint Mode",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/activating-and-using-mesh-paint-mode-in-unreal-engine",
+    "terms": [62]
+  },
+  {
+    "title": "NVIDIA · Chapter 20. Texture Bombing",
+    "url": "https://developer.nvidia.com/gpugems/gpugems/part-iii-materials/chapter-20-texture-bombing",
+    "terms": [64, 72, 73]
+  },
+  {
+    "title": "Epic Games · Procedural Content Generation Overview for Unreal Engine",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/procedural-content-generation-overview-for-unreal-engine",
+    "terms": [65, 69, 78]
+  },
+  {
+    "title": "Epic Games · Pivot Painter Tool 2.0",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/pivot-painter-tool-2-0-in-unreal-engine?lang=en-US",
+    "terms": [66, 81, 195]
+  },
+  {
+    "title": "SideFX · Vertex Animation Textures in Unity",
+    "url": "https://www.sidefx.com/tutorials/vertex-animation-textures-in-unity/",
+    "terms": [82]
+  },
+  {
+    "title": "Epic Games · Virtual Texturing",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/virtual-texturing-in-unreal-engine?lang=en-US",
+    "terms": [75, 285]
+  },
+  {
+    "title": "Epic Games · Using Mesh Decals",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/using-mesh-decals-in-unreal-engine?application_version=5.9",
+    "terms": [74, 89]
+  },
+  {
+    "title": "Epic Games · Rendering components and spline meshes",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/rendering-components-in-unreal-engine",
+    "terms": [77]
+  },
+  {
+    "title": "LearnOpenGL · Cubemaps",
+    "url": "https://learnopengl.com/?p=Advanced-OpenGL%2FCubemaps",
+    "terms": [95, 98, 99, 100]
+  },
+  {
+    "title": "Epic Games · Using Refraction",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-refraction-in-unreal-engine",
+    "terms": [95, 184]
+  },
+  {
+    "title": "Epic Games · Reflection Environment",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/reflection-environment?application_version=4.27&lang=en-US",
+    "terms": [98, 99, 100]
+  },
+  {
+    "title": "Epic Games · Planar Reflections",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/planar-reflections-in-unreal-engine?application_version=5.9",
+    "terms": [101]
+  },
+  {
+    "title": "Catlike Coding · Texture distortion and flow maps",
+    "url": "https://catlikecoding.com/unity/tutorials/flow/texture-distortion/",
+    "terms": [93, 183]
+  },
+  {
+    "title": "Physically Based Rendering · Volume Scattering Processes",
+    "url": "https://www.pbr-book.org/4ed/Volume_Scattering/Volume_Scattering_Processes",
+    "terms": [103, 104, 217]
+  },
+  {
+    "title": "Epic Games · Decal Materials",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/decal-materials-in-unreal-engine?lang=en-US",
+    "terms": [89, 196]
+  },
+  {
+    "title": "Epic Games · Adding Detail Textures to Unreal Engine Materials",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/adding-detail-textures-to-unreal-engine-materials",
+    "terms": [44, 73, 97]
+  },
+  {
+    "title": "Unity · Trees",
+    "url": "https://docs.unity3d.com/es/2020.2/Manual/terrain-Trees.html",
+    "terms": [80]
+  },
+  {
+    "title": "Blender · UV layout tools",
+    "url": "https://docs.blender.org/manual/en/4.5/modeling/meshes/editing/uv.html",
+    "terms": [31, 32]
+  },
+  {
+    "title": "Blender · Color Ramp Node",
+    "url": "https://docs.blender.org/manual/en/5.2/modeling/geometry_nodes/color/color_ramp.html",
+    "terms": [10]
+  },
+  {
+    "title": "Epic Games · Lightmass Basics",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/lightmass-basics-in-unreal-engine",
+    "terms": [118, 119, 120, 121]
+  },
+  {
+    "title": "Unity · Light Probes",
+    "url": "https://docs.unity3d.com/ru/current/Manual/LightProbes.html",
+    "terms": [122]
+  },
+  {
+    "title": "Epic Games · Volumetric Lightmaps",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/volumetric-lightmaps-in-unreal-engine",
+    "terms": [122, 123]
+  },
+  {
+    "title": "LearnOpenGL · Diffuse irradiance",
+    "url": "https://learnopengl.com/PBR/IBL/Diffuse-irradiance",
+    "terms": [115, 124, 125]
+  },
+  {
+    "title": "Epic Games · Using Light Functions",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/using-light-functions-in-unreal-engine",
+    "terms": [127, 186]
+  },
+  {
+    "title": "Epic Games · Light Properties",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/light-properties-in-unreal-engine?lang=en-US",
+    "terms": [113, 114, 126, 128]
+  },
+  {
+    "title": "Blender · Light Linking",
+    "url": "https://docs.blender.org/manual/en/latest/render/lights/light_linking.html",
+    "terms": [129]
+  },
+  {
+    "title": "Epic Games · Screen Space Global Illumination",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/screen-space-global-illumination?application_version=4.27",
+    "terms": [130, 251]
+  },
+  {
+    "title": "Epic Games · Path Tracer",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/path-tracer-in-unreal-engine?application_version=5.9",
+    "terms": [131, 132, 146, 250, 258]
+  },
+  {
+    "title": "Epic Games · Shadowing",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/shadowing-in-unreal-engine?lang=en-US",
+    "terms": [113, 114, 140, 141]
+  },
+  {
+    "title": "Epic Games · Distance Field Ambient Occlusion",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/distance-field-ambient-occlusion?application_version=4.27",
+    "terms": [137, 138]
+  },
+  {
+    "title": "Epic Games · Distance Field Soft Shadows",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/distance-field-soft-shadows?application_version=4.27",
+    "terms": [114, 143, 144]
+  },
+  {
+    "title": "Epic Games · Sky Lights",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/sky-lights-in-unreal-engine?lang=en-US",
+    "terms": [115]
+  },
+  {
+    "title": "LearnOpenGL · Shadow Mapping",
+    "url": "https://learnopengl.com/Advanced-Lighting/Shadows/Shadow-Mapping",
+    "terms": [140, 142]
+  },
+  {
+    "title": "Microsoft · Cascaded Shadow Maps",
+    "url": "https://learn.microsoft.com/en-us/windows/desktop/DxTechArts/cascaded-shadow-maps",
+    "terms": [141]
+  },
+  {
+    "title": "Epic Games · Capsule Shadows",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/capsule-shadows-in-unreal-engine",
+    "terms": [145]
+  },
+  {
+    "title": "NVIDIA · Horizon-Based Ambient Occlusion Plus (HBAO+)",
+    "url": "https://developer.nvidia.com/rendering-technologies/horizon-based-ambient-occlusion-plus",
+    "terms": [134]
+  },
+  {
+    "title": "Blender · Armature Deform Parent",
+    "url": "https://docs.blender.org/manual/en/5.0/animation/armatures/skinning/parenting.html",
+    "terms": [147, 148]
+  },
+  {
+    "title": "Blender · Shape keys",
+    "url": "https://docs.blender.org/manual/en/5.0/animation/shape_keys/introduction.html",
+    "terms": [149, 150, 151]
+  },
+  {
+    "title": "Epic Games · IK Rig Solvers",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/ik-rig-solvers-in-unreal-engine",
+    "terms": [154, 155, 156]
+  },
+  {
+    "title": "Epic Games · Pose Warping",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/pose-warping-in-unreal-engine",
+    "terms": [157]
+  },
+  {
+    "title": "Epic Games · Blending Animations",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/blending-animations?application_version=4.27",
+    "terms": [158]
+  },
+  {
+    "title": "Blender · Cloth simulation examples",
+    "url": "https://docs.blender.org/manual/sr/4.2/physics/cloth/examples.html",
+    "terms": [159, 160]
+  },
+  {
+    "title": "Epic Games · Hair Rendering and Simulation",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/hair-rendering-and-simulation-in-unreal-engine",
+    "terms": [161, 162]
+  },
+  {
+    "title": "Epic Games · How to Create a Beam Effect in Niagara for Unreal Engine",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/how-to-create-a-beam-effect-in-niagara-for-unreal-engine",
+    "terms": [166]
+  },
+  {
+    "title": "Epic Games · How to Create a Ribbon Effect in Niagara for Unreal Engine",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/how-to-create-a-ribbon-effect-in-niagara-for-unreal-engine",
+    "terms": [167]
+  },
+  {
+    "title": "Epic Games · Scalability and Best Practices for Niagara",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/scalability-and-best-practices-for-niagara?lang=en-US",
+    "terms": [168, 172, 173, 187, 284]
+  },
+  {
+    "title": "Godot · 3D particle collisions",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/3d/particles/collision.html",
+    "terms": [174]
+  },
+  {
+    "title": "Blender · Voronoi Texture Node",
+    "url": "https://docs.blender.org/manual/en/2.80/render/shader_nodes/textures/voronoi.html",
+    "terms": [178]
+  },
+  {
+    "title": "NVIDIA · Spatiotemporal blue noise textures, part 1",
+    "url": "https://developer.nvidia.com/blog/rendering-in-real-time-with-spatiotemporal-blue-noise-textures-part-1/",
+    "terms": [179, 258]
+  },
+  {
+    "title": "Epic Games · Volumetric Cloud Component",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/volumetric-cloud-component-in-unreal-engine",
+    "terms": [189, 210, 215]
+  },
+  {
+    "title": "Epic Games · World position offset",
+    "url": "https://dev.epicgames.com/documentation/fortnite/world-position-offset",
+    "terms": [66, 76, 195]
+  },
+  {
+    "title": "LearnOpenGL · Stencil testing",
+    "url": "https://learnopengl.com/Advanced-OpenGL/Stencil-testing",
+    "terms": [17, 203, 204]
+  },
+  {
+    "title": "Epic Games · Volumetric Fog",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/volumetric-fog-in-unreal-engine",
+    "terms": [104, 208, 213, 217, 218]
+  },
+  {
+    "title": "Epic Games · Exponential Height Fog",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/exponential-height-fog-in-unreal-engine",
+    "terms": [205, 206, 214]
+  },
+  {
+    "title": "Epic Games · Local Fog Volumes",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/local-fog-volumes-in-unreal-engine?lang=en-US",
+    "terms": [207]
+  },
+  {
+    "title": "Epic Games · Using Light Shafts",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-light-shafts-in-unreal-engine",
+    "terms": [209, 218]
+  },
+  {
+    "title": "Epic Games · Camera Shake Effect",
+    "url": "https://dev.epicgames.com/documentation/fortnite/camera-shake-effect-in-unreal-editor-for-fortnite?lang=en-US",
+    "terms": [223]
+  },
+  {
+    "title": "Epic Games · Components, collision and camera lag",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/quick-start-guide-to-components-and-collision-in-unreal-engine-cpp",
+    "terms": [224]
+  },
+  {
+    "title": "Epic Games · Field of view",
+    "url": "https://dev.epicgames.com/documentation/fortnite/field-of-view",
+    "terms": [225]
+  },
+  {
+    "title": "Epic Games · Setting Up Motion Blur",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/setting-up-motion-blur?lang=en-US",
+    "terms": [221, 222, 255]
+  },
+  {
+    "title": "Epic Games · Color Grading and the Filmic Tonemapper",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/color-grading-and-the-filmic-tonemapper-in-unreal-engine?lang=en-US",
+    "terms": [232, 233, 237, 238, 241]
+  },
+  {
+    "title": "Epic Games · Auto Exposure",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/auto-exposure-in-unreal-engine?lang=en-US",
+    "terms": [235, 239, 240]
+  },
+  {
+    "title": "Epic Games · Using Look-up Tables for Color Grading",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/using-lookup-tables-for-color-grading-in-unreal-engine?lang=en-US",
+    "terms": [234]
+  },
+  {
+    "title": "Olsson et al. · Clustered Shading",
+    "url": "https://highperformancegraphics.org/previous/www_2012/media/Papers/HPG2012_Papers_Olsson.pdf",
+    "terms": [246, 248]
+  },
+  {
+    "title": "Physically Based Rendering · The ray-tracing algorithm",
+    "url": "https://www.pbr-book.org/4ed/Introduction/Photorealistic_Rendering_and_the_Ray-Tracing_Algorithm",
+    "terms": [250]
+  },
+  {
+    "title": "Microsoft · Temporal antialiasing sample",
+    "url": "https://learn.microsoft.com/en-us/samples/microsoft/xbox-gdk-samples/temporalantialiasing/",
+    "terms": [255, 257, 263]
+  },
+  {
+    "title": "LearnOpenGL · Anti aliasing",
+    "url": "https://learnopengl.com/Advanced-OpenGL/Anti-aliasing",
+    "terms": [260]
+  },
+  {
+    "title": "Epic Games · Dynamic Resolution",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/dynamic-resolution-in-unreal-engine",
+    "terms": [268]
+  },
+  {
+    "title": "Epic Games · Texture Streaming Overview for Unreal Engine",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/texture-streaming-overview-for-unreal-engine?lang=en-US",
+    "terms": [270, 271]
+  },
+  {
+    "title": "Epic Games · Hierarchical LOD",
+    "url": "https://dev.epicgames.com/documentation/en-us/fortnite/hlod",
+    "terms": [274]
+  },
+  {
+    "title": "Epic Games · Instanced Static Mesh Component",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/instanced-static-mesh-component-in-unreal-engine?lang=en-US",
+    "terms": [277]
+  },
+  {
+    "title": "NVIDIA · Using Mesh Shaders for Professional Graphics",
+    "url": "https://developer.nvidia.com/blog/using-mesh-shaders-for-professional-graphics/",
+    "terms": [278]
+  },
+  {
+    "title": "Microsoft · Direct3D 12 variable-rate shading sample - Code Samples",
+    "url": "https://learn.microsoft.com/en-us/samples/microsoft/directx-graphics-samples/d3d12-variable-rate-shading-sample-win32/",
+    "terms": [279]
+  },
+  {
+    "title": "Epic Games · Runtime Virtual Texturing",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/runtime-virtual-texturing-in-unreal-engine?lang=en-US",
+    "terms": [75, 76, 285]
+  },
+  {
+    "title": "Epic Games · Using Material Parameter Collections",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-material-parameter-collections-in-unreal-engine",
+    "terms": [84, 88, 286]
+  },
+  {
+    "title": "Epic Games · Blueprint and Render Targets Reference",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/blueprint-and-render-targets-reference?application_version=4.27",
+    "terms": [76, 196, 287]
+  },
+  {
+    "title": "Blender · Chromatic Aberration Node",
+    "url": "https://docs.blender.org/manual/en/latest/compositing/types/camera_lens_effects/chromatic_aberration.html",
+    "terms": [228]
+  },
+  {
+    "title": "LearnOpenGL · Bloom",
+    "url": "https://learnopengl.com/?p=Advanced-Lighting%2FBloom",
+    "terms": [171, 242, 243]
+  },
+  {
+    "title": "Epic Games · High Dynamic Range Display Output",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/high-dynamic-range-display-output-in-unreal-engine?lang=en-US",
+    "terms": [232, 236, 245]
+  },
+  {
+    "title": "NVIDIA · Effectively Integrating RTX Ray Tracing into a Real-Time Rendering Engine",
+    "url": "https://developer.nvidia.com/blog/effectively-integrating-rtx-ray-tracing-real-time-rendering-engine/",
+    "terms": [102, 136, 146, 250, 258]
+  },
+  {
+    "title": "NVIDIA · Graphics pipeline performance",
+    "url": "https://developer.nvidia.com/gpugems/gpugems/part-v-performance-and-practicalities/chapter-28-graphics-pipeline-performance",
+    "terms": [252, 259, 270]
+  },
+  {
+    "title": "Epic Games · Temporal Super Resolution",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/temporal-super-resolution-in-unreal-engine",
+    "terms": [255, 257, 263, 264, 269]
+  },
+  {
+    "title": "Unity · Vignette",
+    "url": "https://docs.unity3d.com/ru/current/Manual/PostProcessing-Vignette.html",
+    "terms": [229]
+  },
+  {
+    "title": "Jimenez et al. · SMAA reference implementation",
+    "url": "https://github.com/iryoku/smaa/blob/master/README.md",
+    "terms": [262]
+  },
+  {
+    "title": "Blender · Collisions",
+    "url": "https://docs.blender.org/manual/id/4.0/physics/rigid_body/properties/collisions.html",
+    "terms": [159, 160]
+  },
+  {
+    "title": "Catlike Coding · Waves",
+    "url": "https://catlikecoding.com/unity/tutorials/flow/waves/",
+    "terms": [108, 109]
+  },
+  {
+    "title": "Unity · ParticleSystem.textureSheetAnimation",
+    "url": "https://docs.unity3d.com/ja/ScriptReference/ParticleSystem-textureSheetAnimation.html",
+    "terms": [169]
+  },
+  {
+    "title": "Epic Games · Unreal Engine motion matching",
+    "url": "https://dev.epicgames.com/community/learning/tutorials/XOq4/unreal-engine-motion-matching-for-smoother-and-more-realistic-character-animations-based-on-real-time-player-input",
+    "terms": [153]
+  },
+  {
+    "title": "Unity · BillboardRenderer",
+    "url": "https://docs.unity3d.com/ja/ScriptReference/BillboardRenderer.html",
+    "terms": [80]
+  },
+  {
+    "title": "Unity · Using Depth Textures",
+    "url": "https://docs.unity3d.com/es/530/Manual/SL-DepthTextures.html",
+    "terms": [16, 92, 182, 253]
+  },
+  {
+    "title": "Epic Games · Using IES Light Profiles",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/using-ies-light-profiles-in-unreal-engine?lang=en-US",
+    "terms": [128]
+  },
+  {
+    "title": "Wick Editor community · Impact frame tutorial",
+    "url": "https://forum.wickeditor.com/t/impact-frame-tutorial/13061",
+    "terms": [165]
+  },
+  {
+    "title": "Bridson et al. · Curl-Noise for Procedural Fluid Flow",
+    "url": "https://www.cs.ubc.ca/~rbridson/docs/bridson-siggraph2007-curlnoise.pdf",
+    "terms": [176]
+  },
+  {
+    "title": "Unity · Polar Coordinates node",
+    "url": "https://docs.unity3d.com/Packages/com.unity.shadergraph%4010.8/manual/Polar-Coordinates-Node.html",
+    "terms": [181]
+  },
+  {
+    "title": "NVIDIA · Chapter 38. Fast Fluid Dynamics Simulation on the GPU",
+    "url": "https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-38-fast-fluid-dynamics-simulation-gpu",
+    "terms": [175, 188]
+  },
+  {
+    "title": "McGuire & Bavoil · Weighted Blended Order-Independent Transparency",
+    "url": "https://jcgt.org/published/0002/02/09/",
+    "terms": [256]
+  },
+  {
+    "title": "Godot · Texture filtering modes",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_visualshadernodetextureparameter.html",
+    "terms": [259]
+  },
+  {
+    "title": "Epic Games · GPUSprites Type Data",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/gpusprites-type-data?application_version=4.27",
+    "terms": [175]
+  },
+  {
+    "title": "Epic Games · Creating a Fluid surface with Blueprints and Render Targets",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/creating-a-fluid-surface-with-blueprints-and-render-targets?application_version=4.27",
+    "terms": [110, 188, 287]
+  },
+  {
+    "title": "Blender · Displacement Node",
+    "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/displacement/displacement.html",
+    "terms": [41]
+  },
+  {
+    "title": "Unity · Occlusion culling",
+    "url": "https://docs.unity3d.com/Manual/OcclusionCulling.html",
+    "terms": [275, 276]
+  },
+  {
+    "title": "Epic Games · Recording Animation Using Take Recorder",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/recording-animation-using-take-recorder-in-unreal-engine",
+    "terms": [152]
+  },
+  {
+    "title": "NVIDIA · Chapter 8. Summed-Area Variance Shadow Maps",
+    "url": "https://developer.nvidia.com/gpugems/gpugems3/part-ii-light-and-shadows/chapter-8-summed-area-variance-shadow-maps",
+    "terms": [143]
+  },
+  {
+    "title": "Unity · Dither node",
+    "url": "https://docs.unity3d.com/Packages/com.unity.shadergraph%4010.5/manual/Dither-Node.html",
+    "terms": [60, 201]
+  },
+  {
+    "title": "Epic Games · Physics Asset Editor",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/physics-asset-editor-in-unreal-engine",
+    "terms": [192]
+  },
+  {
+    "title": "Epic Games · Depth Material Expressions",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/depth-material-expressions-in-unreal-engine?lang=en-US",
+    "terms": [92, 182]
+  },
+  {
+    "title": "Epic Games · Level of detail in Fortnite",
+    "url": "https://dev.epicgames.com/documentation/fortnite/level-of-detail-lod-best-practices-in-fortnite?lang=en-US",
+    "terms": [273]
+  },
+  {
+    "title": "Blender · Noise Texture Node",
+    "url": "https://docs.blender.org/manual/en/4.4/modeling/geometry_nodes/texture/noise.html",
+    "terms": [49, 71, 86, 87, 170]
+  },
+  {
+    "title": "Epic Games · Camera Lens Calibration Overview",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/camera-lens-calibration-overview?lang=en-US",
+    "terms": [227]
+  },
+  {
+    "title": "NVIDIA · Chapter 1. Generating Complex Procedural Terrains Using the GPU",
+    "url": "https://developer.nvidia.com/gpugems/gpugems3/part-i-geometry/chapter-1-generating-complex-procedural-terrains-using-gpu",
+    "terms": [70, 78]
+  },
+  {
+    "title": "LearnOpenGL · Textures",
+    "url": "https://learnopengl.com/Getting-started/Textures",
+    "terms": [270]
+  },
+  {
+    "title": "NVIDIA · Chapter 4. Next-Generation SpeedTree Rendering",
+    "url": "https://developer.nvidia.com/gpugems/gpugems3/part-i-geometry/chapter-4-next-generation-speedtree-rendering",
+    "terms": [66, 79, 80]
+  },
+  {
+    "title": "Disney Animation · Visual Development",
+    "url": "https://disneyanimation.com/process/visual-development/",
+    "terms": [4]
+  },
+  {
+    "title": "Unity · Bloom and lens dirt",
+    "url": "https://docs.unity3d.com/Packages/com.unity.postprocessing@3.4/manual/Bloom.html",
+    "terms": [231]
+  }
+]
