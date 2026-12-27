@@ -12,6 +12,10 @@ A collaborative visual encyclopedia for game artists and developers. Look up a t
 - [How does a game render a frame?](https://mithrilman.github.io/game-dev-workshop/learn/render-a-frame/) — follow a pixel from visibility tests to tone mapping.
 - [Build an implementation brief](https://mithrilman.github.io/game-dev-workshop/agents/) — give a coding agent a gameplay goal and engine constraints. Start with [llms.txt](https://mithrilman.github.io/game-dev-workshop/llms.txt) or the [JSON catalog](https://mithrilman.github.io/game-dev-workshop/api/catalog.json).
 
+Already know the effect you want? Send your agent the lesson and tell it what to adapt. If you only know what looks wrong, try this with a screenshot of your scene.
+
+> The props in my game look like they're floating. Use https://mithrilman.github.io/game-dev-workshop/ to compare possible fixes for my renderer. Recommend one, explain why and link me to the demo so I can try it before we change the game.
+
 **288 entries across 25 topics** include illustrations, live examples and at least two references each. There are 233 focused Three.js studies. The other 55 lessons share 25 rendering experiments in a Blender-built temple. Explore 272 paired diagrams (256 adjustable), 21 effect labs, 301 sources and six paths with 31 guided experiments.
 
 ## Contribute
