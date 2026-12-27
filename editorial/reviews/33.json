@@ -39,9 +39,9 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Metalness, roughness and the secondary pair still respond to keys below the revised header at both widths. Listen to the order of the material controls and canvas descriptions.",
+      "reason": "Both widths retained keyboard adjustment of the metal response and the secondary pair. Check spoken order between the primary and secondary controls with a screen reader.",
       "version": 1,
-      "fingerprint": "ef6acc41429a31608551f1d5098d0eea8a0d6e7f01e12266f3e8d68be230e595",
+      "fingerprint": "b90caf21bc61e69f4b8556e64bbb996eacfb8cb0117f9cce9f11cc317ae4af01",
       "reviewed": "2026-12-27"
     },
     "engine": {

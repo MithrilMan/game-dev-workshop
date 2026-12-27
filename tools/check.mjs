@@ -37,6 +37,11 @@ for (const { path } of [
     )
     assert.deepEqual(Object.keys(lessons), [String(data.id)], path)
     assert.deepEqual(lessons[data.id], data.sections, path)
+    for (const related of data.related) {
+      const target = entries[related.id - 1]
+      assert.equal(related.title, target.title)
+      assert.ok(related.json.endsWith(base + '/api' + target.path.slice(base.length, -1) + '.json'), path)
+    }
     if (data.video) videoCount++
     if (data.coverage.engineLab) {
       assert.ok(data.engineLab?.url.includes(base + '/studio/#') && data.engineLab.parameters.length, path)
@@ -107,6 +112,41 @@ try {
   await go('/')
   await p.evaluate(() => navigator.serviceWorker.ready)
   await snap('final')
+  // An unvisited lesson must have a usable illustration on a first offline visit.
+  // Run this before the reader sweep can warm the gallery.
+  await p.waitForFunction(() => !!navigator.serviceWorker.controller)
+  await context.setOffline(true)
+  await go('/terms/motion-blur/')
+  const painting = p.locator('.study img')
+  await painting.scrollIntoViewIfNeeded()
+  const previewWidth = await painting.evaluate(async (img) => {
+    await img.decode()
+    return img.naturalWidth
+  })
+  assert.ok(previewWidth > 0, 'Missing offline preview')
+  await context.setOffline(false)
+  const originalWidth = await p.evaluate(
+    async (url) => {
+      const img = new Image()
+      img.src = url + '?save'
+      await img.decode()
+      return img.naturalWidth
+    },
+    await painting.getAttribute('src'),
+  )
+  assert.ok(originalWidth > previewWidth, 'Full image should be fetched on request')
+  await context.setOffline(true)
+  await p.reload()
+  await painting.scrollIntoViewIfNeeded()
+  assert.equal(
+    await painting.evaluate(async (img) => {
+      await img.decode()
+      return img.naturalWidth
+    }),
+    originalWidth,
+  )
+  await context.setOffline(false)
+  await go('/')
   await button('Explore Aerial Perspective').click()
   await p.locator('#scene-note a').click()
   await p.waitForURL('**/terms/aerial-perspective/')

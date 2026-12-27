@@ -32,9 +32,9 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Reduced motion and keyboard adjustment of birth rate, lifetime and wind checked with the new navigation. Listen for excessive announcements across the two particle views.",
+      "reason": "With reduced motion, keyboard input changes the population controls and wind after the offline update. Check announcement timing across the interactive examples with a screen reader.",
       "version": 1,
-      "fingerprint": "b6939e2922328bc043ca98f61ad2adc6eb1b479ec14f456c695da45d078aa1ae",
+      "fingerprint": "6a273dc3ce0e0d5a9aab1076afae194a11c7b4d64a510d9a5ead0529be0a65f8",
       "reviewed": "2026-12-27"
     },
     "engine": {

@@ -20,3 +20,9 @@ This record describes local Chrome reviews of the English catalog. Use the indiv
 Chrome checks covered the header on the home page, a lesson and the Agents guide at 26 widths from 320 to 1600 CSS pixels. A tablet overflow and an undersized search target were corrected. The agent guide passed the same axe rules at 375 and 1440 pixels. The guide opened offline, the selector offered 288 lessons and the copied Python example retrieved Motion Blur and its live example from the running local site.
 
 Run `npm run build` and `npm run verify:all` to repeat the site checks and the narrow-screen reader pass. The visual comparisons, 3D parameter sweep and axe inspection were additional local checks. A screen reader session is still needed for live announcement timing and order. The browser results do not certify WCAG conformance.
+
+## Offline artwork and project briefs
+
+Fresh Chrome profiles opened unvisited lessons without a network connection. All 288 illustrations decoded with the compact cache. The full artwork transfer was interrupted, resumed and checked again offline. The reader and the interactive examples remained available. The first-install cache excludes original illustrations and high-resolution effect layers. Its size excludes previously viewed or explicitly saved images.
+
+The Agents form was exercised with no starting technique, the scout example, clearing the form and a project-specific brief. The copied Python example retrieved the selected entry, its limitations, related JSON links and original references. No project information was submitted to an external service.

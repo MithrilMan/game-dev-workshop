@@ -55,6 +55,7 @@ import {
   base,
   repo,
   profileX,
+  xHandle,
   agentsPath,
   groups,
   indexPath,
@@ -307,8 +308,8 @@ export function Header({ current, count }: { current: Page; count: number }) {
         <a
           href={profileX}
           className="icon socialX"
-          aria-label="MithrilMan on X"
-          title="@MithrilMan on X"
+          aria-label={xHandle + ' on X'}
+          title={'@' + xHandle + ' on X'}
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -468,7 +469,7 @@ function Entry({ t }: { t: Term }) {
   return (
     <a className="entry" href={t.path}>
       {t.study && (
-        <img className="thumbnail" src={base + '/studies/' + t.id + '.webp'} alt="" loading="lazy" />
+        <img className="thumbnail" src={base + '/studies/' + t.id + '.webp?preview'} alt="" loading="lazy" />
       )}
       <span className="overline">
         <Icon />

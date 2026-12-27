@@ -1,0 +1,73 @@
+import { createHash } from 'node:crypto'
+import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
+import sharp from 'sharp'
+
+// A single request for all article previews. Offsets refer to whole WebP files,
+// so the worker can return an image with a Blob slice and no canvas decoding.
+export async function publishWorker(prefix: string, ids: number[]) {
+  const core = [
+    '/offline.html',
+    '/mark.svg',
+    '/credits.txt',
+    '/three-LICENSE.txt',
+    '/llms.txt',
+    '/api/catalog.json',
+    '/inter-LICENSE.txt',
+    '/space-grotesk-LICENSE.txt',
+    '/lucide-LICENSE.txt',
+    '/react-LICENSE.txt',
+    ...readdirSync('dist/assets')
+      .sort()
+      .map((f) => '/assets/' + f),
+  ]
+  const pictures: Record<string, { rev: string; bytes: number; preview: [number, number] | string }> = {}
+  const chunks: Buffer[] = []
+  let offset = 0
+  function picture(path: string, preview: [number, number] | string) {
+    const file = readFileSync('dist' + path)
+    const rev = createHash('sha256').update(file).digest('hex').slice(0, 16)
+    pictures[prefix + path] = { rev, bytes: file.length, preview }
+  }
+  for (const name of readdirSync('dist/art').sort()) {
+    const path = '/art/' + name
+    if (name.endsWith('-2200.webp')) picture(path, prefix + path.replace('-2200', '-1000'))
+    else if (name === 'observatory.webp') picture(path, prefix + '/art/observatory-small.webp')
+    else core.push(path)
+  }
+  for (let i = 0; i < ids.length; i += 8) {
+    const batch = ids.slice(i, i + 8)
+    const images = await Promise.all(
+      batch.map((id) =>
+        sharp('dist/studies/' + id + '.webp')
+          .resize({ width: 240, withoutEnlargement: true })
+          .webp({ quality: 55 })
+          .toBuffer(),
+      ),
+    )
+    images.forEach((image, j) => {
+      picture('/studies/' + batch[j] + '.webp', [offset, offset + image.length])
+      offset += image.length
+      chunks.push(image)
+    })
+  }
+  const pack = '/offline-previews.bin'
+  writeFileSync('dist' + pack, Buffer.concat(chunks))
+  core.push(pack)
+  const hash = createHash('sha256')
+  let size = 0
+  for (const file of core) {
+    const data = readFileSync('dist' + file)
+    hash.update(data)
+    size += data.length
+  }
+  const config = JSON.stringify({ prefix, files: core.map((f) => prefix + f), pack: prefix + pack, pictures })
+  const worker = readFileSync('tools/sw.js', 'utf8')
+  const version = hash.update(config).update(worker).digest('hex').slice(0, 16)
+  writeFileSync(
+    'dist/sw.js',
+    `const {prefix,files,pack,pictures}=${config}, revision="${version}"\n${worker}`,
+  )
+  console.log(
+    `Offline core: ${core.length} files, ${(size / 1048576).toFixed(2)} MiB, ${ids.length} previews. Full artwork on demand.`,
+  )
+}

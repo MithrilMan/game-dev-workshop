@@ -1,0 +1,55 @@
+.offlineLink {
+  color: var(--accent);
+  gap: 6px;
+  min-height: 34px;
+}
+.offlineLink svg {
+  width: 16px;
+}
+.offlineLink:hover {
+  text-decoration: underline;
+}
+.offlineDialog {
+  width: min(450px, 94vw);
+  padding: clamp(18px, 4vw, 30px);
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.55;
+}
+.offlineDialog .icon {
+  float: right;
+}
+.offlineDialog h2 {
+  font:
+    700 25px/36px Space,
+    sans-serif;
+  letter-spacing: -0.03em;
+}
+.offlineDialog p {
+  color: var(--body);
+  margin: 14px 0;
+}
+.offlineDialog div {
+  color: var(--accent);
+  font-weight: 550;
+  font-size: 14px;
+}
+.offlineDialog progress {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+  accent-color: var(--accent);
+}
+.offlineDialog .button {
+  width: 100%;
+  margin: 12px 0 0;
+  padding: 12px 8px;
+  white-space: normal;
+  height: auto;
+}
+.offlineDialog small {
+  display: block;
+  margin-top: 18px;
+  font-size: 13px;
+  color: var(--muted);
+}

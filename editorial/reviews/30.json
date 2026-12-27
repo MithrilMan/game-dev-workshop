@@ -39,9 +39,9 @@
     },
     "accessibility": {
       "status": "verified",
-      "reason": "With the new header, keyboard endpoints at 375 and 1440 px change engine count, explosion and pod spacing. The description identifies the reusable pieces and the cargo gap. Reset works with reduced motion.",
+      "reason": "With the offline access control in the footer, keyboard endpoints and reset still work on the pod-spacing diagram. At 375 and 1440 px the two study controls and the canvas description distinguish module count from component separation under reduced motion.",
       "version": 1,
-      "fingerprint": "71b196249e11a868749238905349072c0f7406db0c6aa1d5944927b7d5d50d06",
+      "fingerprint": "b9adc6332425a79c5d5358d68585f8ea0ab2da20e637879ef219ceacd7cc523b",
       "reviewed": "2026-12-27"
     },
     "study": {

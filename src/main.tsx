@@ -6,6 +6,7 @@ import './discover.css'
 import './temple/studio.css'
 import './labs/lessons.css'
 import './agents.css'
+import './offline.css'
 const root = document.getElementById('root')!
 const pathname = location.pathname.replace(/index\.html$/, '').replace(/\/?$/, '/')
 const path = redirects[pathname] ?? pathname
@@ -16,5 +17,22 @@ const app = <App path={path} />
 if (root.hasChildNodes() && routes.includes(pathname)) hydrateRoot(root, app)
 else createRoot(root).render(app)
 if (import.meta.env.PROD && 'serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register(base + '/sw.js').catch(() => {}))
+  window.addEventListener('load', async () => {
+    const sw = navigator.serviceWorker
+    const first = !sw.controller
+    try {
+      await sw.register(base + '/sw.js')
+      if (first) {
+        const { active } = await sw.ready
+        const paths = Array.from(document.images)
+          .filter((image) => image.complete && image.naturalWidth && image.currentSrc)
+          .map((image) => new URL(image.currentSrc))
+          .filter((url) => url.origin === location.origin && !url.search)
+          .map((url) => url.pathname)
+        active?.postMessage({ type: 'art-viewed', paths: [...new Set(paths)] })
+      }
+    } catch {
+      // The page still works online if service workers are disabled.
+    }
+  })
 }

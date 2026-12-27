@@ -62,6 +62,14 @@ The public forms encourage focused reports. GitHub users and API clients can sti
 
 Run `npm run verify:all` after building to exercise every lesson in Chrome at 320 pixels with reduced motion. The extra pass checks that each inline example loads, section headings, access to further reading from the keyboard, illustrations and narrow layouts. See [browser observations](../editorial/browser-checks.md) for what has been exercised. Keep manual accessibility decisions separate. A browser check cannot establish that a diagram makes sense by ear.
 
+## Offline delivery
+
+The service worker installs the offline reader, all lessons, rendering code, fonts, the temple, standard-size effect layers and a single WebP preview pack. The publisher builds the pack from the original illustrations with Sharp. Each entry points at a byte range containing a complete image. Preserve the correspondence between offsets and images. A failed core installation must leave the previous version operational.
+
+After setup the index requests previews. The browser saves full-size images as they are viewed. The separate artwork cache uses the project prefix and a content revision per file, so unchanged artwork survives upgrades. Unavailable originals fall back to the corresponding preview or standard effect layer. The footer’s Offline access dialog lists remaining bytes and can fetch the missing originals. Closing it stops further work. Browser storage limits and eviction apply. Individual API records, remote references and video are outside the offline pack. Use the local build to query every JSON endpoint without internet access.
+
+Test with a fresh browser profile. Open the home page and wait for worker control. Disconnect, open an unvisited lesson, check the illustration and move a control. Reconnect, save full images, interrupt the download and resume. Disconnect again and check image dimensions. Repeat under the Pages prefix. Site updates take effect after the previous worker releases its tabs.
+
 ## Build and release
 
 - `npm ci` installs the locked dependencies. `npm run dev` starts Vite. Restart it after editing the text catalog.
@@ -72,4 +80,4 @@ Run `npm run verify:all` after building to exercise every lesson in Chrome at 32
 
 ## Machine-readable access
 
-The [Agents guide](http://127.0.0.1:4173/agents/) offers a prompt and a Python lookup using the selected stable ID. Try the copied example against the local server. On a project subpath, check both the catalog URL and a term link before releasing. The static build includes `llms.txt`, `api/catalog.json` and `api/terms/<slug>.json`. Use the catalog for discovery. Follow the JSON link for the complete text, diagram observations, controls, limits, related entries, readings and any video. Local builds use root-relative links. Hosted builds use the configured origin. No access token or write endpoint is part of the site.
+The [Agents guide](http://127.0.0.1:4173/agents/) builds an implementation brief from a player-facing goal, project constraints, an optional starting technique and a requested scope. The form runs locally. The Python example uses the selected stable ID (or the scout example). Use `related[].json` to navigate directly between technical references. Try the copied example against the local server. On a project subpath, check both the catalog URL and a term link before releasing. The static build includes `llms.txt`, `api/catalog.json` and `api/terms/<slug>.json`. Use the catalog for discovery. Follow the JSON link for the complete text, diagram observations, controls, limits, related entries, readings and any video. Local builds use root-relative links. Hosted builds use the configured origin. No access token or write endpoint is part of the site.

@@ -1,6 +1,6 @@
+import { publishWorker } from './offline'
 import { coverage } from '../src/coverage'
-import { createHash } from 'node:crypto'
-import { readFileSync, writeFileSync, mkdirSync, copyFileSync, readdirSync } from 'node:fs'
+import { readFileSync, writeFileSync, mkdirSync, copyFileSync } from 'node:fs'
 import { renderToString } from 'react-dom/server'
 import { App } from '../src/App'
 import { exportCatalog } from './metadata'
@@ -129,36 +129,9 @@ writeFileSync(
   'dist/offline.html',
   shell.replace('</head>', () => lessons(entries) + '<meta name="robots" content="noindex"></head>'),
 )
-const assets = [
-  '/offline.html',
-  '/mark.svg',
-  '/credits.txt',
-  '/three-LICENSE.txt',
-  '/llms.txt',
-  '/api/catalog.json',
-  '/inter-LICENSE.txt',
-  '/space-grotesk-LICENSE.txt',
-  '/lucide-LICENSE.txt',
-  '/react-LICENSE.txt',
-  ...['art', 'assets', 'studies'].flatMap((dir) =>
-    readdirSync('dist/' + dir).map((file) => '/' + dir + '/' + file),
-  ),
-]
-const hash = createHash('sha256')
-assets.forEach((path) => hash.update(readFileSync('dist' + path)))
-const sw = readFileSync('tools/sw.js', 'utf8')
-writeFileSync(
-  'dist/sw.js',
-  'const files=' +
-    JSON.stringify(assets.map((s) => prefix + s)) +
-    ',prefix=' +
-    JSON.stringify(prefix) +
-    ', version="gdw-' +
-    prefix +
-    '-' +
-    hash.update(sw).digest('hex').slice(0, 12) +
-    '"\n' +
-    sw,
+await publishWorker(
+  prefix,
+  entries.map((t) => t.id),
 )
 console.log(
   routes.length +

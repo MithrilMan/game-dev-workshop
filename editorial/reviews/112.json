@@ -39,9 +39,9 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Keyboard endpoints work in the primary occlusion pass and the separate effect comparison after the navigation change. Listen to the split percentages and direction counts in sequence.",
+      "reason": "Comparison and effect controls remain reachable at 375 and 1440 px. The divider appeared in a fresh offline visit. The order of spoken comparison values and visibility counts is still unverified.",
       "version": 1,
-      "fingerprint": "9b35f8c339cf4b4ee74ff1a653dcb2f785d093640de0ba9c83c5a6f5d707a00b",
+      "fingerprint": "c8f5254bf096fbe834f3a7881f7b5f81584574dfcef1fbd850c728546c66afc5",
       "reviewed": "2026-12-27"
     },
     "engine": {

@@ -103,7 +103,12 @@ export function exportCatalog(origin: string) {
         ? { caption: t.study, image: site + '/studies/' + t.id + '.webp', credit: 'OpenAI ImageGen' }
         : undefined,
       video: v && { title: v[1], author: v[2], url: 'https://www.youtube.com/watch?v=' + v[0] },
-      related: t.related.map((id) => ({ title: entries[id - 1].title, url: origin + entries[id - 1].path })),
+      related: t.related.map((id) => ({
+        id,
+        title: entries[id - 1].title,
+        url: origin + entries[id - 1].path,
+        json: origin + termJSON(entries[id - 1]),
+      })),
       furtherReading: readings(t),
     }
     writeFileSync('dist' + endpoint(t), JSON.stringify(entry, null, 2))
@@ -118,8 +123,14 @@ export function exportCatalog(origin: string) {
 
 > An English visual wiki of game development terms for artists, engineers and learners.
 
+## Use the wiki to implement a game feature
+- [Agents guide](${origin}${agentsPath}) includes a project brief and a worked example. Use HTTP GET without credentials.
+- Start from the intended player experience. Inspect the project's engine version, current systems, target hardware and budget. Keep private project data local.
+- Identify candidates even when the user has not named a technique. Compare their requirements and limitations. Follow related[].json to consider alternatives or complementary techniques.
+- Map the chosen approach to existing code, data flow and engine settings. Check the target engine documentation before relying on an API. Cite the lesson and original references you actually checked.
+- Work within the requested scope. For an implementation, verify a representative scene, edge cases and performance. Report what you measured and what remains untested.
+
 ## Read
-- [Agents guide](${origin}${agentsPath}) includes a worked lookup and contribution rules. Use HTTP GET without credentials.
 - [Catalog](${site}/api/catalog.json) gives stable IDs, titles, aliases, topics, permalinks and JSON links.
 - [Browse](${site}/browse/) lists the human-readable entries.
 - Follow the json field for full sections, examples, limitations, visual descriptions and further reading. Resolve relative links against the catalog URL. Cite the term URL and the original source for specific claims.

@@ -18,7 +18,9 @@ npm start
 
 Open [the workshop](http://127.0.0.1:4173/), [try the labs](http://127.0.0.1:4173/demo/) or [browse the index](http://127.0.0.1:4173/browse/). On Windows, double-click `Start.cmd` to install, build if needed and open the site. Use `npm run verify` with Chrome for the browser checks.
 
-The [Agents guide](http://127.0.0.1:4173/agents/) generates prompts and Python examples for each entry. Agents can start at [llms.txt](http://127.0.0.1:4173/llms.txt) and the [JSON catalog](http://127.0.0.1:4173/api/catalog.json) on the local server. See [maintenance and deployment](docs/maintaining.md) for the data format, offline behavior and opt-in Pages workflow.
+After the first successful setup, the browser keeps lessons, diagrams, demos and compact illustrations offline. Select **Offline access** in the footer to save all full-size images.
+
+The [Agents guide](http://127.0.0.1:4173/agents/) turns a game design goal and project constraints into a brief for comparing techniques, planning changes or implementing and verifying a feature. Agents can start at [llms.txt](http://127.0.0.1:4173/llms.txt) and the [JSON catalog](http://127.0.0.1:4173/api/catalog.json) on the local server. See [maintenance and deployment](docs/maintaining.md) for the data format, offline behavior and opt-in Pages workflow.
 
 Use `npm run editorial` to inspect coverage and outstanding reviews in `editorial/index.html`. See the [editorial workflow](docs/maintaining.md#editorial-inventory) for review criteria and evidence.
 
@@ -30,4 +32,4 @@ Use `npm run editorial` to inspect coverage and outstanding reviews in `editoria
 
 Check [existing issues](https://github.com/MithrilMan/game-dev-workshop/issues?q=is%3Aissue) first. See [Contributing](CONTRIBUTING.md) for editorial and review guidance. Public submissions must be safe to share.
 
-By [MithrilMan](https://github.com/MithrilMan) · [X / Twitter](https://x.com/MithrilMan)
+By [MithrilMan](https://github.com/MithrilMan) · [X / Twitter](https://x.com/FabioAngela79)

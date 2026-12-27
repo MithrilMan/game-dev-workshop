@@ -1,3 +1,4 @@
+import { Offline } from './Offline'
 import { Agents } from './Agents'
 import { StudioHome } from './labs/StudioHome'
 import { Studio } from './temple/Studio'
@@ -123,6 +124,7 @@ export function App({ path }: { path: string }) {
           <a href={agentsPath}>Agents</a>
           <a href={base + '/llms.txt'}>llms.txt</a>
           <a href={base + '/credits.txt'}>Credits & licenses</a>
+          <Offline />
         </footer>
       </main>
       <div role="status" className={message ? 'toast' : ''}>

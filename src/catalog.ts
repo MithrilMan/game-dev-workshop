@@ -9,7 +9,8 @@ import { demos } from './demos'
 
 export const { groups, entries, base, siteOrigin } = data
 export const repo = 'https://github.com/MithrilMan/game-dev-workshop'
-export const profileX = 'https://x.com/MithrilMan'
+export const xHandle = 'FabioAngela79'
+export const profileX = 'https://x.com/' + xHandle
 export const home = base + '/'
 export const redirects: Record<string, string> = Object.fromEntries(
   Object.entries(data.redirections).map(([k, v]) => [base + k, base + v]),
@@ -66,7 +67,7 @@ export function page(path: string) {
                 ? 'All entries'
                 : 'Page not found'))
   const description = agents
-    ? 'Look up game development terms with the public JSON catalog. Get a reading prompt, link to live examples, cite sources and suggest corrections on GitHub.'
+    ? 'Give a coding agent your game design goal and constraints. Compare techniques, plan an engine-specific implementation and verify it in play.'
     : studio
       ? 'Explore the Sunken Temple in real time. Orbit a sword, focus the camera, filter shadows and inspect the depth buffer in this interactive Three.js workshop.'
       : (comparison?.question ??

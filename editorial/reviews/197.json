@@ -32,9 +32,9 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Both widths support changing scout position and eye height by keyboard, then changing observer count in the map. The spoken sequence of visibility changes still needs a screen reader session.",
+      "reason": "Scout and map controls still respond to keyboard endpoints in the narrow and wide layouts. Listen to the order of revealed-area and patrol updates in a screen reader.",
       "version": 1,
-      "fingerprint": "4bb181aa47c54006a19f315d72a33065ca2ba9a9992f371fd4435e1cacc107e7",
+      "fingerprint": "fb76ef4846692257ec69a95934f08f700577a1793624b7c66f265f623322769a",
       "reviewed": "2026-12-27"
     },
     "engine": {
