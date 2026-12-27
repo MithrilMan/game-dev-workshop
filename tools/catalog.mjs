@@ -141,7 +141,16 @@ for (const t of entries) {
   )
   assert.ok(!t.original.includes('(') || t.original.endsWith('(' + t.acronym + ')'))
 }
-writeFileSync('src/generated.json', JSON.stringify({ groups, entries, base, redirections }))
+writeFileSync(
+  'src/generated.json',
+  JSON.stringify({
+    groups,
+    entries,
+    base,
+    redirections,
+    siteOrigin: new URL(process.env.SITE_URL || 'http://127.0.0.1:4173/').origin,
+  }),
+)
 console.log(
   entries.length +
     ' entries · ' +

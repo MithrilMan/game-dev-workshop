@@ -32,9 +32,9 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Keyboard endpoints work in the scout and map views at both widths. Listen to the sequence of patrol and revealed-area announcements when changing observers.",
+      "reason": "Both widths support changing scout position and eye height by keyboard, then changing observer count in the map. The spoken sequence of visibility changes still needs a screen reader session.",
       "version": 1,
-      "fingerprint": "47a9db2b1a9d6cb405bb18f802b9e10af9b2796d114d46886bf84d8c99fab997",
+      "fingerprint": "4bb181aa47c54006a19f315d72a33065ca2ba9a9992f371fd4435e1cacc107e7",
       "reviewed": "2026-12-27"
     },
     "engine": {

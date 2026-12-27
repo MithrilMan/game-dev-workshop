@@ -39,9 +39,9 @@
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Keyboard endpoints change the engine count and exploded view with reduced motion at 375 and 1440 pixels. The canvas description names the reusable parts. The separate spacing diagram explains the cargo gap and resets from the keyboard.",
+      "reason": "With the new header, keyboard endpoints at 375 and 1440 px change engine count, explosion and pod spacing. The description identifies the reusable pieces and the cargo gap. Reset works with reduced motion.",
       "version": 1,
-      "fingerprint": "7d4f45feee867671504516b817b110ce4998f4efab096a4862086bccfe9514f2",
+      "fingerprint": "71b196249e11a868749238905349072c0f7406db0c6aa1d5944927b7d5d50d06",
       "reviewed": "2026-12-27"
     },
     "study": {

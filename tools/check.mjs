@@ -18,6 +18,7 @@ for (const { path } of [
   { path: '/demo/' },
   { path: '/saved/' },
   { path: '/studio/' },
+  { path: '/agents/' },
 ]) {
   const html = readFileSync('dist' + path + 'index.html', 'utf8')
   assert.ok(

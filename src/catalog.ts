@@ -7,13 +7,15 @@ import data from './generated.json'
 import sources from '../content/sources.json'
 import { demos } from './demos'
 
-export const { groups, entries, base } = data
+export const { groups, entries, base, siteOrigin } = data
 export const repo = 'https://github.com/MithrilMan/game-dev-workshop'
+export const profileX = 'https://x.com/MithrilMan'
 export const home = base + '/'
 export const redirects: Record<string, string> = Object.fromEntries(
   Object.entries(data.redirections).map(([k, v]) => [base + k, base + v]),
 )
 export type Term = (typeof entries)[number]
+export const termJSON = (entry: Term) => base + '/api' + entry.path.slice(base.length, -1) + '.json'
 export const term = (id: number) => entries[id - 1]
 const examples = [112, 219, 197, 83, 172]
 export const interactive = [
@@ -24,6 +26,7 @@ export const interactive = [
     .filter((n) => !examples.includes(n)),
 ].map(term)
 export const indexPath = base + '/browse/',
+  agentsPath = base + '/agents/',
   studioPath = base + '/studio/',
   labsPath = base + '/demo/',
   savedPath = base + '/saved/'
@@ -31,6 +34,7 @@ export const routes = [
   home,
   ...comparisons.map((c) => comparisonPath(c.slug)),
   indexPath,
+  agentsPath,
   studioPath,
   labsPath,
   savedPath,
@@ -44,34 +48,39 @@ export function page(path: string) {
   const saved = path === savedPath
   const lab = path === labsPath
   const studio = path === studioPath
-  const title = studio
-    ? '3D Studio · The Sunken Temple'
-    : landing
-      ? 'The visual game development encyclopedia'
-      : (comparison?.title ??
-        item?.title ??
-        group?.name ??
-        (saved
-          ? 'Bookmarks'
-          : lab
-            ? 'Interactive labs'
-            : path === indexPath
-              ? 'All entries'
-              : 'Page not found'))
-  const description = studio
-    ? 'Explore the Sunken Temple in real time. Orbit a sword, focus the camera, filter shadows and inspect the depth buffer in this interactive Three.js workshop.'
-    : (comparison?.question ??
-      item?.intro ??
-      (lab
-        ? 'Explore game graphics with interactive comparisons and simulations.'
-        : 'A visual guide to game art and development. ' +
-          (group
-            ? group.ids
-                .map((id) => term(id).title)
-                .join(', ')
-                .slice(0, 100) + '…'
-            : 'Explore ' + entries.length + ' illustrated terms, with examples and sources.')))
-  return { path, studio, landing, comparison, item, group, saved, lab, title, description }
+  const agents = path === agentsPath
+  const title = agents
+    ? 'Agents'
+    : studio
+      ? '3D Studio · The Sunken Temple'
+      : landing
+        ? 'The visual game development encyclopedia'
+        : (comparison?.title ??
+          item?.title ??
+          group?.name ??
+          (saved
+            ? 'Bookmarks'
+            : lab
+              ? 'Interactive labs'
+              : path === indexPath
+                ? 'All entries'
+                : 'Page not found'))
+  const description = agents
+    ? 'Look up game development terms with the public JSON catalog. Get a reading prompt, link to live examples, cite sources and suggest corrections on GitHub.'
+    : studio
+      ? 'Explore the Sunken Temple in real time. Orbit a sword, focus the camera, filter shadows and inspect the depth buffer in this interactive Three.js workshop.'
+      : (comparison?.question ??
+        item?.intro ??
+        (lab
+          ? 'Explore game graphics with interactive comparisons and simulations.'
+          : 'A visual guide to game art and development. ' +
+            (group
+              ? group.ids
+                  .map((id) => term(id).title)
+                  .join(', ')
+                  .slice(0, 100) + '…'
+              : 'Explore ' + entries.length + ' illustrated terms, with examples and sources.')))
+  return { path, agents, studio, landing, comparison, item, group, saved, lab, title, description }
 }
 export type Page = ReturnType<typeof page>
 const normalize = (s: string) =>

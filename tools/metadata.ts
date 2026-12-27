@@ -3,14 +3,14 @@ import { findExperiment, experiment } from '../src/temple/experiments'
 import { scenes } from '../src/worlds/lessons'
 import { coverage } from '../src/coverage'
 import { mkdirSync, writeFileSync } from 'node:fs'
-import { entries, groups, repo, video, readings, base, type Term } from '../src/catalog'
+import { entries, groups, repo, video, readings, base, agentsPath, termJSON, type Term } from '../src/catalog'
 import { plates } from '../src/illustrations'
 import { demos } from '../src/demos'
 import { surfaces } from '../src/surfaces'
 
 export function exportCatalog(origin: string) {
   const site = origin + base
-  const endpoint = (t: Term) => '/api' + t.path.slice(base.length, -1) + '.json'
+  const endpoint = (t: Term) => termJSON(t).slice(base.length)
   function summary(t: Term) {
     return {
       id: t.id,
@@ -119,9 +119,12 @@ export function exportCatalog(origin: string) {
 > An English visual wiki of game development terms for artists, engineers and learners.
 
 ## Read
+- [Agents guide](${origin}${agentsPath}) includes a worked lookup and contribution rules. Use HTTP GET without credentials.
 - [Catalog](${site}/api/catalog.json) gives stable IDs, titles, aliases, topics, permalinks and JSON links.
 - [Browse](${site}/browse/) lists the human-readable entries.
-- Follow the json field for full sections, examples, limitations, visual descriptions and further reading. Cite the term URL.
+- Follow the json field for full sections, examples, limitations, visual descriptions and further reading. Resolve relative links against the catalog URL. Cite the term URL and the original source for specific claims.
+- The liveExample field opens the experiment. Read its method and limitations before explaining what it demonstrates.
+- Cache the catalog for the task and fetch only relevant entries. If a link fails, report the gap rather than guessing.
 - Coverage reports available formats and counts. Use the repository review workflow to assess quality.
 - Distinguish a teaching diagram, an artistic interpretation and an engine implementation.
 

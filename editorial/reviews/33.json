@@ -39,9 +39,9 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Checked keyboard adjustment of the embedded metalness and roughness controls and the secondary material at two widths. Listen to the reading order between these views with a screen reader.",
+      "reason": "Metalness, roughness and the secondary pair still respond to keys below the revised header at both widths. Listen to the order of the material controls and canvas descriptions.",
       "version": 1,
-      "fingerprint": "fe3c30ba0e01b653726cd25b35cb7262ed34481eab627d1599cce5b5152ea2c2",
+      "fingerprint": "ef6acc41429a31608551f1d5098d0eea8a0d6e7f01e12266f3e8d68be230e595",
       "reviewed": "2026-12-27"
     },
     "engine": {

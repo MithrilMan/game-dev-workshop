@@ -62,7 +62,13 @@ const modules = {
   relief: 'workbench',
   forge: 'workbench',
 }
-const articleCode = scriptDigest('App.tsx', 'styles.css', 'labs/Illustration.tsx')
+const articleCode = scriptDigest(
+  'App.tsx',
+  'Navigation.tsx',
+  'styles.css',
+  'agents.css',
+  'labs/Illustration.tsx',
+)
 const assets = readdirSync('public/studies')
 const renders = sha(
   readdirSync('public/art')

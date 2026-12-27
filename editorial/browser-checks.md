@@ -15,4 +15,8 @@ This record describes local Chrome reviews of the English catalog. Use the indiv
 - Desktop and narrow Chrome checks included adjusting and closing the enlarged illustrations for ambient occlusion, shadow mapping and motion blur. Touch emulation dragged the divider away from both edges. Reopening the copied ambient occlusion link restored its position. The motion blur link restored the study settings.
 - Keyboard spot checks covered the primary and secondary controls in entries 30, 33, 112, 140, 172 and 197. Disabling WebGL left the reading and sources available in entries 1, 30, 112 and 221. The axe check also included entry 140 in both layouts.
 
+## Navigation and agent access
+
+Chrome checks covered the header on the home page, a lesson and the Agents guide at 26 widths from 320 to 1600 CSS pixels. A tablet overflow and an undersized search target were corrected. The agent guide passed the same axe rules at 375 and 1440 pixels. The guide opened offline, the selector offered 288 lessons and the copied Python example retrieved Motion Blur and its live example from the running local site.
+
 Run `npm run build` and `npm run verify:all` to repeat the site checks and the narrow-screen reader pass. The visual comparisons, 3D parameter sweep and axe inspection were additional local checks. A screen reader session is still needed for live announcement timing and order. The browser results do not certify WCAG conformance.

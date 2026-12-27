@@ -32,9 +32,9 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Reduced motion opens on a paused frame and the three primary inputs work by keyboard. Check announcement frequency when birth rate and lifetime change in succession.",
+      "reason": "Reduced motion and keyboard adjustment of birth rate, lifetime and wind checked with the new navigation. Listen for excessive announcements across the two particle views.",
       "version": 1,
-      "fingerprint": "8a8df218d1f369c441586de3ac0e25e34793bfd161eea2da3961bb79daec9c0c",
+      "fingerprint": "b6939e2922328bc043ca98f61ad2adc6eb1b479ec14f456c695da45d078aa1ae",
       "reviewed": "2026-12-27"
     },
     "engine": {

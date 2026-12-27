@@ -39,9 +39,9 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "The divider responds to keys and touch from both ends. Check the spoken ordering of the comparison percentages, visibility counts and the second comparison in the effect lab.",
+      "reason": "Keyboard endpoints work in the primary occlusion pass and the separate effect comparison after the navigation change. Listen to the split percentages and direction counts in sequence.",
       "version": 1,
-      "fingerprint": "7c1e3bd12aebd6c8451154e2b8e57c730e644d9906937a7b885dd75ba21c3f4a",
+      "fingerprint": "9b35f8c339cf4b4ee74ff1a653dcb2f785d093640de0ba9c83c5a6f5d707a00b",
       "reviewed": "2026-12-27"
     },
     "engine": {

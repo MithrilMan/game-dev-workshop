@@ -7,6 +7,9 @@ import { useEffect, useRef, useState } from 'react'
 import {
   ArrowUpRight,
   BookOpen,
+  Bot,
+  Github,
+  Star,
   Brush,
   Bookmark,
   Box,
@@ -51,6 +54,8 @@ import {
   home,
   base,
   repo,
+  profileX,
+  agentsPath,
   groups,
   indexPath,
   interactive,
@@ -248,25 +253,22 @@ export function Header({ current, count }: { current: Page; count: number }) {
   }, [])
   const label = light ? 'Use dark theme' : 'Use light theme'
   return (
-    <header className={current.landing || current.studio ? 'front' : undefined}>
+    <header className={current.landing || current.studio || current.agents ? 'front' : undefined}>
       <a className="skip" href="#content">
         Skip to content
       </a>
       <button className="mobile icon" aria-label="Open topics" onClick={() => openMenu(true)}>
         <Menu />
       </button>
-      <a className="logo" href={home}>
+      <a className="logo" aria-label="Game Dev Workshop" href={home}>
         <img src={base + '/mark.svg'} width="36" height="38" alt="" />
-        Game Dev Workshop
+        <span>Game Dev Workshop</span>
       </a>
-      {(current.landing || current.studio) && (
+      {(current.landing || current.studio || current.agents) && (
         <nav className="frontnav">
           <a href={indexPath}>Encyclopedia</a>
           <a href={labsPath}>Interactive labs</a>
           <a href={studioPath}>3D studio</a>
-          <a href={repo}>
-            GitHub <ArrowUpRight />
-          </a>
         </nav>
       )}
       <button
@@ -280,6 +282,44 @@ export function Header({ current, count }: { current: Page; count: number }) {
         <kbd>Ctrl K</kbd>
       </button>
       <div className="tools">
+        <a
+          href={agentsPath}
+          className="agentNav"
+          aria-label="Agents"
+          title="Agents"
+          aria-current={current.agents ? 'page' : undefined}
+        >
+          <Bot aria-hidden="true" />
+          <span>Agents</span>
+        </a>
+        <a
+          className="starNav"
+          href={repo}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Star on GitHub"
+          title="Star on GitHub"
+        >
+          <Github aria-hidden="true" />
+          <span>Star on GitHub</span>
+          <Star aria-hidden="true" fill="currentColor" />
+        </a>
+        <a
+          href={profileX}
+          className="icon socialX"
+          aria-label="MithrilMan on X"
+          title="@MithrilMan on X"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+            <path
+              fillRule="evenodd"
+              d="M2 3h6.5l5 6.7L19.3 3H22l-7.3 8.3L22 21h-6.5l-5.3-7.1L4 21H1.5l7.5-8.6ZM5.7 4.8l10.7 14.4h2L7.7 4.8Z"
+            />
+          </svg>
+        </a>
+        <i />
         <a className="saved" href={savedPath} aria-label={'Bookmarks, ' + count}>
           <Bookmark />
           <span>Bookmarks{count ? ' (' + count + ')' : ''}</span>

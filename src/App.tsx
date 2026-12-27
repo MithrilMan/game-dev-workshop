@@ -1,3 +1,4 @@
+import { Agents } from './Agents'
 import { StudioHome } from './labs/StudioHome'
 import { Studio } from './temple/Studio'
 import { findExperiment } from './temple/experiments'
@@ -34,6 +35,8 @@ import {
   remember,
   base,
   repo,
+  profileX,
+  agentsPath,
   term,
   video,
   readings,
@@ -77,18 +80,21 @@ export function App({ path }: { path: string }) {
       return () => clearTimeout(timeout)
     }
   }, [message])
+  const wide = current.landing || current.studio || current.agents
   const item = current.item
   return (
     <>
       <Header current={current} count={saved.length} />
-      {!current.landing && !current.studio && (
+      {!wide && (
         <aside>
           <Sidebar current={current} />
         </aside>
       )}
-      <main id="content" className={current.landing || current.studio ? 'landing' : undefined}>
+      <main id="content" className={wide ? 'landing' : undefined}>
         {current.landing ? (
           <Discover />
+        ) : current.agents ? (
+          <Agents />
         ) : current.studio ? (
           <StudioHome notify={setMessage} />
         ) : current.comparison ? (
@@ -111,11 +117,11 @@ export function App({ path }: { path: string }) {
         )}
         <footer>
           <span>
-            By <a href="https://github.com/MithrilMan">MithrilMan</a> ·{' '}
-            <a href="https://x.com/MithrilMan">X / Twitter</a>
+            By <a href="https://github.com/MithrilMan">MithrilMan</a> · <a href={profileX}>X / Twitter</a>
           </span>
           <a href={repo}>GitHub</a>
-          <a href={base + '/llms.txt'}>For agents</a>
+          <a href={agentsPath}>Agents</a>
+          <a href={base + '/llms.txt'}>llms.txt</a>
           <a href={base + '/credits.txt'}>Credits & licenses</a>
         </footer>
       </main>

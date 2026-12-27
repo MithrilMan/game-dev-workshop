@@ -72,4 +72,4 @@ Run `npm run verify:all` after building to exercise every lesson in Chrome at 32
 
 ## Machine-readable access
 
-The static build includes `llms.txt`, `api/catalog.json` and `api/terms/<slug>.json`. Use the catalog for discovery. Follow the JSON link for the complete text, diagram observations, controls, limits, related entries, readings and any video. Local builds use root-relative links. Hosted builds use the configured origin. No access token or write endpoint is part of the site.
+The [Agents guide](http://127.0.0.1:4173/agents/) offers a prompt and a Python lookup using the selected stable ID. Try the copied example against the local server. On a project subpath, check both the catalog URL and a term link before releasing. The static build includes `llms.txt`, `api/catalog.json` and `api/terms/<slug>.json`. Use the catalog for discovery. Follow the JSON link for the complete text, diagram observations, controls, limits, related entries, readings and any video. Local builds use root-relative links. Hosted builds use the configured origin. No access token or write endpoint is part of the site.
