@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The strip with seven diamond motifs can be followed from the middle row of the sheet to the rotated sides of the square border.",
+      "reason": "The central trim strip and four frame edges carry matching diamond counts. Adjacent unused strips remain unchanged.",
       "version": 1,
-      "fingerprint": "ddeeaf6c92768ecf6d337f305f804b1edcf3241060791b654e5a887dc9601485",
+      "fingerprint": "efb3c820e0ca50e3186669172496c17c768f2b0bb24aa04fffea0759c0cb3ff3",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,13 @@
       "reason": "Tim Simpson's Environment Art 101 tutorial directly connects trim textures with modular kits. Polycount lists production examples, and Blender's UV operators supply the island and margin controls.",
       "version": 1,
       "fingerprint": "8740a51e93242756f08dc37d71aa3421198ad2749b0ad788657eef582214272c",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Increasing motif density changes one shared pattern from three to ten motifs per side. The frame demonstrates reuse independently of a UV editor.",
+      "version": 1,
+      "fingerprint": "4f7b8b8861be06d6c918d82d14e45eb28adf161bbaad0cd05d43c3c7f1ba8513",
       "reviewed": "2026-12-27"
     }
   }

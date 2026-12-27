@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The same staircase appears under both grids. The extra amber samples hug the stair profile while distant cells keep their coarse spacing.",
+      "reason": "The staircase hides samples inside the steps. Additional amber rows sit above each tread against a coarse cyan reference lattice.",
       "version": 1,
-      "fingerprint": "5cc610ee11c022a64d112b2728fa9ffebc51283076d15c3c762fd986e3a2d9b8",
+      "fingerprint": "fca1f2c7834905819b4f97e299771d719f092bd3b01ffe9334fcd5cc256877d8",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Epic’s Volumetric Lightmaps describes denser cells near geometry and per-pixel interpolation of directional lighting. The Indirect Lighting Cache documents the older component-level approach.",
       "version": 1,
       "fingerprint": "6c4dce38ea888ccb80d4d10017f836449982e1e7a8291041b620a0ca4ad500e8",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The enclosing lattice and denser cells near the torch read at small size. This illustrates sample placement, independent of engine brick layout.",
+      "version": 1,
+      "fingerprint": "3294ce5dc86f369acb38d0e03ed25b4e2edb91ee690f80fc8f27e15716a52eb5",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Increasing the local sample count from zero to 75 shows where a volume can spend detail without refining the distant air. This is one slice.",
+      "version": 1,
+      "fingerprint": "8263e74c2d6bfa8c0804c591f6a638ceef1dec5b2a174a28de7a6b099ead4833",
       "reviewed": "2026-12-27"
     }
   }

@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "65e750a71bb75742b5cca80a6e73b66cb226469217f04e3b4e87ba2cfe8efe88",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Several shadow wedges start at separate trunks. Adjacent bright mist and darker haze make the lighting difference legible at 320 px.",
+      "version": 1,
+      "fingerprint": "4492d364e8c24064d178a6c1671a059a749c058ab2446226c57c7c9b3a69544b",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both views cover the same rectangle with the same central cells. A single outer tile on the right spans two rows and two columns of the original grid.",
+      "reason": "The display footprint stays fixed as groups of four small cells give way to a single coarse cell at each margin.",
       "version": 1,
-      "fingerprint": "420c92bb72dca7cb8ef1c43b751639bea6d21c40defbb1bcc47e4fcb4f2c3819",
+      "fingerprint": "3b2f15d33498feff20a8db1b88b073dbc7630f5473a20042ab1174ff58e30891",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Microsoft’s VRS overview explains the relationship between shading rate and pixel coverage. Its Direct3D 12 example lets the reader vary rates independently across scene, refraction and postprocessing passes.",
       "version": 1,
       "fingerprint": "fe4209b5c8e48f7f536a5216b85780df519ea5715caafbeed50a342b78b2e14e",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The central car remains fine against both coarse margins. The caption identifies the exaggerated shading footprint. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "3a8d54a3dc454fd10c8475b032e6f630546d8aa4710489e7d185ae5c37564f8e",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Widening the full-rate center replaces shared regions with finer shading units. Full width matches the uniform reference without implying a measured invocation count.",
+      "version": 1,
+      "fingerprint": "8286b649255fb23c9e3856a50a08dd495e0c35aa3ed0e613274d8bf9d3e61e22",
       "reviewed": "2026-12-27"
     }
   }

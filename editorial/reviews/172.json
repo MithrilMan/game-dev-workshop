@@ -32,9 +32,16 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Reduced motion opens the scene paused. The count changes with lifetime. Check live announcement frequency during repeated key presses with a screen reader.",
+      "reason": "Opening with reduced motion pauses emission playback and the count follows lifetime adjustments. Listen for excessive announcements on repeated keys.",
       "version": 1,
-      "fingerprint": "b6729b04d410d17083dbb9f62e1cacf6ee3620613d81b144b740c92482f2944c",
+      "fingerprint": "2fd3523bdecd1118a2464574d8e05482deb1ee61792ea3943943d3e14e52e630",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "With playback paused the population responds to rate and lifetime, while wind bends the older sparks. Playback and pause were checked separately.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
       "reviewed": "2026-12-27"
     }
   }

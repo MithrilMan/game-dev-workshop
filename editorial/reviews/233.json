@@ -22,6 +22,20 @@
       "version": 1,
       "fingerprint": "3f07f9ed45b9b2846b040fbefc1fb6959add18455a8405005e5221ce2a8bd5f7",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The complementary grade connects the illuminated arch to its reflection while maintaining cooler shadows. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "eff5d5ad14507768b9bec31ca1c1d11c0bc93e6c5f82a78412f93412ecc41ec0",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "The same temple takes a cooler palette as the red and blue gains diverge. Isolate shows absolute differences.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

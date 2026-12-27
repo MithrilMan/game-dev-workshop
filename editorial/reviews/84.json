@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "2bd56fdc4be4e5d4c641d8140134172b396aa2dec6471fc07783c0df545b264b",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The armour retains its structure across a bright, irregular material transition. Ice spikes also suggest extra geometry.",
+      "version": 1,
+      "fingerprint": "19c9b782749f1564a61574926213c40ff1c390998e34ee26a02463d2decd0afa",
+      "reviewed": "2026-12-27"
     }
   }
 }

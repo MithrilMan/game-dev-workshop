@@ -40,11 +40,11 @@ import {
   hue,
   type Plates,
 } from './ink'
-const guard = (open: boolean, c = V) =>
+const guard = (reach: number, c = V) =>
   actor(108, 119, 1.58, c) +
   poly(86, 83, 21, 6, c) +
-  group(open ? 151 : 119, 71, rect(-2, -30, 4, 74, c) + solid('M-7 -26L0 -47 7 -26Z', c), 1, open ? 11 : 0) +
-  line(119, 79, open ? 151 : 120, 73, c, 8)
+  group(119 + 35 * reach, 71, rect(-2, -30, 4, 74, c) + solid('M-7 -26L0 -47 7 -26Z', c), 1, 13 * reach) +
+  line(119, 79, 119 + 35 * reach, 73, c, 8)
 const gate = (x: number, y: number, c: string) => group(x, y, path('M-18 0V-35A18 18 0 0 1 18 -35V0', c, 8))
 const scene = (t: number) =>
   rect(0, 0, 240, 140, hue(t, 35)) +
@@ -78,25 +78,34 @@ const bevel = (w: number) =>
   solid('M38 115V45H' + (185 - w) + 'L185 ' + (45 + w) + 'V115Z', '#7460bf') +
   path('M38 45H' + (185 - w) + 'L185 ' + (45 + w) + 'V115', V, 4) +
   line(185 - w, 45, 185, 45 + w, O, 4)
-const hull = (x: number) => group(x, 72, poly(0, 0, 44, 6, V) + poly(0, 0, 36, 6, D) + dot(0, 0, 18, C))
+const hull = (x: number) => group(x, 72, poly(0, 0, 44, 6, V) + poly(0, 0, 36, 6, D) + dot(0, 0, 18, S))
 export const art: Plates = {
   1: pic(
     'Guardian • stable',
     'Scout • agile',
-    'Broad shoulders give way to sharp angles. Both designs use the same head height.',
-    (b) =>
+    'Widen the guardian and sharpen the scout’s angles. Watch how the two roles diverge while head size stays constant.',
+    (b, p) =>
       floor +
       dot(120, 33, 12, O) +
       (b
-        ? solid('M120 46L152 82 110 67 85 81Z', C) + path('M117 65L91 112M127 63L153 110', C, 9)
-        : rect(78, 47, 84, 46, V, 6) + rect(86, 87, 27, 27, V) + rect(127, 87, 27, 27, V)) +
+        ? solid(
+            `M${96 + 23 * p} 47H${144 - 23 * p}L${144 + 11 * p} 87L120 ${87 - 20 * p}L${96 - 11 * p} 87Z`,
+            C,
+          ) +
+          line(110, 75, 110 - 23 * p, 110, C, 12 - 4 * p) +
+          line(130, 75, 130 + 23 * p, 110, C, 12 - 4 * p)
+        : rect(96 - 23 * p, 47, 48 + 46 * p, 40 + 6 * p, V, 4) +
+          rect(104 - 15 * p, 80, 12 + 15 * p, 36, V) +
+          rect(124, 80, 12 + 15 * p, 36, V)) +
       rect(111, 30, 18, 5, B),
+    'Shape contrast',
   ),
   2: pic(
     'Merged weapon',
     'Readable silhouette',
     'Move the lance away from the torso to recover its outline.',
-    (b) => floor + guard(b),
+    (b, p) => floor + guard(b ? p : 0),
+    'Lance separation',
   ),
   4: pic(
     'Cold passage',
@@ -137,32 +146,45 @@ export const art: Plates = {
   7: pic(
     'Smooth surface',
     'Ink hatching',
-    'Ink strokes get closer together on the dark side of the sphere.',
-    (b) =>
-      b
+    'Increase the stroke count and watch the shadow side darken first as the lines crowd together.',
+    (b, p) => {
+      const count = 7 + Math.round(30 * p)
+      return b
         ? dot(120, 70, 54, '#efe5c8') +
-          loop(31, (i) => {
-            const x = -49 + Math.sqrt(i / 31) * 102,
-              y = Math.sqrt(54 ** 2 - x * x)
-            return group(120, 70, line(x, -y, x, y, B, 1.5), 1, 34)
-          }) +
-          dot(120, 70, 54, V, 3)
-        : ball(false),
+            loop(count, (i) => {
+              const x = -49 + Math.sqrt(i / count) * 102,
+                y = Math.sqrt(54 ** 2 - x * x)
+              return group(120, 70, line(x, -y, x, y, B, 1.5), 1, 34)
+            }) +
+            dot(120, 70, 54, V, 3)
+        : ball(false)
+    },
+    'Hatch density',
   ),
   8: pic(
     'Continuous light',
-    'Three tone bands',
-    'Flat steps replace a continuous falloff across the sphere.',
-    ball,
+    'Stepped lighting',
+    'Watch the hard boundaries move closer together as the ramp gains more tones. The light stays above and to the left.',
+    (b, p) => {
+      if (!b) return ball(false)
+      const count = 2 + Math.round(6 * p)
+      return loop(count, (i) => {
+        const k = i / (count - 1)
+        return dot(120 - 20 * k, 70 - 23 * k, 53 - 38 * k, hue(256, 30 + 59 * k))
+      })
+    },
+    'Tone count',
+    (p) => String(2 + Math.round(6 * p)),
   ),
   9: pic(
     'Round shading',
     'Cartoon face',
-    'A graphic shadow and painted eye glints keep the expression readable.',
-    (b) =>
-      (b ? ball(true) : sphere(120, 70, 53, V)) +
+    'Turn the light. The graphic shadow moves across the face while the painted eye glints stay with the eyes.',
+    (b, p) =>
+      group(120, 70, group(-120, -70, b ? ball(true) : sphere(120, 70, 53, V)), 1, 125 * p - 25) +
       loop(2, (i) => oval(100 + 40 * i, 67, 6, 11, B) + (b ? dot(102 + 40 * i, 62, 3, W) : '')) +
       path('M105 87Q120 98 135 87', B, 4),
+    'Light angle',
   ),
   10: pic(
     'Light input',
@@ -178,16 +200,32 @@ export const art: Plates = {
   11: pic(
     'Flat wood',
     'Painted wear',
-    'Broken strokes follow the grain. Paint chips collect on the raised edges.',
-    (b) =>
+    'Build up pale chips along the exposed corners. The grain and wear are painted marks on the same flat face.',
+    (b, p) =>
       crate('#bd7645') +
       (b
         ? loop(33, (i) => {
             const x = 76 + 87 * noise(i),
               y = 30 + i * 2.35
             return path('M' + x + ' ' + y + 'q-7 -3 -12 0', i % 3 ? '#744631' : O, 1.3)
-          }) + path('M68 45V23H105M156 23H171V61M69 94V117H88', O, 3)
+          }) +
+          loop(4, (i) =>
+            group(
+              i % 2 ? 171 : 69,
+              i < 2 ? 23 : 117,
+              loop(Math.round(p * 9), (j) => {
+                const d = j * 4
+                const sx = i % 2 ? -1 : 1,
+                  sy = i < 2 ? 1 : -1
+                return (
+                  line(sx * d, 0, sx * (d + 2.7), sy * noise(j + i) * 2, O, 2 + noise(j) * 2) +
+                  line(0, sy * d, sx * noise(j * 4) * 2, sy * (d + 2), O, 2)
+                )
+              }),
+            ),
+          )
         : ''),
+    'Corner wear',
   ),
   12: pic(
     'Soft catchlight',
@@ -236,56 +274,67 @@ export const art: Plates = {
   15: pic(
     'Surface colors',
     'Detected transitions',
-    'The filter picks up both the outer edge and the inner painted shapes.',
-    (b) =>
+    'Raise the cutoff. The faint disk boundary falls below the threshold before the bright outer rim. This sketch tests contrast between flat regions.',
+    (b, p) =>
       b
-        ? alpha(0.9, hull(120)) +
-          poly(120, 72, 43, 6, B) +
-          poly(120, 72, 39, 6, C) +
-          poly(120, 72, 37, 6, B) +
-          dot(120, 72, 18, C, 2)
+        ? poly(120, 72, 45, 6, C) +
+          poly(120, 72, 42, 6, B) +
+          (p < 0.92 ? poly(120, 72, 37, 6, C) + poly(120, 72, 34, 6, B) : '') +
+          (p < 0.62 ? dot(120, 72, 18, C, 2) : '')
         : hull(120),
+    'Contrast cutoff',
   ),
   16: pic(
-    'Different depths',
-    'Depth jump only',
-    'The emblem and the door share a depth. Only the boundary against the background survives.',
-    (b) =>
+    'Painted emblem',
+    'Depth edges',
+    'Pull the door away from the back wall. A depth edge appears above 28% separation in this example. The painted emblem stays flush.',
+    (b, p) =>
       b
-        ? path('M73 117V26H167V117Z', C, 4)
-        : rect(26, 12, 188, 116, D) + rect(73, 26, 94, 91, S) + gem(120, 72, 1.3, O),
+        ? rect(26, 12, 188, 116, B) + (p > 0.28 ? path('M73 117V26H167V117Z', C, 4) : '')
+        : rect(26, 12, 188, 116, D) + rect(73, 26, 94, 91, color(0.26 + 0.38 * p)) + gem(120, 72, 1.3, O),
+    'Depth separation',
   ),
   17: pic(
     'Ally behind cover',
     'Occluded fragments',
-    'The hidden part of the ally is tinted while the visible head keeps its original color.',
-    (b) =>
-      actor(120, 121, 1.8) +
-      wall(50, 49, 140, 75) +
-      (b ? alpha(0.85, actor(120, 121, 1.8, C)) + dot(120, 29, 16.2, V) + rect(111, 23.8, 23.4, 9, B) : ''),
+    'Raise the wall. Cyan marks only the part behind cover while the exposed portion keeps its original color.',
+    (b, p) => {
+      const top = 126 - 79 * p
+      return (
+        actor(120, 121, 1.8) +
+        rect(50, top, 140, 126 - top, D, 0) +
+        wall(50, top, 140, 126 - top) +
+        (b
+          ? `<g style="clip-path:inset(${top - 13}px 0 0 0)">${alpha(0.84, actor(120, 121, 1.8, C))}</g>`
+          : '')
+      )
+    },
+    'Cover height',
   ),
   18: pic(
     'Matching uniforms',
     'Squad insignia',
-    'Colored shoulder plates and different emblems identify the two teams independently of body color.',
-    (b) =>
+    'Widen the team colors across the shoulders. The triangle and diamond keep the squads distinct even when the colored bands disappear.',
+    (b, p) =>
       loop(2, (i) =>
         group(
           77 + 86 * i,
           113,
           actor(0, 0, 1.45, S) +
-            (b ? rect(-22, -55, 44, 13, i ? O : C, 5) + poly(0, -37, 7, i ? 4 : 3, i ? O : C) : ''),
+            (b ? rect(-24 * p, -55, 48 * p, 13, i ? O : C, 5) + poly(0, -37, 8, i ? 4 : 3, i ? O : C) : ''),
         ),
       ),
+    'Team color coverage',
   ),
   19: pic(
     'Hue alone',
     'Symbols and contrast',
-    'A ring and a cross carry the distinction even when the hues are hard to tell apart.',
-    (b) =>
-      dot(76, 70, 34, b ? C : '#bd874d') +
-      dot(164, 70, 34, b ? '#754ea7' : '#9b8b49') +
+    'Bring the hues together. The symbols still identify each target. This checks for redundant cues without simulating a specific vision condition.',
+    (b, p) =>
+      dot(76, 70, 34, hue(32, b ? 72 : 56)) +
+      dot(164, 70, 34, hue(32 + 140 * (1 - p), b ? 37 : 56)) +
       (b ? dot(76, 70, 17, B, 6) + path('M152 58L176 82M176 58L152 82', W, 6) : ''),
+    'Hue similarity',
   ),
   20: pic(
     'World position',
@@ -339,22 +388,25 @@ export const art: Plates = {
   24: pic(
     'Grid across an eye',
     'Loops around an eye',
-    'The new loops follow the eyelid. An animator can now close the opening by moving the upper and lower arcs together.',
-    (b) =>
-      b
-        ? loop(6, (i) => oval(120, 70, 36 + 11 * i, 9 + 8 * i, i ? V : C, 1.4)) +
-          loop(16, (i) =>
-            line(
-              120 + 36 * cos((i * pi) / 8),
-              70 + 9 * sin((i * pi) / 8),
-              120 + 91 * cos((i * pi) / 8),
-              70 + 49 * sin((i * pi) / 8),
-              V,
-              1,
-            ),
-          )
+    'Bring the lids together. The inner loops follow the blink while the outermost loop stays still. The grid shows where a cut would be needed.',
+    (b, p) => {
+      const opening = 20 - 19 * p
+      return b
+        ? loop(6, (i) => oval(120, 70, 36 + 11 * i, opening + ((49 - opening) * i) / 5, i ? V : C, 1.4)) +
+            loop(16, (i) =>
+              line(
+                120 + 36 * cos((i * pi) / 8),
+                70 + opening * sin((i * pi) / 8),
+                120 + 91 * cos((i * pi) / 8),
+                70 + 49 * sin((i * pi) / 8),
+                V,
+                1,
+              ),
+            )
         : grid(8, 4, (i, j) => group(30 + i * 23, 26 + j * 28, path('M0 0L23 28H0V0H23', S, 1))) +
-          oval(120, 70, 36, 9, C, 2),
+            oval(120, 70, 36, opening, C, 2)
+    },
+    'Blink',
   ),
   25: pic(
     'Control cage',
@@ -461,13 +513,17 @@ export const art: Plates = {
   31: pic(
     'Trim sheet',
     'Repeated border',
-    'A single decorative strip wraps around four sides of a frame.',
-    (b) => {
-      const strip = rect(-52, -6, 104, 12, V) + loop(7, (i) => poly(-45 + 15 * i, 0, 5, 4, D))
+    'Change the motif spacing on one strip. All four sides of the frame update together because they share that strip.',
+    (b, p) => {
+      const count = 3 + Math.round(7 * p)
+      const strip =
+        rect(-52, -6, 104, 12, V) + loop(count, (i) => poly(-42 + (84 * i) / (count - 1), 0, 4, 4, D))
       return b
         ? loop(4, (i) => group(120, 70, group(0, -50, strip), 1, i * 90))
         : loop(5, (i) => group(120, 24 + i * 23, i === 2 ? strip : rect(-52, -6, 104, 12, i % 2 ? S : D)))
     },
+    'Motif density',
+    (p) => String(3 + Math.round(7 * p)),
   ),
   32: pic(
     'Separate sprites',

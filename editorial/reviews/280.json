@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The two purple endpoint poses remain fixed. A single amber pose appears at the midpoint without adding a simulation endpoint.",
+      "reason": "Two violet endpoints frame an amber estimated pose. Its position follows the marker on the horizontal time arrow.",
       "version": 1,
-      "fingerprint": "c304c76550ff1e3ede7be0425d692768727bbd369688844390f1bd96eb9c63e7",
+      "fingerprint": "75814dfac2cb3e5fdf82bb25ad6a1eca3a84cf7a3a91bbc3e4bde195334cdcc1",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "AMD’s frame interpolation section identifies optical flow and motion vectors as inputs for intermediate images. NVIDIA’s DLSS feature descriptions distinguish frame generation from reconstruction at higher resolution.",
       "version": 1,
       "fingerprint": "241fdfa1b6370c40678f2f838f975a3231b0379fed9f63598dd3679f9113e8f8",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "A dotted arc and differently colored middle sample show a candidate pose. The two endpoints alone cannot establish that trajectory. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "b004b556a890181b9eb8e3b5f94cfa6f2b09bcb20d118379111f00cf75f35b79",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Scrubbing between the rendered times moves the estimated pose under a constant-speed assumption. The two endpoint states stay fixed.",
+      "version": 1,
+      "fingerprint": "5fd5d5e5d5f0407fc1cecae38cbd380ee486e3c6f341a94d1fd44eb19002a76e",
       "reviewed": "2026-12-27"
     }
   }

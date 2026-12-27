@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "172a64d3d22c54dcc1b32cd9f95839ca5a441559936f6c5df7de825dac131e6e",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The middle stage preserves the carved arches within one piece. The transition from assembly to cluster to fragments remains clear at 320 px.",
+      "version": 1,
+      "fingerprint": "2d2455be98007c9d861ecc1f7591572539187c494810e0ac797ab227ea1dbbf6",
+      "reviewed": "2026-12-27"
     }
   }
 }

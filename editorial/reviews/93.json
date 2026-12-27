@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Red-rich rows correspond to rightward flow and green-rich columns to downward flow in this screen convention. Together the arrows trace a rotation around the center.",
+      "reason": "A neutral red-green field corresponds to stationary points. Increasing channel variation produces a clockwise vector field with the longest arrows near the corners.",
       "version": 1,
-      "fingerprint": "b9157d85236ab04558e23dabe40d0dd9cb3f52d5d1aad46c555bf79f9120c528",
+      "fingerprint": "6280ee8e3d914030eea54063e4e57cd0e5c48c42c156a5e534f86e9f0c2e5552",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Catlike Coding's Texture Distortion decodes signed flow vectors and offsets a second sample by half a period. GPU Gems chapter 1 supplies the separate geometric wave context.",
       "version": 1,
       "fingerprint": "2de031120883f0b1f0630cf0547451cfc98e1566706aba5fefa56ae8ce8db484",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "At narrow width both branches of the current remain visible around the obstacle. The foam shows the intended motion field.",
+      "version": 1,
+      "fingerprint": "c572826203e931b2d273081f8315315adaf0f02ed986b72404a5d3fa2e81c146",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Flow speed scales the red and green offsets and their corresponding arrow components. The decoded field represents intended velocity before any texture advection.",
+      "version": 1,
+      "fingerprint": "c06da0d64e35962768d2aa7d3abc148381f48b866844e309912bdfccae08a5d4",
       "reviewed": "2026-12-27"
     }
   }

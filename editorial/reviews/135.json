@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Orange segments reach the wall in both slices. Open directions close to the normal are longer than grazing ones in the weighted view.",
+      "reason": "Both panels share the same open and blocked angles. The second fan shortens visible directions toward grazing angles.",
       "version": 1,
-      "fingerprint": "7d8722857ae63e8923ab17be81cd5791c3cc335502d08fc2565eba988da514e6",
+      "fingerprint": "1a18397a2579c18bf29fb3ffc0354d94ccf85e779077204c6326cdeca1df8e2d",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Intel’s XeGTAO implementation discusses hemisphere slices, horizon cosines and temporal sampling. LearnOpenGL introduces the depth-buffer constraints shared by screen-space techniques.",
       "version": 1,
       "fingerprint": "7077ffc70dfe73a21130ef8be852748938ae9825c0708789d6d33c82d9f135b6",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The upward spoke, low grazing spokes and amber wall hits are distinguishable at phone size. The caption describes weighting without treating ray length as a numeric scale.",
+      "version": 1,
+      "fingerprint": "cc95ae11e3a366a0d0740517bb1e0cd4d565b4858d43d3c525ca141d0273ecad",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Moving the wall uncovers directions with different weights. The paired fans separate visibility from the cosine term in one slice of the hemisphere.",
+      "version": 1,
+      "fingerprint": "92c321c3c95139bdec6c59d73f91578448be9d2422e291a9b5d65d6790a53bd5",
       "reviewed": "2026-12-27"
     }
   }

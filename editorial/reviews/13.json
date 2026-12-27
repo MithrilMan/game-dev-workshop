@@ -29,6 +29,20 @@
       "version": 1,
       "fingerprint": "a998221d5f5ba358c03c16799eff6d8aa772c8235d5c6143754df5b48ebd0489",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "A continuous cyan rim encloses a nearly dark center at phone width, making the viewing-angle cue legible.",
+      "version": 1,
+      "fingerprint": "51d8842ef3430b0200b67653f7294343d3e7c10e4875709fd78940aa96434bf4",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "With a high cutoff the grazing term narrows to a broken inner line on silhouettes. The method explains why this differs from expanding a mesh.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

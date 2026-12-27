@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The same visible fan surrounds the vertical geometric normal and the tilted mean direction. The latter points away from the missing directions near the wall.",
+      "reason": "The geometric arrow remains vertical above a fixed origin while its counterpart points through the middle of the visible fan.",
       "version": 1,
-      "fingerprint": "d4314cab4b94e6a549662d03ac085ccf251fab55875b203716ed35371c54da46",
+      "fingerprint": "f3fb7967a26ad790e56af36d854b34d72c09d8a0da81d398daab71b5a21f3ee3",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "GPU Gems chapter 17 separates the accessible fraction from the average unoccluded direction. Epic’s DFAO section describes using that bent normal for diffuse sky illumination.",
       "version": 1,
       "fingerprint": "36c92ee112c45f18e8f8db98fc136cb8bf08186228121c9df767880e61846f92",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The two arrows share an origin at the dome crown and diverge visibly at 320 px. The cliff clearly occupies one side.",
+      "version": 1,
+      "fingerprint": "aa9952e38622e8e4f43f4cc1118eba4e8b866d88e4497db6e5d447fb30e75ade",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Bringing the blocker closer removes sampled directions from one side. The normalized sum of the remaining directions progressively leans away.",
+      "version": 1,
+      "fingerprint": "84dc34a0f354c51a08b0e63971cbb96befb14a9930b684fa04fc23928451ab7e",
       "reviewed": "2026-12-27"
     }
   }

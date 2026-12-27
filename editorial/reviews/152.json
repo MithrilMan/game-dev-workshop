@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The same marker layout is visible before and after the skeleton fit. The head, hands, hips and feet meet their corresponding cyan points.",
+      "reason": "Individual elbow and hand markers line up with the moving joints in the connected pose. Shoulder, hips and feet stay fixed.",
       "version": 1,
-      "fingerprint": "0a7a8c23dd1b472bd8b8f0a5a883e4faa335cf63456d33fdfc43edd1b048efee",
+      "fingerprint": "9785b64d59c4b9b2778f993627ef44dd35082472f7738b9b01ca3b505f8b6d73",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "OptiTrack’s skeleton tracking guide covers marker sets and fitting a skeleton. Epic’s Game Animation Sample shows recorded movement in use. Take Recorder covers recording in the engine.",
       "version": 1,
       "fingerprint": "61b813c4992338fe4ef1efed40685758c6798db5b752b61e0af02dbef1a9b9f1",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The performer, cameras and digital runner form distinct silhouettes at 320 px. The shared stride connects the captured data to the pose.",
+      "version": 1,
+      "fingerprint": "e5d36bc39afc31e2447b950d67b957f21871df5d1773c778f70a3ecdc0d759e7",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Scrubbing a simulated one-second reach distinguishes sampled positions from a skeleton fitted to them. The example uses ideal landmarks without calibration errors.",
+      "version": 1,
+      "fingerprint": "6e2e5c095ecbd1556a89dc2580d518efab18d396bc540d6c68087de35dd94744",
       "reviewed": "2026-12-27"
     }
   }

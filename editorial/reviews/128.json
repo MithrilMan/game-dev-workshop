@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Equal mounting heights expose the contrast between a broad intensity fan and a profile with a strong downward lobe and weaker side lobes.",
+      "reason": "Equal-length spokes distinguish a broad fixture from the central and side lobes of the directional profile.",
       "version": 1,
-      "fingerprint": "7b7ee884b5806d2ece23c63028160283fecf1f4e4e5d68538e1c081c4cd3b4cc",
+      "fingerprint": "25469445e44e9daff3026a504d57143fbfc062675831692af188eb3a6fe313ff",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,13 @@
       "reason": "Epic’s IES Light Profiles defines the measured distribution encoded by the file and explains its use with lamps. Light Properties provides the fixture settings.",
       "version": 1,
       "fingerprint": "9f3a79b5157381016cc314cadc5b2900d5f2b54327fd374133df156809647472",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Tilting both fixtures rotates the strongest direction without changing any spoke lengths. The lobes illustrate directional intensity rather than a specific lamp measurement.",
+      "version": 1,
+      "fingerprint": "d95d2b0a4fc94aa9443a4141db4e8927b45d559510aab75957b3e92911af4b56",
       "reviewed": "2026-12-27"
     }
   }

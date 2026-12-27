@@ -22,6 +22,20 @@
       "version": 1,
       "fingerprint": "76eed198044f594e0349a411bdfda287fb9aef8fa5f413603bc108c30ecd5fb1",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The warm key is visible through both hue and value contrast. Its silhouette remains recognizable against the dark riser. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "d4c2a75a6afd6eea6dd4b1b3b8513e07e459f2dfc4eb257fc3a39ca50fcb3e66",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Changing the contrast pivot response alters adjacent planes even at zero saturation. The difference view highlights the altered values.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

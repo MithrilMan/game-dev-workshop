@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "ea63474ba880f8107d68c9dc9801937de6684539016f8c776ad2484852298b4b",
       "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Scrubbing radius moves the compression and stretch past the columns. The two-color offset band locates the pulse without suggesting a physics impulse.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

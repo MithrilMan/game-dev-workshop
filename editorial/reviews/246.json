@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Arrows connect the relevant lights to three overlapping objects as each sphere takes its own light color. The fourth source remains unused.",
+      "reason": "Three local lamps have separate connections to overlapping spheres. Arrows point to affected objects and inactive lights have hollow outlines.",
       "version": 1,
-      "fingerprint": "0c0656e35f53908988f6329d7be59e94d4d4847951bc0043ab83dcc4e7112149",
+      "fingerprint": "bd0c2826e59f42fdeff32f0110440db4d8c7f113ac25a4cdc69824f34f6171d6",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "LearnOpenGL’s introduction to forward shading explains the work done per object. Olsson and colleagues extend light selection to clustered forward rendering, showing why a long list of all lights is avoidable.",
       "version": 1,
       "fingerprint": "273d318696fc93b6468a58c69f9bbecaa3a6cb5321cfd979564eecdcf864c0d6",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The three lights have clearly distinguishable red, cyan and gold contributions to the three overlapping helmets. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "b2f3a5f806a70d3929a3020c08af11d6f179095f6ce9a735b10e18637fa97951",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Activating the lamps in sequence connects each local input to the color produced while drawing one sphere. This example restricts each light to a single object.",
+      "version": 1,
+      "fingerprint": "a8c82895dbae4bbdc958fb8be303d148b3b98b03ce77e5ae9e7494476cac40b2",
       "reviewed": "2026-12-27"
     }
   }

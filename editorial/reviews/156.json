@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The original foot intersects the step. The raised knee and corrected ankle bring the cyan sole to the tread indicated by the downward arrow.",
+      "reason": "A vertical probe terminates at the adjustable tread. The corrected sole touches the stair while the unadjusted foot passes below it.",
       "version": 1,
-      "fingerprint": "8278de282a4630bf6c28c62ff49799fae8dbcc73f0dac5cfce2f56389c3bf613",
+      "fingerprint": "2f0e7d7e45f21f427809c62bd7bb0f9e7457eb09ce39cf2f0551911c376478e8",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,13 @@
       "reason": "Epic’s IK Setups shows feet planted on small obstacles. The Game Animation Sample’s Leg IK node explains pinning the feet after pose changes, with solver details in IK Rig.",
       "version": 1,
       "fingerprint": "76c93582e7fab11945ed6fda18f965161d8ee5e56af8c715f528a945db6df58b",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Raising the step leaves the hip fixed and solves the knee from two fixed bone lengths. The ankle stays above the tread across the reachable range.",
+      "version": 1,
+      "fingerprint": "8ba3685d3dcca3248b5fac0d83b54703df74dd5de45941d6cc1e32e06ff61413",
       "reviewed": "2026-12-27"
     }
   }

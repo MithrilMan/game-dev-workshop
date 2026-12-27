@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "73425a88da23925b27de296c5e43c6f6f106b3ee6ba58cc566449d3cf678ceaf",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The highlighted route is easy to separate from the alternatives. The caption avoids implying that path matching alone selects a pose.",
+      "version": 1,
+      "fingerprint": "3a00dde7c42e135d29790ce8dedc234220671cd8b03b011729e674abf8637d4d",
+      "reviewed": "2026-12-27"
     }
   }
 }

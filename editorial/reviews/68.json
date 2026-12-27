@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "044c65cb8388c3d53750290904f0caca395995e98b99d5624da23d4e42b5b382",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The meandering path and corner boulders occupy corresponding regions across both halves, with color-coded weights readable at 320 px.",
+      "version": 1,
+      "fingerprint": "18cafc48495cc6bc5234b6256558b293e5e693f07e90f91e10285d1758e1cb31",
+      "reviewed": "2026-12-27"
     }
   }
 }

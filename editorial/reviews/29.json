@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "2e440e238ae0f475311f6b2091c289ea7a49eb26a52e144b2c0434b276ce92ee",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The ring of five inward-facing cameras and the central statue remain separate at phone width. The chip is a hypothetical matching feature.",
+      "version": 1,
+      "fingerprint": "133fae112eb0ecae3b4e16cb41b965e40914c54e07a14a7e68e95fc7cf7a983a",
+      "reviewed": "2026-12-27"
     }
   }
 }

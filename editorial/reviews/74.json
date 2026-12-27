@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The orange weld runs along the left face, changes direction at the corner and continues onto the right face while the original panel outline remains visible.",
+      "reason": "The bare box acquires a chain of weld beads along one panel and then the other. Both runs follow the projected edges and meet at the corner.",
       "version": 1,
-      "fingerprint": "66b7c007197568b5d4ea45176c1c4ec63aea1f8659cf209054323596a1ec4910",
+      "fingerprint": "0834d4aab62806055f2dfe4c16eff0253278a254bb7da484413e6a189598be81",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,13 @@
       "reason": "Epic's Mesh Decals comparison covers geometry wrapping a corner and updating surface buffers without writing normal opaque depth. Its Decal Actors section explains the contrasting projection bounds.",
       "version": 1,
       "fingerprint": "80eef34b228d4f8d3c8e0c2498be2fc0ffceeae5559883be42caaccff8f80746",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Extending the weld reveals how a fitted strip can carry regular detail around a sharp change of direction. It assumes the supporting shape already fits.",
+      "version": 1,
+      "fingerprint": "c8709fda27bd3c8d2fa70c0433ade3d93289a5602e36a90c84eb11305ad0a334",
       "reviewed": "2026-12-27"
     }
   }

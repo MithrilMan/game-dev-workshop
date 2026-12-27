@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "59c8c57748da6e0a3cb762f443442492ac57d4008cf5c4f17a41fdb7dbd3b671",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Broad reflections remain flat beside the bright chest bevels at 320 px. The caption describes the target appearance without inferring the underlying weights.",
+      "version": 1,
+      "fingerprint": "5b8e4ee7fe1ad04b5a47f4bcf4bc61c6ae6d2fceb06a259104b8aa2c64f2ad76",
+      "reviewed": "2026-12-27"
     }
   }
 }

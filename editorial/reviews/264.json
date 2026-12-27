@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The coarse staircase becomes a much finer diagonal on the output grid, which the caption explicitly identifies as a sample-density example.",
+      "reason": "Different input grids sample a diagonal at the same orientation as the fine reference. A coarser grid gives visibly longer steps.",
       "version": 1,
-      "fingerprint": "e1573c6756149ea5bc553a748399c5b7188d6d30dc4bf5536efd643909e763b2",
+      "fingerprint": "a81017f64f50a1978b499ea9b8ee401a9171cb7b43a709ca43a69b2897470a4c",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Epic’s TSR convergence example relates input resolution to the number of frames required to collect samples. AMD’s temporal integration guide adds motion and reactive-mask considerations for changing regions.",
       "version": 1,
       "fingerprint": "3a931cfcce100a8f66435cfe113a4df6d63bfd02e3ff1d2e7f7bda8de7ed10fe",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The window spans both sampling scales. The text identifies a reconstruction goal without claiming measured performance. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "ea95373aff49b0e459edf80876500527c1d862c07a89a0aceddcb5b032f669e3",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Reducing current samples while keeping the target fixed shows how much information reconstruction must supply. The target is explicitly an ideal reference.",
+      "version": 1,
+      "fingerprint": "b5705f2d47520ae5a211d2e2e16c995c2692808c03b824caffb124caa18322ae",
       "reviewed": "2026-12-27"
     }
   }

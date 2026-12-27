@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "f91e2417805e0c91ffd1fca62b7b58df254c182bd4de964258bbf6407efdf8e1",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The impact, outgoing masonry and surviving tower are distinct. Local failure is visible alongside larger intact sections. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "a474932884a741ade7b58d18985d0d5245de505be329f597b1be4ca3329d612a",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "All seven colored points are visible outside the reference triangle. Each has a counterpart within the same triangle after compression.",
+      "reason": "The colored samples start beyond the target triangle. At maximum compression all centers move inside while preserving angular separation.",
       "version": 1,
-      "fingerprint": "2a0fecaf531cd3553e2b1660046bb53bb16970beff48d2f6938456d6c41fdb35",
+      "fingerprint": "95785060254e847fe06d99a2344c8b652c675889317ee8a9c8180fd17474357e",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "The Academy’s gamut compression discussion explains moving colors toward the neutral axis relative to the target boundary. Epic’s HDR guide supplies device-gamut context. The triangle omits the lightness dimension.",
       "version": 1,
       "fingerprint": "e6b35749416efc2afa2031adb47af768f3a4cfe1167530c59549c4ee2473c10b",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The two color pairs lose saturation together. The caption avoids implying actual measured gamut boundaries. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "9056509be3133a28e7e10bda51360dc2400e0d709553ba5aa82bccc23d1810e4",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Pulling the dots inward makes the trade between fitting the target and losing saturation visible. This uniform compression leaves luminance out of the model.",
+      "version": 1,
+      "fingerprint": "6eaf44b41dab0021eaabd173c9c2cd5438c1b57137ff5c21e48b471f8aba09c5",
       "reviewed": "2026-12-27"
     }
   }

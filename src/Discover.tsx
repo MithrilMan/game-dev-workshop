@@ -11,7 +11,7 @@ import {
   ChevronRight,
   Layers3,
 } from 'lucide-react'
-import { base, entries, indexPath, groups, labsPath, term, repo } from './catalog'
+import { base, entries, studioPath, indexPath, groups, labsPath, term, repo } from './catalog'
 import { SearchDialog } from './Navigation'
 import { comparisons, comparisonPath } from './comparisons'
 
@@ -57,6 +57,9 @@ function Observatory() {
           <Search />
           Search the encyclopedia<kbd>Ctrl K</kbd>
         </button>
+        <a href={studioPath} className="portal">
+          Explore the temple in 3D <ArrowRight />
+        </a>
         <div className="suggestions">
           Try{' '}
           {[112, 197, 33].map((id) => (

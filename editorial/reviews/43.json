@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "6e3bdac45a0991e55dac55c9d41d2d4fcef99245eea45505d20f767dfb85a6b8",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The coarse base and tightly subdivided peak remain distinct at phone width. The wireframe illustrates where added vertices can describe the profile.",
+      "version": 1,
+      "fingerprint": "b8c3492080a7b0d8ba268d707cc288344ba12761521ec1a1e0b03c92244739ba",
+      "reviewed": "2026-12-27"
     }
   }
 }

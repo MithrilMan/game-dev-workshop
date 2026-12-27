@@ -1,3 +1,4 @@
+import { Studio, StudioLink } from './temple/Studio'
 import { scenes } from './worlds/lessons'
 import { comparisons, comparisonPath } from './comparisons'
 import { Discover } from './Discover'
@@ -77,14 +78,16 @@ export function App({ path }: { path: string }) {
   return (
     <>
       <Header current={current} count={saved.length} />
-      {!current.landing && (
+      {!current.landing && !current.studio && (
         <aside>
           <Sidebar current={current} />
         </aside>
       )}
-      <main id="content" className={current.landing ? 'landing' : undefined}>
+      <main id="content" className={current.landing || current.studio ? 'landing' : undefined}>
         {current.landing ? (
           <Discover />
+        ) : current.studio ? (
+          <Studio notify={setMessage} />
         ) : current.comparison ? (
           <Compare group={current.comparison} />
         ) : item ? (
@@ -202,6 +205,7 @@ function Article({ current, item: t, saved, notify, toggle }: ArticleProps) {
         )}
       </h1>
       <p className="intro">{t.intro}</p>
+      <StudioLink id={t.id} />
       {demos[t.id] && <Lab id={t.id} />}
       {!demos[t.id] && <Diagram id={t.id} />}
       {(surfaces[t.id] || scenes[t.id]) && <MaterialLab id={t.id} />}

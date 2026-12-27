@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "cb033115bb8e51a4773bb4c0af669b0eb46bc771953ea7487f149332c66234ed",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Three side-by-side spheres show a legible progression between the two surroundings at small size.",
+      "version": 1,
+      "fingerprint": "fede9dff98fafc4f14b1bc76d1fa3ba768971a869635db7711ce37c78de5863f",
+      "reviewed": "2026-12-27"
     }
   }
 }

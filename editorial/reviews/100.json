@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The six signed axes have separate tiles. The top and two visible sides retain the corresponding axis labels on the folded cube.",
+      "reason": "The active label and orange face in the net match the top-down ray at the left, right and lower sides inspected. The top and bottom faces remain visible outside the sweep.",
       "version": 1,
-      "fingerprint": "9f841e6cd4d4a1a04933e3adf2f26366b44b3a0efe6796fa9eb64ed71f0b6aae",
+      "fingerprint": "a53f3602be94453a20cdd8ba2ffdec786ca8881ca47ee501a5b6cd08b30079c2",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "LearnOpenGL’s Cubemaps introduction and face layout establish six 2D images sampled by direction. Epic’s Reflection Environment gives a use for the resulting local view.",
       "version": 1,
       "fingerprint": "a5d6c5f6b4041af7dc495ca5e8cb0b6b0fe5c02b19db73f372491e6dd80b1051",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "All six regions of the conceptual cube net are visible in the crop. The painted panorama illustrates placement, with precise projections left to the diagram.",
+      "version": 1,
+      "fingerprint": "4d716bbe0e5767af5fd422676b82097de04884ed1eaf73889b9ddbe44eb3d596",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Sweeping 270 degrees along the horizon changes both face and lookup position. A horizontal slice keeps the angular lookup separate from camera translation.",
+      "version": 1,
+      "fingerprint": "af608354d4224d4bb2dd456492955ed4d6c7d79269fc4d6507986370eaa281e5",
       "reviewed": "2026-12-27"
     }
   }

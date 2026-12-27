@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The floor patch is amber on the direct route and violet after a detour via the wall. Both arrows end at the same floor point.",
+      "reason": "Two routes reach one floor patch. The wall outline remains visible when its violet reflectance falls to zero.",
       "version": 1,
-      "fingerprint": "d40b052a8f41ae42fd6f43194da4652e2398b7be9a1d3727848961a5ad40b0cb",
+      "fingerprint": "829ab14aeb1e25f47071deadd2ec215ae27f3205dbb20683fb4455ec687ca6e3",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,13 @@
       "reason": "Epic’s Lightmass Basics explicitly covers diffuse interreflection. LearnOpenGL’s reflectance discussion explains the material response underlying a colored bounce.",
       "version": 1,
       "fingerprint": "b932ed2630f4c4ba87ad990f3a16015da022bf60a77a7b7842b1faa108ecec3a",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Darkening the wall removes the reflected path and violet pool, leaving direct illumination unchanged. The drawing isolates a single bounce.",
+      "version": 1,
+      "fingerprint": "5eb5d53e3fc10e3776f7c7a8bb0e40e4aa48983f621a81222a7db47891c9a0df",
       "reviewed": "2026-12-27"
     }
   }

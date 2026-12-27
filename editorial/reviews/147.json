@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "b098a862417b0ff80e2ddc7237e56799be3fa53582c23f3390049a2afdfd2591",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Joint centres and connecting bones are visible against a posed wooden swordsman. The shared grip ties the exercise to a real pose.",
+      "version": 1,
+      "fingerprint": "526c6980ba9a3f79c3c92bda5576350d5f36899368230ca9f0f118f35dd0d54d",
+      "reviewed": "2026-12-27"
     }
   }
 }

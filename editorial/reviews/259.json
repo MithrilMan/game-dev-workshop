@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "9a2e5e55acfb21123029076d49cb6e5760a4be21780504b1ff0d86702a45b69c",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The receding checks illustrate a long, narrow sampling footprint and stay distinct from the surrounding red paving. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "40d02d86fb69cc78c3674bbe02d3c70e0570e1e23c13f5f6557bd72a53222b2e",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Removing the diagonal shadow restores the three brick colors without changing the staggered courses. The difference is clear along the shadow boundary.",
+      "reason": "A diagonal shadow darkens the photograph while the corresponding mortar and brick colors in the base map stay fixed.",
       "version": 1,
-      "fingerprint": "a71b0326d32ab5361574a9e892d497ed7f898810df5b17dc2e3a8c2cb141e4b1",
+      "fingerprint": "614d09f3ac94c05b14dbeb8d6a6afbf326a030b94edca6a9b4ef5f935a8b53fd",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,27 @@
       "reason": "Epic's Base Color section describes polarized capture and measured values. LearnOpenGL separates diffuse color from outgoing lighting, and Blender's bake contributions explain how lighting can enter a map.",
       "version": 1,
       "fingerprint": "b72b1fc469c6a0b914b4429bb86f7ca911f7ba8873755907f181c239ac6f4b92",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The overhead sample preserves the varied stone colors without a dominant lighting direction at 320 px. It illustrates the intent of a base color map.",
+      "version": 1,
+      "fingerprint": "fae2cd2bf4fc157b8aade5c092d8d9b05f00593f84ad0e9071d9e67b4171728f",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Shadow strength moves the two versions from identical to visibly different. Holding the second texture constant isolates light that would otherwise be recorded as color.",
+      "version": 1,
+      "fingerprint": "c6bc8965857b94da656f1d3827fa19cc980f2335139dc92b2ed9b3733c007f89",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Isolate in Cel shows the unlit vertex tints before the stepped directional response is applied.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
       "reviewed": "2026-12-27"
     }
   }

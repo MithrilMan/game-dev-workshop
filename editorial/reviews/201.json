@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "d906c023b779763e4fdf20eb77bb795d42fbbab8b3c52493e7aa34831fc8b365",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Enlarged red squares and uncovered landscape pixels show coverage changing across the fabric. The pattern remains readable even at 320 px.",
+      "version": 1,
+      "fingerprint": "dcff5dfefc536325eab934dc1d6aeb84c07f9c7d820b561804d75d5422aa828e",
+      "reviewed": "2026-12-27"
     }
   }
 }

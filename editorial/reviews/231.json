@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "0735ab11aceec2476df354001982050a2282c43b7bbf9847c0f9c6c231f5a53b",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Three large rings and smaller bright flecks remain readable across surfaces at different depths. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "62eea9e453ee6a73cede8ac5d4cf5cad383abf98ad576369c6c23918ca446044",
+      "reviewed": "2026-12-27"
     }
   }
 }

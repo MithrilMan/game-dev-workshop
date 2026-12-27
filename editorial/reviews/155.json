@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "065831551a8ab72b122c0d690ac420380e0a591eb6f01087b4ea85520e009dc0",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The two floor anchors and the elevated target make simultaneous constraints legible. The torso leans into the reach.",
+      "version": 1,
+      "fingerprint": "b5489d5ae597dfcb599f66344455b01ccd77543839c6baf9f2424e1f849d2090",
+      "reviewed": "2026-12-27"
     }
   }
 }

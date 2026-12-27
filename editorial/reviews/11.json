@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The crate braces stay fixed as dark and pale broken strokes appear across the face and narrow chips pick out corners of the rim.",
+      "reason": "The box and cross braces retain the same shape. A grain pattern and successively larger clusters of pale chips describe wear within that silhouette.",
       "version": 1,
-      "fingerprint": "25f16f75a7d8b48b8eb7b1f660cd5b9324eaa93883aca3226b7efc9389d95ebc",
+      "fingerprint": "d070e7541043bc1eaccb093095666eafc6cd247d4e5b27ddb865fc37b6d612f1",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,13 @@
       "reason": "Blender's Texture Paint introduction explains brush projection onto UVs and image editing. Valve's Areas of Rest and Detail supports concentrating painted accents where they remain legible.",
       "version": 1,
       "fingerprint": "4126ad151d6dd890d5b91d629d2157d25a1069d5fded48e49ddadf368a628a3c",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Corner wear extends short painted marks along the frame while leaving its volume unchanged. The effect comes from a decorative layer on the face.",
+      "version": 1,
+      "fingerprint": "7eaf1e73a577ba816419ef32b440a264d0cc5e6875fc004dc222d9cf984d8254",
       "reviewed": "2026-12-27"
     }
   }

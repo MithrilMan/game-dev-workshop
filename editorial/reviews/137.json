@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The first clearance circle touches the post, inner circles meet the roof and the outer ones clear its corner. Corresponding sky arrows stop only under the roof.",
+      "reason": "The same roof spans a row of clearance samples and a second row of upward visibility probes. The wall still limits the first circle.",
       "version": 1,
-      "fingerprint": "5c7bba12606495d5e163a3cb75563f44c511a9985997bcc78e091e010e597720",
+      "fingerprint": "828825e84cffc079a5d6fe752e09e2e72ceb632c0d84f8f2097846c3c79f14f4",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Epic’s Mesh Distance Fields describes nearest-surface distances. Its DFAO guide explains movable skylight occlusion from mesh volumes, including rigid geometry outside the camera view.",
       "version": 1,
       "fingerprint": "87f1dea1be209058559e8ae1a4c3f9e11bc30316fff5eafdb62df80099dfbfba",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Three clear sample centers and distinct sizes follow the available rock clearance. Their outlines remain readable at phone width.",
+      "version": 1,
+      "fingerprint": "0e977f936d486c2894faa0618a2ee5cab595406fea221a112d183ab1a1a1c78b",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Extending the overhang reduces local clearance before the corresponding vertical path closes. These probes illustrate the distance signal used by wider cone tests.",
+      "version": 1,
+      "fingerprint": "1e1a4dea52ebd3c7c258e99e8eee00083eff3e6e430b05f4b4e4b68ec57fc841",
       "reviewed": "2026-12-27"
     }
   }

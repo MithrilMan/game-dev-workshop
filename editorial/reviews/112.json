@@ -39,9 +39,16 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "The labeled divider and settings work by keyboard. Confirm announcement order for the two image labels and the divider with a screen reader.",
+      "reason": "The labeled comparison divider works from the keyboard. Check the sequence of image labels and the divider with a screen reader.",
       "version": 1,
-      "fingerprint": "4fb858543fd378281cd328eabed127efd70a9d97f18eaf5c77b30591aafb20ef",
+      "fingerprint": "5d21a041ef9519b5c2730c69b46e20dcc0c9d6ba4aa34ba7de168f8ef483611f",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "At the plinth, radius spreads occlusion from seams to wider creases. The isolated estimate distinguishes local shading from a directional shadow.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
       "reviewed": "2026-12-27"
     }
   }

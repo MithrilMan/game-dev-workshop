@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The cloud deck opens in three places. Each gold beam begins in a distinct gap and widens as it reaches the valley.",
+      "reason": "Sun shafts start in the openings between clouds and end behind the sloping terrain. The closed deck produces no shafts.",
       "version": 1,
-      "fingerprint": "54ce34e46ab935e1dd81c07a1d96c1b01c48e5881f7eca6d3ef353037b73c6e5",
+      "fingerprint": "6d9446e0ff9aaf915b88a24dbaacdd079e3d6386d23db096e504fafa983b6c51",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,13 @@
       "reason": "GPU Gems 3 explains the post-process origin of radial shafts. Epic distinguishes light shaft occlusion from bloom and shows shadowed volumetric fog, supporting the comparison of screen and volume methods.",
       "version": 1,
       "fingerprint": "871321145064024543a380b9e222066440e3630c8f62e270f4f4ee480d54a815",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Opening the gaps widens the corresponding columns of sunlight. The sun and terrain stay fixed so the effect of sky visibility can be isolated.",
+      "version": 1,
+      "fingerprint": "dc08b1d93e7da2ecb8e2475e491dfbe52703809b233de00b09887ec62c7c6337",
       "reviewed": "2026-12-27"
     }
   }

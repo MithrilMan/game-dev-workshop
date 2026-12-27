@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Three identical local traces restart at the vertical guides. The world trace carries its slope and position across the guides without restarting the pattern.",
+      "reason": "Local traces repeat at the dividers while the world trace continues across them. The difference survives both broad and fine variations.",
       "version": 1,
-      "fingerprint": "fc7efcf17d9ab9dcca65767199e6ae8c6ac89c7ce129fbe7c03bd210ac8419c7",
+      "fingerprint": "a1803b23286f127c3c94040c81ac01c52dbee2904937209e6004ddafbe91f011",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Blender's Noise Texture Vector input establishes which coordinates determine each lookup. Epic's WorldAlignedTexture explains why a world position can continue across pieces and slide under moving geometry.",
       "version": 1,
       "fingerprint": "8dbc21fcf9839baece82a097887357a4882014b9a68e40966d39c7163033a473",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The branching green strip spans both vertical joins at phone width, giving a concrete target for continuity across separate meshes.",
+      "version": 1,
+      "fingerprint": "e72c17241f79246855b66bdb6ad86a4cb59d11d564abbd5d1a0d35bd918175b4",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Changing frequency makes the restarts easier to spot at tile joins. The shared example signal illustrates a coordinate choice without generating a full noise texture.",
+      "version": 1,
+      "fingerprint": "be9e20785d3fff2f4e614c4339b788b1cbf0d7bcf9b3a2a439cf72228a88aa83",
       "reviewed": "2026-12-27"
     }
   }

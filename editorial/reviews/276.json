@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Only the three boxes within the wedge behind the wall dim. Both upper and lower boxes outside its projected shadow remain visible.",
+      "reason": "The camera, wall and blocked wedge share a plan view. Even at the widest setting the two outer bounds extend beyond the wedge.",
       "version": 1,
-      "fingerprint": "f44cd478a4233994cea515be0af736ee86fee34d695957e60fba40bb0b5bb4df",
+      "fingerprint": "8f612b5981ac9ac740ee88be05f59ea0cde88289f2ee247a496d1b4d0c28bc26",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Unity’s Occlusion Culling documentation distinguishes hidden renderers inside the frustum from offscreen objects and explains its baked visibility approach. Epic’s draw-call guide gives the performance context.",
       "version": 1,
       "fingerprint": "2d15b5047dc89d4a3f8f2ad336a607f05042d47f600992d7d834f99f139e49b7",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The wall, x-ray outline and visible cart give concrete examples of hidden and exposed objects. The condition for skipping a draw is explicit. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "88b36c93d9e08e4aa84dcd22f001af030cbd8f8000564c05184ac7eae6164b62",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Widening the wall rejects the middle boxes only after the wedge encloses their complete bounds. Partial coverage alone keeps a candidate.",
+      "version": 1,
+      "fingerprint": "051930bf5fb897416a195ff2afd83521b3e4074e5ddd7bd540e7b64e372fd9e6",
       "reviewed": "2026-12-27"
     }
   }

@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "c9f3ead0bbc474fb683f6cd870f88aeabf3481e0436bb23a22a439ab4de21927",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "At 320 px the scout, fortress and mountains read as distinct depth groups without any help from hue.",
+      "version": 1,
+      "fingerprint": "c6e015a939b3180bc220eadaebd9ea1c63c510db083ec9394af45f87dd75313f",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -1,3 +1,4 @@
+import { findExperiment } from './temple/experiments'
 import { scenes } from './worlds/lessons'
 import { surfaces } from './surfaces'
 import { comparisons, comparisonPath } from './comparisons'
@@ -16,17 +17,20 @@ export const term = (id: number) => entries[id - 1]
 const examples = [112, 219, 197, 83, 172]
 export const interactive = [
   ...examples,
-  ...Object.keys({ ...demos, ...surfaces, ...scenes })
-    .map(Number)
+  ...entries
+    .filter((t) => demos[t.id] || surfaces[t.id] || scenes[t.id] || findExperiment(t.id))
+    .map((t) => t.id)
     .filter((n) => !examples.includes(n)),
 ].map(term)
 export const indexPath = base + '/browse/',
+  studioPath = base + '/studio/',
   labsPath = base + '/demo/',
   savedPath = base + '/saved/'
 export const routes = [
   home,
   ...comparisons.map((c) => comparisonPath(c.slug)),
   indexPath,
+  studioPath,
   labsPath,
   savedPath,
   ...[...groups, ...entries].map((t) => t.path),
@@ -38,31 +42,35 @@ export function page(path: string) {
   const group = item ? groups[item.group] : groups.find((g) => g.path === path)
   const saved = path === savedPath
   const lab = path === labsPath
-  const title = landing
-    ? 'The visual game development encyclopedia'
-    : (comparison?.title ??
-      item?.title ??
-      group?.name ??
-      (saved
-        ? 'Bookmarks'
-        : lab
-          ? 'Interactive labs'
-          : path === indexPath
-            ? 'All entries'
-            : 'Page not found'))
-  const description =
-    comparison?.question ??
-    item?.intro ??
-    (lab
-      ? 'Explore game graphics with interactive comparisons and simulations.'
-      : 'A visual guide to game art and development. ' +
-        (group
-          ? group.ids
-              .map((id) => term(id).title)
-              .join(', ')
-              .slice(0, 100) + '…'
-          : 'Explore ' + entries.length + ' illustrated terms, with examples and sources.'))
-  return { path, landing, comparison, item, group, saved, lab, title, description }
+  const studio = path === studioPath
+  const title = studio
+    ? '3D Studio · The Sunken Temple'
+    : landing
+      ? 'The visual game development encyclopedia'
+      : (comparison?.title ??
+        item?.title ??
+        group?.name ??
+        (saved
+          ? 'Bookmarks'
+          : lab
+            ? 'Interactive labs'
+            : path === indexPath
+              ? 'All entries'
+              : 'Page not found'))
+  const description = studio
+    ? 'Explore the Sunken Temple in real time. Orbit a sword, focus the camera, filter shadows and inspect the depth buffer in this interactive Three.js workshop.'
+    : (comparison?.question ??
+      item?.intro ??
+      (lab
+        ? 'Explore game graphics with interactive comparisons and simulations.'
+        : 'A visual guide to game art and development. ' +
+          (group
+            ? group.ids
+                .map((id) => term(id).title)
+                .join(', ')
+                .slice(0, 100) + '…'
+            : 'Explore ' + entries.length + ' illustrated terms, with examples and sources.')))
+  return { path, studio, landing, comparison, item, group, saved, lab, title, description }
 }
 export type Page = ReturnType<typeof page>
 const normalize = (s: string) =>

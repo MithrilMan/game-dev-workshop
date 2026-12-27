@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Rows of identical three-stone clusters become irregular groups with varying positions and orientations. Individual stones remain recognizable after redistribution.",
+      "reason": "The aligned cluster of three stones becomes a set of visibly rotated and shifted copies. The original ingredients remain identifiable.",
       "version": 1,
-      "fingerprint": "970149d9f22d3f51aa6abbfd1bdbe7540a68867939e33173e8d14dd0fbe8e681",
+      "fingerprint": "41658ee9f7682d06a360508fdd4766c3a84f7b16c69c4dbc2aef466ef91441b5",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Deliot and Heitz cover histogram changes and coarse mip color deviation in stochastic tiling. The GPU Gems chapters give contrasting approaches based on compatible tile edges and scattered stamps.",
       "version": 1,
       "fingerprint": "3d4e3de7cac6df646597fd4ccc2e00e145278a84c2f0ba1fe0e26eea40e0ab3f",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "At 320 px the rock triples are recognizable despite their varying angles and spacing. This shows the intended visual result without prescribing a sampling algorithm.",
+      "version": 1,
+      "fingerprint": "958d654af2ab644ceb62300e6bbbfd6827646218f429e4ab7fb722f9d7da642b",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Patch variation disrupts rows by changing placement and orientation reproducibly. This depicts the intended distribution without simulating texture filtering at joins.",
+      "version": 1,
+      "fingerprint": "633ac808f96fe7ac494a20aae26d3e195aef7cf4f18334acded3e51c56c1f44b",
       "reviewed": "2026-12-27"
     }
   }

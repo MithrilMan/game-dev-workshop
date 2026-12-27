@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "52736a42814fbfe2383f5f6020b9e516daff6d2b85656c40b13aa3711a77f715",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Grid topology, elbow folds and the colour gradient read together at phone size. Colour represents influence, not an actual measured weight map.",
+      "version": 1,
+      "fingerprint": "506624e3709a8f3c3bd9ba20279e50b44fe6ab56ce75bfeab5c487e94f898ed4",
+      "reviewed": "2026-12-27"
     }
   }
 }

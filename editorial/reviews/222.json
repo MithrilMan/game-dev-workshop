@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "ceffedd66ba44c77566ea77bace9044c626238dfdba1baa581323911938fe85e",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Distinct radial spokes, a crisp stationary stand and detailed masonry provide three useful reference points for local motion.",
+      "version": 1,
+      "fingerprint": "b477be597e8c4597ab4008f2c3466cee1276a67bb801bddbe51651b1b6de0195",
+      "reviewed": "2026-12-27"
     }
   }
 }

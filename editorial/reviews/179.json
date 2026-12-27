@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both diagrams contain 88 points. Minimum spacing reduces the tight clumps and empty pockets visible in the independent sample pattern.",
+      "reason": "The independent dots match at zero gap. Large clusters disperse at greater spacing without imposing rows or columns.",
       "version": 1,
-      "fingerprint": "40e665ff4efba8a52b053090f0eeb11048da532e3213a2d782e976caee1b835b",
+      "fingerprint": "ae3d594c04bd196430fe94142994578a6d08354a30ba6e77e1d4ad7335447c56",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "NVIDIA’s spatiotemporal blue-noise article compares distributions and frequency plots. Its sample repository provides reference textures. The spacing diagram illustrates one spatial cue only.",
       "version": 1,
       "fingerprint": "4ebd99c6e7899dbf6f5143ac2553d900485eab1e192cab5f5a5d87070260e969",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Visible isolated gold points cover the frame without large clumps. The caption leaves spectral verification to an actual sample set.",
+      "version": 1,
+      "fingerprint": "8e29947aa68e1e7b877050d5f9fb3791306a1fd2c02dad4fed4917df9075d943",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The exclusion distance changes which candidate points survive. Both views keep 88 points at all 101 settings, isolating spacing from density without claiming spectral proof.",
+      "version": 1,
+      "fingerprint": "f9ac46ae118439c6e2065784348ccec16cd36d2ff8a1cd17eb5464177766ba61",
       "reviewed": "2026-12-27"
     }
   }

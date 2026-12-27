@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The same lance first merges with the helmet and torso, then tilts clear of both with an open strip down to the ground.",
+      "reason": "The tip and shaft initially intersect the helmet and torso. The extended arm and visible wedge of background make the lance recognizable at full reach.",
       "version": 1,
-      "fingerprint": "e3d75eea32edabb9003330a2adead98711aa405edf0e76b92c8c1a0300d20d93",
+      "fingerprint": "cdb7da51e058ae1d021dded76ff9fee4f4877d9da252cd948147163d967b1a0e",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,13 @@
       "reason": "Valve's Silhouette guidance calls for a recognizable weapon and facing direction. Riot separates primary features from secondary ones when discussing skins, supporting the lance comparison.",
       "version": 1,
       "fingerprint": "412d5f7790c8600e5cd6ff61b6c745b084d17b09ee4fa8a2ba357ec1555e920e",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Increasing lance separation exposes the weapon through negative space while the shield stays in place. This isolates a single projected pose.",
+      "version": 1,
+      "fingerprint": "fa28e828055084f84e6102cdcea5bb6ae5b80b3f555b95fc88f30a2f7fff7216",
       "reviewed": "2026-12-27"
     }
   }

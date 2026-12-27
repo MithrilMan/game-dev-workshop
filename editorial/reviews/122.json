@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "bcd80e1ff2f8e21561865c7846fbeaf063da6e6fe5b37003654304019508a355",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "All five diffuse samples remain distinguishable in front of the runner and match the change in illumination.",
+      "version": 1,
+      "fingerprint": "1e490ece9e1cc3d51be64fdd7835231b68d16d6365537616146c90abef0bdf44",
+      "reviewed": "2026-12-27"
     }
   }
 }

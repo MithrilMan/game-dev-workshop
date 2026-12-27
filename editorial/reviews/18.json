@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Matching gray bodies gain contrasting shoulder bands and distinct triangle and diamond insignia, making the team cue independent of body tint.",
+      "reason": "Matching gray figures provide a baseline. The triangle and diamond remain legible as the colored shoulder patches shrink to zero.",
       "version": 1,
-      "fingerprint": "0fda44d7cac483cd796c0ad816f857ba1963accd8e6fc3b3492b0e81d74b7e01",
+      "fingerprint": "532cecf4a75debd4180371ec526ae16cfede6ccbe2918a0785d7ffb3d604f575",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,13 @@
       "reason": "Xbox guideline 102 shows team shield symbols against changing backgrounds in For Honor. Valve's color keys and Riot's silhouette hierarchy explain how to preserve identity alongside team cues.",
       "version": 1,
       "fingerprint": "89309ead035024872af6ab46259645da8a83f84bb3e754aa13cc13e7d9cba6a2",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Team color coverage varies the size of one cue while the insignia stay fixed. It tests how an additional shape can preserve identity at this scale.",
+      "version": 1,
+      "fingerprint": "51b1c1cf3c49ee66dd93b02411498e13ed48196910db64cd4cb5366c73744864",
       "reviewed": "2026-12-27"
     }
   }

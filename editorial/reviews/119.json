@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The lamp lights the left wall first. Arrows carry that illumination over the partition via the ceiling and down to its hidden side.",
+      "reason": "The route clears the partition on its way to the ceiling, then reaches the hidden side and the floor in order.",
       "version": 1,
-      "fingerprint": "685a004dc5beacc5a0b72f871d06e8088cbff7e569720349e6bb6f52bebb5b60",
+      "fingerprint": "dc8f79ae4dab80ac78e67e484f9096300da66a0a95c8bf300d627b1704ee430f",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "PBRT chapter 13 derives the surface transport problem and introduces path integration. Lightmass and Lumen show how precomputed and dynamic methods address diffuse exchange.",
       "version": 1,
       "fingerprint": "5cce6c10721e1f40a9baf00516240b2cfa5100b375ab1beea83b73e051cdb5b8",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The green tint is strongest near the carpet, distinct from the direct sun patch and stool shadow.",
+      "version": 1,
+      "fingerprint": "bd2eff85ef1283019d7ca02fe10fe4b6dd9d8ed727be9d1b852ce0e87a9bb337",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The count adds up to three bounces after the first hit. The final segment picks up violet from the divider, illustrating one path through the scene.",
+      "version": 1,
+      "fingerprint": "fb8edb7d23faa2bb4bb77cf4d17e951b9afb5567a6a70f25900432a9941d3676",
       "reviewed": "2026-12-27"
     }
   }

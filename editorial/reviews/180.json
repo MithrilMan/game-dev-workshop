@@ -22,6 +22,20 @@
       "version": 1,
       "fingerprint": "8d85224fdac60c9472227dfe95db919c7711a99f725c5e1dc00fe942b6c6e265",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The hoop isolates a warped view, with straight columns and flooring outside as references. The contrast survives a 320 px crop.",
+      "version": 1,
+      "fingerprint": "6a072a317485b6ab7968c392ce329c46c9a324cfce1fc35fc7ddc9bee8137bbe",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "The expanding ring shifts sampled color in opposite radial directions. The original columns stay fixed in the depth view.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

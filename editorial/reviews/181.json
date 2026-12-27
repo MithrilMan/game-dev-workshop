@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The cyan column corresponds to one highlighted spoke. The seven horizontal rows map to seven concentric circles.",
+      "reason": "The cyan column corresponds to a single cyan spoke crossing seven concentric rings. The first and last spokes are neighbors.",
       "version": 1,
-      "fingerprint": "5d617bbafbb35c0a910358f47aade0175e599f428e57cb9bd85f4a905f8f8132",
+      "fingerprint": "e7f633c93b719cce498616c1feb1695db546f29dab10c0974877034208f6a17e",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,13 @@
       "reason": "Unity’s Polar Coordinates node defines distance and angle relative to a center. VFXDoc’s rectangular-to-radial mapping and The Book of Shaders show how ordinary UV patterns change.",
       "version": 1,
       "fingerprint": "87dfe6d6c92f18fb724f20938b77e999dac230a602fb1ce48097527a1ef1af0e",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Stepping across fourteen columns converts each index to an angular readout. The final spoke returns beside the starting direction, revealing the wrap seam.",
+      "version": 1,
+      "fingerprint": "5a49e014d4be963542750fedaf0210e6011131a9c5b1c1192d681bbd247add0e",
       "reviewed": "2026-12-27"
     }
   }

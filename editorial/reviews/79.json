@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "d1565054b4685ad0679cdbfde3d53d5cdc341c7f36cfb9b79a1f355328e7316d",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The repeated tiered crowns remain recognizable at several sizes in the 320 px image, illustrating a shared silhouette without claiming a draw-call count.",
+      "version": 1,
+      "fingerprint": "c75e7976999fbbda4b72821dda6bd1b89f012f60cd367e7360fd94e473f385a3",
+      "reviewed": "2026-12-27"
     }
   }
 }

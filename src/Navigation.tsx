@@ -1,13 +1,15 @@
+import { findExperiment } from './temple/experiments'
+import { StudioLink } from './temple/Studio'
 import { scenes } from './worlds/lessons'
 import { surfaces } from './surfaces'
 import { useEffect, useRef, useState } from 'react'
 import {
   ArrowUpRight,
   BookOpen,
+  Brush,
   Bookmark,
   Box,
   Boxes,
-  Brush,
   ChevronRight,
   Cloud,
   Compass,
@@ -52,6 +54,7 @@ import {
   indexPath,
   interactive,
   labsPath,
+  studioPath,
   preference,
   remember,
   savedPath,
@@ -101,6 +104,10 @@ export function Sidebar({ current }: { current: Page }) {
       <a className="section" href={labsPath} aria-current={current.lab ? 'page' : undefined}>
         <Grid2x2 />
         Interactive labs <small>{interactive.length}</small>
+      </a>
+      <a className="section" href={studioPath} aria-current={current.studio ? 'page' : undefined}>
+        <Box />
+        3D studio
       </a>
       <hr />
       <h2>Topics</h2>
@@ -240,7 +247,7 @@ export function Header({ current, count }: { current: Page; count: number }) {
   }, [])
   const label = light ? 'Use dark theme' : 'Use light theme'
   return (
-    <header className={current.landing ? 'front' : undefined}>
+    <header className={current.landing || current.studio ? 'front' : undefined}>
       <a className="skip" href="#content">
         Skip to content
       </a>
@@ -251,10 +258,11 @@ export function Header({ current, count }: { current: Page; count: number }) {
         <img src={base + '/mark.svg'} width="36" height="38" alt="" />
         Game Dev Workshop
       </a>
-      {current.landing && (
+      {(current.landing || current.studio) && (
         <nav className="frontnav">
           <a href={indexPath}>Encyclopedia</a>
           <a href={labsPath}>Interactive labs</a>
+          <a href={studioPath}>3D studio</a>
           <a href={repo}>
             GitHub <ArrowUpRight />
           </a>
@@ -333,7 +341,7 @@ export function Listing({ current, saved }: { current: Page; saved: number[] }) 
         (mode === 'demo' && demos[t.id]) ||
         (mode === 'schema' && plates[t.id]?.control) ||
         (mode === '3d' && (surfaces[t.id] || scenes[t.id])) ||
-        (mode === 'art' && t.study) ||
+        (mode === 'engine' && findExperiment(t.id)) ||
         (mode === 'video' && video[t.id])),
   )
   if (filter.trim()) list.sort((a, b) => found.indexOf(a) - found.indexOf(b))
@@ -348,9 +356,11 @@ export function Listing({ current, saved }: { current: Page; saved: number[] }) 
           {list.length} {list.length === 1 ? 'entry' : 'entries'} · {list.filter((t) => demos[t.id]).length}{' '}
           effect labs · {list.filter((t) => surfaces[t.id] || scenes[t.id]).length} 3D studies ·{' '}
           {list.filter((t) => plates[t.id]?.control).length} adjustable diagrams ·{' '}
+          {list.filter((t) => findExperiment(t.id)).length} studio lessons ·{' '}
           {list.filter((t) => video[t.id]).length} videos
         </p>
       )}
+      {current.lab && <StudioLink />}
       {current.lab && (
         <p className="intro">
           Try a live comparison or open a 3D study to explore the scene from a different angle.
@@ -385,12 +395,10 @@ export function Listing({ current, saved }: { current: Page; saved: number[] }) 
           <Box />
           3D studies
         </button>
-        {!current.lab && (
-          <button aria-pressed={mode === 'art'} onClick={() => filterBy(mode === 'art' ? '' : 'art')}>
-            <Brush />
-            Concept art
-          </button>
-        )}
+        <button aria-pressed={mode === 'engine'} onClick={() => filterBy(mode === 'engine' ? '' : 'engine')}>
+          <Boxes />
+          3D studio
+        </button>
         <button aria-pressed={mode === 'video'} onClick={() => filterBy(mode === 'video' ? '' : 'video')}>
           <Monitor />
           With video
@@ -445,6 +453,12 @@ function Entry({ t }: { t: Term }) {
           <small>
             <Box />
             3D
+          </small>
+        )}
+        {findExperiment(t.id) && (
+          <small>
+            <Boxes />
+            Studio
           </small>
         )}
         {video[t.id] && (

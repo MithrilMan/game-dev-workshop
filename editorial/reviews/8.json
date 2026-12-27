@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The top-left highlight, broad midtone and dark lower rim keep the smooth sphere's lighting direction while replacing gradients with three flat regions.",
+      "reason": "The smooth ball and nested flat tones share a bright upper left region. Two, seven and eight tones were visible at the inspected settings.",
       "version": 1,
-      "fingerprint": "5624d79c9af9666c282d8a063b66f71d71121885072210193c30e1ac1b25bb7a",
+      "fingerprint": "e003fd8e042856c71bb4d85e46adae885df8ca4c90779dedc4642d4c4500814d",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,20 @@
       "reason": "Blender's Shader to RGB example takes diffuse shading through a ramp for toon rendering. Godot names separate toon diffuse and specular modes, supporting the distinction between bands and glints.",
       "version": 1,
       "fingerprint": "8546a324a855322fe12cccf7a0c9550cf7a437eaf4d1e09526c759ac60cc85d8",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The tone count selects discrete bands. The learner can compare each new hard boundary to a continuous gradient while the light direction stays fixed.",
+      "version": 1,
+      "fingerprint": "59d8ebb8932700b376bdec0324f410b946f97434b270b22d0f58642a678be9d7",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Two bands create a hard break on the guard. Increasing the count adds steps without changing the model.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
       "reviewed": "2026-12-27"
     }
   }

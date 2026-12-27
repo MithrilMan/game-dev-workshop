@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The complete query crosses both a sphere and a cube. The selected segment ends at the near side of the sphere, before either the exit or the cube.",
+      "reason": "A full query line and a shortened line with a white hit point separate the candidate path from its nearest opaque intersection.",
       "version": 1,
-      "fingerprint": "8de8903e9fa19bb7dfa15632b3457d8541c0423981d9d0c7348e90b2a885ff53",
+      "fingerprint": "410c4056a4d0d9ce66c97e91462ae5b0cf387d569ce580e47d44f3725dea748f",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "PBRT’s ray-object intersection and visibility discussion separates the hit query from lighting. NVIDIA’s hybrid rendering overview illustrates why a game may rasterize primary visibility and trace selected effects.",
       "version": 1,
       "fingerprint": "e6a14e953ffd65e7bf11c13b3ed94a31db9c17f94de5a4f70e43b7d16d0a5582",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Both the red banner and distant tower are recognizable in the curved reflection as well as beyond the sphere. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "bcca9735560ca6ec1203b6b6e4b2e0dea20f826d6aa14dae96a4d6f55d21fab1",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Moving the sphere into the line switches the first hit from the box to the sphere. The marked intersection tracks the changing chord.",
+      "version": 1,
+      "fingerprint": "b1631fb91f0b3f9ec53659540c225bbd296bc3b726d783fba9d287640c45d007",
       "reviewed": "2026-12-27"
     }
   }

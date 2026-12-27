@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "9dcebbbc3daea23fb233ae645bf85775b09091fac47fcd2baa4dbb8753510e88",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The inset wireframe and bent blade share a fixed base. The increasing tip displacement is clear at phone width.",
+      "version": 1,
+      "fingerprint": "43b5f02cc92faf951176f5ed928088a66efcc712f3239533c9921624f8738f0f",
+      "reviewed": "2026-12-27"
     }
   }
 }

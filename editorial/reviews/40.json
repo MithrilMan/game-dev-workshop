@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "a40a734bd0375af4545d0ed936a656b1fcc6324e04f8d7aea5cfd1d0cfeff5f4",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "At phone width the dimple pattern reads through local light changes while the outside curve stays unbroken.",
+      "version": 1,
+      "fingerprint": "8ad6f9b32fe6a1feeed79d4dcef44274edcf312fec53e05fe1effa87b27032e7",
+      "reviewed": "2026-12-27"
     }
   }
 }

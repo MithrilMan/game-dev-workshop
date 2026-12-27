@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The first reductions preserve four checks across the image while halving texel counts on each axis. At one eighth the two-by-two patch is evenly gray.",
+      "reason": "Four shrinking copies follow the base checkerboard down to a single texel. Averaging equal areas produces a uniform coarse level.",
       "version": 1,
-      "fingerprint": "ec248567651722b69551161867fd5e014580ffc2f36c5917fe4d96828d5ae7a6",
+      "fingerprint": "093d77e6c4edcb7ef37dd1609c21cfb32712477200b178119ac0110c503bde99",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "LearnOpenGL’s Mipmaps section describes successively smaller textures and filtering between levels. PBRT connects level selection to footprint dimensions. GPU Gems and Epic add cache and residency context.",
       "version": 1,
       "fingerprint": "14898a11fadf0356d9d8c33f6a7affeb406364fca3ec508fe2fbb9cc3565f344",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "A clear foreground pattern merges toward the far arches, motivating prefiltering without depicting a particular mip selection. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "d76d1c863fa6902875abb58482263ececfebc85a148b3bcfbea9a894ca2389b2",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Raising texture frequency moves the first uniform average toward larger mip levels. The level values come from the same underlying sixteen by sixteen texels.",
+      "version": 1,
+      "fingerprint": "6f62ef079249eda7c22d6ecf4df4fa0d4073e558a25a62cd67e6bdb19168efa3",
       "reviewed": "2026-12-27"
     }
   }

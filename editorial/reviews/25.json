@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "a25152c2a4c91073aff8aad125dfe52e7017d3914c74c21a34d887138501f766",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "At 320 px cyan edges remain distinguishable on the flat panels and form much denser bands around the rounded corners.",
+      "version": 1,
+      "fingerprint": "3561fbaf144bbef2d43faf412d540cf90cc4038b7c7e8cb578fc2f8dae79e28f",
+      "reviewed": "2026-12-27"
     }
   }
 }

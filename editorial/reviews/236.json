@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Amber bars stop at the reference white line on the left. The same three bars reach visibly different heights beyond that line on the right.",
+      "reason": "Bars compare values at the white reference line against distinct peaks above it. Their heights remain useful on an ordinary screen.",
       "version": 1,
-      "fingerprint": "42dba8c42ce9bef82faf594cfe03b494d3bfc7ae62256262e34021e77f00199e",
+      "fingerprint": "00e27f566a9ae50507ceda4fc0db171d54511076813df360d9d0ae775ed859e0",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,27 @@
       "reason": "Epic’s HDR Display Output discussion distinguishes display characteristics and scene values. The Academy’s Output Transform Structure separates rendering from display encoding, which matters when interpreting the plotted brightness bars.",
       "version": 1,
       "fingerprint": "dadfca6c3b55dc0ee66e32b0ba76809e87ae4933c045ea4ccd80bfa96635b473",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The white-hot stream, lower-intensity sparks and dark tools remain legible. The caption distinguishes the depiction from measured HDR output. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "797c897ac34281dff987cd49d20053b065a087ebd66e378b0c4a40d4736da2d8",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Increasing the available headroom separates the formerly clipped peaks while values below the reference remain unchanged. The control affects a plotted limit.",
+      "version": 1,
+      "fingerprint": "b5071d986d247ffb2d7ba88df3f20946b098d7eb2115b3c0626eb2538ec6694f",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "The HDR target retained brightness above one. The channel mask and mapped stone reveal what a hard clamp removes. LDR fallback is labeled.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
       "reviewed": "2026-12-27"
     }
   }

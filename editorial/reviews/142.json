@@ -29,6 +29,20 @@
       "version": 1,
       "fingerprint": "42a34e6bfe710fd01810bb6b10bffe835f437b835e4f98e72b426e02c45ac7a7",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Four rows of four dots span the lit and shaded tiles. The caption identifies positions rather than implying that individual depth tests return gray values.",
+      "version": 1,
+      "fingerprint": "a9f4df370736792f557f5064a39f7f16dbee4e9683efa8e3efa53113323563b2",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Filter radius changes the width of the shadow transition without changing map size. The isolated ratio reveals attenuation on the paving.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

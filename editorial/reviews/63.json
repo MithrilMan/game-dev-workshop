@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "21c0afea07b8237ed9f506548ebf0b5f850d516ddb76be45dbfb145f460321c0",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "At 320 px the dark turquoise bands align across the water gaps despite different pillar heights.",
+      "version": 1,
+      "fingerprint": "ebfcf52a2946786fd094d874c3d3816bc97818e373da311248de14ad8943da82",
+      "reviewed": "2026-12-27"
     }
   }
 }

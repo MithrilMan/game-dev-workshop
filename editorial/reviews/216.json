@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The shorter RGB path ends in a neutral disk. The visibly longer path loses blue along the side arrows and ends in a warm disk.",
+      "reason": "The longer path sends blue rays sideways and leaves a warm endpoint beside the white short-path reference.",
       "version": 1,
-      "fingerprint": "d9a9cd753f69f272137374c069d7fb7e035bd5661420c5fa746de25d08a27bbd",
+      "fingerprint": "d430172387a1aa63606f1e5f493fef2bef879e2e9bfcef633dce26cbacf98e60",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,13 @@
       "reason": "GPU Gems 2 section 16.2.1 distinguishes Rayleigh and Mie terms and the later wavelength discussion explains spectral differences. Epic exposes corresponding controls for a practical sky model.",
       "version": 1,
       "fingerprint": "8be41b7f94e53fda442114c0c10246f26010b08a028c44ab9b359a0819727041",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Extending the path progressively removes blue from the direct beam. The three-color model illustrates a direction of change rather than a sky calculation.",
+      "version": 1,
+      "fingerprint": "27361d3c13ee709128a5e76ecdc12b145f9547945a7591e330002dc7a5f148a8",
       "reviewed": "2026-12-27"
     }
   }

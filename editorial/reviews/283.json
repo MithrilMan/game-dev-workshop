@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The pink termination at the viewport boundary becomes a cyan continuation to the offscreen tree. The on-screen portion of the trace stays unchanged.",
+      "reason": "A marked viewport edge terminates the white trace. The cyan continuation reaches an offscreen tree where the first view has no samples.",
       "version": 1,
-      "fingerprint": "4285ffda7f508461e22af135784fe28ae2c02065287c2639a1e3dfd51aa2f601",
+      "fingerprint": "938ff0f136f39e5842b06b9efa04245c81e60ae1468f428b6bb0acedc9f117c6",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Lumen Technical Details explicitly orders screen traces before software or hardware ray tracing. The feature overview distinguishes lighting and reflection uses and discusses mesh distance fields for software tracing.",
       "version": 1,
       "fingerprint": "cb2354abb6370fe9deb1fab5b406f01a1eec32aadf047bca865f681042a79815",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The bright wall patch and warm cast on the bust are separate and identifiable, showing the direction of color bleed. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "b1253bbf7134c0086aded86d298669435a9fd422235ace2b022a5604c2a0a678",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Changing view width moves the cutoff along a fixed path. Once the tree is in view the fallback segment disappears, illustrating why scene data matters.",
+      "version": 1,
+      "fingerprint": "e3e211c0a29a03ccaa445ebf4ae2df63b26662652111f5ec7df92b39ce9b3280",
       "reviewed": "2026-12-27"
     }
   }

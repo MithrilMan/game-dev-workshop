@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "ac33a1a15e1859f65a712347be40029e5c4c57806e2343759b5b57567ca6384e",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The ray origins and amber hits remain visible at 320 px. The surrounding arches establish the three-dimensional scene being tested.",
+      "version": 1,
+      "fingerprint": "a3d634491459084684afd73f55df707479aa5c639ff833082e6920d6a778e540",
+      "reviewed": "2026-12-27"
     }
   }
 }

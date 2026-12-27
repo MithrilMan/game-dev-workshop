@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "b68948f644133366f99efcef0b12e3ffa28f7b5ccc6345d050316c8fc0a77043",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Pale fabric, sparkling thread and velvet shadows show both ends of the tonal range. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "8528355ed098b811dd77d9f935fe5022edf1f5b1ebb7fb5b18c096e4d139d225",
+      "reviewed": "2026-12-27"
     }
   }
 }

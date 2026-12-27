@@ -18,6 +18,12 @@ This repository is a public, English-language visual wiki for people learning ga
 - Record each decision with `npm run editorial -- record <id> <criterion> <verified|needs-work|deferred> "<evidence or next step>"`. Commit only public-safe evidence in `editorial/reviews/<id>.json` alongside the change when a commit is authorized. Regenerate and include both tracked inventory files with each change. Never hand-edit fingerprints or mass-approve. Keep all evidence safe for public Git history.
 - Regenerate the report after editing. Revisit stale evidence, and follow the migration rules in [maintenance](docs/maintaining.md#editorial-inventory) when criteria or data change. Keep the README coverage current.
 
+## Evidence and visual coverage
+
+- Run `npm run editorial` after changing a lesson, rendering code or the rubric. Inspect changed rows in `editorial/coverage.json` or `editorial/index.html`. Commit both with the corresponding reviews in `editorial/reviews/`. Keep working captures and temporary batches out of Git.
+- Record observations by stable ID and criterion as described in `docs/maintaining.md`. A format flag establishes presence only. Revisit stale evidence and leave unavailable checks explicit. An adjustable diagram, an article lab, a small Three.js study and a linked live studio pass are separate formats.
+- For a studio experiment, inspect the real output with the camera, comparison and isolated signal. Check that controls change pixels, explain their limitations, exercise the offline deep link and keep a usable lesson when WebGL is unavailable.
+
 ## Contributions and moderation
 
 - Read CONTRIBUTING.md before filing or reviewing an issue. Search the catalog, aliases and open and closed issues. Add evidence to an existing report when appropriate. Keep each new proposal about one subject.

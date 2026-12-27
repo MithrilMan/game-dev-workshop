@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "43c0fedadd59df132f2be6d5e382ee0bd13c89eb5add6aefc23ccd6505f02952",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The pin-sized white reflection on the left remains distinct from the soft red highlight on the right at phone width.",
+      "version": 1,
+      "fingerprint": "f60d2602b0e7392ffa43e78e5a32de555758cbb5eaaf3f23dcca8bd79f319857",
+      "reviewed": "2026-12-27"
     }
   }
 }

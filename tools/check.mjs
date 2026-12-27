@@ -6,6 +6,7 @@ import { serve } from './serve.mjs'
 
 const { entries, groups, base } = JSON.parse(readFileSync('src/generated.json', 'utf8'))
 const labs = [],
+  studio = [],
   studies = []
 let videoCount = 0
 let links = 0
@@ -16,6 +17,7 @@ for (const { path } of [
   { path: '/browse/' },
   { path: '/demo/' },
   { path: '/saved/' },
+  { path: '/studio/' },
 ]) {
   const html = readFileSync('dist' + path + 'index.html', 'utf8')
   assert.ok(
@@ -35,6 +37,10 @@ for (const { path } of [
     assert.deepEqual(Object.keys(lessons), [String(data.id)], path)
     assert.deepEqual(lessons[data.id], data.sections, path)
     if (data.video) videoCount++
+    if (data.coverage.engineLab) {
+      assert.ok(data.engineLab?.url.includes(base + '/studio/#') && data.engineLab.parameters.length, path)
+      studio.push(path)
+    }
     if (data.coverage.three) studies.push(path)
     assert.ok(
       data.url.endsWith(base + path) &&
@@ -45,7 +51,8 @@ for (const { path } of [
     )
     if (html.includes('class="lab"')) labs.push(path)
   }
-  for (const [, url] of html.matchAll(/(?:href|src)="(\/[^"]*)"/g)) {
+  for (const [, href] of html.matchAll(/(?:href|src)="(\/[^"]*)"/g)) {
+    const url = href.split(/[?#]/)[0]
     assert.ok(
       url.startsWith(base + '/') &&
         existsSync('dist' + url.slice(base.length) + (url.endsWith('/') ? 'index.html' : '')),
@@ -196,7 +203,9 @@ try {
   assert.equal(await p.locator('.entry').count(), videoCount)
   await snap('collection')
   await go('/demo/')
-  assert.equal(await p.locator('.entry').count(), new Set([...labs, ...studies]).size)
+  assert.equal(await p.locator('.entry').count(), new Set([...labs, ...studies, ...studio]).size)
+  await button('3D studio').click()
+  assert.equal(await p.locator('.entry').count(), studio.length)
   await button('3D studies').click()
   assert.equal(await p.locator('.entry').count(), studies.length)
   await p.setViewportSize({ width: 320, height: 710 })
@@ -229,6 +238,13 @@ try {
     await checkReader(context, origin, entries)
   }
   await context.setOffline(true)
+  await go('/studio/#distance')
+  await p.locator('.monitorLabel').waitFor()
+  await p.waitForFunction(() => document.querySelector('.experiments select')?.value === 'distance')
+  const viewport = p.locator('.stage canvas')
+  const firstFrame = await viewport.screenshot()
+  await p.locator('.settingsPanel input').first().press('Home')
+  assert.ok(!firstFrame.equals(await viewport.screenshot()), 'The offline distance field must respond')
   await go('/terms/normal-mapping/')
   await p.locator('#part0 section h2').first().waitFor()
   await p.getByRole('heading', { name: 'Normal Mapping' }).waitFor()

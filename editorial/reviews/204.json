@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Only the central teal gem retains its orange contour in the second view. The side gems preserve their facets as the outlines disappear.",
+      "reason": "The three separated gems retain their colors in both views. The gold border changes independently of the cyan material.",
       "version": 1,
-      "fingerprint": "dc6989c40bb38221e2396646b83e1b03cf4361e82d3871cdc83800dc98f1ec4a",
+      "fingerprint": "ff6b7829757c5178a20003303925b403d508e352adf5ac207d8dd227b68e2b2c",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,20 @@
       "reason": "LearnOpenGL’s Object Outlining example and Epic’s Custom Depth Stencil section address selected silhouettes and occluded objects. Xbox’s visual contrast guideline adds the readability criterion.",
       "version": 1,
       "fingerprint": "3a4273bf840a20d2e586a23df28139a09e231473c179cca0b9561870b3c28aa4",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Choosing a different gem moves the one eligible outline. The all-edges reference still marks all three, even when both outside gems share the same color.",
+      "version": 1,
+      "fingerprint": "beec7274cbaf47aec4d58016914b90448f4a77f28d065915d5db496a8a18c144",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Changing width changes the exterior cyan band without tracing the temple pillars. The camera reveals its screen-pixel scale.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
       "reviewed": "2026-12-27"
     }
   }

@@ -29,6 +29,20 @@
       "version": 1,
       "fingerprint": "d0bb9c422dac662a7488e5ed7eda13a54b399d59e704a385ab12c7d5f40c9c49",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Retained tread impressions lead away from the viewer, illustrating a persistent mask across multiple steps. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "f167f03c89fb1b3b647dd935f8085753ba1992107fb948e1135690fcb231f200",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "The smaller render target retains the same field of view. Switching nearest and bilinear sampling changes reconstruction in the full-size pass.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

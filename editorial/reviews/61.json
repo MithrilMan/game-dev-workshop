@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Each of the three isolated modules fits the same square opening. Repeats line up in both rows without shifting the wall, door or window edges.",
+      "reason": "Three fixed-size kit pieces assemble into a two-row corridor. The doorway occupies the first, third and last slots in the inspected views.",
       "version": 1,
-      "fingerprint": "09ce534f81b83344ed7e040659a5a2c939087dca345a6fa59383657e82c65b1a",
+      "fingerprint": "da6ea3e96ee16d57c1530a12b82d1d6f0968774a7557b36296790946f24042dc",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,13 @@
       "reason": "Epic's Grid Snapping and Pivot Points sections explain how actors align with tiles. Polycount's modular examples and the KitBash3D production overview put those placement decisions in a reusable kit.",
       "version": 1,
       "fingerprint": "86c4752237ed9e6fb48eeb2186d287f61e6b21b680796017e0c26f05997d6c34",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Changing the entrance slot exchanges two equal-width modules without displacing neighbors. The example isolates grid compatibility in one elevation.",
+      "version": 1,
+      "fingerprint": "b87b54ee99906771730dc6d928f66c6203c228159599e7889fb5d0e56fff6d74",
       "reviewed": "2026-12-27"
     }
   }

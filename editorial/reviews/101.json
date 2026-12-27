@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The tree tip and actor are inverted directly below the waterline with their original horizontal positions and mirrored heights.",
+      "reason": "The upright tree, horizontal mirror and inverted tree provide a fixed reference for the widening gap between figure and reflection.",
       "version": 1,
-      "fingerprint": "f1d14b6ecc194dfd6f474b90a95be88ed6134679b25bc80131113bef78573998",
+      "fingerprint": "da81adabe341ef93b15c1ada94ff5a57696d64b7222d4906e8211ded46b6308e",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,13 @@
       "reason": "Epic’s comparison with screen-space reflections explains the extra scene render and cost. Unity HDRP’s Mirror Position and smooth-surface options cover setup limits.",
       "version": 1,
       "fingerprint": "9658e386a86dea09553fc0f6636068089daceb4a2d2561c606318b7b734f4605",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Raising the figure sends its reflected image down by the same amount. The side view illustrates a planar mirror and excludes waves.",
+      "version": 1,
+      "fingerprint": "d2bf4f74a7105835dfc3feef469103dea5019eee0cd53c95821569241b4a5b15",
       "reviewed": "2026-12-27"
     }
   }

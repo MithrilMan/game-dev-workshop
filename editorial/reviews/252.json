@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The grayscale diagram preserves the visible strips of all four rectangles. The frontmost rectangle occupies precisely the same area in both passes.",
+      "reason": "The overlapping colored layers align with ordered depth bands. The nearest rectangle is labeled even after the farther layers disappear.",
       "version": 1,
-      "fingerprint": "17fb45b72f4a78dc466454d09717e36cde7edfb51efd04375be0f2889cf60ec6",
+      "fingerprint": "bacb0925287de019874296c39b062d60e3079582346e4d4e9921151aacc525f3",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,27 @@
       "reason": "Epic’s Graphics Programming Overview describes the depth-only prepass and its purpose before expensive base-pass shading. LearnOpenGL explains the individual depth comparisons. GPU Gems supplies the bandwidth trade-off.",
       "version": 1,
       "fingerprint": "06e9e4bde661bbe714942b91ff815748989c89d84819d1b41e53913e73ab2e71",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The large near panel hides part of the colorful facades. Visible window details remain on the right as a contrast to the covered area. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "a3de3fc2714b63c0292f1835e856909b319e307e76af7c9b09c6dc441df68aa7",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Bringing the rectangles into register hides successively larger areas. The model exposes potential savings without claiming to measure the cost of a prepass.",
+      "version": 1,
+      "fingerprint": "65b4afb125415743798b74fd4351db95878b03ae827b261c69992eafe8cac9c7",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "The wireframe pass writes depth first to suppress hidden edges. The scene depth lesson distinguishes that step from depth written during shading.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
       "reviewed": "2026-12-27"
     }
   }

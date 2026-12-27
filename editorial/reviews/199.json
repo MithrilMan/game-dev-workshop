@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "4bac75eb4bb409aa54df1014e5d3759c88a04bc1706ea13c560529ed0874275d",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Both scouts are identifiable in a pair of overlapping disks. Their combined footprint contrasts clearly with the surrounding fog.",
+      "version": 1,
+      "fingerprint": "f6fbb6732fccc33a0c705b360e432c2cf29c6361c4a79d3614c9336dae7cece7",
+      "reviewed": "2026-12-27"
     }
   }
 }

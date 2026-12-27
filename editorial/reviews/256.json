@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The two exposed sheets retain their original colors. Only the overlapping patch shifts from a cyan-biased result toward a balanced combination.",
+      "reason": "The ordered and equally weighted rectangles have matching outer regions. Their shared patch diverges clearly at high opacity.",
       "version": 1,
-      "fingerprint": "7895fed909a065622150cdc327bbc3dd597f51f705acca5b6f0cd9d40591f66d",
+      "fingerprint": "5ee6afc4d08d352e77cf77ecd169ad618a6db69f5eb152e7b326dbc12073c89a",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "McGuire and Bavoil distinguish background coverage from approximate color in order-independent compositing. LearnOpenGL’s accumulation and revealage targets show how the separate quantities are combined.",
       "version": 1,
       "fingerprint": "935239fd3324aaa48a12f4aaded4c96896ba46816fa8927b540a7abf09ca26e7",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The distinct red and cyan fabric paths visibly cross more than once, exposing the limitation of a single object order. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "7788cae94f41e0aea7d954f8a8099528ef8ff3a3a38ccac41f9210decbcd15ad",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Raising both opacities makes cyan dominate the ordered result. The equal-weight approximation retains both colors, demonstrating its limit near opacity.",
+      "version": 1,
+      "fingerprint": "11c07f83b875174fa4dac7ad4b05b69ad651ea1d1285bc3effcd48cebd4d5b29",
       "reviewed": "2026-12-27"
     }
   }

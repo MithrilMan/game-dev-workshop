@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "a71da1842310d8a8a7132814621e0f8236cf36bed071c5ac495be550668b5e24",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Five distinct endpoints remain visible against the blue tiles. The separate amber lantern makes it clear which surface is being sampled.",
+      "version": 1,
+      "fingerprint": "4bf4dfafb938ce269a9a3a153606ee36bf233c64605f94430c09079ca14c592e",
+      "reviewed": "2026-12-27"
     }
   }
 }

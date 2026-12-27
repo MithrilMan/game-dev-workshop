@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "a4d0f2e4c23646c469d44f9ffd282ec4e7ce4be5e804d2b1a912ca25f95ae2c8",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The broad rolling profile and fine broken streaks of reflected light remain distinct at phone size.",
+      "version": 1,
+      "fingerprint": "4172555bc3cf6cb24b7032c508b0639576d240629708b6d0921b56f4f2efc3d5",
+      "reviewed": "2026-12-27"
     }
   }
 }

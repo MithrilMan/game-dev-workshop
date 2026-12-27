@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "f27b8b5cf0104a514f290f12bb49ecab90c7722a025e9e0d42beb27dd7e3ad99",
       "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "The rim brightens glancing faces as the camera moves. The mask demonstrates an artistic edge term independent of a physical backlight.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

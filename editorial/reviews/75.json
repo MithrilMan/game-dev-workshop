@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The four highlighted page numbers in the larger grid match all four cache slots, including the separated addresses 2 and 22.",
+      "reason": "Four highlighted addresses in the large page grid match the four numbers in the smaller resident pool at each inspected selection.",
       "version": 1,
-      "fingerprint": "c01b3fa5eaeb8870972a547f0299d890bc71f1be4a7b87ad313cba16f22b0a34",
+      "fingerprint": "33386598df2c52ee5d307294ff7f4f10e52e3cc049e65a60c35dbb4840d492f0",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Epic's Streaming Virtual Texturing describes fixed-size tiles selected by visible screen samples and the delay before data arrives. Runtime Virtual Texturing explains the separate on-demand shading cache.",
       "version": 1,
       "fingerprint": "8fbb11ea31a348a78a5aa1857df1d0a85b3481b659b57b201a9a9851765a09d0",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "A bright two-by-two region and its low-detail surroundings remain distinct at phone width, illustrating selective residency.",
+      "version": 1,
+      "fingerprint": "b493b9d103596041ba9f6e3272cc507d8024f9e4f74671d02652af42a735fe5b",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Changing the requested pages reassigns the same cache slots to different addresses. The control isolates the mapping after loading has finished.",
+      "version": 1,
+      "fingerprint": "567c0b5eadca076ae0a2459e17fd845f873415040cc50cd02c5c2265a808fda8",
       "reviewed": "2026-12-27"
     }
   }

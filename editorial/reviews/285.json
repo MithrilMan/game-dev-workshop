@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The ground swatch shown in the write pass matches the green tint applied only around the base of the rock in the read pass.",
+      "reason": "A green patch and arrow identify the cached terrain input. The color appears at the rock base while the top stays recognizable.",
       "version": 1,
-      "fingerprint": "69e44dd2368f58f6d12b9430c71c256c47eb4170f610329509ab395a4cbbc5aa",
+      "fingerprint": "6d3fec4176bdfabc3cfb63dc5eb795847ea17a559bbf4e8b4798b59ab5115ca2",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Epic’s Virtual Texturing overview separates runtime generation from streaming existing data. Runtime Virtual Texturing explains on-demand GPU texels and cached shading data used for landscape blending.",
       "version": 1,
       "fingerprint": "e58ecca4d2a8ad48cfe60950b82060bb8bd824816db0ab2813675e159b68f048",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "A continuous green band climbs both rocks. The caption limits the example to blending material color. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "c083ed232a615e46a3a3bf9482e464d79d36d4179621251ae530730ce9e9b8d6",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Raising the blend height carries the sampled green farther up the fixed rock. The visual transition changes without moving either mesh.",
+      "version": 1,
+      "fingerprint": "ae6569b59d0ab4e9e08cb7de9daa444ac66fda3bc9fe700e2888de7f652bda4d",
       "reviewed": "2026-12-27"
     }
   }

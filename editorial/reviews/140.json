@@ -29,6 +29,20 @@
       "version": 1,
       "fingerprint": "127b70c81578b35e6da8e0d4d74a8b691da49adfa9b2b281f50754174ec40abb",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The oblique shadow has conspicuous square steps against the paving. The caption attributes it to the low sun, independently of the local lamp.",
+      "version": 1,
+      "fingerprint": "bc4322dce7f160d58e1c7ab05afe3a4e5cc084955129ed05e3455859bd62603a",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Reducing the map level coarsens the stair steps on the paving. Rotating the sun moves those steps with the shadow projection.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

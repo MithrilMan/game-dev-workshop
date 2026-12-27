@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "fe327bacdd2852e338740dfb0af521ee0d86b89771b803725c7835b25d8db8db",
       "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "With the sun removed the hemisphere strength still lifts shaded stone. The isolated difference removes the constant fill.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

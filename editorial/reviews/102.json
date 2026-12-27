@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "e1952ab3d8dfe13aff3a75dd6d1911d4bef809f98b963d95ebd01a51da45c479",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The foreground silhouette and reflected face clearly distinguish primary and reflected visibility. The image alone cannot identify the rendering algorithm.",
+      "version": 1,
+      "fingerprint": "718f706d27b29a61c1e0c2619055875301f1bd28496c6a861015a25c0c18e484",
+      "reviewed": "2026-12-27"
     }
   }
 }

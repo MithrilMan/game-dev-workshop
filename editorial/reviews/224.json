@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "9ef60807f21c6bde6776bac962064fbcbd1f563950ae39dfab5c6cd9856444d5",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The crosshair, dotted segment and runner near the right border distinguish the camera center from its moving target.",
+      "version": 1,
+      "fingerprint": "89b750e98f4f5e6df6561893ca2efbde17fc5ec9e33d72596aa14b2e83a88e1a",
+      "reviewed": "2026-12-27"
     }
   }
 }

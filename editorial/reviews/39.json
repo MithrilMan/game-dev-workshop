@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "946b4aac71ae10ed8a4161c123953eb44f85b386d00849bd05c56add7f30e2a4",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The matching plaque border and continuous animal pose tie the two halves together at 320 px. The colored panel is presented as illustrative data.",
+      "version": 1,
+      "fingerprint": "254e0fcba4326386d998e09019d98e87803b3f8947a8e75fbcb15c86f8274695",
+      "reviewed": "2026-12-27"
     }
   }
 }

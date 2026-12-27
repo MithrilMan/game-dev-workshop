@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "5bd6048a5405864c2b6795d2d1973ff59dc0ff35b3c1e7f29435929668affc90",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The overhead view separates transverse foot travel from the bow direction, with clear perpendicular paths on mobile.",
+      "version": 1,
+      "fingerprint": "627b29c4f16ab0e9c0e4d4c6bb89a12fde9752f3c67f991a78d3d5fc9c3100d6",
+      "reviewed": "2026-12-27"
     }
   }
 }

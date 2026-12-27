@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The marked horizontal run and its downward step identify the same corner in the smoothed view. Neighboring pixels receive intermediate shades.",
+      "reason": "The marked span follows the two corners of a sampled stair step as the slope changes. Intermediate shades vary along the run.",
       "version": 1,
-      "fingerprint": "23f4e317d0ea0ebd011fdc1cf30b35eb3587ac384237f3e5dbbbbe0269522b54",
+      "fingerprint": "d3f74e6aed05c2164a2282128eb29feb62f08f24ae11247f423c998ecbdb3be0",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "The SMAA authors’ reference implementation describes geometric pattern detection, lookup tables and subpixel area estimation. Epic’s FXAA overview provides a contrast with simpler spatial edge filtering.",
       "version": 1,
       "fingerprint": "c99321ec1197e560a0aaf45bc86afd25411d0e6ca2b5cdc7f7ce6d8eafac10b3",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The turquoise and gold diagonals have distinct slopes and legible step lengths at small size. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "357da2866de7f9538a67ad441775fca90198b948f97dd5167d2460961db73eba",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Extending a horizontal run changes both the apparent slope and the distribution of edge weights. The sketch illustrates coverage rather than executing the SMAA search.",
+      "version": 1,
+      "fingerprint": "aec4704f708ebf030230f72a634ca028c6bcb6732570ccd1bda6f8043735482e",
       "reviewed": "2026-12-27"
     }
   }

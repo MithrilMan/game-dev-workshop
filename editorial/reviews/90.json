@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "a7d8837b6469e649d2d806defabbdbfdd32cb0526bcda8394e514eb1af5d6673",
       "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Rotating the camera moves the grazing response. The explanation identifies a powered view-angle approximation.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

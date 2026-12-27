@@ -132,20 +132,37 @@ export const motion: Plates = {
   152: pic(
     'Tracked markers',
     'Reconstructed joints',
-    'The recorded points locate the head, hands, hips and feet. Fitting a skeleton estimates the pose.',
-    (b) =>
-      (b ? rig(120, 115, 13, S) : '') +
-      [
-        [120, 44],
-        [120, 56],
-        [120, 89],
-        [100, 81],
-        [140, 80],
-        [98, 115],
-        [142, 115],
-      ]
-        .map(([x, y]) => dot(x, y, 4, C))
-        .join(''),
+    'Scrub a simulated arm raise. Only the elbow and wrist markers move. The fitted pose connects those observations into a chain.',
+    (b, p) => {
+      const a = 1 - 1.94 * p
+      const elbowX = 129 + 24 * cos(a),
+        elbowY = 62 + 24 * sin(a)
+      const wristX = elbowX + 22 * cos(a - 0.39),
+        wristY = elbowY + 22 * sin(a - 0.39)
+      return (
+        (b
+          ? dot(120, 42, 10, S) +
+            path('M99 117L120 89 141 117M120 89V50M86 96L111 62H129', S, 7) +
+            line(129, 62, elbowX, elbowY, S, 7) +
+            line(elbowX, elbowY, wristX, wristY, S, 7)
+          : '') +
+        [
+          [120, 42],
+          [111, 62],
+          [129, 62],
+          [120, 89],
+          [86, 96],
+          [elbowX, elbowY],
+          [wristX, wristY],
+          [99, 117],
+          [141, 117],
+        ]
+          .map(([x, y]) => dot(x, y, 4, C))
+          .join('')
+      )
+    },
+    'Capture time',
+    (p) => p.toFixed(2) + ' s',
   ),
   153: pic(
     'Candidate trajectories',
@@ -212,15 +229,32 @@ export const motion: Plates = {
     'Body shift',
   ),
   156: pic(
-    'Foot below step',
+    'Unadjusted stride',
     'Ground-corrected pose',
-    'The right ankle rises to the stair. Bending the knee maintains ground contact.',
-    (b) =>
-      path('M18 113H117V84H220', S, 5) +
-      path('M81 109L92 69 115 41 ' + (b ? '152 34 158 79' : '143 66 158 109'), V, 8) +
-      dot(b ? 152 : 143, b ? 34 : 66, 4, O) +
-      line(157, b ? 79 : 109, 175, b ? 79 : 109, b ? C : P, 6) +
-      arrow(177, 37, 177, 76, O),
+    'Raise the step under the right foot. A ground probe locates the tread, then the knee bends to keep the sole on top.',
+    (b, p) => {
+      const tread = 113 - 45 * p
+      const ankle = b ? tread - 5 : 108
+      // Intersect two circles at the knee, keeping both bone lengths fixed.
+      const dx = 43,
+        dy = ankle - 41,
+        span = Math.hypot(dx, dy)
+      const along = (37.5 ** 2 - 45.5 ** 2 + span ** 2) / (2 * span)
+      const lift = Math.sqrt(37.5 ** 2 - along ** 2)
+      const kx = 115 + (dx * along + dy * lift) / span
+      const ky = 41 + (dy * along - dx * lift) / span
+      return (
+        path('M18 113H117V' + tread + 'H220', S, 4) +
+        path('M81 108L92 69 115 41', V, 8) +
+        line(115, 41, kx, ky, V, 8) +
+        line(kx, ky, 158, ankle, V, 8) +
+        dot(kx, ky, 4, O) +
+        line(157, ankle, 175, ankle, b ? C : P, 6) +
+        arrow(183, 28, 183, tread - 2, O)
+      )
+    },
+    'Step height',
+    (p) => Math.round(45 * p) + ' cm',
   ),
   157: pic(
     'Forward stride',
@@ -291,26 +325,37 @@ export const motion: Plates = {
   162: pic(
     'Curved strips',
     'Textured hair cards',
-    'Tapered strands on overlapping strips suggest more hair than the underlying geometry.',
-    (b) =>
-      loop(5, (i) =>
+    'Paint more strands on each card. The number of curved strips stays at five, even as the gaps between hairs close.',
+    (b, p) => {
+      const strands = 2 + Math.round(10 * p)
+      return loop(5, (i) =>
         group(
           46 + 29 * i,
           25,
-          path('M0 0Q-25 43 18 90', b ? '#65508d' : S, 24) +
-            (b
-              ? loop(7, (j) =>
-                  path(
-                    'M' + (j * 3 - 9) + ' 0q-20 47 ' + (13 + j) + ' ' + (82 + 12 * noise(j)),
-                    j % 2 ? V : P,
-                    1.3,
-                  ),
+          b
+            ? loop(strands, (j) => {
+                const x = (20 * j) / (strands - 1) - 10
+                return solid(
+                  'M' +
+                    x +
+                    ' 0q-25 43 18 ' +
+                    (81 + 11 * noise(j)) +
+                    'Q' +
+                    (x - 21) +
+                    ' 43 ' +
+                    (x + 2.7) +
+                    ' 0Z',
+                  j % 2 ? V : P,
                 )
-              : ''),
+              })
+            : path('M0 0Q-25 43 18 90', S, 24),
           1,
           i * 5 - 11,
         ),
-      ),
+      )
+    },
+    'Strands per card',
+    (p) => String(2 + Math.round(10 * p)),
   ),
   163: pic(
     'Wind-up',
@@ -337,13 +382,14 @@ export const motion: Plates = {
   165: pic(
     'Approach',
     'Contact frame',
-    'A high-contrast burst replaces detail for a single pose. This comparison stays still.',
-    (b) =>
+    'Expand the burst around the collision. A high-contrast mark replaces fine detail for a single pose, held still here for inspection.',
+    (b, p) =>
       b
         ? rect(4, 4, 232, 132, W) +
-          loop(9, (i) => group(120, 70, solid('M-7 0L0 -66 7 0Z', B), 1, i * 40)) +
-          star(120, 70, 2, O)
+          loop(9, (i) => group(120, 70, solid('M-8 0L0 -65 8 0Z', B), 0.35 + p * 0.65, i * 40)) +
+          star(120, 70, 0.85 + p, O)
         : line(43, 111, 113, 68, V, 9) + line(195, 115, 126, 69, C, 9),
+    'Burst size',
   ),
   166: pic(
     'Source and target',
@@ -444,32 +490,36 @@ export const motion: Plates = {
   175: pic(
     'One sample',
     'Vector field',
-    'The local arrows tell a particle which way to accelerate at each position.',
-    (b) =>
+    'Sample the center row. The same particle would feel different accelerations along that row even though the field never changes.',
+    (b, p) =>
       grid(10, 5, (i, j) => {
         const x = 25 + i * 21,
           y = 24 + j * 23,
           a = j * 0.5 + i * 0.38 - 2.2,
-          selected = i === 5 && j === 2
+          selected = i === Math.round(9 * p) && j === 2
         return b || selected
           ? arrow(x, y, x + 14 * cos(a), y - 13 * sin(a), selected ? O : C, selected ? 3 : 1.6)
           : dot(x, y, 1.8, D)
       }),
+    'Sample column',
+    (p) => String(1 + Math.round(9 * p)),
   ),
   176: pic(
     'Scalar potential',
     'Curl field',
-    'Rotating the gradient a quarter turn gives flow along contour lines. Follow the neighboring counter-rotating cells.',
-    (b) =>
+    'Shift this regular test pattern. The flow follows contours around each bright peak and turns the opposite way around each dark hollow.',
+    (b, p) =>
       grid(14, 7, (i, j) => {
         const x = 20 + i * 15,
           y = 22 + j * 16,
-          a = (i * pi) / 6,
+          a = (i * pi) / 6 - p * pi,
           d = (j * pi) / 6
         return b
-          ? arrow(x, y, x + 12 * sin(a) * cos(d), y - 12 * cos(a) * sin(d), C, 1.4)
+          ? arrow(x, y, x + 11.25 * sin(a) * cos(d), y - 12 * cos(a) * sin(d), C, 1.4)
           : rect(x - 6, y - 7, 14, 15, color(0.5 + 0.48 * sin(a) * sin(d)))
       }),
+    'Potential phase',
+    (p) => Math.round(180 * p) + '°',
   ),
   177: pic(
     'One octave',
@@ -522,20 +572,32 @@ export const motion: Plates = {
   179: pic(
     'White noise',
     'Minimum spacing',
-    'Both panels have the same point count. Suppressing close neighbors reduces clumps and holes.',
-    (b) => dots(b),
+    'Increase the minimum gap between samples. Both panels keep 88 points, but rejecting close neighbors breaks up clusters.',
+    (b, p) => dots(b ? p * 11 : 0),
+    'Minimum gap',
+    (p) => (11 * p).toFixed(1) + ' units',
   ),
   181: pic(
     'Cartesian grid',
     'Radius and angle',
-    'Each column becomes a spoke. Follow the highlighted column to its spoke and the horizontal rows to concentric rings.',
-    (b) =>
-      b
+    'Choose a column to highlight its matching spoke. The last column wraps back beside the first, and rows become concentric rings.',
+    (b, p) => {
+      const selected = Math.round(p * 13)
+      return b
         ? loop(7, (i) => dot(120, 70, 7 + i * 8, V, 1.2)) +
-          loop(14, (i) =>
-            group(120, 70, line(0, 0, 0, -56, i === 5 ? C : S, i === 5 ? 3 : 1.4), 1, (i * 360) / 14),
-          )
-        : grid(14, 7, (i, j) => rect(20 + i * 14, 22 + j * 14, 12, 12, i === 5 ? C : V)),
+            loop(14, (i) =>
+              group(
+                120,
+                70,
+                line(0, 0, 0, -56, i === selected ? C : S, i === selected ? 3 : 1.4),
+                1,
+                (i * 360) / 14,
+              ),
+            )
+        : grid(14, 7, (i, j) => rect(20 + i * 14, 22 + j * 14, 12, 12, i === selected ? C : V))
+    },
+    'Column',
+    (p) => String(1 + Math.round(p * 13)) + ' · ' + Math.round((Math.round(p * 13) * 360) / 14) + '°',
   ),
   182: pic(
     'Hard floor cut',
@@ -606,14 +668,33 @@ export const motion: Plates = {
   186: pic(
     'Unmasked lamp',
     'Grating cookie',
-    'A striped texture carves a repeating pattern out of the projected light.',
-    (b) =>
-      lamp(120, 19) +
-      solid('M120 27L37 115H203Z', '#ffb65138') +
-      rect(37, 111, 166, 10, O) +
-      (b
-        ? loop(6, (i) => line(49 + i * 26, 110, 49 + i * 26, 121, B, 10) + rect(90 + i * 11, 52, 6, 7, B))
-        : ''),
+    'Add dark bars to the light texture. Each one suppresses a wider stripe on the floor as the beam spreads.',
+    (b, p) => {
+      const bars = 1 + Math.round(p * 8),
+        period = 166 / bars
+      return (
+        lamp(120, 19) +
+        solid('M120 27L37 115H203Z', '#ffb65138') +
+        rect(37, 115, 166, 8, O) +
+        (b
+          ? rect(78.5, 67, 83, 8, O, 0) +
+            loop(bars, (i) => {
+              const x = 37 + (i + 0.25) * period,
+                mask = 120 + (x - 120) / 2
+              return (
+                solid(
+                  'M' + mask + ' 71L' + x + ' 115h' + period / 2 + 'L' + (mask + period / 4) + ' 71Z',
+                  B,
+                ) +
+                rect(x, 115, period / 2, 8, B, 0) +
+                rect(mask, 67, period / 4, 8, B, 0)
+              )
+            })
+          : '')
+      )
+    },
+    'Dark bars',
+    (p) => String(1 + Math.round(8 * p)),
   ),
   187: pic(
     'Emissive specks',
@@ -663,13 +744,13 @@ function perlin(x: number) {
     f = u ** 3 * (u * (6 * u - 15) + 10)
   return 2 * ((1 - f) * u * (noise(i) * 2 - 1) + f * (u - 1) * (noise(i + 1) * 2 - 1))
 }
-function dots(spaced: boolean) {
+function dots(gap: number) {
   const pts: number[][] = []
   let s = ''
   for (let i = 0; pts.length < 88 && i < 600; i++) {
     const x = 20 + 200 * noise(i),
       y = 14 + 112 * noise(i + 701)
-    if (spaced && pts.some(([a, b]) => Math.hypot(a - x, b - y) < 11)) continue
+    if (gap && pts.some(([a, b]) => Math.hypot(a - x, b - y) < gap)) continue
     pts.push([x, y])
     s += dot(x, y, 2.4, C)
   }

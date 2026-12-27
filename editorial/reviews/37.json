@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "3401ef5e018de9c34bd30e8726dcd87349d8eb4d08b6710d6456cbb2bee1ccc4",
       "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Broad and sharp highlights alternate on the fittings with constant camera and metalness. The indirect-only pass keeps environment reflections visible.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

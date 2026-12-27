@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "c1a0103be1e62f42de015e79847fe605a4dc0bca22dab1461426a0d5663152a4",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The same cuff and sleeve give stable landmarks, and the change in elbow volume is visible without magnification.",
+      "version": 1,
+      "fingerprint": "0126e9034727d6659dd0e5e842c641157b73effbf0d42c74cb698c4fa90daf32",
+      "reviewed": "2026-12-27"
     }
   }
 }

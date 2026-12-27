@@ -1,3 +1,4 @@
+import { findExperiment, experiment } from '../src/temple/experiments'
 import { scenes } from '../src/worlds/lessons'
 import { coverage } from '../src/coverage'
 import { mkdirSync, writeFileSync } from 'node:fs'
@@ -25,6 +26,7 @@ export function exportCatalog(origin: string) {
         lab: !!demos[t.id],
         materialLab: !!surfaces[t.id],
         sceneLab: !!scenes[t.id],
+        engineLab: !!findExperiment(t.id),
         art: !!t.study,
         video: !!video[t.id],
       },
@@ -35,7 +37,24 @@ export function exportCatalog(origin: string) {
     const p = plates[t.id],
       d = demos[t.id],
       v = video[t.id]
+    const key = findExperiment(t.id)
+    const lab = key && experiment(key)
     const entry = {
+      engineLab: lab && {
+        url: site + '/studio/#' + key,
+        title: lab.title,
+        method: lab.method,
+        exercise: lab.tryIt,
+        signal: lab.signal,
+        parameters: lab.axes.map(([name, min, max, step, initial, unit]) => ({
+          name,
+          min,
+          max,
+          step,
+          initial,
+          unit,
+        })),
+      },
       ...summary(t),
       explanation: t.guide,
       sections: t.chapters,

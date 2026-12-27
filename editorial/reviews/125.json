@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both white centers read 1.0 after clipping. The radiance values distinguish the lamp at 16.0 from the unchanged paper at 1.0.",
+      "reason": "The two stored values remain readable beneath the square and lamp as the displayed brightness changes.",
       "version": 1,
-      "fingerprint": "8e26276c2c64a6b25bbccb76fdd003399cef4348778a591857fe43696f155ce2",
+      "fingerprint": "a48e069b6e76dd5812869e8a9d7519fc497a5ec63581570001f2b8661de37299",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "LearnOpenGL’s PBR and HDR section covers the Radiance format and preservation of bright environment values. Its specular chapter shows how that environment becomes a reflection source.",
       "version": 1,
       "fingerprint": "ee440716d14ac49f962f2011623a3ef34e694d50c41fe7b2bec70ea34c596dc9",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The panoramic layout places a small bright sun and dark detailed foreground in a single view. The caption separates the display preview from HDR lighting data.",
+      "version": 1,
+      "fingerprint": "0c1129e65bab844a6b3c54a73b5de246c78af0db90ca060d00285b63306b1836",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Reducing exposure by four stops darkens both clipped patches together. The lamp stored at 16 still reaches white, exposing the lost radiance information.",
+      "version": 1,
+      "fingerprint": "d5573e8970ecb97d93022fcf157ba0e69b9d8b427806cb246b4db0cd445744bc",
       "reviewed": "2026-12-27"
     }
   }

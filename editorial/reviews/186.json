@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The lamp and cone remain fixed. Six mask marks correspond to six dark gaps in the previously continuous illuminated strip.",
+      "reason": "Each dark interval on the texture aligns with a wider gap in the floor lighting. The unrestricted beam provides a fixed reference.",
       "version": 1,
-      "fingerprint": "aed14261dd65a917af8f13886e63c08ecc0bafc8aef525c52b5cedd063150fec",
+      "fingerprint": "41e687da89d5825260af9dfb781f7b825bdb8f722930b1853072d0261f1ad5d7",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,13 @@
       "reason": "Unity’s spotlight cookie guide explains preparing a grayscale projection texture. Epic’s Light Functions describes the broader material-driven filtering of light intensity.",
       "version": 1,
       "fingerprint": "02b9adcb140125fd89745ad5c76665a2a2a9a4f3ae8319a364a15efa4564772f",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Increasing the number of bars subdivides the same lit footprint into finer projected bands. Their width doubles between mask and floor in this geometry.",
+      "version": 1,
+      "fingerprint": "b11376c1a556a6ae7b30cf92ee3b6de614b17b38f32a245d0c0230d4550911d5",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The two similar disks gain a ring and a cross with strong lightness contrast, offering a distinction that survives without hue.",
+      "reason": "The left targets become identical in hue at the end of the range. On the right a dark ring and light cross survive that change.",
       "version": 1,
-      "fingerprint": "11f5b6b7481874f5c091a8323638dd41d73dd83d5a51f4d6ca7b225d994b118b",
+      "fingerprint": "0ebe2c7f507de55da08f22c13676c3917497787cb04336386ae84ea23d612774",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "The Game Accessibility Guidelines resource points to the fixed-color warning. Xbox guideline 102 gives contrasting symbol and configurable color examples. The illustrated pair is a design comparison.",
       "version": 1,
       "fingerprint": "d81f0e839eaacfe862b0200815802c9ca9ca17cfdaf0d8eb8185ccc133861a32",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The painted ring and cross stay legible against similar cloth colors at phone width. The image illustrates redundant cues without simulating a diagnosis.",
+      "version": 1,
+      "fingerprint": "39d16758845536ce5b0c44bab1f88e75b5a5782a386fe8adab024d7e9dc7c248",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Hue similarity removes color separation to test redundant symbols and brightness. The control explicitly avoids predicting the perception of any specific viewer.",
+      "version": 1,
+      "fingerprint": "60bd073f749550c16f3165cd3cc98c1eb4fe737f9406c4ef220669608a6c74f4",
       "reviewed": "2026-12-27"
     }
   }

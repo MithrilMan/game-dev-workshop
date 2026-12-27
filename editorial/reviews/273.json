@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "76fe5592f689acfee4ad35ee9ed3dd3fb857b4a2a781109b20097cd91b78c069",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The rim and spokes simplify separately across three readable wheel silhouettes. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "6e446c6e8b92e20b7b87e177857374457a8b56221e56df2477e6c76bfa343b0f",
+      "reviewed": "2026-12-27"
     }
   }
 }

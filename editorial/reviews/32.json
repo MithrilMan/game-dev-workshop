@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "b79a26416894855dac1415597257733b84ef50e66d726da685fd3440b9d5dd2a",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "All six silhouettes retain independent margins at 320 px. Empty space is presented as layout, with filtering explained separately.",
+      "version": 1,
+      "fingerprint": "97ba306baf7b2d872a3614d24980cffe995eb506b32e8eba27716a4142c690fb",
+      "reviewed": "2026-12-27"
     }
   }
 }

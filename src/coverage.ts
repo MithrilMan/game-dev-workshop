@@ -1,3 +1,4 @@
+import { findExperiment } from './temple/experiments'
 import { scenes } from './worlds/lessons'
 import { readings, video, type Term } from './catalog'
 import { plates } from './illustrations'
@@ -13,6 +14,7 @@ export function coverage(t: Term) {
     slider: !!p?.control,
     lab: !!demos[id],
     materialLab: !!surfaces[id],
+    engineLab: !!findExperiment(id),
     sceneLab: !!scenes[id],
     three: !!(surfaces[id] || scenes[id]),
     art: !!t.study,

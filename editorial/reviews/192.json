@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "b13b0f607808bc8621ed4ec50dfc86e1412a8f9ef9cd99d1b2af73738d92b730",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "A visible impact near the corner, central pivot, curved arrow and straight arrow distinguish spin from translation without implying deformation.",
+      "version": 1,
+      "fingerprint": "f932ffcbb3880995f6e9ed0e6abd42a510a8226020af9afd1866c9f83cb8e0a0",
+      "reviewed": "2026-12-27"
     }
   }
 }

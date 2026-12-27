@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "a41bce0c5e1ff1383afac52040ebe8a2529cd9b1991ace1a91c5d14d3ac12f7d",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Individual leaf outlines, stems and rotations remain obvious against the dark pavement at phone size.",
+      "version": 1,
+      "fingerprint": "d7e6b17b9675eb952f09ff58aec5550b6a23d354aee3961ebab2cfd369e1e4f3",
+      "reviewed": "2026-12-27"
     }
   }
 }

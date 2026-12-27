@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "daccfb1c3875f2997102f6eefa312fc17c40fe549b836ebbc6f8cca4a644a738",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Three impact sites on different steps mark events along one path. The note presents CPU simulation as a use case, since a still cannot reveal the processor.",
+      "version": 1,
+      "fingerprint": "44a172983c6140af60e7c223d34440093ef37f610c67263a4f5e58feefd4574a",
+      "reviewed": "2026-12-27"
     }
   }
 }

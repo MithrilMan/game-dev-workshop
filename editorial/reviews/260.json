@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "c1dee3b57eaf1816336eb3d316b00dd14fe67faf1e7c1cc61a98dcfa094b5cd9",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The diagonal fabric edge separates yellow sample positions in the central cells. Several clear four-dot groups survive the crop. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "b1dbe65a97d749e77a820c719066e9c0d7338be51c1bf79ea0f83a6f53bb90a9",
+      "reviewed": "2026-12-27"
     }
   }
 }

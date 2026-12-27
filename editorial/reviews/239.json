@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "c288153dcb75e79c7934e841e904bb1e22b8598a920b14d9f82d598b6845a787",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The bright empty arch contrasts with readable interior masonry. The instruction clearly describes a possible next moment. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "fb76153d322781b933b757179e74db78a9a31e38677b36fcebc97c4c3713ef02",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -29,6 +29,20 @@
       "version": 1,
       "fingerprint": "ef1efd2e4983d3399434971c3725f4f9691a04609dc323716fc41703ccc8fe7a",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The crosshair remains distinct against the exaggerated low-resolution explosion. The caption separates scene and UI scale. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "f0f6c6c0278c420a542c325738ade5f1cafaa4b8a7a33a0a2ecbf752be3241c1",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Scale reduces the internal target dimensions. The side-by-side reference stays full size. The lesson identifies manual scaling and avoids a performance claim.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

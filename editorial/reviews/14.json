@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "186ddc85f8f3ef46a46d1e6ad3d5273d9fe04df56a5400f6b0a5d1954ca4b1e0",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "At 320 px the dark surround extends beyond the gold silhouette and leaves the interior decoration unstroked, illustrating the intended shell coverage.",
+      "version": 1,
+      "fingerprint": "fdb330589eedeb0a97bccea547b265f823fa35bf10d03417af117bceac0f1755",
+      "reviewed": "2026-12-27"
     }
   }
 }

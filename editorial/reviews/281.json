@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Across the same colored surface, subdivisions progress from dense cyan groups to sparse purple groups only in the view-dependent version.",
+      "reason": "The uniform triangular reference contrasts with finer subdivision on the near side and coarser patches on the far side.",
       "version": 1,
-      "fingerprint": "af4041f7f37ccc7c4adc786ba83a79cfca10877f9a02b23abcbef2bdf9dcae05",
+      "fingerprint": "74a3bcbdf0f8245acc9f575e4fa87c840dfd2bb8a6a4671480463be248c098be",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Epic’s Nanite overview explains how import builds triangle clusters and views select detail. The technical guide adds minimum residency and streaming constraints that limit what can appear immediately.",
       "version": 1,
       "fingerprint": "708d46885c61151c159f99087147ca3bd9458632e3c10f893b872f0709976665",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The same view contains dense and coarse overlays with clear visual anchors in the foreground and background. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "a97ed371f9f86cb7d09f4bb29e3886266cab3fa9b4a5476efaf4f332dd42c4cb",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Increasing projected detail demand refines near regions first. The discrete subdivisions illustrate scale selection rather than engine cluster counts.",
+      "version": 1,
+      "fingerprint": "cd1b9246b603c84011fedf0712838481a04d8e5e4c74d112f5f555b393a13b31",
       "reviewed": "2026-12-27"
     }
   }

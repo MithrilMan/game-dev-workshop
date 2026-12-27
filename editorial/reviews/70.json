@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "fba481462651595c202dbaf0c3a96e2f6782e9ae5687fadca5813dbead4e7c35",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The progression from dark base to pale summit and distinct elevation steps read together at 320 px as a relief interpretation.",
+      "version": 1,
+      "fingerprint": "00d9fa251ac6ba108f97cb560c765138cf293a2ec1186c0298254718c53cf09d",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "59c6f0523a7b34c748ffc24badbd31f54d08e699941d28fa74abf5adced3de94",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "A bright diagonal through dark air connects a narrow window to a lit page. The visible shaft is distinct from the pool of light below.",
+      "version": 1,
+      "fingerprint": "ccd0b86d8c07efaebf2876840d75dba60abd21e8a440e1827f3f4d3472ec8699",
+      "reviewed": "2026-12-27"
     }
   }
 }

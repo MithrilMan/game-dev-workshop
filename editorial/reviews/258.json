@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "7f5e28a99311c78f9c8b22d2476c0097c1b8c55365c4c07c5d4fdbf60a985e71",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The shift from noisy to clean metal crosses the same teapot. The fine motif remains visible as a detail-preservation test. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "3f451a961b86f7a7bf551debd326bf98552001b6c80405517d2b134bd04cc201",
+      "reviewed": "2026-12-27"
     }
   }
 }

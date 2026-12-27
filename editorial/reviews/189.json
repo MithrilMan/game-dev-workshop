@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "0c7e61dd7f5b5574e0eaf7a0cd03d88245890b532c06d096be60e6eb0e716650",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The transparent cube, inner plane and separate density slice make the third coordinate legible. The inset is an illustrative section, not measured data.",
+      "version": 1,
+      "fingerprint": "19baea6eca8280009cddd291b5e7bb79a4a67d99c3159f8ed80bf64a40f8843d",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "cf5540bf094de433bf9c3be3a6a1f4a7ac612e8b8c772bbcfd27ba66b692c265",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Detailed foreground architecture contrasts with provisional volumes at the far bank, illustrating partial mesh residency. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "cf0a1d276617286ace9a3e680a3507acb6fdf341b84d5b514883ef6d26679065",
+      "reviewed": "2026-12-27"
     }
   }
 }

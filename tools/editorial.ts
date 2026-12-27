@@ -21,6 +21,14 @@ const directory = 'editorial/reviews'
 const read = (path: string) => readFileSync(path, 'utf8').replaceAll('\r\n', '\n')
 const sha = (v: unknown) => createHash('sha256').update(JSON.stringify(v)).digest('hex')
 const scriptDigest = (...scripts: string[]) => sha(scripts.map((p) => read('src/' + p)))
+const workshop = sha([
+  scriptDigest(
+    ...readdirSync('src/temple')
+      .sort()
+      .map((f) => 'temple/' + f),
+  ),
+  createHash('sha256').update(readFileSync('public/art/temple.glb')).digest('hex'),
+])
 const settings = scriptDigest('settings.ts')
 const plateCode = scriptDigest('Diagram.tsx')
 const labCode = scriptDigest('Lab.tsx', 'filters.ts', 'simulation.ts')
@@ -39,7 +47,7 @@ const assets = readdirSync('public/studies')
 const renders = sha(
   readdirSync('public/art')
     .sort()
-    .filter((f) => !f.startsWith('observatory'))
+    .filter((f) => f.endsWith('.webp') && !f.startsWith('observatory'))
     .map((f) => sha(readFileSync('public/art/' + f))),
 )
 type Decision = {
@@ -111,6 +119,7 @@ function report(t: Term) {
     prose: [t.title, t.aliases, t.intro, t.guide, t.chapters, t.use, t.limit, t.related],
     references: [readings(t), video[id]],
     drawing: p ? [plateCode, diagram] : null,
+    workshop: facts.engineLab ? workshop : null,
     presentation: articleCode,
     art: [image, t.study],
     behavior: facts.interactive

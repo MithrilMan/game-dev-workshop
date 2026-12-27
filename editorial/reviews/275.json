@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "a5f228ba5b882ff6874e499838f642d706feec3939805a902c9354cd90a140ec",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The camera and lit footprint distinguish a plan view of the frustum from a visibility test through foliage. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "b07b76704c95e60658401ca95392efbe53758b6be16b48ca7547e1d039fa940d",
+      "reviewed": "2026-12-27"
     }
   }
 }

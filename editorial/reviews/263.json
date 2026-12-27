@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "46ff71d4cfd8371ab38e5cc121cd5babd8adbbf251445326ef2490a4a93549a5",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Bright diagonal ropes and fine vertical supports stand apart against the dark gorge. The caption frames temporal behavior as a prediction. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "8f14c10a40328a04f5f09a26b0c34e3bcf2835d37f1a22799ed26e9a7ae06d05",
+      "reviewed": "2026-12-27"
     }
   }
 }

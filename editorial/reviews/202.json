@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The wall masks the body but leaves the head visible in scene depth. The separate buffer shows the complete silhouette in the same position.",
+      "reason": "The wall masks the actor in scene depth while the separate silhouette stays intact, including when the wall covers the head.",
       "version": 1,
-      "fingerprint": "9a87c14b61f3ee25e9ecce0471494ebd49d5613324e6a280c08e7482a9eb431e",
+      "fingerprint": "fcd5afd978c3b78803488bd441fa3e4974f90908d1330c5e775665fea44f4b62",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,27 @@
       "reason": "Epic’s Custom Depth section describes the additional depth pass for selected objects. LearnOpenGL’s depth-buffer comparison explains the visible surface in the ordinary pass and the need for separate data.",
       "version": 1,
       "fingerprint": "8157829def87d083b2055f7ecdde719ae8044f0d95b9a22a2a65783b99a6443b",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "An uninterrupted lid and a cyan overlay across the foreground rock separate normal visibility from a possible depth-based effect.",
+      "version": 1,
+      "fingerprint": "6bbc88a0f0520c12a7fa9d251464e271a1ce8e4c5fd55aa5b3ac6ffdd4854c65",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Raising the wall reveals where a comparison can recover a hidden character. The wall is deliberately excluded from the custom pass.",
+      "version": 1,
+      "fingerprint": "9b835813c6e762c35e081929c375ddf605a2a0e87d156825b6dec2f9e048b400",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "The collectible-only depth view discards masonry. Its projected footprint provides the source for the expanded outline.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
       "reviewed": "2026-12-27"
     }
   }

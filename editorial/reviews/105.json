@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The incoming rays stay parallel above the wave and collect into three distinct bright patches below the curved surface.",
+      "reason": "Parallel arrivals separate into three converging bundles under wave crests. At maximum steepness each group ends in one bright patch.",
       "version": 1,
-      "fingerprint": "c87720a20d4670cae68f4b0d8b5b7565ce10ac242c90f846cc8f3e9496ed3488",
+      "fingerprint": "452a5bf624322ab3100d34b313389375ca920474f860317c334a0886634b8262",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,13 @@
       "reason": "GPU Gems chapter 2 explains ray concentration from curved reflecting or refracting surfaces. NVIDIA’s ray-guided water caustics article compares sparse sampling and caustic mesh approaches.",
       "version": 1,
       "fingerprint": "5c81ca583b62648c38251ae9ad5cbbef852187583da1bc23460e3258ac9bc88e",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Steepening the surface concentrates a fixed number of rays into narrower regions. The idealized lens model illustrates concentration without solving refraction.",
+      "version": 1,
+      "fingerprint": "f8c2a1b85c812bfcbb68924c80813cab6874046a170a4a04026158d1f7547cdd",
       "reviewed": "2026-12-27"
     }
   }

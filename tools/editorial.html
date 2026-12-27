@@ -218,7 +218,7 @@
                   r.facts.proseWords + ' words',
                   r.facts.sourceCount + (r.facts.sourceCount === 1 ? ' source' : ' sources'),
                   r.facts.sourceHosts + (r.facts.sourceHosts === 1 ? ' host' : ' hosts'),
-                  ...['diagram', 'slider', 'lab', 'materialLab', 'sceneLab', 'video', 'imagegen'].filter(
+                  ...['diagram', 'slider', 'lab', 'materialLab', 'sceneLab', 'engineLab', 'video', 'imagegen'].filter(
                     (k) => r.facts[k],
                   ),
                 ].join(' · '),

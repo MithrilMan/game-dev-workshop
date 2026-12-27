@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "d0cf6774b0840a7e7afb7f288cce4afcf745bba438d2aaf22c0c03b2847836a4",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The terrain reads at two scales, from rolling uplands to local grass patches. Presented as a visual analogy, without claiming a noise algorithm from appearance.",
+      "version": 1,
+      "fingerprint": "24afc242b5cb018b047d6796fbd1813828619e4aaee876c86d5ce503c1b36129",
+      "reviewed": "2026-12-27"
     }
   }
 }

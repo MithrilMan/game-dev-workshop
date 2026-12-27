@@ -29,6 +29,20 @@
       "version": 1,
       "fingerprint": "920a890b3db0ad31fb9af75bcf53f5362cab4c55501d2609e647e938db38819c",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "One dominant beam, a distinct blocker and a readable cast shadow establish the direct path at small size.",
+      "version": 1,
+      "fingerprint": "ccf9df12773f8f8d552d90033ea0e4a39384b50732c4009fbb8fc1ba2b50518e",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Changing the sun azimuth moves both the illuminated planes and the cast shadows. Isolate removes the ambient contribution.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

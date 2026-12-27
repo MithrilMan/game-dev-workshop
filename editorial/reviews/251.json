@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The gold sample at the depth step is the first point beyond the stored profile. Later samples disappear in the stopped trace.",
+      "reason": "The depth profile and sample dots share a downward depth axis. A gold marker identifies the first crossing when present.",
       "version": 1,
-      "fingerprint": "57b7135fcc5982b4af0f71a98eec6b12ad16c35765874e02cc0bb06236515ff3",
+      "fingerprint": "a2db045591f57250c01fbdb47b17e01487628321b2377bebdd53765b4a4ee557",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "McGuire and Mara discuss depth crossings, finite surface thickness and missing offscreen data. Epic’s Lumen technical details and SSGI overview show why another scene representation can be needed.",
       "version": 1,
       "fingerprint": "4b2d1ac78d7a1b6a7fe1f24b839b8a683082b6d4eaf4a5fda24b9373d81ee38d",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The visible source and bright reflection are near opposite edges. The crop experiment illustrates missing screen data without attributing the painting to a tracing algorithm. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "182140e18b95924bedc5b4514716244812203aa70fd609ec5b24e9653ce93a1b",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Tilting the ray changes a miss into a hit and moves the stopping point to an earlier step. Only the displayed depth profile is queried.",
+      "version": 1,
+      "fingerprint": "6ab6eb527585bd4870b6efd39059c5e47ff70f05c323b18af3eb6301132691c6",
       "reviewed": "2026-12-27"
     }
   }

@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "bb468a0c45fadff7d375f27df2b908f691c36a20e54daf25b1052ffc0bcdf4bf",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "At phone size the edge of the card and two stone plinths separate a volumetric fir from its pictured substitute.",
+      "version": 1,
+      "fingerprint": "79e8d6c4e5ecccc23fc70741a793f657cc9dd0955dc4064b9cc1486684b796cb",
+      "reviewed": "2026-12-27"
     }
   }
 }

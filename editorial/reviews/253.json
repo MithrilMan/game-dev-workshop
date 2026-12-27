@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Depth bands preserve the tree, crate and ridge outlines. The foreground crate is brightest and the farther trunk has the same value as its branches.",
+      "reason": "Tree, ground and crate silhouettes occupy matching positions in the color view and the three-level depth visualization.",
       "version": 1,
-      "fingerprint": "3044abf2579ed055819bc28c51baa8c14ac0d1f85605561c6070f45f58ab2b6a",
+      "fingerprint": "b54902a15207898d9c21b030e7aa102675777cb871b55d13c47b00abd6d447b3",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,27 @@
       "reason": "LearnOpenGL explains the stored fragment test and its SSAO example illustrates later use. Unity’s URP walkthrough reconstructs world positions from screen coordinates and depth. Bright-near is the diagram’s display convention.",
       "version": 1,
       "fingerprint": "ac3cccaa35cb2b38a5ad54b10185cab3947a70c34a63319f0feff774949dbdb8",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The gate, trees and tower maintain a readable three-step brightness order without ordinary material colors. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "60ef4db5d057927d2488175ed443b1a04e4795c92c16e077a4304b09c6f7ac48",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Sliding the nearer crate across the tree replaces only covered depth samples. The single shade per object is a deliberate simplification.",
+      "version": 1,
+      "fingerprint": "3a9c4976e8eb5799d0b82993f51ed4445fdab00e5fc45aac453b51b4b93ed48f",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Compare shows reconstructed axial depth beside perspective depth. Near and far clips, plus the display exponent, change the visible depth distribution.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
       "reviewed": "2026-12-27"
     }
   }

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "73336a3f84ab72e231a1d828c794512b9b23e5a253fb5b3f786ad6e77ccdcdc4",
       "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "The distant arch loses contrast through a longer optical path than the foreground guard. This experiment isolates fog attenuation from a full sky model.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

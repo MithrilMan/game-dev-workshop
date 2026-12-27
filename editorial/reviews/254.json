@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The ring in the lit highlight corresponds to the same position in the albedo, varying normal field and roughness maps.",
+      "reason": "The ring on the shaded sphere corresponds to the same relative position in the albedo, normal and roughness views.",
       "version": 1,
-      "fingerprint": "942cf9114594971835e38948451a6ab4893814324a2b35b2cdd7972e89462427",
+      "fingerprint": "e12643eef06888fea9bd943702810e418c89e241e82e19d02b2376e25efabc2a",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "LearnOpenGL’s deferred geometry pass motivates multiple attributes per pixel. Unity’s URP layout identifies albedo, normal, smoothness and optional additional buffers, showing why packing is implementation-specific.",
       "version": 1,
       "fingerprint": "b366745b4f61f67acfe2332562a11185890276e66cbd6590d85ab89f9ffb338a",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "A single shield perimeter and central medallion make it easy to compare the material and normal-style representations. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "14d8199371a31f8e0d610ba009f0aa2484a8600b14f2eadfc2f433051d2656bb",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Moving across the sphere changes the normal under the marker while base color and roughness remain fixed, distinguishing orientation from material values.",
+      "version": 1,
+      "fingerprint": "c12c9b443e98273c227a7d860fac4b545d4c2e4e07d5b3f50169a1e8b7fcfe84",
       "reviewed": "2026-12-27"
     }
   }

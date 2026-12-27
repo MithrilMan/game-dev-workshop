@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "c024c06310596624ae5a774aa8ba29419aa46a6496c07e61a8caa5b74a4eafc3",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "A distinct grille silhouette on the floor gives a concrete test for stale lighting when the gate moves.",
+      "version": 1,
+      "fingerprint": "0136663771fe544f348633e81e2339377b654c23e40e85a5555ec275caa123a9",
+      "reviewed": "2026-12-27"
     }
   }
 }

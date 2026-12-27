@@ -61,13 +61,6 @@ const bricks = (k: number) =>
     k,
     loop(40, (i) => dot(30 + noise(i) * 177, 20 + noise(i + 31) * 99, 1 + noise(i * 8) * 5, '#64452a')),
   )
-const leaf = (x: number, y: number, k = 1) =>
-  group(
-    x,
-    y,
-    solid('M0 26Q-35 5 0 -29Q35 5 0 26', G) + path('M0 34V-20M0 0L9 -6M0 14L-11 5', '#298579', 1.6),
-    k,
-  )
 export const materials: Plates = {
   33: pic(
     'Warm environment',
@@ -101,8 +94,9 @@ export const materials: Plates = {
   35: pic(
     'Photographed wall',
     'Base color only',
-    'Removing the shadow preserves the brick colors when a new light moves across the wall.',
-    (b) => bricks(0) + (b ? '' : solid('M16 17H219L16 118Z', '#111326ac')),
+    'Darken the cast shadow on the photograph. The corresponding bricks in the base color map keep their values.',
+    (b, p) => bricks(0) + (b ? '' : alpha(p, solid('M16 17H219L16 118Z', '#111326dd'))),
+    'Shadow strength',
   ),
   36: pic(
     'Painted insulator',
@@ -213,29 +207,39 @@ export const materials: Plates = {
   45: pic(
     'One projection',
     'Three projections',
-    'Projecting from above stretches the sides. Axis weights give each face its own projection.',
-    (b) =>
-      box(120, 68, 2.4) +
-      loop(
-        6,
-        (i) =>
-          line(77 + 8 * i, 53 + 4 * i, 120 + 8 * i, 31 + 4 * i, D, 2) +
-          (b
-            ? line(70, 50 + i * 8, 119, 75 + i * 8, C, 2) + line(121, 75 + i * 8, 170, 50 + i * 8, O, 2)
-            : line(78 + 8 * i, 54 + 4 * i, 78 + 8 * i, 97 + 4 * i, D, 2)),
-      ),
+    'Increase the stripe count. A top projection alone stretches down one side and leaves the other blank. Separate side projections keep the spacing.',
+    (b, p) => {
+      const count = 3 + Math.round(7 * p)
+      return (
+        box(120, 68, 2.4) +
+        loop(count, (i) => {
+          const d = (50 * (i + 0.5)) / count
+          return (
+            line(70 + d, 44 + d / 2, 120 + d, 19 + d / 2, D, 2) +
+            (b
+              ? line(70, 44 + d, 119, 69 + d, C, 2) + line(121, 69 + d, 170, 44 + d, O, 2)
+              : line(70 + d, 44 + d / 2, 70 + d, 95 + d / 2, D, 2))
+          )
+        })
+      )
+    },
+    'Stripe density',
   ),
   46: pic(
     'Three grayscale masks',
     'One RGB texture',
-    'Occlusion goes into red, roughness into green and metalness into blue in this packing convention.',
-    (b) => {
+    'Adjust roughness in the left half of the middle mask. Only green changes in the packed pixels. Red carries occlusion and blue carries metalness.',
+    (b, p) => {
       const size = b ? 17 : 10
       return loop(b ? 1 : 3, (i) => {
         const cx = b ? 120 : 46 + i * 74
         return (
           grid(6, 6, (x, y) => {
-            const channels = [x === 0 || y === 0 ? 48 : 255, x < 3 ? 64 : 208, y < 3 ? 255 : 0]
+            const channels = [
+              x === 0 || y === 0 ? 48 : 255,
+              x < 3 ? Math.round(255 * p) : 208,
+              y < 3 ? 255 : 0,
+            ]
             const pixel = b ? channels : Array(3).fill(channels[i])
             return rect(
               cx + (x - 3) * size,
@@ -249,32 +253,43 @@ export const materials: Plates = {
         )
       })
     },
+    'Left patch roughness',
   ),
   47: pic(
     'Dense source',
     'Baked normals',
-    'Projection rays sample a high ridge. The target mesh stores orientation as colors along a flat face.',
-    (b) =>
-      relief(24) +
-      loop(13, (i) => {
-        const x = 27.5 + i * 15
-        const phase = ((x - 20) * pi) / 25
-        return b
-          ? rect(x - 7.5, 115, 15, 13, encodedNormal((24 * pi * sin(phase)) / 25), 0)
-          : arrow(x, 115, x, 83 - 24 * cos(phase), C, 1)
-      }) +
-      line(20, 114, 220, 114, O),
+    'Increase the number of samples across the flat target. Each ray records the ridge orientation in one texel. Sparse samples can miss entire slopes.',
+    (b, p) => {
+      const n = 4 + Math.round(p * 26)
+      const w = 200 / n
+      return (
+        relief(24) +
+        loop(n, (i) => {
+          const x = 20 + (i + 0.5) * w
+          const phase = ((x - 20) * pi) / 25
+          return b
+            ? rect(x - w / 2, 115, w, 13, encodedNormal((24 * pi * sin(phase)) / 25), 0)
+            : arrow(x, 115, x, 83 - 24 * cos(phase), C, 1)
+        }) +
+        line(20, 114, 220, 114, O)
+      )
+    },
+    'Bake resolution',
+    (p) => 4 + Math.round(p * 26) + ' texels',
   ),
   48: pic(
     'Paint over metal',
     'Dust on top',
-    'Three layers meet at a worn edge. The upper dust mask covers both paint and exposed metal.',
-    (b) =>
+    'Increase dust coverage. The upper mask crosses the worn edge and covers both paint and exposed metal without moving their boundary.',
+    (b, p) =>
       rect(26, 35, 188, 77, S, 4) +
       solid('M27 35H160L144 68 155 79 120 112H27Z', V) +
       (b
-        ? loop(130, (i) => dot(26 + 187 * noise(i), 36 + noise(888 + i) ** 2 * 50, 1 + noise(i + 5) * 3, O))
+        ? loop(Math.round(p * 170), (i) =>
+            dot(30 + 180 * noise(i), 39 + noise(888 + i) ** 2 * 68, 1 + noise(i + 5) * 3, O),
+          )
         : ''),
+    'Dust coverage',
   ),
   49: pic(
     'Regular bands',
@@ -421,12 +436,17 @@ export const materials: Plates = {
     'Glow',
   ),
   59: pic(
-    'Textured card',
+    'Soft alpha mask',
     'Alpha cutout',
-    'The discarded pixels reveal the grid through the rectangular corners around the leaf.',
-    (b) =>
+    'Raise the cutoff. Pale mask values survive longer than the gray ones. Each output sample either shows green or reveals the grid.',
+    (b, p) =>
       grid(10, 6, (x, y) => rect(30 + 18 * x, 16 + 18 * y, 18, 18, (x + y) % 2 ? S : D, 0)) +
-      (b ? '' : rect(72, 20, 96, 99, B)) +
-      leaf(120, 65, 1.6),
+      grid(16, 18, (x, y) => {
+        const edge = 5.8 * sin((pi * y) / 16) - Math.abs(x - 7.5)
+        const value = Math.min(1, Math.max(0, 0.5 + edge / 3, y >= 10 && Math.abs(x - 7.5) < 1 ? 0.9 : 0))
+        if (b && value < p) return ''
+        return rect(72 + 6 * x, 16 + 6 * y, 6, 6, b ? G : color(value), 0)
+      }),
+    'Alpha cutoff',
   ),
 }

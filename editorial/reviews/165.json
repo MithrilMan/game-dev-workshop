@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Two approaching strokes stop short of the center. The contact drawing replaces that gap with one high-contrast radial burst without flashing.",
+      "reason": "The central gap between two incoming shapes aligns with the bright center of the high-contrast contact pose.",
       "version": 1,
-      "fingerprint": "d0b90e1c0e8100a1c8997dcfbc1e44ff17184130fb310b264f10106381c19a31",
+      "fingerprint": "0fc8206e202c129c481527918745880583d81ba90f4d77aee603e7f9e4654959",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,13 @@
       "reason": "De Andre Martin’s real-time breakdown addresses impact accents under a changing camera. VFX Apprentice covers timing. The Wick community post serves as a worked drawing example only.",
       "version": 1,
       "fingerprint": "21f089b9bd0dbdd67b7baabcffb261ebe7c36159f8bc68e969ee9f248c6ec8ba",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Expanding the impact mark increases its visual emphasis around a fixed point. Holding the frame allows inspection without flashing or changing playback timing.",
+      "version": 1,
+      "fingerprint": "6a2ebd953d1775052d786378e92f4383f43311083a5e513f4405e7cd3e178bf6",
       "reviewed": "2026-12-27"
     }
   }

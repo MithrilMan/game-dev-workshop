@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The same overlapping curved strips carry multiple fine strand marks. Their shared curvature shows how a few cards imply a fuller lock.",
+      "reason": "Five curved strips correspond to five locks with tapered strand tips. More texture detail fills gaps within the same silhouette.",
       "version": 1,
-      "fingerprint": "167e65dab5fa7f0f4ac50eb76e7185aa16707c6ea13eb31c63fc8629dcfb9b08",
+      "fingerprint": "4cef3629ee371b56c753956fb2674bc91285e620078d36284835f9f6e6217a82",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Epic’s cards and meshes guide explains card geometry, generated and groom-based deformation guides and LOD assignment. The hair overview describes the strand alternative.",
       "version": 1,
       "fingerprint": "ac7a15d7e3cc604531c5807f06c96a725f92a7f6704875330ae66100a95a15f2",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Three enlarged curved grids isolate the textured strips from the finished ponytail. Individual lock shapes read at 320 px.",
+      "version": 1,
+      "fingerprint": "c00b9ff70a05e36b60665b160bb61553bfa039a18b0e13ee0e7c9d6ac8a43b4e",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Painting two to twelve strands per card changes apparent density while the five geometry strips remain fixed, separating texture detail from geometry cost.",
+      "version": 1,
+      "fingerprint": "f963cd99b395b871d8023d7584d25a34eab713a7ccb308dd235bc77fe6c16113",
       "reviewed": "2026-12-27"
     }
   }

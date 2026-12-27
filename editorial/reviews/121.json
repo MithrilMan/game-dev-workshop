@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The two differently colored UV islands remain separated by a gutter when replaced by their distinct bright and dark lighting samples.",
+      "reason": "Both islands keep their footprints while a diagonal shadow breaks up on the coarsest grid and resolves on the finer one.",
       "version": 1,
-      "fingerprint": "cf81eee078d10f8bdf0caa737f053e23af3500bdabcab1225a8106f851dbe08b",
+      "fingerprint": "9141f68ce7a7318e1cb7fcb1891c6efb741382cfc6ffcb14d054cee317a24c30",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Epic’s Understanding Lightmapping contrasts ordinary texture coordinates with unique padded charts and explains light leaks. Blender’s bake setup identifies the required UV and image targets.",
       "version": 1,
       "fingerprint": "e89a35e4a4148b15a58abfb3eb15f9b7726e469158926c26dc316bffa069af59",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "At phone size the lit interior is distinct from the flat patches. The atlas is a packing illustration rather than a reconstruction of this room.",
+      "version": 1,
+      "fingerprint": "f0d8a2389b6d2c6d02874a9d7a9e2128b668080448718a95f5d796b28298b7eb",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Increasing wall resolution from four to sixteen texels per side links the improved shadow outline to a larger sample budget.",
+      "version": 1,
+      "fingerprint": "3ccfdbe735c98582b4f31157fddcbf4c458d0a428e801b38c8d2f3a95a4d31c2",
       "reviewed": "2026-12-27"
     }
   }

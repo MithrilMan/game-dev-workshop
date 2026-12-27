@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The upper crate moves far to the right while its cached copy remains below the original location, exposing the stale capture.",
+      "reason": "The orange box and its dim inverted image align at capture time. As the box moves, the dim image remains under the original location.",
       "version": 1,
-      "fingerprint": "ac8b12339b773e663ffa271724d32499a497688a6ab75caaa365abcfb52a1b76",
+      "fingerprint": "0858daea6b80ec57916986a74960de635f98b32a0ff70636f6120fb69db6fe19",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Epic’s Reflection Environment explains capturing the static level at several positions and reprojecting those views at runtime. LearnOpenGL supplies the directional cubemap lookup behind the example.",
       "version": 1,
       "fingerprint": "038ff70f34b7869cb384cc33b5c920e535fc26ba78b62ac9402974c6212e58cf",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Distinct stained glass in the sphere and an empty dark surround make the mismatch in reflected content conspicuous.",
+      "version": 1,
+      "fingerprint": "c37de58ca7d0644a9268e3b01d3af1f4acc264d8a55fba49af9776a10bbcf00a",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Increasing object travel makes the stale reflection increasingly obvious. A frozen image illustrates the interval between captures.",
+      "version": 1,
+      "fingerprint": "98c7c5cef94c0d52c8b267a7fcf8bbe433becb5dbd73c2b457394b43a0dd42c3",
       "reviewed": "2026-12-27"
     }
   }

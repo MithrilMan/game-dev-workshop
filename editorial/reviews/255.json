@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "bb42638bb76fe34a873fa1de2b696811eb8cea4a6acd2c9a037561e8b21f7152",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The horizontal arrows on the back differ visibly from the sloping arrows around the legs. They are illustrative motion cues. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "501a95f55f6cf28fbb2eda107616df2444dbb67bc5310862b833c34d0c003cba",
+      "reviewed": "2026-12-27"
     }
   }
 }

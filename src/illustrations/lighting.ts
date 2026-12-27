@@ -36,21 +36,15 @@ import {
   type Plates,
 } from './ink'
 const wallScene = () => floor + rect(187, 16, 13, 100, V)
-const bounce = (b: boolean) =>
-  wallScene() +
-  lamp(49, 25) +
-  arrow(49, 25, b ? 187 : 88, b ? 48 : 114, O) +
-  (b ? arrow(187, 48, 88, 114, V) : '') +
-  oval(88, 115, 29, 4, b ? V : O)
 const occluder = rect(141, 16, 47, 100, S, 3)
-function fan(n: number, r: number, hide = false) {
+function fan(n: number, r: number, gap = 29, weighted = false) {
   return loop(n, (i) => {
     const a = ((i + 0.5) * pi) / n,
-      hit = cos(a) * r > 29,
-      l = hit ? 29 / cos(a) : r,
+      hit = cos(a) * r > gap,
+      l = hit ? gap / cos(a) : weighted ? r * sin(a) : r,
       x = 112 + cos(a) * l,
       y = 115 - sin(a) * l
-    return hit && hide ? '' : line(112, 115, x, y, hit ? O : V, 1.4) + dot(x, y, 2, hit ? O : C)
+    return line(112, 115, x, y, hit ? O : V, 1.4) + dot(x, y, 2, hit ? O : C)
   })
 }
 const patch = (blur: number, w = 57, x = 124) => soft(blur, oval(x, 110, w, 7, '#040510'))
@@ -184,25 +178,35 @@ export const lighting: Plates = {
   118: pic(
     'Direct path',
     'Colored bounce',
-    'The second path reaches the floor by way of the violet wall. The bounce carries the wall color.',
-    bounce,
+    'Darken the violet wall. Less light returns to the floor on the indirect route, while the direct path stays lit.',
+    (b, p) =>
+      floor +
+      rect(187, 16, 13, 100, '#080913') +
+      alpha(p, rect(187, 16, 13, 100, V)) +
+      path('M187 16H200V116H187Z', S, 1) +
+      lamp(49, 25) +
+      arrow(49, 25, b ? 187 : 88, b ? 48 : 114, O) +
+      (b
+        ? alpha(p, arrow(187, 48, 88, 114, V) + oval(88, 115, 29, 4, V) + soft(6, oval(88, 109, 29, 4, V)))
+        : oval(88, 115, 29, 4, O)),
+    'Wall reflectance',
   ),
   119: pic(
     'First hit',
     'Light exchange',
-    'Light reflected by the left wall reaches the ceiling. From there it can illuminate the far side of the partition.',
-    (b) =>
+    'Trace one route. The first bounce lights the ceiling. A second carries light behind the partition and a third reaches the floor.',
+    (b, p) =>
       floor +
       rect(24, 18, 12, 98, W) +
       rect(24, 12, 193, 9, S) +
       rect(112, 52, 12, 64, V) +
       lamp(86, 90) +
-      (b
-        ? arrow(36, 66, 167, 21, O) +
-          arrow(167, 21, 124, 92, O) +
-          alpha(0.55, soft(7, rect(146, 14, 43, 10, O) + rect(121, 71, 8, 41, O)))
-        : '') +
+      (b && p >= 1 / 6 ? arrow(36, 66, 167, 21, O) + soft(7, rect(146, 14, 43, 10, O)) : '') +
+      (b && p >= 0.5 ? arrow(167, 21, 124, 92, O) + soft(7, rect(121, 71, 8, 41, O)) : '') +
+      (b && p >= 5 / 6 ? arrow(124, 92, 178, 115, V) + soft(6, oval(178, 115, 33, 6, V)) : '') +
       arrow(86, 90, 36, 66, O),
+    'Bounces',
+    (p) => String(Math.round(3 * p)),
   ),
   120: pic(
     'Light baked here',
@@ -214,20 +218,27 @@ export const lighting: Plates = {
   121: pic(
     'Two UV islands',
     'Baked illumination',
-    'Each wall owns its own texels. The gap prevents the dark corner leaking into the lit face.',
-    (b) =>
-      grid(12, 6, (x, y) =>
-        x === 6
-          ? ''
-          : rect(
-              17 + x * 17,
-              20 + y * 17,
-              16,
-              16,
-              b ? color(x < 6 ? 0.23 + x * 0.06 : 0.82 - y / 16) : x < 6 ? V : C,
-              1,
-            ),
-      ),
+    'Each UV island stores a different wall. More texels on the same surface resolve the narrow diagonal shadow, at a cost in texture space.',
+    (b, p) => {
+      const n = 4 + Math.round(12 * p)
+      const size = 96 / n
+      return loop(2, (i) =>
+        grid(n, n, (x, y) => {
+          const shade = Math.abs((x + 0.5) / n - 0.23 - (0.51 * (y + 0.5)) / n) < 0.08
+          const light = i ? (shade ? 0.21 : 0.91) : 0.2 + 0.31 * (x / n)
+          return rect(
+            18 + i * 108 + x * size,
+            22 + y * size,
+            size - 0.7,
+            size - 0.7,
+            b ? color(light) : i ? C : V,
+            0,
+          )
+        }),
+      )
+    },
+    'Texels per wall side',
+    (p) => String(4 + Math.round(12 * p)),
   ),
   122: pic(
     'Probe samples',
@@ -242,11 +253,17 @@ export const lighting: Plates = {
   123: pic(
     'Uniform spacing',
     'Refined cells',
-    'A denser volume of samples follows the steps where lighting changes rapidly.',
-    (b) =>
-      loop(5, (i) => rect(61 + 27 * i, 101 - i * 15, 27, 19 + i * 15, S)) +
+    'Add lighting samples in a slice of air above the stairs. The coarse cyan grid stays fixed farther away.',
+    (b, p) =>
       grid(10, 6, (x, y) => dot(22 + x * 21, 18 + y * 19, 2, C)) +
-      (b ? grid(18, 3, (x, y) => dot(57 + x * 8, 83 - x * 4 + y * 7, 1.45, O)) : ''),
+      loop(5, (i) => rect(61 + 27 * i, 101 - i * 15, 27, 19 + i * 15, S)) +
+      (b
+        ? grid(5, Math.round(5 * p), (x, y) =>
+            loop(3, (i) => dot(65 + x * 27 + i * 8, 96 - 15 * x - y * 6, 1.8, O)),
+          )
+        : ''),
+    'Extra samples',
+    (p) => String(15 * Math.round(5 * p)),
   ),
   124: pic(
     'Environment A',
@@ -265,12 +282,20 @@ export const lighting: Plates = {
   125: pic(
     'Values clipped at 1',
     'Scene radiance',
-    'White paper and a lamp both display white after clipping. Only the HDR data preserves which one can light the room.',
-    (b) =>
-      rect(39, 48, 47, 43, W) +
-      lamp(168, 68, b ? 20 : 11) +
-      text(63, 117, '1.0') +
-      text(168, 117, b ? '16.0' : '1.0', O),
+    'Reduce exposure after capture. Paper and lamp fade together in the clipped copy. Only the HDR lamp retains its intense core. Numbers show stored values.',
+    (b, p) => {
+      const exposure = 2 ** (4 * p - 4)
+      const level = Math.min(1, exposure * (b ? 16 : 1))
+      return (
+        rect(39, 48, 47, 43, color(exposure ** 0.45)) +
+        alpha(level, soft(9, dot(168, 68, 23, O))) +
+        dot(168, 68, 17, color(level ** 0.45)) +
+        text(63, 117, '1.0') +
+        text(168, 117, b ? '16.0' : '1.0', O)
+      )
+    },
+    'Exposure',
+    (p) => (4 * p - 4).toFixed(1) + ' EV',
   ),
   126: pic(
     'Small source',
@@ -296,36 +321,46 @@ export const lighting: Plates = {
   128: pic(
     'Wide distribution',
     'Directional IES profile',
-    'The lobes encode intensity by direction, so the two lamps cast different pools from the same height.',
-    (b) =>
-      lamp(120, 30) +
+    'Each spoke shows intensity in one direction. Rotate the fixture to aim its strongest lobe. These illustrative profiles use the same angular scale.',
+    (b, p) =>
+      lamp(120, 35) +
       loop(39, (i) => {
         const a = (i - 19) * 0.076,
-          r = b ? 28 + 77 * Math.pow(cos(a * 3), 8) * cos(a) : 77
-        return line(120, 30, 120 + r * sin(a), 30 + r * cos(a), O, 1.7)
+          angle = a + ((p - 0.5) * pi) / 3,
+          r = b ? 22 + 72 * Math.pow(cos(a * 3), 8) * cos(a) : 68
+        return line(120, 35, 120 + r * sin(angle), 35 + r * cos(angle), O, 1.7)
       }),
+    'Fixture tilt',
+    (p) => Math.round((p - 0.5) * 60) + '°',
   ),
   129: pic(
     'Light affects both',
-    'Only the linked actor',
-    'The same lamp stays in place. The second actor no longer receives its contribution.',
-    (b) =>
+    'Linked receivers',
+    'Choose which actors receive the lamp. The distance and light position stay fixed, even when both actors are excluded.',
+    (b, p) =>
       sun +
-      loop(
-        2,
-        (i) =>
-          actor(68 + i * 102, 118, 1.15, b && i ? S : O) +
-          (b && i ? '' : arrow(120, 27, 68 + i * 102, 46, O)),
-      ),
+      loop(2, (i) => {
+        const linked = !b || (Math.round(p * 3) & (1 << (1 - i))) !== 0
+        return (
+          actor(68 + i * 102, 118, 1.15, linked ? O : S) + (linked ? arrow(120, 27, 68 + i * 102, 46, O) : '')
+        )
+      }),
+    'Receivers',
+    (p) => ['None', 'Right', 'Left', 'Both'][Math.round(3 * p)],
   ),
   130: pic(
     'Visible bounce source',
-    'Outside screen bounds',
-    'The wall still exists beyond the camera rectangle. A screen-only bounce loses its color.',
-    (b) =>
-      wallScene() +
-      path(b ? 'M26 17H168V125H26Z' : 'M26 17H219V125H26Z', C, 1) +
-      (b ? '' : arrow(184, 64, 116, 111, V) + soft(6, oval(118, 109, 55, 7, V))),
+    'Screen-only estimate',
+    'Move the right edge of the camera crop past the violet wall. The scene stays fixed but the screen-only estimate loses its bounce source.',
+    (b, p) => {
+      const edge = b ? 219 - 62 * p : 219
+      return (
+        wallScene() +
+        path('M26 17H' + edge + 'V125H26Z', C, 1.5) +
+        alpha((edge - 187) / 13, arrow(187, 64, 116, 111, V) + soft(6, oval(118, 109, 55, 7, V)))
+      )
+    },
+    'Crop from right',
   ),
   131: pic(
     'One indirect sample',
@@ -379,19 +414,12 @@ export const lighting: Plates = {
   135: pic(
     'Hemisphere slice',
     'Cosine weighting',
-    'The visible slice contributes most near the surface normal. Orange segments terminate at the blocker.',
-    (b) =>
-      floor +
-      occluder +
-      (b
-        ? loop(23, (i) => {
-            const a = ((i + 1) * pi) / 24,
-              r = 78 * sin(a),
-              hit = cos(a) * 81 > 29,
-              l = hit ? 29 / cos(a) : r
-            return line(112, 115, 112 + cos(a) * l, 115 - sin(a) * l, hit ? O : C, 2)
-          })
-        : fan(19, 81)),
+    'Move the wall closer. Orange rays stop at the wall. On the right, the length of each open ray shows its cosine weight in this slice.',
+    (b, p) => {
+      const gap = 9 + 73 * p
+      return floor + rect(112 + gap, 16, 29, 100, S) + fan(23, 81, gap, b)
+    },
+    'Wall distance',
   ),
   136: pic(
     'Short rays',
@@ -403,36 +431,64 @@ export const lighting: Plates = {
   137: pic(
     'Distance samples',
     'Blocked sky directions',
-    'Circles touch the nearest surface. Beneath the overhang the roof limits clearance and blocks the upward rays.',
-    (b) =>
-      enclosure +
-      loop(5, (i) => {
-        const x = 64 + 31 * i,
-          roof = Math.hypot(Math.max(0, x - 144), 57 - 34)
-        return b
-          ? arrow(x, 113, x, x < 144 ? 35 : 14, x < 144 ? O : C)
-          : dot(x, 57, Math.min(roof, x - 49, 116 - 57), C, 1) + dot(x, 57, 2, W)
-      }),
+    'Extend the roof. A clearance circle starts to shrink when the roof becomes its nearest surface, even before the upward ray is blocked.',
+    (b, p) => {
+      const edge = 54 + p * 135
+      return (
+        floor +
+        rect(35, 21, 14, 95, S) +
+        rect(35, 20, edge - 35, 14, S, 0) +
+        loop(5, (i) => {
+          const x = 64 + 27 * i,
+            roof = Math.hypot(Math.max(0, x - edge), 59 - 34)
+          return b
+            ? arrow(x, 113, x, x <= edge ? 35 : 14, x <= edge ? O : C)
+            : dot(x, 59, Math.min(roof, x - 49, 116 - 59), C, 1) + dot(x, 59, 2, W)
+        })
+      )
+    },
+    'Roof reach',
   ),
   138: pic(
     'Geometric normal',
     'Bent normal',
-    'Average the open directions. The resulting direction tilts away from the obstruction.',
-    (b) => floor + occluder + fan(16, 75, true) + arrow(112, 115, b ? 69 : 112, 33, O, 4),
+    'Bring the wall closer. As it removes open directions, their average tilts away from the wall. The geometric normal stays vertical.',
+    (b, p) => {
+      const gap = 76 - 68 * p
+      let dx = 0,
+        dy = 0
+      const rays = loop(22, (i) => {
+        const a = ((i + 0.5) * pi) / 22
+        if (75 * cos(a) > gap) return ''
+        dx += cos(a)
+        dy -= sin(a)
+        return line(112, 115, 112 + 75 * cos(a), 115 - 75 * sin(a), V, 1.4)
+      })
+      const scale = 91 / Math.hypot(dx, dy)
+      return (
+        floor +
+        rect(112 + gap, 16, 36, 100, S) +
+        rays +
+        arrow(112, 115, b ? 112 + dx * scale : 112, b ? 115 + dy * scale : 24, O, 4)
+      )
+    },
+    'Wall proximity',
   ),
   139: pic(
     'Engraved surface',
     'Cavity mask',
-    'The mask singles out recessed grooves so dust can settle into the carving.',
-    (b) =>
+    'Widen the engraving and compare the regenerated mask. White marks the recessed area a dust layer could cover.',
+    (b, p) =>
       rect(22, 18, 196, 104, b ? B : S, 7) +
       loop(3, (i) =>
         group(
           60 + i * 60,
           70,
-          path('M-16 -23L16 0 -16 23', b ? W : D, 7) + (b ? '' : path('M-15 -19L11 0 -16 20', V, 2)),
+          path('M-16 -23L16 0 -16 23', b ? W : D, 3 + 15 * p) +
+            (b ? '' : path('M-16 -23L16 0 -16 23', V, 1.2 + p)),
         ),
       ),
+    'Groove width',
   ),
   140: pic(
     'Nearest light depth',
@@ -449,14 +505,15 @@ export const lighting: Plates = {
   141: pic(
     'One shadow map',
     'Three cascades',
-    'Near the camera each shadow texel covers less world space. Farther cascades trade resolution for reach.',
-    (b) =>
+    'Extend the cyan cascade. Its six columns must cover more world space, leaving less ground for the violet cascade.',
+    (b, p) =>
       poly(19, 70, 10, 3, W, 90) +
       path('M32 68L222 12V128L32 72Z', S, 1) +
       loop(18, (i) => {
         const band = Math.floor(i / 6),
-          w = b ? [5, 10, 100 / 6][band] : 190 / 18,
-          x = b ? [32, 62, 122][band] + w * (i % 6) : 32 + w * i,
+          near = 18 + p * 27,
+          w = b ? [near / 6, (90 - near) / 6, 100 / 6][band] : 190 / 18,
+          x = b ? [32, 32 + near, 122][band] + w * (i % 6) : 32 + w * i,
           h = (x + w - 32) * 0.29,
           c = b ? [C, V, O][band] : S
         return (
@@ -468,6 +525,8 @@ export const lighting: Plates = {
           })
         )
       }),
+    'Near cascade reach',
+    (p) => Math.round(18 + 27 * p) + ' m',
   ),
   142: pic(
     'Binary comparisons',
@@ -491,33 +550,49 @@ export const lighting: Plates = {
   144: pic(
     'Empty space',
     'Distance-guided steps',
-    'Each turquoise arrow advances by the clearance to the nearest surface. The steps shrink as the ray approaches the corner.',
-    (b) => {
-      let x = 74
-      return (
-        rect(133, 13, 80, 49, V) +
-        line(12, 76, 227, 76, O) +
-        (b
-          ? loop(6, () => {
-              const r = Math.hypot(Math.max(0, 133 - x), 14),
-                start = x
-              x += r
-              return dot(start, 76, r, C, 1) + arrow(start, 76, x, 76, C, 2) + dot(start, 76, 2, W)
-            })
-          : '')
-      )
+    'Each turquoise arrow advances by the clearance to the nearest surface. Increase the gap and count how few steps it takes to reach the lamp.',
+    (b, p) => {
+      const gap = 6 + 23 * p
+      let out = rect(133, 13, 86, 63 - gap, V, 0) + line(74, 76, 215, 76, O)
+      if (b) {
+        let x = 74,
+          steps = 0
+        while (x < 215) {
+          const r = Math.hypot(Math.max(0, 133 - x), gap)
+          const next = Math.min(215, x + r)
+          out += dot(x, 76, r, C, 1) + arrow(x, 76, next, 76, C, 1.8) + dot(x, 76, 2, W)
+          x = next
+          steps++
+        }
+        out += text(181, 125, steps + ' steps')
+      }
+      return group(0, -5, out + dot(74, 76, 3, W) + lamp(215, 76, 5))
     },
+    'Ray clearance',
   ),
   145: pic(
     'Limb proxies',
     'Diffuse grounding',
-    'Rounded volumes approximate the limbs. Their projected shadows soften under the feet.',
-    (b) =>
-      base +
-      (b
-        ? patch(5, 49) + actor(120, 111, 1.53)
-        : path('M120 44V77M111 51L96 78M129 51L144 78M114 81L104 108M126 81L136 108', V, 12) +
-          dot(120, 28, 12, C)),
+    'Widen the stance. As the leg proxies separate, the two soft grounding shadows overlap less. The torso stays centered.',
+    (b, p) => {
+      const spread = 8 + 26 * p,
+        hip = 107 - Math.sqrt(41 ** 2 - (spread - 6) ** 2)
+      return (
+        base +
+        (b ? patch(6, 22, 120 - spread) + patch(6, 22, 120 + spread) : '') +
+        group(
+          120,
+          hip,
+          dot(0, -48, 11, C) +
+            line(0, -30, 0, -4, V, b ? 19 : 14) +
+            loop(2, (i) => {
+              const s = i ? 1 : -1
+              return line(11 * s, -27, 24 * s, -3, V, 10) + line(6 * s, 0, spread * s, 107 - hip, V, 11)
+            }),
+        )
+      )
+    },
+    'Stance width',
   ),
   146: pic(
     'One visibility ray',

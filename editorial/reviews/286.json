@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "5f2abe16d5ef96982507b7929ad8f3d512bd1a87f7076b36762192d77f09c727",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The near roof and distant paving show visibly different responses to the same weather. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "81ec1d4e65df9ed5c59b0426953787460857f9691a6103a69c266f250801bf09",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "abcd333b528e5bbbf744a02f1d979e0953fa8c46d6620384ff3a72e0c93a2e29",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The isolated blurry emblem on a sharp board distinguishes texture residency from missing geometry. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "120e76ec9df9455717d08555050c9fc06febae91b992da969e80ce39165f54a3",
+      "reviewed": "2026-12-27"
     }
   }
 }

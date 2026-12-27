@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The first cube stretches top stripes down one side, leaving the other blank. Separate cyan and amber projections give both side faces visible spacing.",
+      "reason": "One cube has a blank side and stripes stretched down the other. Colored stripes on two perpendicular side projections restore the repeated detail.",
       "version": 1,
-      "fingerprint": "7c6807b8becf4b753c712636b4a30e5182d41c9f0519b7e5356601f379ee92c0",
+      "fingerprint": "ae6f7c8b9844d189b8d09dcb199fa52e310657a4ba00a8f93a02a99a15857384",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Catlike Coding derives projection weights from absolute normal components and tackles reorienting sampled normals. Epic's WorldAlignedTexture documents projection scale, blending and movement artifacts.",
       "version": 1,
       "fingerprint": "26e727037034390605d5e24754bdb5730d6ffb4fc0dea513b448aa2aecb1fb76",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Three clearly oriented stone faces retain small rosette details at 320 px. The caption uses color to identify planes qualitatively.",
+      "version": 1,
+      "fingerprint": "49475a16351cdb1d118ed2f2907463a5b83a6b3b6bf34828501213e31f22fe29",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Raising stripe density reveals the lost variation on a vertical face. The cubes illustrate axis selection on flat faces, leaving transition blending to the text.",
+      "version": 1,
+      "fingerprint": "24224252d2e8e943667c6bcfd1c460914e126031c981b5b6d4fa326632d3a8e5",
       "reviewed": "2026-12-27"
     }
   }

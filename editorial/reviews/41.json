@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "57060ca27eb96b93e6eb779384094fe83f60a10f064711446a74a3f86bc6c5ea",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The mountain profile breaks the upper edge at several scales while the underside remains level at 320 px.",
+      "version": 1,
+      "fingerprint": "514f71e11b3345228e6e6a497f0643c39f59971932f85dbf630a61b932ef0b75",
+      "reviewed": "2026-12-27"
     }
   }
 }

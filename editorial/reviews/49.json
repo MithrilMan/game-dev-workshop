@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "3f6a6bb670480e8a745e0e4d784094229635be3cc24f8c9bc396184eea5642e3",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The dark elliptical knot and the change in direction of the surrounding grain remain clear at phone width.",
+      "version": 1,
+      "fingerprint": "71f4bcb14b7376dc3cf9c15b0405bac4ab0f86f4929f85eeaace8fa24f03e28f",
+      "reviewed": "2026-12-27"
     }
   }
 }

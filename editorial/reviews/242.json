@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "af463dafce7a280905624f8212ae130f3382d20dcccbb3eac4ded258126ec3ca",
       "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "The bright pass extracts gem and sunlit highlights. Spread moves light beyond their boundaries while gain changes its strength.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

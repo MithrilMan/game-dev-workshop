@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "5dbe66cbc7c9b7bb988bfc5a30030347b713c6cb78f017f7757810750b1132a2",
       "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Out-of-focus highlights spread as the aperture widens. The disk gather and its single-layer edge artifacts are identified.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

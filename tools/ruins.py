@@ -4,6 +4,7 @@ from math import *
 from mathutils import Vector
 from random import uniform as u, choice as pick
 random.seed(77)
+exporting = globals().get('TEMPLE_EXPORT', False)
 b.ops.wm.read_factory_settings(use_empty=True)
 s = b.context.scene
 s.render.engine = 'CYCLES'
@@ -29,8 +30,13 @@ cam.rotation_euler=(Vector((0,.3,1.64))-cam.location).to_track_quat('-Z','Y').to
 cam.data.lens=35
 mats=[]
 factors=[]
+palette=[]
 def material(name,rgb,noise=False,glow=0):
-    m=b.data.materials.new(name)
+    m=b.data.materials.new('Source.'+name if exporting else name)
+    palette.append(tuple(rgb))
+    if exporting:
+        mats.append(m)
+        return len(mats)-1
     m.use_nodes=True
     nd=m.node_tree.nodes
     link=m.node_tree.links.new
@@ -92,8 +98,11 @@ gilt,bronze,steel,bright,leather,ruby,red,gold,azure=[material('Sword',i) for i 
 gem=material('Gem',(0,.82,1),False,3)
 cloud=[material('Distant',c,False,1) for c in [(1.9,2.4,2.5),(.30,.73,1.21),(.13,.41,.69),(.073,.25,.32),(.053,.21,.23)]]
 pools={}
+part='scene'
 def mesh(verts,faces,mat,bevel=0):
-    v,f,m=pools.setdefault(bevel,([],[],[]))
+    if exporting and part == 'motes':
+        return
+    v,f,m=pools.setdefault((bevel,part if exporting else 'scene'),([],[],[]))
     n=len(v)
     v.extend(verts)
     f.extend([tuple(a+n for a in face) for face in faces])
@@ -207,7 +216,11 @@ for j in range(9):
     a=u(0,tau)
     tuft(X+cos(a)*1.41,Y+sin(a)*1.41,.1,.79)
 # Blade, fuller, guard, jewel, grip, pennant
+part='sword'
 def sword(profile,y,depth,m,bev=.009):
+    # Reflected halves need opposite winding for back-face culling in glTF.
+    if exporting and sum(x*b1-a*z for (x,z),(a,b1) in zip(profile,profile[1:]+profile[:1]))<0:
+        profile=profile[::-1]
     v=[(X+x,Y+y+k*depth,z) for k in (-.5,.5) for x,z in profile]
     n=len(profile)
     mesh(v,[tuple(range(n)),tuple(reversed(range(n,2*n)))]+[(i,i+n,(i+1)%n+n,(i+1)%n) for i in range(n)],m,bev)
@@ -235,24 +248,28 @@ for j in range(2):
         if i:fs.append((2*i-2,2*i-1,2*i+1,2*i))
     mesh(vs,fs,ruby if j else red)
 ring(X,Y,2.65,.134,.15,red,9,.11)
+part='scene'
 for i in range(130):
     y=u(8,21)
     x=u(-.9,.38)*y
     ht=u(1.7,5) - 1.8*exp(-((x+y*.22)/3)**2)
     for j in range(4):
         ring(x,y,-1+ht*(.15+j*.19),ht*(.31-.04*j),ht*.53,cloud[3 if y>13 else 4],7,0,.24,0)
+# Keep the random stream identical when the runtime supplies its own motes.
+part='motes'
 for i in range(200):
     x,y=u(-5,5),u(-2,6)
     r=u(.006,.022)
     lump(x,y,u(.1,4.7),r,r,r,pick([gold,gold,gem]),4)
+part='scene'
 for i in range(4):
     for j in range(5):box(-6+i*.1,1.3*j, .4+i*.84,1.48,1.28,.825)
-for bevel,(v,f,indices) in pools.items():
+for (bevel,section),(v,f,indices) in pools.items():
     data=b.data.meshes.new('Ruins')
     data.from_pydata(v,[],f)
     for mat in mats:data.materials.append(mat)
     data.polygons.foreach_set('material_index',indices)
-    obj=b.data.objects.new('Ruins',data)
+    obj=b.data.objects.new('Sword' if section=='sword' else 'Ruins',data)
     s.collection.objects.link(obj)
     if bevel:
         mod=obj.modifiers.new('Edges','BEVEL')
@@ -260,7 +277,7 @@ for bevel,(v,f,indices) in pools.items():
         mod.segments=2
         mod.use_clamp_overlap=False
 def render(name):
-    if 'focus-only' in sys.argv and name != 'focus':
+    if exporting or ('focus-only' in sys.argv and name != 'focus'):
         return
     s.render.filepath=os.path.abspath('.work/scene-'+name+'.png')
     b.ops.render.render(write_still=True)

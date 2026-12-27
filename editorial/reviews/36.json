@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "6ac1ca19e951cdfd57be787a2d214a4ce2b106d0b0cf664e184453140b4b4e0d",
       "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Changing metalness at constant roughness shifts the response of the gold guard while adjacent stone retains its material.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

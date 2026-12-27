@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "ad76e60db9a589ec737323e1392f238715ec6655ac14fe142693c3891ca153bf",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Matching hubs stay on the same baseline. The ghost cart is legible against the stone and reveals where new background data is needed. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "5174584f24e472800c0c427b4bb7b533123a2fb489ca0dc923fe63af4de1d31f",
+      "reviewed": "2026-12-27"
     }
   }
 }

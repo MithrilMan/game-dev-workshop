@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "b405effb4c3fb827a8d7db6e378d830e05ad000463cc885b1a5a385439f3037c",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The overhead view reveals diverging local streaks and a shared downstream wake. The rock remains a clear fixed reference.",
+      "version": 1,
+      "fingerprint": "1f0c5201608898d96c5f4ad36a1187104dc4ca498dbcc2c1973bb2031c5f1d89",
+      "reviewed": "2026-12-27"
     }
   }
 }

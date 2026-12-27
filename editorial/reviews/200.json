@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "88ca5773c9744b32dd2b3b2fbd37b2c4e095732bcce7db37276758d5d3def672",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The nearest blocks become translucent while adjacent stones stay opaque. The red cloak remains easy to locate through the ghosted section.",
+      "version": 1,
+      "fingerprint": "4aa9292507fb047db90fe34bd2092fb8781bf6fb9d70556df6ed7cc4b28016c5",
+      "reviewed": "2026-12-27"
     }
   }
 }

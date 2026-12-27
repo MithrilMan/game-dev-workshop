@@ -32,9 +32,16 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "The range and scout respond to keyboard input. Confirm that a screen reader sequences the patrol and area announcements clearly during repeated movement.",
+      "reason": "Keyboard movement changes the scout position and visibility. Check announcement order for patrol and area updates with a screen reader.",
       "version": 1,
-      "fingerprint": "cc3b98a0f365d67c6fca357bff3fa3d1a4d94ffd78662bdf5ab77c8febde213d",
+      "fingerprint": "2ecd1c511128de27dc020cfffcf0165a7ccb9efbe0dcf31368516be8ecdba692",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "The gold scout reveals only the current field around the stone blockers. Moving it shifts the dark wedges. The separate map lesson covers explored history.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
       "reviewed": "2026-12-27"
     }
   }

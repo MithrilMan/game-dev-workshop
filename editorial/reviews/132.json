@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "7e6ad222712b969b0a84717a04fa3c514b8ebfbfb8964d79b3fc25ec53e17f52",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "A continuous path connects four distinct objects in order, even at 320 px. The two bounces are easy to trace.",
+      "version": 1,
+      "fingerprint": "bb12167fa089e20b12ee084f9a1630886366760297eb603fdd2c0e9adce6d483",
+      "reviewed": "2026-12-27"
     }
   }
 }

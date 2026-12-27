@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "0c7c327745d1b5710f9749be3156a273ab64ecdc2bb6cd0bb847ad6a580f5a2f",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The touching end and raised support show different distances. The corresponding sharp and diffuse shadow boundaries survive at phone width.",
+      "version": 1,
+      "fingerprint": "330a9ba46bb0fd3eefb38327f3ef74adb85eda14306bfb7d5727aaf3f854293e",
+      "reviewed": "2026-12-27"
     }
   }
 }

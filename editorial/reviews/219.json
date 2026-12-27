@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "88d2eea6101096d4cd170ad50333565e8640da382dbd0721ebf7989abccb14e2",
       "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Clicking a surface changes the axial focus distance. Opposite colors bracket a narrow sharp plane and the aperture changes blur without moving geometry.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -22,6 +22,20 @@
       "version": 1,
       "fingerprint": "d67002973191c00cb1925f9f14547d5ae18f3f89d0862d175165d4b7187cce34",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The central and outer iron bars repeat a high-contrast shape. The stronger color offsets at the edges remain visible at 320 px.",
+      "version": 1,
+      "fingerprint": "934aed093e4684009e5c9b61e4199f38c189d2f857ecad69a04b5151251e362d",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "With curvature fixed the red and blue samples separate at the frame edge. The UV view shows displacement growing away from the center.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

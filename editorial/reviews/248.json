@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "ec3caf65303fe8e056dd40712997a9f27db5467365b6120486e80f33930581b6",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The colored volumes reach different parts of the street, letting readers identify candidates near a landmark without confusing the spheres with the clusters. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "877c63ff64aaa4dc7c3c676312bb710961709ca884eaa147c1e3cfd77cf609ae",
+      "reviewed": "2026-12-27"
     }
   }
 }

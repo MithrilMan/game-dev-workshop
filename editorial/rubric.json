@@ -32,6 +32,12 @@
       ],
       "question": "Do the controls teach cause and effect, work on mobile and keyboard, and state what they approximate?"
     },
+    "engine": {
+      "version": 1,
+      "requires": "engineLab",
+      "watch": ["workshop"],
+      "question": "Can the live 3D experiment demonstrate this lesson? Check the named pass, controls, comparison and limits of the implementation."
+    },
     "sources": {
       "version": 1,
       "watch": [

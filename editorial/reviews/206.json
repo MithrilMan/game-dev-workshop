@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "db363af07cbb1c82826b5be9fb59300204fb439036645d7c45750f40e1ecdbc0",
       "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Raising the layer obscures the plinth before the elevated banner. Transmittance shows the height dependence separately from surface shading.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

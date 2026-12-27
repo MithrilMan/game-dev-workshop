@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The reference grid cuts through the eye. Concentric loops instead follow the cyan upper and lower eyelids, illustrating where a blink can bend the mesh.",
+      "reason": "The opening narrows across an unchanged triangle grid on one side and concentric, connected loops on the other. The outer loop stays in place.",
       "version": 1,
-      "fingerprint": "9edaac0fdceefc8c0b49fde9fc89e9c79fe7e19b456f1f72dcdff7600c27d79c",
+      "fingerprint": "eb44539cb1afbee7a20eaae1f25d7151b57ccb994ca8b82723ef0bab4dc0f756",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Blender's Loops section illustrates poles and cyclic loops. Remeshing describes rebuilding a mesh over the original and the limits of automatic topology for deformation.",
       "version": 1,
       "fingerprint": "02e0246f6c5929e633101cfea4064ee703023417a16c3136daaffd200f75ea35",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "At 320 px the wireframe follows both eyelids and clears the amber eye. It shows useful edge flow without claiming a production-ready mesh.",
+      "version": 1,
+      "fingerprint": "f36f3a2add1bc9afc71c4f8edd8def77e77841f4a5dda3652d7ccbbb67d70718",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Closing the eye compresses the inner loops around the lid while holding surrounding points still. This is a planar topology exercise before rigging.",
+      "version": 1,
+      "fingerprint": "5f37209aa4b53da5a732b06cf653c262fd8a4c7650ec928c8583f2abc075af7a",
       "reviewed": "2026-12-27"
     }
   }

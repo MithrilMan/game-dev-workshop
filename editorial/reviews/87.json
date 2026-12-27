@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "3d7073e480e354f025966b12c1276903fa83eb8401d8e94958be78b91f73546d",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The isolated black opening separates the broad circular form from the fine, locally varying threshold along the edge.",
+      "version": 1,
+      "fingerprint": "e32fe4c08e9bfacaea16d9d8bf1ada18507feb4c1798761c43f0bacba1d7d6ed",
+      "reviewed": "2026-12-27"
     }
   }
 }

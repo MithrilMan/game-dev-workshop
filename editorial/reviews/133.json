@@ -29,6 +29,20 @@
       "version": 1,
       "fingerprint": "aeec08216ac88715feb7a8a39e9b12a30293bd89e2c3ac4d02273b89e3139843",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The floor and riser frame the two groups of sample dots clearly at 320 px, with a white center at the seam.",
+      "version": 1,
+      "fingerprint": "4d6f1f501ecdc685838817c07379a094cc04d2eb81059e8d075596fdad2e21a9",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "With fewer depth taps the isolated mask becomes less stable around seams. The description identifies view reconstruction and missing off-screen geometry.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The three recessed chevrons become white on the mask while the broad uncut surface becomes black. Their positions match the engraving.",
+      "reason": "Three recessed chevrons correspond to white regions against a dark mask. Flat surrounding areas remain unmarked.",
       "version": 1,
-      "fingerprint": "317dbc2ab94553f248298c1486ae46b7849f7a7e1e178b9e10bbb99d6a555900",
+      "fingerprint": "eb0e83e3bb4f9e9b3a81e8f7182c8db747a8e3a69ffeb06b3b6e634a81175bca",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Epic’s Cavity Maps section identifies short trace distances for fine recesses. Blender’s AO node describes localized weathering, and Render Baking covers storing the result.",
       "version": 1,
       "fingerprint": "6d56fe9e9897d4160691ce3b67ce49c995985ecb62b2b2857ad6ffc3641d2b3e",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The engraved petals retain their clean raised faces and red recessed edges in the phone preview.",
+      "version": 1,
+      "fingerprint": "c168b45a76dee7a98c2956494fa40d8349933f1a3084a9d9b4ce048fa3d98994",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Changing groove width regenerates the same footprint in the mask. This demonstrates the area eligible for a material effect before adding actual dust.",
+      "version": 1,
+      "fingerprint": "ee306683b965b1816708c239bd1140f1127d22a323643312f845c6c7358293b6",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The jagged edge gains intermediate tones. The fine cyan line away from the main diagonal also loses contrast, illustrating the cost to small details.",
+      "reason": "An enlarged staircase acquires intermediate edge colors. A nearby cyan accent shows a separate cost of the same kind of smoothing.",
       "version": 1,
-      "fingerprint": "2339555e458c90057de9df5e1dd1fa314a9bbeb70147000d2d72d79806133a6a",
+      "fingerprint": "f3ebd72e217688b3d8334731e47a62cf5f71778598c9afb517472ddf41971146",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Epic’s FXAA section describes a high-contrast spatial filter applied after rendering. Unity’s anti-aliasing guide contrasts its low cost and lack of motion-vector requirements with temporal processing.",
       "version": 1,
       "fingerprint": "e33d128e4461c994047e0ccb79a1b9e648fdcb1bf7851a3498043fb36fb6c706",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The sharp stepped eave and smaller dark mullions offer two different sizes of high-contrast feature to inspect. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "b6ba0c5a4afa63eb64ffbef8ddc88303a5160500fc0253ca09533c228bfb7edc",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Increasing blending softens the steps and the thin stroke together. The exaggerated stroke makes loss of intentional detail visible without claiming an FXAA implementation.",
+      "version": 1,
+      "fingerprint": "cef2550f3bcff5af484060456391d2aec22c650396feb4a7241d94b5ded7443c",
       "reviewed": "2026-12-27"
     }
   }

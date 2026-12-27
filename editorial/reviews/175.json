@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The amber sample points the same way in isolation and in the full grid, where nearby arrows make the local change of direction visible.",
+      "reason": "The isolated amber arrow matches the highlighted position and direction in the full field, from first to last column.",
       "version": 1,
-      "fingerprint": "bb747c7aae68aad8286f06afa700be046399dc11794a6cff6621471d9c3fa540",
+      "fingerprint": "bcdc186ecf887a05dae322dd1382a142d3fea4d4a27b660295114cea18655d63",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Epic’s GPUSprites Vector Fields section defines a grid of vectors acting on particles. GPU Gems chapter 38 explains velocity fields and advection in a fluid solver.",
       "version": 1,
       "fingerprint": "c8f49534782e7ea6b142315bede53a56cdec222fb8ec553244829c5e06dd0271",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Several distinct curved streams cross the coastline. Cyan arrows and gold leaves keep the field separate from its effect on mobile.",
+      "version": 1,
+      "fingerprint": "83541ab5b31a3dfcfcb95f3bbd04d4dd9894fe4f912701547b2d04229156c4da",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Moving along the center row changes the sampled acceleration without editing the field. The arrow shows the local influence rather than an integrated trajectory.",
+      "version": 1,
+      "fingerprint": "1e431163926e5b80c9c87208f08789dc633ac276968d959a0926a43040d19624",
       "reviewed": "2026-12-27"
     }
   }

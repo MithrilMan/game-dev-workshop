@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "175814a945fc21fed5ba476ffdb492ea47584f9c27551ccc551c5fd42430fc25",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The central castle and peripheral flags show which landmarks a narrower horizontal angle would omit. The caption refers specifically to the side guides.",
+      "version": 1,
+      "fingerprint": "52a6a865b8e62e087c96a108b85a09668a417562f6f591d31f134cf263905759",
+      "reviewed": "2026-12-27"
     }
   }
 }

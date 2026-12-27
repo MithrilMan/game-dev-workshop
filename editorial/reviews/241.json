@@ -22,6 +22,20 @@
       "version": 1,
       "fingerprint": "2521f06c64bc01365c9f6941ff0622717ed624e4ab60df34b8855309abb0ae74",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Opposing warm and cool illumination appears on one continuous porcelain surface, making a single global correction difficult. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "3911fed9e5fece51f36599fb61ed871d674d6b1b3f21d33ee6a0664db498402f",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Warmth shifts pale stone toward blue or red. The description limits this teaching approximation to channel gains.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

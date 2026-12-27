@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "7897a7a52e3b8cc1978b157e8c93a04ae6f705c5c1166d755752e2a1a3d29f59",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Stride and forward lean increase across the three poses. The shared path makes the middle gait easy to compare.",
+      "version": 1,
+      "fingerprint": "d7d60758a7d35b1c191ee351c2d5cfb47773c0e7a75254751af7c1498094545f",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Motion arrows accompany the coarse image. The separate history, network and output stages identify the temporal input without presenting the grid as a model output.",
+      "reason": "The amber antenna and vector sit over a fixed sample grid and a cyan target. The adjoining network diagram separates history and current evidence.",
       "version": 1,
-      "fingerprint": "531fad1fc30725527396713c44893875dcb61f8d39f101a0a70a8cea3b68bbb1",
+      "fingerprint": "083f00614c3f49b3a92d0d2be02b6d28214a0b418a9fd456bbb49481888746c4",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "NVIDIA’s Super Resolution description identifies lower-resolution images, prior feedback and motion data, separately listing frame generation. Epic’s temporal upscaling overview supplies general terminology rather than DLSS implementation detail.",
       "version": 1,
       "fingerprint": "ba4d0b7a1a5c0506454fcd389069df44f897880213f3dbac3d7e4a22054dc805",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The narrow cables, bright points and open sky create a readable test scene, with no claim of actual DLSS output. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "18d4310358accb5b64715b24cfb56cbec1e8df7c294565fdfc3b46e687fd9f17",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Adjusting the motion estimate can under-shoot, align or overshoot the antenna. The exercise concerns input alignment and makes no prediction of network output.",
+      "version": 1,
+      "fingerprint": "7288c5187a65b221f408824f76850575c9ba704d01abf9500363006460dc51ca",
       "reviewed": "2026-12-27"
     }
   }

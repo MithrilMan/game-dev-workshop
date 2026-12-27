@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "6a02261b4174ea07652d73f7ba8dd862e56cb90c459894584f97df64589aea20",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Two clear paths reach the wide source and several others terminate at the beam. The difference is legible even at 320 px.",
+      "version": 1,
+      "fingerprint": "e9c2fbba270360b5745f40ea33905f4281965d3495b63d6fd7d42f7fcf5f6117",
+      "reviewed": "2026-12-27"
     }
   }
 }

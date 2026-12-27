@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The spatial route ends in sharpening. The temporal route shows motion and a distinct reactive input reaching history before the resolve.",
+      "reason": "The spatial chain has no history block. The temporal chain shows the reactive input and an amber versus cyan contribution strip.",
       "version": 1,
-      "fingerprint": "50c0004ceb74dcf0ea6c0a8543062cfbc3b9a12cf4a7d3683230961b3104293c",
+      "fingerprint": "368ea339a6c846ec649303971a81b500ae33f2e36ac780894b37aba8d8b7c567",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "AMD’s FSR 2 Reactive Mask section explains how current samples can gain influence on alpha-blended surfaces. The separate FSR Upscaling overview provides family context. The mask discussion is scoped to supporting integrations.",
       "version": 1,
       "fingerprint": "adcfa2ee21ecaa681d7363e5ef26a5ecf7525fe41914817cb8431a63c7306cf3",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The wall joints remain visible through the translucent green cloud, making the competing history cues clear. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "8a078fde55fd90e6989d6fb40345746f421dbf92b9b43b8f95d07109fb96c2df",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Increasing the reactive mask reduces the illustrated history share until only current samples remain. The unchanged spatial path gives a direct comparison.",
+      "version": 1,
+      "fingerprint": "97f10d22f6ab6b4aa0cbfb6b0fdd212413207a36e19e4623f9a33ff5b6024bbd",
       "reviewed": "2026-12-27"
     }
   }

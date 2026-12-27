@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The color, direction-encoded normals and depth buffers each describe a sphere. The second view connects three layers to the lit sphere.",
+      "reason": "Three named surface records feed a later lighting result. The normal view and depth bands remain recognizable at both intensity extremes.",
       "version": 1,
-      "fingerprint": "59be351edddb8f7d9fd574705a5579ae0c71c1d8debb5766148097055b69fbf3",
+      "fingerprint": "bc83863386640ad1079d8617aa783af17a91520068e69d86deb3418e64e9eeab",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Epic’s rendering pipeline overview gives the engine-level ordering of passes. LearnOpenGL’s deferred rendering example separates surface attributes in the geometry pass from subsequent lighting.",
       "version": 1,
       "fingerprint": "5d137397d035bc4079b7984d068ebf8d749ee92d2f575ab5d7b4579d26898a20",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The identical profile provides a landmark across flat, direction-colored and shaded versions. The caption presents these as schematic views. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "44518f86db8f26f99c5b2e62d680cd320d9d2e30f13db79a5c6d8877939639ec",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Increasing light intensity brightens the resolved sphere without modifying the stored surface records. This isolates the lighting step within a frame.",
+      "version": 1,
+      "fingerprint": "486cbf3d668b9841935327b851bef7ae8826026a1f19d7b625b279a2f22f1deb",
       "reviewed": "2026-12-27"
     }
   }

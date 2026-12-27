@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "c6789ca52f8143ed838c5d6c78bcf6ea793b6489b518abcfe2aaed5203849e3a",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The path shape and tower position register across the two islands at phone width while the largest rock and nearby tree clusters change.",
+      "version": 1,
+      "fingerprint": "e742395bab7390d0f663b98f460c8e259de79ba5b8f8aa73778f1d50329b1cc7",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Gold dust crosses the jagged paint break and settles over both the purple coating and bare metal, making the layer order visible.",
+      "reason": "A jagged paint edge separates two base surfaces. Golden specks extend across that edge at higher settings while the underlying pattern stays fixed.",
       "version": 1,
-      "fingerprint": "1f2baf170aba001706da49a7def9057fb0d799dbd2547589bf53d60ef75649a5",
+      "fingerprint": "0f153ff50ff70636f63666ed1d6097129d07f9cc0fdef9760ae07fa15557aca1",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,13 @@
       "reason": "Epic's Material Layer Blend Asset documentation separates surface attributes from the blend rule. Its Layered Materials overview adds function-based alternatives and the cost of evaluating layers.",
       "version": 1,
       "fingerprint": "4cf4f5c9ca78a588fbc84f2e7b5d59e41017a278a08acfa97739a920991b00bb",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Dust coverage adds the upper layer to both exposed metal and paint. The sketch isolates mask order using color alone.",
+      "version": 1,
+      "fingerprint": "0911b465c8579eb8bf0bace32daf1169b064410df6f08747f81f93e8377e1731",
       "reviewed": "2026-12-27"
     }
   }

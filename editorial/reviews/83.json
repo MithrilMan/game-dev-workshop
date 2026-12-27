@@ -22,6 +22,20 @@
       "version": 1,
       "fingerprint": "85c72581866710f07c2d87645df9ba92d925b7ce2c120602685c3c24780ce75a",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The white contour stays legible inside nested outer bands. These illustrate distance outside the shape, with the sign convention left to the text.",
+      "version": 1,
+      "fingerprint": "9cb8e563146d44d3caea80011b1f1ea4559c49681eb35d5b87a73b669297aa1b",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "The cylindrical cutter opens a hole and exposes a new inner surface. The isolated iteration count changes at grazing rays and the step budget affects convergence.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

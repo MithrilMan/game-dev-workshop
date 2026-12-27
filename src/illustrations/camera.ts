@@ -199,32 +199,49 @@ export const camera: Plates = {
   202: pic(
     'Scene depth',
     'Custom depth',
-    'The nearer wall fills the main depth image. A separate pass records only the selected figure behind it.',
-    (b) => actor(120, 116, 1.5, S) + (b ? '' : rect(36, 51, 162, 66, W)),
+    'Raise the wall until it hides the figure in scene depth. Only the figure writes to this custom pass, so its silhouette remains complete.',
+    (b, p) => actor(120, 116, 1.5, S) + (b ? '' : rect(36, 117 - p * 101, 162, p * 101, W)),
+    'Wall height',
   ),
   203: pic(
     'Stencil ID 1',
     'Pixels that pass',
-    'The mask lets the other scene appear only inside the arch.',
-    (b) =>
-      wall(22, 16, 196, 108, D) +
-      path('M81 125V60A39 39 0 0 1 159 60V125Z', V, 3, b ? '#396881' : V) +
-      (b ? tree(118, 119, 1.58, G) + lamp(139, 56, 8) : text(120, 84, '1', B, 24)),
+    'Slide the arch across a stationary landscape. The second scene appears only at pixels carrying stencil value 1.',
+    (b, p) => {
+      const x = 56 + 128 * p
+      const opening = 'M' + (x - 39) + ' 125V60a39 39 0 0 1 78 0V125Z'
+      return (
+        (b
+          ? rect(0, 0, 240, 140, '#396881') +
+            tree(70, 120, 1.65) +
+            lamp(132, 53) +
+            tree(176, 120, 2) +
+            '<path fill="' +
+            D +
+            '" fill-rule="evenodd" d="M0 0H240V140H0Z' +
+            opening +
+            '"/>'
+          : rect(0, 0, 240, 140, D) + solid(opening, V) + text(x, 84, '1', B, 24)) + path(opening, V, 3)
+      )
+    },
+    'Portal position',
   ),
   204: pic(
     'Everything outlined',
     'Selected item only',
-    'The outline follows the pickup while the scenery keeps its normal shading.',
-    (b) =>
+    'Move the selection across three gems. Only the chosen object receives a gold contour on the right, regardless of its material color.',
+    (b, p) =>
       loop(3, (i) =>
         group(
-          60 + i * 60,
+          48 + i * 72,
           70,
-          (b && i !== 1 ? '' : poly(0, 0, 33, 4, O)) +
+          (b && i !== Math.round(2 * p) ? '' : poly(0, 0, 33, 4, O)) +
             poly(0, 0, 28, 4, B) +
             gem(0, 0, 1.18, i === 1 ? C : S),
         ),
       ),
+    'Selection position',
+    (p) => ['Left', 'Middle', 'Right'][Math.round(2 * p)],
   ),
   205: pic(
     'Clear view',
@@ -345,13 +362,23 @@ export const camera: Plates = {
   ),
   216: pic(
     'Short air path',
-    'Long air path',
-    'Blue light scatters out of the direct beam more strongly. The distant source looks warmer.',
-    (b) =>
-      lamp(32, 64) +
-      loop(3, (i) => line(48, 64 + i * 6, b ? 205 : 115, 64 + i * 6, [P, G, b ? D : '#5895fc'][i], 3)) +
-      (b ? loop(6, (i) => arrow(62 + i * 22, 75, 81 + i * 22, i % 2 ? 111 : 29, '#5895fc')) : '') +
-      dot(b ? 209 : 119, 70, 12, b ? O : W),
+    'Through more air',
+    'Lengthen the path. Blue leaves the direct beam faster than red in this simplified three-color sketch, warming the light at the far end.',
+    (b, p) => {
+      const t = b ? p : 0
+      return (
+        lamp(32, 69) +
+        loop(3, (i) =>
+          alpha(
+            Math.exp(-t * [0.12, 0.4, 2.4][i]),
+            line(48, 64 + i * 6, 106 + 100 * t, 64 + i * 6, [P, G, '#5895fc'][i], 3),
+          ),
+        ) +
+        loop(Math.round(t * 6), (i) => arrow(73 + i * 22, 76, 91 + i * 22, i % 2 ? 111 : 29, '#5895fc')) +
+        dot(110 + t * 100, 70, 12, 'rgb(246,' + (244 - 54 * t) + ',' + (255 - 164 * t) + ')')
+      )
+    },
+    'Extra path length',
   ),
   217: pic(
     'Isotropic',
@@ -372,16 +399,15 @@ export const camera: Plates = {
     'Crepuscular rays',
     'Opening gaps in the cloud deck lets several columns of sunlight cross the valley.',
     (b, p) =>
-      hill(119, S) +
       lamp(120, 21) +
-      (b
+      (b && p > 0
         ? loop(3, (i) =>
             solid(
               'M' +
                 (63 + 53 * i) +
                 ' 42l' +
                 (i * 35 - 35) +
-                ' 81h' +
+                ' 98h' +
                 32 * p +
                 'L' +
                 (63 + 53 * i + 9 * p) +
@@ -390,7 +416,9 @@ export const camera: Plates = {
             ),
           )
         : '') +
-      loop(4, (i) => clouds(40 + i * 53, 43, b ? 0.54 : 1, S)),
+      hill(119, S) +
+      loop(4, (i) => clouds(40 + i * 53, 43, b ? 0.68 - p * 0.15 : 0.68, S)),
+    'Gap width',
   ),
   220: pic(
     'Round aperture',
@@ -540,34 +568,37 @@ export const camera: Plates = {
   236: pic(
     'Display-limited range',
     'Extended range',
-    'The taller bars represent peak brightness above regular white. Values are plotted rather than emitted by this display.',
-    (b) =>
+    'Raise the peak limit above reference white. More differences survive between the brightest bars. Heights represent brightness, independent of this display.',
+    (b, p) =>
       axes +
       loop(7, (i) => {
         const h = 12 * 1.4 ** i,
-          v = b ? h : Math.min(33, h)
+          v = Math.min(33 + (b ? p * 60 : 0), h)
         return rect(36 + i * 25, 117 - v, 18, v, h > 33 ? O : S)
       }) +
       line(23, 84, 219, 84, W, 1),
+    'Highlight headroom',
   ),
   237: pic(
-    'Different inputs',
-    'Managed output',
-    'Two source encodings enter a common working space. The display transform maps the result to one screen.',
-    (b) =>
-      rect(10, 21, 53, 35, V) +
-      rect(10, 84, 53, 35, C) +
-      text(36, 43, 'Log', B) +
-      text(36, 105, 'Linear', B) +
-      (b
-        ? arrow(66, 37, 93, 61) +
-          arrow(66, 101, 93, 76) +
-          rect(96, 49, 49, 39, O) +
-          text(120, 72, 'ACES', B) +
-          arrow(146, 69, 166, 69) +
-          rect(168, 42, 61, 51, S) +
-          text(199, 72, 'Display')
-        : ''),
+    'Encoded values',
+    'Common scene value',
+    'Change the brightness of one patch. Its log and linear readings differ, then agree after decoding. This toy curve illustrates the input step of ACES.',
+    (b, p) => {
+      const log = Math.log10(1 + 9 * p)
+      const linear = b ? (10 ** log - 1) / 9 : log
+      return loop(2, (i) => {
+        const v = i ? p : linear
+        const y = 18 + 57 * i
+        return (
+          text(28, y + 20, i ? 'Linear' : 'Log', W, 13) +
+          (b ? arrow(55, y + 15, 78, y + 15, O) : '') +
+          rect(82, y, 140, 31, D) +
+          rect(82, y, 140 * v, 31, i ? C : V) +
+          text(152, y + 47, v.toFixed(2))
+        )
+      })
+    },
+    'Patch brightness',
   ),
   238: pic(
     'Linear clipping',
@@ -614,21 +645,24 @@ export const camera: Plates = {
   243: pic(
     'Point light',
     'Star glare',
-    'Directional streaks extend beyond the central halo. Their length changes independently of source size.',
+    'Lengthen six directional streaks around the point light. Compare their narrow tips with the unchanged circular glow.',
     (b, p) =>
       glow(120, 70, 38) +
       (b
         ? loop(6, (i) => group(120, 70, line(0, 0, 51 * p * (i % 3 === 0 ? 2 : 1), 0, O, 2), 1, i * 60))
         : ''),
+    'Streak length',
   ),
   245: pic(
     'Outside gamut',
     'Compressed gamut',
-    'The triangle marks the destination primaries. Saturated points move inward toward neutral.',
-    (b) =>
+    'Pull the samples toward neutral until they fit inside the triangle. This chromaticity sketch omits luminance and uses a uniform inward scale.',
+    (b, p) =>
       path('M30 118L111 17 194 118Z', W, 1.5, D) +
-      loop(7, (i) =>
-        group(112, 81, dot((b ? 26 : 95) * cos(i * 0.9), (b ? 24 : 53) * sin(i * 0.9), 6, hue(i * 51))),
-      ),
+      loop(7, (i) => {
+        const k = 1 - (b ? p * 0.68 : 0)
+        return dot(112 + 95 * k * cos(i * 0.9), 81 + 53 * k * sin(i * 0.9), 6, hue(i * 51))
+      }),
+    'Gamut compression',
   ),
 }

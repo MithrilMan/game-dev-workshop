@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The eyes retain their spacing and smile in the second face while white catchlights and a sharply defined shadow simplify the expression.",
+      "reason": "The shadow and large highlight cross both faces while white points stay attached to the cartoon eyes at every inspected angle.",
       "version": 1,
-      "fingerprint": "99ce88b27e5b14d994d300991521cfbbc4bb16a5bcf61fa61b32cb72c7c0b462",
+      "fingerprint": "c46cd09369046050b6b90f063bf1771156829247b036e7a8610642103ee8193a",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,27 @@
       "reason": "Godot's spatial shader render modes allow stylized diffuse and specular responses. Blender combines Shader to RGB with Freestyle in its toon example, connecting lighting and drawn contours.",
       "version": 1,
       "fingerprint": "b06aff9be7dfec1905fee747f1a919503445da3e089853c5f36d01938f62de14",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "At 320 px both star glints and the flat shadow below the chin survive, showing more than just stepped lighting.",
+      "version": 1,
+      "fingerprint": "c278d321fdc7f51adfe9bcb55e995aadf0655ddabccd742d23831df765c290b0",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Turning the light separates an animated graphic lighting cue from a deliberately fixed eye glint. The illustration demonstrates art direction on one face.",
+      "version": 1,
+      "fingerprint": "2a23363d9bec2bb3958ecbc33664a81ad028d8623e4761a0d3f4b04cee9160cb",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "The stepped diffuse pass simplifies the foliage and stone. The isolated albedo distinguishes the original paint from the cartoon lighting treatment.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
       "reviewed": "2026-12-27"
     }
   }

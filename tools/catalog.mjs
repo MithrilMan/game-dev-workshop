@@ -19,6 +19,7 @@ const studies = {
   ...JSON.parse(read('content/studies-extra.json')),
   ...JSON.parse(read('content/studies-field.json')),
   ...JSON.parse(read('content/studies-expedition.json')),
+  ...JSON.parse(read('content/studies-collection.json')),
 }
 const redirections = { '/indice/': '/browse/', '/salvati/': '/saved/' }
 const entries = []

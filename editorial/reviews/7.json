@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The bright side has widely spaced ink lines that become dense on the lower right, preserving the light direction of the smooth sphere.",
+      "reason": "A shaded sphere sits beside a disc with oblique strokes crowded toward the same shadow side. Its outline remains fixed as strokes accumulate.",
       "version": 1,
-      "fingerprint": "d027e6749947b536711b911d56f344a4a29a932040991219a4ebebae2d179d7a",
+      "fingerprint": "d17d196e815a120263458cd13eeb89b305caf8717d0aa21da6972f78f10a06e9",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,20 @@
       "reason": "Blender's Freestyle Line Set separates silhouettes, creases and visibility rules. Valve supplies the art direction behind selective detail. The hatched sphere illustrates one possible mark style.",
       "version": 1,
       "fingerprint": "6487bc47d0a898ed65effbfde458cbc1a8aad4c231a2651db9f44d1fb89832e7",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Hatch density changes perceived darkness by crowding ink lines. This static treatment illustrates tone without modeling stroke stability in motion.",
+      "version": 1,
+      "fingerprint": "99e5cba1a19522e9e29b866e4d757ef3ae99a1cafa0caf9fe8989f697c842cbd",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Cel replaces the continuous light response with a small set of colored bands. Unlit geometry stays recognizable under both styles.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
       "reviewed": "2026-12-27"
     }
   }

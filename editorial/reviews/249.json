@@ -29,6 +29,20 @@
       "version": 1,
       "fingerprint": "3b2f88ae8871dabe87afb9318216fbaf78225d2742793d5929ad6ff451c9e2b6",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Two bronze spheres under the same windows isolate roughness through reflection width. The difference survives the small view. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "bf1616a9b95c7a5a0b210dec8bd146366c8906f4e03c656662f0ceaf5da7f9d1",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "The metal pass changes the physical material parameters for blade and fittings, allowing a direct comparison with the glTF defaults.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

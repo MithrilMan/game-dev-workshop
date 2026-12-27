@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "def13f68150c15a828cc3625b6ed1a431fb90051a76750966101ea719033b3ac",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The dark shelves and bright landscape retain fine detail on either side of the window boundary. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "6a3cc11c62ae15138a2b9f9ec4d579c7abdbe7c9d944685dd0dc0c3f3df07e05",
+      "reviewed": "2026-12-27"
     }
   }
 }

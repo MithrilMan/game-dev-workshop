@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "a6418a5c56268dfd3313c2c659e4ebbb5865859a5480096d2d4409783270e1d3",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The separated blocks and hue changes along three axes give a readable spatial analogy for a color table. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "258a88a1013b29d0409bd9ae370a4f6d2655c0d953c53e08a6684926c1ff96e8",
+      "reviewed": "2026-12-27"
     }
   }
 }

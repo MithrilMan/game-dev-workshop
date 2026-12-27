@@ -22,6 +22,20 @@
       "version": 1,
       "fingerprint": "29dca1430c6fb4de452cfce31cd27bb8d22add193736419a5f41cbd721555a24",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Individual flecks survive the small crop in the fog and across the tower, distinct from the shape of the waves. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "b883a61d09203b74655a3a2e85890715245810160e8b8c5d4bb1f62e419eec38",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Changing the sample index replaces the grain while the underlying masonry stays fixed. The isolated field shows cell size.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The single grid has constant spacing. Three colored ranges show small square cells by the camera and progressively larger cells at distance.",
+      "reason": "The frustum retains a fixed far boundary. Each colored band has six columns, with the largest world cells in the far band.",
       "version": 1,
-      "fingerprint": "eeb008a2a23873db59bab87f876d19f24068f577faeb9a0f9dcac7a3a5ce43a0",
+      "fingerprint": "24e518f1089ed8eab452f566e3365e0a97693f09ae9204d7d1b6de660736f6c5",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Microsoft’s Partitioning the Frustum relates subfrusta and separate maps to perspective aliasing. Epic’s Virtual Shadow Maps provides a distinct approach to allocating shadow resolution.",
       "version": 1,
       "fingerprint": "249d4abf24f46841df533f019228d1f8af9f7d55fab3385139e4d039427338a1",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "All three zones read distinctly at phone width. Their ground grids show a clear change in world spacing down the bridge.",
+      "version": 1,
+      "fingerprint": "8e631fea61bcde83ec2bd551411de06a0693be20b58cff24082b907b2487ad5d",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Extending the near split spreads the same cyan columns over more ground and compresses the middle cells, keeping the final cascade unchanged.",
+      "version": 1,
+      "fingerprint": "63983fa551d68946b793b1d7607fff3b8d231b240e393710281940690427a21f",
       "reviewed": "2026-12-27"
     }
   }

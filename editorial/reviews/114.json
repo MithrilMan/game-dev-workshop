@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "6c01118f0b007801cf1e9d26042b383082ce15128af7df363a549928195f6a6f",
       "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Increasing the PCF radius softens the sword shadow. The method explicitly limits this to a fixed filter without distance-dependent penumbrae.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "A long step clears the open region before the corner. The series of short circles then touches the underside of the block at constant clearance.",
+      "reason": "A first large clearance circle touches the obstacle corner. Smaller circles fit below the block and the step count remains visible beside the lamp.",
       "version": 1,
-      "fingerprint": "44c67690bd399bbf9887b3057a5ef2f613d8b5d778cce04e550440ebe5e50e95",
+      "fingerprint": "587266138b4ee7ad3b39c150ca0ed7af9c9104d1f4b071322c6385d18f13900b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Epic’s Mesh Distance Fields defines the clearance used to advance a trace. Distance Field Soft Shadows applies it to visibility queries from the receiving point toward a source.",
       "version": 1,
       "fingerprint": "8cbea184c0931971acda974f45d61f1022367bb523e915eb98fedbd388d9849e",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Three shrinking outlines and the grazing ray are visible at 320 px. This qualitative sketch leaves exact step lengths to the geometric diagram.",
+      "version": 1,
+      "fingerprint": "46743bccb7c1084b95597f0c16bf30f3fa10c4e4fba5e2a8dcc42d60726fa42f",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Widening the gap lowers the trace cost from fifteen steps to four along the same unobstructed ray. The last step stops at the lamp.",
+      "version": 1,
+      "fingerprint": "879a93a6ba07d7e2ad888a9c54d5f705c97d74e842134308a789088e280f47d8",
       "reviewed": "2026-12-27"
     }
   }

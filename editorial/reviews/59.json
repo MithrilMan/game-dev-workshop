@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The rectangular background disappears around the pointed leaf and narrow stem. The checker pattern continues through all four discarded corners.",
+      "reason": "The same soft leaf mask yields a full rectangular card at zero cutoff and a smaller cutout at higher values. The checkerboard shows where samples disappear.",
       "version": 1,
-      "fingerprint": "17ea3f23fec9352d0680da5a547d04f8c3815ff3e1b8f66b276d948810578ca0",
+      "fingerprint": "c5e3fc19943f0eb1a20b62b553914c0025dd8258b0d622ec87fdc574952e54ff",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,13 @@
       "reason": "Epic's Masked and Opacity Clip sections explain discarded fragments and the distinction from translucency. Godot's ALPHA_SCISSOR_THRESHOLD supplies a matching shader control.",
       "version": 1,
       "fingerprint": "9512ec6120375de4f372feb82349b0684f5cb7289ececf4e11e02390a9ef0aeb",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Raising the alpha cutoff rejects darker mask values first. Each output cell either covers the grid or exposes it, demonstrating a binary visibility test.",
+      "version": 1,
+      "fingerprint": "c11536a82e5475699f6bf8aa8b14532c09ef9effea6f73982630889f37f626dc",
       "reviewed": "2026-12-27"
     }
   }

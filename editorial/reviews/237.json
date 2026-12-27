@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Separate Log and Linear blocks feed a single ACES block before the display. The arrows make the shared stage explicit.",
+      "reason": "Distinct log and linear readings enter two marked conversions and agree numerically on the right. The caption identifies an illustrative curve.",
       "version": 1,
-      "fingerprint": "16a480a85778c703c321769e3a8f5e45133536033581da06c365f859f1d2eb03",
+      "fingerprint": "61449534a39e411b0433f9e9def8d569a5780c79ddf85c908cb5b5fb90600214",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "The Academy’s system overview identifies input and output transforms. Epic’s ACES Filmic Tonemapper section shows one engine application, narrower in scope than the whole color workflow.",
       "version": 1,
       "fingerprint": "cb4192bef258ed9ecbe85a6e389de1839cfbe01b202d408f78c138e92a7c049d",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The same distinctive ship and small calibration chart support a color-management example without claiming measured calibration. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "05eaa4b39f40958cd17ade988f4a8efcb3036920905371dff099fb230d5ab05d",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Changing the patch value shows that log and linear numbers can disagree inside the range even when the end points match. Converting both restores a common value.",
+      "version": 1,
+      "fingerprint": "9f00f2edd4f52a977c51830af5e6e197af7648bba12d9d403829b0673eda83d6",
       "reviewed": "2026-12-27"
     }
   }

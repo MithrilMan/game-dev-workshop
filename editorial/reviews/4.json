@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "30230704ca9855bc4455a4b98a37ccf1627549c058d529589473182b202f4565",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The mill, hill and path stay recognizable across the three small color keys, even at phone width.",
+      "version": 1,
+      "fingerprint": "3d63078e3dc88b2022ea9b55fbf699444ea33e5f17ef0dcde6e14d9f4443bf50",
+      "reviewed": "2026-12-27"
     }
   }
 }

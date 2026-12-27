@@ -39,9 +39,9 @@
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Spacing is indicated by the widening hull gap as well as color. The compact and wide descriptions, keyboard endpoints and reset work at phone width with motion reduced.",
+      "reason": "With reduced motion, keyboard endpoints and reset shift the spacing between pods. The distinction remains visible in both narrow and wide layouts without relying on color.",
       "version": 1,
-      "fingerprint": "5d3551ada273c8d5e8fcc53a5a5d4972f70301b3f2088e4c539a0ddb8d8ed74a",
+      "fingerprint": "eee4e1c11b6f3efc8335a72619cbded283b1066e84223afc889d6b598df2a65e",
       "reviewed": "2026-12-27"
     }
   }

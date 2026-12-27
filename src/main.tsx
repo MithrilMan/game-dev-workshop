@@ -3,6 +3,7 @@ import { App } from './App'
 import { routes, base, redirects, page } from './catalog'
 import './styles.css'
 import './discover.css'
+import './temple/studio.css'
 const root = document.getElementById('root')!
 const pathname = location.pathname.replace(/index\.html$/, '').replace(/\/?$/, '/')
 const path = redirects[pathname] ?? pathname

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "89c487a5da30f6c525ef99fdbb9697658a83b0e8f151b45c9f4d22cf9ed54e42",
       "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "With fringe suppressed, changing radial curvature bends the outer pillars but leaves the central sample registered.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

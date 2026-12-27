@@ -22,6 +22,20 @@
       "version": 1,
       "fingerprint": "5dcba7ff976e1a225ad22da4d79854b19a3c50b302543dc1fbb615123a76f63c",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The gradual switch from soft to crisp engraving gives a specific detail to follow and the caption limits what sharpening can recover. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "d0e116f6a55fb23d1be84c8ac687493b7b68c9121d72017efd7adf9c61d9ed6d",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "The four-neighbor residual emphasizes the cloth boundary. Increasing gain produces fringes and clamping limits their amplitude.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

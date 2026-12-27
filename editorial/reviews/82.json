@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "62a023c57fa8106124fd42ae9e2596136a136b08f119496103fc909b4218e29f",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Three changing cloth silhouettes retain a visible triangle mesh over a texel grid. The strip is a schematic.",
+      "version": 1,
+      "fingerprint": "4d19b674c22d7e006dfcee1062524fce6898cb60013fa7f1c9cf97b36bd59cb0",
+      "reviewed": "2026-12-27"
     }
   }
 }

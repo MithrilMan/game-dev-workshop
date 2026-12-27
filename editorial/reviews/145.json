@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Rounded limb proxies follow the figure’s pose. A diffuse patch beneath the feet shows the combined floor effect of the coarse body approximation.",
+      "reason": "Rounded segments follow a widening stance in both poses. The soft footprint separates into two patches below the feet.",
       "version": 1,
-      "fingerprint": "0242e6dccfe7135a9863e81163ff7c788ae67df5f0d4b2db5a138cd692bb1914",
+      "fingerprint": "efce38c35eaefb40e107ac9dcc0c23b8caa78dd0859d412357ebe2b18d11cb33",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Epic’s Capsule Shadows distinguishes direct and indirect character grounding. Its Quick Start shows how a separate Physics Asset supplies the simplified limb volumes.",
       "version": 1,
       "fingerprint": "a76737529da0b75d8f739a1ab119b0e859814897a9ff83c69fd588d2a1fe81e0",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Capsules fit the limbs and torso, while the cloak remains outside the proxy. The feet and dark patch stay distinguishable at phone width.",
+      "version": 1,
+      "fingerprint": "6292a55cb8f3dd92e8e801923426ae9af77d166d781490ac2f84a4df44393fab",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The stance control moves the proxies and their approximate grounding together. The dark patches overlap at narrow spacing and separate without tracing clothing.",
+      "version": 1,
+      "fingerprint": "b077cbe55061ea51bcae7f853a3a9bcba33dd1d5f760cb4bcaacc0ca17feefde",
       "reviewed": "2026-12-27"
     }
   }

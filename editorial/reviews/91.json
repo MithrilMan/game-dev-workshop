@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The reflected stripe stays narrow at both ends and expands only over the diagonal scuffs, isolating a local change in roughness.",
+      "reason": "The bright stripe stays sharp at both ends while its scuffed middle becomes wider and dimmer. At minimum roughness the stripe is continuous.",
       "version": 1,
-      "fingerprint": "908a40888e62c72c3dbdd7280a2e9b675061f40d94dcc2fdd2dcdcc9032f8575",
+      "fingerprint": "778482b1f1ab292ca12261d85d8c7cdce23e7002db37835956fe78896ed262fc",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,13 @@
       "reason": "Epic's Roughness section uses grayscale maps for scuffs and smudges. LearnOpenGL links the wider reflection to the microfacet distribution, grounding the contrast within one material.",
       "version": 1,
       "fingerprint": "268f4dc048f6e11c114a9f105c361ffe7c7b51e83558ec3edc16d11db4563765",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Scuff roughness broadens the illustrated reflection locally. This visual approximation isolates highlight spread without changing the panel color.",
+      "version": 1,
+      "fingerprint": "efdac5e0c93ff4a0d04f1f088411e5f08b003814e5728bb82668a606715247e8",
       "reviewed": "2026-12-27"
     }
   }

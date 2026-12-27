@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "1053a1247bc5ff13297e8f218ba7f32bd60bcf770e5902b34172d2b680304759",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Repeated pedestal silhouettes and different scarf colors separate shared geometry from per-instance appearance. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "1e655981006b4ec8dbdee066b87f314ece6ad29b3678e88aac8033a1c07ee6d1",
+      "reviewed": "2026-12-27"
     }
   }
 }

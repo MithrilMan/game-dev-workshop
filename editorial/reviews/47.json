@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Projection rays terminate on different slopes of the ridged source. The encoded strip beneath the straight target varies with orientation while its edge stays level.",
+      "reason": "At four samples the rays hit matching troughs and the stored row is uniform. At higher counts alternating slopes produce different normal colors on the flat target.",
       "version": 1,
-      "fingerprint": "82e28dcd40afcaac2942b42d8d627b610b2a0a9d7a034ec1d93b3a000c7428e8",
+      "fingerprint": "6cbdbe20caa4f8d4fb3777ff0e5037409b60d9e5f57ddc46ee0d039f1f82b6e6",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Blender's Selected to Active section describes projection direction and cage choices. The Normal Map node specifies the tangent frame needed to read the result, while Remeshing covers the receiving surface.",
       "version": 1,
       "fingerprint": "d8a6f35eda942ee4876417e974eaf2a4cb8d19e38b31769430d644c987471dee",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The circular border, mane and mouth correspond across both medallions at 320 px. The artwork represents a bake without supplying an actual normal map.",
+      "version": 1,
+      "fingerprint": "f57ce5ec8c22951886eda921cdcaafe297bbe113fc4254963893c33cdbb2b760",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Bake resolution changes the number and spacing of actual samples of the drawn ridge. The low setting demonstrates aliasing in a one-dimensional normal bake.",
+      "version": 1,
+      "fingerprint": "fb4fdd76d68efb4e8f4d048161ebfaa19af07cdc6e754ac9c3875f845f924fb2",
       "reviewed": "2026-12-27"
     }
   }

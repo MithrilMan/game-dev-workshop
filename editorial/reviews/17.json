@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The visible purple head is identical across both walls. Cyan fills the body below the top course while the masonry remains readable.",
+      "reason": "At zero height both figures are fully visible. At greater heights the cyan overlay stops at the wall edge and the exposed head keeps its color.",
       "version": 1,
-      "fingerprint": "830ba0bd8daa84fbf376a9661fbe757ff0d6b70a4dcebb776def76ad3ec40c8a",
+      "fingerprint": "4c630ec628e326a0b5b9f9f428746607852755d544bf53c0c45ea9a182b952b6",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,20 @@
       "reason": "Epic's CustomDepth Stencil example explicitly reveals occluded objects. LearnOpenGL separates stencil writes from the later test, and Xbox guideline 102 covers contrast of the resulting cue.",
       "version": 1,
       "fingerprint": "b859983ec06eb10473ef010f865977670990b1b61965c744c6161b84e24bd297",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Raising cover progressively hides the ally and selects the corresponding lower fragments for highlighting. A clipped overlay illustrates the result of a depth comparison.",
+      "version": 1,
+      "fingerprint": "b8866aa37944e7209b80c39fc9d4dfd662ea4b5d9ab94c9083a6e14af8b65a67",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Only the portion of the sword behind the column receives cyan hatching. Increasing the depth margin removes shallow overlaps first.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
       "reviewed": "2026-12-27"
     }
   }

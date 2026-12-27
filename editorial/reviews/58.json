@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "7d00884f045e43778bb7538a0c88a8bbe49c70b613e3b03eaf87858bf6b0923b",
       "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "The turquoise insert survives the bright pass after much of the surrounding masonry has dropped out. The note distinguishes emission from illuminating objects.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

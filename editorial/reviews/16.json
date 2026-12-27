@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The central diamond disappears entirely from the depth-edge view, leaving a single rectangle at the door boundary.",
+      "reason": "The decorated door becomes more distinct against the wall, yet only its rectangular perimeter enters the depth result. The painted gem never produces a depth edge.",
       "version": 1,
-      "fingerprint": "8f5d7b37e560830f3c266a38f06971400108fe7bb993616a857b2ec445db0671",
+      "fingerprint": "0447a7e1bcf0bc1c375a65908efbc46bfc4c390ec8122069268da8babcecd942",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,27 @@
       "reason": "Epic covers scene buffers, neighboring samples and custom depth. Unity’s URP depth reconstruction example demonstrates SampleSceneDepth and conversion from device coordinates to world positions.",
       "version": 1,
       "fingerprint": "3a6d6c2701a56246565d80d736b508ffc7ae579c40fc12f3e992ffdcbda697fd",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The isolated perimeter and the unoutlined yellow emblem remain distinct at 320 px, demonstrating selective geometry edges.",
+      "version": 1,
+      "fingerprint": "ee57e372f184bef4fa0a3f12c53392ecc6555696492dc7b687b3ad0b3b127c4e",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Separation moves continuously on the left and triggers the right outline above the example threshold of 28%. This makes the difference between pigment and depth testable.",
+      "version": 1,
+      "fingerprint": "14a6d3537e5fc5041f6b731c588911cffc402a0d1851ae2554b3cc26e79e9f22",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Increasing the depth threshold removes small surface seams while the edges against the distant backdrop remain.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
       "reviewed": "2026-12-27"
     }
   }

@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "146fd33642d3f90ab655c3913e457e72e0212964035d822e731cf13f079a2bba",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Repeated edges on the foreground column and the impact ring are visible on mobile. This still suggests a displaced view and leaves the timing to the control.",
+      "version": 1,
+      "fingerprint": "0b81d909a54bced5268806ccd1568b8d7f962fef9411336aabe1870d2439263b",
+      "reviewed": "2026-12-27"
     }
   }
 }

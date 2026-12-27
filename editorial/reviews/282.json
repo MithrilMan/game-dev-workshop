@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "ae8740a9298139096514fc3bfebd2a2bcd91f23215477e65728636b52a632d83",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Readable repeated spike shadows cross outlined tiles. The caption identifies this as a receiver analogy, not a literal projection of shadow pages. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "a59bcfb703d00dafc79954516b856a0995229f6373129a227fb299c7fd474109",
+      "reviewed": "2026-12-27"
     }
   }
 }

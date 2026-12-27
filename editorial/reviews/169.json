@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "14009cd530b30752eea8755ee4cf8d9ba137840d778c3599d1af1b89c8f92dd9",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Four frames in each row progress from ignition through fire and dense smoke to embers. The sequence remains visible at phone size.",
+      "version": 1,
+      "fingerprint": "060fbaf059515027f03b7fc076889c5565159629e6cd47778862fa45a8087709",
+      "reviewed": "2026-12-27"
     }
   }
 }

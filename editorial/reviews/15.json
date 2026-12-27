@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The detected image retains both hexagonal edges and the outline of the central circle while removing the uniform fills.",
+      "reason": "The cyan outlines correspond to a center disc and both sides of the hexagonal rim. The faint inner detail disappears before the strongest contour.",
       "version": 1,
-      "fingerprint": "d62e7b2db30803f98011a02e6e117c58fc748de712a947242fcdc6e0aa0673ff",
+      "fingerprint": "bff0e5c171fbb8a8b0af5a03e77d6aa5d9a9901d8057e6006e5b2f5b303f540f",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,27 @@
       "reason": "UCLA's Edge Detection Operator applies Sobel to neighboring depth and normal samples. Epic describes access to scene buffers, while Freestyle's Edge Types provides the geometry-based comparison.",
       "version": 1,
       "fingerprint": "8cee256f62b413f5db7dd09fd3df32658fd95a09e0aed1a4a3136d167261f82f",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The thin internal star and stud contours remain readable alongside the circular perimeter at phone size.",
+      "version": 1,
+      "fingerprint": "fb2d8c1f7a7e8164ebd5bf5abcc788009c32781b9bca298ce5b2b61226bc2d00",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Raising the contrast cutoff reduces three visible boundaries to two and then one. Thresholds illustrate relative contrast between regions without implementing an image filter.",
+      "version": 1,
+      "fingerprint": "998593abda13bad95989f654cb35684f90c794bf28c080462607f8b8ba8cf5f0",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "The discontinuity view responds to sample spacing and relative depth jumps. Paint changes inside a flat surface are ignored.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
       "reviewed": "2026-12-27"
     }
   }

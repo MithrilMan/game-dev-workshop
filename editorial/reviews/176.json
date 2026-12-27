@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The two opposing extrema of the scalar map align with neighboring circulation centers. The arrows turn in opposite directions around them.",
+      "reason": "Bright and dark regions in the regular potential correspond to counter-rotating cells in the vector plot.",
       "version": 1,
-      "fingerprint": "b9811d9b2272e6216e8d81d3d6a21e74cf6e0a5a9260525e53a5df609c86859d",
+      "fingerprint": "7c62c7e5e63660c8e906fc9c40b96e317f57d516f890c9a4780f6eb9841676d7",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,13 @@
       "reason": "Bridson and colleagues explain how divergence-free procedural flow avoids sinks. SideFX documents a concrete curlnoise implementation based on derivatives of noise functions.",
       "version": 1,
       "fingerprint": "5e83978918df2bf50bb181b969271e8f3fd6d1f9a0191dec37833a17ae8e9c5b",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Changing phase shifts the peaks and their circulations together. Following a cell illustrates a rotated gradient before adding irregular noise.",
+      "version": 1,
+      "fingerprint": "9337b882f9b974939755929f57d699a2957aaaae8df9280f61235c603cef19bd",
       "reviewed": "2026-12-27"
     }
   }

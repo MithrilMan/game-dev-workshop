@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The same diagonals and grid divisions remain in place. Four contiguous color regions reveal how neighboring triangles form independent groups.",
+      "reason": "Unchanged triangle edges remain visible under newly grouped color regions. Adjacent clusters are distinguishable across their shared boundaries.",
       "version": 1,
-      "fingerprint": "a7c111e7e8017328a21d5dde7f1dc5165e1a087ea5c7dfa4786c02b93211bc5d",
+      "fingerprint": "4e3bdbef65fa19baca2612c4bae4436709e59827baeab1fd965beec59fead191",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "NVIDIA’s mesh shader discussion defines meshlet vertex and primitive limits and their use in cluster culling. Epic’s Nanite overview illustrates another use of spatially grouped triangles.",
       "version": 1,
       "fingerprint": "edb9670589717b08a8520d011997bd46dfa1c7708b201bd38ba39ae4d84a0221",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Large color regions and smaller triangle edges are visible simultaneously. The grouping is schematic. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "3adb67b08a8c671196e085fc1c96dc96ce4a4438b2ace69087cc81500c389e0d",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Larger meshlets combine neighboring triangles without reducing the triangle count. The shrinking number of patches shows the loss of independent rejection choices.",
+      "version": 1,
+      "fingerprint": "b7d782c882f232d9bfd43e8b24db835c1a1d1e72fd963a1e57719c78affa2c30",
       "reviewed": "2026-12-27"
     }
   }

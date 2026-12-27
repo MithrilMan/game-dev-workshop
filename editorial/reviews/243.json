@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The reference has a round halo. Long horizontal and shorter oblique streaks extend beyond it while the source point stays centered.",
+      "reason": "Six narrow spikes project beyond the point source while its circular veil remains visible for comparison.",
       "version": 1,
-      "fingerprint": "b51383c42beeeb5b72bbe467c661651a38713ccbc547d60ccc42eb8e8b774ea1",
+      "fingerprint": "579232675f0aa23a08f1ff6c9442462abf2a36f28e674a057767a454396d3d8e",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,13 @@
       "reason": "Blender’s Glare settings separate streak direction and fade from other glow modes. Epic and LearnOpenGL explain the softer bloom component, providing a useful contrast with the directional star.",
       "version": 1,
       "fingerprint": "9aa751867d5695740cdcb16fef28615b50958d16ab1d1706da7217b02ef00d69",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Changing streak length preserves the halo and center. At zero the two views coincide, isolating the directional component of glare.",
+      "version": 1,
+      "fingerprint": "28835329052326aea01433b8530c872416de941eb441a2994f0caec4b1d7c1fb",
       "reviewed": "2026-12-27"
     }
   }

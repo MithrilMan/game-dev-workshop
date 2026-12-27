@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "7be5edaa9d8884d1db8d834706027844f8232df605f6512a3d67e88e660c24fc",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The branch joints and curved arrows survive reduction and locate the pivots individually.",
+      "version": 1,
+      "fingerprint": "887f4481b03c5ccf151c1768492ef7b47963e4f090123ddb8b2c73d39eff8bcd",
+      "reviewed": "2026-12-27"
     }
   }
 }

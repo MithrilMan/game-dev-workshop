@@ -2,6 +2,7 @@ Game Dev Workshop
 
 The editorial catalog is based on the author's independent study index.
 The procedural ruins in tools/ruins.py and their Blender Cycles renders,
+the real-time temple.glb exported by tools/export-temple.py,
 the vector studies and the simulations were created for this project.
 The observatory panorama and the concept illustrations in studies/ were generated with OpenAI ImageGen.
 They are artistic interpretations. The controls and vector comparisons

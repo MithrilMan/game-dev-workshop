@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The packed grid retains the occlusion border, roughness split and metal boundary in separate color channels. Matching grid positions permit a direct pixel comparison.",
+      "reason": "The three labeled grayscale masks and matching packed grid retain their cell positions. Only the left half of roughness and its corresponding packed colors vary.",
       "version": 1,
-      "fingerprint": "80b21902dda7332158e79d26fa203fc97740343747c30badd12002200ebe7ec3",
+      "fingerprint": "e493ed59194891773c4c12d583f01b27a6e302aef9d67536972df752b734e38a",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "Epic's Using Texture Masks shows the individual grayscale channels and their packed image. Filament defines the properties used in the example. Channel order is explicitly a convention.",
       "version": 1,
       "fingerprint": "efe8bee34da000fae5184aacbc9e2b450bab1eb12ecc3f0295ace15cf50181e6",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "All three white-on-black regions can be identified in the colored reference at phone width. The colored shield is a design reference, not a reconstruction of the channel data.",
+      "version": 1,
+      "fingerprint": "dd0680c2265883255e33982d4e4ca2663212a3b977473be40080b9a2811f7a00",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Moving roughness from black to white changes only the green channel of the affected texels. The fixed masks make the channel convention explicit.",
+      "version": 1,
+      "fingerprint": "bc923739d073ac8316f6e60b6045a21a8a5b02de11911c47ac8ff9bfdfc5a88b",
       "reviewed": "2026-12-27"
     }
   }

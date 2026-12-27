@@ -29,6 +29,20 @@
       "version": 1,
       "fingerprint": "6a7ad20ca8e5ce9cf30cc1e41f4e72f168979b53ad498df3cce5f9dd59f0039d",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Broad orange and blue highlights and a smaller green fill have corresponding directions in the surrounding landscape.",
+      "version": 1,
+      "fingerprint": "efb9101da2473f131f8789acd270e6a1b5fd7f74bfb221c46a1834fcb64afb31",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "The room-only view changes on the metallic blade as roughness varies. The method identifies the reference environment and its mismatch with the temple.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -29,6 +29,20 @@
       "version": 1,
       "fingerprint": "aef5f2e2d80c46bcf5203a83845a95c7ef195a54a62dcc0213a74ef38c9afde2",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The same buildings fade from crisp rooflines into a dense low layer. The artwork teaches the vertical trend without claiming a particular curve from appearance.",
+      "version": 1,
+      "fingerprint": "9637b4a318b2b2ea353ac15187463de2b5a3c77857c8eb3b35e1200af398d050",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Setting falloff to zero removes height variation. Increasing it separates paths close to the floor from higher rays.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

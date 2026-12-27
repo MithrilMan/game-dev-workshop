@@ -41,7 +41,6 @@ import {
 } from './ink'
 const layers = (n: number) =>
   loop(n, (i) => group(36 + i * 35, 70, solid('M-16 -32L12 -46V30L-16 45Z', [V, C, O, S][i])))
-const lightSet = loop(4, (i) => lamp(41 + 53 * i, 24, 5, [P, C, O, V][i]))
 const nodes = (list: string[]) =>
   loop(list.length, (i) =>
     group(
@@ -63,24 +62,13 @@ const normalMap = (x: number, y: number, r: number) =>
     const rgb = [u, v, z].map((n) => Math.round((1 + n) * 127.5))
     return rect(x + (u - 0.1) * r, y - (v + 0.1) * r, r / 5, r / 5, 'rgb(' + rgb.join(',') + ')', 0)
   })
-const stairs = (b: boolean, n: number) =>
+const stairs = (strength: number, run: number) =>
   tiles(17, 9, (x, y) => {
-    const a = y - x * 0.4 - 0.85
-    return b
-      ? color(Math.min(0.88, 0.16 + (0.72 * Math.round(n * Math.min(1, Math.max(0, a + 0.5)))) / n))
-      : a > 0
-        ? W
-        : D
+    const distance = y - 3.5 - (x - 8.25) / run
+    const binary = Number(distance > 0)
+    const coverage = Math.min(1, Math.max(0, distance + 0.5))
+    return color(0.18 + 0.76 * (binary + (coverage - binary) * strength))
   })
-const checker = (x: number, y: number, k: number, n: number) =>
-  group(
-    x,
-    y,
-    grid(n, n, (i, j) =>
-      rect((90 * i) / n, (90 * j) / n, 90 / n + 0.1, 90 / n + 0.1, (i + j) % 2 ? V : D, 0),
-    ),
-    k,
-  )
 // Average the same source texels for every level so coarse shapes remain registered.
 function mipTexels(n: number, texel: (x: number, y: number) => number) {
   const stride = 16 / n
@@ -92,7 +80,7 @@ function mipTexels(n: number, texel: (x: number, y: number) => number) {
     return rect(cell * x, cell * y, cell - 0.4, cell - 0.4, color(0.18 + (0.78 * total) / stride ** 2), 0)
   })
 }
-const checks = (x: number, y: number) => (Math.floor(x / 4) + Math.floor(y / 4)) % 2
+const checksAcross = (p: number) => 2 ** (1 + Math.round(3 * p))
 const sign = (x: number, y: number) => {
   if (y === 1 || y === 14) return 1
   if (y < 4 || y > 11) return 0
@@ -100,14 +88,9 @@ const sign = (x: number, y: number) => {
   const col = x - (x >= 11 ? 11 : 5)
   return Number(col === 0 || col === 4 || col === Math.round(((y - 4) * 4) / 7))
 }
-const city = (b: boolean) =>
-  loop(b ? 1 : 6, (i) => {
-    const h = 56 + (i % 3) * 13
-    return b
-      ? rect(25, 36, 190, 78, V) + grid(12, 4, (x, y) => rect(34 + 15 * x, 44 + y * 17, 8, 11, D))
-      : rect(25 + i * 32, 114 - h, 30, h, S) +
-          grid(2, 3, (x, y) => rect(30 + i * 32 + 11 * x, 121 - h + y * 16, 8, 10, C))
-  })
+const buildingsPerProxy = (p: number) => [1, 2, 3, 6][Math.round(3 * p)]
+const clusterWidth = (p: number) => 2 ** Math.round(3 * p)
+const fullRateWidth = (p: number) => 2 + 2 * Math.round(4 * p)
 const fine = (x: number, k: number) =>
   group(
     x,
@@ -120,23 +103,34 @@ export const rendering: Plates = {
   246: pic(
     'Per-object inputs',
     'Shade while drawing',
-    'Each visible object receives the lights it needs as it draws, even where surfaces overlap.',
-    (b) =>
-      lightSet +
+    'Add local lights one by one. In this example each lamp reaches one object, which takes its light color during drawing.',
+    (b, p) =>
+      loop(3, (i) =>
+        i < Math.round(p * 3) ? lamp(41 + 53 * i, 24, 5, [P, C, O][i]) : dot(41 + 53 * i, 24, 5, S, 1),
+      ) +
       loop(
         3,
         (i) =>
-          (b ? arrow(41 + i * 53, 36, 87 + i * 34, 71, O) : '') +
-          sphere(87 + i * 34, 91, 28, b ? [P, C, O][i] : S),
+          (b && i < Math.round(p * 3) ? arrow(41 + i * 53, 36, 87 + i * 34, 60, O) : '') +
+          sphere(87 + i * 34, 91, 28, b && i < Math.round(p * 3) ? [P, C, O][i] : S),
       ),
+    'Active lamps',
+    (p) => Math.round(p * 3) + ' of 3',
   ),
   247: pic(
     'Write surface data',
     'Light the visible pixels',
-    'The first pass stores attributes in several buffers. The lighting pass reads those buffers to produce color.',
-    (b) =>
+    'Vary the light after recording color, normals and depth. The lit sphere changes while the same surface buffers feed the lighting pass.',
+    (b, p) =>
       b
-        ? layers(3) + arrow(123, 70, 158, 70) + sphere(193, 71, 29, V)
+        ? layers(3) +
+          arrow(123, 70, 158, 70) +
+          lamp(193, 20, 3 + p * 8) +
+          '<g style="filter:brightness(' +
+          (0.18 + p * 1.1) +
+          ')">' +
+          sphere(193, 71, 29, V) +
+          '</g>'
         : loop(
             3,
             (i) =>
@@ -147,6 +141,7 @@ export const rendering: Plates = {
                   : loop(12, (j) => dot(191, 67, 29 - j * 2.4, color(0.42 + j * 0.04)))) +
               text(51 + i * 70, 123, ['Color', 'Normal', 'Depth'][i]),
           ),
+    'Light intensity',
   ),
   248: pic(
     'All light volumes',
@@ -189,57 +184,84 @@ export const rendering: Plates = {
   250: pic(
     'Ray query',
     'Closest intersection',
-    'The first surface hit along the ray determines the visible point. The second intersection stays hidden.',
-    (b) =>
-      dot(107, 70, 30, V) +
-      box(180, 70, 1.2, C) +
-      arrow(20, 70, b ? 77 : 222, 70, O, 3) +
-      (b ? dot(77, 70, 6, W) : ''),
+    'Slide the sphere across the ray. The white hit marker switches from the box to the sphere as soon as the nearer surface blocks the path.',
+    (b, p) => {
+      const dy = 38 - 47 * p
+      const hit = Math.abs(dy) <= 27 ? 107 - Math.sqrt(27 ** 2 - dy ** 2) : 180 - 21 * 1.2
+      return (
+        dot(107, 70 - dy, 27, V) +
+        box(180, 70, 1.2, C) +
+        arrow(20, 70, b ? hit : 222, 70, O, 3) +
+        (b ? dot(hit, 70, 5, W) : '')
+      )
+    },
+    'Sphere position',
   ),
   251: pic(
     'Projected steps',
     'Depth crossing',
-    'Samples march along the projected ray until its depth passes behind the stored surface.',
-    (b) =>
-      path('M18 105H87V85H149V54H222', S, 5) +
-      loop(b ? 8 : 11, (i) => dot(25 + i * 18, 23 + i * 7, 4, b && i === 7 ? O : C)),
+    'Depth increases downward. Tilt the sampled ray to find the first point behind the stored depth, shown in gold. A shallow ray can leave the view without a hit.',
+    (b, p) => {
+      let stopped = false
+      return (
+        path('M18 105H87V85H149V54H222', S, 5) +
+        loop(11, (i) => {
+          if (stopped) return ''
+          const x = 25 + i * 18,
+            y = 18 + i * (2 + 9.5 * p)
+          stopped = b && y >= (x >= 149 ? 54 : x >= 87 ? 85 : 105)
+          return dot(x, y, stopped ? 5 : 3.5, stopped ? O : C)
+        })
+      )
+    },
+    'Ray slope',
   ),
   252: pic(
     'Overlapping objects',
     'Depth first',
-    'At each sample the depth pass finds the nearest rectangle. Bright regions are closer. The hidden layers can skip expensive shading.',
-    (b) =>
-      loop(4, (i) => rect(30 + 27 * i, 15 + 12 * i, 100, 72, b ? color(0.3 + i * 0.2) : [P, C, O, V][i])) +
-      (b ? text(161, 91, 'Nearest', B) : ''),
+    'Stack the four rectangles. Brighter means nearer in this depth sketch. The larger the overlap, the more hidden shading a prepass can avoid.',
+    (b, p) =>
+      loop(4, (i) =>
+        rect(
+          15 + 42 * i * (1 - p),
+          10 + i * 15 * (1 - p),
+          95,
+          72,
+          b ? color(0.3 + i * 0.2) : [P, C, O, V][i],
+        ),
+      ) + (b ? text(62 + 126 * (1 - p), 50 + 45 * (1 - p), 'Nearest', B) : ''),
+    'Stack alignment',
   ),
   253: pic(
     'Color buffer',
     'Depth bands',
-    'Near objects appear bright in this display convention. Each pixel retains only the nearest opaque depth.',
-    (b) => {
+    'Move the crate in front of the tree. Its brighter depth replaces the trunk only at the pixels it covers. Each object has one depth band here.',
+    (b, p) => {
       const pine = tree(92, 105, 1.68, G)
-      const crate = box(134, 88, 1.6, O)
+      const crate = box(190 - 121 * p, 88, 1.6, O)
       const band = (shape: string, value: number) =>
         '<g style="filter:brightness(0) invert(' + value + ')">' + shape + '</g>'
       return b ? hill(42, '#444') + band(pine, 0.57) + band(crate, 0.95) : hill(42, V) + pine + crate
     },
+    'Crate travel',
   ),
   254: pic(
     'Visible material',
     'Stored properties',
-    'The same pixel is represented by several attributes. Read the corresponding location across maps.',
-    (b) =>
+    'Move the ring across the sphere. The encoded normal changes under it while this material keeps the same base color and roughness.',
+    (b, p) =>
       b
         ? loop(3, (i) =>
             group(
               51 + 69 * i,
               63,
               (i === 1 ? normalMap(0, 0, 30) : dot(0, 0, 30, i ? S : O)) +
-                dot(-8, -9, 4, W, 1.5) +
+                dot(44 * p - 22, -9, 4, W, 1.5) +
                 text(0, 53, ['Albedo', 'Normal', 'Rough'][i]),
             ),
           )
-        : sphere(120, 70, 51, O, 0.62) + dot(106.4, 54.7, 6.8, W, 2),
+        : sphere(120, 70, 51, O, 0.62) + dot(120 + (44 * p - 22) * 1.7, 54.7, 6.8, W, 2),
+    'Sample position',
   ),
   255: pic(
     'Previous position',
@@ -251,13 +273,19 @@ export const rendering: Plates = {
     'Motion',
   ),
   256: pic(
-    'Crossing layers',
-    'Weighted combination',
-    'Red and cyan contribute together in the overlap. Weighted blending approximates the result of depth ordering.',
-    (b) =>
-      alpha(0.7, rect(42, 19, 89, 80, R)) +
-      alpha(0.7, rect(97, 46, 99, 75, C)) +
-      (b ? rect(97, 46, 34, 53, '#a29997', 0) : ''),
+    'Cyan drawn last',
+    'Equal layer weights',
+    'Raise both opacities. Ordered blending favors cyan, while this equal-weight approximation keeps both colors visible in the overlap. Compare them near full opacity.',
+    (b, p) => {
+      const red = rect(42, 19, 89, 80, R, 0),
+        cyan = rect(97, 46, 99, 75, C, 0)
+      if (!b) return alpha(p, red) + alpha(p, cyan)
+      return (
+        alpha(p, solid('M42 19H131V46H97V99H42Z', R) + solid('M131 46H196V121H97V99H131Z', C)) +
+        alpha(1 - (1 - p) ** 2, rect(97, 46, 34, 53, '#9ba295', 0))
+      )
+    },
+    'Layer opacity',
   ),
   257: pic(
     'Previous sample',
@@ -314,14 +342,28 @@ export const rendering: Plates = {
   261: pic(
     'Final-image edge',
     'Contrast smoothing',
-    'The high-contrast step triggers local blending, including a little detail alongside the edge.',
-    (b) => stairs(b, 4) + line(124, 29, 152, 29, b ? S : C, b ? 2 : 4),
+    'Increase local blending. The stair steps soften, but so does the thin cyan accent. This sketch exaggerates how a contrast filter can mistake detail for an edge.',
+    (b, p) => {
+      const blend = b ? p : 0
+      return stairs(blend, 2.4) + soft(blend * 2, line(124, 29, 152, 29, C, 4))
+    },
+    'Edge blending',
   ),
   262: pic(
     'Stair pattern',
     'Matched edge weights',
-    'The marked horizontal run and its two corners determine where this example smooths the edge.',
-    (b) => stairs(b, 8) + (b ? path('M98 64H128V77H150', O, 3) : path('M98 64H128V77', P, 2)),
+    'Lengthen the highlighted run between two steps. The slope gets shallower and the blend varies along the new span. The weights illustrate partial coverage.',
+    (b, p) => {
+      const run = 2 + Math.round(4 * p)
+      const x = 16 + (208 * Math.ceil(8.25 - run / 2)) / 17
+      const y = 14 + (112 * 4) / 9
+      return (
+        stairs(b ? 1 : 0, run) +
+        path('M' + x + ' ' + (y - 12.5) + 'V' + y + 'h' + (run * 208) / 17 + 'v12.5', b ? O : P, 2.5)
+      )
+    },
+    'Horizontal run',
+    (p) => 2 + Math.round(4 * p) + ' pixels',
   ),
   263: pic(
     'Single pixel sample',
@@ -338,40 +380,68 @@ export const rendering: Plates = {
   264: pic(
     'Low-resolution input',
     'Temporal reconstruction',
-    'Current pixels and reprojected samples support a finer output grid. The grid illustrates sample density.',
-    (b) =>
-      b
-        ? tiles(32, 16, (x, y) => color(0.16 + Math.min(0.75, Math.max(0, (x * 0.42 - y + 2) * 0.7))), 1)
-        : tiles(12, 6, (x, y) => (y > x * 0.42 ? D : W)),
+    'Lower the current sample count and watch the diagonal break up. The target stays fixed. History can help fill this finer grid, shown here as an ideal reference.',
+    (b, p) => {
+      const n = b ? 16 : 4 + Math.round(12 * p)
+      return tiles(2 * n, n, (x, y) => {
+        const distance = (x + 0.5) * 0.42 + n * 0.08 - y - 0.5
+        return color(0.18 + 0.76 * (b ? Math.min(1, Math.max(0, distance + 0.5)) : Number(distance > 0)))
+      })
+    },
+    'Current sample grid',
+    (p) => 2 * (4 + Math.round(12 * p)) + ' × ' + (4 + Math.round(12 * p)),
   ),
   265: pic(
     'Low-res color + motion',
     'Neural reconstruction',
-    'DLSS Super Resolution uses lower-resolution input and temporal data to infer an output. The blocks show data flow.',
-    (b) =>
-      b
-        ? nodes(['History', 'Network', 'Output'])
-        : checker(26, 26, 1, 6) + loop(3, (i) => arrow(144, 43 + i * 27, 192, 34 + i * 27, O)),
+    'Try aligning the old amber antenna with the current cyan one using the supplied motion vector. The network receives this evidence. The blocks show data flow, not a DLSS prediction.',
+    (b, p) => {
+      const x = 42 + 156 * p
+      return b
+        ? nodes(['History', 'Network', 'Output']) +
+            arrow(120, 25, 120, 49, C) +
+            text(120, 18, 'Color + motion', C)
+        : tiles(13, 7, () => D) +
+            line(146, 28, 146, 118, C, 6) +
+            line(124, 48, 168, 48, C, 6) +
+            alpha(0.65, line(42, 28, 42, 118, S, 5) + line(20, 48, 64, 48, S, 5)) +
+            alpha(0.75, line(x, 28, x, 118, O, 4) + line(x - 22, 48, x + 22, 48, O, 4)) +
+            arrow(42, 86, x, 86, W, 2)
+    },
+    'Motion estimate',
+    (p) => Math.round(((p * 156) / 16) * 10) / 10 + ' px',
   ),
   266: pic(
     'Spatial input',
     'Temporal variant',
-    'A temporal FSR integration adds history and motion information. A reactive mask can reduce reuse on changing pixels.',
-    (b) =>
+    'Raise the reactive mask on a patch of changing smoke. In this temporal example the amber share of old data shrinks in favor of current cyan samples. The spatial path has no history.',
+    (b, p) =>
       b
         ? nodes(['Motion', 'History', 'Resolve']) +
+          rect(42, 23, 156, 14, C, 0) +
+          rect(42, 23, 125 * (1 - p), 14, O, 0) +
           rect(87, 110, 66, 17, O) +
           text(120, 122, 'Reactive', B, 10) +
           arrow(119, 109, 119, 99)
         : nodes(['Color', 'Upscale', 'Sharpen']),
+    'Reactive mask',
   ),
   267: pic(
     'Thin fence',
     'XeSS-SR inputs',
-    'Thin geometry is a useful stress test. The colored samples illustrate different frame positions supplied to reconstruction.',
-    (b) =>
+    'Shift the cyan frame relative to the amber one. Watch how different points land on the thin slats. This shows sampling offsets, before any XeSS reconstruction.',
+    (b, p) =>
       loop(13, (i) => line(21 + 15 * i, 118, 39 + 15 * i, 22, S, 3)) +
-      (b ? grid(10, 4, (x, y) => dot(30 + 20 * x + y, 32 + y * 24, 3, y % 2 ? C : O)) : ''),
+      (b
+        ? grid(
+            10,
+            4,
+            (x, y) =>
+              dot(26 + 20 * x, 32 + y * 24, 4, O, 1.8) + dot(26 + 20 * x + 15 * p, 32 + y * 24, 2.4, C),
+          )
+        : ''),
+    'Subpixel jitter',
+    (p) => (0.75 * p).toFixed(2) + ' px',
   ),
   268: pic(
     'Native pixel count',
@@ -392,17 +462,26 @@ export const rendering: Plates = {
   270: pic(
     'Base texture',
     'Mip chain',
-    'Each level halves both dimensions. Once each texel averages equal areas of light and dark checks, the pattern turns gray.',
-    (b) =>
-      group(18, 26, mipTexels(16, checks)) +
-      (b
-        ? group(120, 26, mipTexels(8, checks), 0.5) +
-          group(174, 26, mipTexels(4, checks), 0.25) +
-          group(207, 26, mipTexels(2, checks), 0.125) +
-          text(142, 91, '½') +
-          text(185, 91, '¼') +
-          text(213, 91, '⅛')
-        : ''),
+    'Make the checks smaller. Find the first level where every texel averages equal areas of light and dark. That level turns gray, and so do all smaller ones.',
+    (b, p) => {
+      const width = 16 / checksAcross(p)
+      const checks = (x: number, y: number) => (Math.floor(x / width) + Math.floor(y / width)) % 2
+      return (
+        group(10, 26, mipTexels(16, checks)) +
+        (b
+          ? group(110, 26, mipTexels(8, checks), 0.5) +
+            group(165, 26, mipTexels(4, checks), 0.25) +
+            group(196, 26, mipTexels(2, checks), 0.125) +
+            group(220, 26, mipTexels(1, checks), 0.0625) +
+            text(132, 91, '½') +
+            text(176, 91, '¼') +
+            text(201, 91, '⅛') +
+            text(223, 91, '1/16', W, 10)
+          : '')
+      )
+    },
+    'Texture frequency',
+    (p) => checksAcross(p) + ' checks across',
   ),
   271: pic(
     'Far mip resident',
@@ -440,9 +519,22 @@ export const rendering: Plates = {
   ),
   274: pic(
     'Six separate meshes',
-    'Single block proxy',
-    'A single proxy combines the distant buildings so they can be submitted as a group.',
-    city,
+    'Distant proxies',
+    'Combine neighboring buildings into larger proxies. Count the blocks that remain and notice which rooflines disappear in this simplified bake.',
+    (b, p) => {
+      const count = b ? buildingsPerProxy(p) : 1
+      return loop(6 / count, (i) => {
+        const h = count === 1 ? 56 + 13 * (i % 3) : count === 2 ? 64 + 10 * (i % 2) : 72
+        return group(
+          25 + i * 32 * count,
+          114 - h,
+          rect(0, 0, 32 * count - 3, h, b ? V : S) +
+            grid(2 * count, 3, (x, y) => rect(4 + 16 * x, 6 + y * 16, 7, 10, b ? D : C)),
+        )
+      })
+    },
+    'Buildings per proxy',
+    (p) => String(buildingsPerProxy(p)),
   ),
   275: pic(
     'Camera frustum',
@@ -468,12 +560,26 @@ export const rendering: Plates = {
   276: pic(
     'Inside the view',
     'Behind the wall',
-    'The central boxes are completely hidden from the camera at left. The two outside the shadow of the wall remain visible.',
-    (b) =>
-      poly(21, 70, 10, 3, W, 90) +
-      solid('M96 48L222 11V129L96 92Z', D) +
-      rect(92, 48, 8, 44, O) +
-      loop(5, (i) => alpha(b && i > 0 && i < 4 ? 0.1 : 1, box(151, 17 + i * 26, 0.45, C))),
+    'Widen the wall in this overhead view. A box fades only when its whole bounding rectangle lies inside the blocked wedge. Watch the two outer boxes at the widest setting.',
+    (b, p) => {
+      const half = 4 + 26 * p
+      const slope = half / (92 - 21)
+      const extent = 201 * slope
+      return (
+        poly(21, 70, 10, 3, W, 90) +
+        solid(
+          'M92 ' + (70 - half) + 'L222 ' + (70 - extent) + 'V' + (70 + extent) + 'L92 ' + (70 + half) + 'Z',
+          D,
+        ) +
+        rect(92, 70 - half, 8, 2 * half, O, 0) +
+        loop(5, (i) => {
+          const y = 18 + i * 26
+          const hidden = Math.abs(y - 70) + 11 <= (151 - 10 - 21) * slope
+          return alpha(b && hidden ? 0.12 : 1, box(151, y, 0.45, C))
+        })
+      )
+    },
+    'Wall width',
   ),
   277: pic(
     'Separate submissions',
@@ -491,25 +597,29 @@ export const rendering: Plates = {
   278: pic(
     'Connected triangles',
     'Local meshlets',
-    'Neighboring triangles form bounded clusters that can be rejected independently.',
-    (b) =>
-      grid(8, 4, (x, y) =>
+    'Group more triangles together. Each connected patch of one color forms a meshlet here. Larger groups share more vertices but offer fewer opportunities for separate rejection.',
+    (b, p) => {
+      const width = clusterWidth(p)
+      return grid(8, 4, (x, y) =>
         group(
           24 + x * 24,
           22 + y * 24,
-          rect(0, 0, 23, 23, b ? [C, O, V, G][Math.floor(x / 4) + 2 * Math.floor(y / 2)] : S) +
+          rect(0, 0, 23, 23, b ? [C, O, V, G][(Math.floor(x / width) % 2) + 2 * Math.floor(y / 2)] : S) +
             line(0, 0, 23, 23, D, 1),
         ),
-      ),
+      )
+    },
+    'Meshlet size',
+    (p) => 4 * clusterWidth(p) + ' triangles',
   ),
   279: pic(
     'Uniform shading',
     'Variable shading rate',
-    'The center keeps one shade per pixel. Larger peripheral tiles share shading work.',
-    (b) =>
+    'Expand the full-rate center. Four small cyan cells replace each large outer cell, allowing more distinct shades without changing the display grid.',
+    (b, p) =>
       b
         ? grid(10, 5, (x, y) =>
-            x > 2 && x < 7
+            Math.abs(x - 4.5) < fullRateWidth(p) / 2
               ? group(
                   20 + x * 20,
                   20 + y * 20,
@@ -518,25 +628,27 @@ export const rendering: Plates = {
               : rect(20 + x * 20, 20 + y * 20, 19, 19, S),
           )
         : grid(20, 10, (x, y) => rect(20 + 10 * x, 20 + 10 * y, 9, 9, C)),
+    'Full-rate width',
+    (p) => 10 * fullRateWidth(p) + '%',
   ),
   280: pic(
     'Two rendered frames',
-    'Synthetic midpoint',
-    'The amber position falls between two simulation states. The simulation still advances only at the two original times.',
-    (b) =>
+    'Synthetic frame',
+    'Choose a time between rendered poses. Assuming steady motion, the amber character moves along the path while the two game states remain fixed.',
+    (b, p) =>
       floor +
-      actor(44, 110, 1.23, V) +
-      actor(195, 110, 1.23, V) +
-      (b ? actor(120, 110, 1.23, O) : '') +
-      arrow(71, 35, 166, 35, C),
+      alpha(b ? 0.5 : 1, actor(36, 110, 1.23, V) + actor(204, 110, 1.23, V)) +
+      arrow(36, 20, 204, 20, C) +
+      (b ? actor(36 + 168 * p, 110, 1.23, O) + dot(36 + 168 * p, 20, 5, O) : ''),
+    'Time between frames',
   ),
   281: pic(
     'Uniform clusters',
     'View-dependent detail',
-    'The near surface uses smaller triangle groups. Distant regions use coarser clusters according to projected detail.',
-    (b) =>
+    'Raise the detail demand. The near side at left refines first. This sketch shows a choice between scales, with a fixed reference mesh for comparison.',
+    (b, p) =>
       grid(5, 3, (x, y) => {
-        const n = b ? 5 - x : 3
+        const n = b ? Math.max(1, Math.min(5, 1 + Math.round(6 * p) - x)) : 3
         return group(
           20 + x * 40,
           16 + y * 36,
@@ -549,6 +661,7 @@ export const rendering: Plates = {
           ),
         )
       }),
+    'Projected detail demand',
   ),
   282: pic(
     'Virtual shadow space',
@@ -567,12 +680,20 @@ export const rendering: Plates = {
   283: pic(
     'Trace on screen',
     'Scene fallback',
-    'The screen trace reaches the edge. Lumen can continue using a representation of geometry beyond the view.',
-    (b) =>
-      rect(18, 14, 140, 110, D) +
-      tree(202, 102, 1.75, b ? G : S) +
-      path('M27 29L98 113 158 77', W, 2) +
-      (b ? arrow(158, 77, 202, 51, C, 3) : dot(158, 77, 5, P)),
+    'Shrink the camera view until the white trace loses the tree. The cyan continuation shows where a fallback scene representation could supply the missing hit.',
+    (b, p) => {
+      const edge = 110 + 118 * p ** 3
+      const x = Math.min(202, edge)
+      const y = 113 - ((x - 98) * 62) / 104
+      return (
+        rect(18, 14, edge - 18, 110, D, 0) +
+        line(edge, 14, edge, 124, V, 1.5) +
+        tree(202, 102, 1.75, b || edge >= 202 ? G : S) +
+        path('M27 29L98 113 ' + x + ' ' + y, W, 2) +
+        (b && edge < 202 ? arrow(x, y, 202, 51, C, 3) : dot(x, y, 5, edge < 202 ? P : O))
+      )
+    },
+    'View width',
   ),
   284: pic(
     'Spark emitter',
@@ -588,13 +709,17 @@ export const rendering: Plates = {
   285: pic(
     'Write ground color',
     'Read at rock base',
-    'The rock reads a cached patch of the ground color and uses it to soften the boundary.',
-    (b) =>
+    'Raise the blend height. The cached ground color reaches higher up the rock while the silhouette stays fixed. Look for the seam where the two materials meet.',
+    (b, p) =>
       hill(93, G) +
       box(123, 77, 1.62, S) +
       (b
-        ? alpha(0.83, soft(5, oval(123, 104, 34, 11, G)))
+        ? loop(16, (i) => {
+            const y = 95 - (36 * p * i) / 16
+            return alpha((1 - i / 16) * Math.min(1, 5 * p), rect(89, y, 68, (36 * p) / 16 + 0.8, G, 0))
+          }) + alpha(Math.min(1, 5 * p), solid('M89 96H157L123 115Z', G))
         : rect(22, 24, 40, 40, G) + arrow(48, 99, 43, 67, C)),
+    'Blend height',
   ),
   286: pic(
     'Per-material values',

@@ -29,6 +29,20 @@
       "version": 1,
       "fingerprint": "07bf7b6a892e33d40c72d8bcaaddf70814dd78c270f7d86d8cb4d32735fce9a1",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The overhead view gives two test segments from the same observer. Different endpoints and colours distinguish clearance from obstruction.",
+      "version": 1,
+      "fingerprint": "56ad9ee1d2e2a42ce63ce8e1da80360ff9d79bac2c1e6de559c6176f1215d724",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Raising eye level clears obstacles that block shorter rays. The top-down height approximation and its overhang limitation are identified.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Six separately bounded facades become a single proxy with a shared outline and window pattern. The reduction in independently submitted pieces is visible.",
+      "reason": "Six buildings are shown beside merged proxies with a repeated window pattern and a visibly simplified skyline.",
       "version": 1,
-      "fingerprint": "cfc1445d577c790deeff65ffc914d8a5cc4b8f0df71fecb5b31e1c3401ac6d34",
+      "fingerprint": "6505af2ea1e74eee4d25bdc786f707e42ce5825f4c1d032c28acdf46feba290f",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "World Partition HLOD describes merged and simplified proxy meshes for unloaded cells. Epic’s draw-call guidance explains why combining distant meshes and textures can reduce submission cost.",
       "version": 1,
       "fingerprint": "30def4a15cb512e3f09af5cc7906ed535d893c75ec2e6081aa64aab454b3f997",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Multiple detailed shop meshes face one visibly coarser combined proxy. The loss of the street layout is easy to spot. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "baf7d9a059f77b95bc5898542f5d7fecb6d6a86782c720435aae2bcb4cffc4d6",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Increasing buildings per proxy reduces the number of blocks from six to one. Roofline changes expose the visual trade of merging objects.",
+      "version": 1,
+      "fingerprint": "07943497a56aed9d2e93e6da1ca3eb291d6ea67ae46dd19465be45ca8ccd35e1",
       "reviewed": "2026-12-27"
     }
   }

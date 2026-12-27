@@ -22,6 +22,20 @@
       "version": 1,
       "fingerprint": "2f3a293ae38b26c3cc88a2364ae3902f8cb07fff625bd50908752bbe9035a717",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The bright snow and dark raven remain separated with detail on both surfaces, making the metering challenge visible. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "432cc4a46f2144f7e21232de7d3c17ba4f5284bc3ed9b437b6251d04864f9d3f",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "An exposure increase drives more pixels into the clipped-channel mask before the display curve. The control is in stops.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

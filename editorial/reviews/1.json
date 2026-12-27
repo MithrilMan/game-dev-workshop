@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Matched visor and ground heights give a scale reference for comparing the broad rectangular torso with the pointed scout and splayed stance.",
+      "reason": "Across the three views, constant helmets and floor line let the widening rectangular mass and tapering scout carry the difference in roles.",
       "version": 1,
-      "fingerprint": "aa68d959479a4603b609f798c7d289e85e9d519167421e314ce70c6739383708",
+      "fingerprint": "c23b093fd971fb68b025f82cba81538c418493bc3c12c033805bc6c6f5610a62",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -28,6 +28,13 @@
       "reason": "Riot's Silhouettes section links bulk, equipment and motion to expected play style. Valve's Silhouette section adds pose and directional readability. The guardian and scout are design exercises.",
       "version": 1,
       "fingerprint": "04912ae38e88f5cfc9d543359513499c07190ab45c655a2107c3b63ed84e6e4c",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Shape contrast starts with two nearly matching bodies and exaggerates width, angles and stance together. The exercise tests a visual reading of roles, independent of movement statistics.",
+      "version": 1,
+      "fingerprint": "3b0bb81bfb161696d087f5a2dab4591df9654827e86e4043dc5edd2dc59e0fee",
       "reviewed": "2026-12-27"
     }
   }

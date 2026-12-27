@@ -29,6 +29,20 @@
       "version": 1,
       "fingerprint": "f695b19a74bfb5832446a79ec119b241072e2a20b1d96a46219ee8e98f6a4458",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Four flat zones correspond to the strip above and remain separable at 320 px through their lightness and hue.",
+      "version": 1,
+      "fingerprint": "9fd85ddc3f2d3282911b63edcde4e8e25b2db61f9670ccba71221d4651257ba9",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Light angle moves the boundary over the pillars. The threshold shifts where the sampled direction enters each discrete band.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

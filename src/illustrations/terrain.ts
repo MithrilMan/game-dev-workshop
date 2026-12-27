@@ -59,15 +59,21 @@ export const terrainPlates: Plates = {
   61: pic(
     'Three kit pieces',
     'Snapped corridor',
-    'Wall, doorway and window share the same width. Two rows meet without offsets.',
-    (b) =>
-      loop(b ? 8 : 3, (i) =>
-        group(
-          b ? 32 + (i % 4) * 44 : 33 + i * 66,
+    'Move the entrance along the bottom row. A wall and a doorway swap slots without changing the width of the corridor.',
+    (b, p) => {
+      const door = Math.round(3 * p)
+      const pieces = [plank(0, 6), rect(11, 10, 20, 32, B), rect(9, 8, 24, 18, C)]
+      return loop(b ? 8 : 3, (i) => {
+        const index = !b ? i : i < 4 ? (i % 2) * 2 : i - 4 === door ? 1 : 0
+        return group(
+          b ? 33 + (i % 4) * 44 : 33 + i * 66,
           b ? 26 + Math.floor(i / 4) * 44 : 49,
-          rect(0, 0, 42, 42, S) + [plank(0, 6), rect(11, 10, 20, 32, B), rect(9, 8, 24, 18, C)][i % 3],
-        ),
-      ),
+          rect(0, 0, 42, 42, S) + pieces[index],
+        )
+      })
+    },
+    'Entrance position',
+    (p) => 'Slot ' + (1 + Math.round(3 * p)),
   ),
   62: pic(
     'Painted vertices',
@@ -209,37 +215,39 @@ export const terrainPlates: Plates = {
   71: pic(
     'Local coordinates',
     'Continuous world noise',
-    'Local samples restart at each seam. World sampling continues across all three tiles.',
-    (b) =>
+    'Change the frequency of this example signal. Local samples restart at every divider while the world sample continues across all three tiles.',
+    (b, p) =>
       loop(3, (i) =>
         group(
           20 + i * 67,
           0,
           plot(
             45,
-            (j) => [
-              1.45 * j,
-              69 + 20 * sin((b ? i * 44 + j : j) * 0.12) + 7 * sin((b ? i * 44 + j : j) * 0.31),
-            ],
+            (j) => {
+              const x = (b ? i * 44 + j : j) * (0.35 + 1.5 * p)
+              return [(67 * j) / 44, 69 + 20 * sin(x * 0.12) + 7 * sin(x * 0.31)]
+            },
             C,
           ) + line(0, 25, 0, 116, S, 1),
         ),
       ),
+    'Noise frequency',
   ),
   72: pic(
     'Repeated tile',
     'Stochastic sampling',
-    'Random offsets and orientation remove the obvious diagonal rows of stones.',
-    (b) =>
+    'Vary the offsets and rotations of the repeated stone cluster. Watch the rows break up while the three stones remain recognizable.',
+    (b, p) =>
       grid(6, 3, (x, y, i) =>
         group(
-          x * 35 + 33,
-          y * 35 + 35,
+          x * 35 + 33 + (b ? p * (noise(37 + i) - 0.5) * 12 : 0),
+          y * 35 + 35 + (b ? p * (noise(88 + i) - 0.5) * 12 : 0),
           oval(-5, 0, 8, 5, S) + oval(7, -7, 4, 3, W) + dot(6, 8, 3, V),
           1,
-          b ? 360 * noise(i) : 0,
+          b ? 360 * noise(i) * p : 0,
         ),
       ),
+    'Patch variation',
   ),
   73: pic(
     'Uniform repeats',
@@ -259,30 +267,35 @@ export const terrainPlates: Plates = {
   74: pic(
     'Corner seam',
     'Wrapped weld',
-    'A raised strip follows both faces around the corner of the panel.',
-    (b) =>
-      box(120, 68, 2.35) + (b ? loop(19, (i) => oval(75 + i * 5, 88 - Math.abs(9 - i) * 2.5, 4, 3, O)) : ''),
+    'Extend the weld from the left face. Its supporting strip turns at the corner and carries the same spacing onto the right face.',
+    (b, p) =>
+      box(120, 68, 2.35) +
+      (b ? loop(Math.round(19 * p), (i) => oval(75 + i * 5, 88 - Math.abs(9 - i) * 2.5, 4, 3, O)) : ''),
+    'Weld length',
   ),
   75: pic(
     'Virtual pages',
     'Resident tiles',
-    'A small physical cache stores just the four highlighted regions, even though their virtual addresses are far apart.',
-    (b) =>
-      b
+    'Shift the requested pages. The same four cache slots now hold different virtual addresses. This sketch assumes every request has finished loading.',
+    (b, p) => {
+      const column = Math.round(5 * p)
+      const pages = [0, 1, 3, 2].map((offset, i) => i * 6 + ((column + offset) % 6))
+      return b
         ? grid(
             2,
             2,
             (x, y, i) =>
-              rect(79 + x * 42, 29 + y * 42, 39, 39, V) +
-              text(99 + x * 42, 52 + y * 42, [2, 9, 16, 22][i], B),
+              rect(79 + x * 42, 29 + y * 42, 39, 39, V) + text(99 + x * 42, 52 + y * 42, pages[i], B),
           )
         : grid(
             6,
             4,
             (x, y, i) =>
-              rect(30 + x * 30, 14 + y * 28, 28, 26, [2, 9, 16, 22].includes(i) ? V : D) +
+              rect(30 + x * 30, 14 + y * 28, 28, 26, pages.includes(i) ? V : D) +
               text(44 + x * 30, 31 + y * 28, i),
-          ),
+          )
+    },
+    'Page selection',
   ),
   76: pic(
     'Intact ground',
@@ -467,12 +480,17 @@ export const terrainPlates: Plates = {
   89: pic(
     'Projection volume',
     'Paint on receiver',
-    'The red mark lands on bricks inside the projector without changing the wall shape.',
-    (b) =>
-      wall(26, 14, 188, 112) +
-      (b
-        ? group(120, 70, poly(0, 0, 34, 8, R) + path('M-17 0H17', W, 9))
-        : path('M75 26H165V114H75Z', R, 3) + arrow(42, 105, 110, 56, O)),
+    'Slide the projector over the wall. The painted mark crosses the mortar joints while the brick positions stay fixed.',
+    (b, p) => {
+      const x = 72 + 96 * p
+      return (
+        wall(26, 14, 188, 112) +
+        (b
+          ? group(x, 70, poly(0, 0, 34, 8, R) + path('M-17 0H17', W, 9))
+          : group(x, 70, path('M-44 -44H44V44H-44Z', R, 3) + arrow(-58, 38, 0, 0, O)))
+      )
+    },
+    'Projector position',
   ),
   90: pic(
     'Near normal',
@@ -495,13 +513,19 @@ export const terrainPlates: Plates = {
   91: pic(
     'Uniform finish',
     'Scuffed strip',
-    'A single reflected stripe spreads locally across the scratched region.',
-    (b) =>
+    'Increase roughness inside the scratched strip. The reflection broadens and loses intensity there while both ends stay sharp.',
+    (b, p) =>
       rect(20, 25, 200, 90, S) +
-      line(24, 70, 216, 70, W, 5) +
+      line(24, 70, 90, 70, W, 5) +
+      line(150, 70, 216, 70, W, 5) +
       (b
-        ? soft(6, rect(90, 52, 60, 36, W)) + loop(14, (i) => line(84 + 5 * i, 96, 98 + 5 * i, 46, S, 1))
-        : ''),
+        ? alpha(1 - 0.6 * p, soft(8 * p, rect(87, 67.5 - 18 * p, 66, 5 + 36 * p, W))) +
+          alpha(
+            p,
+            loop(12, (i) => line(86 + 5 * i, 96, 98 + 5 * i, 46, D, 1)),
+          )
+        : line(90, 70, 150, 70, W, 5)),
+    'Scuff roughness',
   ),
   92: pic(
     'Hard intersection',
@@ -517,15 +541,23 @@ export const terrainPlates: Plates = {
   93: pic(
     'Red and green channels',
     'Decoded flow',
-    'Red carries horizontal direction and green carries vertical direction. The vectors circle the center.',
-    (b) =>
+    'Raise the flow speed from still water. Red encodes the horizontal component and green the vertical. Longer arrows indicate faster flow.',
+    (b, p) =>
       grid(10, 5, (i, j) => {
         const x = i - 4.5,
           y = j - 2
         return b
-          ? arrow(120 + x * 21, 70 + y * 22, 120 + x * 21 - y * 5, 70 + y * 22 + x * 2.7, C, 1.5)
-          : rect(17 + i * 21, 16 + j * 22, 20, 21, 'rgb(' + (128 - y * 58) + ',' + (128 + x * 26) + ',90)')
+          ? dot(120 + x * 21, 70 + y * 22, 1.3, C) +
+              arrow(120 + x * 21, 70 + y * 22, 120 + x * 21 - y * 5 * p, 70 + y * 22 + x * 2.7 * p, C, 1.5)
+          : rect(
+              17 + i * 21,
+              16 + j * 22,
+              20,
+              21,
+              'rgb(' + (128 - y * 58 * p) + ',' + (128 + x * 26 * p) + ',90)',
+            )
       }),
+    'Flow speed',
   ),
   94: pic(
     'Level surface',
@@ -583,7 +615,11 @@ export const terrainPlates: Plates = {
     'Capture time',
     'After the move',
     'The object moves but its cached reflection keeps the original position until a new capture.',
-    (b) => line(15, 77, 225, 77, S) + box(b ? 174 : 74, 51, 1.06, O) + alpha(0.4, box(74, 101, 0.94, O)),
+    (b, p) =>
+      line(15, 77, 225, 77, S) +
+      box(b ? 74 + 108 * p : 74, 51, 1.06, O) +
+      alpha(0.4, '<g transform="translate(0 154) scale(1 -1)">' + box(74, 51, 1.06, O) + '</g>'),
+    'Object travel',
   ),
   99: pic(
     'Probe volumes',
@@ -612,32 +648,55 @@ export const terrainPlates: Plates = {
   ),
   100: pic(
     'Six face images',
-    'Folded environment',
-    'The six square faces cover positive and negative directions along three axes.',
-    (b) =>
-      b
-        ? box(120, 70, 2.3) + text(120, 49, '+Y', B) + text(94, 83, '+Z') + text(145, 83, '+X')
-        : loop(6, (i) => {
-            const x = [33, 77, 121, 165, 77, 77][i],
-              y = [49, 49, 49, 49, 5, 93][i]
-            return (
-              rect(x, y, 42, 42, i % 2 ? V : C) +
-              text(x + 21, y + 25, ['−X', '+Z', '+X', '−Z', '+Y', '−Y'][i], B)
-            )
-          }),
+    'View from above',
+    'Turn the ray along the horizon. Each time it passes a corner the lookup continues on the next face. Looking up or down would reach the other two faces.',
+    (b, p) => {
+      const yaw = p * 3
+      const face = Math.round(yaw)
+      const u = Math.tan(((yaw - face) * pi) / 2)
+      const names = ['−X', '+Z', '+X', '−Z', '+Y', '−Y']
+      if (b) {
+        const x = 120 + [-1, u, 1, -u][face] * 47
+        const y = 70 + [-u, -1, u, 1][face] * 47
+        return (
+          rect(73, 23, 94, 94, D, 0) +
+          loop(
+            4,
+            (i) =>
+              group(120, 70, line(-47, -47, -47, 47, face === i ? O : S, 4), 1, i * 90) +
+              text([56, 120, 184, 120][i], [74, 14, 74, 134][i], names[i], i === face ? O : W),
+          ) +
+          arrow(120, 70, x, y, O) +
+          dot(120, 70, 3, W)
+        )
+      }
+      return loop(6, (i) => {
+        const x = [33, 77, 121, 165, 77, 77][i],
+          y = [49, 49, 49, 49, 5, 93][i]
+        return (
+          rect(x, y, 42, 42, i === face ? O : i % 2 ? V : C) +
+          text(x + 21, y + 16, names[i], B) +
+          (i === face ? dot(x + 21 + u * 20, y + 26, 3, B) : '')
+        )
+      })
+    },
+    'Horizon sweep',
+    (p) => Math.round(p * 270) + '°',
   ),
   101: pic(
     'Original view',
     'Mirror plane',
-    'The reflected tree is the same distance below the waterline as the source is above it.',
-    (b) =>
-      tree(89, 70, 1.3) +
-      actor(154, 70, 0.79, O) +
-      rect(8, 70, 224, 68, '#21495e') +
-      (b
-        ? alpha(0.62, group(89, 70, tree(0, 0, 1.3), 1, 180) + group(154, 70, actor(0, 0, 0.79, O), 1, 180))
-        : '') +
-      line(8, 70, 232, 70, C),
+    'Lift the figure above the waterline. The virtual figure moves down by the same amount while the tree stays put. This side view assumes a perfectly flat mirror.',
+    (b, p) => {
+      const scene = tree(89, 70, 1.3) + actor(154, 70 - 19 * p, 0.79, O)
+      return (
+        scene +
+        rect(8, 70, 224, 68, '#21495e') +
+        (b ? alpha(0.62, '<g transform="translate(0 140) scale(1 -1)">' + scene + '</g>') : '') +
+        line(8, 70, 232, 70, C)
+      )
+    },
+    'Jump height',
   ),
   102: pic(
     'Mirror direction',
@@ -685,16 +744,23 @@ export const terrainPlates: Plates = {
   105: pic(
     'Parallel light',
     'Focused caustics',
-    'Curved water sends groups of rays to the same small areas on the bottom.',
-    (b) =>
+    'Steepen the waves and follow each bundle of rays. In this idealized lens model the light concentrates in smaller patches on the bottom.',
+    (b, p) =>
       loop(18, (i) => {
         const x = 18 + i * 12,
-          y = 36 + 7 * cos((i * pi) / 3)
-        return line(x, 11, x, y, O, 1) + line(x, y, b ? 48 + 72 * Math.floor(i / 6) : x, 110, O, 1)
+          y = 36 + 7 * p * cos((i * pi) / 3 + pi / 6),
+          target = 48 + 72 * Math.floor(i / 6)
+        return line(x, 11, x, y, O, 1) + line(x, y, b ? x + p * (target - x) : x, 110, O, 1)
       }) +
-      plot(80, (i) => [18 + 2.65 * i, 36 + 7 * cos((i * 2.65 * pi) / 36)], C) +
+      plot(80, (i) => [18 + 2.65 * i, 36 + 7 * p * cos((i * 2.65 * pi) / 36 + pi / 6)], C) +
       floor +
-      (b ? loop(3, (i) => glow(48 + i * 72, 110, 20)) : ''),
+      (b
+        ? alpha(
+            p * p,
+            loop(3, (i) => glow(48 + i * 72, 110, 20)),
+          )
+        : ''),
+    'Wave steepness',
   ),
   106: pic(
     'Wave crests',

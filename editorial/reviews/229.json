@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "63bb5201c5f27447e4f22df268536e535daf5718daa47ec4ae1ef8c8cc28e797",
       "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Radius and feather separately alter the clear region and transition in the transmission map. The center remains bright.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

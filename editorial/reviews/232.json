@@ -29,6 +29,20 @@
       "version": 1,
       "fingerprint": "530030b9e105be403aa5cf4550da2e487c67ead8cbeb50731721bf98b126f1b2",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The cave retains carved metalwork in shadow while cliff strata and clouds stay distinct outside. Checked at 320 px on the ImageGen study.",
+      "version": 1,
+      "fingerprint": "14c2cd85cfceb57b821288b7c82e0f49eb0960379eed4310e84663323fb1d071",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "At higher exposure the curve retains stone detail lost to hard clipping. White point changes the shoulder on the mapped side.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

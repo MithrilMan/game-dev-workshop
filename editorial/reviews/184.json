@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "aac8b61e7002619a933eda8f994d4bd41cdad504730daa2c0969d920f354962c",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Straight upper bars and wavy lower sections share one frame, and the glowing forge locates the source of the distortion.",
+      "version": 1,
+      "fingerprint": "1df9ceff13fdcf4bb30dfcc6794a4a00e704d0658833e31de889374cb2f30eca",
+      "reviewed": "2026-12-27"
     }
   }
 }

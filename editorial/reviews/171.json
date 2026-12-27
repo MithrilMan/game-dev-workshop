@@ -29,6 +29,20 @@
       "version": 1,
       "fingerprint": "602cb377d05db888d3be92f4ce3033d600e4f7bd7888b1f992b2cbc3fd87d4d1",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The disk and the crystal are distinct bright landmarks. A diffuse green spread against dark stone makes the selected glow clear.",
+      "version": 1,
+      "fingerprint": "0a808fef72a4da4afdc86d2572f37e2daa666d1ccf241addf97c628c5950bf32",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "Isolating the private depth mask restricts bloom to the collectible. Lower thresholds admit the guard while bright surroundings stay excluded.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "reviewed": "2026-12-27"
     }
   }
 }

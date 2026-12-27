@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The tree and sun occupy the arch marked 1 while the surrounding brickwork stays visible. The top curve makes the clipping boundary easy to follow.",
+      "reason": "The numbered arch matches the aperture onto the trees and sun. The background around the opening stays closed.",
       "version": 1,
-      "fingerprint": "f7bd8dca29f1a7dd6ca2f838f2cf0f54fdd1a05cf53c9f804351ac79a01fc662",
+      "fingerprint": "28969663a31294a47d50459d73c104a845f5fc86d96ca4ea45f2a73cd1e550a9",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -21,6 +21,20 @@
       "reason": "LearnOpenGL’s Stencil Testing describes per-fragment tests and the stored stencil value. Epic’s Custom Depth Stencil example shows how an engine exposes the additional mask for subsequent effects.",
       "version": 1,
       "fingerprint": "55bddf8cd50c2e95409f564014ce6af0e3de5ae39791bd698059bda7056cda56",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "A circular hard boundary separates warm sand from the surrounding blue cave. The bronze rim and independent scenes remain clear at phone size.",
+      "version": 1,
+      "fingerprint": "504e08bc281e4fbd929a6e4009d52c033452b437857db83b6098326d4a1c5efa",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Moving the arch reveals a different part of a stationary landscape. The mask changes which samples pass, without moving the scenery.",
+      "version": 1,
+      "fingerprint": "735a679bbeaebf82ca9174ceff353e9c0125c660ff040716c79413c7719dcd5b",
       "reviewed": "2026-12-27"
     }
   }

@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "c1253654e26712898fdcc5dd89dd053b5770aba8791308dd6f83d12ce80d7b7e",
       "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The low angle exposes dust meeting both the floor and the rock face. The overlap gives a clear location to inspect for hard edges.",
+      "version": 1,
+      "fingerprint": "50f522fb1c7e9d1a8773796cd196de61192d5d369d1dd74178e5c695bfe7509d",
+      "reviewed": "2026-12-27"
     }
   }
 }

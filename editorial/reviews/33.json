@@ -39,9 +39,16 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Both controls work from the keyboard on mobile and desktop. Confirm the announcement order when the WebGL studio opens with a screen reader.",
+      "reason": "Both material controls work by keyboard at phone and desktop sizes. Screen reader order when entering the WebGL view still needs listening.",
       "version": 1,
-      "fingerprint": "11602ba0568f75356c4a45f48dc7e3470b2db5a759ec35db9f6af2bb61a07e70",
+      "fingerprint": "81ca1713086c0f574f26862fb30ab0f20fdbd8072365e700bdbcdbf3b7704201",
+      "reviewed": "2026-12-27"
+    },
+    "engine": {
+      "status": "verified",
+      "reason": "The lit guard changes from painted diffuse yellow to strongly reflected room light. Isolate removes the key and sky lights.",
+      "version": 1,
+      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
       "reviewed": "2026-12-27"
     }
   }
