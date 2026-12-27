@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "1de903e301c3c7846074a5cf8b4554ee5365456fb484b26c7d88baf66a8cfd44",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender identifies shape keys with morph targets and describes their use on a shared mesh. GPU Gems chapter 4 explains facial difference vectors and emotional blend targets.",
+      "version": 1,
+      "fingerprint": "92791d07ff340111b3efa2997f1974a69a25645adc772a59b59d2e72564385f8",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "2078e56db9edc7e4ddb4844ef938f1ed4429efcc73579b33b4e008f0ffdc6a15",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Unity’s Polar Coordinates node defines distance and angle relative to a center. VFXDoc’s rectangular-to-radial mapping and The Book of Shaders show how ordinary UV patterns change.",
+      "version": 1,
+      "fingerprint": "87dfe6d6c92f18fb724f20938b77e999dac230a602fb1ce48097527a1ef1af0e",
+      "reviewed": "2026-12-27"
     }
   }
 }

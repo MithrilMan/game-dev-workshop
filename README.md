@@ -2,7 +2,7 @@
 
 A collaborative visual wiki for game artists, developers and curious players. Look up a term, see what changes on screen and learn why a team would use it. The focus is on clear introductions, hands-on comparisons and sources worth exploring.
 
-Browse **288 illustrated entries across 25 topics**. Explore four learning paths, five side-by-side comparisons, 272 paired diagrams (167 adjustable), 21 effect labs, 39 Three.js studies and 115 concept paintings. Some entries combine several formats. Every entry links to at least two sources with reading notes.
+Browse **288 illustrated entries across 25 topics**. Explore four learning paths, five side-by-side comparisons, 272 paired diagrams (167 adjustable), 21 effect labs, 39 Three.js studies and 115 concept paintings. Some entries combine several formats. The bibliography has 301 sources with reading notes. Each entry links to at least two.
 
 ## Run locally
 

@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "b017c0eb47888af1cc9b6bbb6a718c89238bb8cdfc4a98303b862b8004c2d175",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender's Bevel Edges covers width, segments and Clamp Overlap. The Bevel modifier adds the profile and miter controls that determine how a cut turns a corner.",
+      "version": 1,
+      "fingerprint": "db838ecf1838a1802f2329395a733ccd375f1e221f8468a8d19d1558b10e7f41",
+      "reviewed": "2026-12-27"
     }
   }
 }

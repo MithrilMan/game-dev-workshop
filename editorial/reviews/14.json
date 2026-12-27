@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "e5ff7625259075ccd2f5f4a8680c9d38920100caddb0f78e83ad43c72f0fcee6",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "UCLA's inverse hull section demonstrates a second pass, scaling errors near the pivot and split-normal seams. Godot's cull_front documents the face selection needed for the shell.",
+      "version": 1,
+      "fingerprint": "186ddc85f8f3ef46a46d1e6ad3d5273d9fe04df56a5400f6b0a5d1954ca4b1e0",
+      "reviewed": "2026-12-27"
     }
   }
 }

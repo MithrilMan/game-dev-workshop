@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "1216ac1eb433db8d35c716f1b542d955c226f9000c1fa010a1022717e456b00a",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "LearnOpenGL describes all six frustum planes and the signed-distance test for a bounding sphere. Unity’s occlusion-culling overview separates ordinary frustum rejection from visibility behind another object.",
+      "version": 1,
+      "fingerprint": "a5f228ba5b882ff6874e499838f642d706feec3939805a902c9354cd90a140ec",
+      "reviewed": "2026-12-27"
     }
   }
 }

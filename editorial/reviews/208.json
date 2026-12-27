@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "881ebf237b13676ad30d655b94ebb9473204faac1503baa4d3b4da393cba465d",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Godot’s Volumetric Fog section describes illumination by lights crossing the fog. Epic’s scattering distribution and shadowed fog example connect incoming light to the observer’s direction and to blockers.",
+      "version": 1,
+      "fingerprint": "59c6f0523a7b34c748ffc24badbd31f54d08e699941d28fa74abf5adced3de94",
+      "reviewed": "2026-12-27"
     }
   }
 }

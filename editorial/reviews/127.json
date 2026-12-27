@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "5290dfdfa68165ef7e98ba2b2034acaec396fc865594bc4d8b660b4e953e7f14",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Light Functions describes animated material filtering of intensity on receiving meshes. Unity’s spotlight cookie guide provides a fixed-texture comparison.",
+      "version": 1,
+      "fingerprint": "5678a3cf6df0dd36cc85321b0aa9e5ee774fe1629d95bd5f2b661d016467a375",
+      "reviewed": "2026-12-27"
     }
   }
 }

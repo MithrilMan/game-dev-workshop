@@ -42,6 +42,10 @@ Prepare a single private digest grouped into actionable changes, questions, dupl
 
 The public forms encourage focused reports. GitHub users and API clients can still create noise. If abuse occurs, a maintainer can consider [temporary interaction limits](https://docs.github.com/en/communities/moderating-comments-and-conversations/limiting-interactions-in-your-repository).
 
+## Reader checks
+
+Run `npm run verify:all` after building to exercise every lesson in Chrome at 320 pixels with reduced motion. The extra pass checks section headings, access to further reading from the keyboard, illustrations and narrow layouts. See [browser observations](../editorial/browser-checks.md) for what has been exercised. Keep manual accessibility decisions separate. A browser check cannot establish that a diagram makes sense by ear.
+
 ## Build and release
 
 - `npm ci` installs the locked dependencies. `npm run dev` starts Vite. Restart it after editing the text catalog.

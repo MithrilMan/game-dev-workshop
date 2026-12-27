@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "fca3336d57a8822e46b44cbcf3c2017aa81c356f9c78df723a97950feec085f2",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic's Mesh Decals comparison covers geometry wrapping a corner and updating surface buffers without writing normal opaque depth. Its Decal Actors section explains the contrasting projection bounds.",
+      "version": 1,
+      "fingerprint": "80eef34b228d4f8d3c8e0c2498be2fc0ffceeae5559883be42caaccff8f80746",
+      "reviewed": "2026-12-27"
     }
   }
 }

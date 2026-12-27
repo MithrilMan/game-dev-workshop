@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "71ad40442d7288a38042f88bbf33eb84b2d36159d533df403b6b26853b79511d",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Lagarde's wet surfaces analysis compares wet and dry diffuse and specular parameters and distinguishes a separate water layer. Epic's masks and parameter collections support combining local coverage with global weather.",
+      "version": 1,
+      "fingerprint": "f6b621b573e347f2214e7c09387b134606b6141ac0991fe33c12ebb38ef48af2",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "eeb008a2a23873db59bab87f876d19f24068f577faeb9a0f9dcac7a3a5ce43a0",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Microsoft’s Partitioning the Frustum relates subfrusta and separate maps to perspective aliasing. Epic’s Virtual Shadow Maps provides a distinct approach to allocating shadow resolution.",
+      "version": 1,
+      "fingerprint": "249d4abf24f46841df533f019228d1f8af9f7d55fab3385139e4d039427338a1",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "93eb60e2d696f3a27ceb621b8073af0cd14eea8193cfb5b007a029f9a1211802",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Filament documents clearCoat, clearCoatRoughness and clearCoatNormal separately. Blender's Coat section places these controls above the base layers, supporting the second reflection.",
+      "version": 1,
+      "fingerprint": "175f88b251415ec9a008f935ed083a692815ae86e736402f65c723dc003200d7",
+      "reviewed": "2026-12-27"
     }
   }
 }

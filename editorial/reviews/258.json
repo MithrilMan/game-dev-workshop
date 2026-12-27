@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "97dcc44ad0a18b9c74b1653b8e0e3b0b8d1a017ae1024a0ebb973321a53ea201",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "XeGTAO’s main pass produces edge information for spatial denoising. Epic’s path tracer explains sample accumulation before denoising, while NVIDIA’s noise discussion gives temporal sampling context.",
+      "version": 1,
+      "fingerprint": "7f5e28a99311c78f9c8b22d2476c0097c1b8c55365c4c07c5d4fdbf60a985e71",
+      "reviewed": "2026-12-27"
     }
   }
 }

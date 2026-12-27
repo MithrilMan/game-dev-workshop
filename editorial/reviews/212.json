@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "2f7ec99987c37db98e99fa3b4aa698244c170ee23dc2ebfbca0152de91e08cc7",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "GPU Gems 2 explains density, scale height and light paths. Epic’s atmospheric settings identify separate Mie and aerial perspective controls. The diagram is a qualitative sky-color comparison.",
+      "version": 1,
+      "fingerprint": "60496f5ac728b1cbd610c2c6dd9f108222a75d49cdb60dfab9184626504e6d87",
+      "reviewed": "2026-12-27"
     }
   }
 }

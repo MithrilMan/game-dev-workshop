@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "ac92a87cea8e29f1265ce3824e9a96fd49ec4fb646736055fb4b4b874c2aa73f",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Niagara Renderers describes mesh and sprite renderers separately. The scalability guide explains renderer choice and reuse of the same simulated particle data.",
+      "version": 1,
+      "fingerprint": "91c006e21be1ca12603d298c9fae74de00566dba27ebece1e4bc4a80376fe395",
+      "reviewed": "2026-12-27"
     }
   }
 }

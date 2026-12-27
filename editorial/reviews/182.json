@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "04eca4d9b544fa1cc6b2efc9d89e1e6cb8e9759cf84386ca1154935f210989e3",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s DepthFade identifies the translucent intersection and world-space fade distance. Unity’s URP depth reconstruction example demonstrates camera depth sampling and coordinate conventions.",
+      "version": 1,
+      "fingerprint": "c1253654e26712898fdcc5dd89dd053b5770aba8791308dd6f83d12ce80d7b7e",
+      "reviewed": "2026-12-27"
     }
   }
 }

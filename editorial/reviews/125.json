@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "8e26276c2c64a6b25bbccb76fdd003399cef4348778a591857fe43696f155ce2",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "LearnOpenGL’s PBR and HDR section covers the Radiance format and preservation of bright environment values. Its specular chapter shows how that environment becomes a reflection source.",
+      "version": 1,
+      "fingerprint": "ee440716d14ac49f962f2011623a3ef34e694d50c41fe7b2bec70ea34c596dc9",
+      "reviewed": "2026-12-27"
     }
   }
 }

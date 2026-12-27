@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "At zero strength the split disappears. At full strength the base and pillar corners darken. The browser method explains how the two radii are blended.",
       "version": 1,
-      "fingerprint": "7c691652b99b1a70c2c9fd760278a0ea97d6c4c08e54d7c01b58163fc99b9bc4",
+      "fingerprint": "60c329662da1ec665b7a8c81438bf509a377b6fe4ce7aae325d61cbb30c87f8b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,7 +41,7 @@
       "status": "deferred",
       "reason": "The labeled divider and settings work by keyboard. Confirm announcement order for the two image labels and the divider with a screen reader.",
       "version": 1,
-      "fingerprint": "9234e30047a09db35213219fd3cb084918d82ada34b31979c6e3a86969f73d40",
+      "fingerprint": "4fb858543fd378281cd328eabed127efd70a9d97f18eaf5c77b30591aafb20ef",
       "reviewed": "2026-12-27"
     }
   }

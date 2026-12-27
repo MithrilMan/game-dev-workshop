@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "32156787be7286b4426fadac9798a90c8ca751201bad5b85b2cbd8ed92fd7aad",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Riot's Silhouettes section links bulk, equipment and motion to expected play style. Valve's Silhouette section adds pose and directional readability. The guardian and scout are design exercises.",
+      "version": 1,
+      "fingerprint": "04912ae38e88f5cfc9d543359513499c07190ab45c655a2107c3b63ed84e6e4c",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "4b127d4d10ebf67bce7ccae22d7f6ff29f7ea5c2aed870ddcb301c3a593f2058",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Unity’s Light Probes distinguishes empty-space samples from surface maps. Epic’s Indirect Lighting Cache and volumetric sample comparison explain moving receivers and leakage.",
+      "version": 1,
+      "fingerprint": "bcd80e1ff2f8e21561865c7846fbeaf063da6e6fe5b37003654304019508a355",
+      "reviewed": "2026-12-27"
     }
   }
 }

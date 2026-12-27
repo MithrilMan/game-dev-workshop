@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "7895fed909a065622150cdc327bbc3dd597f51f705acca5b6f0cd9d40591f66d",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "McGuire and Bavoil distinguish background coverage from approximate color in order-independent compositing. LearnOpenGL’s accumulation and revealage targets show how the separate quantities are combined.",
+      "version": 1,
+      "fingerprint": "935239fd3324aaa48a12f4aaded4c96896ba46816fa8927b540a7abf09ca26e7",
+      "reviewed": "2026-12-27"
     }
   }
 }

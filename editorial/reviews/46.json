@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "80b21902dda7332158e79d26fa203fc97740343747c30badd12002200ebe7ec3",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic's Using Texture Masks shows the individual grayscale channels and their packed image. Filament defines the properties used in the example. Channel order is explicitly a convention.",
+      "version": 1,
+      "fingerprint": "efe8bee34da000fae5184aacbc9e2b450bab1eb12ecc3f0295ace15cf50181e6",
+      "reviewed": "2026-12-27"
     }
   }
 }

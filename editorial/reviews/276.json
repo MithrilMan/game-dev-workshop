@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "f44cd478a4233994cea515be0af736ee86fee34d695957e60fba40bb0b5bb4df",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Unity’s Occlusion Culling documentation distinguishes hidden renderers inside the frustum from offscreen objects and explains its baked visibility approach. Epic’s draw-call guide gives the performance context.",
+      "version": 1,
+      "fingerprint": "2d15b5047dc89d4a3f8f2ad336a607f05042d47f600992d7d834f99f139e49b7",
+      "reviewed": "2026-12-27"
     }
   }
 }

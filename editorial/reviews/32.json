@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "300789540a945a974794199547c50036c376a1176bd4310f94c915e92cd0dcd8",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Unity's SpriteAtlasPackingSettings defines padding, rotation and tight packing. Blender's Margin Method explains UV spacing. Epic's rendering guidance supplies performance context rather than a fixed batching guarantee.",
+      "version": 1,
+      "fingerprint": "b79a26416894855dac1415597257733b84ef50e66d726da685fd3440b9d5dd2a",
+      "reviewed": "2026-12-27"
     }
   }
 }

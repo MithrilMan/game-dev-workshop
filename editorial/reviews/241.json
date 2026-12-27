@@ -13,7 +13,14 @@
       "status": "verified",
       "reason": "A cold blue cast on the marble changes to warm yellow as the slider crosses neutral. The note disclaims Kelvin calibration.",
       "version": 1,
-      "fingerprint": "d5907945243f835a204100915d46a12a89feae8f89812ec8bfa4c3e407fceb27",
+      "fingerprint": "e2659f5cea4825a703edaba5037672a3661667c0bafbc1d9fbb3166a71e66908",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s White Balance settings distinguish camera compensation from an inverse scene-temperature adjustment. The Post Process color-grading overview places the adjustment alongside other grading controls.",
+      "version": 1,
+      "fingerprint": "2521f06c64bc01365c9f6941ff0622717ed624e4ab60df34b8855309abb0ae74",
       "reviewed": "2026-12-27"
     }
   }

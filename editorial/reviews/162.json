@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "167e65dab5fa7f0f4ac50eb76e7185aa16707c6ea13eb31c63fc8629dcfb9b08",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s cards and meshes guide explains card geometry, generated and groom-based deformation guides and LOD assignment. The hair overview describes the strand alternative.",
+      "version": 1,
+      "fingerprint": "ac7a15d7e3cc604531c5807f06c96a725f92a7f6704875330ae66100a95a15f2",
+      "reviewed": "2026-12-27"
     }
   }
 }

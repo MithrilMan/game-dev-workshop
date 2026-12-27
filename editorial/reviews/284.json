@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "51a82cd495c62730a98f212a277f7d1f0bf37af4530d66421bf2a8f776f7e94d",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Niagara Overview separates system, emitter and particle operations. Scalability and Best Practices discusses work that remains on the CPU, complementing the lesson’s distinction between managing emitters and drawing overlapping sprites.",
+      "version": 1,
+      "fingerprint": "0c865e50963cbdc423bc9f5c6640f3340c2c0f1c54c92432fa54269172bd2115",
+      "reviewed": "2026-12-27"
     }
   }
 }

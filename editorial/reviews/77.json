@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "a8e64e403b8fdbd4f2407a0009458b578bafb369aa2dd3f09f858680d508bd14",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic's spline overview separates a path from a two-point deforming mesh component. Rendering Components specifies positions and tangents at each end. The curb exercise extends this to a ribbon of finite width.",
+      "version": 1,
+      "fingerprint": "8380a20aca9b6c70136896ac6d1f611c0f7f39e0be57d84f4d5062a87fc43529",
+      "reviewed": "2026-12-27"
     }
   }
 }

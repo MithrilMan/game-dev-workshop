@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "92098e4f7e9cd90fabd4cdbb6445c39aa224f1ed960e2e67516c289b13cc7adc",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Godot’s particles and emitters overview complements the Niagara emitter lifecycle and VFXDoc’s camera-fading topics. The collectible and pollen comparison is an application of those controls.",
+      "version": 1,
+      "fingerprint": "034fe9350dd731de9c6cc7e43d1751c71b148c62253f23d803eebec298563e61",
+      "reviewed": "2026-12-27"
     }
   }
 }

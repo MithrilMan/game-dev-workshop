@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "e208f1a84f8639a7b58bbbb44c0dd6b6a6adcdf634dde9cdd1bf7a12d1c608a8",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Bridson and colleagues explain how divergence-free procedural flow avoids sinks. SideFX documents a concrete curlnoise implementation based on derivatives of noise functions.",
+      "version": 1,
+      "fingerprint": "5e83978918df2bf50bb181b969271e8f3fd6d1f9a0191dec37833a17ae8e9c5b",
+      "reviewed": "2026-12-27"
     }
   }
 }

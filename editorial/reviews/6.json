@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "e8a4479e2ad0f1104b45756e9296f0550832075efe2b59a01ddf48f39c47bd90",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Animation Mentor's Managing Complexity and Negative Space section treats gaps between parts of a pose. Riot and Valve supply game silhouette constraints for extending that principle to the tower opening.",
+      "version": 1,
+      "fingerprint": "8d9837ea98afcf19320ab23039aba035326616f6021eb023205a1eb3d6da6932",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "ddccf43761069959726623c827c04ab252adbc516e1b7dfd87eb098f280e227f",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Unity’s 3D textures introduction explains three-dimensional bitmap data and volumetric effects. Epic’s Volumetric Cloud guide provides a material-driven rendering application.",
+      "version": 1,
+      "fingerprint": "0c7e61dd7f5b5574e0eaf7a0cd03d88245890b532c06d096be60e6eb0e716650",
+      "reviewed": "2026-12-27"
     }
   }
 }

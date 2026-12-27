@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "abba24f81a6d5c484f01a63d77e7fd56c83d9b441080415d4c6bbac2e5538d08",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "LearnOpenGL’s SSAO tutorial derives occlusion from screen depth and neighborhood samples. Epic’s post-process settings connect the sample region to the adjustable effect.",
+      "version": 1,
+      "fingerprint": "aeec08216ac88715feb7a8a39e9b12a30293bd89e2c3ac4d02273b89e3139843",
+      "reviewed": "2026-12-27"
     }
   }
 }

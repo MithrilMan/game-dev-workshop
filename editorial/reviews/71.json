@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "fc7efcf17d9ab9dcca65767199e6ae8c6ac89c7ce129fbe7c03bd210ac8419c7",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender's Noise Texture Vector input establishes which coordinates determine each lookup. Epic's WorldAlignedTexture explains why a world position can continue across pieces and slide under moving geometry.",
+      "version": 1,
+      "fingerprint": "8dbc21fcf9839baece82a097887357a4882014b9a68e40966d39c7163033a473",
+      "reviewed": "2026-12-27"
     }
   }
 }

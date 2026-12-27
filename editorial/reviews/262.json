@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "23f4e317d0ea0ebd011fdc1cf30b35eb3587ac384237f3e5dbbbbe0269522b54",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "The SMAA authors’ reference implementation describes geometric pattern detection, lookup tables and subpixel area estimation. Epic’s FXAA overview provides a contrast with simpler spatial edge filtering.",
+      "version": 1,
+      "fingerprint": "c99321ec1197e560a0aaf45bc86afd25411d0e6ca2b5cdc7f7ce6d8eafac10b3",
+      "reviewed": "2026-12-27"
     }
   }
 }

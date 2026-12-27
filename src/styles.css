@@ -12,6 +12,7 @@
 }
 :root {
   color-scheme: dark;
+  scroll-padding-top: calc(var(--bar) + 10px);
   --bg: #101114;
   --panel: #15161a;
   --tile: #1c1d23;
@@ -344,7 +345,6 @@ main {
   margin-left: var(--rail);
   --pad: clamp(32px, 4.1vw, 90px);
   padding: 30px max(var(--pad), calc((100vw - var(--rail) - 1090px) / 2)) 0;
-  scroll-margin-top: var(--bar);
 }
 .topline,
 .neighbors,
@@ -1303,6 +1303,12 @@ footer a,
 .contribute a {
   color: var(--accent);
   display: inline;
+}
+.contribute p a,
+.prose p a,
+.request a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
 }
 .contribute a:hover,
 .request a:hover,

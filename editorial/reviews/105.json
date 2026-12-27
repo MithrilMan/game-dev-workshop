@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "a3a88643e9ae2a569318798502d073077b40fae845db5649e5f10889a266e94e",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "GPU Gems chapter 2 explains ray concentration from curved reflecting or refracting surfaces. NVIDIA’s ray-guided water caustics article compares sparse sampling and caustic mesh approaches.",
+      "version": 1,
+      "fingerprint": "5c81ca583b62648c38251ae9ad5cbbef852187583da1bc23460e3258ac9bc88e",
+      "reviewed": "2026-12-27"
     }
   }
 }

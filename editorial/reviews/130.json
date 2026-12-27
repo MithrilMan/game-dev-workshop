@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "9635af0977e477469d7441dfa98289af576e52697801cdb8360afaf32be70663",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Screen Space Global Illumination restricts the source information to the screen view and discusses emissive lighting. The Lumen overview provides a scene-based comparison.",
+      "version": 1,
+      "fingerprint": "45c2b79626849db41cb0250b8698bceb50139d082450cf767df80663856304b5",
+      "reviewed": "2026-12-27"
     }
   }
 }

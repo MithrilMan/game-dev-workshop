@@ -20,7 +20,14 @@
       "status": "verified",
       "reason": "Selecting near and far transfers detail from the stone foreground to the distant pillars. The three available focus distances and interpolated blur are disclosed.",
       "version": 1,
-      "fingerprint": "a127f438075251e54350d642edae6de9cc27720543bd2b72c62954fc163f865b",
+      "fingerprint": "ef344561a0078dce116c0bca8dcc274553d6972dd5b51464852ec0338404773d",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Cinematic DOF discussion of subject focus and diaphragm settings complements the Post Process depth-of-field overview. Together they distinguish focal distance, out-of-focus regions and the appearance of blur.",
+      "version": 1,
+      "fingerprint": "88d2eea6101096d4cd170ad50333565e8640da382dbd0721ebf7989abccb14e2",
       "reviewed": "2026-12-27"
     }
   }

@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "50c0004ceb74dcf0ea6c0a8543062cfbc3b9a12cf4a7d3683230961b3104293c",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "AMD’s FSR 2 Reactive Mask section explains how current samples can gain influence on alpha-blended surfaces. The separate FSR Upscaling overview provides family context. The mask discussion is scoped to supporting integrations.",
+      "version": 1,
+      "fingerprint": "adcfa2ee21ecaa681d7363e5ef26a5ecf7525fe41914817cb8431a63c7306cf3",
+      "reviewed": "2026-12-27"
     }
   }
 }

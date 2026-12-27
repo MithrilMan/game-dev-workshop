@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "10cabb5af1bf9f4c234a07777cbab2ab863210f90db0bbb1473f782510c6f2b9",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Unity's Trees manual explains replacing distant geometry with billboards. BillboardRenderer documents the shared asset and upright orientation. SpeedTree's silhouette discussion supplies a comparison with retaining geometric detail.",
+      "version": 1,
+      "fingerprint": "bb468a0c45fadff7d375f27df2b908f691c36a20e54daf25b1052ffc0bcdf4bf",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "2325232ab251be68cd518f1b6a21b141c5663bbc8b1c8a02a8cd0d9d5fa2acbe",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic's Decal Actors section explains projection direction, volume limits and receiving surfaces. Mesh Decals provides the comparison with material detail attached to wrapping geometry.",
+      "version": 1,
+      "fingerprint": "a60237d4492ed2f133d5961382f8b8ab1ad9cc1acbdc0f83ba1a2340062ed253",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "90e17aeee2927918cbb38d91be3e484af0fe623a0f9d4233f0fbe23d0136e5c8",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s SMRT section directly links receiver separation and contact hardening. Distance Field Soft Shadows explains the influence of light radius. GPU Gems 3 chapter 8 discusses filtered approximations.",
+      "version": 1,
+      "fingerprint": "0c7c327745d1b5710f9749be3156a273ab64ecdc2bb6cd0bb847ad6a580f5a2f",
+      "reviewed": "2026-12-27"
     }
   }
 }

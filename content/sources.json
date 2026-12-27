@@ -278,7 +278,7 @@
   {
     "title": "Epic Games · Pivot Painter examples",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/pivot-painter-content-examples?application_version=4.27",
-    "terms": [81],
+    "terms": [67, 81],
     "guide": "Look for the pivot that lets a branch turn without detaching its base."
   },
   {
@@ -438,8 +438,8 @@
     "guide": "Compare the loss of a visible repeat with the change in contrast where patches blend."
   },
   {
-    "title": "McGuire & Mara · Efficient GPU screen-space ray tracing",
-    "url": "https://jcgt.org/published/0003/04/04/",
+    "title": "McGuire & Mara · Efficient GPU screen-space ray tracing (PDF)",
+    "url": "https://jcgt.org/published/0003/04/04/paper.pdf",
     "terms": [96, 251],
     "guide": "Track the projected ray across the depth buffer and consider where the trace runs out of information."
   },
@@ -584,7 +584,7 @@
   {
     "title": "Epic Games · Physically based materials",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/physically-based-materials-in-unreal-engine",
-    "terms": [33, 35, 36, 37, 38, 54, 91, 249],
+    "terms": [33, 35, 36, 37, 38, 54, 91, 249, 139],
     "guide": "Compare the real-world base color examples with the values used in your material."
   },
   {
@@ -728,7 +728,7 @@
   {
     "title": "Academy · ACES documentation",
     "url": "https://docs.acescentral.com/",
-    "terms": [236, 237, 238, 245],
+    "terms": [236, 237, 238],
     "guide": "Follow an image from its input color space through the working space to a particular display."
   },
   {
@@ -745,7 +745,7 @@
   },
   {
     "title": "Blender · Shader To RGB Node",
-    "url": "https://docs.blender.org/manual/id/5.2/render/shader_nodes/color/shader_to_rgb.html",
+    "url": "https://docs.blender.org/manual/en/5.2/render/shader_nodes/color/shader_to_rgb.html",
     "terms": [8, 9, 10, 12],
     "guide": "Follow a continuous lighting response into a color operation that can reduce it to bands."
   },
@@ -830,7 +830,7 @@
   {
     "title": "Epic Games · Texturing functions (UE 4.27)",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/texturing?application_version=4.27&lang=en-US",
-    "terms": [44, 45, 63],
+    "terms": [44, 45, 63, 71],
     "guide": "Compare texture coordinates attached to an object with a projection anchored in the world."
   },
   {
@@ -973,7 +973,7 @@
   },
   {
     "title": "Unity · Trees",
-    "url": "https://docs.unity3d.com/es/2020.2/Manual/terrain-Trees.html",
+    "url": "https://docs.unity3d.com/Manual/terrain-Trees.html",
     "terms": [80],
     "guide": "Check how the representation of the crown changes with viewing distance."
   },
@@ -997,7 +997,7 @@
   },
   {
     "title": "Unity · Light Probes",
-    "url": "https://docs.unity3d.com/ru/current/Manual/LightProbes.html",
+    "url": "https://docs.unity3d.com/Manual/LightProbes.html",
     "terms": [122],
     "guide": "Check where samples are placed on both sides of a sharp lighting transition."
   },
@@ -1123,7 +1123,7 @@
   },
   {
     "title": "Blender · Cloth simulation examples",
-    "url": "https://docs.blender.org/manual/sr/4.2/physics/cloth/examples.html",
+    "url": "https://docs.blender.org/manual/en/4.2/physics/cloth/examples.html",
     "terms": [159, 160],
     "guide": "Contrast the constrained part of a cloth panel with the area free to respond to motion."
   },
@@ -1290,12 +1290,6 @@
     "guide": "Compare the texture levels a view requests with what fits in the available memory."
   },
   {
-    "title": "Epic Games · Hierarchical LOD",
-    "url": "https://dev.epicgames.com/documentation/en-us/fortnite/hlod",
-    "terms": [274],
-    "guide": "Look for the point at which several distant objects become a single proxy."
-  },
-  {
     "title": "Epic Games · Instanced Static Mesh Component",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/instanced-static-mesh-component-in-unreal-engine?lang=en-US",
     "terms": [277],
@@ -1322,7 +1316,7 @@
   {
     "title": "Epic Games · Using Material Parameter Collections",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-material-parameter-collections-in-unreal-engine",
-    "terms": [84, 88, 286],
+    "terms": [67, 84, 88, 286],
     "guide": "Check how a change to one collection reaches several materials at once."
   },
   {
@@ -1369,7 +1363,7 @@
   },
   {
     "title": "Unity · Vignette",
-    "url": "https://docs.unity3d.com/ru/current/Manual/PostProcessing-Vignette.html",
+    "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@14.0/manual/post-processing-vignette.html",
     "terms": [229],
     "guide": "Compare the center and corners of a uniform area as the edge falloff changes."
   },
@@ -1380,9 +1374,9 @@
     "guide": "Follow an edge through detection, weight calculation and neighborhood blending."
   },
   {
-    "title": "Blender · Collisions",
-    "url": "https://docs.blender.org/manual/id/4.0/physics/rigid_body/properties/collisions.html",
-    "terms": [159, 160],
+    "title": "Blender · Cloth collisions",
+    "url": "https://docs.blender.org/manual/en/latest/physics/cloth/settings/collisions.html",
+    "terms": [160],
     "guide": "Compare the surface used for contact with the visible cloth and inspect the clearance between them."
   },
   {
@@ -1393,27 +1387,21 @@
   },
   {
     "title": "Unity · ParticleSystem.textureSheetAnimation",
-    "url": "https://docs.unity3d.com/ja/ScriptReference/ParticleSystem-textureSheetAnimation.html",
+    "url": "https://docs.unity3d.com/ScriptReference/ParticleSystem-textureSheetAnimation.html",
     "terms": [169],
     "guide": "Match the age of a particle to the frame it selects from the sheet."
   },
   {
-    "title": "Epic Games · Unreal Engine motion matching",
-    "url": "https://dev.epicgames.com/community/learning/tutorials/XOq4/unreal-engine-motion-matching-for-smoother-and-more-realistic-character-animations-based-on-real-time-player-input",
-    "terms": [153],
-    "guide": "Compare the pose of the character now with the future path the selected motion should follow."
-  },
-  {
     "title": "Unity · BillboardRenderer",
-    "url": "https://docs.unity3d.com/ja/ScriptReference/BillboardRenderer.html",
+    "url": "https://docs.unity3d.com/ScriptReference/BillboardRenderer.html",
     "terms": [80],
     "guide": "Inspect the point at which distant trees can trade their geometry for an image."
   },
   {
-    "title": "Unity · Using Depth Textures",
-    "url": "https://docs.unity3d.com/es/530/Manual/SL-DepthTextures.html",
+    "title": "Unity · Reconstruct world space positions from depth",
+    "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@14.0/manual/writing-shaders-urp-reconstruct-world-position.html",
     "terms": [16, 92, 182, 253],
-    "guide": "Compare the sampled depth of the visible background with the current fragment at an intersection."
+    "guide": "Find the step that samples scene depth and follow the conversion back to a position in the world."
   },
   {
     "title": "Epic Games · Using IES Light Profiles",
@@ -1558,5 +1546,263 @@
     "url": "https://docs.unity3d.com/Packages/com.unity.postprocessing@3.4/manual/Bloom.html",
     "terms": [231],
     "guide": "Track the texture that stays attached to the lens as bright objects move through the frame."
+  },
+  {
+    "title": "Self Shadow · Blending in Detail",
+    "url": "https://blog.selfshadow.com/publications/blending-in-detail/index.html",
+    "terms": [97],
+    "guide": "Apply the flat normal test to a ripple layer. Which blending operations preserve the larger wave?"
+  },
+  {
+    "title": "Physically Based Rendering · Transmittance",
+    "url": "https://pbr-book.org/4ed/Volume_Scattering/Transmittance",
+    "terms": [103],
+    "guide": "Use Beer’s law to compare the light remaining after one length of water with the amount after two."
+  },
+  {
+    "title": "Animation Mentor · How to Animate Overlap and Follow-Through",
+    "url": "https://www.animationmentor.com/blog/tutorial-animate-overlap-and-follow-through/",
+    "terms": [159],
+    "guide": "Follow the motion of the extremities as the main mass starts, changes direction and settles."
+  },
+  {
+    "title": "Three.js · Selective bloom",
+    "url": "https://threejs.org/examples/webgl_postprocessing_unreal_bloom_selective.html",
+    "terms": [171],
+    "guide": "Select individual spheres to change which objects contribute to the halo. This example runs online."
+  },
+  {
+    "title": "Animation Mentor · Building appealing character poses",
+    "url": "https://www.animationmentor.com/blog/tutorial-building-appealing-character-poses-for-animation/",
+    "terms": [6],
+    "guide": "In the section on negative space, inspect the gaps that separate a limb from the torso."
+  },
+  {
+    "title": "Visual Computing Lab · Parametric Stylized Highlight",
+    "url": "https://vcl.jp/publications/2014/2014-08-ryohei-tanaka.html",
+    "terms": [12],
+    "guide": "Compare the artist’s control over highlight shape with the way its position responds to light and view."
+  },
+  {
+    "title": "Tim Simpson · Trim Sheet Tutorial",
+    "url": "https://pixelmasher.artstation.com/blog/eodW/trim-sheet-tutorial-environment-art-101",
+    "terms": [31],
+    "guide": "Trace one trim strip across elements of a modular environment kit."
+  },
+  {
+    "title": "Opsive · Object Fader",
+    "url": "https://opsive.com/support/documentation/ultimate-character-controller/camera/object-fader/",
+    "terms": [200],
+    "guide": "Compare fading the obstructing material with the separate option to disable its collider."
+  },
+  {
+    "title": "LearnOpenGL · Frustum Culling",
+    "url": "https://learnopengl.com/Guest-Articles/2021/Scene/Frustum-Culling",
+    "terms": [275],
+    "guide": "Compare the six plane tests with the bounding sphere test. Watch how the radius keeps partial intersections visible."
+  },
+  {
+    "title": "iamyoukou · FFT Water",
+    "url": "https://github.com/iamyoukou/fftWater",
+    "terms": [109],
+    "guide": "Follow the frequency components through the inverse transform to recover heights on the ocean grid."
+  },
+  {
+    "title": "Ohio State University · Key, fill and kicker lighting",
+    "url": "https://www.asc.ohio-state.edu/palazzi.1/key_fill_kick.html",
+    "terms": [116],
+    "guide": "Isolate the kicker, then judge what it adds to the separation between the subject and the backdrop."
+  },
+  {
+    "title": "Epic Games · Understanding lightmapping",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/understanding-lightmapping-in-unreal-engine?lang=en-US",
+    "terms": [121],
+    "guide": "Compare the space occupied by lightmap charts with the padding needed to keep neighboring surfaces separate."
+  },
+  {
+    "title": "OptiTrack · Skeleton tracking",
+    "url": "https://docs.optitrack.com/motive/skeleton-tracking",
+    "terms": [152],
+    "guide": "Track how a set of markers becomes a tracked skeleton and where the subject needs to be calibrated."
+  },
+  {
+    "title": "Epic Games · Particle lights in Niagara",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/how-to-create-particle-effects-that-emit-light-in-niagara-for-unreal-engine",
+    "terms": [187],
+    "guide": "Find the step that adds a Light Renderer and compare the particle itself with its influence on nearby surfaces."
+  },
+  {
+    "title": "Blender · Glare node",
+    "url": "https://docs.blender.org/manual/en/latest/compositing/types/filter/glare.html",
+    "terms": [243],
+    "guide": "Compare Streaks and Simple Star. Follow the controls for direction and fade separately from the glow."
+  },
+  {
+    "title": "Unity · Lens Flare (SRP)",
+    "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@15.0/manual/shared/lens-flare/lens-flare-component.html",
+    "terms": [226],
+    "guide": "Read Occlusion Radius and Sample Count to see how partial visibility affects a flare."
+  },
+  {
+    "title": "Academy · ACES gamut compression",
+    "url": "https://docs.acescentral.com/system-components/output-transforms/technical-details/gamut-compression/",
+    "terms": [245],
+    "guide": "Compare the target gamut boundary with the direction of compression at a fixed hue."
+  },
+  {
+    "title": "Epic Games · Material inputs",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/material-inputs-in-unreal-engine",
+    "terms": [195],
+    "guide": "Read World Position Offset and its warning about bounds, culling and shadows."
+  },
+  {
+    "title": "Epic Games · World Partition HLOD",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/world-partition-hierarchical-level-of-detail-in-unreal-engine",
+    "terms": [274],
+    "guide": "Compare Merged Mesh and Simplified Mesh to see what the proxy keeps."
+  },
+  {
+    "title": "Epic Games · Stylized Rendering Landscape (UE 4.27)",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/stylized-rendering-landscape?application_version=4.27",
+    "terms": [69],
+    "guide": "Follow the WorldAlignedBlend example and compare the terrain normal with the vertical axis."
+  },
+  {
+    "title": "Unity · Working with heightmaps",
+    "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/terrain-Heightmaps.html",
+    "terms": [70],
+    "guide": "Distinguish the spacing of samples across the ground from the bit depth used to store elevation."
+  },
+  {
+    "title": "Unrealcode.net · Landscapes and material concepts",
+    "url": "https://www.unrealcode.net/NaniteLandscapeMaterials/",
+    "terms": [73],
+    "guide": "In Macro Variation, follow three samples at different scales and inspect how they break up repeated patches."
+  },
+  {
+    "title": "Unity · TerrainData.SetHeights",
+    "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/TerrainData.SetHeights.html",
+    "terms": [76],
+    "guide": "Check what Unity needs to recompute after an edit and why a continuous brush stroke can be costly."
+  },
+  {
+    "title": "The Book of Shaders · Noise",
+    "url": "https://thebookofshaders.com/11/",
+    "terms": [87],
+    "guide": "Watch how a field of noise can become a shape by treating its values as distances."
+  },
+  {
+    "title": "Sébastien Lagarde · Physically based wet surfaces",
+    "url": "https://seblagarde.wordpress.com/2013/04/14/water-drop-3b-physically-based-wet-surfaces/",
+    "terms": [88],
+    "guide": "Compare a damp rough surface with a film of standing water. Look for changes to diffuse and specular light."
+  },
+  {
+    "title": "Epic Games · Motion Matching",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/motion-matching-in-unreal-engine",
+    "terms": [153],
+    "guide": "Look at the trajectory channel in the Pose Search Schema. Which samples describe where the character wants to go?"
+  },
+  {
+    "title": "Epic Games · Niagara Renderers (UE 4.27)",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/niagara-renderers?application_version=4.27",
+    "terms": [168],
+    "guide": "Compare the Mesh and Sprite renderers and identify what changes about the geometry of each particle."
+  },
+  {
+    "title": "Unity · Particle System collision module",
+    "url": "https://docs.unity3d.com/Manual/PartSysCollisionModule.html",
+    "terms": [174],
+    "guide": "Distinguish the change in speed after contact from the lifetime lost at each bounce."
+  },
+  {
+    "title": "Apple WWDC24 · Create custom visual effects with SwiftUI",
+    "url": "https://developer.apple.com/videos/play/wwdc2024/10151/",
+    "terms": [185],
+    "guide": "In the Ripple example, follow the delay from the point of impact, radial displacement and decay. The same math applies to image effects in games."
+  },
+  {
+    "title": "Unity · Rigidbody.AddForceAtPosition",
+    "url": "https://docs.unity3d.com/ScriptReference/Rigidbody.AddForceAtPosition.html",
+    "terms": [192],
+    "guide": "Move the point where a force acts away from the center and check the resulting torque."
+  },
+  {
+    "title": "Khronos · KHR_materials_volume",
+    "url": "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_volume/README.md",
+    "terms": [51],
+    "guide": "Read Attenuation and compare two paths through the same colored material at different thicknesses."
+  },
+  {
+    "title": "Physically Based Rendering · Dielectric BSDF",
+    "url": "https://www.pbr-book.org/4ed/Reflection_Models/Dielectric_BSDF",
+    "terms": [52],
+    "guide": "Compare the directions of transmission through smooth and rough interfaces."
+  },
+  {
+    "title": "Epic Games · Streaming virtual texturing",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/streaming-virtual-texturing-in-unreal-engine",
+    "terms": [75],
+    "guide": "Follow a newly visible tile from its first request to its appearance at full resolution."
+  },
+  {
+    "title": "Epic Games · IK setups (UE 4.27)",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/ik-setups?application_version=4.27",
+    "terms": [156],
+    "guide": "Follow the feet of a character standing on uneven objects and identify the target for each leg."
+  },
+  {
+    "title": "SideFX · Generate Hair",
+    "url": "https://www.sidefx.com/docs/houdini/shelf/groom_hairgen.html",
+    "terms": [161],
+    "guide": "Look for how many rendered hairs can be interpolated from a smaller set of guide curves."
+  },
+  {
+    "title": "GPU Gems 2 · Generic Refraction Simulation",
+    "url": "https://developer.nvidia.com/gpugems/gpugems2/part-ii-shading-lighting-and-shadows/chapter-19-generic-refraction-simulation",
+    "terms": [184, 180],
+    "guide": "Trace the offset into a background image, then look at masking near the edge of a refracting object."
+  },
+  {
+    "title": "Epic Games · Graphics programming overview",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/graphics-programming-overview-for-unreal-engine?lang=en-US",
+    "terms": [252],
+    "guide": "Read PrePass / Depth only pass and compare the work done there with the more expensive Base pass."
+  },
+  {
+    "title": "Bavoil & Sainz · Image-Space Horizon-Based Ambient Occlusion (PDF)",
+    "url": "https://developer.download.nvidia.com/presentations/2008/SIGGRAPH/HBAO_SIG08b.pdf",
+    "terms": [134],
+    "guide": "Follow the horizon angle along one direction and see how a taller obstruction changes the portion of visible sky."
+  },
+  {
+    "title": "LearnOpenGL · Basic Lighting",
+    "url": "https://learnopengl.com/Lighting/Basic-Lighting",
+    "terms": [117],
+    "guide": "In Diffuse lighting, compare the light direction with the surface normal as the plane turns away."
+  },
+  {
+    "title": "Epic Games · Hardware Ray Tracing",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/hardware-ray-tracing-in-unreal-engine",
+    "terms": [102, 146],
+    "guide": "Compare how rays are used for shadow visibility with the lighting calculations at a reflection hit."
+  },
+  {
+    "title": "Physically Based Rendering · Image Texture",
+    "url": "https://www.pbr-book.org/4ed/Textures_and_Materials/Image_Texture",
+    "terms": [259, 270],
+    "guide": "Read Figure 10.18 and compare the ellipse axes with the mip level chosen for the short axis."
+  },
+  {
+    "title": "Epic Games · Rectangular Area Lights",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/rectangular-area-lights-in-unreal-engine",
+    "terms": [126],
+    "guide": "Compare the rectangular reflection with the way shadows are calculated for each mobility setting."
+  },
+  {
+    "title": "De Andre Martin · Real-Time Impact Frames",
+    "url": "https://goldmario100.artstation.com/projects/n0mJmK",
+    "terms": [165],
+    "guide": "Watch how a brief graphic frame punctuates an impact and read the artist’s notes on a moving camera."
   }
 ]

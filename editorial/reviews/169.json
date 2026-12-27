@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "107f8f3a20144ca3b3d6f0c65cdbc669dfae76e687114797146143a0170ba873",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "VFXDoc identifies flipbook animation in its effects lexicon. Unity’s texture-sheet animation API supplies the particle implementation. The eight-cell sheet illustrates normalized age selection.",
+      "version": 1,
+      "fingerprint": "14009cd530b30752eea8755ee4cf8d9ba137840d778c3599d1af1b89c8f92dd9",
+      "reviewed": "2026-12-27"
     }
   }
 }

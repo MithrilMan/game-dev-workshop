@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "4b1d2138f58c571ac2f8156f9f16ea10cfb2a9eef72608de918f70c8d387dee1",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender's Wave Texture distortion hint describes centering and scaling a noise output before adding it to coordinates. The Noise Texture inputs explain how detail and scale change the displacement field.",
+      "version": 1,
+      "fingerprint": "b8894f46dff322311bb233c375cdf3334e589f0870b03f5a3521e7dc41c03b88",
+      "reviewed": "2026-12-27"
     }
   }
 }

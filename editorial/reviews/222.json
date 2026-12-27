@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "806442dc86e2875a67c8230da81e92d42f3aa1484424c3541f8a9c566cfe3ccb",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Motion Blur section explains object contributions to the velocity map. The Velocity GBuffer discussion identifies single-vector limitations, crossing objects and missing secondary motion.",
+      "version": 1,
+      "fingerprint": "ceffedd66ba44c77566ea77bace9044c626238dfdba1baa581323911938fe85e",
+      "reviewed": "2026-12-27"
     }
   }
 }

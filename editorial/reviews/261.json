@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "2339555e458c90057de9df5e1dd1fa314a9bbeb70147000d2d72d79806133a6a",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s FXAA section describes a high-contrast spatial filter applied after rendering. Unity’s anti-aliasing guide contrasts its low cost and lack of motion-vector requirements with temporal processing.",
+      "version": 1,
+      "fingerprint": "e33d128e4461c994047e0ccb79a1b9e648fdcb1bf7851a3498043fb36fb6c706",
+      "reviewed": "2026-12-27"
     }
   }
 }

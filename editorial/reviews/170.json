@@ -20,7 +20,14 @@
       "status": "verified",
       "reason": "The threshold moves from visible stone to a fully removed right-hand view, consistent with the mask description.",
       "version": 1,
-      "fingerprint": "a5e084b14e3a18452eb1091c6a8f24febe3573896efbe385147304c0e6784078",
+      "fingerprint": "1cf5db116a9aa9414187c39edb46ab3cfc07241ff0a18b9391a5d21291a8670b",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "VFXDoc’s Alpha Erosion distinguishes a moving mask threshold from uniform opacity fading. Blender’s Noise Texture explains how layered noise can provide the mask detail.",
+      "version": 1,
+      "fingerprint": "5449401bebe9b4984d375f3e42c62a2c0282ff83f47802f0b53149900e7e25a3",
       "reviewed": "2026-12-27"
     }
   }

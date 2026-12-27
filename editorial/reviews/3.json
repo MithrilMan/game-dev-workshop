@@ -13,7 +13,14 @@
       "status": "verified",
       "reason": "With two bands the pedestal merges into the brightest steps. Restoring nine recovers midtones without changing the source view.",
       "version": 1,
-      "fingerprint": "25cb259c8b724a78ffe872144d4eb62e148aae0edffa3044b9b44a1998eeb2f3",
+      "fingerprint": "a66fb2943c08db7b22008ae9c1dfc4786cd4a2c364fbcdaa57a3fcac0a0e3b30",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Valve's Value Gradient and Value Patterning sections distinguish broad lightness groups from local contrast. Riot extends that readability hierarchy to a busy fight.",
+      "version": 1,
+      "fingerprint": "c9f3ead0bbc474fb683f6cd870f88aeabf3481e0436bb23a22a439ab4de21927",
       "reviewed": "2026-12-27"
     }
   }

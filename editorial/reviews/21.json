@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "ebeec3c467270d60d7a9014def09af4feb970dca2bac696332fc943ac2ce6271",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender's Subdivision Surface and Render Baking sections connect the detailed source to a lighter target. Selected to Active explicitly describes projection between the low and high meshes.",
+      "version": 1,
+      "fingerprint": "f9ba94e5f63f0dafd4f7eea0cce5d93c63b2a3d314a685b01dfd1ce096edb29c",
+      "reviewed": "2026-12-27"
     }
   }
 }

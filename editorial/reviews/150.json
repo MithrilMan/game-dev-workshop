@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "542f3fca6c87963471fee91185a78bf9887d51501fc3ee59e99d20c2e97b4222",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Pose Driver connects bone motion to pose or curve values. Blender’s Shape Keys introduction explicitly includes refining skeletal deformation and muscle shapes.",
+      "version": 1,
+      "fingerprint": "c1a0103be1e62f42de015e79847fe605a4dc0bca22dab1461426a0d5663152a4",
+      "reviewed": "2026-12-27"
     }
   }
 }

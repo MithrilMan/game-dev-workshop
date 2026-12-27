@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "d91b3162ff732f3f16a8a0c145d5d5467930b0440d89c1b38fb9acbf10864b3a",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Auto Exposure’s Local Exposure section describes local adjustments on top of existing exposure to preserve bright and dark detail. The Post Process settings give the camera context for the room and window example.",
+      "version": 1,
+      "fingerprint": "def13f68150c15a828cc3625b6ed1a431fb90051a76750966101ea719033b3ac",
+      "reviewed": "2026-12-27"
     }
   }
 }

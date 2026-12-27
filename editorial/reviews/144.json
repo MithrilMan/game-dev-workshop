@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "44c67690bd399bbf9887b3057a5ef2f613d8b5d778cce04e550440ebe5e50e95",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Mesh Distance Fields defines the clearance used to advance a trace. Distance Field Soft Shadows applies it to visibility queries from the receiving point toward a source.",
+      "version": 1,
+      "fingerprint": "8cbea184c0931971acda974f45d61f1022367bb523e915eb98fedbd388d9849e",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "89da5eb4d41a2775702b06b39e69b0179b5f629333c33a35671119ba1ce0f71b",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "The Macro Variation section at Unrealcode illustrates sampling a large variation texture at multiple scales to break up repeats. Epic's Detail Textures shows the complementary close-range layer.",
+      "version": 1,
+      "fingerprint": "7d561d659aeb14e8e58e66da82a2ddef83d50f287b1d7a71ee1be4e41551a1d2",
+      "reviewed": "2026-12-27"
     }
   }
 }

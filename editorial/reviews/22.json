@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "dff2100511d9619d0e8993f413762dff466ab325ecf715042f1ef1931db7b10a",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender's Mesh Structure covers faces and custom normals on low-poly assets. Remeshing discusses deformable topology and Render Baking explains which surface detail can move to a texture.",
+      "version": 1,
+      "fingerprint": "9b618e4892be50d407f89db7662e817bd648dd7b5b960e71f703b2a95b8d52d4",
+      "reviewed": "2026-12-27"
     }
   }
 }

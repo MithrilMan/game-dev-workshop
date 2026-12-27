@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "6793a0e46c61d9c840a42e463a510f6853d6953d8fbdd3786211641e4166df47",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender's Boolean operations distinguish a recessed cut from a union. The Bevel modifier explains width and profile on the resulting edges. The moving elbow is a clearance example.",
+      "version": 1,
+      "fingerprint": "9ccbf64ff757a248b82ba735f5e8eb3fc0a759a9bbb54c128667fea73f6bdf99",
+      "reviewed": "2026-12-27"
     }
   }
 }

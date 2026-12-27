@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "eea25e94f2cf229f75733d4a85e68f214c0f742562a5f40c9caff890f81d0d59",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "VFXDoc’s Ribbon entry describes stored position history and connected particles. Epic’s Niagara tutorial shows how a continuous ribbon replaces individual trail sprites.",
+      "version": 1,
+      "fingerprint": "9bd1d215ee052d3512992c8bb93799f347f455cb0d372e2ae7d4e7dfde41dc71",
+      "reviewed": "2026-12-27"
     }
   }
 }

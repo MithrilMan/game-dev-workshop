@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "44443d8117773cc8827e6a70d3cd46b501604e7d5660268840a2b298ea91ab69",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Unity’s spotlight cookie guide explains preparing a grayscale projection texture. Epic’s Light Functions describes the broader material-driven filtering of light intensity.",
+      "version": 1,
+      "fingerprint": "02b9adcb140125fd89745ad5c76665a2a2a9a4f3ae8319a364a15efa4564772f",
+      "reviewed": "2026-12-27"
     }
   }
 }

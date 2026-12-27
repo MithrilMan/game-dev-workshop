@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "82c53b1564fabd6db7cf9792f329665575443009fe92aa27814a70b239a07c72",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s probe blending and reflection parallax sections cover overlapping captures and local reprojection. LearnOpenGL covers environment filtering separately from probe selection.",
+      "version": 1,
+      "fingerprint": "cb033115bb8e51a4773bb4c0af669b0eb46bc771953ea7487f149332c66234ed",
+      "reviewed": "2026-12-27"
     }
   }
 }

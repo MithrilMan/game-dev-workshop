@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "ce63010546103701a841c91c83c2a4ad5e438a9c5239db71def74bda52dd5768",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic describes spherical regions with radial fade. Unity’s Local Volumetric Fog setup documents sizing and masks, illustrating a different implementation of the same bounded effect.",
+      "version": 1,
+      "fingerprint": "e01cdf1fa5646ef41db72e6f012d8c223f8430811fbd26f48b1a6ace9eb9b8d8",
+      "reviewed": "2026-12-27"
     }
   }
 }

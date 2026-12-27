@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "5cc610ee11c022a64d112b2728fa9ffebc51283076d15c3c762fd986e3a2d9b8",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Volumetric Lightmaps describes denser cells near geometry and per-pixel interpolation of directional lighting. The Indirect Lighting Cache documents the older component-level approach.",
+      "version": 1,
+      "fingerprint": "6c4dce38ea888ccb80d4d10017f836449982e1e7a8291041b620a0ca4ad500e8",
+      "reviewed": "2026-12-27"
     }
   }
 }

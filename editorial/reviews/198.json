@@ -20,7 +20,14 @@
       "status": "verified",
       "reason": "The bright area expands up to the vertical wall while the terrain behind it remains hidden. The caption identifies the grid ray test.",
       "version": 1,
-      "fingerprint": "853ad0afa41f0e5df2e63393727bbc4046c10ce9dd6fe7d2c0e45aa73136bbb8",
+      "fingerprint": "ecb1a498518c31add20034b8bdbea7aad678b6577933b2232e70ce70d3b38fec",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Red Blob’s Ray Casting discussion connects wall endpoints to visible triangles. OpenRA’s RevealsShroud documents range and height limits, showing how game-specific sight rules can extend a geometric test.",
+      "version": 1,
+      "fingerprint": "07bf7b6a892e33d40c72d8bcaaddf70814dd78c270f7d86d8cb4d32735fce9a1",
       "reviewed": "2026-12-27"
     }
   }

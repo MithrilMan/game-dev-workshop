@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "43d40044d5fa6c0920971fc58de1a78588fae28dfd696f618a7fcc519e6936d0",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "The Khronos iridescence extension describes reflections at two interfaces and specifies thickness and film index. Blender's Thin Film controls support varying these separately from viewing angle.",
+      "version": 1,
+      "fingerprint": "fd9cca3bbbd3d28038c0a161502a1e2eca8dbfa3483a8b6263be501a856b5905",
+      "reviewed": "2026-12-27"
     }
   }
 }

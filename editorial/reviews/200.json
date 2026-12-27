@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "618a3277c1eaf690c9712377cf8e7982b4a7398b142973da2b037a11c1a38248",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Opsive’s Object Fader distinguishes material fading from the collider option. Epic’s Custom Depth example provides a contrasting method for showing occluded characters. The chapter’s threshold pair is a design example.",
+      "version": 1,
+      "fingerprint": "88ca5773c9744b32dd2b3b2fbd37b2c4e095732bcce7db37276758d5d3def672",
+      "reviewed": "2026-12-27"
     }
   }
 }

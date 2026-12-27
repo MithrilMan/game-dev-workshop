@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "b652dea3c81a1ae25a00580bd946a35d365b380e1c744ee2503ece9ba7b117e5",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Motion Blur settings explain screen velocity. Setting Up Motion Blur contrasts a single velocity vector with several temporal renders distributed through the shutter interval.",
+      "version": 1,
+      "fingerprint": "dde01419ae0237c5a561d68a7ae0990333465fd0b91b22f37c475dba8567eb6b",
+      "reviewed": "2026-12-27"
     }
   }
 }

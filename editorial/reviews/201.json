@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "542c0f0c0e3fe4fcec38a09f544a9206b45c3512c4f53975731e0b5f2130420c",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Unity’s Dither Node explains the screen-space threshold array and its use with alpha clipping. Epic’s Masked Blend Mode confirms the binary outcome for each surviving or discarded fragment.",
+      "version": 1,
+      "fingerprint": "d906c023b779763e4fdf20eb77bb795d42fbbab8b3c52493e7aa34831fc8b365",
+      "reviewed": "2026-12-27"
     }
   }
 }

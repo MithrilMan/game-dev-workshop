@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "f429fb058a6a5e22251212737c37f2a398ca3661a4c221a132112900f3a6095f",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "LearnOpenGL’s skin, bones and keyframes section introduces hierarchical transforms. Blender’s Armature Deform Parent shows how geometry is attached to the resulting rig.",
+      "version": 1,
+      "fingerprint": "b098a862417b0ff80e2ddc7237e56799be3fa53582c23f3390049a2afdfd2591",
+      "reviewed": "2026-12-27"
     }
   }
 }

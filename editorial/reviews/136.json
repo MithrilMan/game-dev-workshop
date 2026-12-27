@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "e7cd65b643495e3ded8f337eeb3b1d2d87e2ebea70a123adcbb17a0c8d932225",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Ray Tracing Ambient Occlusion settings explain scene-based occlusion, sample count and radius. NVIDIA places these queries alongside other hybrid ray-traced effects.",
+      "version": 1,
+      "fingerprint": "ac33a1a15e1859f65a712347be40029e5c4c57806e2343759b5b57567ca6384e",
+      "reviewed": "2026-12-27"
     }
   }
 }

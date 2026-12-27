@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "913076e289938c5f6b04b16867a84b8a0319f9f8284cdc9b29ea5de569061fa2",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Sky Lights covers environment capture and occlusion from geometry. LearnOpenGL’s Diffuse irradiance explains why a surface receives a range of incoming directions.",
+      "version": 1,
+      "fingerprint": "fe327bacdd2852e338740dfb0af521ee0d86b89771b803725c7835b25d8db8db",
+      "reviewed": "2026-12-27"
     }
   }
 }

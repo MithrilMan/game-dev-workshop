@@ -13,7 +13,14 @@
       "status": "verified",
       "reason": "At negative three EV the structure sits in shadow. Positive three clips the pale marble, consistent with the stated display-image approximation.",
       "version": 1,
-      "fingerprint": "62f4ac2735c339a3fc61740fe8d467e618d96f724fcc9cfd266da008f524d66d",
+      "fingerprint": "d7400cf2531d2cb903472766db82694c054b15c79fcb0371e016ff182396f243",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Auto Exposure guide describes the additional power-of-two scale from compensation and the editor override exception. The Post Process overview supplies the surrounding luminance-based adaptation context.",
+      "version": 1,
+      "fingerprint": "2f3a293ae38b26c3cc88a2364ae3902f8cb07fff625bd50908752bbe9035a717",
       "reviewed": "2026-12-27"
     }
   }

@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "19c12548d6987d9ffc12e5894a7f31fb878d77fbee72baf1ee432df65bd421fd",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "McGuire and Mara cover projected stepping, depth crossings and finite thickness in Efficient GPU Screen-Space Ray Tracing. Epic's Lumen technical details describe tracing beyond an unreliable screen hit.",
+      "version": 1,
+      "fingerprint": "2cd04ea303d0316c7be4b9ceaa54fd2879eb426237d264c191e1753d162d46db",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -20,7 +20,14 @@
       "status": "verified",
       "reason": "Adding the observer changed 364 visible cells to 729 while remembered coverage stayed at 955. The second lit area appeared beyond the wall.",
       "version": 1,
-      "fingerprint": "e065bd0a4fe489f8674a41021e7ff71be7b77d4b5e54344bbda911029ee51954",
+      "fingerprint": "f3d0b97e0119c8ad065de6b4482d8b81c461d1ae364cb86ef119fd3d29e84c34",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "OpenRA’s RevealsShroud relationship filter includes allied vision. Keesing’s unit rasterization and edge smoothing separate the accumulated visibility mask from its final presentation.",
+      "version": 1,
+      "fingerprint": "4bac75eb4bb409aa54df1014e5d3759c88a04bc1706ea13c560529ed0874275d",
       "reviewed": "2026-12-27"
     }
   }

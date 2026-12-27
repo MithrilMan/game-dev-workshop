@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "11eda6fc3f3d6994f50369939e00183f6b7c2c26142d60d3ad6ff99fe9a3349e",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic's Masked and Opacity Clip sections explain discarded fragments and the distinction from translucency. Godot's ALPHA_SCISSOR_THRESHOLD supplies a matching shader control.",
+      "version": 1,
+      "fingerprint": "9512ec6120375de4f372feb82349b0684f5cb7289ececf4e11e02390a9ef0aeb",
+      "reviewed": "2026-12-27"
     }
   }
 }

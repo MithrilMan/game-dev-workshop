@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "8de8903e9fa19bb7dfa15632b3457d8541c0423981d9d0c7348e90b2a885ff53",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "PBRT’s ray-object intersection and visibility discussion separates the hit query from lighting. NVIDIA’s hybrid rendering overview illustrates why a game may rasterize primary visibility and trace selected effects.",
+      "version": 1,
+      "fingerprint": "e6a14e953ffd65e7bf11c13b3ed94a31db9c17f94de5a4f70e43b7d16d0a5582",
+      "reviewed": "2026-12-27"
     }
   }
 }

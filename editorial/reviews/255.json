@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "80834ab1d756551797cc71357b6ae821970b05b5562d0dda9987b524d1ce14bd",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Microsoft’s temporal sample describes dynamic-object velocities and camera reprojection in MotionVectors. Epic’s Velocity GBuffer discussion explains the limitation of one displacement per pixel for secondary motion.",
+      "version": 1,
+      "fingerprint": "bb42638bb76fe34a873fa1de2b696811eb8cea4a6acd2c9a037561e8b21f7152",
+      "reviewed": "2026-12-27"
     }
   }
 }

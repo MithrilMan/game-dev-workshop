@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "8c381132a517340277756eb4b00f090a4be8e267b7b8924cad3b1c835170bba3",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Blending Animations describes transitions between motion sources. The Game Animation Sample connects blend profiles to leg pinning, a concrete case where contact needs separate attention.",
+      "version": 1,
+      "fingerprint": "7897a7a52e3b8cc1978b157e8c93a04ae6f705c5c1166d755752e2a1a3d29f59",
+      "reviewed": "2026-12-27"
     }
   }
 }

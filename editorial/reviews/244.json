@@ -13,7 +13,14 @@
       "status": "verified",
       "reason": "The flat low-contrast right half gives way to separated dark leaves and bright stone. The unchanged scene supports judging readability.",
       "version": 1,
-      "fingerprint": "20e59a08874b3c2c748c85e18987c3ae228f9feac0d72b239ba428b9e86b5430",
+      "fingerprint": "ffc395564a22f609ff2322ef632ed778d3dcc1c9467194b70db32cddf5018992",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Xbox’s visual contrast guideline describes foreground and background luminance. Valve’s character guide discusses concentrating stronger value separation around important areas of the character, adding an art-direction example.",
+      "version": 1,
+      "fingerprint": "76eed198044f594e0349a411bdfda287fb9aef8fa5f413603bc108c30ecd5fb1",
       "reviewed": "2026-12-27"
     }
   }

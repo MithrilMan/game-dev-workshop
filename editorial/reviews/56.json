@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "e89828d98d1a71cfa984ab5604599667349b4a919ada46bcb82cabf3ef030448",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender's Sheen section describes small surface fibers and grazing reflection. Filament separates sheen color and roughness, supporting the fabric comparison.",
+      "version": 1,
+      "fingerprint": "2b9e3fd3c583ad0b5ef2eb6fe4a8e6817e5ad022fcb857a790e01574d2fa6422",
+      "reviewed": "2026-12-27"
     }
   }
 }

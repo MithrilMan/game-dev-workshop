@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "be6ca5269cb782241c36d589e193c72613c103dd39decb93fad54a1da869b3c3",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic's DepthFade, PixelDepth and SceneDepth sections establish which samples form the seam. Unity's URP depth reconstruction example covers normalized device depth and reversed-Z handling.",
+      "version": 1,
+      "fingerprint": "70ba23c5adb20c41a117d6604878c7bd72e358dc2ec0e1c9c31d62f3d2eb45f9",
+      "reviewed": "2026-12-27"
     }
   }
 }

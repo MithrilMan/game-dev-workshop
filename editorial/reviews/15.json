@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "d62e7b2db30803f98011a02e6e117c58fc748de712a947242fcdc6e0aa0673ff",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "UCLA's Edge Detection Operator applies Sobel to neighboring depth and normal samples. Epic describes access to scene buffers, while Freestyle's Edge Types provides the geometry-based comparison.",
+      "version": 1,
+      "fingerprint": "8cee256f62b413f5db7dd09fd3df32658fd95a09e0aed1a4a3136d167261f82f",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "762320909a93f150f4ef00deb38b10d9ed2e91950559640063047cfb5960d40a",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Unity’s Bloom Dirtiness settings identify the dirt texture and intensity. Epic’s Dirt Mask section explains how that texture modulates bloom locally, supporting the distinction from opaque dirt.",
+      "version": 1,
+      "fingerprint": "0735ab11aceec2476df354001982050a2282c43b7bbf9847c0f9c6c231f5a53b",
+      "reviewed": "2026-12-27"
     }
   }
 }

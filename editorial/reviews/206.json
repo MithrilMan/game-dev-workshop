@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "27694da770a82add04d09c959719d1090d067e2da3e119b6367e76c278680d3b",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Fog Height Falloff and actor-height settings distinguish the layer’s height and density gradient. Godot’s separate fog and volumetric fog sections help distinguish elevation-based haze from illuminated volumes.",
+      "version": 1,
+      "fingerprint": "db363af07cbb1c82826b5be9fb59300204fb439036645d7c45750f40e1ecdbc0",
+      "reviewed": "2026-12-27"
     }
   }
 }

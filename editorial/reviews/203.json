@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "f7bd8dca29f1a7dd6ca2f838f2cf0f54fdd1a05cf53c9f804351ac79a01fc662",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "LearnOpenGL’s Stencil Testing describes per-fragment tests and the stored stencil value. Epic’s Custom Depth Stencil example shows how an engine exposes the additional mask for subsequent effects.",
+      "version": 1,
+      "fingerprint": "55bddf8cd50c2e95409f564014ce6af0e3de5ae39791bd698059bda7056cda56",
+      "reviewed": "2026-12-27"
     }
   }
 }

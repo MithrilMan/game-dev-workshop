@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "4f4487b69215b4219b6dc9725c3a4a31535caf3af1fceac9889f4eb9322d3db8",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s camera shake patterns expose location and rotation amplitude and frequency. Camera Shake Effect compares noise and wave oscillators, supporting the distinction between a shake pattern and its envelope.",
+      "version": 1,
+      "fingerprint": "146fd33642d3f90ab655c3913e457e72e0212964035d822e731cf13f079a2bba",
+      "reviewed": "2026-12-27"
     }
   }
 }

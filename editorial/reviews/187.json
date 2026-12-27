@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "776648e5d9761931b6492134e7c6c3d2b7464474268ee8faf9f38d7c0d7e1398",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Niagara particle-light tutorial adds a Light Renderer to a fountain. The scalability guide discusses renderer and emitter costs, explaining the value of selecting a subset.",
+      "version": 1,
+      "fingerprint": "f4835482b43bbd7e5e3ba9f3e8b1cfdbe0d2d8d0a93870ab215412374221bebd",
+      "reviewed": "2026-12-27"
     }
   }
 }

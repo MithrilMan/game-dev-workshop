@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "7d8722857ae63e8923ab17be81cd5791c3cc335502d08fc2565eba988da514e6",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Intel’s XeGTAO implementation discusses hemisphere slices, horizon cosines and temporal sampling. LearnOpenGL introduces the depth-buffer constraints shared by screen-space techniques.",
+      "version": 1,
+      "fingerprint": "7077ffc70dfe73a21130ef8be852748938ae9825c0708789d6d33c82d9f135b6",
+      "reviewed": "2026-12-27"
     }
   }
 }

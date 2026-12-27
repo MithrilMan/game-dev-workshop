@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "ee6e9567a60ebd2b807cf750d64b097f994b1609ea5184ce12ed792a903fa031",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic's Mesh Paint Mode distinguishes vertex colors and weights and identifies storage on an instance or shared mesh. Its layered materials overview explains how painted values can drive a surface blend.",
+      "version": 1,
+      "fingerprint": "e0641c090e96565034890e2e26c6fcaae148f35ed677bcfc7daf8642b26cb77c",
+      "reviewed": "2026-12-27"
     }
   }
 }

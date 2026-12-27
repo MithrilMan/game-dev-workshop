@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "1e962fd62e7e0f3a296ea803daefc8ec15c6000b37f681070d682510b56a3ba5",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Intel’s XeSS-SR Motion Vectors section specifies units, direction, dilation and depth requirements. Its debugging guidance addresses ghosting from missing motion. Epic supplies the general temporal upscaling context.",
+      "version": 1,
+      "fingerprint": "a9f53f7b72d37b26dc5fed6a8fe076be79c08198f0eb2ec5534a281cdd407f9a",
+      "reviewed": "2026-12-27"
     }
   }
 }

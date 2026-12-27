@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "8e23e0e30d24b3b2e16095bf3bc2378b7c00c837582860a730e9c899be3bf786",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender's Principled Subsurface settings relate radius to the distance traveled inside a material. Epic's Subsurface Shading Model explicitly describes its cheaper backscattering approximation.",
+      "version": 1,
+      "fingerprint": "3e9c9396d87569c5f15e995be23e87ffebace1def39450f3b2fe23e5d3aef184",
+      "reviewed": "2026-12-27"
     }
   }
 }

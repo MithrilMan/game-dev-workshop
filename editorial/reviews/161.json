@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "e89b0dd12570b47212975b75fcd7661ca004590ed6613bc42bb12331b77e24ff",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "SideFX’s Generate Hair explains interpolation between groom guides over the skin. Epic’s hair overview places strand rendering and simulation alongside representation choices.",
+      "version": 1,
+      "fingerprint": "0e983be280979d814d9e07c12421fc7523cd82795262d6a2442a6930e576e15d",
+      "reviewed": "2026-12-27"
     }
   }
 }

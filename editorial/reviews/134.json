@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "9a4bfa42148f83f96b113e2d0c6347d46597779ea75689ed683e2eb3c0bfcc4e",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Bavoil and Sainz’s SIGGRAPH presentation explains the horizon and tangent angles in a depth profile. NVIDIA’s cache-aware sample supplies implementation context beyond the HBAO+ overview.",
+      "version": 1,
+      "fingerprint": "f9a80e11d28b2b38d48448d82b3c9ca12b8a1992f6afc4798c34fb823a8b934c",
+      "reviewed": "2026-12-27"
     }
   }
 }

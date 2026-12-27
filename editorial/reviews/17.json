@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "19176c0b4f0932fe83eb0728799bf38e295086f9b85e896d6cc4d65a2fe872b4",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic's CustomDepth Stencil example explicitly reveals occluded objects. LearnOpenGL separates stencil writes from the later test, and Xbox guideline 102 covers contrast of the resulting cue.",
+      "version": 1,
+      "fingerprint": "b859983ec06eb10473ef010f865977670990b1b61965c744c6161b84e24bd297",
+      "reviewed": "2026-12-27"
     }
   }
 }

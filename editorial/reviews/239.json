@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "906158286349ff21fd9bad4c965693779570b60b229f782361f62f2421c4b364",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Auto Exposure metering modes document histogram-based estimation and the Post Process exposure overview describes adaptation to changing scene luminance. These support the distinction between target and response.",
+      "version": 1,
+      "fingerprint": "c288153dcb75e79c7934e841e904bb1e22b8598a920b14d9f82d598b6845a787",
+      "reviewed": "2026-12-27"
     }
   }
 }

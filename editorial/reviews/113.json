@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "cf183ad40b85937634bd095d33ab92611606f8c529ce8df12c16f5319131942b",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Shadowing section on Contact Shadows describes additional per-light screen traces. Light Properties ties their reach to the short-range detail missing from the primary shadow.",
+      "version": 1,
+      "fingerprint": "ca1a7b42c436fd12502c685dd95647f66bc40364ca4b19f53d9cde3d86b28c1f",
+      "reviewed": "2026-12-27"
     }
   }
 }

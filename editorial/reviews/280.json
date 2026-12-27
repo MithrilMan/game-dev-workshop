@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "c304c76550ff1e3ede7be0425d692768727bbd369688844390f1bd96eb9c63e7",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "AMD’s frame interpolation section identifies optical flow and motion vectors as inputs for intermediate images. NVIDIA’s DLSS feature descriptions distinguish frame generation from reconstruction at higher resolution.",
+      "version": 1,
+      "fingerprint": "241fdfa1b6370c40678f2f838f975a3231b0379fed9f63598dd3679f9113e8f8",
+      "reviewed": "2026-12-27"
     }
   }
 }

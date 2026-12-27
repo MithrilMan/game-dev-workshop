@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "57b7135fcc5982b4af0f71a98eec6b12ad16c35765874e02cc0bb06236515ff3",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "McGuire and Mara discuss depth crossings, finite surface thickness and missing offscreen data. Epic’s Lumen technical details and SSGI overview show why another scene representation can be needed.",
+      "version": 1,
+      "fingerprint": "4b2d1ac78d7a1b6a7fe1f24b839b8a683082b6d4eaf4a5fda24b9373d81ee38d",
+      "reviewed": "2026-12-27"
     }
   }
 }

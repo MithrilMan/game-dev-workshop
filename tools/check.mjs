@@ -112,7 +112,7 @@ try {
   await button('Expand lab').click()
   await p.locator('dialog[open]').waitFor()
   await key('Escape')
-  await button('Expand lab').waitFor()
+  await p.waitForFunction(() => document.activeElement?.matches('figure.lab .maximize'))
   await button('Bookmark entry').click()
   await button('Sources & video').click()
   await button('Load video').waitFor()
@@ -224,6 +224,10 @@ try {
   console.log(
     'Verified search, keyboard, saved entries, navigation and ' + labs.length + ' interactive pages',
   )
+  if (process.argv.includes('--all')) {
+    const { checkReader } = await import('./check-reader.mjs')
+    await checkReader(context, origin, entries)
+  }
   await context.setOffline(true)
   await go('/terms/normal-mapping/')
   await p.locator('#part0 section h2').first().waitFor()

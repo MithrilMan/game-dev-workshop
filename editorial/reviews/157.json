@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "796dcccaac1aceb9b998a238d64f12f18994b65582abdcb12e153e4da4ecd68d",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Orientation Warping section links leg alignment to locomotion while compensating through the spine. The Game Animation Sample explains how leg IK follows warped targets.",
+      "version": 1,
+      "fingerprint": "5bd6048a5405864c2b6795d2d1973ff59dc0ff35b3c1e7f29435929668affc90",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "e38d74d1c79d95d3644b89e9ddbd71db5c5e035d931020c1a08f0df61a64bb72",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "The Blueprint reference explains drawing into a chosen target. The fluid surface tutorial sets up several height targets and a normal target, illustrating persistent state across updates. Footprints are a separate application.",
+      "version": 1,
+      "fingerprint": "d0bb9c422dac662a7488e5ed7eda13a54b399d59e704a385ab12c7d5f40c9c49",
+      "reviewed": "2026-12-27"
     }
   }
 }

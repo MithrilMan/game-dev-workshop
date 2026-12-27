@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "4c739591620993f05f4049378e1780631fc451774e05afbca46b58f55a6e0af9",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "PBRT chapter 13 connects Monte Carlo path sampling to the light transport equation. Epic describes progressive accumulation, camera invalidation and denoising in the Path Tracer.",
+      "version": 1,
+      "fingerprint": "7e6ad222712b969b0a84717a04fa3c514b8ebfbfb8964d79b3fc25ec53e17f52",
+      "reviewed": "2026-12-27"
     }
   }
 }

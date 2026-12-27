@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "8ea7900509481046a3be12434c9d68dd3af024599aac541386f5b8fdf832d032",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic identifies the Geometry Collection as the container for geometry and simulation properties. The clustering guide describes hierarchy branches, intermediate levels and flattening.",
+      "version": 1,
+      "fingerprint": "172a64d3d22c54dcc1b32cd9f95839ca5a441559936f6c5df7de825dac131e6e",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "99ce88b27e5b14d994d300991521cfbbc4bb16a5bcf61fa61b32cb72c7c0b462",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Godot's spatial shader render modes allow stylized diffuse and specular responses. Blender combines Shader to RGB with Freestyle in its toon example, connecting lighting and drawn contours.",
+      "version": 1,
+      "fingerprint": "b06aff9be7dfec1905fee747f1a919503445da3e089853c5f36d01938f62de14",
+      "reviewed": "2026-12-27"
     }
   }
 }

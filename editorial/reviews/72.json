@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "970149d9f22d3f51aa6abbfd1bdbe7540a68867939e33173e8d14dd0fbe8e681",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Deliot and Heitz cover histogram changes and coarse mip color deviation in stochastic tiling. The GPU Gems chapters give contrasting approaches based on compatible tile edges and scattered stamps.",
+      "version": 1,
+      "fingerprint": "3d4e3de7cac6df646597fd4ccc2e00e145278a84c2f0ba1fe0e26eea40e0ab3f",
+      "reviewed": "2026-12-27"
     }
   }
 }

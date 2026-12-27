@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "9a87c14b61f3ee25e9ecce0471494ebd49d5613324e6a280c08e7482a9eb431e",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Custom Depth section describes the additional depth pass for selected objects. LearnOpenGL’s depth-buffer comparison explains the visible surface in the ordinary pass and the need for separate data.",
+      "version": 1,
+      "fingerprint": "8157829def87d083b2055f7ecdde719ae8044f0d95b9a22a2a65783b99a6443b",
+      "reviewed": "2026-12-27"
     }
   }
 }

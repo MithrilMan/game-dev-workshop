@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "11f5b6b7481874f5c091a8323638dd41d73dd83d5a51f4d6ca7b225d994b118b",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "The Game Accessibility Guidelines resource points to the fixed-color warning. Xbox guideline 102 gives contrasting symbol and configurable color examples. The illustrated pair is a design comparison.",
+      "version": 1,
+      "fingerprint": "d81f0e839eaacfe862b0200815802c9ca9ca17cfdaf0d8eb8185ccc133861a32",
+      "reviewed": "2026-12-27"
     }
   }
 }

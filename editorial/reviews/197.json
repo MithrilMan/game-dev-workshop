@@ -20,7 +20,7 @@
       "status": "verified",
       "reason": "The patrol is visible at twelve cells, lost at four and recovered at seven while the explored area persists. Keyboard movement and observer controls work at phone and desktop widths.",
       "version": 1,
-      "fingerprint": "1dea9b28ab53145c53627efbe2d3466f61f6f9aafcbc27ad7be9284418fba876",
+      "fingerprint": "d5f03197fa114676595a7e05d4d63a6cd706e30e3c44ac4d24c0ce37c8a3207d",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,7 +34,7 @@
       "status": "deferred",
       "reason": "The range and scout respond to keyboard input. Confirm that a screen reader sequences the patrol and area announcements clearly during repeated movement.",
       "version": 1,
-      "fingerprint": "ec4b2c71b8415e8dfa1df23f4b6a72aed4c6ccfaa3332d86b2e2f3069bcec3c4",
+      "fingerprint": "cc3b98a0f365d67c6fca357bff3fa3d1a4d94ffd78662bdf5ab77c8febde213d",
       "reviewed": "2026-12-27"
     }
   }

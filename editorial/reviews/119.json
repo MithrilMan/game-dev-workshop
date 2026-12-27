@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "685a004dc5beacc5a0b72f871d06e8088cbff7e569720349e6bb6f52bebb5b60",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "PBRT chapter 13 derives the surface transport problem and introduces path integration. Lightmass and Lumen show how precomputed and dynamic methods address diffuse exchange.",
+      "version": 1,
+      "fingerprint": "5cce6c10721e1f40a9baf00516240b2cfa5100b375ab1beea83b73e051cdb5b8",
+      "reviewed": "2026-12-27"
     }
   }
 }

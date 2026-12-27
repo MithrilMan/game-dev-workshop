@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "c82a4ff6603304cfe91a1cbfed23b9573eb30f903773f4829058075ed3b18c0f",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "FFT Water explains inverse reconstruction from frequency components. NVIDIA’s Triton description confirms a practical cuFFT ocean. Catlike Coding’s wave sums provide the simpler comparison.",
+      "version": 1,
+      "fingerprint": "deb2806c02042ca8a4fdf4e6eef77e9f5c2cc9f4dc60b6065c5b18ea49fa50a8",
+      "reviewed": "2026-12-27"
     }
   }
 }

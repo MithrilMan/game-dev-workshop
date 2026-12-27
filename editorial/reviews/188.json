@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "3d7c8714d9e46b875b3f5bf86cf1c474f69b61f792c87232249d9170e5dd1fda",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "GPU Gems chapter 38 separates advection, diffusion, forces and projection. Epic’s render-target tutorial supplies a heightfield example with a narrower scope than volumetric smoke.",
+      "version": 1,
+      "fingerprint": "a38d082279a7469b938d2110adfcb7a246665b7aa07946b1ce954ca0333e5d0d",
+      "reviewed": "2026-12-27"
     }
   }
 }

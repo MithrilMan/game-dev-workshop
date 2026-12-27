@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "3c583527a9256e203814ab9372faa1ff839d36d5f90f994a2fc5e49e84389339",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic's Specular section separates reflectance level from roughness. LearnOpenGL's reflectance equation puts that response in the context of incident light, supporting the source-shape exercise.",
+      "version": 1,
+      "fingerprint": "04c18c103b9245d33002472e830cc5dc46f9b0241c0bf37234d8d55203b5128c",
+      "reviewed": "2026-12-27"
     }
   }
 }

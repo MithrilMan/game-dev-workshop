@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "0afe7193573f8400d620807c1d1995c54bc2560e08e41b128a8762123fe6e2fe",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "The Book of Shaders' Noise chapter treats noise as a field for shaping contours. Blender's noise inputs separate scale and detail. The radial bound is derived for this lesson's restricted circle example.",
+      "version": 1,
+      "fingerprint": "3d7073e480e354f025966b12c1276903fa83eb8401d8e94958be78b91f73546d",
+      "reviewed": "2026-12-27"
     }
   }
 }

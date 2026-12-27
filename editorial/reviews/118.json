@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "aeb7148118ea8f16c1d6d1e5eace1842c0aec2472194b2451f5b3a080c4d3adc",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Lightmass Basics explicitly covers diffuse interreflection. LearnOpenGL’s reflectance discussion explains the material response underlying a colored bounce.",
+      "version": 1,
+      "fingerprint": "b932ed2630f4c4ba87ad990f3a16015da022bf60a77a7b7842b1faa108ecec3a",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "c01b3fa5eaeb8870972a547f0299d890bc71f1be4a7b87ad313cba16f22b0a34",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic's Streaming Virtual Texturing describes fixed-size tiles selected by visible screen samples and the delay before data arrives. Runtime Virtual Texturing explains the separate on-demand shading cache.",
+      "version": 1,
+      "fingerprint": "8fbb11ea31a348a78a5aa1857df1d0a85b3481b659b57b201a9a9851765a09d0",
+      "reviewed": "2026-12-27"
     }
   }
 }

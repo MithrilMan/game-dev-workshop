@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "321b5bfa5f198638c957ac934611137cf6c2c9358a4fe7119c3c85343c7e754c",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "GPU Gems 3 traces the screen-space method to radial blur and atmospheric shadows. Epic’s Light Shaft Occlusion settings explain how the sampled obstruction affects fog and atmosphere.",
+      "version": 1,
+      "fingerprint": "3dfe75bfdd6615d3f8c130fb7a6b4e004f477aa48a1241b2b6451ee930bbeb2e",
+      "reviewed": "2026-12-27"
     }
   }
 }

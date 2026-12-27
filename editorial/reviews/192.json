@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "f0a97b080f74afbb9d7e3901535acfd10d1e8477f221ff7a0a9f966051abb5d4",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Unity’s AddForceAtPosition documents force and torque from a positioned load. Epic’s Physics Asset Editor covers collision bodies and constraints. The displayed trajectory is prescribed.",
+      "version": 1,
+      "fingerprint": "b13b0f607808bc8621ed4ec50dfc86e1412a8f9ef9cd99d1b2af73738d92b730",
+      "reviewed": "2026-12-27"
     }
   }
 }

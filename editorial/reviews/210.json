@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "03abc7ebfe3e5755c4769d581763014396a4afee2361fc697b5c76f2bfc869c4",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Cast Cloud Shadows section explicitly links atmospheric lights, the volume and shadowed scene elements. Sky Atmosphere documents the directional source. The offset calculation assumes flat terrain.",
+      "version": 1,
+      "fingerprint": "dec9bb65a61c8fc714f983478113ce5fbcded7a91d5fabd1e636564567cd04fb",
+      "reviewed": "2026-12-27"
     }
   }
 }

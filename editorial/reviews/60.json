@@ -13,7 +13,14 @@
       "status": "verified",
       "reason": "Both sides change the number of levels. The right retains more apparent gradation through the visible dither pattern at two levels.",
       "version": 1,
-      "fingerprint": "9cffcf9c36ffa75fe28043171474a779cfe1d9488a488f05a4ae4751fcc844e1",
+      "fingerprint": "5b1c741358a108c785a00c5bfa0880426d5aad9a0777720894863ab212039c4d",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Unity's Dither node includes the screen-space threshold array and subtraction step. Godot's alpha hash output provides a related coverage technique with a different threshold pattern.",
+      "version": 1,
+      "fingerprint": "665259b14b58b41f53d824e6ea965b34a454374175a28f21c0709d6034d9bd0c",
       "reviewed": "2026-12-27"
     }
   }

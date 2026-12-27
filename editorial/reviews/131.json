@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "ef6b79ef4b6f2d8a88ed58b3a4aa5275307cfeb3d48f276ffed71073e5f2a0db",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "PBRT chapter 13 supplies the surface integration model. Epic’s Ray Tracing Global Illumination settings and Path Tracer discussion of accumulation explain sample budgets and noise.",
+      "version": 1,
+      "fingerprint": "a71da1842310d8a8a7132814621e0f8236cf36bed071c5ac495be550668b5e24",
+      "reviewed": "2026-12-27"
     }
   }
 }

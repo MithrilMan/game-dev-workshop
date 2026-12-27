@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "ca85107ee374b45a48175aad0f366f59e8e2140d39db12924532e61897849424",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Microsoft’s TAA sample links subpixel jitter to temporal accumulation and velocity handling. Epic’s TSR disocclusion discussion explains when history can no longer be trusted. Unity contrasts the spatial alternatives.",
+      "version": 1,
+      "fingerprint": "46ff71d4cfd8371ab38e5cc121cd5babd8adbbf251445326ef2490a4a93549a5",
+      "reviewed": "2026-12-27"
     }
   }
 }

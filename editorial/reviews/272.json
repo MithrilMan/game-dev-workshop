@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "0daae215c5db4f205b6c5107aab9049b12438e0bf4619b241ccc2dfca3f0500f",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Nanite’s Minimum Residency setting distinguishes guaranteed root geometry from streamed data. Its virtualized geometry overview describes fine-grained delivery. The street example illustrates a consequence of delayed arrival.",
+      "version": 1,
+      "fingerprint": "cf5540bf094de433bf9c3be3a6a1f4a7ac612e8b8c772bbcfd27ba66b692c265",
+      "reviewed": "2026-12-27"
     }
   }
 }

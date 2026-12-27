@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "fe87f4b75c0d1076e53d75ac1e7bf42aa756684fe343a059be947ab2e7ad6282",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Translucent section establishes the renderer’s blend category. Physically Based Rendering’s Dielectric BSDF treats transmission through smooth and rough interfaces, explaining the loss of detail behind frosted glass.",
+      "version": 1,
+      "fingerprint": "d29ae2e1ccc0a71026ab1f0da9389c0c32a31f7925fbf090258d08f70a267fe0",
+      "reviewed": "2026-12-27"
     }
   }
 }

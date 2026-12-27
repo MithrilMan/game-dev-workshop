@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "0734e21acc7ed10ccf8eb527a862f9abf089700ee10b52f91967f93efae89ce7",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Lookup Tables guide explains the difference between independent curves and a three-dimensional LUT and shows a neutral table unwrapped into an image. Post Process describes where the grade is applied.",
+      "version": 1,
+      "fingerprint": "a6418a5c56268dfd3313c2c659e4ebbb5865859a5480096d2d4409783270e1d3",
+      "reviewed": "2026-12-27"
     }
   }
 }

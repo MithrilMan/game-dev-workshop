@@ -34,14 +34,14 @@
       "status": "verified",
       "reason": "LearnOpenGL separates energy conservation from microfacet behavior. Filament, Unreal and the Principled BSDF document practical surface controls.",
       "version": 1,
-      "fingerprint": "987a070eea872965ef0e6fd75cfca367986029b6135b95cac8056f369839fbac",
+      "fingerprint": "afaae41324fea240961cb002047a3c04ac20c0f498bac4926aa0a738f4c4b7bb",
       "reviewed": "2026-12-27"
     },
     "accessibility": {
       "status": "deferred",
       "reason": "Both controls work from the keyboard on mobile and desktop. Confirm the announcement order when the WebGL studio opens with a screen reader.",
       "version": 1,
-      "fingerprint": "8a5e0ed4f0c94c7f9ed90c795dd522b94f42e011790e741ca677d483a46d43db",
+      "fingerprint": "11602ba0568f75356c4a45f48dc7e3470b2db5a759ec35db9f6af2bb61a07e70",
       "reviewed": "2026-12-27"
     }
   }

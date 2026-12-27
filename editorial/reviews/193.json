@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "365bd75609c04a90e8b2760a504e8e4b86bfbb2f0d77ece6160b3077094e9301",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Destruction Overview covers rigid clusters and connection failure. Niagara Overview explains emitter-controlled generation and aging. Their combination supports the distinction between physical chunks and decorative debris without prescribing launch speeds.",
+      "version": 1,
+      "fingerprint": "38ba35614442a52ef86d6eefa2966859154fefa13cc8681ae1207e92fe5f268d",
+      "reviewed": "2026-12-27"
     }
   }
 }

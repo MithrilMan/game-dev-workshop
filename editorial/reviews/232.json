@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "2e949457509623978ed8429878b6bf6c042433a1f2849b358a969784a44843ef",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s filmic tonemapper discussion shows highlight roll-off. HDR Display Output distinguishes scene-referred values from output rendering. The chapter’s teaching curve is explicitly independent of a particular display transform.",
+      "version": 1,
+      "fingerprint": "530030b9e105be403aa5cf4550da2e487c67ead8cbeb50731721bf98b126f1b2",
+      "reviewed": "2026-12-27"
     }
   }
 }

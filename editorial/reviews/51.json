@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "c38f0d22034c4079666eebb423cedd7a8e1bc77aa89e952e9c0122064284fb58",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender’s Transmission input describes light crossing the interface. Khronos’ KHR_materials_volume Attenuation section relates travel distance and transmitted color, supporting the successive glass layers example.",
+      "version": 1,
+      "fingerprint": "2edabe4e6f114e1286f76c9c3f1400304bce8ba9d2002d5ee40b89244f792a73",
+      "reviewed": "2026-12-27"
     }
   }
 }

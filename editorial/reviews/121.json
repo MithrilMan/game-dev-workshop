@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "cf81eee078d10f8bdf0caa737f053e23af3500bdabcab1225a8106f851dbe08b",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Understanding Lightmapping contrasts ordinary texture coordinates with unique padded charts and explains light leaks. Blender’s bake setup identifies the required UV and image targets.",
+      "version": 1,
+      "fingerprint": "e89a35e4a4148b15a58abfb3eb15f9b7726e469158926c26dc316bffa069af59",
+      "reviewed": "2026-12-27"
     }
   }
 }

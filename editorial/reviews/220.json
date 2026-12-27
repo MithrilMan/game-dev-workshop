@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "232c5b89fc9b3221383007dc440f59c2b29cab2072f12d074de267efa2544ec2",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "The Number of Diaphragm Blades section in Cinematic DOF explicitly links the iris to bokeh geometry. Epic’s depth-of-field overview establishes why the light points are out of focus in the first place.",
+      "version": 1,
+      "fingerprint": "5dbe66cbc7c9b7bb988bfc5a30030347b713c6cb78f017f7757810750b1132a2",
+      "reviewed": "2026-12-27"
     }
   }
 }

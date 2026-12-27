@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "b5a25f19f3fd434f27b822232f0584870dce659867e844d1a5389fa8fa9eaead",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic's Stylized Rendering Landscape shows the angle check against the world Z axis and the bias that sharpens its mask. Landscape Materials supplies the subsequent layer blending step.",
+      "version": 1,
+      "fingerprint": "8978bd6620fe5ded64b0b892d16c36306310484783484cf20ede0333d60e9473",
+      "reviewed": "2026-12-27"
     }
   }
 }

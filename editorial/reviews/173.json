@@ -20,7 +20,14 @@
       "status": "verified",
       "reason": "Holding emission at 240 and changing lifetime moves the estimate from 96 to 768. Longer flight paths become visible in the paused frame.",
       "version": 1,
-      "fingerprint": "fabd7151e612a7c8f1531e13dfb490945167ddb0a21d4500211300c1900c394e",
+      "fingerprint": "2fe21cfd7cd82afeb3688d5678960fa229be5561e9802919ac7616e4206612ea",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Godot’s particle introduction contrasts CPU and GPU implementations. Epic’s Niagara scalability guide covers CPU script execution, batching and per-emitter overhead.",
+      "version": 1,
+      "fingerprint": "daccfb1c3875f2997102f6eefa312fc17c40fe549b836ebbc6f8cca4a644a738",
       "reviewed": "2026-12-27"
     }
   }

@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "9ee52bde1e6558e9a3cf83ea6d09183afe40f733fc13ef3a1d8cadb2c3358116",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "SideFX's VAT 3.0 node reference covers texture storage, compressed normals and limits on interaction. The Unity tutorial places that data in a runtime workflow. The colored table illustrates one fixed-topology layout.",
+      "version": 1,
+      "fingerprint": "62a023c57fa8106124fd42ae9e2596136a136b08f119496103fc909b4218e29f",
+      "reviewed": "2026-12-27"
     }
   }
 }

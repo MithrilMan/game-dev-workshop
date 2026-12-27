@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "939b17d3415cd2c42c24194e6fec65052d063c93cdc03d8e3f736a6e8bfa7753",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Lumen overview describes dynamic diffuse interreflection. Technical Details separates screen traces, scene tracing and the Surface Cache, including gaps in its coverage.",
+      "version": 1,
+      "fingerprint": "7a00ba42dce86c90792d6fd5fcd62c9aaec3a35da7d07a3af637d090eed830e6",
+      "reviewed": "2026-12-27"
     }
   }
 }

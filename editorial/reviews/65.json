@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "6e94c7cd3b32c5f14382cffb88c7908c89bf7e60aa2f5ceb9dd151970231ec0f",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic's PCG overview defines point density, seed and bounds. Foliage Mode documents actual placement controls and batching. Path protection is a placement rule applied to those candidates.",
+      "version": 1,
+      "fingerprint": "19efb69b334d4f4611679bf6c9fe71dff2e68c674743509557472fb066ed0e1a",
+      "reviewed": "2026-12-27"
     }
   }
 }

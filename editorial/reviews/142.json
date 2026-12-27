@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "9ad6740dc3c2bd773e4432b8fb403bf0de73b73d51615cae7a0ec65ce23413bb",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "GPU Gems 11.2 explicitly filters comparison results. LearnOpenGL’s shadow-map example supplies the individual depth test needed to understand the fractional result.",
+      "version": 1,
+      "fingerprint": "42a34e6bfe710fd01810bb6b10bffe835f437b835e4f98e72b426e02c45ac7a7",
+      "reviewed": "2026-12-27"
     }
   }
 }

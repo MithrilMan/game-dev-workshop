@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "9edaac0fdceefc8c0b49fde9fc89e9c79fe7e19b456f1f72dcdff7600c27d79c",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender's Loops section illustrates poles and cyclic loops. Remeshing describes rebuilding a mesh over the original and the limits of automatic topology for deformation.",
+      "version": 1,
+      "fingerprint": "02e0246f6c5929e633101cfea4064ee703023417a16c3136daaffd200f75ea35",
+      "reviewed": "2026-12-27"
     }
   }
 }

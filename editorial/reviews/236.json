@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "42dba8c42ce9bef82faf594cfe03b494d3bfc7ae62256262e34021e77f00199e",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s HDR Display Output discussion distinguishes display characteristics and scene values. The Academy’s Output Transform Structure separates rendering from display encoding, which matters when interpreting the plotted brightness bars.",
+      "version": 1,
+      "fingerprint": "dadfca6c3b55dc0ee66e32b0ba76809e87ae4933c045ea4ccd80bfa96635b473",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "d0d8853f0d5baef1738c493dda729edd2908dc2f520384a797879b67b9738e01",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s comparison with screen-space reflections explains the extra scene render and cost. Unity HDRP’s Mirror Position and smooth-surface options cover setup limits.",
+      "version": 1,
+      "fingerprint": "9658e386a86dea09553fc0f6636068089daceb4a2d2561c606318b7b734f4605",
+      "reviewed": "2026-12-27"
     }
   }
 }

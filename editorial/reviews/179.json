@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "40e665ff4efba8a52b053090f0eeb11048da532e3213a2d782e976caee1b835b",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "NVIDIA’s spatiotemporal blue-noise article compares distributions and frequency plots. Its sample repository provides reference textures. The spacing diagram illustrates one spatial cue only.",
+      "version": 1,
+      "fingerprint": "4ebd99c6e7899dbf6f5143ac2553d900485eab1e192cab5f5a5d87070260e969",
+      "reviewed": "2026-12-27"
     }
   }
 }

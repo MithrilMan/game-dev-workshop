@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "9527b62c6db6e6c43f893d97f6e5017c582435752c84d531979c6288cda18160",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "LearnOpenGL's microfacet and Energy Conservation diagrams connect roughness to spread and peak intensity. Filament and Epic both document the artist-facing input and its application.",
+      "version": 1,
+      "fingerprint": "3401ef5e018de9c34bd30e8726dcd87349d8eb4d08b6710d6456cbb2bee1ccc4",
+      "reviewed": "2026-12-27"
     }
   }
 }

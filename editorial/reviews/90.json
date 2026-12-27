@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "6257ad0a0c3dc87971beabaace3276045fd08662bd07feb449e503a75b1f6a08",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "LearnOpenGL's Fresnel term connects incident angle and base reflectance. Blender's Layer Weight separates Fresnel from an artistic facing blend. The pond rays show a qualitative trend.",
+      "version": 1,
+      "fingerprint": "a7d8837b6469e649d2d806defabbdbfdd32cb0526bcda8394e514eb1af5d6673",
+      "reviewed": "2026-12-27"
     }
   }
 }

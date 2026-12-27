@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "e1573c6756149ea5bc553a748399c5b7188d6d30dc4bf5536efd643909e763b2",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s TSR convergence example relates input resolution to the number of frames required to collect samples. AMD’s temporal integration guide adds motion and reactive-mask considerations for changing regions.",
+      "version": 1,
+      "fingerprint": "3a931cfcce100a8f66435cfe113a4df6d63bfd02e3ff1d2e7f7bda8de7ed10fe",
+      "reviewed": "2026-12-27"
     }
   }
 }

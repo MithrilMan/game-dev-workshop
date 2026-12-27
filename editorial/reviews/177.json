@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "25585c3da433ec82df4ad4b178a8d33a9adb33299a56a1148eb270a847744a33",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Perlin’s Improving Noise identifies gradient and interpolation defects. GPU Gems 2 chapter 26 examines implementation and filtering quality for improved gradient noise.",
+      "version": 1,
+      "fingerprint": "d0cf6774b0840a7e7afb7f288cce4afcf745bba438d2aaf22c0c03b2847836a4",
+      "reviewed": "2026-12-27"
     }
   }
 }

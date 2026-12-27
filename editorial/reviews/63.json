@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "d31b77353ac3c6c076187c521e048437076c516386f92248afe364ba76367d12",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic's WorldAlignedTexture documents world-unit tiling and explicitly describes swimming on animated objects. Catlike Coding shows how projection direction and normal blending address a separate stretch problem.",
+      "version": 1,
+      "fingerprint": "21c0afea07b8237ed9f506548ebf0b5f850d516ddb76be45dbfb145f460321c0",
+      "reviewed": "2026-12-27"
     }
   }
 }

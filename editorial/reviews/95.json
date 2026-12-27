@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "300c432a2d37db046f9846e2a928e2308ebd8dc617d4b3d7e916d957191d9360",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "LearnOpenGL's Cubemaps refraction section connects Snell's law to lookup direction. Epic supplies material indices, and Catlike Coding's Looking Through Water demonstrates the screen-image approximation.",
+      "version": 1,
+      "fingerprint": "c422807daf310c5743dbc257f0cfb38654ce5bf432178a5583e365937a564a07",
+      "reviewed": "2026-12-27"
     }
   }
 }

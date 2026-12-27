@@ -13,7 +13,14 @@
       "status": "verified",
       "reason": "The strongest setting emphasizes fine borders on the blocks and the base. The method describes an image operation on the rendered view.",
       "version": 1,
-      "fingerprint": "c3e1d700cf6ba7f9df848d55e23ee1788c124e36ade87744f7fa55f4c8b3d575",
+      "fingerprint": "e143789a4043fc1bfc6cdc731c4dc44032979e8eb3e6a05cd66b76f5d1bb781a",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "AMD’s Contrast Adaptive Sharpening guide distinguishes sharpening from optional upsampling. Epic’s TSR rendering order identifies the stage that reconstructs more pixels before subsequent processing.",
+      "version": 1,
+      "fingerprint": "5dcba7ff976e1a225ad22da4d79854b19a3c50b302543dc1fbb615123a76f63c",
       "reviewed": "2026-12-27"
     }
   }

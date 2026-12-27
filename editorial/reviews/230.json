@@ -13,7 +13,14 @@
       "status": "verified",
       "reason": "Noise becomes visible on the sky and pillars at maximum strength. The caption identifies a static seeded pattern.",
       "version": 1,
-      "fingerprint": "61b1f24987599a1866ddf73358e0aeb008bb0a3f3e0e8ceb4a973b0ca304f697",
+      "fingerprint": "c7dc564b6c8615b2174494f6636f5fe7d91917f6b5f1f53d0ce6815cfd3e78da",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Unity’s Grain effect describes simulated film noise. Epic’s Film Grain controls separately expose shadow, midtone and highlight intensities and the apparent texel size.",
+      "version": 1,
+      "fingerprint": "29dca1430c6fb4de452cfce31cd27bb8d22add193736419a5f41cbd721555a24",
       "reviewed": "2026-12-27"
     }
   }

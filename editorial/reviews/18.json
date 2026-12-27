@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "8856bee76b7f4a12f20ae89887ca52be0b28bd6787c286a32a06246c4a616868",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Xbox guideline 102 shows team shield symbols against changing backgrounds in For Honor. Valve's color keys and Riot's silhouette hierarchy explain how to preserve identity alongside team cues.",
+      "version": 1,
+      "fingerprint": "89309ead035024872af6ab46259645da8a83f84bb3e754aa13cc13e7d9cba6a2",
+      "reviewed": "2026-12-27"
     }
   }
 }

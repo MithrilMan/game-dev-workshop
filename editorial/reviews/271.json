@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "90da42399717653b3a2bb3d2e00fccceccd001956d1e534fb02ba5ea43181772",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Texture Streaming Overview separates desired resolution, memory constraints and actual requests. The rendering and optimization guides supply general context for managing assets and frame cost.",
+      "version": 1,
+      "fingerprint": "abcd333b528e5bbbf744a02f1d979e0953fa8c46d6620384ff3a72e0c93a2e29",
+      "reviewed": "2026-12-27"
     }
   }
 }

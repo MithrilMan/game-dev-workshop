@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "3c4b795c683af77b8b0a4367b04fc1fa9e7af121ea4fd78587e582b866d72544",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic's DetailTexturing function and close-range material comparison explain combining repeated diffuse and normal detail with a broad texture. LearnOpenGL covers the direction data behind the normal layer.",
+      "version": 1,
+      "fingerprint": "0e4dea3fd584dd2fcf523aada0212229fe1dae8cac89c5e800628f81a1b22971",
+      "reviewed": "2026-12-27"
     }
   }
 }

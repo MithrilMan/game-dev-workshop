@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "0a7a8c23dd1b472bd8b8f0a5a883e4faa335cf63456d33fdfc43edd1b048efee",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "OptiTrack’s skeleton tracking guide covers marker sets and fitting a skeleton. Epic’s Game Animation Sample shows recorded movement in use. Take Recorder covers recording in the engine.",
+      "version": 1,
+      "fingerprint": "61b813c4992338fe4ef1efed40685758c6798db5b752b61e0af02dbef1a9b9f1",
+      "reviewed": "2026-12-27"
     }
   }
 }

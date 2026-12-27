@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "9f841e6cd4d4a1a04933e3adf2f26366b44b3a0efe6796fa9eb64ed71f0b6aae",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "LearnOpenGL’s Cubemaps introduction and face layout establish six 2D images sampled by direction. Epic’s Reflection Environment gives a use for the resulting local view.",
+      "version": 1,
+      "fingerprint": "a5d6c5f6b4041af7dc495ca5e8cb0b6b0fe5c02b19db73f372491e6dd80b1051",
+      "reviewed": "2026-12-27"
     }
   }
 }

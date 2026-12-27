@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "bb747c7aae68aad8286f06afa700be046399dc11794a6cff6621471d9c3fa540",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s GPUSprites Vector Fields section defines a grid of vectors acting on particles. GPU Gems chapter 38 explains velocity fields and advection in a fluid solver.",
+      "version": 1,
+      "fingerprint": "c8f49534782e7ea6b142315bede53a56cdec222fb8ec553244829c5e06dd0271",
+      "reviewed": "2026-12-27"
     }
   }
 }

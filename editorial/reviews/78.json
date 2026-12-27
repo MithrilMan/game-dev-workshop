@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "c1cacdd8ba7510eea5a9765de953eb99fc2af73eec11b73287723097a5e516cc",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic's PCG overview defines graph points, seeds and density. GPU Gems 3 describes the distinct step of turning generated terrain fields into geometry. Key-and-door validation is an illustrative gameplay constraint.",
+      "version": 1,
+      "fingerprint": "c6789ca52f8143ed838c5d6c78bcf6ea793b6489b518abcfe2aaed5203849e3a",
+      "reviewed": "2026-12-27"
     }
   }
 }

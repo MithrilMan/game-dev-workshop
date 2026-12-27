@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "6f1ed518596b6510b2699345ccefc71e19a2ac279c587d885e0db9892a8235ce",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "GPU Gems chapter 4 contrasts whole expressions and smaller facial controls. Blender’s Shape Keys introduction includes mouth shapes, phonemes and facial animation.",
+      "version": 1,
+      "fingerprint": "b0b4d7ff83caa190832e8e8e8c558e932b1ce0bcecbcf21f21f0ed04d5b4f4bb",
+      "reviewed": "2026-12-27"
     }
   }
 }

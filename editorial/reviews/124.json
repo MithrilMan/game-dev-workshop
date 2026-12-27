@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "65ea6ecff8ac24a959b1ec7dc5623c6d4ac44665f0c0b0909e08010f9e8ad4b7",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "LearnOpenGL’s two IBL chapters separately develop diffuse environment integration and roughness-dependent specular filtering. Their distinction explains why a rotated window affects materials differently.",
+      "version": 1,
+      "fingerprint": "6a7ad20ca8e5ce9cf30cc1e41f4e72f168979b53ad498df3cce5f9dd59f0039d",
+      "reviewed": "2026-12-27"
     }
   }
 }

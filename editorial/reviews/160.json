@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "8f5d50bb323f3215b1e62072a1e27978fd628ba28b51c3e8d7b6bbef9cfd4b53",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender’s cloth examples start with a subdivided fabric mesh. Cloth Collisions describes object collision setup and how solving quality trades computation for fewer penetrations.",
+      "version": 1,
+      "fingerprint": "7c29b2ca846d27a1d8c768d42aa82906a0ffd89ef288eb8ef6e8246a44cada0a",
+      "reviewed": "2026-12-27"
     }
   }
 }

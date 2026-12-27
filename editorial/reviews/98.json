@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "ac8b12339b773e663ffa271724d32499a497688a6ab75caaa365abcfb52a1b76",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Reflection Environment explains capturing the static level at several positions and reprojecting those views at runtime. LearnOpenGL supplies the directional cubemap lookup behind the example.",
+      "version": 1,
+      "fingerprint": "038ff70f34b7869cb384cc33b5c920e535fc26ba78b62ac9402974c6212e58cf",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "73609a8861b449460b86b1548035c395fa6e918915e78f90a65513cd831ccf70",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Catlike Coding’s Texture Distortion covers flow-map UV offsets and a seamless animation loop. VFXDoc supplies the underlying texture-coordinate operation.",
+      "version": 1,
+      "fingerprint": "b405effb4c3fb827a8d7db6e378d830e05ad000463cc885b1a5a385439f3037c",
+      "reviewed": "2026-12-27"
     }
   }
 }

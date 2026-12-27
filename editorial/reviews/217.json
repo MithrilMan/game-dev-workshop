@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "b22048500035c10c3e8a43e15ac026442de8fe72d932c5545d8eb73c03e55268",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "PBRT section 11.1 distinguishes redirected radiance from other processes in the medium. Epic’s Scattering Distribution gives the equal-direction and forward limits used by the polar illustration.",
+      "version": 1,
+      "fingerprint": "1f7b4f093fa25c42205a0b1d5db1997a4838fbc2b35223dadae9d51cbe38b127",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "ea0906f3e0513d5de926befa89e3206e5ca696210a023a438ce4bbe638d911c2",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "LearnOpenGL’s Shadow Mapping walks through the light-space depth pass and receiver comparison. GPU Gems chapter 11 explains why finite samples produce jagged boundaries.",
+      "version": 1,
+      "fingerprint": "127b70c81578b35e6da8e0d4d74a8b691da49adfa9b2b281f50754174ec40abb",
+      "reviewed": "2026-12-27"
     }
   }
 }

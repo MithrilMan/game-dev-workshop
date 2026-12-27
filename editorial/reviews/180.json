@@ -13,7 +13,14 @@
       "status": "verified",
       "reason": "At zero amplitude the straight steps match. At maximum the same edges curve repeatedly on the right, with a two-wave approximation identified.",
       "version": 1,
-      "fingerprint": "f8c842b2f9b808405406f495f6abbd66aee60c296792d98f0ebac9d821673761",
+      "fingerprint": "f7876feda05435da88be483000d0098df79c00e2f22fa8f63c3242071c7fc5dc",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "VFXDoc explains subtracting a spatially varying distortion map from UVs. GPU Gems 2 chapter 19 applies offset lookups to a rendered background, and Blender supplies a wave pattern.",
+      "version": 1,
+      "fingerprint": "8d85224fdac60c9472227dfe95db919c7711a99f725c5e1dc00fe942b6c6e265",
       "reviewed": "2026-12-27"
     }
   }

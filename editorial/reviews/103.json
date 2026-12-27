@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "4259e71e467d5e955eb1b70e00b5dd4e4f2e021855187a0105758dba8573c7d7",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "PBRT’s absorption and homogeneous transmittance sections explain the exponential loss used in the two-meter example. Catlike Coding’s underwater fog example supplies the camera view.",
+      "version": 1,
+      "fingerprint": "f329802eb5c7248684570f33f037c10e13c4aa5d471a25c4da103e8035ea3708",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "6e92894a244c74636bca845447dd6826f7321d07ee46a9f9f44835bfef45a46f",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender's Color Ramp Factor examples map gray values to color stops. Shader to RGB supplies the missing connection from a diffuse lighting response to the ramp input.",
+      "version": 1,
+      "fingerprint": "f695b19a74bfb5832446a79ec119b241072e2a20b1d96a46219ee8e98f6a4458",
+      "reviewed": "2026-12-27"
     }
   }
 }

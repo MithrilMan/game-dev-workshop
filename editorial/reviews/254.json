@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "942cf9114594971835e38948451a6ab4893814324a2b35b2cdd7972e89462427",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "LearnOpenGL’s deferred geometry pass motivates multiple attributes per pixel. Unity’s URP layout identifies albedo, normal, smoothness and optional additional buffers, showing why packing is implementation-specific.",
+      "version": 1,
+      "fingerprint": "b366745b4f61f67acfe2332562a11185890276e66cbd6590d85ab89f9ffb338a",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "7c707106fa951d9b0ebebb3e13339a35d9080ffcdd37acbb3358ec4b58e52ff5",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic's Material Layer Blend Asset documentation separates surface attributes from the blend rule. Its Layered Materials overview adds function-based alternatives and the cost of evaluating layers.",
+      "version": 1,
+      "fingerprint": "4cf4f5c9ca78a588fbc84f2e7b5d59e41017a278a08acfa97739a920991b00bb",
+      "reviewed": "2026-12-27"
     }
   }
 }

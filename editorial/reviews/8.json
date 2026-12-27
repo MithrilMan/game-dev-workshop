@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "c69c5f719c59028db6815314d4a487997d71d78084f21944dd6c5950ef062fd0",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender's Shader to RGB example takes diffuse shading through a ramp for toon rendering. Godot names separate toon diffuse and specular modes, supporting the distinction between bands and glints.",
+      "version": 1,
+      "fingerprint": "8546a324a855322fe12cccf7a0c9550cf7a437eaf4d1e09526c759ac60cc85d8",
+      "reviewed": "2026-12-27"
     }
   }
 }

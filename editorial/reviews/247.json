@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "59be351edddb8f7d9fd574705a5579ae0c71c1d8debb5766148097055b69fbf3",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s rendering pipeline overview gives the engine-level ordering of passes. LearnOpenGL’s deferred rendering example separates surface attributes in the geometry pass from subsequent lighting.",
+      "version": 1,
+      "fingerprint": "5d137397d035bc4079b7984d068ebf8d749ee92d2f575ab5d7b4579d26898a20",
+      "reviewed": "2026-12-27"
     }
   }
 }

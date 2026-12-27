@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "a08ff65142d2d426b6d5b19ba7e11756cba9761d012b93716824166427093c0e",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Rectangular Area Lights distinguishes emitter width and height in specular highlights from the method used for shadows. Light a Scene gives practical rectangular-source examples.",
+      "version": 1,
+      "fingerprint": "3bf20699f9ee6d9fa180137896d9e2b9c772b8cc11710e0165331404dcf9c180",
+      "reviewed": "2026-12-27"
     }
   }
 }

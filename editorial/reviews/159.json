@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "59d38071d493dbc2d3bee18a73f5baedf37fd9b0b74f6f337b7b710eda04bdc0",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Animation Mentor’s follow-through tutorial demonstrates delayed appendage motion, settling and silhouette checks. Blender’s cloth examples offer a simulated counterpart to the keyed poses.",
+      "version": 1,
+      "fingerprint": "749ae9412d8906dbadd7d2b656e1a2fe5ba4f0b8af90eb3d5be5c0cdedb9b554",
+      "reviewed": "2026-12-27"
     }
   }
 }

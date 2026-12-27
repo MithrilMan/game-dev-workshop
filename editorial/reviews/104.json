@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "9c672b8ab781ff9589d7995dad24c0941ca115ff9d7bd5c43169f1efacb85525",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "PBRT 11.1 distinguishes absorption, out-scattering and incoming redirected light. Epic’s Volumetric Fog applies density and directional lighting to a view volume.",
+      "version": 1,
+      "fingerprint": "5856a91178f32e6c8ed793f3717f823e199b4e5e296450e7391165d907d37c57",
+      "reviewed": "2026-12-27"
     }
   }
 }

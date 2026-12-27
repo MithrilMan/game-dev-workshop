@@ -151,11 +151,11 @@ export function SearchDialog({ close }: { close: () => void }) {
       className="finder"
       aria-label="Search the catalog"
       onClick={(e) => {
-        if (e.target === e.currentTarget) close()
+        if (e.target === e.currentTarget) dialog.current?.close()
       }}
     >
       <div>
-        <label className="field">
+        <div className="field">
           <Search />
           <input
             autoFocus
@@ -182,10 +182,10 @@ export function SearchDialog({ close }: { close: () => void }) {
               }
             }}
           />
-          <button aria-label="Close search" onClick={close}>
+          <button aria-label="Close search" onClick={() => dialog.current?.close()}>
             <X />
           </button>
-        </label>
+        </div>
         <p className="overline" role="status">
           {query.trim() ? result.length + ' results' : 'Start exploring'}
         </p>

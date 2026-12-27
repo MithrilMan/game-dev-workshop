@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "77aefecd60d7323c153e376f0eca2f41e53bb30984d2d17b228d821201a2a6ee",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "GPU Gems chapter 7 distinguishes upper vertices from fixed lower ones using texture coordinates. Epic's Pivot Painter 2.0 adds motion inheritance along parent and child branches.",
+      "version": 1,
+      "fingerprint": "40ffc3b264eec5c85ac78d86affa2433a69d339d1153d5751d58b43a63c5f67a",
+      "reviewed": "2026-12-27"
     }
   }
 }

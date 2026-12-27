@@ -20,7 +20,14 @@
       "status": "verified",
       "reason": "The strongest setting darkens the lower right corner much more than the sword. The midpoint remains comparable with the original.",
       "version": 1,
-      "fingerprint": "78e1ea99efd8f57b62b46a6cbd403b3ad2758854694bd75628e9aba67bd60cdd",
+      "fingerprint": "b5d0c9ef440b9018f2e0a1072d904e767e18f0cadd4e2d333535748394d80ae7",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Unity’s Vignette documentation identifies peripheral darkening and emphasis at the center. Epic’s Vignette Intensity describes how strongly that treatment affects screen corners.",
+      "version": 1,
+      "fingerprint": "63bb5201c5f27447e4f22df268536e535daf5718daa47ec4ae1ef8c8cc28e797",
       "reviewed": "2026-12-27"
     }
   }

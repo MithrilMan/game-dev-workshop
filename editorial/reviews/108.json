@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "cebeee7b359218abfe96ec11dd39402babaffc4474e268024cdc472f1eb1a3f0",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "GPU Gems chapter 1, Gerstner Waves, relates horizontal displacement to sharp peaks and broad troughs. Catlike Coding develops vertex motion, wave direction and combined waves.",
+      "version": 1,
+      "fingerprint": "a84e1e2a0baf915eb4cc00fcb2871597820da83841e26a87fd1a70dad05e7e83",
+      "reviewed": "2026-12-27"
     }
   }
 }

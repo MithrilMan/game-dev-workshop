@@ -13,7 +13,14 @@
       "status": "verified",
       "reason": "At large offsets the edges by the stairs split into colors while the central sword stays aligned. The note names the two displaced channels.",
       "version": 1,
-      "fingerprint": "b3d2f9fde6aca1d2f7fe5da564696bfcabd87f05581d78be75636f77a798b2b3",
+      "fingerprint": "b8da9980d1376a1b36fbe2462d5ac7b9e693cb9cf0cecad9265456278417af3a",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Chromatic Aberration controls describe color separation and a start offset. Blender’s node inputs distinguish direct channel offsets, scaling and radial dispersion.",
+      "version": 1,
+      "fingerprint": "d67002973191c00cb1925f9f14547d5ae18f3f89d0862d175165d4b7187cce34",
       "reviewed": "2026-12-27"
     }
   }

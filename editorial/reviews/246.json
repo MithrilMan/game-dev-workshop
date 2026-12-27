@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "0c0656e35f53908988f6329d7be59e94d4d4847951bc0043ab83dcc4e7112149",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "LearnOpenGL’s introduction to forward shading explains the work done per object. Olsson and colleagues extend light selection to clustered forward rendering, showing why a long list of all lights is avoidable.",
+      "version": 1,
+      "fingerprint": "273d318696fc93b6468a58c69f9bbecaa3a6cb5321cfd979564eecdcf864c0d6",
+      "reviewed": "2026-12-27"
     }
   }
 }

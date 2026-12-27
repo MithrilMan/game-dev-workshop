@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "57370ba2d5e0b7cba6238dc72838609f80805d670c0d25e7934b613625ab05cd",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Cyanilux compares depth-based shoreline effects and coastline-specific shading, including object intersections. Epic’s Landscape Materials covers layer weights used to blend adjacent surfaces.",
+      "version": 1,
+      "fingerprint": "5e0c9820a279ca2cad99a729895c9b62a8458ae4ade6da3c7e91d07733bdd67a",
+      "reviewed": "2026-12-27"
     }
   }
 }

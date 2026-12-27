@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "7c6807b8becf4b753c712636b4a30e5182d41c9f0519b7e5356601f379ee92c0",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Catlike Coding derives projection weights from absolute normal components and tackles reorienting sampled normals. Epic's WorldAlignedTexture documents projection scale, blending and movement artifacts.",
+      "version": 1,
+      "fingerprint": "26e727037034390605d5e24754bdb5730d6ffb4fc0dea513b448aa2aecb1fb76",
+      "reviewed": "2026-12-27"
     }
   }
 }

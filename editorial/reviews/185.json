@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "bba4dc1e3cea5c5fc109c6b38962b5bc00a884aa81569e46136db743082e8305",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Apple’s WWDC24 Ripple shader computes arrival time from distance, then offsets samples radially with decay. VFXDoc explains radial coordinates. The chapter distinguishes the effect from gameplay forces.",
+      "version": 1,
+      "fingerprint": "ea63474ba880f8107d68c9dc9801937de6684539016f8c776ad2484852298b4b",
+      "reviewed": "2026-12-27"
     }
   }
 }

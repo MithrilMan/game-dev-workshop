@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "28f8e95e11ac33dd8c1e0fa1c7fbe307aea284cca7da24507fd7bb871664ff79",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s IES Light Profiles defines the measured distribution encoded by the file and explains its use with lamps. Light Properties provides the fixture settings.",
+      "version": 1,
+      "fingerprint": "9f3a79b5157381016cc314cadc5b2900d5f2b54327fd374133df156809647472",
+      "reviewed": "2026-12-27"
     }
   }
 }

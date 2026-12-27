@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "9e371ca21859f84dd0cb811d24f8b2f9c5a0cf8036b80c2e681426d6343a30e6",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Unity's WorldToScreenPoint explains pixel position, camera distance and off-screen results. Xbox guideline 102 addresses readable markers. The safe rectangle is an application of those constraints.",
+      "version": 1,
+      "fingerprint": "999dbe5ef8ea10e93afeb0bf329869c9bb4d06228cce959a14ae89e83992637a",
+      "reviewed": "2026-12-27"
     }
   }
 }

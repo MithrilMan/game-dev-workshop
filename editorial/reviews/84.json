@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "7f2e0e97216b67d229d13bb2f2f6ca1ad0ea5112947ffe80514a916dc0c99e2f",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic's Layer Blend asset and mask workflow explain combining material properties. The parameter collection example shows sharing live scalar or vector inputs across materials, distinct from local painted weights.",
+      "version": 1,
+      "fingerprint": "2bd56fdc4be4e5d4c641d8140134172b396aa2dec6471fc07783c0df545b264b",
+      "reviewed": "2026-12-27"
     }
   }
 }

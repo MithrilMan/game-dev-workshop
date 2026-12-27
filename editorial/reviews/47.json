@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "82e28dcd40afcaac2942b42d8d627b610b2a0a9d7a034ec1d93b3a000c7428e8",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender's Selected to Active section describes projection direction and cage choices. The Normal Map node specifies the tangent frame needed to read the result, while Remeshing covers the receiving surface.",
+      "version": 1,
+      "fingerprint": "d8a6f35eda942ee4876417e974eaf2a4cb8d19e38b31769430d644c987471dee",
+      "reviewed": "2026-12-27"
     }
   }
 }

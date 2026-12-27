@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "d4314cab4b94e6a549662d03ac085ccf251fab55875b203716ed35371c54da46",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "GPU Gems chapter 17 separates the accessible fraction from the average unoccluded direction. Epic’s DFAO section describes using that bent normal for diffuse sky illumination.",
+      "version": 1,
+      "fingerprint": "36c92ee112c45f18e8f8db98fc136cb8bf08186228121c9df767880e61846f92",
+      "reviewed": "2026-12-27"
     }
   }
 }

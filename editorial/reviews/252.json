@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "17fb45b72f4a78dc466454d09717e36cde7edfb51efd04375be0f2889cf60ec6",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Graphics Programming Overview describes the depth-only prepass and its purpose before expensive base-pass shading. LearnOpenGL explains the individual depth comparisons. GPU Gems supplies the bandwidth trade-off.",
+      "version": 1,
+      "fingerprint": "06e9e4bde661bbe714942b91ff815748989c89d84819d1b41e53913e73ab2e71",
+      "reviewed": "2026-12-27"
     }
   }
 }

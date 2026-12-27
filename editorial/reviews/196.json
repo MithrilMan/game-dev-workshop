@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "f1f602e2bceb3a51b89c0bdb3446abc7030a4e8ad70547c8aca8934f1d452dde",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Decal Materials explains projected changes to base color, roughness and normals. The Blueprint render-target drawing nodes give an alternate way to record a mark. Destruction Overview distinguishes actual fractures.",
+      "version": 1,
+      "fingerprint": "847e56a14b2cbab7ada15354922cf8e797baec3727a29cbc4566160a564df332",
+      "reviewed": "2026-12-27"
     }
   }
 }

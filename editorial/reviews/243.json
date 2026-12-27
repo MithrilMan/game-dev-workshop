@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "9d96dbb8c476005f13768026ccb7442d46736f9a0623d60f7e161bdc76356930",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender’s Glare settings separate streak direction and fade from other glow modes. Epic and LearnOpenGL explain the softer bloom component, providing a useful contrast with the directional star.",
+      "version": 1,
+      "fingerprint": "9aa751867d5695740cdcb16fef28615b50958d16ab1d1706da7217b02ef00d69",
+      "reviewed": "2026-12-27"
     }
   }
 }

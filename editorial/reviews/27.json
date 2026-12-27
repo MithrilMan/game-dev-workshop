@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "50212f7f2fc62b701ca5087b017d4a25471793e9dd897bbc5113af2187d2777b",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "The Bevel modifier's Face Strength assignments connect directly to Weighted Normal's Face Influence option. Face Area and Angle explain the bias toward wider neighboring faces.",
+      "version": 1,
+      "fingerprint": "59c8c57748da6e0a3cb762f443442492ac57d4008cf5c4f17a41fdb7dbd3b671",
+      "reviewed": "2026-12-27"
     }
   }
 }

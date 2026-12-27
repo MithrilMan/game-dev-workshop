@@ -205,7 +205,7 @@ function Article({ current, item: t, saved, notify, toggle }: ArticleProps) {
       {demos[t.id] && <Lab id={t.id} />}
       {!demos[t.id] && <Diagram id={t.id} />}
       {(surfaces[t.id] || scenes[t.id]) && <MaterialLab id={t.id} />}
-      <div className="tabs" aria-label="Entry sections">
+      <div className="tabs" role="group" aria-label="Entry sections">
         {tabs.map(([title, Icon], i) =>
           !demos[t.id] && i === 1 ? null : (
             <button
@@ -235,7 +235,7 @@ function Article({ current, item: t, saved, notify, toggle }: ArticleProps) {
             />
             <figcaption>
               <span className="overline">Concept art · ImageGen</span>
-              {t.study}
+              <span aria-hidden="true">{t.study}</span>
             </figcaption>
           </figure>
         )}
@@ -273,7 +273,9 @@ function Article({ current, item: t, saved, notify, toggle }: ArticleProps) {
           className="button"
           onClick={() => {
             choose(2)
-            document.querySelector('.tabs')?.scrollIntoView({ block: 'center' })
+            const sources = document.querySelector<HTMLButtonElement>('.tabs [aria-controls="part2"]')
+            sources?.focus({ preventScroll: true })
+            sources?.scrollIntoView({ block: 'center' })
           }}
         >
           <BookOpen />

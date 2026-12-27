@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "0d7306a9b80eecee03c5b0ef87b25fd1c80a2648f96ef9df1834fdb3e8017f97",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender's Texture Paint introduction explains brush projection onto UVs and image editing. Valve's Areas of Rest and Detail supports concentrating painted accents where they remain legible.",
+      "version": 1,
+      "fingerprint": "4126ad151d6dd890d5b91d629d2157d25a1069d5fded48e49ddadf368a628a3c",
+      "reviewed": "2026-12-27"
     }
   }
 }

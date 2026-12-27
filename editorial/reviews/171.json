@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "5a31ca6f98abb43ddd28f04caa4b43d68290ba0e010a8c0fc2f953de1cf7b4cd",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "LearnOpenGL’s Bloom establishes bright-region filtering. The Three.js selective example allows choosing individual spheres and combines a separate bloom texture with the base image.",
+      "version": 1,
+      "fingerprint": "602cb377d05db888d3be92f4ce3033d600e4f7bd7888b1f992b2cbc3fd87d4d1",
+      "reviewed": "2026-12-27"
     }
   }
 }

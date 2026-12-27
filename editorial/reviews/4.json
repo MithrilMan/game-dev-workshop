@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "2b5a63ae548ca18d1c87b1b5b55f7d839f17a2aafccb492e4a6440c3d24270d9",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Disney's Visual Development gallery includes a color script alongside story explorations. Valve's Color Schemes section explains palette relationships. The branching path is an application of these art choices.",
+      "version": 1,
+      "fingerprint": "30230704ca9855bc4455a4b98a37ccf1627549c058d529589473182b202f4565",
+      "reviewed": "2026-12-27"
     }
   }
 }

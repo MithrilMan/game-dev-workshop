@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "e65810680c7a2c8d25c0fd0a48ce2e4beb44f83c249f4622804b1a08fec187c4",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic's Landscape Layer Blend Types explicitly contrasts weight and height blends using dirt in gaps between rocks. The layered material functions explain the attributes selected by that mask.",
+      "version": 1,
+      "fingerprint": "81ec29fb1634953a77e304583ed4eb8c8b7876e106a7cf6ad6b60d4580691bfd",
+      "reviewed": "2026-12-27"
     }
   }
 }

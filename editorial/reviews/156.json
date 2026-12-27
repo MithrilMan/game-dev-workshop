@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "1de41975181b12b118618fd0cb2388b953825f826d8e0f671daa590ccb672004",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s IK Setups shows feet planted on small obstacles. The Game Animation Sample’s Leg IK node explains pinning the feet after pose changes, with solver details in IK Rig.",
+      "version": 1,
+      "fingerprint": "76c93582e7fab11945ed6fda18f965161d8ee5e56af8c715f528a945db6df58b",
+      "reviewed": "2026-12-27"
     }
   }
 }

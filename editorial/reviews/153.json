@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "47fd5fa9dde81d5a0a5c5a8a71e8f859ef5873097195065db2f29e07682f8f3f",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Motion Matching guide identifies pose and trajectory channels in the search schema. The Game Animation Sample’s Pose History node supplies trajectory and previous pose data.",
+      "version": 1,
+      "fingerprint": "73425a88da23925b27de296c5e43c6f6f106b3ee6ba58cc566449d3cf678ceaf",
+      "reviewed": "2026-12-27"
     }
   }
 }

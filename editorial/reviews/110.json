@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "c8f55ebfaef2af208eb25c8e774194a5dd4573b2794a766bec31ab6a13cdef4c",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s fluid surface tutorial explicitly uses projectile or player impacts and render targets for height changes. GPU Gems supplies the distinction between geometric and fine normal-map waves.",
+      "version": 1,
+      "fingerprint": "be18656a179b74cf7b8bf4d5bd634dbf7a41bd5aae3b143905e1e0f08281ffe4",
+      "reviewed": "2026-12-27"
     }
   }
 }

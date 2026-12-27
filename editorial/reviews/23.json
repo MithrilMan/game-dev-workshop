@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "b334677dd8c6ff6b790853a7b690a3cbf7550aaad9ebd1f64b4f3bf748f2ae5e",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender's brush reference distinguishes Draw Sharp falloff, Crease and Snake Hook. Remeshing explains why redistributed geometry for sculpting can differ from final deformation topology.",
+      "version": 1,
+      "fingerprint": "5eeedf0a7c5a3c8ff8d1359fe0601528e32e831f48bb047286639bba39ad9ae4",
+      "reviewed": "2026-12-27"
     }
   }
 }

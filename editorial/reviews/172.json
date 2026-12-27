@@ -20,7 +20,7 @@
       "status": "verified",
       "reason": "With emission fixed at 200 per second, doubling lifetime from one to two seconds changes the live estimate from 200 to 400 on both viewport sizes. The note identifies CPU simulation.",
       "version": 1,
-      "fingerprint": "dec1c2fb530bd6222ca58cbb2b6a6125caa59732e6dab8e3de9b8a04202e2c9a",
+      "fingerprint": "af8eeab037bfdc165fc86065bc776b6c509a7d98d34b1c32593dcf5da49d7f6b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,7 +34,7 @@
       "status": "deferred",
       "reason": "Reduced motion opens the scene paused. The count changes with lifetime. Check live announcement frequency during repeated key presses with a screen reader.",
       "version": 1,
-      "fingerprint": "7f5c35286ff4bb13bbc18c1c81a08841f30c0ec8e5a522ce4377696f14634a3f",
+      "fingerprint": "b6729b04d410d17083dbb9f62e1cacf6ee3620613d81b144b740c92482f2944c",
       "reviewed": "2026-12-27"
     }
   }

@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "bc7b1aeef699c81600a349dee8aae972842ed9d064bcb50896500b6176796aa2",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic's Pivot Painter examples 1.10 and 1.11 explicitly cover movement away from a player and locking pivots. Material Parameter Collections describes feeding position into grass. Persistent trails require additional stored state.",
+      "version": 1,
+      "fingerprint": "266ca5243dcaae93c3f3043985242aa0724ebdf295c0272bed4d114c12a17b5f",
+      "reviewed": "2026-12-27"
     }
   }
 }

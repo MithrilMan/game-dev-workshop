@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "9fab34d472065db98ad3e18ca93ac71f63afadcd9a83993469e57929a6e95b36",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Khronos relates viewing and illumination angles to wavelength-dependent interference. Blender's Thin Film inputs illustrate one implementation. The moving hue bands are expressly artistic.",
+      "version": 1,
+      "fingerprint": "3d7602142d8a76e4bf6af1b5253261d37e2ae5f794014bc24913290090f3c649",
+      "reviewed": "2026-12-27"
     }
   }
 }

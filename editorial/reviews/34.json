@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "4dafe8a91a67d6c63d9fda1eb6ac82270d6694482693e69206358277bacce3e9",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "LearnOpenGL's BRDF section defines the incident and outgoing directions in the reflectance equation. Blender's Principled BSDF shows one layered material model, while the freely rotated lobe is a teaching graph.",
+      "version": 1,
+      "fingerprint": "43c0fedadd59df132f2be6d5e382ee0bd13c89eb5add6aefc23ccd6505f02952",
+      "reviewed": "2026-12-27"
     }
   }
 }

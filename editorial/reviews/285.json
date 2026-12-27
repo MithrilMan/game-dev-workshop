@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "69e44dd2368f58f6d12b9430c71c256c47eb4170f610329509ab395a4cbbc5aa",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Virtual Texturing overview separates runtime generation from streaming existing data. Runtime Virtual Texturing explains on-demand GPU texels and cached shading data used for landscape blending.",
+      "version": 1,
+      "fingerprint": "e58ecca4d2a8ad48cfe60950b82060bb8bd824816db0ab2813675e159b68f048",
+      "reviewed": "2026-12-27"
     }
   }
 }

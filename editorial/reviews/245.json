@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "2a0fecaf531cd3553e2b1660046bb53bb16970beff48d2f6938456d6c41fdb35",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "The Academy’s gamut compression discussion explains moving colors toward the neutral axis relative to the target boundary. Epic’s HDR guide supplies device-gamut context. The triangle omits the lightness dimension.",
+      "version": 1,
+      "fingerprint": "e6b35749416efc2afa2031adb47af768f3a4cfe1167530c59549c4ee2473c10b",
+      "reviewed": "2026-12-27"
     }
   }
 }

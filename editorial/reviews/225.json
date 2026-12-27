@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "3867c9af41c7ca301186c56421d6e40b3cbf40f8988570533293bf06ebb1d8f5",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Unity’s Camera.fieldOfView description specifies a vertical angle and the role of aspect ratio for horizontal coverage. Epic’s camera glossary explains why a wider angle includes more scenery.",
+      "version": 1,
+      "fingerprint": "175814a945fc21fed5ba476ffdb492ea47584f9c27551ccc551c5fd42430fc25",
+      "reviewed": "2026-12-27"
     }
   }
 }

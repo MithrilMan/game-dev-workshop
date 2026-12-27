@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "3044abf2579ed055819bc28c51baa8c14ac0d1f85605561c6070f45f58ab2b6a",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "LearnOpenGL explains the stored fragment test and its SSAO example illustrates later use. Unity’s URP walkthrough reconstructs world positions from screen coordinates and depth. Bright-near is the diagram’s display convention.",
+      "version": 1,
+      "fingerprint": "ac3cccaa35cb2b38a5ad54b10185cab3947a70c34a63319f0feff774949dbdb8",
+      "reviewed": "2026-12-27"
     }
   }
 }

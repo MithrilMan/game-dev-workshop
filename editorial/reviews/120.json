@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "0f872b1ce1b87d295e607db6a3f6451837d4d67eec0be4638458e8a007309dae",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender’s Render Baking introduction explains storing lighting in textures for games. Epic’s Lightmass Basics identifies which stationary and static contributions are precomputed.",
+      "version": 1,
+      "fingerprint": "c024c06310596624ae5a774aa8ba29419aa46a6496c07e61a8caa5b74a4eafc3",
+      "reviewed": "2026-12-27"
     }
   }
 }

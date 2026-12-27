@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "0242e6dccfe7135a9863e81163ff7c788ae67df5f0d4b2db5a138cd692bb1914",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Capsule Shadows distinguishes direct and indirect character grounding. Its Quick Start shows how a separate Physics Asset supplies the simplified limb volumes.",
+      "version": 1,
+      "fingerprint": "a76737529da0b75d8f739a1ab119b0e859814897a9ff83c69fd588d2a1fe81e0",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "3893c49aaf030980247f36c4c74fc3a89eb114a937e2a50692cf15c5e8506485",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Riot's hierarchy principle addresses which action should command attention. Valve's Value Gradient explains placement of contrast, and Xbox guideline 102 adds visibility checks against changing backgrounds.",
+      "version": 1,
+      "fingerprint": "b1e036d8d551d10077262afd21de5563dfaa2fd926acc60ecc8daf65492a5330",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "7d313ac0e0ba2671c1d355a2acf45b2a42c42d900c5aac47d5922f1069fb4ba8",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "GPU Gems chapter 20 follows cell coordinates through adjacent-image sampling and Image Priority. GPU Gems 2 chapter 12 covers the related boundary constraints for tile-based methods.",
+      "version": 1,
+      "fingerprint": "a41bce0c5e1ff1383afac52040ebe8a2529cd9b1991ace1a91c5d14d3ac12f7d",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "3f0c6f64fdfc2621ebcc65fe76df45f4183107444561379e97da2a92283fa986",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Cyanilux’s depth-intersection foam examples identify shoreline and obstacle masks. Epic explains grayscale texture masks. GPU Gems supplies the wave shapes used for the illustrative height test.",
+      "version": 1,
+      "fingerprint": "247f7a85b92585db167ce36bb270bf25e525444f88594515da2e16abbd320637",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "531fad1fc30725527396713c44893875dcb61f8d39f101a0a70a8cea3b68bbb1",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "NVIDIA’s Super Resolution description identifies lower-resolution images, prior feedback and motion data, separately listing frame generation. Epic’s temporal upscaling overview supplies general terminology rather than DLSS implementation detail.",
+      "version": 1,
+      "fingerprint": "ba4d0b7a1a5c0506454fcd389069df44f897880213f3dbac3d7e4a22054dc805",
+      "reviewed": "2026-12-27"
     }
   }
 }

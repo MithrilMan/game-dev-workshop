@@ -13,7 +13,14 @@
       "status": "verified",
       "reason": "Changing the radius from 32 to 112 reduces the distance by 80 units at the same external probe. The boundary and sign are labeled.",
       "version": 1,
-      "fingerprint": "908e53171464e023ddead0ed0ee45d5c7b4b6c29bfcf824c47cdfba6c976ace6",
+      "fingerprint": "ae33071febb40d5136d637d65370cd2067aac7d15d2deb36f5c5d89a65e05b97",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic's Mesh Distance Fields specifies the interior sign, sphere tracing and thin-surface resolution issues. The Book of Shaders develops two-dimensional distance fields, and GPU Gems 2 extends them to ray steps.",
+      "version": 1,
+      "fingerprint": "85c72581866710f07c2d87645df9ba92d925b7ce2c120602685c3c24780ce75a",
       "reviewed": "2026-12-27"
     }
   }

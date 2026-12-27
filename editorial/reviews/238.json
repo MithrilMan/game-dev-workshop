@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "53f39f170366db93f2b4edec727b7bdd623f00c035580319c08b1774fbdc2150",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Film property table identifies slope, toe and shoulder. The filmic guide shows their effects and the Academy’s rendering-transform overview places the tone scale within a broader output process.",
+      "version": 1,
+      "fingerprint": "b68948f644133366f99efcef0b12e3ffa28f7b5ccc6345d050316c8fc0a77043",
+      "reviewed": "2026-12-27"
     }
   }
 }

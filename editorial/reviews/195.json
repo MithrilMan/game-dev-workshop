@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "f8243546590aa641100f74ac18b1d0d09f3e7da99372f1e983475640a981e4f8",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s World Position Offset definition and Pivot Painter motion inheritance example connect material offsets to moving vertices. The Material Inputs warning explains why the original bounds can cause culling errors.",
+      "version": 1,
+      "fingerprint": "9dcebbbc3daea23fb233ae645bf85775b09091fac47fcd2baa4dbb8753510e88",
+      "reviewed": "2026-12-27"
     }
   }
 }

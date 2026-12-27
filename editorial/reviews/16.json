@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "8f5d7b37e560830f3c266a38f06971400108fe7bb993616a857b2ec445db0671",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic covers scene buffers, neighboring samples and custom depth. Unity’s URP depth reconstruction example demonstrates SampleSceneDepth and conversion from device coordinates to world positions.",
+      "version": 1,
+      "fingerprint": "3a6d6c2701a56246565d80d736b508ffc7ae579c40fc12f3e992ffdcbda697fd",
+      "reviewed": "2026-12-27"
     }
   }
 }

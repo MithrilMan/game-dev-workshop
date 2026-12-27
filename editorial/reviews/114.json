@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "c796ebf34c926f4a8fc2d030798e08e3ac20a16785f0d9e432dd6d61dc7d255e",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Distance Field Soft Shadows section on source radius relates source size and separation to penumbra width. Shadowing distinguishes the available rendering methods.",
+      "version": 1,
+      "fingerprint": "6c01118f0b007801cf1e9d26042b383082ce15128af7df363a549928195f6a6f",
+      "reviewed": "2026-12-27"
     }
   }
 }

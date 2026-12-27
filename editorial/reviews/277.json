@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "13cda6ef41780cb38dc64496cadaceb980c8a4a52b97fdaf61d27d5eaa416ac2",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Instanced Static Mesh Component guidance addresses combining identical meshes and per-instance data. The optimization guide explains draw-call costs and how material IDs can affect batching.",
+      "version": 1,
+      "fingerprint": "1053a1247bc5ff13297e8f218ba7f32bd60bcf770e5902b34172d2b680304759",
+      "reviewed": "2026-12-27"
     }
   }
 }

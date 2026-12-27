@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "d05b15181224046f94d0ca504ca848d7a2a7f5482d10333bc973784632333857",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "LearnOpenGL’s Bloom discussion follows bright image regions into the surrounding image. Epic separates the glow effect from lens flare and dirt-mask settings, supporting the scope of the rune comparison.",
+      "version": 1,
+      "fingerprint": "af463dafce7a280905624f8212ae130f3382d20dcccbb3eac4ded258126ec3ca",
+      "reviewed": "2026-12-27"
     }
   }
 }

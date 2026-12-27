@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "3bb2201ff8e33e3158755052b84fb53c832631b5e78901a30a798b8139163d19",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender’s Voronoi Texture defines cells through distances to seeds. The Book of Shaders develops the point search and cellular construction used by the colored diagram.",
+      "version": 1,
+      "fingerprint": "3307fc43b5e4b087d4cb7918aa777908be4c04926d3299ed5ddff967ef07a7ae",
+      "reviewed": "2026-12-27"
     }
   }
 }

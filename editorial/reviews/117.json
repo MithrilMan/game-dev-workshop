@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "dde9a3b8baf07fa819b253cc7cdbe88a8d2a80195677bc0574be6c2c5a495583",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "LearnOpenGL’s Basic Lighting explains diffuse response with the normal and light-direction dot product. Epic’s scene-lighting guide distinguishes local and directional sources.",
+      "version": 1,
+      "fingerprint": "920a890b3db0ad31fb9af75bcf53f5362cab4c55501d2609e647e938db38819c",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "ae2dea8ce0576b4d3f7a55eea2bd28e89f46a8ff3d56b279adf2dd1af969a74a",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Detail Texturing inputs show the separate fine normal and scale. Self Shadow’s comparison of linear and derivative blending explains flattening and the flat-map check.",
+      "version": 1,
+      "fingerprint": "a4d0f2e4c23646c469d44f9ffd282ec4e7ce4be5e804d2b1a912ca25f95ae2c8",
+      "reviewed": "2026-12-27"
     }
   }
 }

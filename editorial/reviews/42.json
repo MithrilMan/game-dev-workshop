@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "2758a435122cb5c494af238426ad19795a42121908d5b385659797cebb191cd2",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "LearnOpenGL's Steep Parallax and Parallax Occlusion sections explain layer search and interpolation around a hit. GPU Gems presents a separate distance-guided stepping method.",
+      "version": 1,
+      "fingerprint": "11c64393c33d05c22b2ac6cc568f5967cad6df8c21076e627c975b8f51082bd0",
+      "reviewed": "2026-12-27"
     }
   }
 }

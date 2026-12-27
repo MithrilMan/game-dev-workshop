@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "af4041f7f37ccc7c4adc786ba83a79cfca10877f9a02b23abcbef2bdf9dcae05",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Nanite overview explains how import builds triangle clusters and views select detail. The technical guide adds minimum residency and streaming constraints that limit what can appear immediately.",
+      "version": 1,
+      "fingerprint": "708d46885c61151c159f99087147ca3bd9458632e3c10f893b872f0709976665",
+      "reviewed": "2026-12-27"
     }
   }
 }

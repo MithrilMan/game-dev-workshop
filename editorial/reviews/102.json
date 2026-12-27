@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "35147d1e29c5b9acccb7b9fc763b42dc0e46852bdfbb5aae9cf8e4c0ca52b1ac",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Hit Lighting for Reflections distinguishes evaluating a hit from reusing cached lighting. Lumen’s roughness limits and the NVIDIA hybrid-rendering discussion give the real-time constraints.",
+      "version": 1,
+      "fingerprint": "e1952ab3d8dfe13aff3a75dd6d1911d4bef809f98b963d95ebd01a51da45c479",
+      "reviewed": "2026-12-27"
     }
   }
 }

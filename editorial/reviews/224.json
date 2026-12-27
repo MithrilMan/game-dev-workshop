@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "3bb4c80e36c17d8ca2c67728bc4535b23f1771c95b6c1371e8fe138d4e5ef27e",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s CameraLagSpeed reference defines the speed of approach. Components and Collision configures lag on a spring arm. The halving example describes one smoothing law without claiming the engine uses that exact law.",
+      "version": 1,
+      "fingerprint": "9ef60807f21c6bde6776bac962064fbcbd1f563950ae39dfab5c6cd9856444d5",
+      "reviewed": "2026-12-27"
     }
   }
 }

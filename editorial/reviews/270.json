@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "ec248567651722b69551161867fd5e014580ffc2f36c5917fe4d96828d5ae7a6",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "LearnOpenGL’s Mipmaps section describes successively smaller textures and filtering between levels. PBRT connects level selection to footprint dimensions. GPU Gems and Epic add cache and residency context.",
+      "version": 1,
+      "fingerprint": "14898a11fadf0356d9d8c33f6a7affeb406364fca3ec508fe2fbb9cc3565f344",
+      "reviewed": "2026-12-27"
     }
   }
 }

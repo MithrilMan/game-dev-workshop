@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "c9b392aa97c2c5bb14088c5dbac64401f37315956db2ee19e7cb1d57dd5c73a6",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender's Emission and Principled Strength settings cover the emitting surface. Epic's mask example isolates an emissive light source, leaving surrounding illumination dependent on the rendering method.",
+      "version": 1,
+      "fingerprint": "7d00884f045e43778bb7538a0c88a8bbe49c70b613e3b03eaf87858bf6b0923b",
+      "reviewed": "2026-12-27"
     }
   }
 }

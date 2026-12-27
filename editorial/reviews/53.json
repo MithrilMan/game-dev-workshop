@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "23dd3680713ca177b61282bf27fed8d161ef3d82dd0c4d387951d51945e2190b",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Filament's anisotropy amount and direction specify the tangent frame. Blender's Anisotropic Rotation and Godot's spatial shader outputs illustrate how orientation and strength are controlled separately.",
+      "version": 1,
+      "fingerprint": "f726d685be0b4b0f4ecc681945ad377cd774d4188f0b902b60719fb69713a3f6",
+      "reviewed": "2026-12-27"
     }
   }
 }

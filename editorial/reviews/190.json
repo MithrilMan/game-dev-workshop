@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "722475607526e6c850dc1eb7fe6c0dba1ab1f8c31a64575681f3bff863d6666e",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Destruction Overview describes constructing simulation assets from pre-fractured geometry and constraints. The clustering guide shows how fracture levels organize that prepared geometry.",
+      "version": 1,
+      "fingerprint": "6df99a76718a6914a86a34eb864380c65fca828891d42dc471d35851b6d23b94",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "a25adb2161fd5bc9f8a8f5b76abb8ad91601f0502671fd76cf755ea10f9dc9d1",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "GPU Gems 2 chapter 19 explicitly identifies heat haze as an application of background coordinate perturbation. VFXDoc explains the distortion map and Epic introduces refraction.",
+      "version": 1,
+      "fingerprint": "aac8b61e7002619a933eda8f994d4bd41cdad504730daa2c0969d920f354962c",
+      "reviewed": "2026-12-27"
     }
   }
 }

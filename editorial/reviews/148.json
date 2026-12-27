@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "d9e2edc9140bcbafe5e450d37d20193c5d654830c55c1af071a4b48830278e9b",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "LearnOpenGL covers bone influence on mesh vertices. Blender documents deformation parenting and automatic weights. GPU Gems chapter 4 shows character skinning alongside shape animation.",
+      "version": 1,
+      "fingerprint": "52736a42814fbfe2383f5f6020b9e516daff6d2b85656c40b13aa3711a77f715",
+      "reviewed": "2026-12-27"
     }
   }
 }

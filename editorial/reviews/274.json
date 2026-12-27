@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "cfc1445d577c790deeff65ffc914d8a5cc4b8f0df71fecb5b31e1c3401ac6d34",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "World Partition HLOD describes merged and simplified proxy meshes for unloaded cells. Epic’s draw-call guidance explains why combining distant meshes and textures can reduce submission cost.",
+      "version": 1,
+      "fingerprint": "30def4a15cb512e3f09af5cc7906ed535d893c75ec2e6081aa64aab454b3f997",
+      "reviewed": "2026-12-27"
     }
   }
 }

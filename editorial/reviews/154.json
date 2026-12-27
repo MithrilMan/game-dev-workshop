@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "d502eb97cea7fd27ef1e9f5b2f66192d7b5b4ceb73fe4499b2a651c318f5703b",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender explains the end-effector formulation. Epic’s Limb IK section describes the single goal and bone chain. The two-circle construction illustrates the planar case.",
+      "version": 1,
+      "fingerprint": "0e9e7841b8a8476ca9ead219487a89739ffbb50b402fa40430481ba260e9d054",
+      "reviewed": "2026-12-27"
     }
   }
 }

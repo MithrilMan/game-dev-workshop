@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "ce5ed830af309b7cd741e46eae797a214ae5f569a663bd078c8d083a8a11790f",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "GPU Gems 2 section 16.2.1 distinguishes Rayleigh and Mie terms and the later wavelength discussion explains spectral differences. Epic exposes corresponding controls for a practical sky model.",
+      "version": 1,
+      "fingerprint": "8be41b7f94e53fda442114c0c10246f26010b08a028c44ab9b359a0819727041",
+      "reviewed": "2026-12-27"
     }
   }
 }

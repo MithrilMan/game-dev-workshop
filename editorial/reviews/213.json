@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "72f948b607cad5640e0ff192bdcf0d34cb05d83d3a5747b526bb670465efa724",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Temporal Reprojection section identifies camera-aligned voxels and history filtering. Godot’s Volumetric Fog section independently connects fog color to scene lights, supporting the distinction between density and lighting.",
+      "version": 1,
+      "fingerprint": "65e750a71bb75742b5cca80a6e73b66cb226469217f04e3b4e87ba2cfe8efe88",
+      "reviewed": "2026-12-27"
     }
   }
 }

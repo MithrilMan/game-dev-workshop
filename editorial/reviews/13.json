@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "959f5109f6211c90de1b2acce3b58570294ce0e72b7662a8cf4e4d44267ed4f3",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender's Layer Weight Facing output describes the grazing transition. Godot's RIM and RIM_TINT explain the shader response. The power example illustrates artistic control rather than material calibration.",
+      "version": 1,
+      "fingerprint": "a998221d5f5ba358c03c16799eff6d8aa772c8235d5c6143754df5b48ebd0489",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "4285ffda7f508461e22af135784fe28ae2c02065287c2639a1e3dfd51aa2f601",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Lumen Technical Details explicitly orders screen traces before software or hardware ray tracing. The feature overview distinguishes lighting and reflection uses and discusses mesh distance fields for software tracing.",
+      "version": 1,
+      "fingerprint": "cb2354abb6370fe9deb1fab5b406f01a1eec32aadf047bca865f681042a79815",
+      "reviewed": "2026-12-27"
     }
   }
 }

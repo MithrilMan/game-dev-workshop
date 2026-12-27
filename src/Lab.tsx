@@ -73,6 +73,8 @@ export function Lab({ id }: { id: number }) {
   const [paused, pause] = useState(true)
   const [expanded, expand] = useState(false)
   const dialog = useRef<HTMLDialogElement>(null)
+  const restoreFocus = useRef(false)
+  const launcher = useRef<HTMLButtonElement>(null)
   const animated = [172, 173, 174].includes(id)
   const wide = expanded ? 'Collapse lab' : 'Expand lab'
   useEffect(() => {
@@ -80,6 +82,10 @@ export function Lab({ id }: { id: number }) {
   }, [animated])
   useEffect(() => {
     if (expanded) dialog.current?.showModal()
+    else if (restoreFocus.current) {
+      launcher.current?.focus()
+      restoreFocus.current = false
+    }
   }, [expanded])
   const content = (
     <>
@@ -89,7 +95,19 @@ export function Lab({ id }: { id: number }) {
         ) : (
           <Scene {...{ id, values, paused, point, setPoint, explored }} />
         )}
-        <button className="overlay maximize" aria-label={wide} title={wide} onClick={() => expand(!expanded)}>
+        <button
+          className="overlay maximize"
+          ref={expanded ? undefined : launcher}
+          aria-label={wide}
+          title={wide}
+          onClick={() => {
+            if (expanded) dialog.current?.close()
+            else {
+              restoreFocus.current = true
+              expand(true)
+            }
+          }}
+        >
           {expanded ? <Minimize /> : <Maximize />}
         </button>
         {animated && (

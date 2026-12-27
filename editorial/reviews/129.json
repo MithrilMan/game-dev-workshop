@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "6a3cf0cd6c9f34de8b2f2a7d95813dfb8814df7f2847022164b715d5ab026e66",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "SideFX’s Light Linker overview describes per-light receiver relationships. Blender’s Light Linking distinguishes illuminated objects from those allowed to block a light.",
+      "version": 1,
+      "fingerprint": "7046430d342c86b39d0fd1e870ba72f6c6cf9aaffcf2132ee60dc41fadbbdc25",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "ed9691d964eee8ed2be7b32e49f012aa2d5c00fb51e17063b96f642edf7c2f06",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Olsson and colleagues describe using depth and other sample attributes to group shading work and cull lights per cluster. LearnOpenGL provides the conventional deferred-lighting baseline for comparison.",
+      "version": 1,
+      "fingerprint": "ec3caf65303fe8e056dd40712997a9f27db5467365b6120486e80f33930581b6",
+      "reviewed": "2026-12-27"
     }
   }
 }

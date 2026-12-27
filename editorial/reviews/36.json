@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "6faa20e33378ea32a80af98f79e691a1846a0e6e6613aacb44ad29cd86c29e70",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic's Metallic examples distinguish bare metal from covered regions. LearnOpenGL's Energy Conservation explains the different reflection responses, with Filament defining how base color is interpreted.",
+      "version": 1,
+      "fingerprint": "6ac1ca19e951cdfd57be787a2d214a4ce2b106d0b0cf664e184453140b4b4e0d",
+      "reviewed": "2026-12-27"
     }
   }
 }

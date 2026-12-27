@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "b575d85520a398619f0227aa7b1b5693a119ed75c7a4c96bcf66d1280ff5cb12",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender's Bump node directly connects sampled heights, filter width and the perturbed normal. LearnOpenGL supplies the comparison with tangent-space vectors stored in a texture.",
+      "version": 1,
+      "fingerprint": "a40a734bd0375af4545d0ed936a656b1fcc6324e04f8d7aea5cfd1d0cfeff5f4",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "924ce4490b4dc266b23154c8e8ea6af092d9d530b232bd4f67f2611394959a67",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender's Displacement node explicitly distinguishes bump from physical displacement and calls out subdivision density. LearnOpenGL and GPU Gems explain the alternative of shifting lookups along a ray.",
+      "version": 1,
+      "fingerprint": "57060ca27eb96b93e6eb779384094fe83f60a10f064711446a74a3f86bc6c5ea",
+      "reviewed": "2026-12-27"
     }
   }
 }

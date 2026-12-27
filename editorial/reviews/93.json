@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "b9157d85236ab04558e23dabe40d0dd9cb3f52d5d1aad46c555bf79f9120c528",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Catlike Coding's Texture Distortion decodes signed flow vectors and offsets a second sample by half a period. GPU Gems chapter 1 supplies the separate geometric wave context.",
+      "version": 1,
+      "fingerprint": "2de031120883f0b1f0630cf0547451cfc98e1566706aba5fefa56ae8ce8db484",
+      "reviewed": "2026-12-27"
     }
   }
 }

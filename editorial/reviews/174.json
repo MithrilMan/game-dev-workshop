@@ -27,7 +27,14 @@
       "status": "verified",
       "reason": "Bounce changes how high sparks return from the floor. The single CPU simulation isolates rebounds from the emission rate.",
       "version": 1,
-      "fingerprint": "2ab3df4afe33755e6d1ea49090a57786a52633aa3123772d13318a53f80df3dc",
+      "fingerprint": "0246486103c35a7aa99c7438c9f1eb6056835d72a31ae469fe174b7210355eaf",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Unity’s collision module distinguishes bounce, speed loss and lifetime loss. Godot explains why GPU particle collision requires a representation of environmental geometry.",
+      "version": 1,
+      "fingerprint": "6fba24c7ec476e08f2d22be7f6e8c3d9a4e7111ca02d8dc9587fa629d79364cf",
       "reviewed": "2026-12-27"
     }
   }

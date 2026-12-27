@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "844a345f7b1abae47677a3767a91e457e6408f50056641d4130c348d46979f39",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "GPU Gems 2 chapter 16 explains scattering along the view path. Epic’s aerial perspective and height fog controls give practical context for distance-dependent color and contrast changes.",
+      "version": 1,
+      "fingerprint": "73336a3f84ab72e231a1d828c794512b9b23e5a253fb5b3f786ad6e77ccdcdc4",
+      "reviewed": "2026-12-27"
     }
   }
 }

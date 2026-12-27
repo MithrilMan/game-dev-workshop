@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "60f44bef27cb6bcd6c1a06575bbe09e2aeea1273195ee0b87d23c3c693451a14",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Riot’s Clarity in League discusses matching visual effects to hitboxes. Microsoft’s contrast guidance explains foreground visibility. The growing countdown is an illustrative design choice.",
+      "version": 1,
+      "fingerprint": "48860c4bd8a18151a17ccf41765d7a6832dcaf26346226b47477aa5669232207",
+      "reviewed": "2026-12-27"
     }
   }
 }

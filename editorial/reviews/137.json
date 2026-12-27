@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "5c7bba12606495d5e163a3cb75563f44c511a9985997bcc78e091e010e597720",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Mesh Distance Fields describes nearest-surface distances. Its DFAO guide explains movable skylight occlusion from mesh volumes, including rigid geometry outside the camera view.",
+      "version": 1,
+      "fingerprint": "87f1dea1be209058559e8ae1a4c3f9e11bc30316fff5eafdb62df80099dfbfba",
+      "reviewed": "2026-12-27"
     }
   }
 }

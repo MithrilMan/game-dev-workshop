@@ -22,6 +22,13 @@
       "version": 1,
       "fingerprint": "02122ef36f5c7742bbf42082422df2bd9c16f4b3ddcd06df215e88594b410778",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Blender's Freestyle Line Set separates silhouettes, creases and visibility rules. Valve supplies the art direction behind selective detail. The hatched sphere illustrates one possible mark style.",
+      "version": 1,
+      "fingerprint": "6487bc47d0a898ed65effbfde458cbc1a8aad4c231a2651db9f44d1fb89832e7",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "317dbc2ab94553f248298c1486ae46b7849f7a7e1e178b9e10bbb99d6a555900",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Cavity Maps section identifies short trace distances for fine recesses. Blender’s AO node describes localized weathering, and Render Baking covers storing the result.",
+      "version": 1,
+      "fingerprint": "6d56fe9e9897d4160691ce3b67ce49c995985ecb62b2b2857ad6ffc3641d2b3e",
+      "reviewed": "2026-12-27"
     }
   }
 }

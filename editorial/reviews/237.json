@@ -15,6 +15,13 @@
       "version": 1,
       "fingerprint": "16a480a85778c703c321769e3a8f5e45133536033581da06c365f859f1d2eb03",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "The Academy’s system overview identifies input and output transforms. Epic’s ACES Filmic Tonemapper section shows one engine application, narrower in scope than the whole color workflow.",
+      "version": 1,
+      "fingerprint": "cb4192bef258ed9ecbe85a6e389de1839cfbe01b202d408f78c138e92a7c049d",
+      "reviewed": "2026-12-27"
     }
   }
 }

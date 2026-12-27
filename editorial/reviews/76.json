@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "837b12c286f2af4e800a68eb6337cfd126dee0e0c5c6d010c6ce29e15477c206",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Unity's TerrainData.SetHeights covers writing a sample region and the cost of updating terrain detail. Epic's world position offset and render target references contrast image-driven vertex motion with changing terrain data.",
+      "version": 1,
+      "fingerprint": "c27c96a933455a274f24218c23b1ccd2bcf6e5ba56f263f6c1d2651bb59a9322",
+      "reviewed": "2026-12-27"
     }
   }
 }

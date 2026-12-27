@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "a08a2c803ebf3ae579bbf30b90c565bf9fd1f7c0de19e43144f0772cd361ba0d",
       "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic’s Ray Marching the Cloud Volume and shadow-map discussion cover sampling and lighting cost. The Nubis Cubed lighting presentation adds a production example of voxel cloud detail and ray-march cost.",
+      "version": 1,
+      "fingerprint": "93e4ce376728b8e568bc6b43bcb3630f6adc9bdfa25403841429cc174629b0ca",
+      "reviewed": "2026-12-27"
     }
   }
 }

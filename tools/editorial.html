@@ -119,33 +119,35 @@
     }
   </style>
   <body>
-    <b>GAME DEV WORKSHOP / EDITORIAL</b>
-    <h1>Editorial inventory</h1>
-    <p>
-      Open an entry for evidence and file paths. The inventory records available formats separately from
-      quality decisions. <a href="coverage.json">View JSON</a>
-    </p>
-    <form onsubmit="return false">
-      <label>Title, alias or ID<input type="search" id="query" /></label
-      ><label
-        >Topic<select id="topic">
-          <option value="">All topics</option>
-        </select></label
-      ><label
-        >Format<select id="format">
-          <option value="">All formats</option>
-        </select></label
-      ><label
-        >Criterion<select id="field">
-          <option value="">Any criterion</option>
-        </select></label
-      ><label
-        >Status<select id="status">
-          <option value="">Any status</option>
-        </select></label
-      ><button type="reset">Reset</button>
-    </form>
-    <p id="count" role="status"></p>
+    <header>
+      <b>GAME DEV WORKSHOP / EDITORIAL</b>
+      <h1>Editorial inventory</h1>
+      <p>
+        Open an entry for evidence and file paths. The inventory records available formats separately from
+        quality decisions. <a href="coverage.json">View JSON</a>
+      </p>
+      <form onsubmit="return false">
+        <label>Title, alias or ID<input type="search" id="query" /></label
+        ><label
+          >Topic<select id="topic">
+            <option value="">All topics</option>
+          </select></label
+        ><label
+          >Format<select id="format">
+            <option value="">All formats</option>
+          </select></label
+        ><label
+          >Criterion<select id="field">
+            <option value="">Any criterion</option>
+          </select></label
+        ><label
+          >Status<select id="status">
+            <option value="">Any status</option>
+          </select></label
+        ><button type="reset">Reset</button>
+      </form>
+      <p id="count" role="status"></p>
+    </header>
     <main></main>
     <script>
       const { rubric, rows } = __WORKSHOP_INVENTORY__
