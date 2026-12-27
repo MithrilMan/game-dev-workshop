@@ -4,9 +4,9 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A four-sample tally explains the ideal linear resolve. The cable and cutout leaf show which edges standard geometric coverage can miss.",
+      "reason": "The cable example explains geometric sample coverage. The last paragraph asks what happens inside a leaf card and the new related entry opens that specific case.",
       "version": 1,
-      "fingerprint": "38626092975ce47f9dc4441b3439748663405e54895813ec64dc54c2ca448550",
+      "fingerprint": "a9ed68d987f6474646179d7d7491b5173fe95a2129be136e4c15edc972816994",
       "reviewed": "2026-12-27"
     },
     "diagram": {
@@ -25,9 +25,9 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL’s Multisampling example distinguishes covered subsamples from per-primitive shading and discusses depth storage. Epic’s MSAA section specifies where geometry-edge smoothing helps.",
+      "reason": "LearnOpenGL explains subsample coverage and shared shading. Epic distinguishes geometry aliasing from material aliasing. Checked the new link to the separately sourced alpha-mask lesson.",
       "version": 1,
-      "fingerprint": "c1dee3b57eaf1816336eb3d316b00dd14fe67faf1e7c1cc61a98dcfa094b5cd9",
+      "fingerprint": "460ef61cd49c3893c4de281725e9513ddb1a0cd69edbc7f113a8a7cd990c7178",
       "reviewed": "2026-12-27"
     },
     "artwork": {

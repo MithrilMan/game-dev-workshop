@@ -1,4 +1,6 @@
 {
+  "https://learn.microsoft.com/en-us/windows/win32/direct3d11/d3d10-graphics-programming-guide-blend-state#alpha-to-coverage": {"checked":"2026-12-27","method":"http"},
+  "https://registry.khronos.org/OpenGL/specs/es/3.0/es_spec_3.0.pdf#page=187": {"checked":"2026-12-27","method":"web"},
   "https://advances.realtimerendering.com/s2023/Nubis%20Cubed%20%28Advances%202023%29.pdf": {"checked":"2026-12-27","method":"http"},
   "https://blog.selfshadow.com/publications/blending-in-detail/index.html": {"checked":"2026-12-27","method":"http"},
   "https://brendankeesing.com/blog/fog_of_war/": {"checked":"2026-12-27","method":"http"},

@@ -4,9 +4,9 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The grid illustrates depth visibility. A four-sample example shows how filtering before a cutoff can erase stems and change canopy coverage.",
+      "reason": "The threshold and distant stem examples still teach binary coverage. The new link opens the complementary multisample technique for the leaf edge.",
       "version": 1,
-      "fingerprint": "cb441718012d80f99b9a853ccd7b714a70b34bf899d7d7842c4ad652db9bf4c3",
+      "fingerprint": "3bcfdde8aef8d722312bf2f410ea3f7f20c56b02f2485e22c7efdc6b4a7ba433",
       "reviewed": "2026-12-27"
     },
     "diagram": {
@@ -25,9 +25,9 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's Masked and Opacity Clip sections explain discarded fragments and the distinction from translucency. Godot's ALPHA_SCISSOR_THRESHOLD supplies a matching shader control.",
+      "reason": "Epic’s Masked and Opacity Mask Clip Value sections and Godot’s ALPHA_SCISSOR_THRESHOLD describe the binary test. The new related lesson cites the separate coverage operation.",
       "version": 1,
-      "fingerprint": "9512ec6120375de4f372feb82349b0684f5cb7289ececf4e11e02390a9ef0aeb",
+      "fingerprint": "6b42e6f986fc3c31b2fdea038d84b10b8be937881bf7d634a7156a2abaa0c460",
       "reviewed": "2026-12-27"
     },
     "interaction": {

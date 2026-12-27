@@ -24,6 +24,7 @@ const studies = {
 const redirections = { '/indice/': '/browse/', '/salvati/': '/saved/' }
 const entries = []
 const shortNames = [
+  'A2C',
   'NPR',
   'SubD',
   'PBR',
