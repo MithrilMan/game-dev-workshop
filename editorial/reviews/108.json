@@ -1,0 +1,34 @@
+{
+  "id": 108,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Tracks bead spacing under steepness and explains the inverse position problem for buoyancy on a horizontally displaced surface.",
+      "version": 1,
+      "fingerprint": "32b8ae1bf18f3d2202d6089e353ade6b92184e03359613b1c3503a9d3e608806",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The initial samples overlay the reference profile. Full steepness bunches the markers into narrow crests and widens the troughs.",
+      "version": 1,
+      "fingerprint": "a2ef8094e81bb0b0e81086a47265d27a68d3bc8e85b1ba2692fd8d2e017f07ea",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Backlit foreground waves show steep tips and broad troughs against the sky, with the smaller crests still readable at phone width.",
+      "version": 1,
+      "fingerprint": "b87a8a8b29018833d2a0269efed8f85421cece7a4da41f7485823463c07771fe",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The phase control changes the marked point and the steepness control visibly compresses the grid near crests.",
+      "version": 1,
+      "fingerprint": "cebeee7b359218abfe96ec11dd39402babaffc4474e268024cdc472f1eb1a3f0",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

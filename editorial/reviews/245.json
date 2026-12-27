@@ -1,0 +1,20 @@
+{
+  "id": 245,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The triangle is explained as a chromaticity slice. Three saturated swatches show why smooth compression protects neighboring colors at the expense of peak saturation.",
+      "version": 1,
+      "fingerprint": "b366e4b3b1fbbe506a7703a4baf5cf422a2a8bd029f8e0bc96efad2ff59cca43",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "All seven colored points are visible outside the reference triangle. Each has a counterpart within the same triangle after compression.",
+      "version": 1,
+      "fingerprint": "2a0fecaf531cd3553e2b1660046bb53bb16970beff48d2f6938456d6c41fdb35",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

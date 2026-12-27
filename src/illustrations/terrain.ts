@@ -84,9 +84,9 @@ export const terrainPlates: Plates = {
           2.4,
         ),
       ) +
-      dot(120, 19, 6, G) +
-      dot(40, 114, 6, V) +
-      dot(200, 114, 6, V),
+      dot(120, 19, 6, hue(267 - 126 * p)) +
+      dot(40, 114, 6, hue(267)) +
+      dot(200, 114, 6, hue(267)),
     'Paint weight',
   ),
   63: pic(
@@ -113,8 +113,8 @@ export const terrainPlates: Plates = {
           33 + 35 * x + (b ? 15 * p * (noise(i) - 0.5) : 0),
           35 + y * 35,
           oval(0, 0, 12, 6, G) + dot(7, 6, 4, C),
-          b ? 0.6 + 0.54 * noise(4 * i) : 1,
-          b ? noise(i + 2) * 360 : 0,
+          b ? 1 + p * (0.54 * noise(4 * i) - 0.4) : 1,
+          b ? p * noise(i + 2) * 360 : 0,
         ),
       ),
     'Jitter',
@@ -189,7 +189,7 @@ export const terrainPlates: Plates = {
       terrain(mountain, S) +
       (b
         ? loop(49, (i) =>
-            Math.abs(mountain(i + 2) - mountain(i + 1)) < 0.4 + p * 5
+            Math.abs(mountain(i + 2) - mountain(i)) / 2 < 0.4 + p * 6.1
               ? line(20 + i * 4, mountain(i + 1), 24 + i * 4, mountain(i + 2), W, 5)
               : '',
           )
@@ -317,7 +317,7 @@ export const terrainPlates: Plates = {
   78: pic(
     'Placement rules',
     'Generated clearing',
-    'The seed changes tree locations while the route and destination stay clear.',
+    'The seed changes where the trees grow. Their roots stay clear of the winding route.',
     (b, p) =>
       winding(0) +
       loop(49, (i) => {
@@ -408,7 +408,7 @@ export const terrainPlates: Plates = {
     'Mud fills low joints first. The tall stones remain visible longer.',
     (b, p) =>
       loop(8, (i) => rect(24 + 24 * i, 46 + 14 * sin(i), 22, 64 - 14 * sin(i), S, 6)) +
-      (b ? rect(21, 113 - p * 81, 198, p * 81, '#a76540') : alpha(p, rect(21, 36, 198, 77, '#a76540'))),
+      (b ? rect(21, 113 - p * 81, 198, p * 81, '#a76540') : alpha(p, rect(21, 32, 198, 81, '#a76540'))),
     'Mud level',
   ),
   86: pic(
@@ -517,7 +517,7 @@ export const terrainPlates: Plates = {
   93: pic(
     'Red and green channels',
     'Decoded flow',
-    'Red carries horizontal direction and green carries vertical direction. The vectors curve around the island.',
+    'Red carries horizontal direction and green carries vertical direction. The vectors circle the center.',
     (b) =>
       grid(10, 5, (i, j) => {
         const x = i - 4.5,
@@ -550,15 +550,19 @@ export const terrainPlates: Plates = {
   96: pic(
     'Object in view',
     'Missing screen data',
-    'Pan the view past the tall object. The surface remains visible but its reflected source can leave the frame.',
+    'Pan the white frame down. As the tree leaves the view, its reflection loses the matching pixels even though the water stays in view.',
     (b, p) => {
-      const x = 57 + (b ? 125 * p : 0)
+      const top = 7 + (b ? 41 * p : 0)
+      const visible = Math.max(0, 42 - top)
       return (
-        rect(x, 16, 87, 111, D) +
-        line(15, 88, 225, 88, C) +
-        tree(92, 88, 1.5, x > 92 ? S : G) +
-        (x < 92 ? alpha(0.6, group(92, 88, tree(0, 0, 0.8), 1, 180)) : '') +
-        path('M' + x + ' 16h87v111h-87Z', W, 1)
+        rect(15, 54, 210, 82, '#21495e') +
+        line(15, 54, 225, 54, C) +
+        oval(120, 42, 44, 4, '#466463') +
+        tree(120, 42, 0.66) +
+        alpha(0.7, group(120, 66, tree(0, 0, 0.66), 1, 180)) +
+        rect(80, 66 + visible, 80, 33, '#21495e', 0) +
+        alpha(0.67, rect(15, 0, 210, top, B, 0) + rect(15, top + 88, 210, 140 - top - 88, B, 0)) +
+        path('M25 ' + top + 'h190v88h-190Z', W, 1.5)
       )
     },
     'Pan',
@@ -584,15 +588,26 @@ export const terrainPlates: Plates = {
   99: pic(
     'Probe volumes',
     'Blended reflection',
-    'As the sphere crosses the doorway it samples the neighboring probe, mixing the two room colors.',
-    (b, p) =>
-      rect(15, 17, 105, 106, '#623a2e') +
-      rect(120, 17, 105, 106, '#253f69') +
-      gem(39, 44, 0.64, O) +
-      gem(199, 44, 0.64, C) +
-      (b
-        ? sphere(50 + 140 * p, 86, 29, 'rgb(' + (243 - 170 * p) + ',145,' + (74 + 169 * p) + ')')
-        : dot(67, 70, 48, O, 1.5) + dot(173, 70, 48, C, 1.5)),
+    'Follow the white marker across the two probe volumes. The sphere blends room colors only where the boxes overlap.',
+    (b, p) => {
+      const x = 50 + 140 * p
+      const weight = Math.max(0, Math.min(1, (x - 90) / 60))
+      const mix =
+        'rgb(' + (255 - 169 * weight) + ', ' + (190 + 32 * weight) + ', ' + (102 + 114 * weight) + ')'
+      return (
+        rect(15, 17, 105, 106, '#623a2e', 0) +
+        rect(120, 17, 105, 106, '#253f69', 0) +
+        gem(39, 44, 0.64, O) +
+        gem(199, 44, 0.64, C) +
+        (b
+          ? sphere(x, 86, 29, mix)
+          : path('M20 24H150V111H20Z', O, 2) +
+            path('M90 30H220V117H90Z', C, 2) +
+            alpha(0.16, rect(90, 30, 60, 81, W, 0)) +
+            line(50, 86, 190, 86, W, 1) +
+            dot(x, 86, 6, W))
+      )
+    },
     'Object position',
   ),
   100: pic(
@@ -637,14 +652,14 @@ export const terrainPlates: Plates = {
   ),
   103: pic(
     'Shallow path',
-    'Longer path',
+    'Adjustable path',
     'The red channel loses energy faster along this path. More blue survives at depth.',
     (b, p) =>
       rect(10, 8, 220, 124, '#163a53') +
       loop(3, (i) =>
         loop(40, (j) =>
           alpha(
-            Math.exp(-j * (b ? p : 0.1) * [0.12, 0.052, 0.02][i]),
+            Math.exp(-j * (b ? 0.1 + 0.9 * p : 0.1) * [0.12, 0.052, 0.02][i]),
             rect(19 + j * 5, 30 + i * 32, 5.1, 13, [R, G, '#76baff'][i], 0),
           ),
         ),
@@ -659,7 +674,7 @@ export const terrainPlates: Plates = {
       line(15, 70, 225, 70, O, 4) +
       (b
         ? loop(
-            1 + Math.floor(13 * p),
+            Math.round(14 * p),
             (i) =>
               arrow(28 + i * 13, 70, 55 + i * 13, 70 + (i % 2 ? -1 : 1) * (14 + noise(i) * 40), C, 1.4) +
               dot(28 + i * 13, 70, 3, W),

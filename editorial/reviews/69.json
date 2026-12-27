@@ -1,0 +1,34 @@
+{
+  "id": 69,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The slope limit connects a numerical cosine test to visible ledges. The upside-down shelf example distinguishes angle, altitude, shelter and normal detail.",
+      "version": 1,
+      "fingerprint": "0a1ec9bcb8fba8e5db09df691acf945b64f2ee5329083cbe039f9e4bed63b0b3",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The strictest mask leaves thin white marks on both low plains and the summit. With increasing slope tolerance the bands extend until they meet across the steep flanks.",
+      "version": 1,
+      "fingerprint": "b9352f9e8c5d91bb3ffa6d61e838b22a0d5676068075c49db367a0ae69b9fc26",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Several bright snow shelves at different heights are interrupted by dark vertical cliffs. The repeating change in slope remains clear at phone width.",
+      "version": 1,
+      "fingerprint": "caaea7013308ca582b13cfa19d7e2c955ff722d2d35efd5cc8206be47d38cca2",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "A restrictive slope test leaves the hills bare. Opening it admits snow down the steep flanks.",
+      "version": 1,
+      "fingerprint": "b5a25f19f3fd434f27b822232f0584870dce659867e844d1a5389fa8fa9eaead",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

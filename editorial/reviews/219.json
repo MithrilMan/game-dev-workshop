@@ -1,0 +1,27 @@
+{
+  "id": 219,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The sword experiment separates blur strength from plane selection. A moving subject explains how focus targeting influences gameplay.",
+      "version": 1,
+      "fingerprint": "8a2fe12dd6e3cc332aa180d61d956d5f79e26668bcf774d07a0dbcd7387bea4b",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Engraving stays legible on the ivory knight between the soft near piece and the defocused black pieces behind. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "version": 1,
+      "fingerprint": "5c6d3f15e08239945925ee812a4251c5d1153a1632729a3f5c9f51a397224eb2",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Selecting near and far transfers detail from the stone foreground to the distant pillars. The three available focus distances and interpolated blur are disclosed.",
+      "version": 1,
+      "fingerprint": "a127f438075251e54350d642edae6de9cc27720543bd2b72c62954fc163f865b",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

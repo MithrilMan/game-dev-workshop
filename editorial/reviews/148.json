@@ -1,0 +1,27 @@
+{
+  "id": 148,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Distinguishes the drawing’s gradual rotations from linear position blending, with a half-turn example that explains volume collapse.",
+      "version": 1,
+      "fingerprint": "cc1908af048fdc314ba4d119e53d72fbfae18537fb734d4a7ae9534803da57f2",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The two straight rows coincide at rest. With the elbow bent, violet points stay on the upper arm and cyan points rotate with the forearm across graded weights.",
+      "version": 1,
+      "fingerprint": "b31154999113ca6162377e9b8f4f4501e5b8702b948af1fb4612deb84b9c3dd3",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Elbow bend reveals how different weights follow each bone. The lesson explicitly distinguishes the drawn progression of angles from linear blending of transformed positions.",
+      "version": 1,
+      "fingerprint": "d9e2edc9140bcbafe5e450d37d20193c5d654830c55c1af071a4b48830278e9b",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

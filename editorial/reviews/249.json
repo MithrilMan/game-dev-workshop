@@ -1,0 +1,27 @@
+{
+  "id": 249,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A single-facet thought experiment explains distribution, Fresnel and masking. A turning buckle shows why a rough highlight can grow wider without gaining energy.",
+      "version": 1,
+      "fingerprint": "3465f07f3e4ba366e4948889c7903aebf877f839cd976ccfe022a98b0483ad17",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Equal incoming directions strike three facets with matching normals. The outgoing gold arrows mirror them about those normals, unlike the neighboring tilted facets.",
+      "version": 1,
+      "fingerprint": "5708e9d26d2810cd6aacd1fda144b31708d850dd928462bfb822bb1226930786",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The painted diffuse piece becomes reflective metal at full metalness. The fixed reference separates the material change from a lighting change.",
+      "version": 1,
+      "fingerprint": "5a1b713d709e3f278cbc59da168cea0b72031cffca0e49a2981d2729c1a4eff3",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

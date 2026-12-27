@@ -1,0 +1,20 @@
+{
+  "id": 19,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The ring and cross example identifies independent cues. A minimap test checks size, shape conflicts and whether palette settings reach every representation.",
+      "version": 1,
+      "fingerprint": "9512cc11190637f5289a3bc89145d17ab27f58f03f17a0e6e38991a561b47c8c",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The two similar disks gain a ring and a cross with strong lightness contrast, offering a distinction that survives without hue.",
+      "version": 1,
+      "fingerprint": "11f5b6b7481874f5c091a8323638dd41d73dd83d5a51f4d6ca7b225d994b118b",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

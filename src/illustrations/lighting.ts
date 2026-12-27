@@ -63,7 +63,7 @@ const portal = (light: number) =>
 const paths = (n: number) =>
   loop(n, (i) =>
     path(
-      'M23 56L' + (97 + noise(i) * 74) + ' 115L199 ' + (28 + noise(i + 9) * 64) + 'L61 23',
+      'M23 56L' + (97 + noise(i) * 74) + ' 115L187 ' + (28 + noise(i + 9) * 64) + 'L61 23',
       i % 2 ? O : C,
       1.35,
     ),
@@ -80,21 +80,26 @@ const cast = (w: number, h = 60) => {
   return (
     base +
     source(w) +
-    rect(94, h, 52, 7, S) +
+    rect(94, h - 1.5, 52, 3, S) +
     loop(2, (i) => {
       const k = i ? 1 : -1
       return (
         line(120 + (k * w) / 2, 20, 120 + k * (edge - a), h + 52, O, 1) +
-        line(120 - (k * w) / 2, 20, 120 + k * (edge + a), h + 52, O, 1)
+        line(120 - (k * w) / 2, 20, 120 + k * (edge + a), h + 52, O, 1) +
+        dot(120 + k * 26, h, 2.5, W)
       )
     }) +
-    soft(a * 0.55, rect(120 - edge, h + 49, 2 * edge, 7, B))
+    // Nested strips increase coverage linearly from the outer ray to the umbra.
+    loop(28, (i) => {
+      const radius = edge + a * (1 - (2 * i + 1) / 28)
+      return alpha(1 / (28 - i), rect(120 - radius, h + 52, 2 * radius, 10, '#050510', 0))
+    })
   )
 }
 export const lighting: Plates = {
   111: pic(
     'Door closed',
-    'Moving emitter contribution',
+    'Indirect spill',
     'Open the door to extend the warm spill into the shaded room. Indirect lighting changes even on the side wall.',
     (b, p) => portal(b ? p : 0) + (b ? alpha(p, soft(8, rect(27, 52, 41, 56, '#b67753'))) : ''),
     'Door opening',
@@ -139,11 +144,13 @@ export const lighting: Plates = {
     (b, p) =>
       enclosure +
       lamp(83, 13, 5) +
-      sphere(93, 92, 23, b ? '#49689e' : D, 0.05) +
+      sphere(93, 92, 23, D, 0.05) +
       (b
         ? alpha(
             p,
-            loop(5, (i) => arrow(173 + 10 * i, 19, 108 + i * 9, 85, C)) + soft(6, oval(128, 107, 51, 7, C)),
+            sphere(93, 92, 23, '#49689e', 0.05) +
+              loop(5, (i) => arrow(173 + 10 * i, 19, 108 + i * 9, 85, C)) +
+              soft(6, oval(136, 107, 51, 7, C)),
           )
         : ''),
     'Sky intensity',
@@ -183,15 +190,19 @@ export const lighting: Plates = {
   119: pic(
     'First hit',
     'Light exchange',
-    'Several surfaces exchange energy. Additional bounces reach the dark ceiling above the partition.',
+    'Light reflected by the left wall reaches the ceiling. From there it can illuminate the far side of the partition.',
     (b) =>
-      wallScene() +
-      rect(36, 15, 161, 10, S) +
-      lamp(39, 44) +
+      floor +
+      rect(24, 18, 12, 98, W) +
+      rect(24, 12, 193, 9, S) +
+      rect(112, 52, 12, 64, V) +
+      lamp(86, 90) +
       (b
-        ? path('M39 44L141 114 187 45 131 26 74 115', V, 2) + alpha(0.4, soft(9, rect(74, 19, 103, 10, V)))
+        ? arrow(36, 66, 167, 21, O) +
+          arrow(167, 21, 124, 92, O) +
+          alpha(0.55, soft(7, rect(146, 14, 43, 10, O) + rect(121, 71, 8, 41, O)))
         : '') +
-      arrow(39, 44, 141, 114, O),
+      arrow(86, 90, 36, 66, O),
   ),
   120: pic(
     'Light baked here',
@@ -376,7 +387,7 @@ export const lighting: Plates = {
         ? loop(23, (i) => {
             const a = ((i + 1) * pi) / 24,
               r = 78 * sin(a),
-              hit = cos(a) * r > 29,
+              hit = cos(a) * 81 > 29,
               l = hit ? 29 / cos(a) : r
             return line(112, 115, 112 + cos(a) * l, 115 - sin(a) * l, hit ? O : C, 2)
           })
@@ -392,20 +403,21 @@ export const lighting: Plates = {
   137: pic(
     'Distance samples',
     'Blocked sky directions',
-    'The clearance circles stop growing near the overhang, reducing access to skylight beneath it.',
+    'Circles touch the nearest surface. Beneath the overhang the roof limits clearance and blocks the upward rays.',
     (b) =>
       enclosure +
       loop(5, (i) => {
-        const x = 64 + 32 * i
+        const x = 64 + 31 * i,
+          roof = Math.hypot(Math.max(0, x - 144), 57 - 34)
         return b
           ? arrow(x, 113, x, x < 144 ? 35 : 14, x < 144 ? O : C)
-          : dot(x, 96, Math.min(35, x - 49), C, 1)
+          : dot(x, 57, Math.min(roof, x - 49, 116 - 57), C, 1) + dot(x, 57, 2, W)
       }),
   ),
   138: pic(
     'Geometric normal',
     'Bent normal',
-    'Average the open directions. The dominant light direction tilts away from the obstruction.',
+    'Average the open directions. The resulting direction tilts away from the obstruction.',
     (b) => floor + occluder + fan(16, 75, true) + arrow(112, 115, b ? 69 : 112, 33, O, 4),
   ),
   139: pic(
@@ -441,10 +453,20 @@ export const lighting: Plates = {
     (b) =>
       poly(19, 70, 10, 3, W, 90) +
       path('M32 68L222 12V128L32 72Z', S, 1) +
-      loop(19, (i) => {
-        const x = b ? 32 + 190 * (i / 19) ** 2 : 32 + i * 10,
-          h = (x - 32) * 0.29
-        return line(x, 70 - h, x, 70 + h, b ? [C, V, O][Math.floor(i / 7)] : S, 2)
+      loop(18, (i) => {
+        const band = Math.floor(i / 6),
+          w = b ? [5, 10, 100 / 6][band] : 190 / 18,
+          x = b ? [32, 62, 122][band] + w * (i % 6) : 32 + w * i,
+          h = (x + w - 32) * 0.29,
+          c = b ? [C, V, O][band] : S
+        return (
+          line(x + w, 70 - h, x + w, 70 + h, c, 1.4) +
+          loop(Math.floor(h / w + 0.5), (j) => {
+            const y = (j + 0.5) * w,
+              start = Math.max(x, 32 + y / 0.29)
+            return line(start, 70 - y, x + w, 70 - y, c, 1) + line(start, 70 + y, x + w, 70 + y, c, 1)
+          })
+        )
       }),
   ),
   142: pic(
@@ -463,7 +485,7 @@ export const lighting: Plates = {
     'At contact',
     'Raised blocker',
     'The same source produces a broader penumbra as the object lifts away from the ground.',
-    (b, p) => base + patch(b ? 11 * p : 1, 52, 139) + box(111, 88 - (b ? 55 * p : 0), 1.1),
+    (b, p) => base + patch(b ? 1 + 10 * p : 1, 52, 139) + box(111, 88 - (b ? 55 * p : 0), 1.1),
     'Separation',
   ),
   144: pic(
@@ -500,15 +522,15 @@ export const lighting: Plates = {
   146: pic(
     'One visibility ray',
     'Sampled light area',
-    'The blocker stops orange rays. Green rays reaching the source contribute partial illumination.',
+    'The blocker stops orange rays. Turquoise rays reach the source. The fraction that arrive estimates visibility.',
     (b, p) =>
       floor +
       source(146) +
       rect(105, 60, 30, 8, V) +
       loop(b ? Math.round(p * 20) + 2 : 1, (i) => {
         const x = b ? 50 + (140 * i) / (Math.round(p * 20) + 1) : 120,
-          hit = Math.abs(x - 120) < 32
-        return line(120, 114, hit ? 120 + (x - 120) * 0.5 : x, hit ? 67 : 22, hit ? O : C, 1.6)
+          hit = Math.abs(x - 120) <= 30
+        return line(120, 114, hit ? 120 + (x - 120) * 0.5 : x, hit ? 68 : 22, hit ? O : C, 1.6)
       }),
     'Ray count',
   ),

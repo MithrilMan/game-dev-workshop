@@ -1,0 +1,34 @@
+{
+  "id": 38,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Separate controls for source size and reflection weight demonstrate two ways a highlight changes. A curved panel example connects highlight motion to surface orientation.",
+      "version": 1,
+      "fingerprint": "73b62a9b27ecd7123c0564f924c7308a907331131714904a0aa3ebbd35fe0493",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The same concentrated light mark lengthens into an oblique strip on the right while both circular profiles retain the same radius.",
+      "version": 1,
+      "fingerprint": "6e38171fa10dab5def74ee032639f6cce75c59ab2bda0a98de13cf3396c2e946",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Bent window bars remain distinct on the unmarked upper right of the purple helmet, giving the dome a readable curve at phone size.",
+      "version": 1,
+      "fingerprint": "3efdb7794cc0ff2ddab258380e72541f0bfc2a55d9492ff919bfdc4a2987d4b0",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The specular control introduces a concentrated pale glint on dark purple ceramic at the same light angle.",
+      "version": 1,
+      "fingerprint": "3c583527a9256e203814ab9372faa1ff839d36d5f90f994a2fc5e49e84389339",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

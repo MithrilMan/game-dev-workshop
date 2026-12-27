@@ -1,0 +1,34 @@
+{
+  "id": 37,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The fixed and adjustable studio pieces isolate roughness. Comparing reflected window edges explains why highlight size alone is ambiguous.",
+      "version": 1,
+      "fingerprint": "16458ab15a2a2ff667ebb52a66e5b5b6fc8dcfb5dc968143a839eda33fe8b068",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The compact glint spreads and loses its bright center as roughness rises. The reference glint and the round silhouette stay fixed.",
+      "version": 1,
+      "fingerprint": "c38b9dff375e4cf76161a7ccc9ab7148eda64545330e4ad70e192fc679f2f348",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Window bars are sharp on the first sphere, merge into soft strips on the second and disappear into broad light on the third at 320 px.",
+      "version": 1,
+      "fingerprint": "6fd8a8b7d36cc5e60da8a5292be117430d9dd955c47d30d962ff9a35ee8ecc35",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The broadest setting removes the resolved reflections from both head and base on the right, isolating roughness from the light direction.",
+      "version": 1,
+      "fingerprint": "9527b62c6db6e6c43f893d97f6e5017c582435752c84d531979c6288cda18160",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": 62,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A diagonal flip demonstrates why vertex placement limits brush precision. The triangle experiment separates stored weights from resulting material appearance.",
+      "version": 1,
+      "fingerprint": "766ac220c9593ec5737c8352feccca77ba41ad41cd7240b0978ba442ba48a529",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "All three corners match the uniform purple fill at zero. The changing top vertex drives a gradient toward the two unchanged purple base vertices.",
+      "version": 1,
+      "fingerprint": "e76d6d762f72285d2e728c65d0687b1a291fbaa812f5e5260aa2b225a788807e",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The top vertex drives the gradient while the base stays fixed. The worked midpoint prediction explains the displayed hues as weights and shows why additional vertices matter.",
+      "version": 1,
+      "fingerprint": "ee6e9567a60ebd2b807cf750d64b097f994b1609ea5184ce12ed792a903fa031",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

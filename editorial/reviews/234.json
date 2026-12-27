@@ -1,0 +1,27 @@
+{
+  "id": 234,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A neutral reference table and a cross-channel example distinguish 1D curves from a color cube. The fog and paint example demonstrates the limits of color-only grading.",
+      "version": 1,
+      "fingerprint": "48e80ae97a632036c8ee00b4cb7ea7452c73bc0c9aff3a2dc2c8c5c80c922913",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The color grids match at zero grade. At full strength the cyan and green columns shift together while all swatches retain their grid positions.",
+      "version": 1,
+      "fingerprint": "15ae20ac0b4a7013d2cae41a9fcea18b43f2b3b5dc6d7dc62b6cf6c5a1eb1473",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Grade amount moves corresponding palette cells away from the identity mapping. The text explains the full lookup cube and why a color-only transform cannot protect a matching warning stripe.",
+      "version": 1,
+      "fingerprint": "0734e21acc7ed10ccf8eb527a862f9abf089700ee10b52f91967f93efae89ce7",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

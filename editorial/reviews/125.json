@@ -1,0 +1,20 @@
+{
+  "id": 125,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A linear-value example demonstrates why display whites can differ as light sources, followed by a two-sphere inspection.",
+      "version": 1,
+      "fingerprint": "d8b21009feccda8077c7f43f1315644f4993006c12799e18337dc517dce62712",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Both white centers read 1.0 after clipping. The radiance values distinguish the lamp at 16.0 from the unchanged paper at 1.0.",
+      "version": 1,
+      "fingerprint": "8e26276c2c64a6b25bbccb76fdd003399cef4348778a591857fe43696f155ce2",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

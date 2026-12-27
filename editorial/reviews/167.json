@@ -1,0 +1,34 @@
+{
+  "id": 167,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The two swept radii explain chord error, while age marks and tick spacing distinguish sampling gaps from strip orientation.",
+      "version": 1,
+      "fingerprint": "9fc5d4804672aa3196261b6b875f98dec54fca20d88460ff7c50c9e4081691c0",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The coarse strip connects three crossbars with visible corners. Dense samples preserve the end poses while tracing smoother inner and outer arcs.",
+      "version": 1,
+      "fingerprint": "966d8e849d65d6ffabcd720d86196b665e42bb632cde3e5abf3710b935759dc5",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The cyan arc meets the weapon and curves across the foreground. Its path remains distinct from the pose and surrounding scenery at 320 px.",
+      "version": 1,
+      "fingerprint": "77c79d104c25874ff32e1c02980dd82fe5c888232e1f506d7dca2054a96eb5a8",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Samples makes the same sword arc look angular or smooth. The crossbars explain temporal sampling, and the chapter separates sparse history from an incorrectly joined strip.",
+      "version": 1,
+      "fingerprint": "eea25e94f2cf229f75733d4a85e68f214c0f742562a5f40c9caff890f81d0d59",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

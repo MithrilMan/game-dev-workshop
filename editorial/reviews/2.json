@@ -1,0 +1,27 @@
+{
+  "id": 2,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A raised spear shows why gap width at display size matters. A roof occlusion and attack windup test identity and intention separately.",
+      "version": 1,
+      "fingerprint": "45aeab73b1ff25ec335e1e2774830be69cbe1ca5f6c4311ed34c0df436face6a",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The same lance first merges with the helmet and torso, then tilts clear of both with an open strip down to the ground.",
+      "version": 1,
+      "fingerprint": "e3d75eea32edabb9003330a2adead98711aa405edf0e76b92c8c1a0300d20d93",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Moonlight separates the staff from the leading foot and leaves a clear opening under the trailing cloak at phone width.",
+      "version": 1,
+      "fingerprint": "8dfa6567834a75ab3dca96f89f1156cee44c402a4d7b459de67e4e1ca8e45d64",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": 184,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Uses background contrast, heat strength and the frame border to explain the visibility and failure modes of a localized heat distortion.",
+      "version": 1,
+      "fingerprint": "55dcb42009410311d644d2fc66eb9573039f19bd39d220db4001a6d925929cc7",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The vertical lines start straight. Full heat distorts the central lines above the vent while the outer lines remain nearly straight.",
+      "version": 1,
+      "fingerprint": "ce096f85bf5c2e182e9824ec2caab9611a0019bf902b2aa2ed07cfb587c3d8b6",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Heat strength bends the background near the vent more than at the margins. The accompanying depth and screen-edge tests identify limitations of a projected distortion.",
+      "version": 1,
+      "fingerprint": "a25adb2161fd5bc9f8a8f5b76abb8ad91601f0502671fd76cf755ea10f9dc9d1",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

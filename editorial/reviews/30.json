@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The same two yellow engines, fuselage, canopy and wing are visible at both spacing extremes. The gap beside the cargo bay grows without scaling the parts.",
+      "reason": "The separated and assembled views retain the same yellow pods, canopy, wing and fuselage. The spacing control moves the pods out along the rails on a narrow screen.",
       "version": 1,
-      "fingerprint": "fc334947ef040a9a28004317b40769e6dbec91532b3b345a75bf54a87629bbc2",
+      "fingerprint": "b465a7e99cfb9a94c891b3c9b9fc862670ff06a0e0ce634529e49b8e58d0eee4",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,23 +25,23 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The keyboard and narrow-screen slider move the pods independently of the hull. The caption identifies the simplified assembly and the gap to inspect.",
+      "reason": "The spacing slider moves the pods independently of the hull. The arrow-key extremes and reset leave the body aligned on a narrow screen.",
       "version": 1,
-      "fingerprint": "38b438dfd88dfedb664033025a41ffc531cdf434aa7190baef33fd7e3ab77a90",
+      "fingerprint": "a70e535a543c333eaa1cbcef5275e28766bd1accd0b6c6f7961b699a13829903",
       "reviewed": "2026-12-27"
     },
     "sources": {
       "status": "verified",
-      "reason": "The Adobe spider breakdown shows repurposed components. KitBash3D explains how compatible parts are built. Polycount supplies the related modular workflow.",
+      "reason": "Adobe shows how the spider reuses mechanical components. KitBash3D explains kit planning and Polycount illustrates joins and variation.",
       "version": 1,
-      "fingerprint": "dd623571eec3ea119684490dae7891dde211703c298b5074a6cf5b414aadef13",
+      "fingerprint": "3fc4581a36467318e47a69c7409ba730308d27aed0a57307f2f6f25051222c54",
       "reviewed": "2026-12-27"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The part colors have shape and position cues. Keyboard adjustment and reset are available, and the caption plus the compact and wide descriptions explain the result without motion.",
+      "reason": "Spacing is indicated by the widening hull gap as well as color. The compact and wide descriptions, keyboard endpoints and reset work at phone width with motion reduced.",
       "version": 1,
-      "fingerprint": "df2aa6aa65c5b6a0c7ec9ea29a735c77dfc3bd978c88171a29a449f12ff8b0a1",
+      "fingerprint": "1c7f07a86dac451be54f2b4bbdc29f11e7c298d0ee28f776bb8422395eb7f828",
       "reviewed": "2026-12-27"
     }
   }

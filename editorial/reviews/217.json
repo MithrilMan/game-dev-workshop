@@ -1,0 +1,27 @@
+{
+  "id": 217,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Reading a directional lobe from the light’s viewpoint clarifies forward scattering. The headlight exercise separates path, density, absorption and directionality.",
+      "version": 1,
+      "fingerprint": "29412a12eec1d691fafea6f46ed121eff466f82e54e05595842eadc12a82633d",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Minimum directionality now matches the uniform radial pattern. At maximum most ray length lies along the incident direction with a small backward response.",
+      "version": 1,
+      "fingerprint": "26282f142b628cd070d9cf0d45839eff3aa5997366eb8740a50f866f763fcbe3",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Directionality redistributes spoke length from an even circle into a forward lobe. The text defines relative scattering strength and rules out reading the spokes as physical distances.",
+      "version": 1,
+      "fingerprint": "b22048500035c10c3e8a43e15ac026442de8fe72d932c5545d8eb73c03e55268",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

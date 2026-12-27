@@ -1,0 +1,20 @@
+{
+  "id": 9,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A facial lighting exercise separates head orientation, the position of a painted mark and view response, then tests continuity across camera cuts.",
+      "version": 1,
+      "fingerprint": "d89db0dcfbf3f2919b07c121d1007c16f6771b71a8d78c14efc2651cf98e7917",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The eyes retain their spacing and smile in the second face while white catchlights and a sharply defined shadow simplify the expression.",
+      "version": 1,
+      "fingerprint": "99ce88b27e5b14d994d300991521cfbbc4bb16a5bcf61fa61b32cb72c7c0b462",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

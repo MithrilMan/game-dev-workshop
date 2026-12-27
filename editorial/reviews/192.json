@@ -1,0 +1,27 @@
+{
+  "id": 192,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Tracks the corner marker separately from the center and uses the line of action and two wheels to explain angular response.",
+      "version": 1,
+      "fingerprint": "59319848ac9d2f246b08e0b767c459b1e2e35902861c4be95f47309a1b3bbba7",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The square leaves the floor and turns in flight. Its offset dot tracks a quarter turn on landing, while its outline stays rigid and visible throughout.",
+      "version": 1,
+      "fingerprint": "2f16187c1ce84adbaa8106ba822f1d1e5ccce4601138f0246edfe0829c4ec5f4",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Time after impact lets the center and offset marker be tracked independently. The chapter identifies the prescribed arc and separates rigid rotation from solving an actual impulse.",
+      "version": 1,
+      "fingerprint": "f0a97b080f74afbb9d7e3901535acfd10d1e8477f221ff7a0a9f966051abb5d4",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

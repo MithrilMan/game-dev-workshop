@@ -1,3 +1,4 @@
+import { scenes } from '../src/worlds/lessons'
 import { coverage } from '../src/coverage'
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { entries, groups, repo, video, readings, base, type Term } from '../src/catalog'
@@ -23,6 +24,7 @@ export function exportCatalog(origin: string) {
         slider: !!plates[t.id]?.control,
         lab: !!demos[t.id],
         materialLab: !!surfaces[t.id],
+        sceneLab: !!scenes[t.id],
         art: !!t.study,
         video: !!video[t.id],
       },
@@ -53,6 +55,17 @@ export function exportCatalog(origin: string) {
         })),
       },
       materialLab: surfaces[t.id],
+      sceneLab: scenes[t.id] && {
+        ...scenes[t.id],
+        controls: scenes[t.id].controls.map(([name, min, max, initial, unit]) => ({
+          name,
+          min,
+          max,
+          initial,
+          unit,
+        })),
+        linkKey: 'scene',
+      },
       conceptArt: t.study
         ? { caption: t.study, image: site + '/studies/' + t.id + '.webp', credit: 'OpenAI ImageGen' }
         : undefined,

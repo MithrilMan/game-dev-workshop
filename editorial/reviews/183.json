@@ -1,0 +1,27 @@
+{
+  "id": 183,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Interprets the diagram’s velocity profile and distinguishes a smoothly cycling texture from the continuous history of a floating prop.",
+      "version": 1,
+      "fingerprint": "9d2754025cf2294ead6db9a6f58e85910fb3ec39249f95c414a6a180c80dd106",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The amber column starts straight. At full advection its middle rows travel farther than the outer rows, revealing the faster central flow.",
+      "version": 1,
+      "fingerprint": "25c8293b5859e358f853854651d37618c805367bfc3e99ae420fce926cdc9ab6",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Advection time bends the amber column as rows travel at different speeds. The chapter connects this single offset interval to the stretching and reset problem in repeated flow.",
+      "version": 1,
+      "fingerprint": "73609a8861b449460b86b1548035c395fa6e918915e78f90a65513cd831ccf70",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

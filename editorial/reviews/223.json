@@ -1,0 +1,27 @@
+{
+  "id": 223,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The kick and recovery exercise distinguishes frequency, amplitude and duration. A nearby railing and distant hills reveal the different effects of translation and rotation.",
+      "version": 1,
+      "fingerprint": "9c8049c1bc5a4038482551667cd098c71b0692910a9519fa4993bf2bfbd5d6b6",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The initial impact displaces the trees and cube below the reticle. A smaller sideways offset remains halfway through. The final image aligns exactly with the steady view.",
+      "version": 1,
+      "fingerprint": "cff15becff4a4fdf8ac4de526ce2435a290fd0fe905ae36ac58488c8dbbcd34e",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Scrubbing Time after hit shows an initial offset, a smaller sideways swing and final alignment with the reticle. The railing example explains how actual translation would add parallax.",
+      "version": 1,
+      "fingerprint": "4f4487b69215b4219b6dc9725c3a4a31535caf3af1fceac9889f4eb9322d3db8",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": 146,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Explains finite shadow segments, when a hit ratio estimates illumination and how source size differs from sample count.",
+      "version": 1,
+      "fingerprint": "72c6c5e97eab92a1e77bfe7538ddc4aa3d5162dec1aed2ebe99218025e98931d",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The central test hits the blocker. The sparse pair reaches the source edges and the dense fan shows both blocked orange paths and clear turquoise paths.",
+      "version": 1,
+      "fingerprint": "d3275004bf82693a0afd615fb4cb790bd97c797500e975b587b5f065ca560e8e",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Ray count replaces a single blocked test with a mixture of visible and blocked emitter samples. The chair-leg example explains why sparse sampling can miss narrow openings.",
+      "version": 1,
+      "fingerprint": "7b8232dfe629ba483c3bb2dba455fb643b83c57bfa0ce9fc53df8338d98d1529",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

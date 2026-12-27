@@ -1,0 +1,27 @@
+{
+  "id": 25,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Comparing edge support with subdivision level separates curve design from sampling density. A hood reflection reveals trouble at a loop junction.",
+      "version": 1,
+      "fingerprint": "26a7661544d5d699de916798c775fe6bf389fd5a3f85c741e210f5823b862033",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The cyan supports move from the middle toward the sides of the control cage. Corresponding rounded corners tighten while orange cage points stay put.",
+      "version": 1,
+      "fingerprint": "0ece19d32eb44b1256197b70c493607c729e4e21a9b1325d66d6d5cd41a1e2d2",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Moving the support edges localizes rounding near the corners. The chapter explains why refining the same cage further is a different operation.",
+      "version": 1,
+      "fingerprint": "7c6b578ab34f74489e6c1f93d516938e51f1abef609643b52be9bce6488d984d",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

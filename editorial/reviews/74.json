@@ -1,0 +1,27 @@
+{
+  "id": 74,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The wrapped weld distinguishes a fitted strip from a projector. UV direction, profile thickness and moving joints show when the strip needs different geometry.",
+      "version": 1,
+      "fingerprint": "1b3933ad45db7cc4f20a02474c23705cefce91af02966b4f6c79a58b910cea39",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The orange weld runs along the left face, changes direction at the corner and continues onto the right face while the original panel outline remains visible.",
+      "version": 1,
+      "fingerprint": "66b7c007197568b5d4ea45176c1c4ec63aea1f8659cf209054323596a1ec4910",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The red borders stay recognizable on the pipe bend even at thumbnail size. The caption presents a possible overlay technique.",
+      "version": 1,
+      "fingerprint": "fca3336d57a8822e46b44cbcf3c2017aa81c356f9c78df723a97950feec085f2",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

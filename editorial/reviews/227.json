@@ -1,0 +1,34 @@
+{
+  "id": 227,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The square grid distinguishes radial curvature from perspective. A security camera example connects coordinate remapping to marker alignment and lost border pixels.",
+      "version": 1,
+      "fingerprint": "89f79798f43bc02e9a384377b24c21baedaaf7b5afd550c4cdf2f067d5ca37a2",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Both grids are rectilinear at minimum distortion. At maximum the central axes remain straight while outer lines curve and corner cells compress.",
+      "version": 1,
+      "fingerprint": "71dc1d116a01056bb43e734da5d5a423a7cad2496710f92db24fb1bd8e299c8f",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Curved outer shelf uprights contrast with the nearly vertical sides of the centered doorway. The symmetry keeps the distortion clear. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "version": 1,
+      "fingerprint": "527ac0f808f5c6a48e3e28deb1cf77a13731697c64ba096d227c38330f55da66",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Lens distortion keeps lines through the optical center straight while bending the outer grid. The tracking-dot example explains the implications for cropping and overlay placement.",
+      "version": 1,
+      "fingerprint": "bda356b01f51f3aa4d80708a2125062c532022e1388bc4daa368edce768fe355",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

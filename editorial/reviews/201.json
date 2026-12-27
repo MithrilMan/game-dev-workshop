@@ -1,0 +1,27 @@
+{
+  "id": 201,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The four-sample example clarifies discard percentage and depth writes. Overlapping patterned screens reveal a failure of correlated coverage.",
+      "version": 1,
+      "fingerprint": "8ec799a3be4cfd30e2ded772f4f7220c14c95f4166746d3b2b7b24cc46b08ded",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At zero discard the screen is completely solid. Halfway through, opaque squares interrupt the silhouette. At full discard the figure is unobstructed.",
+      "version": 1,
+      "fingerprint": "dbcd9b25e69245f7e5637a51f75f7208ec39aac2a342a98a384606e01f463ae1",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "A half-discard screen exposes the figure through individual holes. The solid cells and fully discarded endpoint make it clear that temporal smoothing would be a separate step.",
+      "version": 1,
+      "fingerprint": "542c0f0c0e3fe4fcec38a09f544a9206b45c3512c4f53975731e0b5f2130420c",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

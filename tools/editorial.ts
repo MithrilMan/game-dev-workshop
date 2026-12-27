@@ -1,3 +1,4 @@
+import { scenes } from '../src/worlds/lessons'
 import { createHash } from 'node:crypto'
 import { existsSync, readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs'
 import assert from 'node:assert/strict'
@@ -7,7 +8,14 @@ import { drawing, plates } from '../src/illustrations'
 import { demos } from '../src/demos'
 import { surfaces } from '../src/surfaces'
 import rubric from '../editorial/rubric.json'
+import destinations from '../editorial/links.json'
 
+const checks: Record<string, { checked: string; method: string }> = destinations
+const linked = new Set(entries.flatMap((t) => readings(t).map((r) => r.url)))
+for (const [url, check] of Object.entries(checks)) {
+  assert.ok(linked.has(url), 'Retire obsolete link record for ' + url)
+  assert.ok(['http', 'web'].includes(check.method) && /^\d{4}-\d{2}-\d{2}$/.test(check.checked), url)
+}
 const out = 'editorial'
 const directory = 'editorial/reviews'
 const read = (path: string) => readFileSync(path, 'utf8').replaceAll('\r\n', '\n')
@@ -17,6 +25,15 @@ const settings = scriptDigest('settings.ts')
 const plateCode = scriptDigest('Diagram.tsx')
 const labCode = scriptDigest('Lab.tsx', 'filters.ts', 'simulation.ts')
 const materialCode = scriptDigest('studio.ts', 'MaterialLab.tsx')
+const worldCode = scriptDigest('worlds/stage.ts', 'worlds/primitives.ts', 'MaterialLab.tsx')
+const modules = {
+  island: 'landscape',
+  waves: 'landscape',
+  shadows: 'courtyard',
+  ruins: 'courtyard',
+  relief: 'workbench',
+  forge: 'workbench',
+}
 const articleCode = scriptDigest('App.tsx', 'styles.css')
 const assets = readdirSync('public/studies')
 const renders = sha(
@@ -76,7 +93,8 @@ const ids = new Set(entries.filter((t) => t.study).map((t) => t.id + '.webp'))
 assert.deepEqual(new Set(assets), ids, 'Caption and study files must match')
 function report(t: Term) {
   const { id } = t
-  const facts = coverage(t)
+  const sourceLinks = readings(t).map(({ title, url }) => ({ title, url, check: checks[url] ?? null }))
+  const facts = { ...coverage(t), checkedLinks: sourceLinks.filter((r) => r.check).length }
   const p = plates[id],
     slug = t.path.split('/').at(-2)!
   const image = facts.art ? sha(readFileSync('public/studies/' + id + '.webp')) : null
@@ -85,6 +103,7 @@ function report(t: Term) {
         p.labels,
         p.caption,
         p.control,
+        ...(p.readout ? [Array.from({ length: 101 }, (_, v) => p.readout!(v / 100))] : []),
         [0, 25, 50, 76, 100].map((v) => [drawing(id, true, v), drawing(id, false, v)]),
       ])
     : null
@@ -100,6 +119,9 @@ function report(t: Term) {
           p?.control ? [plateCode, diagram] : null,
           facts.lab ? [demos[id], labCode, renders] : null,
           facts.materialLab ? [surfaces[id], materialCode] : null,
+          ...(scenes[id]
+            ? [[scenes[id], worldCode, scriptDigest('worlds/' + modules[scenes[id].theme] + '.ts')]]
+            : []),
         ]
       : null,
   }
@@ -163,6 +185,7 @@ function report(t: Term) {
     .filter((r) => !['absent', 'verified'].includes(r.status))
     .map((r) => r.field + '/' + r.status)
   if (!facts.sections) backlog.push('chapters/missing')
+  if (facts.checkedLinks < facts.sourceCount) backlog.push('links/unchecked')
   if (facts.sourceCount < 2) backlog.push('sources/single')
   if (migrate || retired.length) backlog.push('schema/migrate')
   return {
@@ -174,6 +197,7 @@ function report(t: Term) {
     chapter: 'content/chapters/' + slug + '.md',
     file,
     facts,
+    sourceLinks,
     review,
     retired,
     backlog,
@@ -190,7 +214,9 @@ function generateReport() {
     rows.map((row) => JSON.stringify(row)).join(',\n') +
     '\n]}\n'
   writeFileSync(out + '/coverage.json', data)
-  const html = read('tools/editorial.html').replace('__WORKSHOP_INVENTORY__', () => data.replaceAll('<', '\\u003c'))
+  const html = read('tools/editorial.html').replace('__WORKSHOP_INVENTORY__', () =>
+    data.replaceAll('<', '\\u003c'),
+  )
   writeFileSync(out + '/index.html', html)
   console.log(
     'Editorial inventory for ' +

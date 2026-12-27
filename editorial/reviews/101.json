@@ -1,0 +1,27 @@
+{
+  "id": 101,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Uses the tree symmetry and a tabletop underside to explain mirrored visibility, then distinguishes shared puddle views from tilted reflectors.",
+      "version": 1,
+      "fingerprint": "e12dd6128edb19cea0abc47e95d247458ca956a60cec3cc646a9f15661824fba",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The tree tip and actor are inverted directly below the waterline with their original horizontal positions and mirrored heights.",
+      "version": 1,
+      "fingerprint": "f1d14b6ecc194dfd6f474b90a95be88ed6134679b25bc80131113bef78573998",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The turquoise spire and its inversion line up across the shoreline, even at 320 px. The warm gate supplies a second reference point.",
+      "version": 1,
+      "fingerprint": "d0d8853f0d5baef1738c493dda729edd2908dc2f520384a797879b67b9738e01",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": 56,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Fabric folds and the studio pair distinguish a grazing response from a painted stripe or emissive rim. The chair example identifies missing fiber geometry.",
+      "version": 1,
+      "fingerprint": "c5c8dadb184417a1f00b2c64379bc56315e3ad97c38dbdde6b328482e283a513",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Bright soft bands build beside the dark channels of the cloth. The folds remain in the same places as the sheen grows.",
+      "version": 1,
+      "fingerprint": "8038b7abeda87976ac4da8596d94748df718a0f1f938f2569707790ad25d1e9a",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Bright fuzzy strips of lilac follow the rolling crests of the velvet and fade into the dark troughs at phone size.",
+      "version": 1,
+      "fingerprint": "ac5734f955329071f4474d3bb4b10518a490298c603d8e9d0670a9eeda50da03",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Sheen produces a pink halo along the outer silhouette while the unadjusted piece stays dark.",
+      "version": 1,
+      "fingerprint": "e89828d98d1a71cfa984ab5604599667349b4a919ada46bcb82cabf3ef030448",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

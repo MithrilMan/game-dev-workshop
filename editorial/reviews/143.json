@@ -1,0 +1,27 @@
+{
+  "id": 143,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Connects the separation control with a tilted card and explains how a two-stage blocker estimate can fail under overlapping shadows.",
+      "version": 1,
+      "fingerprint": "f1656d83ceb1f7d91fa7b047fb1a73667a17710a5efe2165174bdda4c480e59a",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At zero separation both shadows match. Raising the same blocker keeps the footprint on the ground while its edges spread and soften.",
+      "version": 1,
+      "fingerprint": "0abecb235df1eeb9fb27fac151d3535edca024b39a30eee22348413e40421ec2",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Separation softens the footprint under the rising box. The desk-lamp test ties softness to distance and explains the failure of a single depth for layered blockers.",
+      "version": 1,
+      "fingerprint": "90e17aeee2927918cbb38d91be3e484af0fe623a0f9d4233f0fbe23d0136e5c8",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

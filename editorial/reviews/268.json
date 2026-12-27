@@ -1,0 +1,27 @@
+{
+  "id": 268,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The fixed and scalable GPU timing example explains why an eighty-percent scale can still miss a frame target. A burst demonstrates delayed controller feedback.",
+      "version": 1,
+      "fingerprint": "ef1ce60c70126a728a3ef97c08ab073c7537afb5edea96ebee46423cdcc517af",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The outer display rectangle stays fixed while the central disk becomes visibly blocky at minimum scale. Both grids match at full scale.",
+      "version": 1,
+      "fingerprint": "2e2f266fd9e4ca88e002b5191099aee77c109c5f17587edca191c110a82fb019",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Render scale now reads out the grid dimensions from 10 × 5 to 44 × 22. At full scale both panels match and the example explains the quadratic change in sample count.",
+      "version": 1,
+      "fingerprint": "138cd334cbc8df7e559b1f6ad927846c92ae6592cb1d6cafd117206acb237d91",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": 209,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Sampling along a spoke explains directional streaks and sky masks. The canopy and foreground shield tests expose screen-space occlusion errors.",
+      "version": 1,
+      "fingerprint": "25460ee0c7c538d2fa3b7f905662b4ebfe41bcae632db6a814184ff8f3da4cc5",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The rays appear only at high intensity and diverge from the same sun. The dark spaces between the gold streaks distinguish them from a uniform haze.",
+      "version": 1,
+      "fingerprint": "72d5ec123e55a739ca34d3386addd9652f86f1f157e17c976edbaf039230178d",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Discrete stripes descend from the upper right windows. Dark bands survive between shafts across the nave even at the small size. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "version": 1,
+      "fingerprint": "e6bcbacf98ff9a3647328bf91afb5bf2fa0c051bf26a791fc6a9108d45585500",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Changing Shaft intensity brings out radial streaks through the trees. The path back to the sun illustrates screen-space sampling and the shield example explains false contributions.",
+      "version": 1,
+      "fingerprint": "321b5bfa5f198638c957ac934611137cf6c2c9358a4fe7119c3c85343c7e754c",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": 191,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Counts the diagram’s eighteen bricks and follows two stages of release, separating hierarchy from anchors and damage rules.",
+      "version": 1,
+      "fingerprint": "7cc0a19f68400cf13b60d834ad58a792d342adb82c26d2f1174b31c89b11956f",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The same eighteen bricks form two groups of nine, each connected to its own branch below one shared parent.",
+      "version": 1,
+      "fingerprint": "594dc00cb0172869b1f1cf1439ceecce1c93a94b09876c690f19e63a0a4617cc",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The middle step separates the four colored parents before the last step releases individual pieces.",
+      "version": 1,
+      "fingerprint": "8ea7900509481046a3be12434c9d68dd3af024599aac541386f5b8fdf832d032",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

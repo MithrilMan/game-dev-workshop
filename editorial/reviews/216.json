@@ -1,0 +1,27 @@
+{
+  "id": 216,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The two-observer thought experiment tracks blue light removed from a direct beam and added to skylight. Aerosol haze and multiple scattering are separated.",
+      "version": 1,
+      "fingerprint": "d6119df1c5bb5dbc49678d108ef1c1ef630005fa0f2b8bbc38c405860ed8279b",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The shorter RGB path ends in a neutral disk. The visibly longer path loses blue along the side arrows and ends in a warm disk.",
+      "version": 1,
+      "fingerprint": "d9a9cd753f69f272137374c069d7fb7e035bd5661420c5fa746de25d08a27bbd",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The uninterrupted transition from blue at the top to orange above the sea is clearly visible between the silhouetted trees and sunset. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "version": 1,
+      "fingerprint": "ce5ed830af309b7cd741e46eae797a214ae5f569a663bd078c8d083a8a11790f",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

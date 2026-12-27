@@ -1,0 +1,27 @@
+{
+  "id": 176,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Explains counter-rotation with a contour map and tests the distinction between continuous area preservation and numerical drift.",
+      "version": 1,
+      "fingerprint": "a311854bb92d475dcb0f81a892985dee794bbc1cfb689d7fce4da92bdc112cb0",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The two opposing extrema of the scalar map align with neighboring circulation centers. The arrows turn in opposite directions around them.",
+      "version": 1,
+      "fingerprint": "b9811d9b2272e6216e8d81d3d6a21e74cf6e0a5a9260525e53a5df609c86859d",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Individual curls stand out from the dark background. Teal and gold strands separate adjacent eddies.",
+      "version": 1,
+      "fingerprint": "e208f1a84f8639a7b58bbbb44c0dd6b6a6adcdf634dde9cdd1bf7a12d1c608a8",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

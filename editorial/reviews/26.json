@@ -1,0 +1,34 @@
+{
+  "id": 26,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A moving strip light distinguishes bevel width, profile and hardness. A close latch tests overlap and width against silhouette scale.",
+      "version": 1,
+      "fingerprint": "a50d3ed65372b2371d6435f8b6ac698bcfa28ef3bdae0c46398f83b8db0234b6",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The thin gold diagonal on the modified corner expands into a broad bevel as width increases, clearly showing where the new face replaces the tip.",
+      "version": 1,
+      "fingerprint": "c67a6e62475053308eab0bbe31360c87f55b1f27b659c4539543befd1d893c5e",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Narrow illuminated bands run across the darker straps, with particularly clear changes of angle at the box corners at 320 px.",
+      "version": 1,
+      "fingerprint": "eb6fed69fb776caadd81e35abb2359957bdcbba58aaeef1ff816bfabaac04c34",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The same housing appears twice at zero. At maximum only the right case catches a broad highlight along its rounded edge.",
+      "version": 1,
+      "fingerprint": "b017c0eb47888af1cc9b6bbb6a718c89238bb8cdfc4a98303b862b8004c2d175",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 121,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A measured wall gives lighting texels a physical scale and an island-boundary check diagnoses padding contamination.",
+      "version": 1,
+      "fingerprint": "e0efd84ae4a81925a43645a29033437c68ebb2ed23c2efb29ee2dd322b56018a",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The two differently colored UV islands remain separated by a gutter when replaced by their distinct bright and dark lighting samples.",
+      "version": 1,
+      "fingerprint": "cf81eee078d10f8bdf0caa737f053e23af3500bdabcab1225a8106f851dbe08b",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

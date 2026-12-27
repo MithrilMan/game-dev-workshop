@@ -1,0 +1,20 @@
+{
+  "id": 138,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Separates visibility magnitude from direction and uses a rotating sky to explain why an open direction is independent of the light source.",
+      "version": 1,
+      "fingerprint": "7b4d107e3ecb4d416cef0b9441bd0f20b72efd979f625e8f18eef4706b57e5ac",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The same visible fan surrounds the vertical geometric normal and the tilted mean direction. The latter points away from the missing directions near the wall.",
+      "version": 1,
+      "fingerprint": "d4314cab4b94e6a549662d03ac085ccf251fab55875b203716ed35371c54da46",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -646,3 +646,12 @@ header.front {
 .duo .button {
   margin-bottom: 10px;
 }
+.material canvas {
+  scroll-margin-block: calc(var(--bar) + 10px) 20px;
+}
+.material .control output {
+  white-space: nowrap;
+}
+.material button[aria-expanded='true'] {
+  margin-bottom: 6px;
+}

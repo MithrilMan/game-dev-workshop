@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The open and obstructed semicircles show the same origins with rays ending at the blocker. Position, length and the caption reinforce the color distinction.",
+      "reason": "The amber rays stop at the column while the remaining rays reach the radius shown above. The caption identifies the hemispherical slice.",
       "version": 1,
-      "fingerprint": "52678327d40aca35e5f0a617168823c9b01dc766f039404ce79dabf81c678037",
+      "fingerprint": "ef5d99e6ba6bce53d164746172107e6cfb5a1a95f25cb5fe2f91a87cf6c4f51a",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The keyboard divider, strength, radius and reset operate on the original ruin renders. The method discloses the two sampled radii and browser interpolation.",
+      "reason": "At zero strength the split disappears. At full strength the base and pillar corners darken. The browser method explains how the two radii are blended.",
       "version": 1,
-      "fingerprint": "92571b25f800e2155264b696a630a1a03549db5418db036a7ed56dd6bfff87a0",
+      "fingerprint": "7c691652b99b1a70c2c9fd760278a0ea97d6c4c08e54d7c01b58163fc99b9bc4",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "The controls have accessible names and values. Confirm the divider and before and after labels are announced in the intended order by a screen reader.",
+      "reason": "The labeled divider and settings work by keyboard. Confirm announcement order for the two image labels and the divider with a screen reader.",
       "version": 1,
-      "fingerprint": "92dbcbba92adc78d9cdc7a322790fced63322f1a1abe887c692c4e4e30fc10ba",
+      "fingerprint": "9234e30047a09db35213219fd3cb084918d82ada34b31979c6e3a86969f73d40",
       "reviewed": "2026-12-27"
     }
   }

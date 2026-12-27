@@ -1,0 +1,27 @@
+{
+  "id": 155,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Explains relative stiffness and distinguishes a geometrically satisfied reach from a pose with credible support.",
+      "version": 1,
+      "fingerprint": "906991d0cecb7ed727a3cedd57b87f9f0d3db6c0ff8612ab596712a6eab3239b",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At zero shift the hand falls short. At full shift it reaches the amber target while both foot markers stay planted.",
+      "version": 1,
+      "fingerprint": "53eb6d3dd473937b0bdc5b27afb4a73069b63fc8458ae9f0df1031e88a3a1577",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Body shift closes the gap to the target without moving either foot. The text explains how bent knees and ankles can preserve actual limb lengths in a full solve.",
+      "version": 1,
+      "fingerprint": "b2103708334ce9620fd52849b4a41931e97504f83b5cd78d7f7255764ca78b2f",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": 63,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The sliding block anchors movement to world coordinates. A one-meter repeat example distinguishes UV continuity from scale, rotation and triplanar projection.",
+      "version": 1,
+      "fingerprint": "a0635794243e07a9bb254f000310ec90ad308dcb533798e461b2c862165fc254",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The object moves relative to the background grid. At both ends its local stripe inset is fixed, while the world stripes line up with the vertical grid.",
+      "version": 1,
+      "fingerprint": "7e253848886b49d0588e52a2a71858a9d89d0bf0c66c929e2bcc87a14e9c0755",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Sliding the block separates the stripes following its local origin from those registered to the background grid. The tide mark and inventory number illustrate when each frame is useful.",
+      "version": 1,
+      "fingerprint": "d31b77353ac3c6c076187c521e048437076c516386f92248afe364ba76367d12",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

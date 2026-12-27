@@ -1,0 +1,34 @@
+{
+  "id": 160,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The pinned flag separates prescribed motion from a solver and the marked square distinguishes stretching, bending and mesh resolution.",
+      "version": 1,
+      "fingerprint": "fc0918648a619bf551f09fb8ad80002f1a2ce8639d3769453e61e84d700fe792",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "With no wind the unsupported mesh sags. At full wind the lower rows drift sideways while both amber attachment points remain pinned.",
+      "version": 1,
+      "fingerprint": "ec4a410153395fb1d27c08138ffe1a6ecbdb895e0b57291e925b5dbd98e4010b",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Both shoulder fasteners and the transition from gathered cloth to wide free folds remain identifiable at 320 px.",
+      "version": 1,
+      "fingerprint": "71c1daf04dad90546b6569e0f4b6ebfdaa2aed53b6caf1da59da825d64436c0a",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Wind moves the free rows more than the pinned edge. The text identifies the mesh as a prescribed deformation and explains the separate job of a cloth solver.",
+      "version": 1,
+      "fingerprint": "8f5d50bb323f3215b1e62072a1e27978fd628ba28b51c3e8d7b6bbef9cfd4b53",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

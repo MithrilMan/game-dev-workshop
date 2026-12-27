@@ -1,0 +1,34 @@
+{
+  "id": 166,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Uses a moving endpoint to distinguish fractional and physical pulse speed and explains the strip’s end-on viewing problem.",
+      "version": 1,
+      "fingerprint": "2d0a4fbf77ab929a3aeb54479be8a3278a3ad52b0727b302ae6b12613a8831ff",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At both target heights the beam pivots from the same source and terminates in the moving target center.",
+      "version": 1,
+      "fingerprint": "5c5919be49689b895fec67d61d94c5617f2dee69f366980952680dc536cdca2f",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The cyan beam runs continuously from the crystal to the tower. The bright spray picks out its destination even at phone width.",
+      "version": 1,
+      "fingerprint": "cb82862a13b303b2807e59fb4d12731c4e39fa56eba9ce515f38c90a8518261a",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Target height changes the slope and length of a connected beam. The sightline test exposes the viewing direction where the simple strip can disappear.",
+      "version": 1,
+      "fingerprint": "b174d3224d8a9a3b41d96ba9ea670e81c962ce915091e2b3ebbc4069f536acbb",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

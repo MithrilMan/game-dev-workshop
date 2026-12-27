@@ -1,0 +1,34 @@
+{
+  "id": 20,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Projecting a beacon distinguishes view coordinates from world position. Two stacked markers expose ambiguity between bearing, visibility and route.",
+      "version": 1,
+      "fingerprint": "af8201f619a7753d200218f1266d038567e523fa3c95bbc7c2b503c189ddf653",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "An on-screen objective has matching positions in both views. Once it crosses the frame the gold arrow follows the sight line to the safe edge and points onward.",
+      "version": 1,
+      "fingerprint": "97d5c05738a28601c6953438c0f9fe7b055a64b11f935a3f19f4927a5accee35",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The diamond floats directly above one central spire, brighter than the distant castles on both sides even at phone width.",
+      "version": 1,
+      "fingerprint": "4a45abc50ae7b6e84ff8def1aea3b0b1ccd2120d8b4bfc50eb21e61613779c88",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Following the marker off screen shows precisely when a position cue becomes a turn cue. The chapter distinguishes that bearing from a navigable route or reliable projection behind the camera.",
+      "version": 1,
+      "fingerprint": "9e371ca21859f84dd0cb811d24f8b2f9c5a0cf8036b80c2e681426d6343a30e6",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

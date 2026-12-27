@@ -1,0 +1,34 @@
+{
+  "id": 163,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Separates pose, timing and player confirmation with a scrubbed punch arc, a feint and a cancelable wind-up.",
+      "version": 1,
+      "fingerprint": "0d69eaf479b0dd8d79b2bca37f0bcc8379b76ef8fdae2811b62eb17eb27a0e08",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The fist starts behind the shoulder, passes overhead and ends in front. The moving arm and planted stance remain distinct throughout the release.",
+      "version": 1,
+      "fingerprint": "2632ae91e6bdf7fa98d667221810e5e0ef403411074c245958f8d1a2b71d9225",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Bent legs, a planted stance and the raised hammer make the preparation for a downward blow readable at phone width.",
+      "version": 1,
+      "fingerprint": "8ffceb473475df712bced9ac8568e3cda8a8a245b923ae830795be29098a6f65",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Release phase lets the reader predict a swing from the wind-up and check its actual direction. The input example separates pose readability from the duration of a playable attack.",
+      "version": 1,
+      "fingerprint": "5895e56e5d73a4011ea354deee5268579b9f7f2d41cc0e462b4bec2b6cd496ca",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

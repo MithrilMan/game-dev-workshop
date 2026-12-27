@@ -1,0 +1,34 @@
+{
+  "id": 44,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The fabric weight diagram anchors the difference between texture scale and contribution. A weave example explains neutral blending and distance filtering.",
+      "version": 1,
+      "fingerprint": "e43b736d4e2be004a96e80512c50947366b7285c9e70e0c6f003fd5f68b265a0",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Fine alternating stitches emerge over pink and purple bands as thread weight increases. Their spacing stays much smaller than the unchanged band width.",
+      "version": 1,
+      "fingerprint": "18fbd0e4804b0aec5bedf28c99cd93ed8debd6f8c25c64264f2d256eadc1ed1f",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The thick gold bands carry their own smaller stitched pattern. Separate purple loops remain visible across the wider fold at 320 px.",
+      "version": 1,
+      "fingerprint": "0e9d6edfe16a455792b51228e2445c10a6c759eb3636b3854acc97f76e177c2c",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Thread weight increases the visibility of the weave without changing its repeat count. The lesson separates this layer strength from physical thread size and filtering at a distance.",
+      "version": 1,
+      "fingerprint": "3c4b795c683af77b8b0a4367b04fc1fa9e7af121ea4fd78587e582b866d72544",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

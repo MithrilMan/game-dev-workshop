@@ -1,0 +1,27 @@
+{
+  "id": 284,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Extinguishing the campfire distinguishes spawning, updating and rendering. The smoke age exercise and repeated street fires expose different costs of particle systems.",
+      "version": 1,
+      "fingerprint": "2209a7ef12b751f108e4c2b9fbaa90040a1f0a920002d139636de08d306e4771",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The sparks remain in fixed reference positions while the compact smoke patch expands into a tall plume. The two emitter contributions remain distinct.",
+      "version": 1,
+      "fingerprint": "35b87da4d15ccf4e11d3c6c0e7bb11ea2d4e0bf51af16b4a42ba7badcf6ed172",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Smoke age changes the plume independently of the spark pattern. The lesson distinguishes this emitter-specific adjustment from stopping creation, freezing updates or disabling a renderer.",
+      "version": 1,
+      "fingerprint": "51a82cd495c62730a98f212a277f7d1f0bf37af4530d66421bf2a8f776f7e94d",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 60,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The sky comparison explains error distribution. A numeric two-level example distinguishes local brightness, screen anchoring and temporal integration.",
+      "version": 1,
+      "fingerprint": "f31398c7cace953b0d9be35cf4e854cf8b59dbe414680c5e881aa082f02441d4",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Both sides change the number of levels. The right retains more apparent gradation through the visible dither pattern at two levels.",
+      "version": 1,
+      "fingerprint": "9cffcf9c36ffa75fe28043171474a779cfe1d9488a488f05a4ae4751fcc844e1",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

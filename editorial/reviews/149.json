@@ -1,0 +1,34 @@
+{
+  "id": 149,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Quantifies per-vertex smile offsets and uses a blinking eyelid to expose the straight-line interpolation limit.",
+      "version": 1,
+      "fingerprint": "f622984fb99f9fc425fb70e26e868949d7e95d25e650cbc0d45fc5e2feb9e538",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The neutral mouth matches at zero weight. At full weight its middle curves down into a smile while both endpoints and the eyes stay fixed.",
+      "version": 1,
+      "fingerprint": "f8193625bc2e3bc791dd7e66fb44059c6d5c8a8ff0cdc490767b70faf2b069d0",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The mouth, cheeks and eyelids change across three aligned faces. The closed eyes and widening smile remain easy to compare at 320 px.",
+      "version": 1,
+      "fingerprint": "ae959387f4f3d273895542e86dfd952505213110c25821be176f434465cac993",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Smile weight changes only the mouth curve. The numerical vertex example explains partial offsets and the eyelid example shows why a straight interpolation path may need help.",
+      "version": 1,
+      "fingerprint": "1de903e301c3c7846074a5cf8b4554ee5365456fb484b26c7d88baf66a8cfd44",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

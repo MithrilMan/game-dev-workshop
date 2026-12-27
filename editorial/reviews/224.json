@@ -1,0 +1,27 @@
+{
+  "id": 224,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Following a stopped runner illustrates exponential catch-up. The frame-rate example and separate input comparison identify two distinct causes of delay.",
+      "version": 1,
+      "fingerprint": "a996e0350d350b037a9bc2ce667ace4f880e2239396b2daba68387b8c18ad5a6",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At the start the cyan center is far behind the amber target. The gap arrow nearly vanishes by the end, showing convergence rather than an instant cut.",
+      "version": 1,
+      "fingerprint": "983f55fc51498bbaa307b64d3f7f5f9b7daf12c92d4ea86f91953e5c592f56d1",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Elapsed time shortens the gap rapidly at first and more slowly near the target. The text compares this non-overshooting approach with a spring response and explains elapsed time versus frame count.",
+      "version": 1,
+      "fingerprint": "3bb4c80e36c17d8ca2c67728bc4535b23f1771c95b6c1371e8fe138d4e5ef27e",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

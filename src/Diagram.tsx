@@ -12,6 +12,7 @@ export function Diagram({ id }: { id: number }) {
     share,
   } = useSettings('diagram', [[0, 100, 76]])
   if (!plate) return null
+  const readout = plate.readout?.(value / 100) ?? value + '%'
   return (
     <figure className="diagram" data-setting={plate.control ? share : undefined} aria-label={plate.caption}>
       <Shade />
@@ -33,6 +34,7 @@ export function Diagram({ id }: { id: number }) {
             {plate.control}
             <input
               aria-label={plate.control}
+              aria-valuetext={readout}
               type="range"
               min="0"
               max="100"
@@ -40,7 +42,7 @@ export function Diagram({ id }: { id: number }) {
               style={{ '--level': value + '%' } as React.CSSProperties}
               onChange={(e) => update(0, +e.target.value)}
             />
-            <output>{value}%</output>
+            <output>{readout}</output>
           </label>
           <button aria-label="Reset illustration" className="icon reset" onClick={reset}>
             <RotateCcw />

@@ -1,0 +1,27 @@
+{
+  "id": 263,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A four-frame count makes jitter concrete. The cable and switching sign show separate reasons to reject old visibility and old shading.",
+      "version": 1,
+      "fingerprint": "fa760a07532d0f14aeb86bd05b95c666a49453ab921deee91fd9f298874468dc",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The center dot misses the purple region. The shortest history adds a hit below the edge and the longest spreads samples over both regions.",
+      "version": 1,
+      "fingerprint": "88b2b78671b5361f899f201f09e48efab225374cbc67db4609064375ea41af74",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "History length accumulates jittered samples on both sides of the edge. The text identifies the stationary-scene assumption and explains why an old sample from a changed sign must lose weight.",
+      "version": 1,
+      "fingerprint": "ca85107ee374b45a48175aad0f366f59e8e2140d39db12924532e61897849424",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

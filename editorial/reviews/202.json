@@ -1,0 +1,20 @@
+{
+  "id": 202,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A three-pixel distance walkthrough separates a hidden surface, a visible surface and an empty sample. It distinguishes depth from object identity.",
+      "version": 1,
+      "fingerprint": "9e5ec546a2fa7f3f9525bb2aa0737cbd02373b6c1ad80389b4ab8d0a35f441a4",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The wall masks the body but leaves the head visible in scene depth. The separate buffer shows the complete silhouette in the same position.",
+      "version": 1,
+      "fingerprint": "9a87c14b61f3ee25e9ecce0471494ebd49d5613324e6a280c08e7482a9eb431e",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

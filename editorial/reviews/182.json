@@ -1,0 +1,27 @@
+{
+  "id": 182,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Provides a measured fade example and compares opaque and transparent surfaces to diagnose missing depth evidence.",
+      "version": 1,
+      "fingerprint": "627814580698204d243ef8297f0c50a73e3e943e922cd9b626712386a784a29b",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At zero fade the sprite cuts sharply into the floor. A wide fade progressively reveals the background near the floor while retaining the top of the puff.",
+      "version": 1,
+      "fingerprint": "435be9fc1ed7a291c98e866a2cf180456467f3ad344d9e5c1ec70ca56c861b09",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Fade width weakens the puff close to the floor while preserving its top. The worked depth-gap example explains the interpolation and why a missing depth surface defeats it.",
+      "version": 1,
+      "fingerprint": "04eca4d9b544fa1cc6b2efc9d89e1e6cb8e9759cf84386ca1154935f210989e3",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

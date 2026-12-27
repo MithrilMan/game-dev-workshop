@@ -1,0 +1,20 @@
+{
+  "id": 246,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Following a lantern through glass, cloth and armor separates shading order from light selection. A near wall and isolated stalls explain different sources of cost.",
+      "version": 1,
+      "fingerprint": "99673083d4cdeb2cd5d3bf7e10bd41ebfea4275da42f5cb4bf4b3615e3bc49cc",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Arrows connect the relevant lights to three overlapping objects as each sphere takes its own light color. The fourth source remains unused.",
+      "version": 1,
+      "fingerprint": "0c0656e35f53908988f6329d7be59e94d4d4847951bc0043ab83dcc4e7112149",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 247,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A moving torch over engraved stone demonstrates what the lighting pass can reuse. A wet surface explains the limits of interpreting a single stored layer.",
+      "version": 1,
+      "fingerprint": "01ad597872680579a03467caf337f40f64f73fa65f4756d09d39478b750d8b28",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The color, direction-encoded normals and depth buffers each describe a sphere. The second view connects three layers to the lit sphere.",
+      "version": 1,
+      "fingerprint": "59be351edddb8f7d9fd574705a5579ae0c71c1d8debb5766148097055b69fbf3",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

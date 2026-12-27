@@ -1,0 +1,20 @@
+{
+  "id": 285,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The rock and road examples separate producers, readers and cached pages. A bridge over a stream shows why a projected texture cannot preserve arbitrary depth layers.",
+      "version": 1,
+      "fingerprint": "66ea570108443d7fbfd6bb7f4507677de1361209c8782658025a681770fa0aa2",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The ground swatch shown in the write pass matches the green tint applied only around the base of the rock in the read pass.",
+      "version": 1,
+      "fingerprint": "69e44dd2368f58f6d12b9430c71c256c47eb4170f610329509ab395a4cbbc5aa",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

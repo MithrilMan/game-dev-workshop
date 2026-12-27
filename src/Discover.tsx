@@ -192,7 +192,7 @@ export function Discover() {
             </div>
             {[
               [112, 'Drag the divider to uncover contact shading.'],
-              [37, 'Turn the light on two pieces of polished metal.'],
+              [108, 'Trace one point through a wave in 3D.'],
               [83, 'Probe the closest point on a curve.'],
               [197, 'Move a scout through unexplored territory.'],
               [172, 'Change a spark’s lifetime and track the plume.'],

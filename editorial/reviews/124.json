@@ -1,0 +1,27 @@
+{
+  "id": 124,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Connects a rotating window to diffuse and specular integration and tests two distinct limits of panorama lighting.",
+      "version": 1,
+      "fingerprint": "8d3229ee3644e9d629c414bdee7a70f55d499fe2c788a5287ccd3427e09bf344",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "A white reflection tracks the amber window from the top to the left of the stationary sphere. The reference stays fixed through the rotation.",
+      "version": 1,
+      "fingerprint": "552ab70ff3964dedb2b95b9004a67f9b07c5be05ce5674437e0f4a112177650f",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Rotation carries a bright feature around a stationary sphere. The pillar test shows why a captured environment cannot on its own account for a new local occluder.",
+      "version": 1,
+      "fingerprint": "65ea6ecff8ac24a959b1ec7dc5623c6d4ac44665f0c0b0909e08010f9e8ad4b7",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

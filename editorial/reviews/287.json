@@ -1,0 +1,27 @@
+{
+  "id": 287,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A twenty-meter snow patch connects texel spacing to footprint detail. The alternation of two targets explains how accumulation and decay retain earlier marks.",
+      "version": 1,
+      "fingerprint": "f71c7503d90d3389d1e4c6ca8c8627df2e793674035090e4f17bdbc638ae3b6c",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The write and sample views start empty. At maximum steps all nine bright marks correspond spatially to dark footprints on the green surface.",
+      "version": 1,
+      "fingerprint": "3071e60c92b7f47994809b3a555f593c5cc014a28b3653ae04e3406e890198e6",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Steps adds corresponding marks to the offscreen target and ground. The chapter distinguishes the recorded mask from the final material response and discusses preserving or decaying old marks.",
+      "version": 1,
+      "fingerprint": "e38d74d1c79d95d3644b89e9ddbd71db5c5e035d931020c1a08f0df61a64bb72",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

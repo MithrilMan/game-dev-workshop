@@ -1,0 +1,27 @@
+{
+  "id": 18,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Swapping team masks while keeping wear intact demonstrates recoloring. A captured flag distinguishes faction identity from player-relative allegiance.",
+      "version": 1,
+      "fingerprint": "860a210b1ff7e9820bf84ebdccccf3655e6a5a9643d54004edec3bc9508b5122",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Matching gray bodies gain contrasting shoulder bands and distinct triangle and diamond insignia, making the team cue independent of body tint.",
+      "version": 1,
+      "fingerprint": "0fda44d7cac483cd796c0ad816f857ba1963accd8e6fc3b3492b0e81d74b7e01",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Both red soldiers carry circular shields and both blue soldiers have tapered shields. The two outlines remain distinct at 320 px.",
+      "version": 1,
+      "fingerprint": "8856bee76b7f4a12f20ae89887ca52be0b28bd6787c286a32a06246c4a616868",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

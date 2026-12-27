@@ -1,0 +1,20 @@
+{
+  "id": 274,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A six-building proxy explains when shared materials matter for draw count. A rooftop route and a changing clock reveal limits of grouping by distance alone.",
+      "version": 1,
+      "fingerprint": "827da1d0fc9034bcbcf99c1e49ad42a901e0dac2aa4df2ab9c7b91f17b5071fd",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Six separately bounded facades become a single proxy with a shared outline and window pattern. The reduction in independently submitted pieces is visible.",
+      "version": 1,
+      "fingerprint": "cfc1445d577c790deeff65ffc914d8a5cc4b8f0df71fecb5b31e1c3401ac6d34",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

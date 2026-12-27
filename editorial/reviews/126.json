@@ -1,0 +1,34 @@
+{
+  "id": 126,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Explains how a diagnostic bar separates source size from roughness and why a glossy rectangle and a soft shadow need separate evaluation.",
+      "version": 1,
+      "fingerprint": "36772c532ce2639004f92d1c3b86dd66baceb270fe6d4d8f4130e21e0cecac47",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The narrow panel produces a compact reflection. The wide setting lengthens the reflected strip across the same curved surface.",
+      "version": 1,
+      "fingerprint": "c672c5767e2c57b87ada332a01981f1eab151479205b7755dd50b66a59915b9d",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The white strips visibly curve across the red hood. Their width and sharp edges remain clear at small size.",
+      "version": 1,
+      "fingerprint": "724d2a233620b61bd042d733fc4bcce4bac7638c4d69d7cd7ff11a0383aa6def",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Panel width stretches the reflected strip without changing the surface. The chapter cautions that the glossy response alone cannot establish how the light casts shadows.",
+      "version": 1,
+      "fingerprint": "a08ff65142d2d426b6d5b19ba7e11756cba9761d012b93716824166427093c0e",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 139,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Connects the choice of cavity scale to cleaning wear and tests a filtered groove mask independently of base color.",
+      "version": 1,
+      "fingerprint": "7148dfe707538a04cf140f4ce0f94325ab892af6f8bac74833d163bf17e5d779",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The three recessed chevrons become white on the mask while the broad uncut surface becomes black. Their positions match the engraving.",
+      "version": 1,
+      "fingerprint": "317dbc2ab94553f248298c1486ae46b7849f7a7e1e178b9e10bbb99d6a555900",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

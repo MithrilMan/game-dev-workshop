@@ -1,0 +1,27 @@
+{
+  "id": 259,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A sixteen-by-two texel footprint explains directional sampling. A lane stripe and a thin curb separate texture filtering from geometric edge coverage.",
+      "version": 1,
+      "fingerprint": "0fe5d8e463dded57d5099229ae33090f4c46eea911077ec76330982beff6db19",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At minimum angle the round footprints and sample points coincide. At maximum the ellipse grows along the stripe direction and seven taps separate along that axis.",
+      "version": 1,
+      "fingerprint": "bf947ef5ba316395b14d68ace4f1991ff2159bf6ee800bcd66a05a4a9d667999",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Viewing angle elongates one footprint axis and spreads sample points along it. The road example explicitly leaves exact tap counts and positions to the implementation.",
+      "version": 1,
+      "fingerprint": "aca79d054c46f7f38a428e5ece6e9f2c55aff21f6a1454b766362bdce1a13f38",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

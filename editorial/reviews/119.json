@@ -1,0 +1,20 @@
+{
+  "id": 119,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Follows a multi-bounce route past a partition and describes an exposure-locked bounce comparison for rooms with different reflectance.",
+      "version": 1,
+      "fingerprint": "8e4aad131aa7164964a1b4c7339bebdbf4bc6db6f681eed1a5cb01f4214b4415",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The lamp lights the left wall first. Arrows carry that illumination over the partition via the ceiling and down to its hidden side.",
+      "version": 1,
+      "fingerprint": "685a004dc5beacc5a0b72f871d06e8088cbff7e569720349e6bb6f52bebb5b60",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

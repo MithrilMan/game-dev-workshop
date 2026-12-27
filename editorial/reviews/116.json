@@ -1,0 +1,34 @@
+{
+  "id": 116,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Explains the visible overlap of light and view across a curved shoulder and tests a rim against competing backgrounds and team cues.",
+      "version": 1,
+      "fingerprint": "070fc12b72abc0c2d04bda6626ac323347f34b832b9182697fa4c81270ba460e",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "A narrow bright contour emerges on the lamp-facing side of the head and shoulder. At zero strength both silhouettes remain dark.",
+      "version": 1,
+      "fingerprint": "08b8f3b5e1e858e7d605fac532572fb613e4566a79379483643c9700120137c7",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "A thin line of gold on the helmet and collar separates the dark armor from the violet background even at 320 px.",
+      "version": 1,
+      "fingerprint": "3c3ec8d527072b06536b4c9af64d274cdc842909939128598e652b776d255d75",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Rim strength brings out the shoulder and head on only one side. The silhouette exercise distinguishes this edge cue from a universal outline and tests a brighter background.",
+      "version": 1,
+      "fingerprint": "27dd503fc6b5d17adb7017a461da73c2a8c0b3b202b140dcda2775d5b5a176fa",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

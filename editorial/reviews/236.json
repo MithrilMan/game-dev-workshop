@@ -1,0 +1,20 @@
+{
+  "id": 236,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A reflected lamp and paper demonstrate why scene values above one matter before display conversion. The output comparison distinguishes reference white from peak luminance.",
+      "version": 1,
+      "fingerprint": "e0d15543087015ff048353900f3d4c6b5dcdc30af31c0b8e4f6befea185c4c75",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Amber bars stop at the reference white line on the left. The same three bars reach visibly different heights beyond that line on the right.",
+      "version": 1,
+      "fingerprint": "42dba8c42ce9bef82faf594cfe03b494d3bfc7ae62256262e34021e77f00199e",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

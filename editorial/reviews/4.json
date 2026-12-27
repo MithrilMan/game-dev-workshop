@@ -1,0 +1,27 @@
+{
+  "id": 4,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The palette control isolates color from layout. The inn sequence covers duration, branching, fixed gameplay colors and implementation choices.",
+      "version": 1,
+      "fingerprint": "fa0fa3aa29d26dd9ede03327bfdc61cbe112e56896255e0805ce01d8c72d6072",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Both scenes begin blue. At full shift only the right palette turns amber while the tree profiles, hills and disc stay registered.",
+      "version": 1,
+      "fingerprint": "a9fc95951ea63a4b56d19f26b1bc9f51a4d8d3f47649176ea2027cb9f8b75370",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Choosing two palette settings for different story beats lets the reader compare mood against fixed scenery. The chapter treats timing and route as separate staging decisions.",
+      "version": 1,
+      "fingerprint": "2b5a63ae548ca18d1c87b1b5b55f7d839f17a2aafccb492e4a6440c3d24270d9",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

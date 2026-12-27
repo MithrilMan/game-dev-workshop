@@ -1,0 +1,27 @@
+{
+  "id": 238,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Tracing two neighboring steps up the curve explains local contrast. Separate exposure and curve tests show why changing the shoulder can affect a bright costume.",
+      "version": 1,
+      "fingerprint": "484e3c27509d602ad4414923dad518602cb7ca54229ca9f489a0c8ce628ba68d",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "A straight segment meets a hard plateau on the left. At both slope settings the right curve rounds into its shoulder, with a much steeper middle at maximum.",
+      "version": 1,
+      "fingerprint": "dc41c406be068b4ba22614f92ac1ca11eba9f1d74e4de043b5595a3cfaee7c0b",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Curve slope shifts the strength of the middle rise and rounds the approach to white. The embroidery example distinguishes a change of curve from moving every input through it by adjusting exposure.",
+      "version": 1,
+      "fingerprint": "53f39f170366db93f2b4edec727b7bdd623f00c035580319c08b1774fbdc2150",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

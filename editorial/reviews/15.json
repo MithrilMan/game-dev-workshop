@@ -1,0 +1,20 @@
+{
+  "id": 15,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A numerical brightness profile explains directional gradients, thresholding and sampling width. The diagram distinguishes outer contours from paint.",
+      "version": 1,
+      "fingerprint": "a17cc84c05004202c39f29c685eb360e66800176c414a725c1451ed2ad08351d",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The detected image retains both hexagonal edges and the outline of the central circle while removing the uniform fills.",
+      "version": 1,
+      "fingerprint": "d62e7b2db30803f98011a02e6e117c58fc748de712a947242fcdc6e0aa0673ff",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

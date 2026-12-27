@@ -1,0 +1,34 @@
+{
+  "id": 206,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Tracing paths from a bridge explains why two equally distant targets differ in fog. A staircase and a nearby hill distinguish world elevation from height above ground.",
+      "version": 1,
+      "fingerprint": "dec13b4aeafd6b7b906f4390c935d21a03acf6e06c1785633a48b6e384fe40e0",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Low mist starts beneath the trunks. At the top of the range the trees and crate sit under a veil that fades near the highest branches.",
+      "version": 1,
+      "fingerprint": "3bce1db874ed3f8966213e917c79da80117f023aa48e58163129b5745ae607ba",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Pale fog covers the lower tree line between ridges. Individual pines on the nearest ridge and sunlit mountain tops remain clear. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "version": 1,
+      "fingerprint": "6e2b4a707fdcad557acdfdeb6b4ec71e426110c628b17346ca83fadde887e743",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Raising Fog height takes the viewer from clear trunks to a veil near the treetops. The bridge example explains why actual visibility depends on the ray through that layer and on elevation.",
+      "version": 1,
+      "fingerprint": "27694da770a82add04d09c959719d1090d067e2da3e119b6367e76c278680d3b",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

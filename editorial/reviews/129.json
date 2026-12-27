@@ -1,0 +1,20 @@
+{
+  "id": 129,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The handoff scenario and interposed actor distinguish receiving light from occluding it and show the limits of fixed membership.",
+      "version": 1,
+      "fingerprint": "933bb8557e4691545c32a31e5ee14e8d72c830c9b2adf8ba8a8ff9929abeba58",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The second figure loses both its arrow and warm fill. The source and first receiver stay unchanged, isolating the linking decision.",
+      "version": 1,
+      "fingerprint": "6a3cf0cd6c9f34de8b2f2a7d95813dfb8814df7f2847022164b715d5ab026e66",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

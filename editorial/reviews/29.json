@@ -1,0 +1,27 @@
+{
+  "id": 29,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Baseline explains triangulation uncertainty, correspondence and why rotation in place is insufficient. A changing shadow illustrates relighting limits.",
+      "version": 1,
+      "fingerprint": "5705426c8cd3141d61dddf0c20b3624711da8c2ee880f77f4c60819475f53a63",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The camera baseline opens the angle between the two gold rays. Their intersection stays pinned to the same cube corner inside both view cones.",
+      "version": 1,
+      "fingerprint": "c7d93d5459a83f5d1a03aa10df84d0c3c039a6e3e2ca987d74eaa9f79e7ecd35",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Changing the baseline opens the angle of intersection while both cameras keep the same feature. The chapter explains why actual capture may lose that match at a large separation.",
+      "version": 1,
+      "fingerprint": "dc26079b474dcfab8d4e6106cc3a2fec33444b573a15f1073d03a87a847ca07a",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

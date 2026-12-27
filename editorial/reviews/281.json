@@ -1,0 +1,20 @@
+{
+  "id": 281,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The carved doorway connects a projected change to cluster selection and streaming. Overlapping arches separate geometry visibility from material and overdraw costs.",
+      "version": 1,
+      "fingerprint": "af3161ee0d38c8bfcf9f074ff114dfb225519d70a6e30ba2578718a9bb5ee58b",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Across the same colored surface, subdivisions progress from dense cyan groups to sparse purple groups only in the view-dependent version.",
+      "version": 1,
+      "fingerprint": "af4041f7f37ccc7c4adc786ba83a79cfca10877f9a02b23abcbef2bdf9dcae05",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

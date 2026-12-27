@@ -1,0 +1,34 @@
+{
+  "id": 113,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Explains why the main map can miss a sole and uses heel lift to compare lamp visibility with an attached grounding mark.",
+      "version": 1,
+      "fingerprint": "34e59042d6505d9d795047865a6f4cccab67d926fd7cd68f4dfeb3877ecb9ed3",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The distant broad shadow stays put. The added short patch touches both boots and removes the floating appearance.",
+      "version": 1,
+      "fingerprint": "802296761d7de21cf03076472c90500439fe5139151cf07f2a296f09390a3b1b",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Dark seams under the flat coins remain distinct from the tiny contact patch and long shadow of the upright coin at phone width.",
+      "version": 1,
+      "fingerprint": "709872502eeaf9fdd1098642b4f51871e29fd797015defdee9a8671515baa468",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Lifting the lantern separates the posts from the shadow. Moving the sun alters the gap direction without moving the base.",
+      "version": 1,
+      "fingerprint": "cf183ad40b85937634bd095d33ab92611606f8c529ce8df12c16f5319131942b",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

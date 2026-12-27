@@ -1,0 +1,34 @@
+{
+  "id": 50,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The entry and exit paths explain scatter radius. Wax drips preserve sharp surface reflections while a moving shadow isolates subsurface transport.",
+      "version": 1,
+      "fingerprint": "20301884756b2b82e1a701b675730930a123099d9922344337d8b7f59f14494e",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The gold surface reflection leaves the entry point. Pink paths travel below the surface and emerge over an increasingly wide area as scatter radius grows.",
+      "version": 1,
+      "fingerprint": "76acb0a4a20757b2e6add468737b17c2522a05346d9fada12893158673546247",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Warmth spreads below the candle rim while narrow white glints trace the drips, clearly separating two light responses at 320 px.",
+      "version": 1,
+      "fingerprint": "c3f00f96ec5b3a2eb73d2963438e29674be2f85846b34ffd9179cfc717ceb7c4",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "A wider scatter radius spreads exit positions around one incoming spot. The paths summarize a spatial distribution and the chapter distinguishes the separate sharp surface reflection.",
+      "version": 1,
+      "fingerprint": "8e23e0e30d24b3b2e16095bf3bc2378b7c00c837582860a730e9c899be3bf786",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

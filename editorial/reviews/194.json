@@ -3,10 +3,38 @@
   "schema": 1,
   "reviews": {
     "sources": {
-      "status": "needs-work",
-      "reason": "The Unreal destruction overview is useful background. Add a direct runtime mesh replacement example that covers collision and persistence.",
+      "status": "verified",
+      "reason": "Epic’s Set Static Mesh documents the runtime replacement and SaveGame describes preserving state. Unity documents separate mesh references for the renderer and collider. The gate is a worked application of those APIs.",
       "version": 1,
-      "fingerprint": "c61644952c3a715bc16909d05db97667aaa1f2575fe19ff7fb2cd3bc6a670337",
+      "fingerprint": "78fc7b493e91125249d4c94889c34cd9b96acdc294ecb61cbb37de57338f0e3c",
+      "reviewed": "2026-12-27"
+    },
+    "explanation": {
+      "status": "verified",
+      "reason": "A gate cracks in two stages and rotates around a shared hinge. The comparison explains what a saved state can reconstruct and why an arbitrary hole needs another approach.",
+      "version": 1,
+      "fingerprint": "9a9e71b51852a49d85aa2850a50764e1494bdb8213bcfe3467000f9e28d66f77",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The same cyan hinge anchors a complete panel and a jagged replacement. The open part of the second silhouette is easy to identify.",
+      "version": 1,
+      "fingerprint": "a222a96a42b8b602dc79046a07e5ec81657d645294f3f1c25b66cc69f7294741",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The diamond and handle line up on both lamps. The missing panes and glass at the base distinguish the damaged state.",
+      "version": 1,
+      "fingerprint": "51b381829debbc5f95fe4f5e67fe54c658a49fe5fad9aed9a08c1a24b11ef479",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The three discrete gate states open a breach while preserving the perimeter. The collision limitation is stated explicitly.",
+      "version": 1,
+      "fingerprint": "4a1e408be280a1e8a10aad0078e44fefebd66914864cc88f58d5aa1fa8e29457",
       "reviewed": "2026-12-27"
     }
   }

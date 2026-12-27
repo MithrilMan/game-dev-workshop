@@ -1,0 +1,20 @@
+{
+  "id": 93,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A worked red and green decode links arrows to strength. A moving dot separates lookup direction from apparent travel and introduces phase resets.",
+      "version": 1,
+      "fingerprint": "c16368292df2c7947b224c06ec3ded27f542c7a686b2da512fc92de7d078616c",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Red-rich rows correspond to rightward flow and green-rich columns to downward flow in this screen convention. Together the arrows trace a rotation around the center.",
+      "version": 1,
+      "fingerprint": "b9157d85236ab04558e23dabe40d0dd9cb3f52d5d1aad46c555bf79f9120c528",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

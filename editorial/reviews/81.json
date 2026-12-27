@@ -1,0 +1,27 @@
+{
+  "id": 81,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A branch pivot experiment distinguishes local rotation from inherited motion. A bent hinge and stretched tree identify transform-space mistakes independently of wind timing.",
+      "version": 1,
+      "fingerprint": "299aa1e6748a572dece16623bdfc4ea3ac8bc3607654d9167dae95eb706e8311",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The initially level branches rotate to opposing slopes with the orange joint positions fixed on the trunk, preserving each local attachment.",
+      "version": 1,
+      "fingerprint": "bac1ed27e7d9182e7b4c6160c12b4389bfac76e3240b224b215af89a83b53682",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Branch rotation traces a tip arc about each stationary attachment. The moving trunk example explains the parent motion a fixed set of pivots leaves out.",
+      "version": 1,
+      "fingerprint": "090f57a5f38426dbbccebc99e361b16c8c6afc527d70335135eb2a8f5c222269",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

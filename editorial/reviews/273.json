@@ -1,0 +1,27 @@
+{
+  "id": 273,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The changing silhouette is related to the loss of spoke gaps. Two screen-size thresholds demonstrate how a stable switch can retain a previous level.",
+      "version": 1,
+      "fingerprint": "f7c507dbae14c5a73686cc61a9cb832e1fb55f08d415cdd3f9879448d4b07c2d",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The proxy starts close to the reference diameter without its internal divisions. At maximum distance it shrinks to a five-sided silhouette.",
+      "version": 1,
+      "fingerprint": "395d84099fa5cd42732f12162b20613e0fe3496b62d147a1a42ea6c2cc185852",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Distance shrinks the polygon as its side count falls. The wheel example explains why projected size and recent switch history can be more useful than distance alone.",
+      "version": 1,
+      "fingerprint": "eccf691a21453b3e77550a22556fc6d980d4fd67779d448acfbaac0061da62e4",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

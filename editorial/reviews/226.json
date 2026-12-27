@@ -1,0 +1,34 @@
+{
+  "id": 226,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Following a ghost across the optical axis separates lens reflections from physical lights. The grate test explains gradual visibility changes at partial occlusion.",
+      "version": 1,
+      "fingerprint": "741e4edebe6d8c5a7ad8703fd818e40af721f57bffa52bb3c7e10f72d443db65",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The chain of colored ghosts switches sides as the source moves from the far left to the far right. The center remains on the chain in both cases.",
+      "version": 1,
+      "fingerprint": "50a2f27b9048e27a0486cbfd1a905273185405fe48859fe4cc45af25955f29b9",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Translucent colored shapes form a diagonal from the upper left sun across the towers and below the bridge, distinct from the stonework. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "version": 1,
+      "fingerprint": "b2e1d710d23f16053ef660063499ac6e480998828a290e29b8a54c556859143b",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Source position carries the lens ghosts across the opposite side of the image. The lesson identifies the center-line approximation and separately describes the visibility test needed behind a pillar.",
+      "version": 1,
+      "fingerprint": "55f93eccc78e7f8fac2e792d6b061ee7dbca03af55fa48018f6e384c54d3c7f1",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

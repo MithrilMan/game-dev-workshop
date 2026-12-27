@@ -17,13 +17,22 @@ export type Plate = {
   caption: string
   draw: (right: boolean, p: number) => string
   control?: string
+  readout?: (p: number) => string
 }
 export type Plates = Record<number, Plate>
-export const pic = (a: string, b: string, caption: string, draw: Plate['draw'], control?: string): Plate => ({
+export const pic = (
+  a: string,
+  b: string,
+  caption: string,
+  draw: Plate['draw'],
+  control?: string,
+  readout?: Plate['readout'],
+): Plate => ({
   labels: [a, b],
   caption,
   draw,
   control,
+  readout,
 })
 export const loop = (n: number, fn: (i: number) => string) =>
   Array.from({ length: n }, (_, i) => fn(i)).join('')

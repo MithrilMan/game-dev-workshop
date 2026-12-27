@@ -1,0 +1,20 @@
+{
+  "id": 251,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The puddle and bollard experiment identifies a candidate depth crossing and its refinement. An off-screen shop sign illustrates the limit that smaller steps cannot fix.",
+      "version": 1,
+      "fingerprint": "4e12877a685142c7fee8f945eecfed09236eef5cbee72de8cd486aaaeb46d8e0",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The gold sample at the depth step is the first point beyond the stored profile. Later samples disappear in the stopped trace.",
+      "version": 1,
+      "fingerprint": "57b7135fcc5982b4af0f71a98eec6b12ad16c35765874e02cc0bb06236515ff3",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": 164,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Identifies the fixed damage region and moving clock, then uses a three-meter escape to evaluate the usable response window.",
+      "version": 1,
+      "fingerprint": "0eed9d858b3e78a2d16fb48731516831c035acd4055b04405e6ee8c06a0adf80",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The damage boundary and outside character stay fixed. The inner fill starts empty, reaches half radius midway and covers the marked region at impact.",
+      "version": 1,
+      "fingerprint": "179399d7d30aa734d69a28f8e9add59380f757517239e52f128e63e934d5e1f5",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The updated caption puts the knight outside the landing circle. His feet remain clearly separated from the red edge at phone size.",
+      "version": 1,
+      "fingerprint": "ca9fd48f1ebf19396dfd5d648bb773817e5e14bda08f5ecd96d05304b51ce720",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Countdown fills a fixed danger boundary. The staging exercise distinguishes the location of the hit from the time and visibility a player needs to react.",
+      "version": 1,
+      "fingerprint": "60f44bef27cb6bcd6c1a06575bbe09e2aeea1273195ee0b87d23c3c693451a14",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

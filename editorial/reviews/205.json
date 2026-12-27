@@ -1,0 +1,34 @@
+{
+  "id": 205,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The ridge exercise isolates contrast loss from focus blur. Planning the silhouette of a distant destination shows how atmospheric color can alter navigation.",
+      "version": 1,
+      "fingerprint": "6b2c4b1b1612d006d4197c234ed9f8d3337003b83ae6c1951653b5dea591f26a",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "With no haze all ridges match. At maximum haze the furthest joins the sky before the middle ridge while the front ridge remains dark.",
+      "version": 1,
+      "fingerprint": "011986db3964caafd57fcd0a68b784ae060deb8377150887027e0e96ffaa94a0",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Dark foreground crystals and the near tower give way to progressively paler lavender silhouettes behind the bridge. The ridges stay separable. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "version": 1,
+      "fingerprint": "2eb01f86ee782a8a785208bdbb4e51e271ee4d1a56e3fce541de8c183c69e252",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Haze makes the far ridge vanish before the foreground. Following its still-sharp silhouette distinguishes contrast loss from a camera blur, and the chapter discusses when the tint changes.",
+      "version": 1,
+      "fingerprint": "844a345f7b1abae47677a3767a91e457e6408f50056641d4130c348d46979f39",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

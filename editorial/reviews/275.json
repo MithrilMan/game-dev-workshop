@@ -1,0 +1,27 @@
+{
+  "id": 275,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The view-angle exercise follows a partially visible bound and a clump of moving grass. A rear-view mirror explains why each view can require its own test.",
+      "version": 1,
+      "fingerprint": "fd40f8224eb87130e5680e550cac4dbabe552b5570740c810c793069ee5fd2f7",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The narrow wedge rejects both outer rows. The wider wedge retains even the circles intersecting its oblique edges while the far outside corners remain dim.",
+      "version": 1,
+      "fingerprint": "ef7913e6d258a791e21fba3f21a812cd9f239e19141cc4fb4dbc48e899880359",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The walkthrough follows the rim of a circle at an angled boundary. Increasing View angle keeps partially overlapping circles visible while fading the fully excluded ones.",
+      "version": 1,
+      "fingerprint": "1216ac1eb433db8d35c716f1b542d955c226f9000c1fa010a1022717e456b00a",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

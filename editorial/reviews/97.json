@@ -1,0 +1,27 @@
+{
+  "id": 97,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Connects the rock and wave examples through a neutral-map test and explains the difference between texture motion and orientation.",
+      "version": 1,
+      "fingerprint": "d6e885ebab09f50e00ae7d5abd57739e83a2887f75a76ec382a0dca05aefc861",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At zero the two rows of normals agree. At full detail neighboring strokes tilt independently while following the same large wave.",
+      "version": 1,
+      "fingerprint": "e629e1f594b0145e8c21c54b6c9a56b34b2b59317f260630fb87bd684d176317",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Reducing Detail to zero restores the base wave. The neutral-map experiment clarifies that the strokes represent directional perturbations and do not move surface geometry.",
+      "version": 1,
+      "fingerprint": "ae2dea8ce0576b4d3f7a55eea2bd28e89f46a8ff3d56b279adf2dd1af969a74a",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

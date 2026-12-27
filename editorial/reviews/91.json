@@ -1,0 +1,27 @@
+{
+  "id": 91,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A moving stripe distinguishes material roughness, paint and local normal changes. The fingerprint example connects scale to filtering and wear history.",
+      "version": 1,
+      "fingerprint": "fe40646cc80489a69df74cd25a4b82c450eb540a4a1ea9650cb6754a160c5c92",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The reflected stripe stays narrow at both ends and expands only over the diagonal scuffs, isolating a local change in roughness.",
+      "version": 1,
+      "fingerprint": "908a40888e62c72c3dbdd7280a2e9b675061f40d94dcc2fdd2dcdcc9032f8575",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Individual window bars in the left reflection contrast with a broad patch of light among fine scuffs on the right at phone width.",
+      "version": 1,
+      "fingerprint": "2c213b39b78b3b8e2b476c71eb46ef2588a765458522b91692f59c65d5161406",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

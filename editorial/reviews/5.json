@@ -1,0 +1,34 @@
+{
+  "id": 5,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The Emphasis control isolates contrast from area. A locked arch and a moving guard distinguish salience, urgency and affordance.",
+      "version": 1,
+      "fingerprint": "4c951e3c0f8ed07bdca42963591d8e2c9bfb0c95f8394a754bcb46ca555ac14d",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At minimum a warm central arch competes with two strong purple ones. At maximum the flanking arches dim and a bright central marker concentrates the contrast.",
+      "version": 1,
+      "fingerprint": "2d03ed114093ee8b2c90a3b4494ec5572d43bd250d325d8735d4c8294e0374ed",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The steps catch just enough light to lead to the golden doorway. Even at 320 px the much taller hooded figure stays secondary.",
+      "version": 1,
+      "fingerprint": "40c23cb3c85aea2724fa17765b93853ad417140e2634f37d5f82318603ed9331",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Changing Emphasis shows how dimming the neighboring doors helps the center read at a glance. The locked-door example separates visual prominence from the action a player needs.",
+      "version": 1,
+      "fingerprint": "3893c49aaf030980247f36c4c74fc3a89eb114a937e2a50692cf15c5e8506485",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

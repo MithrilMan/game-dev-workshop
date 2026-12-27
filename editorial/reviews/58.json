@@ -1,0 +1,34 @@
+{
+  "id": 58,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The lightning sign and emission studio distinguish a halo from direct material radiance and bounce. A mask exercise explains selective intensity and exposure.",
+      "version": 1,
+      "fingerprint": "a1ca2bac7b7608c98726666c9884359efba470b59660016fac94d7f89064e591",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The cyan bolt remains visible with glow at zero. The halo builds around its edges without repainting the masonry, distinguishing emission from illumination.",
+      "version": 1,
+      "fingerprint": "1fe7acc46e17ffe0616de0e5c92c9b6cce617b0b9355985b083853e09d835967",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "A continuous cyan branch and finer forks cut across near-black stone. Even the thin seams stand out against the cave at phone width.",
+      "version": 1,
+      "fingerprint": "d7af123780d7a7925be6a5756733646ba121fe9a3535029c1170d0fb66f9361d",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Emission fills in the shadow side of the right piece. The caption explicitly excludes light transport to other surfaces.",
+      "version": 1,
+      "fingerprint": "c9b392aa97c2c5bb14088c5dbac64401f37315956db2ee19e7cb1d57dd5c73a6",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": 61,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "An explicit four-meter bay calculation links repeat dimensions to interchangeable pieces. The arch exercise tests collision and repeated visual rhythms.",
+      "version": 1,
+      "fingerprint": "02f566210b8fa73fc89f8f47cf9bda6dc76e40e69a5e68c8ac8af24d9a238e95",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Each of the three isolated modules fits the same square opening. Repeats line up in both rows without shifting the wall, door or window edges.",
+      "version": 1,
+      "fingerprint": "09ce534f81b83344ed7e040659a5a2c939087dca345a6fa59383657e82c65b1a",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Successive gold wedges mark the same arch and pier design as it recedes across the valley, preserving the repeat at phone size.",
+      "version": 1,
+      "fingerprint": "1fd91cf86ad7d8b5df20a34ac173d4d10997bf4d9045be61497da9500e5883f4",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

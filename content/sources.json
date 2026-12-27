@@ -1,78 +1,195 @@
 [
   {
+    "title": "Epic Games · Set Static Mesh",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/BlueprintAPI/Components/StaticMesh/SetStaticMesh",
+    "terms": [194],
+    "guide": "The target component remains the same. The New Mesh input chooses its replacement."
+  },
+  {
+    "title": "Epic Games · Saving and Loading Your Game",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/saving-and-loading-your-game-in-unreal-engine",
+    "terms": [194],
+    "guide": "Apply the SaveGame example to the gate. Which value would distinguish the three damage states after loading?"
+  },
+  {
+    "title": "Blender · Bevel edges",
+    "url": "https://docs.blender.org/manual/en/4.5/modeling/meshes/editing/edge/bevel.html",
+    "terms": [26],
+    "guide": "Compare segment counts and the example profiles to see how much of a corner remains flat."
+  },
+  {
+    "title": "Blender · Bevel modifier",
+    "url": "https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/bevel.html",
+    "terms": [27],
+    "guide": "Read Set Face Strength alongside the Face Influence option in the weighted normal tool."
+  },
+  {
+    "title": "Epic Games · Decal materials",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/decal-materials-in-unreal-engine?application_version=5.9",
+    "terms": [74, 89, 196],
+    "guide": "Check which properties the decal can change on a receiving surface and when the Mesh Decals approach helps on curved geometry."
+  },
+  {
+    "title": "NVIDIA · Ray-traced water caustics",
+    "url": "https://developer.nvidia.com/blog/generating-ray-traced-caustic-effects-in-unreal-engine-4-part-2/",
+    "terms": [105],
+    "guide": "Compare the treatment of reflected and refracted light paths with a projected pool pattern."
+  },
+  {
+    "title": "SideFX · Light Linker",
+    "url": "https://www.sidefx.com/docs/houdini/nodes/lop/lightlinker.html",
+    "terms": [129],
+    "guide": "Follow how light links are built and check which individual instances cannot be linked."
+  },
+  {
+    "title": "Epic Games · Pose Driver",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/pose-driver-in-unreal-engine?lang=en-US",
+    "terms": [150],
+    "guide": "Look at the distinction between driving poses and driving curves from bone transforms."
+  },
+  {
+    "title": "SideFX · Curl noise",
+    "url": "https://www.sidefx.com/docs/houdini/vex/functions/curlnoise.html",
+    "terms": [176],
+    "guide": "Compare the vector-valued noise function with a scalar noise lookup before using it as a velocity field."
+  },
+  {
+    "title": "Ken Perlin · Improving Noise",
+    "url": "https://mrl.cs.nyu.edu/~perlin/paper445.pdf",
+    "terms": [177],
+    "guide": "See why the interpolation curve and gradient choices matter when the noise drives surface normals."
+  },
+  {
+    "title": "Unity · MeshFilter.sharedMesh",
+    "url": "https://docs.unity3d.com/ScriptReference/MeshFilter-sharedMesh.html",
+    "terms": [194],
+    "guide": "Identify the reference used to draw the mesh. Editing the shared asset itself can affect other instances."
+  },
+  {
+    "title": "Unity · MeshCollider.sharedMesh",
+    "url": "https://docs.unity3d.com/ScriptReference/MeshCollider-sharedMesh.html",
+    "terms": [194],
+    "guide": "Compare the separate collision mesh assignment with the visible mesh reference."
+  },
+  {
+    "title": "Guerrilla · Nubis³ (SIGGRAPH slides, PDF, 49 MB)",
+    "url": "https://advances.realtimerendering.com/s2023/Nubis%20Cubed%20%28Advances%202023%29.pdf",
+    "terms": [215],
+    "guide": "Compare the voxel representation used to author clouds with the in-game view from inside them."
+  },
+  {
+    "title": "Unity · G-buffer layout in URP",
+    "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@17.0/manual/rendering/g-buffer-layout.html",
+    "terms": [254],
+    "guide": "Identify the render targets that hold material attributes and those required only under particular lighting settings."
+  },
+  {
+    "title": "LearnOpenGL · Weighted blended transparency",
+    "url": "https://learnopengl.com/Guest-Articles/2020/OIT/Weighted-Blended",
+    "terms": [256],
+    "guide": "Follow the two accumulation buffers into the composite and look for the approximation made when colors overlap."
+  },
+  {
+    "title": "Epic Games · Movable light mobility",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/movable-light-mobility-in-unreal-engine?lang=en-US",
+    "terms": [282],
+    "guide": "Compare the other shadow methods available when virtual shadow maps are unsuitable."
+  },
+  {
+    "title": "Epic Games · Setting a collection default",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/API/Runtime/Engine/Materials/UMaterialParameterCollection/SetScalarParamet-_1?application_version=5.5",
+    "terms": [286],
+    "guide": "This function changes the asset default. Compare that with driving the value in a running world."
+  },
+  {
     "title": "ACM Studio at UCLA · Outline shaders in Unity URP",
     "terms": [14, 15],
-    "url": "https://studio.uclaacm.com/byte-sized-tutorials/unity-urp-outline-shaders"
+    "url": "https://studio.uclaacm.com/byte-sized-tutorials/unity-urp-outline-shaders",
+    "guide": "Trace where the outline gets its width and predict what happens as the camera moves away."
   },
   {
     "title": "Young Archaeologists’ Club · Capturing a photogrammetry model",
     "terms": [29],
-    "url": "https://www.yac-uk.org/activity/how-to-do-photogrammetry/"
+    "url": "https://www.yac-uk.org/activity/how-to-do-photogrammetry/",
+    "guide": "Plan a circuit around one object. Which faces would a single ring of photographs miss?"
   },
   {
     "title": "Khronos · Iridescence in glTF",
     "terms": [55, 57],
-    "url": "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_iridescence/README.md"
+    "url": "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_iridescence/README.md",
+    "guide": "Compare thin-film thickness with viewing angle as two ways to shift the reflected color."
   },
   {
-    "title": "Alexander Ameye · Planar reflections in Stylized Water",
+    "title": "Unity · Planar Reflection Probe",
     "terms": [101],
-    "url": "https://alexander-ameye.gitbook.io/stylized-water/features/planar-reflections"
+    "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.0/manual/Planar-Reflection-Probe.html",
+    "guide": "Check where the probe captures the reflected scene and which settings decide when to update it."
   },
   {
     "title": "Cyanilux · Shoreline shader breakdown",
     "terms": [107, 106],
-    "url": "https://www.cyanilux.com/tutorials/shoreline-shader-breakdown/"
+    "url": "https://www.cyanilux.com/tutorials/shoreline-shader-breakdown/",
+    "guide": "Follow the boundary between the water and land, then identify which signal sets the foam width."
   },
   {
     "title": "Catlike Coding · Looking through water",
     "terms": [103, 95],
-    "url": "https://catlikecoding.com/unity/tutorials/flow/looking-through-water/"
+    "url": "https://catlikecoding.com/unity/tutorials/flow/looking-through-water/",
+    "guide": "Track the light path between the water surface and the submerged background."
   },
   {
     "title": "VFX Apprentice · Animation timing for effects",
     "terms": [165],
-    "url": "https://www.vfxapprentice.com/blog/the-soul-of-effects-what-is-timing-in-vfx"
+    "url": "https://www.vfxapprentice.com/blog/the-soul-of-effects-what-is-timing-in-vfx",
+    "guide": "Watch the gap between anticipation and impact, then compare it with the time spent fading out."
   },
   {
     "title": "Unity HDRP · Create a local fog effect",
     "terms": [207],
-    "url": "https://github.com/Unity-Technologies/Graphics/blob/master/Packages/com.unity.render-pipelines.high-definition/Documentation~/create-a-local-fog-effect.md"
+    "url": "https://github.com/Unity-Technologies/Graphics/blob/master/Packages/com.unity.render-pipelines.high-definition/Documentation~/create-a-local-fog-effect.md",
+    "guide": "Check which properties change the patch of fog and which affect the wider environment."
   },
   {
     "title": "AMD · Temporal upscaling inputs and integration",
     "terms": [266, 264],
-    "url": "https://gpuopen.com/manuals/fsr_sdk/techniques/super-resolution-temporal/"
+    "url": "https://gpuopen.com/manuals/fsr_sdk/techniques/super-resolution-temporal/",
+    "guide": "Inspect what information a renderer must supply about movement and changing surfaces."
   },
   {
     "title": "NVIDIA · Cache-aware horizon-based ambient occlusion",
     "terms": [134],
-    "url": "https://github.com/nvpro-samples/gl_ssao"
+    "url": "https://github.com/nvpro-samples/gl_ssao",
+    "guide": "Follow how the sample organizes depth reads across neighboring pixels to improve locality."
   },
   {
     "title": "Flax Engine · Exponential height fog",
     "terms": [214],
-    "url": "https://docs.flaxengine.com/manual/graphics/fog-effects/exponential-height-fog.html"
+    "url": "https://docs.flaxengine.com/manual/graphics/fog-effects/exponential-height-fog.html",
+    "guide": "Compare a change in overall density with a change in how quickly haze thins with altitude."
   },
   {
     "title": "Unity · 3D textures",
     "terms": [189],
-    "url": "https://docs.unity3d.com/2022.3/Documentation/Manual/class-Texture3D.html"
+    "url": "https://docs.unity3d.com/2022.3/Documentation/Manual/class-Texture3D.html",
+    "guide": "Consider how a sample moves through successive slices of a volume."
   },
   {
     "title": "Unity · Lens flare component",
     "terms": [226],
-    "url": "https://docs.unity3d.com/2022.3/Documentation/Manual/class-LensFlare.html"
+    "url": "https://docs.unity3d.com/2022.3/Documentation/Manual/class-LensFlare.html",
+    "guide": "Identify the light source driving the flare and look at the conditions that hide it."
   },
   {
     "title": "Unity · Post-processing anti-aliasing",
     "terms": [261, 263],
-    "url": "https://docs.unity3d.com/2018.2/Documentation/Manual/PostProcessing-Antialiasing.html"
+    "url": "https://docs.unity3d.com/2018.2/Documentation/Manual/PostProcessing-Antialiasing.html",
+    "guide": "Compare the kinds of edges that survive each image-based treatment."
   },
   {
     "title": "GPU Gems 3 · Volumetric light scattering as a post-process",
     "terms": [209, 218],
-    "url": "https://developer.nvidia.com/gpugems/gpugems3/part-ii-light-and-shadows/chapter-13-volumetric-light-scattering-post-process"
+    "url": "https://developer.nvidia.com/gpugems/gpugems3/part-ii-light-and-shadows/chapter-13-volumetric-light-scattering-post-process",
+    "guide": "Trace the samples from a screen pixel toward the projected light source."
   },
   {
     "title": "Adobe Substance 3D · Kitbash a mechanical spider",
@@ -107,32 +224,38 @@
   {
     "title": "Riot Games · Visual clarity in League",
     "url": "https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/",
-    "terms": [1, 2, 3, 5, 6, 18, 164]
+    "terms": [1, 2, 3, 5, 6, 18, 164],
+    "guide": "Study a busy fight. What needs to read first, and which details can safely disappear?"
   },
   {
     "title": "Game Accessibility Guidelines · Color blindness",
     "url": "https://gameaccessibilityguidelines.com/resource/colour-blindness-experience-it/",
-    "terms": [19]
+    "terms": [19],
+    "guide": "Consider how an icon or pattern could preserve a distinction when two hues become hard to separate."
   },
   {
-    "title": "Polycount · Topology",
-    "url": "https://wiki.polycount.com/wiki/Topology",
-    "terms": [21, 22, 24, 25, 148]
+    "title": "Blender · Mesh structure",
+    "url": "https://docs.blender.org/manual/en/5.2/modeling/meshes/structure.html",
+    "terms": [21, 22, 24, 25, 148],
+    "guide": "Trace an edge loop around a model and look for the vertices where the loop stops."
   },
   {
     "title": "GPU Gems 2 · Per-pixel displacement with distance functions",
     "url": "https://developer.nvidia.com/gpugems/gpugems2/part-i-geometric-complexity/chapter-8-pixel-displacement-mapping-distance-functions",
-    "terms": [41, 42, 83]
+    "terms": [41, 42, 83],
+    "guide": "Look at how a stored distance bounds the step along a ray through surface detail."
   },
   {
     "title": "Epic Games · Material layers",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-material-layers-in-unreal-engine",
-    "terms": [48, 84]
+    "terms": [48, 84],
+    "guide": "Separate the material properties carried by each layer from the rule for mixing them."
   },
   {
     "title": "Epic Games · Subsurface shading",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/subsurface-shading-model-in-unreal-engine?lang=en-US",
-    "terms": [50]
+    "terms": [50],
+    "guide": "Look for light crossing a thin part of the model and emerging away from the point of entry."
   },
   {
     "title": "Google Filament · Material parameters",
@@ -143,187 +266,224 @@
   {
     "title": "Epic Games · Blueprint spline components",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/blueprint-spline-components-overview-in-unreal-engine?lang=en-US",
-    "terms": [77]
+    "terms": [77],
+    "guide": "Follow how control points and tangents determine the path used by a spline mesh."
   },
   {
     "title": "SideFX · Vertex Animation Textures 3.0",
     "url": "https://www.sidefx.com/docs/houdini/nodes/out/labs--vertex_animation_textures-3.0.html",
-    "terms": [82]
+    "terms": [82],
+    "guide": "Identify which texture coordinates locate a vertex and which select a moment in the animation."
   },
   {
     "title": "Epic Games · Pivot Painter examples",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/pivot-painter-content-examples?application_version=4.27",
-    "terms": [81]
+    "terms": [81],
+    "guide": "Look for the pivot that lets a branch turn without detaching its base."
   },
   {
     "title": "Epic Games · Lumen technical details",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-technical-details-in-unreal-engine",
-    "terms": [96, 111, 251, 283]
+    "terms": [96, 111, 251, 283],
+    "guide": "Identify which representation of the scene a ray can hit when a screen trace fails."
   },
   {
     "title": "Epic Games · Indirect lighting cache",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/indirect-lighting-cache-in-unreal-engine?lang=en-US",
-    "terms": [122, 123]
+    "terms": [122, 123],
+    "guide": "Look for the lighting samples a moving object can draw on as it crosses a room."
   },
   {
     "title": "LearnOpenGL · Specular image-based lighting",
     "url": "https://learnopengl.com/PBR/IBL/Specular-IBL",
-    "terms": [99, 124, 125]
+    "terms": [99, 124, 125],
+    "guide": "Track the reflection direction and the roughness used to choose a level of detail."
   },
   {
     "title": "Unity · Creating a spotlight cookie",
     "url": "https://docs.unity3d.com/2018.3/Documentation/Manual/HOWTO-LightCookie.html",
-    "terms": [127, 186]
+    "terms": [127, 186],
+    "guide": "Predict where the bright and dark areas of a projected texture will land on a wall."
   },
   {
     "title": "Physically Based Rendering · Surface light transport",
     "url": "https://www.pbr-book.org/4ed/Light_Transport_I_Surface_Reflection",
-    "terms": [119, 131, 132]
+    "terms": [119, 131, 132],
+    "guide": "Trace one light path and separate the local surface response from light arriving from elsewhere."
   },
   {
     "title": "Epic Games · Capsule Shadows setup",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/capsule-shadows-quick-start-in-unreal-engine?lang=en-US",
-    "terms": [145]
+    "terms": [145],
+    "guide": "Check how a small set of shapes stands in for a moving character when casting a soft shadow."
   },
   {
     "title": "LearnOpenGL · Skeletal animation",
     "url": "https://learnopengl.com/Guest-Articles/2020/Skeletal-Animation",
-    "terms": [147, 148]
+    "terms": [147, 148],
+    "guide": "Compare a joint transformation with the weights controlling how far each vertex follows it."
   },
   {
     "title": "Epic Games · Groom cards and meshes",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/setting-up-cards-and-meshes-for-grooms-in-unreal-engine",
-    "terms": [161, 162]
+    "terms": [161, 162],
+    "guide": "Compare the silhouette of a hairstyle with the geometry used to carry the strands."
   },
   {
     "title": "Animation Mentor · Anticipation",
     "url": "https://www.animationmentor.com/blog/anticipation-the-12-basic-principles-of-animation/",
-    "terms": [163]
+    "terms": [163],
+    "guide": "Find the first pose that tells you where the next action will go."
   },
   {
     "title": "The Book of Shaders · Cellular noise",
     "url": "https://thebookofshaders.com/12/?lan=en",
-    "terms": [178]
+    "terms": [178],
+    "guide": "Compare distance to the nearest seed with the identity of that seed."
   },
   {
     "title": "NVIDIA · Spatiotemporal blue noise samples",
     "url": "https://github.com/NVIDIA-RTX/STBN/blob/main/README.md",
-    "terms": [179]
+    "terms": [179],
+    "guide": "Examine a single frame of samples, then follow one pixel through time."
   },
   {
     "title": "Epic Games · Clustering fractured geometry",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/cluster-geometry-collections-user-guide-in-unreal-engine?lang=en-US",
-    "terms": [190, 191, 288]
+    "terms": [190, 191, 288],
+    "guide": "Follow one fragment into its parent cluster and see what must break for it to move independently."
   },
   {
     "title": "Godot · Environment and post-processing",
     "url": "https://docs.godotengine.org/en/latest/tutorials/3d/environment_and_post_processing.html",
-    "terms": [206, 208, 213]
+    "terms": [206, 208, 213],
+    "guide": "Separate effects that change the air in the world from those applied to the camera image."
   },
   {
     "title": "GPU Gems 2 · Atmospheric scattering",
     "url": "https://developer.nvidia.com/gpugems/gpugems2/part-ii-shading-lighting-and-shadows/chapter-16-accurate-atmospheric-scattering",
-    "terms": [205, 212, 216]
+    "terms": [205, 212, 216],
+    "guide": "Compare the color of the sky overhead with the longer path through air toward the horizon."
   },
   {
     "title": "Epic Games · Camera shakes",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/camera-shakes-in-unreal-engine",
-    "terms": [223]
+    "terms": [223],
+    "guide": "Separate the motion pattern from its intensity, duration and falloff."
   },
   {
     "title": "Epic Games · Spring arm camera lag speed",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/GameFramework/USpringArmComponent/CameraLagSpeed?application_version=5.5",
-    "terms": [224]
+    "terms": [224],
+    "guide": "Predict what happens after the target stops while a following camera is still catching up."
   },
   {
     "title": "Unity · Camera field of view",
     "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Camera-fieldOfView.html",
-    "terms": [225]
+    "terms": [225],
+    "guide": "Check which axis the angle describes before comparing cameras with different aspect ratios."
   },
   {
     "title": "Unity · Film grain",
     "url": "https://docs.unity3d.com/Packages/com.unity.postprocessing@3.4/manual/Grain.html",
-    "terms": [230]
+    "terms": [230],
+    "guide": "Look for how the grain reads in flat midtones compared with bright detail."
   },
   {
     "title": "Microsoft · Variable-rate shading",
     "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d12/vrs",
-    "terms": [279]
+    "terms": [279],
+    "guide": "Check which samples can share a shading result while the geometry still covers individual pixels."
   },
   {
     "title": "AMD · FSR frame generation",
     "url": "https://gpuopen.com/amd-fsr-framegeneration/",
-    "terms": [280]
+    "terms": [280],
+    "guide": "Identify the inputs used to construct an intermediate frame between two rendered ones."
   },
   {
     "title": "Epic Games · Nanite technical details",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/nanite-technical-details",
-    "terms": [272, 281]
+    "terms": [272, 281],
+    "guide": "Follow how visible detail is selected as a mesh occupies fewer pixels."
   },
   {
     "title": "Polycount · Modular environments",
     "url": "https://wiki.polycount.com/wiki/Modular_environments",
-    "terms": [30, 31, 61]
+    "terms": [30, 31, 61],
+    "guide": "Look at joins between repeated pieces and how variation conceals the underlying kit."
   },
   {
     "title": "GPU Gems · Waving grass",
     "url": "https://developer.nvidia.com/gpugems/gpugems/part-i-natural-effects/chapter-7-rendering-countless-blades-waving-grass",
-    "terms": [66, 67, 79]
+    "terms": [66, 67, 79],
+    "guide": "Track the difference between movement at the root and at the tip of a blade."
   },
   {
     "title": "Catlike Coding · Triplanar mapping",
     "url": "https://catlikecoding.com/unity/tutorials/advanced-rendering/triplanar-mapping/",
-    "terms": [45, 63]
+    "terms": [45, 63],
+    "guide": "Compare the three planar projections with the surface direction used to blend them."
   },
   {
     "title": "GPU Gems 2 · Tile-based texture mapping",
     "url": "https://developer.nvidia.com/gpugems/gpugems2/part-ii-shading-lighting-and-shadows/chapter-12-tile-based-texture-mapping",
-    "terms": [64, 72]
+    "terms": [64, 72],
+    "guide": "Look for the information shared by adjacent tiles that makes their edges agree."
   },
   {
     "title": "Deliot & Heitz · Stochastic texture tiling",
     "url": "https://eheitzresearch.wordpress.com/738-2/",
-    "terms": [72]
+    "terms": [72],
+    "guide": "Compare the loss of a visible repeat with the change in contrast where patches blend."
   },
   {
     "title": "McGuire & Mara · Efficient GPU screen-space ray tracing",
     "url": "https://jcgt.org/published/0003/04/04/",
-    "terms": [96, 251]
+    "terms": [96, 251],
+    "guide": "Track the projected ray across the depth buffer and consider where the trace runs out of information."
   },
   {
     "title": "AMD GPUOpen · Contrast adaptive sharpening",
     "url": "https://gpuopen.com/manuals/fidelityfx_sdk/techniques/contrast-adaptive-sharpening/",
-    "terms": [269]
+    "terms": [269],
+    "guide": "Look for the difference between sharpening a low-contrast edge and amplifying an already sharp transition."
   },
   {
     "title": "VFXDoc · Particle systems",
     "url": "https://vfxdoc.readthedocs.io/en/latest/vfx/particlesystems/",
-    "terms": [168, 169, 172, 173, 174, 175, 187, 211]
+    "terms": [168, 169, 172, 173, 174, 175, 187, 211],
+    "guide": "Follow one particle from emission to expiry and identify which attributes change during its lifetime."
   },
   {
     "title": "VFXDoc · Effects lexicon",
     "url": "https://vfxdoc.readthedocs.io/en/latest/vfx/lexicon/",
-    "terms": [166, 167, 168, 169]
+    "terms": [166, 167, 168, 169],
+    "guide": "Compare effects by the geometry they draw and the state they need to keep over time."
   },
   {
     "title": "VFXDoc · Manipulating texture coordinates",
     "url": "https://vfxdoc.readthedocs.io/en/latest/shaders/texcoord/",
-    "terms": [180, 181, 183, 184, 185]
+    "terms": [180, 181, 183, 184, 185],
+    "guide": "Follow one point on a texture as its lookup coordinates are scaled, translated or distorted."
   },
   {
     "title": "VFXDoc · Alpha erosion",
     "url": "https://vfxdoc.readthedocs.io/en/latest/shaders/alpha-erosion/",
-    "terms": [170]
+    "terms": [170],
+    "guide": "Watch the order in which parts of an uneven mask disappear as a threshold advances."
   },
   {
     "title": "GPU Gems · Facial animation and skinning",
     "url": "https://developer.nvidia.com/gpugems/gpugems/part-i-natural-effects/chapter-4-animation-dawn-demo",
-    "terms": [148, 149, 151]
+    "terms": [148, 149, 151],
+    "guide": "Compare a deformation driven by joints with a change authored for a specific expression."
   },
   {
     "title": "NVIDIA · Triton Ocean SDK",
     "url": "https://developer.nvidia.com/triton-ocean-sdk",
-    "terms": [109]
+    "terms": [109],
+    "guide": "Look at the difference between the broad motion of the ocean and the detail visible at water level."
   },
   {
     "title": "Red Blob Games · 2D visibility",
@@ -332,24 +492,28 @@
     "guide": "Move the observer to see how obstacle corners determine the visible polygon."
   },
   {
-    "title": "Polycount · Normal map",
-    "url": "https://wiki.polycount.com/wiki/Normal_map",
-    "terms": [39, 47]
+    "title": "Blender · Normal Map node",
+    "url": "https://docs.blender.org/manual/en/5.2/render/shader_nodes/displacement/normal_map.html",
+    "terms": [39, 47],
+    "guide": "Compare the reference frame for a tangent-space map with the frame used by an object-space map."
   },
   {
     "title": "The Book of Shaders · Shapes",
     "url": "https://thebookofshaders.com/07/",
-    "terms": [83, 181]
+    "terms": [83, 181],
+    "guide": "Read the value at a shape boundary before looking at how that value becomes a visible line."
   },
   {
     "title": "Godot · 3D particle systems",
     "url": "https://docs.godotengine.org/en/stable/tutorials/3d/particles/index.html",
-    "terms": [172, 173, 174, 211]
+    "terms": [172, 173, 174, 211],
+    "guide": "Compare the area where particles start with the region they can occupy later."
   },
   {
     "title": "Blender · Bevel modifier",
     "url": "https://docs.blender.org/manual/en/4.5/modeling/modifiers/generate/bevel.html",
-    "terms": [26, 28]
+    "terms": [26, 28],
+    "guide": "Compare the width of the cut with the number of segments used to round it."
   },
   {
     "title": "Blender · Ambient Occlusion node",
@@ -372,42 +536,50 @@
   {
     "title": "LearnOpenGL · Depth testing",
     "url": "https://learnopengl.com/Advanced-OpenGL/Depth-testing",
-    "terms": [200, 202, 252, 253, 276]
+    "terms": [200, 202, 252, 253, 276],
+    "guide": "Trace two fragments covering the same pixel. Which test decides whether the second one is visible?"
   },
   {
     "title": "Godot · Spatial shaders",
     "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/spatial_shader.html",
-    "terms": [8, 9, 13, 14, 39, 45, 53, 59, 60, 201]
+    "terms": [8, 9, 13, 14, 39, 45, 53, 59, 60, 201],
+    "guide": "Match the effect you want to the shader input or output that carries the necessary information."
   },
   {
     "title": "GPU Gems · Rendering water caustics",
     "url": "https://developer.nvidia.com/gpugems/gpugems/part-i-natural-effects/chapter-2-rendering-water-caustics",
-    "terms": [105]
+    "terms": [105],
+    "guide": "Trace how a patch of curved water redirects light toward a smaller area below."
   },
   {
     "title": "GPU Gems 2 · Improved Perlin noise",
     "url": "https://developer.nvidia.com/gpugems/gpugems2/part-iii-high-quality-rendering/chapter-26-implementing-improved-perlin-noise",
-    "terms": [177]
+    "terms": [177],
+    "guide": "Look for the continuity of the gradient where one lattice cell meets the next."
   },
   {
     "title": "Epic Games · Rendering for Unity developers",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/introduction-to-rendering-in-unreal-engine-for-unity-developers",
-    "terms": [246, 247, 271, 272]
+    "terms": [246, 247, 271, 272],
+    "guide": "Follow the rendering of a single mesh and identify which work is shared across objects."
   },
   {
     "title": "Epic Games · Game Animation Sample",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/game-animation-sample-project-in-unreal-engine",
-    "terms": [152, 153, 154, 156, 157, 158]
+    "terms": [152, 153, 154, 156, 157, 158],
+    "guide": "Watch a change of direction and separate the choice of a new pose from the adjustment of that pose."
   },
   {
     "title": "Epic Games · Anti-aliasing and upscaling",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/anti-aliasing-and-upscaling-in-unreal-engine",
-    "terms": [260, 261, 262, 263, 264, 265, 266, 267, 268, 269]
+    "terms": [260, 261, 262, 263, 264, 265, 266, 267, 268, 269],
+    "guide": "Check the input resolution and whether a technique uses information retained from earlier frames."
   },
   {
     "title": "Epic Games · Optimizing real-time rendering",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/guidelines-for-optimizing-rendering-for-realtime-in-unreal-engine",
-    "terms": [32, 79, 246, 252, 271, 272, 273, 274, 275, 276, 277]
+    "terms": [32, 79, 246, 252, 271, 272, 273, 274, 275, 276, 277],
+    "guide": "Start with the bottleneck in the example and identify which work the proposed optimization removes."
   },
   {
     "title": "Epic Games · Physically based materials",
@@ -418,72 +590,86 @@
   {
     "title": "Epic Games · Sky Atmosphere properties",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/sky-atmosphere-component-properties-in-unreal-engine",
-    "terms": [205, 210, 212, 216, 217]
+    "terms": [205, 210, 212, 216, 217],
+    "guide": "Compare the parameters governing air molecules, suspended particles and the apparent sun."
   },
   {
     "title": "Epic Games · Destruction overview",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/destruction-overview",
-    "terms": [190, 191, 192, 193, 194, 196, 288]
+    "terms": [190, 191, 192, 193, 194, 196, 288],
+    "guide": "Follow an intact object through preparation, fracture and the release of individual pieces."
   },
   {
     "title": "Valve · Character art guide",
     "url": "https://help.steampowered.com/en/faqs/view/0688-7692-4D5A-1935",
-    "terms": [1, 2, 3, 4, 5, 6, 7, 11, 12, 18, 116, 163, 164, 244]
+    "terms": [1, 2, 3, 4, 5, 6, 7, 11, 12, 18, 116, 163, 164, 244],
+    "guide": "Look at the character from gameplay distance. Which shapes and value groups still identify it?"
   },
   {
     "title": "Microsoft · Visual contrast",
     "url": "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/102",
-    "terms": [5, 17, 18, 19, 20, 164, 204, 244]
+    "terms": [5, 17, 18, 19, 20, 164, 204, 244],
+    "guide": "Check a critical cue against both the lightest and darkest backgrounds it can encounter."
   },
   {
     "title": "Blender · Inverse kinematics",
     "url": "https://docs.blender.org/manual/en/5.2/animation/armatures/posing/bone_constraints/inverse_kinematics/introduction.html",
-    "terms": [154, 155, 156]
+    "terms": [154, 155, 156],
+    "guide": "Start at the target, then trace back through the joints allowed to move."
   },
   {
     "title": "Epic Games · Light a scene",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/artist-02-light-a-scene",
-    "terms": [113, 114, 115, 116, 117, 118, 119, 126]
+    "terms": [113, 114, 115, 116, 117, 118, 119, 126],
+    "guide": "Compare the change in a lit face with the change in the shadow beside it."
   },
   {
     "title": "LearnOpenGL · Deferred shading",
     "url": "https://learnopengl.com/Advanced-Lighting/Deferred-Shading",
-    "terms": [246, 247, 248, 254]
+    "terms": [246, 247, 248, 254],
+    "guide": "Trace a surface property from the geometry pass to the later lighting calculation."
   },
   {
     "title": "Epic Games · Foliage mode",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/foliage-mode-in-unreal-engine",
-    "terms": [65, 66, 67, 79, 80]
+    "terms": [65, 66, 67, 79, 80],
+    "guide": "Separate the rules controlling placement from the cost of drawing the resulting plants."
   },
   {
     "title": "Epic Games · Landscape materials",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-materials-in-unreal-engine",
-    "terms": [62, 68, 69, 70, 73, 84, 85, 107]
+    "terms": [62, 68, 69, 70, 73, 84, 85, 107],
+    "guide": "Follow the weight of one landscape layer where two surface types meet."
   },
   {
     "title": "Blender · Retopology",
     "url": "https://docs.blender.org/manual/en/4.5/modeling/meshes/retopology.html",
-    "terms": [21, 22, 23, 24, 47]
+    "terms": [21, 22, 23, 24, 47],
+    "guide": "Compare the original surface detail with the edge flow needed for the working mesh."
   },
   {
     "title": "Epic Games · Niagara overview",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/overview-of-niagara-effects-for-unreal-engine?lang=en-US",
-    "terms": [166, 167, 168, 169, 170, 172, 173, 175, 184, 185, 187, 193, 211, 284]
+    "terms": [166, 167, 168, 169, 170, 172, 173, 175, 184, 185, 187, 193, 211, 284],
+    "guide": "Identify whether a property belongs to the whole effect, a single emitter or one particle."
   },
   {
     "title": "Epic Games · Post-process effects",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/post-process-effects-in-unreal-engine",
-    "terms": [96, 102, 130, 131, 133, 136, 171, 219, 220, 221, 222, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 238, 239, 240, 241, 242, 243]
+    "terms": [96, 102, 130, 131, 133, 136, 171, 219, 220, 221, 222, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 238, 239, 240, 241, 242, 243],
+    "guide": "Find the effect in the camera controls and identify the image property it changes."
   },
   {
     "title": "Epic Games · Cinematic depth of field",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/cinematic-depth-of-field-in-unreal-engine",
-    "terms": [219, 220]
+    "terms": [219, 220],
+    "guide": "Compare the distance of the focal plane with the width of the region that stays sharp."
   },
   {
     "title": "Epic Games · Mesh distance fields",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/mesh-distance-fields-in-unreal-engine",
-    "terms": [67, 83, 137, 144]
+    "terms": [67, 83, 137, 144],
+    "guide": "Inspect the volume representation around a narrow gap or a thin surface."
   },
   {
     "title": "Brendan Keesing · Fog of War",
@@ -494,397 +680,470 @@
   {
     "title": "GPU Gems · Water simulation with physical models",
     "url": "https://developer.nvidia.com/gpugems/gpugems/part-i-natural-effects/chapter-1-effective-water-simulation-physical-models",
-    "terms": [93, 94, 97, 106, 108, 109, 110]
+    "terms": [93, 94, 97, 106, 108, 109, 110],
+    "guide": "Separate the large waves moving the mesh from the smaller waves changing reflections."
   },
   {
     "title": "GPU Gems · Shadow map antialiasing",
     "url": "https://developer.nvidia.com/gpugems/gpugems/part-ii-lighting-and-shadows/chapter-11-shadow-map-antialiasing",
-    "terms": [140, 142, 143]
+    "terms": [140, 142, 143],
+    "guide": "Compare filtering the depths with filtering the results of individual shadow tests."
   },
   {
     "title": "NVIDIA · DLSS",
     "url": "https://developer.nvidia.com/rtx/dlss",
-    "terms": [265, 280]
+    "terms": [265, 280],
+    "guide": "Distinguish the role of resolution reconstruction from the creation of intermediate frames."
   },
   {
     "title": "AMD GPUOpen · FSR Upscaling",
     "url": "https://gpuopen.com/amd-fsr-upscaling/",
-    "terms": [266]
+    "terms": [266],
+    "guide": "Inspect how past frames are aligned with the current low-resolution image."
   },
   {
     "title": "Intel · XeSS-SR developer guide",
     "url": "https://www.intel.com/content/www/us/en/developer/articles/technical/xess-sr-developer-guide.html",
-    "terms": [267]
+    "terms": [267],
+    "guide": "Check the coordinate conventions for movement before interpreting a reconstruction artifact."
   },
   {
     "title": "Epic Games · Nanite virtualized geometry",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/nanite-virtualized-geometry-in-unreal-engine",
-    "terms": [43, 272, 273, 278, 281]
+    "terms": [43, 272, 273, 278, 281],
+    "guide": "Follow how the engine chooses which pieces of a detailed mesh to draw from a given viewpoint."
   },
   {
     "title": "Epic Games · Virtual Shadow Maps",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/virtual-shadow-maps-in-unreal-engine",
-    "terms": [141, 143, 282]
+    "terms": [141, 143, 282],
+    "guide": "Examine which shadow pages can be kept and which changes invalidate them."
   },
   {
     "title": "Epic Games · Lumen",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/lumen-global-illumination-and-reflections-in-unreal-engine",
-    "terms": [96, 102, 111, 119, 130, 131, 251, 283]
+    "terms": [96, 102, 111, 119, 130, 131, 251, 283],
+    "guide": "Trace the difference between a reflected view of a bright object and the light it contributes to a wall."
   },
   {
     "title": "Academy · ACES documentation",
     "url": "https://docs.acescentral.com/",
-    "terms": [236, 237, 238, 245]
+    "terms": [236, 237, 238, 245],
+    "guide": "Follow an image from its input color space through the working space to a particular display."
   },
   {
     "title": "Intel · XeGTAO",
     "url": "https://github.com/GameTechDev/XeGTAO",
-    "terms": [135, 138, 258]
+    "terms": [135, 138, 258],
+    "guide": "Trace the steps from a depth buffer to a stable estimate of local occlusion."
   },
   {
     "title": "Blender · Line Set",
     "url": "https://docs.blender.org/manual/en/3.0/render/freestyle/parameter_editor/line_set.html",
-    "terms": [7, 15]
+    "terms": [7, 15],
+    "guide": "Compare an edge that marks a silhouette with one selected for the angle between faces."
   },
   {
     "title": "Blender · Shader To RGB Node",
     "url": "https://docs.blender.org/manual/id/5.2/render/shader_nodes/color/shader_to_rgb.html",
-    "terms": [8, 9, 10, 12]
+    "terms": [8, 9, 10, 12],
+    "guide": "Follow a continuous lighting response into a color operation that can reduce it to bands."
   },
   {
     "title": "Blender · Texture painting",
     "url": "https://docs.blender.org/manual/en/4.3/sculpt_paint/texture_paint/introduction.html",
-    "terms": [11]
+    "terms": [11],
+    "guide": "Trace a brush mark from the model surface to the underlying image."
   },
   {
     "title": "Blender · Layer Weight Node",
     "url": "https://docs.blender.org/manual/en/4.0/render/shader_nodes/input/layer_weight.html",
-    "terms": [13, 90]
+    "terms": [13, 90],
+    "guide": "Compare the facing and Fresnel outputs on the center and rim of a curved surface."
   },
   {
     "title": "Epic Games · Post Process Materials",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/post-process-materials-in-unreal-engine?lang=en-US",
-    "terms": [15, 16, 17, 200, 202, 203, 204]
+    "terms": [15, 16, 17, 200, 202, 203, 204],
+    "guide": "Check when the material runs and which buffers it can read at that point in the frame."
   },
   {
     "title": "Unity · Camera.WorldToScreenPoint",
     "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Camera.WorldToScreenPoint.html",
-    "terms": [20]
+    "terms": [20],
+    "guide": "Follow a point in the world to its pixel coordinates and check the meaning of its third component."
   },
   {
     "title": "Blender · Sculpt brushes",
     "url": "https://docs.blender.org/manual/en/latest/sculpt_paint/sculpting/introduction/brush.html",
-    "terms": [23]
+    "terms": [23],
+    "guide": "Compare a brush that moves the whole form with one that sharpens a local crease."
   },
   {
     "title": "Blender · Subdivision Surface Modifier",
     "url": "https://docs.blender.org/manual/en/3.6/modeling/modifiers/generate/subdivision_surface.html",
-    "terms": [21, 25, 43]
+    "terms": [21, 25, 43],
+    "guide": "Watch a corner change when supporting edges move closer together."
   },
   {
     "title": "Blender · Weighted Normal Modifier",
-    "url": "https://docs.blender.org/UATEST/manual/en/4.5/modeling/modifiers/normals/weighted_normal.html",
-    "terms": [27]
+    "url": "https://docs.blender.org/manual/en/latest/modeling/modifiers/normals/weighted_normal.html",
+    "terms": [27],
+    "guide": "Compare the influence of face area and corner angle on a shared vertex."
   },
   {
     "title": "Blender · Boolean Modifier",
     "url": "https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/booleans.html?highlight=boolean+union",
-    "terms": [28]
+    "terms": [28],
+    "guide": "Predict which parts of two overlapping solids survive each operation."
   },
   {
     "title": "Epic Games · Photogrammetry camera movement",
     "url": "https://dev.epicgames.com/documentation/realityscan-mobile/Photogrammetry-Camera-Movement?lang=en-US",
-    "terms": [29]
+    "terms": [29],
+    "guide": "Plan how to preserve overlap between consecutive views around a difficult corner."
   },
   {
     "title": "Unity · SpriteAtlasPackingSettings",
     "url": "https://docs.unity3d.com/ScriptReference/U2D.SpriteAtlasPackingSettings.html",
-    "terms": [32]
+    "terms": [32],
+    "guide": "Check what padding and rotation allow a packer to do with neighboring sprites."
   },
   {
     "title": "LearnOpenGL · Normal Mapping",
     "url": "https://learnopengl.com/Advanced-Lighting/Normal-Mapping",
-    "terms": [39, 40, 44, 94, 97]
+    "terms": [39, 40, 44, 94, 97],
+    "guide": "Follow a direction from texture space into the frame defined by the surface tangents."
   },
   {
     "title": "LearnOpenGL · Parallax Mapping",
     "url": "https://learnopengl.com/Advanced-Lighting/Parallax-Mapping",
-    "terms": [41, 42]
+    "terms": [41, 42],
+    "guide": "Compare the apparent shift at a grazing angle with the outline of the underlying mesh."
   },
   {
     "title": "Blender · Bump Node",
     "url": "https://docs.blender.org/UATEST/manual/en/dev/render/shader_nodes/displacement/bump.html",
-    "terms": [40]
+    "terms": [40],
+    "guide": "Track how neighboring height values change the normal sent to the shader."
   },
   {
     "title": "Epic Games · Texturing functions (UE 4.27)",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/texturing?application_version=4.27&lang=en-US",
-    "terms": [44, 45, 63]
+    "terms": [44, 45, 63],
+    "guide": "Compare texture coordinates attached to an object with a projection anchored in the world."
   },
   {
     "title": "Epic Games · Using Texture Masks",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-texture-masks-in-unreal-engine",
-    "terms": [46, 58, 59, 68, 84, 88, 106]
+    "terms": [46, 58, 59, 68, 84, 88, 106],
+    "guide": "Follow one grayscale channel all the way to the material property it controls."
   },
   {
     "title": "Blender · Render Baking",
     "url": "https://docs.blender.org/manual/en/latest/render/cycles/baking.html?highlight=render+baking",
-    "terms": [21, 22, 31, 35, 47, 120, 121, 139]
+    "terms": [21, 22, 31, 35, 47, 120, 121, 139],
+    "guide": "Identify the source of the detail, the receiving surface and the data written to the texture."
   },
   {
     "title": "Epic Games · Layered Materials",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/layered-materials-in-unreal-engine?lang=en-US",
-    "terms": [48, 62, 84, 85, 88]
+    "terms": [48, 62, 84, 85, 88],
+    "guide": "Compare mixing finished colors with mixing the material properties before lighting."
   },
   {
     "title": "Blender · Wave Texture Node",
     "url": "https://docs.blender.org/UATEST/manual/en/dev/render/shader_nodes/textures/wave.html",
-    "terms": [49, 71, 86, 87, 180]
+    "terms": [49, 71, 86, 87, 180],
+    "guide": "Look at how a regular progression of bands changes when its input coordinates are distorted."
   },
   {
     "title": "Blender · Principled BSDF",
     "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/principled.html",
-    "terms": [33, 34, 50, 51, 52, 53, 54, 55, 56, 57, 58, 90]
+    "terms": [33, 34, 50, 51, 52, 53, 54, 55, 56, 57, 58, 90],
+    "guide": "Vary one material property at a time and compare the width, color and position of the highlight."
   },
   {
     "title": "Blender · Emission",
     "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/emission.html",
-    "terms": [58]
+    "terms": [58],
+    "guide": "Compare the brightness of the visible surface with the light reaching nearby objects."
   },
   {
     "title": "Epic Games · Material Blend Modes",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/material-blend-modes-in-unreal-engine",
-    "terms": [51, 52, 59, 201]
+    "terms": [51, 52, 59, 201],
+    "guide": "Check which modes keep a pixel, discard it or combine it with the background."
   },
   {
     "title": "Epic Games · Grid snapping in UEFN",
     "url": "https://dev.epicgames.com/documentation/en-us/fortnite/using-grid-snapping-in-unreal-editor-for-fortnite",
-    "terms": [61]
+    "terms": [61],
+    "guide": "Find the pivot of each piece before checking whether its edges meet the grid."
   },
   {
     "title": "Epic Games · Activating and Using Mesh Paint Mode",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/activating-and-using-mesh-paint-mode-in-unreal-engine",
-    "terms": [62]
+    "terms": [62],
+    "guide": "Follow a painted vertex value into the material that interprets it."
   },
   {
     "title": "NVIDIA · Chapter 20. Texture Bombing",
     "url": "https://developer.nvidia.com/gpugems/gpugems/part-iii-materials/chapter-20-texture-bombing",
-    "terms": [64, 72, 73]
+    "terms": [64, 72, 73],
+    "guide": "Trace how each grid cell chooses a motif and how the shader handles motifs crossing cell boundaries."
   },
   {
     "title": "Epic Games · Procedural Content Generation Overview for Unreal Engine",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/procedural-content-generation-overview-for-unreal-engine",
-    "terms": [65, 69, 78]
+    "terms": [65, 69, 78],
+    "guide": "Follow data from the input surface through a selection rule to the placement of an asset."
   },
   {
     "title": "Epic Games · Pivot Painter Tool 2.0",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/pivot-painter-tool-2-0-in-unreal-engine?lang=en-US",
-    "terms": [66, 81, 195]
+    "terms": [66, 81, 195],
+    "guide": "Look for the data needed to rotate one part while it follows a larger moving parent."
   },
   {
     "title": "SideFX · Vertex Animation Textures in Unity",
     "url": "https://www.sidefx.com/tutorials/vertex-animation-textures-in-unity/",
-    "terms": [82]
+    "terms": [82],
+    "guide": "Track the pair of indices that select a vertex and a point in time."
   },
   {
     "title": "Epic Games · Virtual Texturing",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/virtual-texturing-in-unreal-engine?lang=en-US",
-    "terms": [75, 285]
+    "terms": [75, 285],
+    "guide": "Compare the pages a view needs with the full extent of the texture."
   },
   {
     "title": "Epic Games · Using Mesh Decals",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/using-mesh-decals-in-unreal-engine?application_version=5.9",
-    "terms": [74, 89]
+    "terms": [74, 89],
+    "guide": "Look at a decal wrapping around a corner and identify the geometry that holds it in place."
   },
   {
     "title": "Epic Games · Rendering components and spline meshes",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/rendering-components-in-unreal-engine",
-    "terms": [77]
+    "terms": [77],
+    "guide": "Compare the curve driving a path with the individual mesh sections fitted to it."
   },
   {
     "title": "LearnOpenGL · Cubemaps",
     "url": "https://learnopengl.com/?p=Advanced-OpenGL%2FCubemaps",
-    "terms": [95, 98, 99, 100]
+    "terms": [95, 98, 99, 100],
+    "guide": "Follow a lookup direction from the center of the cube to one of its six images."
   },
   {
     "title": "Epic Games · Using Refraction",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-refraction-in-unreal-engine",
-    "terms": [95, 184]
+    "terms": [95, 184],
+    "guide": "Track the change in the background lookup as the surface direction varies."
   },
   {
     "title": "Epic Games · Reflection Environment",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/reflection-environment?application_version=4.27&lang=en-US",
-    "terms": [98, 99, 100]
+    "terms": [98, 99, 100],
+    "guide": "Compare a nearby reflection capture with a larger one covering the room."
   },
   {
     "title": "Epic Games · Planar Reflections",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/planar-reflections-in-unreal-engine?application_version=5.9",
-    "terms": [101]
+    "terms": [101],
+    "guide": "Check which objects must be drawn again to produce the reflected view."
   },
   {
     "title": "Catlike Coding · Texture distortion and flow maps",
     "url": "https://catlikecoding.com/unity/tutorials/flow/texture-distortion/",
-    "terms": [93, 183]
+    "terms": [93, 183],
+    "guide": "Trace a texel through one cycle of motion and watch how the reset is concealed."
   },
   {
     "title": "Physically Based Rendering · Volume Scattering Processes",
     "url": "https://www.pbr-book.org/4ed/Volume_Scattering/Volume_Scattering_Processes",
-    "terms": [103, 104, 217]
-  },
-  {
-    "title": "Epic Games · Decal Materials",
-    "url": "https://dev.epicgames.com/documentation/unreal-engine/decal-materials-in-unreal-engine?lang=en-US",
-    "terms": [89, 196]
+    "terms": [103, 104, 217],
+    "guide": "Follow what can happen to light along a short segment inside a participating medium."
   },
   {
     "title": "Epic Games · Adding Detail Textures to Unreal Engine Materials",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/adding-detail-textures-to-unreal-engine-materials",
-    "terms": [44, 73, 97]
+    "terms": [44, 73, 97],
+    "guide": "Compare large material features at a distance with small features that become visible up close."
   },
   {
     "title": "Unity · Trees",
     "url": "https://docs.unity3d.com/es/2020.2/Manual/terrain-Trees.html",
-    "terms": [80]
+    "terms": [80],
+    "guide": "Check how the representation of the crown changes with viewing distance."
   },
   {
     "title": "Blender · UV layout tools",
     "url": "https://docs.blender.org/manual/en/4.5/modeling/meshes/editing/uv.html",
-    "terms": [31, 32]
+    "terms": [31, 32],
+    "guide": "Look at the space between UV islands as well as the area each island occupies."
   },
   {
     "title": "Blender · Color Ramp Node",
     "url": "https://docs.blender.org/manual/en/5.2/modeling/geometry_nodes/color/color_ramp.html",
-    "terms": [10]
+    "terms": [10],
+    "guide": "Change the spacing of two color stops and compare smooth and abrupt transitions."
   },
   {
     "title": "Epic Games · Lightmass Basics",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/lightmass-basics-in-unreal-engine",
-    "terms": [118, 119, 120, 121]
+    "terms": [118, 119, 120, 121],
+    "guide": "Compare a change in the source light with the resulting indirect illumination stored for a static surface."
   },
   {
     "title": "Unity · Light Probes",
     "url": "https://docs.unity3d.com/ru/current/Manual/LightProbes.html",
-    "terms": [122]
+    "terms": [122],
+    "guide": "Check where samples are placed on both sides of a sharp lighting transition."
   },
   {
     "title": "Epic Games · Volumetric Lightmaps",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/volumetric-lightmaps-in-unreal-engine",
-    "terms": [122, 123]
+    "terms": [122, 123],
+    "guide": "Inspect how the density of stored lighting samples changes near geometry."
   },
   {
     "title": "LearnOpenGL · Diffuse irradiance",
     "url": "https://learnopengl.com/PBR/IBL/Diffuse-irradiance",
-    "terms": [115, 124, 125]
+    "terms": [115, 124, 125],
+    "guide": "Follow how many incoming directions contribute to the illumination of one diffuse face."
   },
   {
     "title": "Epic Games · Using Light Functions",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/using-light-functions-in-unreal-engine",
-    "terms": [127, 186]
+    "terms": [127, 186],
+    "guide": "Identify the pattern being projected and the light whose contribution it changes."
   },
   {
     "title": "Epic Games · Light Properties",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/light-properties-in-unreal-engine?lang=en-US",
-    "terms": [113, 114, 126, 128]
+    "terms": [113, 114, 126, 128],
+    "guide": "Compare the physical extent of a source with the distance over which it influences a scene."
   },
   {
     "title": "Blender · Light Linking",
     "url": "https://docs.blender.org/manual/en/latest/render/lights/light_linking.html",
-    "terms": [129]
+    "terms": [129],
+    "guide": "Check which objects receive a light and which can still block it."
   },
   {
     "title": "Epic Games · Screen Space Global Illumination",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/screen-space-global-illumination?application_version=4.27",
-    "terms": [130, 251]
+    "terms": [130, 251],
+    "guide": "Ask what happens to indirect illumination when the contributing surface leaves the camera view."
   },
   {
     "title": "Epic Games · Path Tracer",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/path-tracer-in-unreal-engine?application_version=5.9",
-    "terms": [131, 132, 146, 250, 258]
+    "terms": [131, 132, 146, 250, 258],
+    "guide": "Use the accumulated image as a reference and inspect which effects take longer to settle."
   },
   {
     "title": "Epic Games · Shadowing",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/shadowing-in-unreal-engine?lang=en-US",
-    "terms": [113, 114, 140, 141]
+    "terms": [113, 114, 140, 141],
+    "guide": "Compare the illumination of a receiver with the separate decision about what blocks the light."
   },
   {
     "title": "Epic Games · Distance Field Ambient Occlusion",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/distance-field-ambient-occlusion?application_version=4.27",
-    "terms": [137, 138]
+    "terms": [137, 138],
+    "guide": "Inspect how the distance representation changes the shading around movable objects."
   },
   {
     "title": "Epic Games · Distance Field Soft Shadows",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/distance-field-soft-shadows?application_version=4.27",
-    "terms": [114, 143, 144]
+    "terms": [114, 143, 144],
+    "guide": "Compare a shadow at the base of its caster with the same shadow farther away."
   },
   {
     "title": "Epic Games · Sky Lights",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/sky-lights-in-unreal-engine?lang=en-US",
-    "terms": [115]
+    "terms": [115],
+    "guide": "Look at the environment being captured and the directions from which it supplies illumination."
   },
   {
     "title": "LearnOpenGL · Shadow Mapping",
     "url": "https://learnopengl.com/Advanced-Lighting/Shadows/Shadow-Mapping",
-    "terms": [140, 142]
+    "terms": [140, 142],
+    "guide": "Follow one surface point into light space and compare its depth with the stored value."
   },
   {
     "title": "Microsoft · Cascaded Shadow Maps",
     "url": "https://learn.microsoft.com/en-us/windows/desktop/DxTechArts/cascaded-shadow-maps",
-    "terms": [141]
+    "terms": [141],
+    "guide": "Compare the amount of ground a single shadow texel covers in near and far cascades."
   },
   {
     "title": "Epic Games · Capsule Shadows",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/capsule-shadows-in-unreal-engine",
-    "terms": [145]
+    "terms": [145],
+    "guide": "Inspect the soft footprint of the proxy shapes near a character’s feet."
   },
   {
     "title": "NVIDIA · Horizon-Based Ambient Occlusion Plus (HBAO+)",
     "url": "https://developer.nvidia.com/rendering-technologies/horizon-based-ambient-occlusion-plus",
-    "terms": [134]
+    "terms": [134],
+    "guide": "Check the data available to the estimator and consider what a single visible depth layer leaves out."
   },
   {
     "title": "Blender · Armature Deform Parent",
     "url": "https://docs.blender.org/manual/en/5.0/animation/armatures/skinning/parenting.html",
-    "terms": [147, 148]
+    "terms": [147, 148],
+    "guide": "Look at how a vertex group connects a particular bone to part of a mesh."
   },
   {
     "title": "Blender · Shape keys",
     "url": "https://docs.blender.org/manual/en/5.0/animation/shape_keys/introduction.html",
-    "terms": [149, 150, 151]
+    "terms": [149, 150, 151],
+    "guide": "Compare the basis shape with the vertex offsets that build an expression."
   },
   {
     "title": "Epic Games · IK Rig Solvers",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/ik-rig-solvers-in-unreal-engine",
-    "terms": [154, 155, 156]
+    "terms": [154, 155, 156],
+    "guide": "Pick a solver and identify its target, the affected bones and any limits on their motion."
   },
   {
     "title": "Epic Games · Pose Warping",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/pose-warping-in-unreal-engine",
-    "terms": [157]
+    "terms": [157],
+    "guide": "Compare a change in stride length with a change in the direction the character faces."
   },
   {
     "title": "Epic Games · Blending Animations",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/blending-animations?application_version=4.27",
-    "terms": [158]
+    "terms": [158],
+    "guide": "Follow the contributions of two clips during a transition and check which joints are affected."
   },
   {
     "title": "Blender · Cloth simulation examples",
     "url": "https://docs.blender.org/manual/sr/4.2/physics/cloth/examples.html",
-    "terms": [159, 160]
+    "terms": [159, 160],
+    "guide": "Contrast the constrained part of a cloth panel with the area free to respond to motion."
   },
   {
     "title": "Epic Games · Hair Rendering and Simulation",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/hair-rendering-and-simulation-in-unreal-engine",
-    "terms": [161, 162]
+    "terms": [161, 162],
+    "guide": "Compare the representation used to draw hair with the strands used to drive its movement."
   },
   {
     "title": "Epic Games · How to Create a Beam Effect in Niagara for Unreal Engine",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/how-to-create-a-beam-effect-in-niagara-for-unreal-engine",
-    "terms": [166]
+    "terms": [166],
+    "guide": "Trace how a beam gets its two endpoints and the shape between them."
   },
   {
     "title": "Epic Games · How to Create a Ribbon Effect in Niagara for Unreal Engine",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/how-to-create-a-ribbon-effect-in-niagara-for-unreal-engine",
-    "terms": [167]
+    "terms": [167],
+    "guide": "Follow the order in which moving samples become connected segments of a trail."
   },
   {
     "title": "Epic Games · Scalability and Best Practices for Niagara",
@@ -895,341 +1154,409 @@
   {
     "title": "Godot · 3D particle collisions",
     "url": "https://docs.godotengine.org/en/stable/tutorials/3d/particles/collision.html",
-    "terms": [174]
+    "terms": [174],
+    "guide": "Inspect the collision representation before adjusting the response after impact."
   },
   {
     "title": "Blender · Voronoi Texture Node",
     "url": "https://docs.blender.org/manual/en/2.80/render/shader_nodes/textures/voronoi.html",
-    "terms": [178]
+    "terms": [178],
+    "guide": "Compare the distance output with the color of the cell containing the sample."
   },
   {
     "title": "NVIDIA · Spatiotemporal blue noise textures, part 1",
     "url": "https://developer.nvidia.com/blog/rendering-in-real-time-with-spatiotemporal-blue-noise-textures-part-1/",
-    "terms": [179, 258]
+    "terms": [179, 258],
+    "guide": "Compare a spatial slice of noise with the values seen by one pixel over time."
   },
   {
     "title": "Epic Games · Volumetric Cloud Component",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/volumetric-cloud-component-in-unreal-engine",
-    "terms": [189, 210, 215]
+    "terms": [189, 210, 215],
+    "guide": "Follow a ray through the cloud layer and identify how much of its path contains dense material."
   },
   {
     "title": "Epic Games · World position offset",
     "url": "https://dev.epicgames.com/documentation/fortnite/world-position-offset",
-    "terms": [66, 76, 195]
+    "terms": [66, 76, 195],
+    "guide": "Check how a surface moves relative to its original bounds when the shader offsets a vertex."
   },
   {
     "title": "LearnOpenGL · Stencil testing",
     "url": "https://learnopengl.com/Advanced-OpenGL/Stencil-testing",
-    "terms": [17, 203, 204]
+    "terms": [17, 203, 204],
+    "guide": "Follow the value written by one draw and the comparison that permits the next draw to appear."
   },
   {
     "title": "Epic Games · Volumetric Fog",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/volumetric-fog-in-unreal-engine",
-    "terms": [104, 208, 213, 217, 218]
+    "terms": [104, 208, 213, 217, 218],
+    "guide": "Compare how the fog changes with distance and with the lighting that reaches it."
   },
   {
     "title": "Epic Games · Exponential Height Fog",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/exponential-height-fog-in-unreal-engine",
-    "terms": [205, 206, 214]
+    "terms": [205, 206, 214],
+    "guide": "Inspect what stays fixed at a given elevation when the viewer moves up or down."
   },
   {
     "title": "Epic Games · Local Fog Volumes",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/local-fog-volumes-in-unreal-engine?lang=en-US",
-    "terms": [207]
+    "terms": [207],
+    "guide": "Look at the transition where a local pocket overlaps the surrounding atmosphere."
   },
   {
     "title": "Epic Games · Using Light Shafts",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-light-shafts-in-unreal-engine",
-    "terms": [209, 218]
+    "terms": [209, 218],
+    "guide": "Compare obscuring the light direction with spreading brightness around it."
   },
   {
     "title": "Epic Games · Camera Shake Effect",
     "url": "https://dev.epicgames.com/documentation/fortnite/camera-shake-effect-in-unreal-editor-for-fortnite?lang=en-US",
-    "terms": [223]
+    "terms": [223],
+    "guide": "Separate the axis of movement from the envelope that lets a shake die away."
   },
   {
     "title": "Epic Games · Components, collision and camera lag",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/quick-start-guide-to-components-and-collision-in-unreal-engine-cpp",
-    "terms": [224]
+    "terms": [224],
+    "guide": "Consider what the camera should do when an obstacle interrupts its smooth path."
   },
   {
     "title": "Epic Games · Field of view",
     "url": "https://dev.epicgames.com/documentation/fortnite/field-of-view",
-    "terms": [225]
+    "terms": [225],
+    "guide": "Check the vertical and horizontal angles before comparing the same view at different aspect ratios."
   },
   {
     "title": "Epic Games · Setting Up Motion Blur",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/setting-up-motion-blur?lang=en-US",
-    "terms": [221, 222, 255]
+    "terms": [221, 222, 255],
+    "guide": "Inspect how object movement and camera movement contribute to the velocity buffer."
   },
   {
     "title": "Epic Games · Color Grading and the Filmic Tonemapper",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/color-grading-and-the-filmic-tonemapper-in-unreal-engine?lang=en-US",
-    "terms": [232, 233, 237, 238, 241]
+    "terms": [232, 233, 237, 238, 241],
+    "guide": "Compare a change in the scene colors with a change in how the brightest values roll off."
   },
   {
     "title": "Epic Games · Auto Exposure",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/auto-exposure-in-unreal-engine?lang=en-US",
-    "terms": [235, 239, 240]
+    "terms": [235, 239, 240],
+    "guide": "Follow the selected brightness range from metering to the adaptation of the displayed image."
   },
   {
     "title": "Epic Games · Using Look-up Tables for Color Grading",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/using-lookup-tables-for-color-grading-in-unreal-engine?lang=en-US",
-    "terms": [234]
+    "terms": [234],
+    "guide": "Trace an input color to its location in the lookup table and inspect the output at that point."
   },
   {
     "title": "Olsson et al. · Clustered Shading",
     "url": "https://highperformancegraphics.org/previous/www_2012/media/Papers/HPG2012_Papers_Olsson.pdf",
-    "terms": [246, 248]
+    "terms": [246, 248],
+    "guide": "Compare the lights affecting a screen tile with those affecting one depth interval inside it."
   },
   {
     "title": "Physically Based Rendering · The ray-tracing algorithm",
     "url": "https://www.pbr-book.org/4ed/Introduction/Photorealistic_Rendering_and_the_Ray-Tracing_Algorithm",
-    "terms": [250]
+    "terms": [250],
+    "guide": "Trace one primary ray from the camera to the nearest visible intersection."
   },
   {
     "title": "Microsoft · Temporal antialiasing sample",
     "url": "https://learn.microsoft.com/en-us/samples/microsoft/xbox-gdk-samples/temporalantialiasing/",
-    "terms": [255, 257, 263]
+    "terms": [255, 257, 263],
+    "guide": "Check how the previous sample is located and when its contribution should be rejected."
   },
   {
     "title": "LearnOpenGL · Anti aliasing",
     "url": "https://learnopengl.com/Advanced-OpenGL/Anti-aliasing",
-    "terms": [260]
+    "terms": [260],
+    "guide": "Compare techniques on a thin diagonal edge and on detail within a polygon."
   },
   {
     "title": "Epic Games · Dynamic Resolution",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/dynamic-resolution-in-unreal-engine",
-    "terms": [268]
+    "terms": [268],
+    "guide": "Follow the response of the rendering resolution when a frame exceeds its budget."
   },
   {
     "title": "Epic Games · Texture Streaming Overview for Unreal Engine",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/texture-streaming-overview-for-unreal-engine?lang=en-US",
-    "terms": [270, 271]
+    "terms": [270, 271],
+    "guide": "Compare the texture levels a view requests with what fits in the available memory."
   },
   {
     "title": "Epic Games · Hierarchical LOD",
     "url": "https://dev.epicgames.com/documentation/en-us/fortnite/hlod",
-    "terms": [274]
+    "terms": [274],
+    "guide": "Look for the point at which several distant objects become a single proxy."
   },
   {
     "title": "Epic Games · Instanced Static Mesh Component",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/instanced-static-mesh-component-in-unreal-engine?lang=en-US",
-    "terms": [277]
+    "terms": [277],
+    "guide": "Separate data shared by a batch from the transform and custom values of each instance."
   },
   {
     "title": "NVIDIA · Using Mesh Shaders for Professional Graphics",
     "url": "https://developer.nvidia.com/blog/using-mesh-shaders-for-professional-graphics/",
-    "terms": [278]
+    "terms": [278],
+    "guide": "Follow a small group of vertices and triangles through selection and emission."
   },
   {
     "title": "Microsoft · Direct3D 12 variable-rate shading sample - Code Samples",
     "url": "https://learn.microsoft.com/en-us/samples/microsoft/directx-graphics-samples/d3d12-variable-rate-shading-sample-win32/",
-    "terms": [279]
+    "terms": [279],
+    "guide": "Inspect how the shading rate is specified and which parts of the image receive less work."
   },
   {
     "title": "Epic Games · Runtime Virtual Texturing",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/runtime-virtual-texturing-in-unreal-engine?lang=en-US",
-    "terms": [75, 76, 285]
+    "terms": [75, 76, 285],
+    "guide": "Follow a landscape property from the material writing it to a second object reading it."
   },
   {
     "title": "Epic Games · Using Material Parameter Collections",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-material-parameter-collections-in-unreal-engine",
-    "terms": [84, 88, 286]
+    "terms": [84, 88, 286],
+    "guide": "Check how a change to one collection reaches several materials at once."
   },
   {
     "title": "Epic Games · Blueprint and Render Targets Reference",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/blueprint-and-render-targets-reference?application_version=4.27",
-    "terms": [76, 196, 287]
+    "terms": [76, 196, 287],
+    "guide": "Identify the texture receiving a draw and the later material sampling its result."
   },
   {
     "title": "Blender · Chromatic Aberration Node",
     "url": "https://docs.blender.org/manual/en/latest/compositing/types/camera_lens_effects/chromatic_aberration.html",
-    "terms": [228]
+    "terms": [228],
+    "guide": "Look at high-contrast boundaries near the edge of the frame where channel separation is easier to see."
   },
   {
     "title": "LearnOpenGL · Bloom",
     "url": "https://learnopengl.com/?p=Advanced-Lighting%2FBloom",
-    "terms": [171, 242, 243]
+    "terms": [171, 242, 243],
+    "guide": "Follow a small bright feature through extraction, spreading and recombination with the image."
   },
   {
     "title": "Epic Games · High Dynamic Range Display Output",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/high-dynamic-range-display-output-in-unreal-engine?lang=en-US",
-    "terms": [232, 236, 245]
+    "terms": [232, 236, 245],
+    "guide": "Compare scene brightness values with what the selected output device can represent."
   },
   {
     "title": "NVIDIA · Effectively Integrating RTX Ray Tracing into a Real-Time Rendering Engine",
     "url": "https://developer.nvidia.com/blog/effectively-integrating-rtx-ray-tracing-real-time-rendering-engine/",
-    "terms": [102, 136, 146, 250, 258]
+    "terms": [102, 136, 146, 250, 258],
+    "guide": "Identify which parts of a frame use rays, what remains rasterized and where noisy results are filtered."
   },
   {
     "title": "NVIDIA · Graphics pipeline performance",
     "url": "https://developer.nvidia.com/gpugems/gpugems/part-v-performance-and-practicalities/chapter-28-graphics-pipeline-performance",
-    "terms": [252, 259, 270]
+    "terms": [252, 259, 270],
+    "guide": "Find which stage is limiting throughput before interpreting the effect of a change in workload."
   },
   {
     "title": "Epic Games · Temporal Super Resolution",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/temporal-super-resolution-in-unreal-engine",
-    "terms": [255, 257, 263, 264, 269]
+    "terms": [255, 257, 263, 264, 269],
+    "guide": "Look at newly revealed surfaces and how the renderer decides when older samples are unreliable."
   },
   {
     "title": "Unity · Vignette",
     "url": "https://docs.unity3d.com/ru/current/Manual/PostProcessing-Vignette.html",
-    "terms": [229]
+    "terms": [229],
+    "guide": "Compare the center and corners of a uniform area as the edge falloff changes."
   },
   {
     "title": "Jimenez et al. · SMAA reference implementation",
     "url": "https://github.com/iryoku/smaa/blob/master/README.md",
-    "terms": [262]
+    "terms": [262],
+    "guide": "Follow an edge through detection, weight calculation and neighborhood blending."
   },
   {
     "title": "Blender · Collisions",
     "url": "https://docs.blender.org/manual/id/4.0/physics/rigid_body/properties/collisions.html",
-    "terms": [159, 160]
+    "terms": [159, 160],
+    "guide": "Compare the surface used for contact with the visible cloth and inspect the clearance between them."
   },
   {
     "title": "Catlike Coding · Waves",
     "url": "https://catlikecoding.com/unity/tutorials/flow/waves/",
-    "terms": [108, 109]
+    "terms": [108, 109],
+    "guide": "Follow a single point through a wave cycle and compare its path with the traveling crest."
   },
   {
     "title": "Unity · ParticleSystem.textureSheetAnimation",
     "url": "https://docs.unity3d.com/ja/ScriptReference/ParticleSystem-textureSheetAnimation.html",
-    "terms": [169]
+    "terms": [169],
+    "guide": "Match the age of a particle to the frame it selects from the sheet."
   },
   {
     "title": "Epic Games · Unreal Engine motion matching",
     "url": "https://dev.epicgames.com/community/learning/tutorials/XOq4/unreal-engine-motion-matching-for-smoother-and-more-realistic-character-animations-based-on-real-time-player-input",
-    "terms": [153]
+    "terms": [153],
+    "guide": "Compare the pose of the character now with the future path the selected motion should follow."
   },
   {
     "title": "Unity · BillboardRenderer",
     "url": "https://docs.unity3d.com/ja/ScriptReference/BillboardRenderer.html",
-    "terms": [80]
+    "terms": [80],
+    "guide": "Inspect the point at which distant trees can trade their geometry for an image."
   },
   {
     "title": "Unity · Using Depth Textures",
     "url": "https://docs.unity3d.com/es/530/Manual/SL-DepthTextures.html",
-    "terms": [16, 92, 182, 253]
+    "terms": [16, 92, 182, 253],
+    "guide": "Compare the sampled depth of the visible background with the current fragment at an intersection."
   },
   {
     "title": "Epic Games · Using IES Light Profiles",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/using-ies-light-profiles-in-unreal-engine?lang=en-US",
-    "terms": [128]
+    "terms": [128],
+    "guide": "Read the light distribution by direction and compare the resulting pool of light on a wall."
   },
   {
     "title": "Wick Editor community · Impact frame tutorial",
     "url": "https://forum.wickeditor.com/t/impact-frame-tutorial/13061",
-    "terms": [165]
+    "terms": [165],
+    "guide": "Step through the frames around contact and look for the drawing that deliberately breaks continuity."
   },
   {
     "title": "Bridson et al. · Curl-Noise for Procedural Fluid Flow",
     "url": "https://www.cs.ubc.ca/~rbridson/docs/bridson-siggraph2007-curlnoise.pdf",
-    "terms": [176]
+    "terms": [176],
+    "guide": "Follow how a potential field becomes a velocity field and why that matters near a boundary."
   },
   {
     "title": "Unity · Polar Coordinates node",
     "url": "https://docs.unity3d.com/Packages/com.unity.shadergraph%4010.8/manual/Polar-Coordinates-Node.html",
-    "terms": [181]
+    "terms": [181],
+    "guide": "Track which rectangular coordinate becomes distance from the center and which wraps around the seam."
   },
   {
     "title": "NVIDIA · Chapter 38. Fast Fluid Dynamics Simulation on the GPU",
     "url": "https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-38-fast-fluid-dynamics-simulation-gpu",
-    "terms": [175, 188]
+    "terms": [175, 188],
+    "guide": "Follow one quantity as it moves through a grid and distinguish transport from the pressure correction."
   },
   {
     "title": "McGuire & Bavoil · Weighted Blended Order-Independent Transparency",
     "url": "https://jcgt.org/published/0002/02/09/",
-    "terms": [256]
+    "terms": [256],
+    "guide": "Compare the information retained about overlapping transparent layers with what sorting would preserve."
   },
   {
     "title": "Godot · Texture filtering modes",
     "url": "https://docs.godotengine.org/en/stable/classes/class_visualshadernodetextureparameter.html",
-    "terms": [259]
+    "terms": [259],
+    "guide": "Inspect which neighboring texels and mip levels contribute to a single lookup."
   },
   {
     "title": "Epic Games · GPUSprites Type Data",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/gpusprites-type-data?application_version=4.27",
-    "terms": [175]
+    "terms": [175],
+    "guide": "Check which particle attributes the GPU updates and which decisions still belong to the emitter."
   },
   {
     "title": "Epic Games · Creating a Fluid surface with Blueprints and Render Targets",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/creating-a-fluid-surface-with-blueprints-and-render-targets?application_version=4.27",
-    "terms": [110, 188, 287]
+    "terms": [110, 188, 287],
+    "guide": "Trace one disturbance from the point of contact through successive updates of the surface."
   },
   {
     "title": "Blender · Displacement Node",
     "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/displacement/displacement.html",
-    "terms": [41]
+    "terms": [41],
+    "guide": "Compare the zero level with the scale that sets how far the surface actually moves."
   },
   {
     "title": "Unity · Occlusion culling",
     "url": "https://docs.unity3d.com/Manual/OcclusionCulling.html",
-    "terms": [275, 276]
+    "terms": [275, 276],
+    "guide": "Compare an object outside the view with one inside the view but hidden behind a large blocker."
   },
   {
     "title": "Epic Games · Recording Animation Using Take Recorder",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/recording-animation-using-take-recorder-in-unreal-engine",
-    "terms": [152]
+    "terms": [152],
+    "guide": "Identify the scene objects and properties captured for later playback."
   },
   {
     "title": "NVIDIA · Chapter 8. Summed-Area Variance Shadow Maps",
     "url": "https://developer.nvidia.com/gpugems/gpugems3/part-ii-light-and-shadows/chapter-8-summed-area-variance-shadow-maps",
-    "terms": [143]
+    "terms": [143],
+    "guide": "Follow how a rectangular region of a shadow map is summarized before estimating visibility."
   },
   {
     "title": "Unity · Dither node",
     "url": "https://docs.unity3d.com/Packages/com.unity.shadergraph%4010.5/manual/Dither-Node.html",
-    "terms": [60, 201]
+    "terms": [60, 201],
+    "guide": "Inspect how the coverage of a small patch changes with the input value."
   },
   {
     "title": "Epic Games · Physics Asset Editor",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/physics-asset-editor-in-unreal-engine",
-    "terms": [192]
+    "terms": [192],
+    "guide": "Compare the body shapes around a joint with the constraint that limits their relative motion."
   },
   {
     "title": "Epic Games · Depth Material Expressions",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/depth-material-expressions-in-unreal-engine?lang=en-US",
-    "terms": [92, 182]
+    "terms": [92, 182],
+    "guide": "Check which depth belongs to the current pixel and which comes from the surface behind it."
   },
   {
     "title": "Epic Games · Level of detail in Fortnite",
     "url": "https://dev.epicgames.com/documentation/fortnite/level-of-detail-lod-best-practices-in-fortnite?lang=en-US",
-    "terms": [273]
+    "terms": [273],
+    "guide": "Inspect which features of the silhouette survive a change in the mesh detail level."
   },
   {
     "title": "Blender · Noise Texture Node",
     "url": "https://docs.blender.org/manual/en/4.4/modeling/geometry_nodes/texture/noise.html",
-    "terms": [49, 71, 86, 87, 170]
+    "terms": [49, 71, 86, 87, 170],
+    "guide": "Compare the size of the largest features with the finer variation introduced at higher detail levels."
   },
   {
     "title": "Epic Games · Camera Lens Calibration Overview",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/camera-lens-calibration-overview?lang=en-US",
-    "terms": [227]
+    "terms": [227],
+    "guide": "Compare a straight line in the original view with the shape measured by a real lens."
   },
   {
     "title": "NVIDIA · Chapter 1. Generating Complex Procedural Terrains Using the GPU",
     "url": "https://developer.nvidia.com/gpugems/gpugems3/part-i-geometry/chapter-1-generating-complex-procedural-terrains-using-gpu",
-    "terms": [70, 78]
+    "terms": [70, 78],
+    "guide": "Follow the sampled field from a volume of values to the triangles defining its surface."
   },
   {
     "title": "LearnOpenGL · Textures",
     "url": "https://learnopengl.com/Getting-started/Textures",
-    "terms": [270]
+    "terms": [270],
+    "guide": "Compare the memory needed for the base image with the additional levels used at a distance."
   },
   {
     "title": "NVIDIA · Chapter 4. Next-Generation SpeedTree Rendering",
     "url": "https://developer.nvidia.com/gpugems/gpugems3/part-i-geometry/chapter-4-next-generation-speedtree-rendering",
-    "terms": [66, 79, 80]
+    "terms": [66, 79, 80],
+    "guide": "Look at how distant foliage retains its broad silhouette as individual branches become less expensive."
   },
   {
     "title": "Disney Animation · Visual Development",
     "url": "https://disneyanimation.com/process/visual-development/",
-    "terms": [4]
+    "terms": [4],
+    "guide": "Compare early explorations of a design and identify the visual choices that survive into the final image."
   },
   {
     "title": "Unity · Bloom and lens dirt",
     "url": "https://docs.unity3d.com/Packages/com.unity.postprocessing@3.4/manual/Bloom.html",
-    "terms": [231]
+    "terms": [231],
+    "guide": "Track the texture that stays attached to the lens as bright objects move through the frame."
   }
 ]

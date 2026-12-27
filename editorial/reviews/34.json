@@ -1,0 +1,27 @@
+{
+  "id": 34,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A movable lobe connects direction to response. The diffuse cosine example separates BRDF, projected illumination, peak brightness and energy.",
+      "version": 1,
+      "fingerprint": "12f324e4ce1e20b736ee22df7d8c1af116018fbf599239ef75ffb35765a3248e",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "A fixed incoming ray and vertical reference make the change in peak direction easy to follow. The entire outgoing lobe stays above the plane at both extremes.",
+      "version": 1,
+      "fingerprint": "cf6314c6ed7cdef5a0bc927b2646e65978b8f6cfc0c182b8f98ba391717fd0f5",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Sweeping the lobe past a chosen viewing direction changes the response read along that direction. The text identifies this as a graph and bounds the free rotation by real material constraints.",
+      "version": 1,
+      "fingerprint": "4dafe8a91a67d6c63d9fda1eb6ac82270d6694482693e69206358277bacce3e9",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

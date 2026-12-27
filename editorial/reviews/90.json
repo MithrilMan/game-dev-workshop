@@ -1,0 +1,34 @@
+{
+  "id": 90,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The incidence slider is identified as schematic. A paired sky and black cloth experiment distinguishes reflectance fraction from observed brightness and roughness.",
+      "version": 1,
+      "fingerprint": "f14d2fcd01d366ebf8adbd821141166d507b7d517d6f86741baeabc45c124b4d",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At nearly perpendicular incidence the transmitted path dominates. At grazing incidence the reflected arrow broadens and the underwater path becomes much thinner.",
+      "version": 1,
+      "fingerprint": "dddeceb263c1b148b1f1aa6f95fe7605ee496d2abdb5e3204fae8c8f7895d78b",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Foreground pebbles give way to an inverted mountain and tree line toward the far shore, a clear angle-dependent comparison at 320 px.",
+      "version": 1,
+      "fingerprint": "795339819f8861963c9773df686ff93410397846dcbb5e9a4e79b09a1b47f814",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Raising Incidence angle strengthens the reflected path as transmission weakens. The text identifies the curve as qualitative and relates the head-on response to the pair of materials.",
+      "version": 1,
+      "fingerprint": "6257ad0a0c3dc87971beabaace3276045fd08662bd07feb449e503a75b1f6a08",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

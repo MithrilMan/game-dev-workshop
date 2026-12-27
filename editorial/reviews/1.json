@@ -1,0 +1,27 @@
+{
+  "id": 1,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A fixed head scale isolates shoulder shape. The uniform exercise separates role from faction and tests the cue through motion.",
+      "version": 1,
+      "fingerprint": "ff9a1b0f047f79e10cc28f751a6c7d58587f85c510e391db7774bd9143094cba",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Matched visor and ground heights give a scale reference for comparing the broad rectangular torso with the pointed scout and splayed stance.",
+      "version": 1,
+      "fingerprint": "aa68d959479a4603b609f798c7d289e85e9d519167421e314ce70c6739383708",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The guardian's blocky torso, the merchant's low circular mass and the rogue's tall triangle read as separate shapes before any equipment detail at 320 px.",
+      "version": 1,
+      "fingerprint": "32156787be7286b4426fadac9798a90c8ca751201bad5b85b2cbd8ed92fd7aad",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": 31,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The four-sided frame reveals corner and UV orientation constraints. Repeat length, texel scale and end treatments guide a reusable molding design.",
+      "version": 1,
+      "fingerprint": "9c935521b954670eb244f5a2036e522f6f922b00c98f0508ac8ae5888bee3b35",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The strip with seven diamond motifs can be followed from the middle row of the sheet to the rotated sides of the square border.",
+      "version": 1,
+      "fingerprint": "ddeeaf6c92768ecf6d337f305f804b1edcf3241060791b654e5a887dc9601485",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The gold braid remains legible along the curve and the straight run at 320 pixels. The two paths explain reuse without labels.",
+      "version": 1,
+      "fingerprint": "84a25d7ac67c22fdf4e77c216415ad980ebf573a792cf9c6ae0aea2aac1dd0cb",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

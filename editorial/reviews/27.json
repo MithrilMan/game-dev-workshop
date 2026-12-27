@@ -1,0 +1,27 @@
+{
+  "id": 27,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The arrows distinguish vertex normals from bevel geometry. A panel test separates weighting errors from hard splits and actual silhouette defects.",
+      "version": 1,
+      "fingerprint": "20eaca90dbe50c47c5534e582032605a51c8ff5223bf3256f7ba54e03c61b44b",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "With identical bevel geometry the weighted arrows approach the vertical top normal and horizontal side normal at their respective ends.",
+      "version": 1,
+      "fingerprint": "8996cfa45ff8b2cb11f1e657fc75bc98c6179a79757bef6329bbc3452c8213a3",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Increasing the weight narrows the reflected strip on the right case while the silhouettes and four fasteners stay aligned.",
+      "version": 1,
+      "fingerprint": "50212f7f2fc62b701ca5087b017d4a25471793e9dd897bbc5113af2187d2777b",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 45,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The three dyed projections explain normalized weights. The test cube separates axis choice, coordinate space and normal-map orientation.",
+      "version": 1,
+      "fingerprint": "28cb2782de3e5be762c0fb69865847f4101ecae179728d094cd4ad2a82bdfe62",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The first cube stretches top stripes down one side, leaving the other blank. Separate cyan and amber projections give both side faces visible spacing.",
+      "version": 1,
+      "fingerprint": "7c6807b8becf4b753c712636b4a30e5182d41c9f0519b7e5356601f379ee92c0",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

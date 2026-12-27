@@ -34,21 +34,25 @@ import {
   B,
   D,
   S,
-  R,
   hue,
   type Plates,
 } from './ink'
-const sample = (r: number, c = V) => sphere(120, 70, 53, c, 0.1 + r * 0.96)
+const sample = (r: number, c = V) =>
+  dot(120, 70, 53, c) +
+  dot(120, 70, 53, 'url(#shade)') +
+  alpha(0.9 - 0.55 * r, soft(0.9 + r * 8, oval(108, 57, 4 + 22 * r, 3 + 16 * r, W)))
 const metal = (k: number, reflection = '#ffd290') =>
-  sample(0.35, '#b77147') +
+  sphere(120, 70, 53, '#b77147', 0.1 + 0.35 * 0.96) +
   alpha(
     k,
     solid('M67 70Q115 48 173 70Q169 123 120 123Q74 120 67 70', '#673421') +
       path('M74 63Q116 41 166 63', reflection, 11),
   )
 const relief = (h: number) => plot(81, (i) => [20 + i * 2.5, 83 - h * cos((i * pi) / 10)], V, 3)
-const ridges = (d: number) =>
-  loop(18, (i) => line(25 + 11 * i, 82, 25 + 11 * i - d * sin(i * 0.9), 52, C, 1.7))
+const encodedNormal = (slope: number) => {
+  const scale = 127.5 / Math.hypot(slope, 1)
+  return `rgb(${Math.round(127.5 + slope * scale)},128,${Math.round(127.5 + scale)})`
+}
 const brick = (x: number, y: number, c: string) =>
   rect(x, y, 36, 19, c, 2) + path('M' + (x + 2) + ' ' + (y + 17) + 'v-15h31', '#ffffff44', 1.5)
 const bricks = (k: number) =>
@@ -104,7 +108,11 @@ export const materials: Plates = {
     'Painted insulator',
     'Exposed copper',
     'As paint wears off, the copper patch returns a tinted environment reflection.',
-    (b, p) => metal(1) + alpha(b ? 1 - p : 1, sample(0.57, '#4681a5')),
+    (b, p) =>
+      sample(0.57, '#4681a5') +
+      (b && p
+        ? `<g style="clip-path:circle(53px at 50% 50%)"><g style="clip-path:circle(${66 * p}px at 60% 45%)">${metal(1)}</g></g>`
+        : ''),
     'Exposed metal',
   ),
   37: pic(
@@ -119,7 +127,8 @@ export const materials: Plates = {
     'Strip reflection',
     'The highlight stretches with the source while the object stays round.',
     (b, p) =>
-      sample(0.02, D) +
+      dot(120, 70, 53, D) +
+      dot(120, 70, 53, 'url(#shade)') +
       group(103, 46, soft(1.7, rect(-5, b ? -7 - p * 23 : -6, 10, b ? 14 + p * 46 : 12, W, 5)), 1, 34),
     'Source length',
   ),
@@ -129,10 +138,11 @@ export const materials: Plates = {
     'A normal map tilts the lighting directions along a flat surface. The outline stays straight.',
     (b, p) =>
       relief(0) +
-      ridges(b ? p * 26 : 0) +
-      loop(18, (i) =>
-        rect(21 + i * 11, 93, 11, 15, 'rgb(' + (128 + Math.round(100 * sin(i * 0.9))) + ',128,239)', 0),
-      ),
+      loop(18, (i) => {
+        const x = 26 + 11 * i
+        const tilt = b ? p * 0.52 * sin(i * 0.57) : 0
+        return arrow(x, 82, x + 20 * tilt, 62, C, 1.5) + rect(x - 5, 93, 11, 15, encodedNormal(tilt), 0)
+      }),
     'Normal strength',
   ),
   40: pic(
@@ -184,6 +194,7 @@ export const materials: Plates = {
       })
     },
     'Subdivisions',
+    (p) => String(2 + Math.floor(p * 9)),
   ),
   44: pic(
     'Broad pattern',
@@ -209,30 +220,35 @@ export const materials: Plates = {
         6,
         (i) =>
           line(77 + 8 * i, 53 + 4 * i, 120 + 8 * i, 31 + 4 * i, D, 2) +
-          line(78 + 8 * i, 54 + 4 * i, 78 + 8 * i, 97 + 4 * i, D, 2) +
           (b
             ? line(70, 50 + i * 8, 119, 75 + i * 8, C, 2) + line(121, 75 + i * 8, 170, 50 + i * 8, O, 2)
-            : ''),
+            : line(78 + 8 * i, 54 + 4 * i, 78 + 8 * i, 97 + 4 * i, D, 2)),
       ),
   ),
   46: pic(
     'Three grayscale masks',
     'One RGB texture',
     'Occlusion goes into red, roughness into green and metalness into blue in this packing convention.',
-    (b) =>
-      loop(3, (i) =>
-        group(
-          b ? 120 : 49 + i * 71,
-          66,
-          (b
-            ? alpha(
-                0.7,
-                dot(18 * sin((i * 2 * pi) / 3), 18 * cos((i * 2 * pi) / 3), 34, [R, G, '#568afe'][i]),
-              )
-            : dot(0, 0, 27, color(0.28 + i * 0.29))) +
-            text(b ? (i - 1) * 52 : 0, 59, ['AO', 'Rough', 'Metal'][i], W, 10),
-        ),
-      ),
+    (b) => {
+      const size = b ? 17 : 10
+      return loop(b ? 1 : 3, (i) => {
+        const cx = b ? 120 : 46 + i * 74
+        return (
+          grid(6, 6, (x, y) => {
+            const channels = [x === 0 || y === 0 ? 48 : 255, x < 3 ? 64 : 208, y < 3 ? 255 : 0]
+            const pixel = b ? channels : Array(3).fill(channels[i])
+            return rect(
+              cx + (x - 3) * size,
+              61 + (y - 3) * size,
+              size - 1,
+              size - 1,
+              `rgb(${pixel.join(',')})`,
+              0,
+            )
+          }) + text(cx, b ? 128 : 109, b ? 'R + G + B' : ['AO · R', 'Rough · G', 'Metal · B'][i], W, 11)
+        )
+      })
+    },
   ),
   47: pic(
     'Dense source',
@@ -241,10 +257,11 @@ export const materials: Plates = {
     (b) =>
       relief(24) +
       loop(13, (i) => {
-        const x = 25 + i * 15
+        const x = 27.5 + i * 15
+        const phase = ((x - 20) * pi) / 25
         return b
-          ? rect(x - 5, 115, 14, 13, hue(238 + 36 * sin(i * 1.9)), 0)
-          : arrow(x, 115, x, 84 - 24 * cos(((x - 20) * pi) / 25), C, 1)
+          ? rect(x - 7.5, 115, 15, 13, encodedNormal((24 * pi * sin(phase)) / 25), 0)
+          : arrow(x, 115, x, 83 - 24 * cos(phase), C, 1)
       }) +
       line(20, 114, 220, 114, O),
   ),
@@ -286,20 +303,22 @@ export const materials: Plates = {
   50: pic(
     'Surface bounce',
     'Subsurface exit',
-    'Light enters at one point and leaves at several nearby points, tinting the shadow side.',
+    'After scattering inside the material, light can leave at a range of points around its entry point.',
     (b, p) =>
       rect(12, 66, 216, 62, '#9b4865', 8) +
       arrow(45, 18, 98, 66, O) +
       (b
-        ? loop(6, (i) => path('M98 66Q113 125 ' + (105 + i * 24 * p) + ' 66l8 -24', P, 1.7)) +
-          alpha(0.45, soft(8, oval(127, 69, 62 * p, 16, P)))
+        ? loop(5, (i) => {
+            const end = 98 + (i - 1.5) * (8 + 37 * p)
+            return path(`M98 66Q103 ${92 + i * 14} ${end} 66`, P, 1.7) + arrow(end, 66, end + 5, 41, P, 1.5)
+          }) + alpha(0.45, soft(8, oval(102 + 18 * p, 69, 12 + 73 * p, 16, P)))
         : arrow(98, 66, 150, 18, O)),
     'Scatter radius',
   ),
   51: pic(
     'Opaque slab',
     'Transmitting slab',
-    'The orange beam loses energy while crossing the material. The transmitted share emerges on the far side.',
+    'The opaque slab stops the beams. On the right, the outgoing brightness indicates the fraction of light that gets through.',
     (b, p) =>
       rect(92, 14, 52, 112, b ? '#396072' : S, 5) +
       loop(
@@ -324,7 +343,8 @@ export const materials: Plates = {
     'Brushed metal',
     'The highlight stretches across the brush direction on the same circular plate.',
     (b, p) =>
-      sample(0.05, S) +
+      dot(120, 70, 53, S) +
+      dot(120, 70, 53, 'url(#shade)') +
       alpha(
         0.34,
         loop(15, (i) => line(85 + i * 5, 39, 85 + i * 5, 101, D, 0.8)),
@@ -347,7 +367,7 @@ export const materials: Plates = {
     'Angle-dependent tint',
     'A curved shell shows different colors at its center and rim. Shift the viewing angle to move the bands.',
     (b, p) =>
-      loop(51, (i) => dot(120, 70, 52 - i, b ? hue(i * 3.4 + 360 * p) : V)) +
+      loop(51, (i) => dot(120, 70, 52 - i, b ? hue(i * 3.4 + 230 * p) : V)) +
       dot(120, 70, 52, 'url(#shade)') +
       oval(100, 50, 12, 6, W),
     'Viewing angle',
@@ -372,14 +392,17 @@ export const materials: Plates = {
     'Top reflection',
     'Two light paths',
     'The second reflection travels farther inside the film. Thickness changes the phase difference.',
-    (b, p) =>
-      rect(24, 62, 192, 9 + p * 37, '#45808b') +
-      arrow(57, 16, 101, 62, O) +
-      arrow(101, 62, 145, 16, O) +
-      (b
-        ? path('M101 62l22 ' + (9 + p * 37) + ' 22 -' + (9 + p * 37), C) +
-          arrow(145, 62, 189, 16, hue(p * 360))
-        : ''),
+    (b, p) => {
+      const d = 13 + p * 37
+      return (
+        rect(24, 62, 192, d, '#45808b') +
+        arrow(57, 16, 101, 62, O) +
+        arrow(101, 62, 145, 16, O) +
+        (b
+          ? path(`M101 62l${d / 2} ${d} ${d / 2} ${-d}`, C) + arrow(101 + d, 62, 145 + d, 16, hue(p * 280))
+          : '')
+      )
+    },
     'Film thickness',
   ),
   58: pic(

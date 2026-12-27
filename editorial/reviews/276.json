@@ -1,0 +1,20 @@
+{
+  "id": 276,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The market example separates occluder coverage from bounds of the hidden group. Thin windows and quick camera changes illustrate why conservative decisions matter.",
+      "version": 1,
+      "fingerprint": "d6dbfc5524fdec9c4111031344b871c4af55ff088ebfd7fceeb8dc6851292b61",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Only the three boxes within the wedge behind the wall dim. Both upper and lower boxes outside its projected shadow remain visible.",
+      "version": 1,
+      "fingerprint": "f44cd478a4233994cea515be0af736ee86fee34d695957e60fba40bb0b5bb4df",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

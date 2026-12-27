@@ -1,0 +1,27 @@
+{
+  "id": 282,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Following a railing from receiver to shadow page explains sparse allocation. Camera movement and a waving flag distinguish newly requested pages from invalidated ones.",
+      "version": 1,
+      "fingerprint": "7e41972d0ceb012bde6c3062b6bbddccabe68d13a48cd501ba59c3abe5f60606",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The requested pages are patterned exactly where the receiver highlights the virtual grid. This matches at both the clipped left edge and the right edge.",
+      "version": 1,
+      "fingerprint": "2f46c3364a84e223116d94c742f4377c32d8a59e7a7bde4a82041f5f9b8f5c44",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Moving Receiver position transfers the highlighted requests by whole pages. The chapter explicitly sets aside multiple scales and distinguishes new requests from invalidating cached data.",
+      "version": 1,
+      "fingerprint": "6d5b755ec0d779fa461d7bef27ffaf8bbf77030b0fa2e9c0ec81948c1c3503e8",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": 36,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The 3D pair and wear mask isolate metalness from roughness. The reflection test explains a dark polished object and mixed edge pixels.",
+      "version": 1,
+      "fingerprint": "27de5a3f98a6e0a7e5827d4a36e950d49c4101bb2083d32e7b98ca190808aa18",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Intact blue paint gives way to a bounded copper patch before the metal fills the sphere. The bright reflected stripe stays inside the exposed area.",
+      "version": 1,
+      "fingerprint": "52ff598d2f99807885e2a81e01c783f805d4d59adb68cd011d0b0cb77bae3003",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "A bright steel patch above the eye slot has a ragged edge against teal paint. The exposed regions are easy to pick out for a mask at phone size.",
+      "version": 1,
+      "fingerprint": "06b17d035ddac0945693aa46e7ff99dda06a5a7cadd202a115a7ff3ebbd65486",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The adjustable piece changes from painted cream to a gold-colored reflection. The reference stays fixed and intermediate values are identified as mixtures.",
+      "version": 1,
+      "fingerprint": "6faa20e33378ea32a80af98f79e691a1846a0e6e6613aacb44ad29cd86c29e70",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

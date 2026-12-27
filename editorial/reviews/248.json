@@ -1,0 +1,27 @@
+{
+  "id": 248,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The marked tile is related to a 3D cluster with two depth ranges. A doorway example explains candidate lights, shadow tests and crowded lists.",
+      "version": 1,
+      "fingerprint": "24d62c1e64f96051a57771e4393273e075a520f28b2113bdae9e8ce28010d681",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The purple tile moves from the left pair of overlapping volumes to the right pair. Only the local circles remain bright in the filtered view.",
+      "version": 1,
+      "fingerprint": "fd5b18d777a734a9f74a350425115fbdad9c8454c3f8969a3d19c640e7ee8bc5",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Moving Cluster position changes which light circles are retained in the local list. The chapter names the diagram as a flat slice and separates conservative overlap from shadow visibility in depth.",
+      "version": 1,
+      "fingerprint": "ed9691d964eee8ed2be7b32e49f012aa2d5c00fb51e17063b96f642edf7c2f06",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

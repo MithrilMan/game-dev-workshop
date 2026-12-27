@@ -1,0 +1,34 @@
+{
+  "id": 65,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Changing path width separates a placement rule from a seed. A boulder and a tower test footprint clearance and composition beyond density.",
+      "version": 1,
+      "fingerprint": "6e3d6d330172176aa48a0b4c7476b4b4401800fdd90dec6ac6c7fc6be57d1184",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Stones visible across the candidate strip disappear from the protected path. Widening the strip removes additional points while retaining the outer clusters.",
+      "version": 1,
+      "fingerprint": "8773bba7b9b8a11d1e3a3a86d4c4642a8ae7faddf5104aec7851546f86945034",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Flowers and larger rocks cluster along each side while the winding strip of dirt stays clear and readable into the distance at 320 px.",
+      "version": 1,
+      "fingerprint": "1862a4ae4189e44ab0536e566968b1c947ea83e6cdc5ce7e2971d16cf4986e56",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The summit remains bare at a low altitude limit. Higher settings populate slopes while keeping earlier trees in place.",
+      "version": 1,
+      "fingerprint": "6e94c7cd3b32c5f14382cffb88c7908c89bf7e60aa2f5ceb9dd151970231ec0f",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

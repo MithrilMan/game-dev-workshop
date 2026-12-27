@@ -1,0 +1,27 @@
+{
+  "id": 181,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Maps strip columns and rows to spokes and rings, then predicts center aliasing and aspect-ratio distortion on a portal.",
+      "version": 1,
+      "fingerprint": "4f47e3f227c400211b50307b14a2b170de0009459e199ac2f38c04f57ab24fab",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The cyan column corresponds to one highlighted spoke. The seven horizontal rows map to seven concentric circles.",
+      "version": 1,
+      "fingerprint": "5d617bbafbb35c0a910358f47aade0175e599f428e57cb9bd85f4a905f8f8132",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The golden marks point inward all around the rim. A radial row remains legible on a phone.",
+      "version": 1,
+      "fingerprint": "2078e56db9edc7e4ddb4844ef938f1ed4429efcc73579b33b4e008f0ffdc6a15",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

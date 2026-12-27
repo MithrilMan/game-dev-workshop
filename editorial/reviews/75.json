@@ -1,0 +1,20 @@
+{
+  "id": 75,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The four-page cache shows virtual addressing and filtering at boundaries. A repeated route distinguishes first-load latency, pool pressure and page generation.",
+      "version": 1,
+      "fingerprint": "dc9116b89ba54f86e2037b0db16ec08411c01a8e99ee323b86e1304a533fe977",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The four highlighted page numbers in the larger grid match all four cache slots, including the separated addresses 2 and 22.",
+      "version": 1,
+      "fingerprint": "c01b3fa5eaeb8870972a547f0299d890bc71f1be4a7b87ad313cba16f22b0a34",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

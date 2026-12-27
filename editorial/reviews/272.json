@@ -1,0 +1,27 @@
+{
+  "id": 272,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A ninety-meter bend turns transfer delay into a concrete prediction distance. The skyline and doorway comparison distinguishes residency from collision and selection.",
+      "version": 1,
+      "fingerprint": "d48a00aa470c7ed3ae65cafbcc96e2bef637e6207699890dab66a495fe9c6f22",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The plain district gains roofs and windows on the nearest three buildings at half detail and all five at maximum. The building footprints stay aligned.",
+      "version": 1,
+      "fingerprint": "94cfbbfe08deaa475bc9b2ed8636ef1d4cba74b4cc5f911a56dd47cd97bfdbb6",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Resident detail adds roofs and windows to the nearer buildings first. The route and travel-time example explains how actual data arrival can lag behind a requested level of detail.",
+      "version": 1,
+      "fingerprint": "0daae215c5db4f205b6c5107aab9049b12438e0bf4619b241ccc2dfca3f0500f",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

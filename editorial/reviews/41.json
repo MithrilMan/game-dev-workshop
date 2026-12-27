@@ -1,0 +1,27 @@
+{
+  "id": 41,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A midpoint calculation separates offset from amplitude. The seam and collision examples explain which representations must agree at the displaced boundary.",
+      "version": 1,
+      "fingerprint": "004d67b201a3061187169323604d201b1b2ed1a96c952f8c095dfc3f13109cd4",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The two rows of points coincide at zero height. At full height alternating peaks and troughs carry the marked sample points along the displaced outline.",
+      "version": 1,
+      "fingerprint": "89881b0144ffbb0a30c58e1cb2392b560d70a3cd003e42820cd152bbb7fa74b6",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Raised rays pass above the tile when seen in profile. The method describes the actual change to vertex positions.",
+      "version": 1,
+      "fingerprint": "924ce4490b4dc266b23154c8e8ea6af092d9d530b232bd4f67f2611394959a67",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

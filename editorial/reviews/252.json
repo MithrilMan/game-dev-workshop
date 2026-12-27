@@ -1,0 +1,20 @@
+{
+  "id": 252,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The layered bookstore example weighs repeated visibility work against saved shading. The cutout fence case makes agreement between depth and color passes concrete.",
+      "version": 1,
+      "fingerprint": "6527a5dc4919ff0dbe8a956adfafc4e752baa74ac1cbb8b933d9e8fdd5f24f3d",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The grayscale diagram preserves the visible strips of all four rectangles. The frontmost rectangle occupies precisely the same area in both passes.",
+      "version": 1,
+      "fingerprint": "17fb45b72f4a78dc466454d09717e36cde7edfb51efd04375be0f2889cf60ec6",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

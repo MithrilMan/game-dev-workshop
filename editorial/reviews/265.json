@@ -1,0 +1,20 @@
+{
+  "id": 265,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The antenna example distinguishes evidence supplied by game frames from a learned reconstruction prior. The mode comparison keeps output, motion and frame generation separate.",
+      "version": 1,
+      "fingerprint": "ad22c17e7db5e3a38ddb7bc2cb891be2eb01f0f73579a84920a896498d767a66",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Motion arrows accompany the coarse image. The separate history, network and output stages identify the temporal input without presenting the grid as a model output.",
+      "version": 1,
+      "fingerprint": "531fad1fc30725527396713c44893875dcb61f8d39f101a0a70a8cea3b68bbb1",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

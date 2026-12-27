@@ -1,0 +1,27 @@
+{
+  "id": 218,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The cloud-gap example explains the need for alternating visible shadow and light. A moving pillar and cropped sun distinguish perspective from a screen treatment.",
+      "version": 1,
+      "fingerprint": "f781afc14621c9512cce80f4969f0e7885229814b2763282faa8b2c40c9eb7af",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The cloud deck opens in three places. Each gold beam begins in a distinct gap and widens as it reaches the valley.",
+      "version": 1,
+      "fingerprint": "54ce34e46ab935e1dd81c07a1d96c1b01c48e5881f7eca6d3ef353037b73c6e5",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Separate fans of light pass through the cloud breaks, reaching different sections of the valley beside the river. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "version": 1,
+      "fingerprint": "241c89cc5e0ec5b2ba5c26634c5515ab96c6b9fc23754e90264fc288559bdecd",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

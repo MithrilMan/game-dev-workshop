@@ -1,0 +1,20 @@
+{
+  "id": 250,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The finite lamp segment establishes a ray’s valid interval. Nested boxes and a moving cart explain why an acceleration structure can skip work without deciding surface hits.",
+      "version": 1,
+      "fingerprint": "c8cba3e4a5400f898f5ab2253c1bcc67defb771a6507d5efc1ba0c1141a9dd69",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The complete query crosses both a sphere and a cube. The selected segment ends at the near side of the sphere, before either the exit or the cube.",
+      "version": 1,
+      "fingerprint": "8de8903e9fa19bb7dfa15632b3457d8541c0423981d9d0c7348e90b2a885ff53",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

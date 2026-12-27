@@ -1,0 +1,34 @@
+{
+  "id": 94,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The phase control distinguishes tilted normals from height displacement. A lamp reflection test explains large visible changes and distance shimmer.",
+      "version": 1,
+      "fingerprint": "08183e3f9e7d732dbc950ca34ed8825537b7ebd3031841e06220ffc5c538de14",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The leaning arrows alternate direction along the surface as phase advances. Their bases stay on the same level line as the upright reference normals.",
+      "version": 1,
+      "fingerprint": "ad88a6d986e2e5e11bb6305598b85e6f057c458bf1cf777ff9f9324a0f679c9a",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Three vertical columns break up into horizontal fragments at phone width, as described in the observation.",
+      "version": 1,
+      "fingerprint": "35c6d0831ba8bb51e1ddd68ad80cfffd9a9b1d43517798ae7704c8f1c28c7170",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Changing Wave phase swings each exaggerated direction around a fixed base. The wake example identifies which visible motion would still need displacement.",
+      "version": 1,
+      "fingerprint": "d8cf166bb3c504ff6b14da83393a0055474a22a0258c7f09cc916b1074ab5bc7",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

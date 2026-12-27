@@ -1,0 +1,20 @@
+{
+  "id": 280,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The car crosses eighteen pixels between source images. A midpoint calculation distinguishes interpolation and display cadence from simulated time, response and hidden events.",
+      "version": 1,
+      "fingerprint": "c08a9753d697c993fe4fd1f664c5388f6af856da18c67c7b8d9f3a30bc1c7bbb",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The two purple endpoint poses remain fixed. A single amber pose appears at the midpoint without adding a simulation endpoint.",
+      "version": 1,
+      "fingerprint": "c304c76550ff1e3ede7be0425d692768727bbd369688844390f1bd96eb9c63e7",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

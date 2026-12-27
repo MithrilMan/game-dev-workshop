@@ -1,0 +1,34 @@
+{
+  "id": 55,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The illustrated hue shift is separated from the studio film response. The beetle exercise distinguishes light spectrum, shape and a painted color gradient.",
+      "version": 1,
+      "fingerprint": "9d3bcd1ff5d2b054e21771e9bd443e13de1586f308db3735e6bb6e017c8ea97f",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The center changes from green to gold and the rim from warm to cool while the adjacent shell retains its purple tint. Both ends show a distinct radial gradient.",
+      "version": 1,
+      "fingerprint": "16ec0267a4fc07ddfcca801784b2ac96b4e21ccd38ba41fec8003ebd20db768a",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The large wing cover carries a continuous sweep from gold through green and blue to violet within one rim at 320 px.",
+      "version": 1,
+      "fingerprint": "526e70005681185346d82c1bc794fb1dae59042b4e8723e984cb2119230530e6",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Small color shifts around the rim distinguish the coated sphere from a neutral glint. They are easiest to see on the dark head.",
+      "version": 1,
+      "fingerprint": "9fab34d472065db98ad3e18ca93ac71f63afadcd9a83993469e57929a6e95b36",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

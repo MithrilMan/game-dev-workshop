@@ -1,0 +1,27 @@
+{
+  "id": 17,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The same ally moving between open and covered ground explains per-pixel tinting, depth cues and information limits when targets overlap.",
+      "version": 1,
+      "fingerprint": "4ad2b0a46989552e854d773f8a1221d2dc8357c92dece96eafce44429aafb232",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The visible purple head is identical across both walls. Cyan fills the body below the top course while the masonry remains readable.",
+      "version": 1,
+      "fingerprint": "830ba0bd8daa84fbf376a9661fbe757ff0d6b70a4dcebb776def76ad3ec40c8a",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Brick seams remain visible across the cyan breastplate. The helmet and spear read as a single guard behind the wall at 320 px.",
+      "version": 1,
+      "fingerprint": "19176c0b4f0932fe83eb0728799bf38e295086f9b85e896d6cc4d65a2fe872b4",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

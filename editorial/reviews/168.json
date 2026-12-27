@@ -1,0 +1,34 @@
+{
+  "id": 168,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Compares matched spawn points and separates a detailed rendered fragment from the collision representation it needs.",
+      "version": 1,
+      "fingerprint": "b199c9fa044dcea4bc9cfd04a7bad1cb3f9c82fedb43c9f3a07003c3730c6353",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Matching spawn positions show flat violet quads replaced by differently oriented fragments with distinct lit and shaded faces.",
+      "version": 1,
+      "fingerprint": "8bd506aaa6d5c3975021f1cff229a8d35f076ac6a2602e9515132ba65a631b7c",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Facets and silhouettes of the larger crystals read separately from the tiny chips on a phone.",
+      "version": 1,
+      "fingerprint": "96f76c5e16de620dc06d3ae29fa27ea07b7d1bb2dae3b96747449d6a6089a04b",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The compact group spreads into tumbling crystals. The camera reveals different faces and the caption identifies the prescribed trajectories.",
+      "version": 1,
+      "fingerprint": "ac92a87cea8e29f1265ce3824e9a96fd49ec4fb646736055fb4b4b874c2aa73f",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

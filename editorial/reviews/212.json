@@ -1,0 +1,34 @@
+{
+  "id": 212,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The orbit exercise connects the length of a grazing path with a bright horizon. A white wall at dusk separates sky rendering from ambient lighting updates.",
+      "version": 1,
+      "fingerprint": "9b74ef7543547619ef576857f3568ec5fd1b9e2af56594dbbad2f8b63ca02621",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Both high suns begin over the same blue gradient. Lowering the sun warms the sky near the ridge while a blue band survives overhead.",
+      "version": 1,
+      "fingerprint": "ae890186ce61e27a2e655e849e9480b8a2b8f0da899295a5f86cad224dcafe63",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The narrow electric blue band is continuous along the arc of the planet, meeting the warm sunrise against a dark sky. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "version": 1,
+      "fingerprint": "a8ea252d906a2a1346a4121d9028a59bf151b74cb36378f1a2a80d79a9e67362",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Sunset progress lowers the sun and warms the horizon before the upper sky. The lesson treats the color bands as an observation guide and separately explains the atmospheric path and scene lighting.",
+      "version": 1,
+      "fingerprint": "2f7ec99987c37db98e99fa3b4aa698244c170ee23dc2ebfbca0152de91e08cc7",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

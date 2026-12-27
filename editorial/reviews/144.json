@@ -1,0 +1,20 @@
+{
+  "id": 144,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Uses an empty sphere to justify step length and compares equal clearances at different distances before discussing grid error.",
+      "version": 1,
+      "fingerprint": "505c507cb98d2349ff891c056f896f8f974adc44ee0dbe62412d91fc11bccaec",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "A long step clears the open region before the corner. The series of short circles then touches the underside of the block at constant clearance.",
+      "version": 1,
+      "fingerprint": "44c67690bd399bbf9887b3057a5ef2f613d8b5d778cce04e550440ebe5e50e95",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

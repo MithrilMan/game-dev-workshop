@@ -1,0 +1,34 @@
+{
+  "id": 221,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The shutter example converts image speed to streak length at two exposure times. An uncovered sign explains missing information at the edge of a moving car.",
+      "version": 1,
+      "fingerprint": "8edf130b8953de01fd790fcc1fd428912723c4b922ced44c591afbf9b3caa3a8",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The row retains separate trunks at minimum exposure. At maximum exposure all trunks and crowns spread horizontally together.",
+      "version": 1,
+      "fingerprint": "be728a9bca1c5e54cd09a93f5186b1dc4ac2bec7827fbdce0413ccfc98e57633",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Wing edges, face and body texture remain distinct on the dragon in front of horizontal smears in the forest. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "version": 1,
+      "fingerprint": "79f51ce788cdb8821cf95bfb31d739f2153b9a6bd94bb7c84a980335139d69fe",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Shutter time closes the gaps between moving tree silhouettes. The wheel calculation explains the assumed steady motion and why a single frame cannot supply every missing background sample.",
+      "version": 1,
+      "fingerprint": "b652dea3c81a1ae25a00580bd946a35d365b380e1c744ee2503ece9ba7b117e5",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

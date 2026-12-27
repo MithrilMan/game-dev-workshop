@@ -1,0 +1,27 @@
+{
+  "id": 171,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Demonstrates pre-blur selection versus post-blur clipping and diagnoses an occluded emitter using the isolated contribution.",
+      "version": 1,
+      "fingerprint": "db94695c1a94ee6359ce3ea31b1e531fb5bdbbece95964b5b23c84377144f2b7",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Both bright shapes start sharp. Full halo strength adds glow around the crystal alone and leaves the white disc edge unchanged.",
+      "version": 1,
+      "fingerprint": "c9cb8d804bd4583b4b6d04abb093bca5e6167279ed6c170c123433657307acad",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Halo strength affects the selected crystal and spares the bright lamp. The occluding pillar example explains the need for depth information when filtering the selected layer.",
+      "version": 1,
+      "fingerprint": "5a31ca6f98abb43ddd28f04caa4b43d68290ba0e010a8c0fc2f953de1cf7b4cd",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

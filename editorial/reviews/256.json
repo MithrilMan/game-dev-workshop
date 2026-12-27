@@ -1,0 +1,20 @@
+{
+  "id": 256,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A two-layer numerical blend separates physical layer order from draw order. The smoke and tinted-glass examples distinguish weighted approximation from exact storage.",
+      "version": 1,
+      "fingerprint": "a07d421821ade9420360e6e871ee680907489cba529f27d9e6e268a4c98b53bf",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The two exposed sheets retain their original colors. Only the overlapping patch shifts from a cyan-biased result toward a balanced combination.",
+      "version": 1,
+      "fingerprint": "7895fed909a065622150cdc327bbc3dd597f51f705acca5b6f0cd9d40591f66d",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": 54,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The coat control isolates a second reflection on rough paint. The varnish experiment distinguishes layer weight, roughness, energy sharing and damage.",
+      "version": 1,
+      "fingerprint": "742cf88b31fcb50873180e5a1d1f97d2162937d97ee69d9b6d8d39b55a8a7138",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "A narrow curved white reflection appears above the broad highlight as coat strength rises. The underlying red finish and positions of the flakes stay fixed.",
+      "version": 1,
+      "fingerprint": "6567ed4eaddbd6936c6c17dc75d373f3bbe6d8649f39d78d1fd601f0651d392d",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Tiny flecks remain visible beside a continuous white reflection that follows the fender, illustrating the smooth coat over a granular base at phone width.",
+      "version": 1,
+      "fingerprint": "ac6ecffe51ae830248c982f7f8fde04ef73b792c9e3f0a1b914c6836b9e8b235",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The adjustable blue piece gains a small sharp second highlight over the broad base reflection.",
+      "version": 1,
+      "fingerprint": "93eb60e2d696f3a27ceb621b8073af0cd14eea8193cfb5b007a029f9a1211802",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

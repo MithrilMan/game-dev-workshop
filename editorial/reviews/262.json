@@ -1,0 +1,20 @@
+{
+  "id": 262,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The staircase and corner example connects edge search to local coverage estimates. A disappearing railing explains why the spatial variant has a temporal limit.",
+      "version": 1,
+      "fingerprint": "f4185fdaa211f93e05044cb5ff54b4cf2ba8ca9498e6be4ced01f040600ccb7e",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The marked horizontal run and its downward step identify the same corner in the smoothed view. Neighboring pixels receive intermediate shades.",
+      "version": 1,
+      "fingerprint": "23f4e317d0ea0ebd011fdc1cf30b35eb3587ac384237f3e5dbbbbe0269522b54",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

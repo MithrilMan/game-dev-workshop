@@ -1,0 +1,20 @@
+{
+  "id": 267,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The bicycle and fence examples relate coordinate scale and subpixel shifts to XeSS reconstruction. A background reveal tests history separately from a static quality comparison.",
+      "version": 1,
+      "fingerprint": "e022b42476004c8d016b24ef8edce4fad48dcb7de468225f5ecd04dee05f43c5",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Cyan and amber sample positions fall at different offsets along thin slanted fence bars. The fence geometry remains the same in both views.",
+      "version": 1,
+      "fingerprint": "1e962fd62e7e0f3a296ea803daefc8ec15c6000b37f681070d682510b56a3ba5",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

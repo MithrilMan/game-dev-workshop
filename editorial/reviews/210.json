@@ -1,0 +1,34 @@
+{
+  "id": 210,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Offset shadow length is tied to cloud altitude and solar angle. A hill and a sheltered porch test projection and direct-light separation.",
+      "version": 1,
+      "fingerprint": "1d208e723350a7f83734db4c03eee161da32e86f8e38888d0b4fa2821a3a8e1d",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At both ends the shadow remains on the hill and to the right of the cloud center. The fixed tree gives a ground reference as the cloud travels.",
+      "version": 1,
+      "fingerprint": "2cb7754e4b4f20b7dc3e567a9f9baccaf48b1531cc8fbd8069c261adf6cbfbbf",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Broad irregular patches shade the valley across field boundaries. Roads and the windmill give a readable sense of scale beneath the clouds. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "version": 1,
+      "fingerprint": "753834c9d88474348d8e30f978e48aeea80274208f7c7f8f57f80894a806bbae",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Cloud position carries the shadow at a constant lateral offset. The sun-angle and hillside examples explain both the offset and why terrain can change the projection.",
+      "version": 1,
+      "fingerprint": "03abc7ebfe3e5755c4769d581763014396a4afee2361fc697b5c76f2bfc869c4",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

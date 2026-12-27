@@ -1,0 +1,20 @@
+{
+  "id": 241,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The marble experiment identifies the lab’s uncalibrated channel gains. A clipped red channel and a warm dawn illustrate limits of recovering a neutral reference.",
+      "version": 1,
+      "fingerprint": "d687715908eea60ce7fb16d17006a4405656c5218f0ad9bb7df5d61f603e1fca",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "A cold blue cast on the marble changes to warm yellow as the slider crosses neutral. The note disclaims Kelvin calibration.",
+      "version": 1,
+      "fingerprint": "d5907945243f835a204100915d46a12a89feae8f89812ec8bfa4c3e407fceb27",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": 161,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Relates the Frizz control to guide interpolation, a sharp parting and the directional highlight of a lock.",
+      "version": 1,
+      "fingerprint": "d02f63b3a475c67663253fd1ebe9c3dbc64c3f43a2a2da470490987701ec0bb4",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At low variation the fine strands follow the three broad guides. Increasing frizz separates the tips without moving their roots.",
+      "version": 1,
+      "fingerprint": "2ac2db4be820abca0774bda6f2ccc937c6e9bda3720e1820cb856051d5cbe852",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The large copper locks form separate waves, with finer strands visible against the clear sky along the left edge at phone size.",
+      "version": 1,
+      "fingerprint": "d803f483879c36f60c84deb3689dd677113242c7a86cae1b205ff283013e4d22",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Frizz alters the fine tips around a consistent guide shape. The chapter separates this variation in the groom from the filtering needed to display dense strands.",
+      "version": 1,
+      "fingerprint": "e89b0dd12570b47212975b75fcd7661ca004590ed6613bc42bb12331b77e24ff",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": 86,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A three-point lookup separates offset from local stretch. A marble vein experiment shows why color and relief must share the same warped address.",
+      "version": 1,
+      "fingerprint": "a0a21c6b74a3efb0bb34e2bf0e92bb15cc41830a97b96a5bc82d52ad4a26e81e",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Horizontal and vertical coordinates form a regular grid at zero displacement. Increasing displacement curves both sets of lines and varies the widths of cells.",
+      "version": 1,
+      "fingerprint": "3eb090c65159c2f7f58cbe6d1e724f73eb556cd59dd8049e3b0aa58f4d3172eb",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Displacement changes local grid spacing along a row. The chapter contrasts a constant offset with spatially varying lookups and explains how strong warping can fold the pattern.",
+      "version": 1,
+      "fingerprint": "4b1d2138f58c571ac2f8156f9f16ea10cfb2a9eef72608de918f70c8d387dee1",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

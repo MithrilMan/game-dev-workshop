@@ -1,3 +1,4 @@
+import { scenes } from './worlds/lessons'
 import { comparisons, comparisonPath } from './comparisons'
 import { Discover } from './Discover'
 import { Compare } from './Compare'
@@ -203,7 +204,7 @@ function Article({ current, item: t, saved, notify, toggle }: ArticleProps) {
       <p className="intro">{t.intro}</p>
       {demos[t.id] && <Lab id={t.id} />}
       {!demos[t.id] && <Diagram id={t.id} />}
-      {surfaces[t.id] && <MaterialLab id={t.id} />}
+      {(surfaces[t.id] || scenes[t.id]) && <MaterialLab id={t.id} />}
       <div className="tabs" aria-label="Entry sections">
         {tabs.map(([title, Icon], i) =>
           !demos[t.id] && i === 1 ? null : (

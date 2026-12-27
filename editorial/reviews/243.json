@@ -1,0 +1,27 @@
+{
+  "id": 243,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The headlamp example uses relative brightness to explain lost contrast. The crown test connects the directional spread to the distinction between optical glare and pickup markers.",
+      "version": 1,
+      "fingerprint": "cbaa311750c59fe161f0071bbdd526a808e4861863f9edf11af50a83aa476c87",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The reference has a round halo. Long horizontal and shorter oblique streaks extend beyond it while the source point stays centered.",
+      "version": 1,
+      "fingerprint": "b51383c42beeeb5b72bbe467c661651a38713ccbc547d60ccc42eb8e8b774ea1",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Four intersecting streaks are centered on the crown tip. Seven rays cross the dark background and the downward ray continues into the jewel. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "version": 1,
+      "fingerprint": "9d96dbb8c476005f13768026ccb7442d46736f9a0623d60f7e161bdc76356930",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

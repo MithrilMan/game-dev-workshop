@@ -1,0 +1,34 @@
+{
+  "id": 53,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The plate shows across-grain spread. A rotating studio light and an overturned pan distinguish orientation-dependent reflection from an elongated lamp image.",
+      "version": 1,
+      "fingerprint": "c0e34bbf81526115dcaed7b5aa1717446ebc58ac23aee3fd6c8397b591190d9b",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The compact white spot stretches horizontally across the unchanged vertical brush marks. At full anisotropy the short axis clearly contracts.",
+      "version": 1,
+      "fingerprint": "6a2d1d78c5fea69643c6770444e7cf4e191802402c3aa880ba35b78051c9cd32",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The circular brush marks remain visible inside two warm wedges that meet at the center of the disc, with cooler wedges on the other diagonal at 320 px.",
+      "version": 1,
+      "fingerprint": "af785807f7c743eb7aab098fe8a5f3dea37d90a0c0f8267c67c3d5da20ae169a",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The reflected spots stretch into arcs on the turned metal as anisotropy increases. The reference retains the circular spots.",
+      "version": 1,
+      "fingerprint": "23dd3680713ca177b61282bf27fed8d161ef3d82dd0c4d387951d51945e2190b",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

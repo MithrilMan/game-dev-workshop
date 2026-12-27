@@ -1,0 +1,20 @@
+{
+  "id": 175,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Uses an opposing pair of vectors to explain interpolation and tests the spatial resolution of a two-sided doorway current.",
+      "version": 1,
+      "fingerprint": "00f82a2069d47c6c1e890dfbf878a12921effbf70d030a67c17d69a812fcb549",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The amber sample points the same way in isolation and in the full grid, where nearby arrows make the local change of direction visible.",
+      "version": 1,
+      "fingerprint": "bb747c7aae68aad8286f06afa700be046399dc11794a6cff6621471d9c3fa540",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

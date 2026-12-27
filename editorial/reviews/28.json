@@ -1,0 +1,34 @@
+{
+  "id": 28,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The casing separates functional gaps from cosmetic grooves, then compares a recessed vent, an opening and a bake at grazing angles.",
+      "version": 1,
+      "fingerprint": "32997bf5267a73362a321590fd618e92f8c3874bbb332a9d68527759915dea72",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The casing silhouette stays fixed while a recessed frame, four fasteners and a row of inset vents divide the second housing into rigid parts.",
+      "version": 1,
+      "fingerprint": "8bd0ee94dae0510511a6f3d0d8b06cc0e348d33a5a68ed46abd0b6a2a879eb99",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The pale plates curve around the exposed gold pivot with a visible gap at the inner elbow, making the clearance legible at 320 px.",
+      "version": 1,
+      "fingerprint": "c2c35cb896bd6d8dd1f484757cf2e6492ae86206a5c0f9d1a5f7123400924f8a",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The closed lid meets the box, then clears the rim around the gold hinge. The orbit reveals the back of the lid.",
+      "version": 1,
+      "fingerprint": "6793a0e46c61d9c840a42e463a510f6853d6953d8fbdd3786211641e4166df47",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

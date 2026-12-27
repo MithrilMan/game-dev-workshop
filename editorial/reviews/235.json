@@ -1,0 +1,20 @@
+{
+  "id": 235,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The linear stop calculation and white clipping example explain the lab’s limits. A snow-to-pine camera move distinguishes metering bias from fixed exposure.",
+      "version": 1,
+      "fingerprint": "63d9657b9d3bf7a7835ca6f9869ba837a75425d68ebe4fc3f51a117097284207",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "At negative three EV the structure sits in shadow. Positive three clips the pale marble, consistent with the stated display-image approximation.",
+      "version": 1,
+      "fingerprint": "62f4ac2735c339a3fc61740fe8d467e618d96f724fcc9cfd266da008f524d66d",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": 204,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The sword and coins exercise traces dilation and subtraction through the hilt. Adjacent keys demonstrate why a shared mask loses internal borders.",
+      "version": 1,
+      "fingerprint": "6fc3542189247244f1999da827b36fc9e17bd69499ffff052512539497f1e5ef",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Only the central teal gem retains its orange contour in the second view. The side gems preserve their facets as the outlines disappear.",
+      "version": 1,
+      "fingerprint": "dc6989c40bb38221e2396646b83e1b03cf4361e82d3871cdc83800dc98f1ec4a",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "An unbroken yellow line follows the sword tip, guard and pommel while the scroll, coins and bottles have no such edge. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "version": 1,
+      "fingerprint": "7353bf089abb05d6e1f95829f98d9ab0f288e78016c66d060853aa3d7f516728",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

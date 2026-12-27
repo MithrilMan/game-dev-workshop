@@ -1,0 +1,20 @@
+{
+  "id": 47,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The ridge example follows a single baked texel from UV to ray hit. A movable latch distinguishes reusable shape detail from frozen occlusion.",
+      "version": 1,
+      "fingerprint": "20ceacd8e44739649297812ed176c4df1de037ada1a65c1af7be1223533f4c24",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Projection rays terminate on different slopes of the ridged source. The encoded strip beneath the straight target varies with orientation while its edge stays level.",
+      "version": 1,
+      "fingerprint": "82e28dcd40afcaac2942b42d8d627b610b2a0a9d7a034ec1d93b3a000c7428e8",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

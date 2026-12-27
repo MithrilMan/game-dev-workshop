@@ -1,0 +1,34 @@
+{
+  "id": 127,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Follows a projected stripe across differently oriented receivers and compares a stored cookie with an animated function tied to water.",
+      "version": 1,
+      "fingerprint": "00b8e6ab5ec78eaf09948063864c8e7d9c6c13d32a0478ed097f4e4ff011c4ae",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The pattern shifts across the pool at the two offsets while the source, cone and outer footprint keep the same size and position.",
+      "version": 1,
+      "fingerprint": "e89ca5ee3f621a1f0eb313ca92de87decd3531bf0113e2b1ca00ef51be9f68ee",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The flower in the window repeats on the floor and colored light reaches the bench on the left.",
+      "version": 1,
+      "fingerprint": "e6e19712dcdd57b89ba83547c019032bd584cc57cf8a1882502b4265913ebe8a",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Pattern offset changes the projected pattern inside a stationary footprint. The water example explains why a projection can drift away from the simulated current.",
+      "version": 1,
+      "fingerprint": "5290dfdfa68165ef7e98ba2b2034acaec396fc865594bc4d8b660b4e953e7f14",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

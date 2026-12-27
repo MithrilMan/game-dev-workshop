@@ -1,0 +1,34 @@
+{
+  "id": 196,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The paving study distinguishes a stain from a changed profile. A repeated shell hit and moving-light test expose blend and persistence choices.",
+      "version": 1,
+      "fingerprint": "748ce0a8f81b752c2dd87a2905ae42253a19c1464591d48657dbdfa932597558",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The glow gives way to a dark radial mark inside the same paving ellipse. The continuous straight line beneath it preserves the ground profile.",
+      "version": 1,
+      "fingerprint": "b3f79dc39f713807b480df44b5d2b511fd30f438b629d7ae9f610c2a6a0a7430",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Paving joints remain traceable through the black radial stain. The dark perimeter gives a clear impact footprint without a crater. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "version": 1,
+      "fingerprint": "869bb5c0bac5ba9254e27c58b787748ee66dd7e0be5ee5af3fa4864abd065d66",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "A narrow dark impact opens into a basin with a raised edge. The orbit makes the change in height visible.",
+      "version": 1,
+      "fingerprint": "f1f602e2bceb3a51b89c0bdb3446abc7030a4e8ad70547c8aca8934f1d452dde",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

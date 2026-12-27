@@ -1,0 +1,34 @@
+{
+  "id": 174,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Relates restitution to squared rebound height and explicitly distinguishes the fixed sideways component in the diagram from damping in the lab.",
+      "version": 1,
+      "fingerprint": "c12571efa73664ecaaa01e1b0cafd606e67c4d08f55bf33217c2051d796e36d6",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At zero restitution the outgoing vector lies along the floor. At full restitution the vertical speed returns in reverse with equal horizontal travel.",
+      "version": 1,
+      "fingerprint": "47c29ac428b43091411795806ab359403a147c5d537072b9d5e0dc4660606b65",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Long rain streaks contrast with the splash crown and individual beads above the paving. Both scales of motion remain legible at 320 px.",
+      "version": 1,
+      "fingerprint": "47d11d8b3915b290ded34b33c9c0614dbdb60371302201461c3867d5cf03e473",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Bounce changes how high sparks return from the floor. The single CPU simulation isolates rebounds from the emission rate.",
+      "version": 1,
+      "fingerprint": "2ab3df4afe33755e6d1ea49090a57786a52633aa3123772d13318a53f80df3dc",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

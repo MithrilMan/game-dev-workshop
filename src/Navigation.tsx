@@ -1,3 +1,4 @@
+import { scenes } from './worlds/lessons'
 import { surfaces } from './surfaces'
 import { useEffect, useRef, useState } from 'react'
 import {
@@ -99,7 +100,7 @@ export function Sidebar({ current }: { current: Page }) {
       </a>
       <a className="section" href={labsPath} aria-current={current.lab ? 'page' : undefined}>
         <Grid2x2 />
-        Effect labs <small>{interactive.length}</small>
+        Interactive labs <small>{interactive.length}</small>
       </a>
       <hr />
       <h2>Topics</h2>
@@ -253,7 +254,7 @@ export function Header({ current, count }: { current: Page; count: number }) {
       {current.landing && (
         <nav className="frontnav">
           <a href={indexPath}>Encyclopedia</a>
-          <a href={labsPath}>Effect labs</a>
+          <a href={labsPath}>Interactive labs</a>
           <a href={repo}>
             GitHub <ArrowUpRight />
           </a>
@@ -331,7 +332,7 @@ export function Listing({ current, saved }: { current: Page; saved: number[] }) 
       (!mode ||
         (mode === 'demo' && demos[t.id]) ||
         (mode === 'schema' && plates[t.id]?.control) ||
-        (mode === '3d' && surfaces[t.id]) ||
+        (mode === '3d' && (surfaces[t.id] || scenes[t.id])) ||
         (mode === 'art' && t.study) ||
         (mode === 'video' && video[t.id])),
   )
@@ -342,17 +343,17 @@ export function Listing({ current, saved }: { current: Page; saved: number[] }) 
         <Compass /> Encyclopedia
       </a>
       <h1>{current.title}</h1>
-      {!current.saved && !current.lab && (
+      {!current.saved && (
         <p className="intro" role="status">
           {list.length} {list.length === 1 ? 'entry' : 'entries'} · {list.filter((t) => demos[t.id]).length}{' '}
-          effect labs · {list.filter((t) => surfaces[t.id]).length} 3D studies ·{' '}
+          effect labs · {list.filter((t) => surfaces[t.id] || scenes[t.id]).length} 3D studies ·{' '}
           {list.filter((t) => plates[t.id]?.control).length} adjustable diagrams ·{' '}
           {list.filter((t) => video[t.id]).length} videos
         </p>
       )}
       {current.lab && (
         <p className="intro">
-          Experiment with an effect. Some labs share a scene so you can compare different techniques.
+          Try a live comparison or open a 3D study to explore the scene from a different angle.
         </p>
       )}
       {current.saved && <p className="intro">Entries saved in this browser.</p>}
@@ -367,12 +368,10 @@ export function Listing({ current, saved }: { current: Page; saved: number[] }) 
             placeholder="Filter entries…"
           />
         </label>
-        {!current.lab && (
-          <button aria-pressed={mode === 'demo'} onClick={() => filterBy(mode === 'demo' ? '' : 'demo')}>
-            <Zap />
-            Effect labs
-          </button>
-        )}
+        <button aria-pressed={mode === 'demo'} onClick={() => filterBy(mode === 'demo' ? '' : 'demo')}>
+          <Zap />
+          Effect labs
+        </button>
         {!current.lab && (
           <button
             aria-pressed={mode === 'schema'}
@@ -382,12 +381,10 @@ export function Listing({ current, saved }: { current: Page; saved: number[] }) 
             Diagram sliders
           </button>
         )}
-        {!current.lab && (
-          <button aria-pressed={mode === '3d'} onClick={() => filterBy(mode === '3d' ? '' : '3d')}>
-            <Box />
-            3D materials
-          </button>
-        )}
+        <button aria-pressed={mode === '3d'} onClick={() => filterBy(mode === '3d' ? '' : '3d')}>
+          <Box />
+          3D studies
+        </button>
         {!current.lab && (
           <button aria-pressed={mode === 'art'} onClick={() => filterBy(mode === 'art' ? '' : 'art')}>
             <Brush />
@@ -444,7 +441,7 @@ function Entry({ t }: { t: Term }) {
             {plates[t.id].control ? 'Adjustable' : 'Illustrated'}
           </small>
         )}
-        {surfaces[t.id] && (
+        {(surfaces[t.id] || scenes[t.id]) && (
           <small>
             <Box />
             3D

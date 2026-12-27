@@ -1,0 +1,27 @@
+{
+  "id": 170,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A threshold crossing and reverse scrub explain the fixed mask, and the chapter identifies the lab’s missing interior and background information.",
+      "version": 1,
+      "fingerprint": "e1cb45fd26b4e1904456fe725fae0d626586c5d39d7c6a832c6b4ec003c72d67",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Intact fabric, a glowing irregular edge and isolated orange flecks can be read in sequence from left to right at phone size.",
+      "version": 1,
+      "fingerprint": "e6951635ff2e007299f92ff6506d1491d873c73f3ac5a2ed5194cd2355427ea2",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The threshold moves from visible stone to a fully removed right-hand view, consistent with the mask description.",
+      "version": 1,
+      "fingerprint": "a5e084b14e3a18452eb1091c6a8f24febe3573896efbe385147304c0e6784078",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": 199,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The bridge example and ten-cell calculation explain why overlapping contributions are counted once. The lab separates a shared live mask from remembered exploration.",
+      "version": 1,
+      "fingerprint": "413a405e75a00f71919f44351c1c4b1b0b1fc2e4daf97c186e923735cfd52d45",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At minimum separation the colored disks coincide. At maximum separation two distinct centers reveal additional area with a narrow shared lens.",
+      "version": 1,
+      "fingerprint": "59db0dfd9f8bb7771017e31476e83db6448543d737cb8eefad7b4ce750301fdd",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Adding the observer changed 364 visible cells to 729 while remembered coverage stayed at 955. The second lit area appeared beyond the wall.",
+      "version": 1,
+      "fingerprint": "e065bd0a4fe489f8674a41021e7ff71be7b77d4b5e54344bbda911029ee51954",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

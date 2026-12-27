@@ -52,7 +52,17 @@ const nodes = (list: string[]) =>
         (i === 2 ? '' : arrow(34, 0, 45, 0, C)),
     ),
   )
-const frame = (x: number, y: number, c: string) => rect(x, y, 60, 78, D) + tree(x + 27, y + 66, 1.3, c)
+// Encode the direction of the sphere normal in RGB at each sample.
+const normalMap = (x: number, y: number, r: number) =>
+  dot(x, y, r, V) +
+  grid(10, 10, (i, j) => {
+    const u = (i - 4.5) / 5,
+      v = (4.5 - j) / 5,
+      z = Math.sqrt(1 - u * u - v * v)
+    if (!Number.isFinite(z)) return ''
+    const rgb = [u, v, z].map((n) => Math.round((1 + n) * 127.5))
+    return rect(x + (u - 0.1) * r, y - (v + 0.1) * r, r / 5, r / 5, 'rgb(' + rgb.join(',') + ')', 0)
+  })
 const stairs = (b: boolean, n: number) =>
   tiles(17, 9, (x, y) => {
     const a = y - x * 0.4 - 0.85
@@ -71,6 +81,25 @@ const checker = (x: number, y: number, k: number, n: number) =>
     ),
     k,
   )
+// Average the same source texels for every level so coarse shapes remain registered.
+function mipTexels(n: number, texel: (x: number, y: number) => number) {
+  const stride = 16 / n
+  const cell = 90 / n
+  return grid(n, n, (x, y) => {
+    let total = 0
+    for (let j = 0; j < stride; j++)
+      for (let i = 0; i < stride; i++) total += texel(x * stride + i, y * stride + j)
+    return rect(cell * x, cell * y, cell - 0.4, cell - 0.4, color(0.18 + (0.78 * total) / stride ** 2), 0)
+  })
+}
+const checks = (x: number, y: number) => (Math.floor(x / 4) + Math.floor(y / 4)) % 2
+const sign = (x: number, y: number) => {
+  if (y === 1 || y === 14) return 1
+  if (y < 4 || y > 11) return 0
+  if (x < 4) return Number(x === 2 || ((x === 1 || x === 3) && (y === 4 || y === 11)))
+  const col = x - (x >= 11 ? 11 : 5)
+  return Number(col === 0 || col === 4 || col === Math.round(((y - 4) * 4) / 7))
+}
 const city = (b: boolean) =>
   loop(b ? 1 : 6, (i) => {
     const h = 56 + (i % 3) * 13
@@ -86,6 +115,7 @@ const fine = (x: number, k: number) =>
     poly(0, 0, 46, 16, V) + loop(16, (i) => group(0, 0, path('M0 0L0 -46 13 -25Z', D, 1), 1, i * 22.5)),
     k,
   )
+const scaledRows = (p: number) => 5 + Math.round(p * 17)
 export const rendering: Plates = {
   246: pic(
     'Per-object inputs',
@@ -110,7 +140,12 @@ export const rendering: Plates = {
         : loop(
             3,
             (i) =>
-              frame(21 + i * 70, 29, [G, V, S][i]) + text(51 + i * 70, 123, ['Color', 'Normal', 'Depth'][i]),
+              (i === 1
+                ? normalMap(121, 67, 29)
+                : i === 0
+                  ? dot(51, 67, 29, V)
+                  : loop(12, (j) => dot(191, 67, 29 - j * 2.4, color(0.42 + j * 0.04)))) +
+              text(51 + i * 70, 123, ['Color', 'Normal', 'Depth'][i]),
           ),
   ),
   248: pic(
@@ -141,14 +176,15 @@ export const rendering: Plates = {
     'Visible reflections',
     'The angled facets that reflect into the viewing direction contribute most strongly to the highlight.',
     (b) =>
-      loop(11, (i) =>
-        group(
+      loop(11, (i) => {
+        const aligned = i === 1 || i === 5 || i === 8
+        return group(
           24 + i * 19,
-          93,
-          group(0, 0, line(-9, 0, 9, 0, V, 5) + line(0, 0, 0, -18, S), 1, 30 * sin(i)) +
-            (b && Math.abs(sin(i)) < 0.32 ? arrow(0, -2, 18, -65, O) : ''),
-        ),
-      ) + arrow(22, 21, 54, 76, W),
+          103,
+          group(0, 0, line(-9, 0, 9, 0, V, 5) + line(0, 0, 0, -18, S), 1, aligned ? 0 : 32 * sin(i + 1)) +
+            (aligned ? arrow(-32, -74, -1, -3, W) + (b ? arrow(1, -3, 32, -74, O) : '') : ''),
+        )
+      }),
   ),
   250: pic(
     'Ray query',
@@ -171,17 +207,22 @@ export const rendering: Plates = {
   252: pic(
     'Overlapping objects',
     'Depth first',
-    'The depth pass finds the front rectangle. Only its covered samples need the expensive foreground shading.',
+    'At each sample the depth pass finds the nearest rectangle. Bright regions are closer. The hidden layers can skip expensive shading.',
     (b) =>
-      b
-        ? rect(22, 16, 195, 108, D) + rect(72, 32, 89, 82, V) + text(116, 76, 'Nearest', B)
-        : loop(4, (i) => rect(30 + 27 * i, 15 + 12 * i, 100, 72, [P, C, O, V][i])),
+      loop(4, (i) => rect(30 + 27 * i, 15 + 12 * i, 100, 72, b ? color(0.3 + i * 0.2) : [P, C, O, V][i])) +
+      (b ? text(161, 91, 'Nearest', B) : ''),
   ),
   253: pic(
     'Color buffer',
-    'Linear depth view',
+    'Depth bands',
     'Near objects appear bright in this display convention. Each pixel retains only the nearest opaque depth.',
-    (b) => hill(42, b ? D : V) + tree(92, 105, 1.68, b ? S : G) + box(134, 88, 1.6, b ? W : O),
+    (b) => {
+      const pine = tree(92, 105, 1.68, G)
+      const crate = box(134, 88, 1.6, O)
+      const band = (shape: string, value: number) =>
+        '<g style="filter:brightness(0) invert(' + value + ')">' + shape + '</g>'
+      return b ? hill(42, '#444') + band(pine, 0.57) + band(crate, 0.95) : hill(42, V) + pine + crate
+    },
   ),
   254: pic(
     'Visible material',
@@ -193,12 +234,12 @@ export const rendering: Plates = {
             group(
               51 + 69 * i,
               63,
-              dot(0, 0, 30, [O, V, S][i]) +
+              (i === 1 ? normalMap(0, 0, 30) : dot(0, 0, 30, i ? S : O)) +
                 dot(-8, -9, 4, W, 1.5) +
                 text(0, 53, ['Albedo', 'Normal', 'Rough'][i]),
             ),
           )
-        : sphere(120, 70, 51, O, 0.62),
+        : sphere(120, 70, 51, O, 0.62) + dot(106.4, 54.7, 6.8, W, 2),
   ),
   255: pic(
     'Previous position',
@@ -226,8 +267,9 @@ export const rendering: Plates = {
       const d = 96 * p
       return (
         rect(24, 22, 191, 96, D) +
+        (b && d > 0 ? alpha(0.55, box(70, 74, 1.45, O)) : '') +
         box(70 + (b ? d : 0), 74, 1.45) +
-        (b ? rect(40, 44, Math.min(60, d), 56, '#ffb45663') + arrow(73, 72, 73 + d, 72, O) : '') +
+        (b ? arrow(73, 72, 73 + d, 72, O) : '') +
         dot(73 + (b ? d : 0), 72, 4, W)
       )
     },
@@ -236,7 +278,7 @@ export const rendering: Plates = {
   258: pic(
     'Noisy samples',
     'Edge-aware estimate',
-    'Averaging samples on each side reduces noise without mixing the bright object into its background.',
+    'This illustration fades simulated noise separately on each side of the edge. A filter must estimate which samples belong together.',
     (b, p) =>
       tiles(
         30,
@@ -250,13 +292,13 @@ export const rendering: Plates = {
     'Noise suppression',
   ),
   259: pic(
-    'Square footprint',
+    'Isotropic footprint',
     'Anisotropic footprint',
     'At grazing angles the projected footprint stretches along one axis. Multiple taps preserve detail across the short axis.',
     (b, p) =>
       loop(12, (i) => line(25, 18 + i * 9, 215, 18 + i * 9, S, 1)) +
       oval(120, 70, b ? 21 + 64 * p : 21, 21, O, 3) +
-      loop(b ? 7 : 1, (i) => dot(120 + (b ? (i - 3) * (6 + 18 * p) : 0), 70, 4, C)),
+      loop(b ? 7 : 1, (i) => dot(120 + (b ? (i - 3) * 24 * p : 0), 70, 4, C)),
     'Viewing angle',
   ),
   260: pic(
@@ -324,7 +366,7 @@ export const rendering: Plates = {
         : nodes(['Color', 'Upscale', 'Sharpen']),
   ),
   267: pic(
-    'Aliased fence',
+    'Thin fence',
     'XeSS-SR inputs',
     'Thin geometry is a useful stress test. The colored samples illustrate different frame positions supplied to reconstruction.',
     (b) =>
@@ -336,22 +378,30 @@ export const rendering: Plates = {
     'Scaled rendering',
     'Reduce the number of internal samples when a frame is over budget. The display rectangle keeps the same size.',
     (b, p) => {
-      const n = b ? 5 + Math.round(p * 17) : 22
-      return tiles(2 * n, n, (x, y) => (Math.hypot(x / n - 1, y / n - 0.5) < 0.37 ? V : D), 0.8)
+      const n = b ? scaledRows(p) : 22
+      return tiles(
+        2 * n,
+        n,
+        (x, y) => (Math.hypot((x + 0.5) / n - 1, (y + 0.5) / n - 0.5) < 0.37 ? V : D),
+        0.8,
+      )
     },
     'Render scale',
+    (p) => 2 * scaledRows(p) + ' × ' + scaledRows(p),
   ),
   270: pic(
     'Base texture',
     'Mip chain',
-    'Each level halves both dimensions. Distant regions can sample an already filtered version.',
+    'Each level halves both dimensions. Once each texel averages equal areas of light and dark checks, the pattern turns gray.',
     (b) =>
-      checker(18, 26, 1, 16) +
+      group(18, 26, mipTexels(16, checks)) +
       (b
-        ? checker(123, 26, 0.5, 8) +
-          checker(177, 26, 0.25, 4) +
-          checker(207, 26, 0.125, 2) +
-          text(163, 102, '½     ¼     ⅛')
+        ? group(120, 26, mipTexels(8, checks), 0.5) +
+          group(174, 26, mipTexels(4, checks), 0.25) +
+          group(207, 26, mipTexels(2, checks), 0.125) +
+          text(142, 91, '½') +
+          text(185, 91, '¼') +
+          text(213, 91, '⅛')
         : ''),
   ),
   271: pic(
@@ -359,14 +409,14 @@ export const rendering: Plates = {
     'Near mip loaded',
     'As the camera approaches, a finer texture level enters memory. The mesh remains unchanged.',
     (b, p) =>
-      checker(76, 24, 1, b ? 2 ** (1 + Math.round(4 * p)) : 2) +
+      group(76, 24, mipTexels(b ? 2 ** Math.round(4 * p) : 1, sign)) +
       loop(5, (i) => rect(69 + 22 * i, 122, 19, 6, i <= (b ? Math.round(p * 4) : 0) ? C : D)),
     'Proximity',
   ),
   272: pic(
     'Coarse geometry',
     'Detail streamed in',
-    'Only the near buildings receive windows and roof geometry. The district remains recognizable while data loads.',
+    'The nearest buildings receive windows and roof geometry first. The district remains recognizable while data loads.',
     (b, p) =>
       loop(5, (i) =>
         group(
@@ -401,11 +451,14 @@ export const rendering: Plates = {
     (b, p) => {
       const slope = 0.22 + p * 0.5
       return (
-        solid('M20 70L211 ' + (70 - 185 * slope) + 'V' + (70 + 185 * slope) + 'Z', D) +
+        solid('M20 70L211 ' + (70 - 191 * slope) + 'V' + (70 + 191 * slope) + 'Z', D) +
         grid(5, 4, (i, j) => {
           const x = 43 + i * 39,
             y = 18 + j * 35
-          return alpha(b && Math.abs(y - 70) > (x - 20) * slope + 8 ? 0.09 : 1, dot(x, y, 7, V))
+          return alpha(
+            b && Math.abs(y - 70) > (x - 20) * slope + 7 * Math.hypot(1, slope) ? 0.09 : 1,
+            dot(x, y, 7, V),
+          )
         }) +
         poly(18, 70, 10, 3, W, 90)
       )
@@ -464,7 +517,7 @@ export const rendering: Plates = {
                 )
               : rect(20 + x * 20, 20 + y * 20, 19, 19, S),
           )
-        : tiles(20, 10, () => C),
+        : grid(20, 10, (x, y) => rect(20 + 10 * x, 20 + 10 * y, 9, 9, C)),
   ),
   280: pic(
     'Two rendered frames',
@@ -575,11 +628,12 @@ export const rendering: Plates = {
     (b, p) =>
       floor +
       grid(4, 4, (x, y) => {
-        const t = b ? Math.max(0, p * 1.6 - y * 0.19) : 0
+        const t = b ? Math.max(0, (p - 0.3) / 0.7) : 0
+        const drift = (x - 1.5) * (37 - 8 * y) * t
         return group(
-          79 + x * 27 + t * (x - 1.5) * 27,
-          26 + 24 * y + Math.min(77 - 23 * y, 46 * t * t),
-          rect(-13, -10, 25, 20, x % 2 ? V : S),
+          79 + x * 27 + drift,
+          26 + 24 * y + (44 - 14 * y + 3 * (x % 2)) * t * t,
+          rect(-13, -10, 25, 20, x % 2 ? V : S) + (t > 0 ? path('M-13 -10H12V10H-13Z', B, 1) : ''),
           1,
           37 * t * (x - 1.5),
         )

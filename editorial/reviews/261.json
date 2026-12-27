@@ -1,0 +1,20 @@
+{
+  "id": 261,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The small accent line beside a diagonal explains incidental smoothing. The moving cable test distinguishes spatial quality from temporal stability.",
+      "version": 1,
+      "fingerprint": "b3ca3501dce4d4eb1eed7402962f13a085462a9183d87ed3b5131d88fa719da0",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The jagged edge gains intermediate tones. The fine cyan line away from the main diagonal also loses contrast, illustrating the cost to small details.",
+      "version": 1,
+      "fingerprint": "2339555e458c90057de9df5e1dd1fa314a9bbeb70147000d2d72d79806133a6a",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

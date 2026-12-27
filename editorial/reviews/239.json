@@ -1,0 +1,27 @@
+{
+  "id": 239,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The tunnel experiment separates target metering from adaptation timing. Histogram examples explain why two pictures of the same room can result in different exposure targets.",
+      "version": 1,
+      "fingerprint": "cc25622e2fe30d74fc24e7e5511fce21585e8ee7aec64b10687509a49f287034",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The initial interiors agree. The adapted view reveals the crate and raises the wall brightness at the cost of part of the tree detail in the bright window.",
+      "version": 1,
+      "fingerprint": "0cd5c1fff7955aac5d71760a3b199eb53298a9ffb36a9374a8a0c59076f26a4e",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Adaptation time reveals the interior while losing window detail. The lesson distinguishes this progress toward an exposure setting from choosing the target through metering.",
+      "version": 1,
+      "fingerprint": "906158286349ff21fd9bad4c965693779570b60b229f782361f62f2421c4b364",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

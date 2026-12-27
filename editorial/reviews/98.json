@@ -1,0 +1,20 @@
+{
+  "id": 98,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Explains the asymmetry between receiving and appearing in reflections and gives a reproducible garage setup to detect a stale capture.",
+      "version": 1,
+      "fingerprint": "dcdfbc83bb73fbd487c469d8d359858da2455cb3027e1af0ef5b06534b5b5033",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The upper crate moves far to the right while its cached copy remains below the original location, exposing the stale capture.",
+      "version": 1,
+      "fingerprint": "ac8b12339b773e663ffa271724d32499a497688a6ab75caaa365abcfb52a1b76",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 72,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The three-way blend explains continuous transitions and loss of variance. The wet pebble test checks coherence across color, height and roughness.",
+      "version": 1,
+      "fingerprint": "f9389dc69b196d537c7c0b8ba9bc55791eb7fc0c3ca9630754c1b89ba15bf4ea",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Rows of identical three-stone clusters become irregular groups with varying positions and orientations. Individual stones remain recognizable after redistribution.",
+      "version": 1,
+      "fingerprint": "970149d9f22d3f51aa6abbfd1bdbe7540a68867939e33173e8d14dd0fbe8e681",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

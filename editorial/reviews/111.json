@@ -1,0 +1,27 @@
+{
+  "id": 111,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The shaded card and white sheet isolate reflected color, while a four-change experiment distinguishes update lag from dependence on the screen.",
+      "version": 1,
+      "fingerprint": "d241ce907fd8c54f40cb3980a622f14dbe3064cb88907501134636eab21a4cc6",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "With the door closed both panels are dark. A wider opening adds warm light on the side wall as well as extending the floor spill.",
+      "version": 1,
+      "fingerprint": "1142c768237400aded7c9f187e787eac847c7dc9df09fd29a4f00eb21797ca6e",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Door opening changes the indirect patch on a side wall. The test with the shaded card connects this immediate illustration to the lag possible with reused lighting samples.",
+      "version": 1,
+      "fingerprint": "939b17d3415cd2c42c24194e6fec65052d063c93cdc03d8e3f736a6e8bfa7753",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 278,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A palm and spread fingers demonstrate local indexing and boundary duplication. A folded thumb explains when directional bounds fail to reject an entire group.",
+      "version": 1,
+      "fingerprint": "4fa92130b9125dd58f35894f030100b08a0fe3be48c3c031bb47573ed54bec0d",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The same diagonals and grid divisions remain in place. Four contiguous color regions reveal how neighboring triangles form independent groups.",
+      "version": 1,
+      "fingerprint": "a7c111e7e8017328a21d5dde7f1dc5165e1a087ea5c7dfa4786c02b93211bc5d",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

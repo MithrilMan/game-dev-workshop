@@ -1,0 +1,27 @@
+{
+  "id": 117,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Gives quantitative angle and distance checks under stated source assumptions and distinguishes direct illumination from a view-dependent glint.",
+      "version": 1,
+      "fingerprint": "64d082ff5e4d223bfbe9875f9979283652b738cf3ce8acdb7e8c13c93e48e136",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The facing card begins bright. As its normal turns almost sideways, the width exposed to the fixed parallel rays shrinks and the card darkens.",
+      "version": 1,
+      "fingerprint": "c2b2b4597b4a66c890d9813d6138594b7097343fb59ec141fed2afae9130a4c5",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "With the sun off the lantern still receives sky light. Restoring it brings back a directional cast shadow.",
+      "version": 1,
+      "fingerprint": "dde9a3b8baf07fa819b253cc7cdbe88a8d2a80195677bc0574be6c2c5a495583",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

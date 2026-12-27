@@ -1,0 +1,20 @@
+{
+  "id": 279,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A four-pixel cockpit example separates coverage from shading frequency. A turning camera tests the boundary of the rate map and explains limited savings.",
+      "version": 1,
+      "fingerprint": "c92babb11dde46aba7ec91a91557c4b5456e03ded300f941a153858e8921a870",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Both views cover the same rectangle with the same central cells. A single outer tile on the right spans two rows and two columns of the original grid.",
+      "version": 1,
+      "fingerprint": "420c92bb72dca7cb8ef1c43b751639bea6d21c40defbb1bcc47e4fcb4f2c3819",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

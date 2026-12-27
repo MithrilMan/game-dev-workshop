@@ -1,0 +1,27 @@
+{
+  "id": 131,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Explains sample variance with a small bright square and differentiates hit lighting from intersection and temporal history.",
+      "version": 1,
+      "fingerprint": "e0f4d1e16fcd459f5110593c2658116d48b27b45a4138d4d42ad98e397902de5",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Additional samples connect one floor point to many different wall locations and the same lamp. The reference retains one indirect route.",
+      "version": 1,
+      "fingerprint": "3b4710c1c737b8c72534b6ea21b3b42cc99d1cec9b3c75aebbe8fbaebb54251a",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Increasing Samples adds candidate wall hits for one floor location. A small bright patch illustrates what sparse sampling may miss and why the paths alone do not measure convergence.",
+      "version": 1,
+      "fingerprint": "ef6b79ef4b6f2d8a88ed58b3a4aa5275307cfeb3d48f276ffed71073e5f2a0db",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

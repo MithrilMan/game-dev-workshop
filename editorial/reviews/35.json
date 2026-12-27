@@ -1,0 +1,20 @@
+{
+  "id": 35,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A brick wall and paired paint samples separate reflectance from illumination, exposure and display encoding. The metal exception is explicit.",
+      "version": 1,
+      "fingerprint": "6c21cdedf97fedd37ec55b889c41fbc58d0595f62655cc89e7957a5b9ff4db56",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Removing the diagonal shadow restores the three brick colors without changing the staggered courses. The difference is clear along the shadow boundary.",
+      "version": 1,
+      "fingerprint": "a71b0326d32ab5361574a9e892d497ed7f898810df5b17dc2e3a8c2cb141e4b1",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 46,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The per-pixel example decodes a packed material and tests a swapped channel. The tiled weave example distinguishes shared storage from shared sampling.",
+      "version": 1,
+      "fingerprint": "0d9ac91a2806f29dc21fa6478cb0b6ab7ca92cb112266fc8d146f4f613b5cd8c",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The packed grid retains the occlusion border, roughness split and metal boundary in separate color channels. Matching grid positions permit a direct pixel comparison.",
+      "version": 1,
+      "fingerprint": "80b21902dda7332158e79d26fa203fc97740343747c30badd12002200ebe7ec3",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

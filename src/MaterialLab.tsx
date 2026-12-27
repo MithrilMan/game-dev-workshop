@@ -1,25 +1,35 @@
+import { scenes, type Axis } from './worlds/lessons'
 import { useEffect, useRef, useState } from 'react'
 import { Box, RotateCcw } from 'lucide-react'
 import { surfaces } from './surfaces'
 import { useSettings } from './settings'
-import type { studio } from './studio'
+type Engine = { draw: (primary: number, secondary: number) => string | void; dispose: () => void }
 
 export function MaterialLab({ id }: { id: number }) {
   const [open, toggle] = useState(false)
   const [loading, status] = useState<'ready' | 'loading' | 'unavailable'>('loading')
-  const { label, observation } = surfaces[id]
+  const scene = scenes[id]
+  const { label, observation } = surfaces[id] ?? { label: '', observation: scene.observation }
+  const axes: readonly Axis[] = scene?.controls ?? [
+    [label, 0, 100, 80, '%'],
+    ['Light angle', -180, 180, -50, '°'],
+  ]
+  const [result, display] = useState('')
   const canvas = useRef<HTMLCanvasElement>(null)
-  const engine = useRef<ReturnType<typeof studio> | null>(null)
-  const { values, share, update, reset } = useSettings('surface', [
-    [0, 100, 80],
-    [-180, 180, -50],
-  ])
+  const engine = useRef<Engine | null>(null)
+  const { values, share, update, reset } = useSettings(
+    scene ? 'scene' : 'surface',
+    axes.map(([, min, max, start]) => [min, max, start] as const),
+  )
   useEffect(() => {
     if (!open) return
     let active = true
     status('loading')
-    import('./studio')
-      .then(({ studio }) => {
+    const start = scene
+      ? import('./worlds/stage').then((m) => m.workshop)
+      : import('./studio').then((m) => m.studio)
+    start
+      .then((studio) => {
         if (!active || !canvas.current) return
         if (!canvas.current.getContext('webgl2', { antialias: true })) throw Error()
         engine.current = studio(canvas.current, id)
@@ -33,22 +43,32 @@ export function MaterialLab({ id }: { id: number }) {
       engine.current?.dispose()
       engine.current = null
     }
-  }, [open, id])
+  }, [open, id, scene])
   useEffect(() => {
-    if (open && loading === 'ready') engine.current?.draw(values[0], values[1])
+    if (!open || loading !== 'ready') return
+    const frame = requestAnimationFrame(() => {
+      try {
+        display(engine.current?.draw(values[0], values[1]) || '')
+      } catch {
+        engine.current?.dispose()
+        engine.current = null
+        status('unavailable')
+      }
+    })
+    return () => cancelAnimationFrame(frame)
   }, [open, loading, values])
   return (
     <div className="material" data-setting={share}>
       <button className="button" aria-expanded={open} onClick={() => toggle(!open)}>
         <Box />
-        {open ? 'Close 3D lab' : 'Open 3D material lab'}
+        {open ? 'Close 3D lab' : scene ? 'Open 3D scene' : 'Open 3D material lab'}
       </button>
       {open && (
         <figure>
           <canvas
             ref={canvas}
             hidden={loading !== 'ready'}
-            aria-label={'Left at minimum, right at selected ' + label}
+            aria-label={scene ? scene.observation : 'Left at minimum, right at selected ' + label}
           />
           {loading === 'loading' && <p role="status">Preparing the studio…</p>}
           {loading === 'unavailable' && (
@@ -60,33 +80,35 @@ export function MaterialLab({ id }: { id: number }) {
           {loading === 'ready' && (
             <>
               <div className="controls">
-                {[label, 'Light angle'].map((name, i) => (
+                {axes.map(([name, min, max, , unit], i) => (
                   <label className="control" key={name}>
                     {name}
                     <input
                       type="range"
-                      min={i ? -180 : 0}
-                      max={i ? 180 : 100}
+                      min={min}
+                      max={max}
                       style={
-                        { '--level': (i ? (values[i] + 180) / 3.6 : values[i]) + '%' } as React.CSSProperties
+                        { '--level': ((values[i] - min) * 100) / (max - min) + '%' } as React.CSSProperties
                       }
                       aria-label={name}
                       value={values[i]}
                       onChange={(e) => update(i, +e.target.value)}
                     />
-                    <output>
-                      {i ? values[i] + '°' : id === 57 ? 100 + values[0] * 8 + ' nm' : values[0] + '%'}
-                    </output>
+                    <output>{id === 57 && i === 0 ? 100 + values[0] * 8 + ' nm' : values[i] + unit}</output>
                   </label>
                 ))}
-                <button className="icon reset" aria-label="Reset material" onClick={reset}>
+                <button
+                  className="icon reset"
+                  aria-label={scene ? 'Reset scene' : 'Reset material'}
+                  onClick={reset}
+                >
                   <RotateCcw />
                 </button>
               </div>
               <figcaption>
-                <b>Left at minimum · Right adjusted</b>
+                <b role="status">{scene ? result : 'Left at minimum · Right adjusted'}</b>
                 <br />
-                {observation} Rendered locally with Three.js.
+                {observation} {scene?.method} Rendered locally with Three.js.
               </figcaption>
             </>
           )}

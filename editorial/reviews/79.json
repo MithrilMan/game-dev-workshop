@@ -1,0 +1,27 @@
+{
+  "id": 79,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A leaning pine separates per-instance changes from shared mesh edits. A forest viewed from two distances distinguishes submission cost, culling and overdraw.",
+      "version": 1,
+      "fingerprint": "8b8441ee90dcb739e0ebd9ae775d09d4f9c6fcf9ae4113511757c569d38c5106",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Trees of different heights and tints retain the same three tiers of foliage and trunk shape as the single reference mesh.",
+      "version": 1,
+      "fingerprint": "f88fc1f2899cf96901aaaa6594c918c2e5b667f19a27fbd3418f5eab8e8f3b67",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Increasing the candidate count changes the visible population while the same conical tree shape repeats at different scales.",
+      "version": 1,
+      "fingerprint": "be3113c364957ab72fee7adbb6b3159e4a109b3e88622d1531e4099f85993886",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

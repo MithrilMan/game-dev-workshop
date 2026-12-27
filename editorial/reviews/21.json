@@ -1,0 +1,34 @@
+{
+  "id": 21,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The relief and silhouette tests distinguish polygon placement, bake fidelity and scale throughout the production pipeline.",
+      "version": 1,
+      "fingerprint": "8c1d7c28ffc6429a56106e150c106dc127dc585f5848c78958d1dc35da265f90",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The sparse fan holds a simple polygon. More closely spaced triangles terminate at alternating inner and outer radii to form actual notches along the second outline.",
+      "version": 1,
+      "fingerprint": "0428be5ce328f288bfd72eb55ce1340359b19399dc8619e938f0c0ebd23dff9e",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The curls cast deep shadows against the shoulder and individual studs remain discernible around the rim at 320 px. This illustrates surface relief without claiming a measured polygon count.",
+      "version": 1,
+      "fingerprint": "c7f2e926fb6138b5a62779aaf924ccf790195113d7cc860f71343de0671a2dc1",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Six cuts leave a faceted rim. At 96 the cage grows dense while the curve changes little. Rotation keeps both profiles visible.",
+      "version": 1,
+      "fingerprint": "ebeec3c467270d60d7a9014def09af4feb970dca2bac696332fc943ac2ce6271",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,11 +1,15 @@
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import { App } from './App'
-import { routes, base, redirects } from './catalog'
+import { routes, base, redirects, page } from './catalog'
 import './styles.css'
 import './discover.css'
 const root = document.getElementById('root')!
 const pathname = location.pathname.replace(/index\.html$/, '').replace(/\/?$/, '/')
-const app = <App path={redirects[pathname] ?? pathname} />
+const path = redirects[pathname] ?? pathname
+const { item } = page(path)
+const lessons = document.getElementById('lessons')
+if (item && lessons?.textContent) item.chapters = JSON.parse(lessons.textContent)[item.id] ?? []
+const app = <App path={path} />
 if (root.hasChildNodes() && routes.includes(pathname)) hydrateRoot(root, app)
 else createRoot(root).render(app)
 if (import.meta.env.PROD && 'serviceWorker' in navigator) {

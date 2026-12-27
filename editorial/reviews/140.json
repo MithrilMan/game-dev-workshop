@@ -1,0 +1,27 @@
+{
+  "id": 140,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A two-meter shelf and three-meter book explain the depth comparison and a tighter cone illustrates how coverage controls effective resolution.",
+      "version": 1,
+      "fingerprint": "a6577c65e7f88103b547df033f3b6a78ca12505e8490b664f18863751f60b755",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The upper ray reaches the receiver directly. The lower ray encounters the nearer blocker and its continuation ends at a marked shadowed point.",
+      "version": 1,
+      "fingerprint": "be8dc61ad92dcc196c97e6dcc4fd102dacd8a0526430657337718bef8cb8fdee",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The lowest map level exposes square steps around the roof shadow. A higher resolution restores the diagonal edge.",
+      "version": 1,
+      "fingerprint": "ea0906f3e0513d5de926befa89e3206e5ca696210a023a438ce4bbe638d911c2",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

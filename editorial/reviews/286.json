@@ -1,0 +1,27 @@
+{
+  "id": 286,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The storm exercise follows one number through distinct roof and road responses. A passing shower and spilled bucket distinguish shared input from local state and memory.",
+      "version": 1,
+      "fingerprint": "5284a65a382ea90d4cdf968dbbcb9ee6ea121033bced4105cd8632c18fd8dc0a",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Two arrows branch from one parameter. The dry roof and road gain distinct bright streaks together at maximum rain.",
+      "version": 1,
+      "fingerprint": "d74c7100a5f4cfa6efb79d54398443e05d874d429f7f1c932cb4bbb898551431",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Rain drives highlights on two materials together. Reducing the value reverses both immediately, setting up the explanation of stored wetness and local shelter masks.",
+      "version": 1,
+      "fingerprint": "d4e13f95e94f0a4e6f676edfc859d5797e8ae4df4fafbe1bec21fec34a7f8f00",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

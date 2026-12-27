@@ -1,0 +1,27 @@
+{
+  "id": 89,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The masonry example shows why projected UVs can cross modular joins. A sliding door exposes ownership and depth limits for a world-space projector.",
+      "version": 1,
+      "fingerprint": "2ef62e5604b4d9ca2804f55e95af5bdb024f9b11db6fec9cd27b681c2045019b",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The red marking sits within the area indicated by the projection frame on the same staggered brick courses. The wall profile remains unchanged.",
+      "version": 1,
+      "fingerprint": "d29771a805f3d17a3e9908ad098cd13b4150dae03b0fd51976deda4744d3ca3a",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The red cross spans several courses of stone. Mortar continues through both arms and rough stone grain remains visible at phone size.",
+      "version": 1,
+      "fingerprint": "2325232ab251be68cd518f1b6a21b141c5663bbc8b1c8a02a8cd0d9d5fa2acbe",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

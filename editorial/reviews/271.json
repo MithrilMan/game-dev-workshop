@@ -1,0 +1,27 @@
+{
+  "id": 271,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Three distinct stages of the sign request explain delayed detail. The nearby billboard and repeat traversal distinguish budget pressure from first-time delivery.",
+      "version": 1,
+      "fingerprint": "84752071a37eb2d0adb4c7c2656bcaee48b94d34f081dad9d0d5e8ddb5918888",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The uniform far sample gives way to coarse lettering and finally a readable INN sign. The five residency marks fill while the sign outline stays fixed.",
+      "version": 1,
+      "fingerprint": "2e9b06a50938a6bbce713b394ebcdb4890cedb37c375ef1f6e32d84085adc304",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Proximity replaces a uniform gray patch with increasingly detailed samples of an INN sign. The unchanged outline isolates texture data, while the lesson separates requested detail from available memory.",
+      "version": 1,
+      "fingerprint": "90da42399717653b3a2bb3d2e00fccceccd001956d1e534fb02ba5ea43181772",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

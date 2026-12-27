@@ -1,0 +1,27 @@
+{
+  "id": 255,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The button’s coordinate example makes direction conventions explicit. A moving sleeve and a reflected highlight show why a valid vector can still give unusable history.",
+      "version": 1,
+      "fingerprint": "b845159eb015629f8177b3cc804f198ab7057822033a42fa50614e50fceabfa2",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "No appreciable vector remains at zero motion. At maximum the arrow connects the same corner on the previous and current cube positions.",
+      "version": 1,
+      "fingerprint": "33bd305c0ec92aa5cf9418c028fbedc9a1a386be404797c465e09b4af3c46d1a",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Motion grows a vector between corresponding cube corners. The button example explains sign conventions and why geometry tracking alone cannot describe a moving glint.",
+      "version": 1,
+      "fingerprint": "80834ab1d756551797cc71357b6ae821970b05b5562d0dda9987b524d1ce14bd",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

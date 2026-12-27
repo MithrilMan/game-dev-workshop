@@ -1,0 +1,34 @@
+{
+  "id": 190,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Relates the authored cut density to structural scale and separates available pieces from release, interior materials and traversability.",
+      "version": 1,
+      "fingerprint": "0e534237be6f8433a0bec7e59589f99a89ac81c04904332fb6469ee1596332c0",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The stone retains its outline. The prepared network divides it into large outer pieces and four smaller cells around the marked impact.",
+      "version": 1,
+      "fingerprint": "8f709e373e7f721582e145851517a23b50e6f6459d923ba0b226318773dad8d8",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Bright angular seams cross the pillar above distinct detached blocks. The difference between attached and flying pieces survives at 320 px.",
+      "version": 1,
+      "fingerprint": "207c8fd1da9ab4cecc0cdaadd428f18a9c959f644a0f0c8feb6910f4b5b7e89e",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Increasing separation exposes the inner faces along the same slanted block seams visible on the intact wall.",
+      "version": 1,
+      "fingerprint": "722475607526e6c850dc1eb7fe6c0dba1ab1f8c31a64575681f3bff863d6666e",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

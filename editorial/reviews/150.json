@@ -1,0 +1,27 @@
+{
+  "id": 150,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Separates deformed surface correction from arm pose and diagnoses overlapping corrections with a circular reach.",
+      "version": 1,
+      "fingerprint": "65d45b123747d17d5330248abd5fb26f4211bba67913626f60db3bcbe4a2c2ff",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At minimum correction the outside of the elbow falls short of the cyan contour. At full correction it fills out while the elbow and wrist markers remain fixed.",
+      "version": 1,
+      "fingerprint": "915b03e635f42575aac1ad6d5cc81a84208ffdafedb1d30da2493601a61c757b",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Correction fills the bent sleeve without moving the wrist. The chapter describes the manual amount as a stand-in for a pose-driven adjustment and warns about overlapping shapes.",
+      "version": 1,
+      "fingerprint": "542f3fca6c87963471fee91185a78bf9887d51501fc3ee59e99d20c2e97b4222",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

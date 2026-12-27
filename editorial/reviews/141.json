@@ -1,0 +1,20 @@
+{
+  "id": 141,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Compares near and far texel scales numerically and uses forward and sideways motion to distinguish cascade seams from grid drift.",
+      "version": 1,
+      "fingerprint": "e4e9be51e0d93c81326de7bb092afbe9ed20b3681d66eae685755d9835d9c346",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The single grid has constant spacing. Three colored ranges show small square cells by the camera and progressively larger cells at distance.",
+      "version": 1,
+      "fingerprint": "eeb008a2a23873db59bab87f876d19f24068f577faeb9a0f9dcac7a3a5ce43a0",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

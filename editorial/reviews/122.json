@@ -1,0 +1,27 @@
+{
+  "id": 122,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Explains directional diffuse information and shows why a smooth transition at a doorway can become a leak behind a wall.",
+      "version": 1,
+      "fingerprint": "89555bcea57c1d6e1fe292407e0e9b85b3bb3e2025b74d79452f03ec16a3ad4d",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The sphere moves between the warm and cool probe groups, adopting the corresponding diffuse color at each end while all sample positions stay fixed.",
+      "version": 1,
+      "fingerprint": "581a5d4e69a319bdc092998fbb3c3fa157b0a7768816dacd0d003695f0388b55",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Object position mixes the two sets of diffuse samples. The chapter contrasts the simple color blend with directional probe data and highlights interpolation through walls.",
+      "version": 1,
+      "fingerprint": "4b127d4d10ebf67bce7ccae22d7f6ff29f7ea5c2aed870ddcb301c3a593f2058",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

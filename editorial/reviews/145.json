@@ -1,0 +1,20 @@
+{
+  "id": 145,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The swept-ball model explains the proxy, and the bench pose distinguishes limb grounding from crisp silhouette fidelity.",
+      "version": 1,
+      "fingerprint": "45b9bb465b40f504ba48e3642f42a57aef4ae959b65e468dc9a96ce3fca5c3b4",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Rounded limb proxies follow the figure’s pose. A diffuse patch beneath the feet shows the combined floor effect of the coarse body approximation.",
+      "version": 1,
+      "fingerprint": "0242e6dccfe7135a9863e81163ff7c788ae67df5f0d4b2db5a138cd692bb1914",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

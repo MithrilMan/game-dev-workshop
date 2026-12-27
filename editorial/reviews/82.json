@@ -1,0 +1,27 @@
+{
+  "id": 82,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The frame control follows one vertex address through time. A storage calculation and reordered mesh test explain costs and identity constraints.",
+      "version": 1,
+      "fingerprint": "39d6791ec39d5c21de7588a3da1bd7b1888b7464d9f61f69e026d3954ad0250b",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The selected row moves from the first to the last frame. Nine color-matched vertices keep their column order while their vertical offsets change.",
+      "version": 1,
+      "fingerprint": "2f4ad7e715e586c937aec9c1e481ea9cea2aafe787c08833e0b6c2611447407c",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Advancing Frame moves the highlighted row while each column keeps its vertex. The text explains that the diagram colors identify samples and that real clips need their own encoding.",
+      "version": 1,
+      "fingerprint": "9ee52bde1e6558e9a3cf83ea6d09183afe40f733fc13ef3a1d8cadb2c3358116",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

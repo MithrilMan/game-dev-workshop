@@ -1,0 +1,34 @@
+{
+  "id": 104,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The lamp and two observers distinguish scattering from absorption, while the checkerboard introduces the limit of single scattering.",
+      "version": 1,
+      "fingerprint": "15693b2da3b42ed05fb3f38974d3786d02b4f0983395ad1053236425f08c4e8b",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Clear water shows a straight beam at zero density. The denser beam adds lateral arrows beginning at the marked particle locations.",
+      "version": 1,
+      "fingerprint": "40437da608abb1278f7835f61b029c5b448ec2280fa604815fcf284ae051c463",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The bright cone remains visible between the submarine lamp and the statue. Flecks in the water are distinguishable from the lit cheek at 320 px.",
+      "version": 1,
+      "fingerprint": "788f07354b9d18cd8e3e58d6e5693ae344042f23ebb73d6ef150c6ca5ff351c0",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Density adds visible opportunities to redirect light. The tank and silt examples distinguish this single-event picture from repeated scattering in cloudy water.",
+      "version": 1,
+      "fingerprint": "9c672b8ab781ff9589d7995dad24c0941ca115ff9d7bd5c43169f1efacb85525",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

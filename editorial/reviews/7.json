@@ -1,0 +1,27 @@
+{
+  "id": 7,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Hatching on a sphere links line coverage to tone, while a ship changing size distinguishes screen-space stroke widths from attached patterns.",
+      "version": 1,
+      "fingerprint": "fb52bf4abfdaa54d0794e87787d0e961c827f553ee01b0fba426ae870d98583e",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The bright side has widely spaced ink lines that become dense on the lower right, preserving the light direction of the smooth sphere.",
+      "version": 1,
+      "fingerprint": "d027e6749947b536711b911d56f344a4a29a932040991219a4ebebae2d179d7a",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Parallel purple strokes are still distinguishable on the mountain, while the dome's heavier contour holds against the sky at phone size.",
+      "version": 1,
+      "fingerprint": "02122ef36f5c7742bbf42082422df2bd9c16f4b3ddcd06df215e88594b410778",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

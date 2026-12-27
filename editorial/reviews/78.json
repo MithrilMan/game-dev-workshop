@@ -1,0 +1,27 @@
+{
+  "id": 78,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Seed changes distinguish variable choices from guaranteed routes. A locked-door traversal and bridge constraint connect generation rules to playable outcomes.",
+      "version": 1,
+      "fingerprint": "0a2c94f5d23ba6e354a0c63f591eb2044d3a79a22cccec0c354577374640cc3a",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Changing seed moves the clusters of tree roots to match the new candidate points. The winding path and gold destination retain their positions.",
+      "version": 1,
+      "fingerprint": "e6a430da6be27b9b53e509c853901068fc8df57ee0468927a3b7716018fc85f9",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Different seeds rearrange the trees without moving the protected route. The bridge and lock examples show why a placement rule alone cannot validate a whole generated level.",
+      "version": 1,
+      "fingerprint": "c1cacdd8ba7510eea5a9765de953eb99fc2af73eec11b73287723097a5e516cc",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

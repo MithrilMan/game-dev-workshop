@@ -1,0 +1,27 @@
+{
+  "id": 68,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The yellow patch decodes a two-channel blend. A path width calculation and three-way junction connect scale, normalization and texture sampling.",
+      "version": 1,
+      "fingerprint": "65a061c4f8c56181e3daeed82f86f6049ae36f017327ef8ee15876c03b20ce83",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The irregular red, green and blue fields register with dirt, grass and stone in the second grid. Intermediate cells visibly mix the neighboring materials.",
+      "version": 1,
+      "fingerprint": "1b057208aef5c58ff8f80a0654c325cc229eb928e8a2c827151a0674599c8a2d",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Soil replaces grass along the winding band as width increases. The terrain silhouette stays fixed.",
+      "version": 1,
+      "fingerprint": "ea6ae562c97cf41f6d4f02839aae4b376fc9b417189eca90226a973147db30a8",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

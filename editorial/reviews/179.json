@@ -1,0 +1,20 @@
+{
+  "id": 179,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Connects the spacing illustration to the frequency meaning of blue noise and explains why temporal reuse needs additional sample variation.",
+      "version": 1,
+      "fingerprint": "e794eb42e282a14a53d79969c685ca3480409c1c8dfb18577e69def17a0f6f6c",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Both diagrams contain 88 points. Minimum spacing reduces the tight clumps and empty pockets visible in the independent sample pattern.",
+      "version": 1,
+      "fingerprint": "40e665ff4efba8a52b053090f0eeb11048da532e3213a2d782e976caee1b835b",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

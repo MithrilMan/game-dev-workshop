@@ -1,0 +1,20 @@
+{
+  "id": 233,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The split-tone experiment distinguishes a grade from a lighting change. A moving sleeve and a doorway cut show how shot matching can fail during play.",
+      "version": 1,
+      "fingerprint": "badb8cfef185cd2ddb72e2a9f0bae09e1d28a57d4a93e8dd9e057255d25961b8",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The right side turns the lit platform warm while shaded stone cools. At zero strength the seam is absent.",
+      "version": 1,
+      "fingerprint": "72dd27b8ba3675ecb59e6c0f03bd0071ed7aab0b46c169e63784e9db176416a1",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

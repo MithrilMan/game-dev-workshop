@@ -1,0 +1,27 @@
+{
+  "id": 229,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Moving a divider over the same stone identifies the spatial brightness mask. The split-screen and damage examples reveal how framing and falloff influence what is hidden.",
+      "version": 1,
+      "fingerprint": "bb1658cb5bc21f025c73442f67574114bfde5a15146f0ef3c7dd184b535b7140",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The folds around the central key remain purple while the fabric at all four corners falls to near black. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "version": 1,
+      "fingerprint": "4433f07fa9eb4e3b0dd65f9bc66977afc610371388ea9434dd8e6c20b7d70ed3",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The strongest setting darkens the lower right corner much more than the sword. The midpoint remains comparable with the original.",
+      "version": 1,
+      "fingerprint": "78e1ea99efd8f57b62b46a6cbd403b3ad2758854694bd75628e9aba67bd60cdd",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

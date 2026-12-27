@@ -1,0 +1,27 @@
+{
+  "id": 14,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The extrusion exercise diagnoses seams at split normals, explains why scale differs from local expansion and identifies limitations on internal strokes.",
+      "version": 1,
+      "fingerprint": "4cd559be58512464862a85e64cb851a18d0cf83bda277190784e423b7572ace4",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At zero the dark hull is hidden. At full extrusion the dark border surrounds the same turquoise hexagon without outlining its internal gem.",
+      "version": 1,
+      "fingerprint": "06071e8492566726cc119beca647d4f0f74a3ecb3654dd19064f9a7eaacf5c35",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Extrusion reveals just the extra shell coverage beyond the outer edge. The flat example is bounded by the discussion of split normals, concavities and painted seams.",
+      "version": 1,
+      "fingerprint": "e5ff7625259075ccd2f5f4a8680c9d38920100caddb0f78e83ad43c72f0fcee6",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

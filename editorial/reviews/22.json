@@ -1,0 +1,34 @@
+{
+  "id": 22,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A fixed-radius side-count experiment isolates shape error. The stag and barrel contrast structural simplification with a deliberately faceted look.",
+      "version": 1,
+      "fingerprint": "6bbc0c022b50aaabd50df214be63646718b825e50dde2896af7ebc9bd6ff446b",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At the lowest side count the reduced mesh is a diamond. As sides are added it approaches the reference circle while the individual facets remain visible.",
+      "version": 1,
+      "fingerprint": "701492bd0808b1df5bdf53ffb9bf692c92493f8bca66da1210429609ec825238",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The stag has clear flat facets from shoulder to throat and an angular antler silhouette that stays distinct against the sky at 320 px.",
+      "version": 1,
+      "fingerprint": "cd1c32054ccda59b3d6d39a65ab2675ef0a5b8c02e26c286c841c7b7b5375b1a",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Three sides form a triangular collar at minimum. More sides create a sequence of flat highlights around the rim.",
+      "version": 1,
+      "fingerprint": "dff2100511d9619d0e8993f413762dff466ab325ecf715042f1ef1931db7b10a",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

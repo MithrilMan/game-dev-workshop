@@ -1,0 +1,27 @@
+{
+  "id": 277,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Tracing a chair vertex through instance transforms explains which data is shared. An empty backstage camera distinguishes submission savings from visibility costs.",
+      "version": 1,
+      "fingerprint": "5ac2f840ee6db857fad94995b2da5ecf4778ef213acf63c044069cec5b3c5b57",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Five independent arrows become five branches from one mesh. The five destinations preserve their individual sizes and colors.",
+      "version": 1,
+      "fingerprint": "1f4d211bc1215ca0ec717a4ab7670c461f154590a1dbf64fd7656bfa4f00544b",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The minimum shows just two edge columns. Increasing the count fills the plinth while the readout identifies the shared crystal batch.",
+      "version": 1,
+      "fingerprint": "13cda6ef41780cb38dc64496cadaceb980c8a4a52b97fdaf61d27d5eaa416ac2",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

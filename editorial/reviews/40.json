@@ -1,0 +1,27 @@
+{
+  "id": 40,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A three-sample profile explains slope sign and scale. The label test distinguishes height derivatives, lighting directions and actual surface displacement.",
+      "version": 1,
+      "fingerprint": "46a8baa4c1ca3b3cc22619c5f4e0aa429636dc6c4e582f0bd50d747a9c665e95",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The cyan arrows lean left on rising sample runs, stand nearly upright around the crests and lean right on falling runs, separating slope from height.",
+      "version": 1,
+      "fingerprint": "5ccbe950fe4c4c1b2709b136fb1f18315f8fce025f8e85fa07f1d9b62424e4af",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "At zero the tile is blank. The relief at full strength visibly shades the slopes around each petal and leaves the center flat.",
+      "version": 1,
+      "fingerprint": "b575d85520a398619f0227aa7b1b5693a119ed75c7a4c96bcf66d1280ff5cb12",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

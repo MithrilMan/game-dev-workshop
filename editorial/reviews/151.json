@@ -1,0 +1,27 @@
+{
+  "id": 151,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Uses the independent blink and a spoken word to distinguish rig freedom, useful coupling and lip contact failures.",
+      "version": 1,
+      "fingerprint": "47f6e49233d55636ce48d7848710454dae32805e7e9c38a9cf3d6ab9fcfd0759",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The eyelid handles close the eyes between the two blink extremes. The mouth control and smile stay unchanged across that blink.",
+      "version": 1,
+      "fingerprint": "f3b3e796876bc713e051fcb9ddf574ae7a77f5459031b2e827253bc147cd7d4b",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Blink closes the eyelids without releasing the smile. The facial acting example explains why independent controls are useful while allowing natural coupling in a full rig.",
+      "version": 1,
+      "fingerprint": "6f1ed518596b6510b2699345ccefc71e19a2ac279c587d885e0db9892a8235ce",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

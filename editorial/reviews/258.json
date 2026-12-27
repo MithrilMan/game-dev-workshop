@@ -1,0 +1,27 @@
+{
+  "id": 258,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Two independently sampled views explain how variance differs from detail. A mirror edge and a reflected grille expose distinct limits of geometry-aware smoothing.",
+      "version": 1,
+      "fingerprint": "397a633d83ab3b09dbabc5f4f2b1b9656223979549d9f5e5e31e306e716e6b68",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Both noisy grids match at zero. At half and full suppression the disk becomes clearer without a luminous fringe. The caption identifies the simplified noise fade.",
+      "version": 1,
+      "fingerprint": "85ac57d1ce3cb6bdc0b29671233f4ea24db59f9e242a0e43cf39362cf0c44df7",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Noise suppression reduces variation while preserving the disk edge. The caption discloses the simulated fade and the reflected grille example explains why an actual filter may lose detail.",
+      "version": 1,
+      "fingerprint": "97dcc44ad0a18b9c74b1653b8e0e3b0b8d1a017ae1024a0ebb973321a53ea201",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

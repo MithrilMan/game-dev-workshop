@@ -1,0 +1,27 @@
+{
+  "id": 240,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Two gray cards with matching initial values illustrate local context. Tests at a narrow frame and moving window isolate spatial halos from temporal lag.",
+      "version": 1,
+      "fingerprint": "209af82f97d3148450eb038225ef95305fbb3973863a5ab534cb572cec032783",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Increasing interior gain brightens the wall and cube while leaving both halves of the tree outside the window unchanged.",
+      "version": 1,
+      "fingerprint": "52d1264e42e06157354dec92d76c86209c0946351ce7ea284de9371666f3ab8d",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Interior gain lifts the shaded cube independently of the tree outside. The lesson explains the idealized boundary and how actual neighborhoods can introduce halos.",
+      "version": 1,
+      "fingerprint": "d91b3162ff732f3f16a8a0c145d5d5467930b0440d89c1b38fb9acbf10864b3a",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

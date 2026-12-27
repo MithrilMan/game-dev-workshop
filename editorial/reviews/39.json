@@ -1,0 +1,27 @@
+{
+  "id": 39,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The normal-strength control is tied to a flat silhouette. A two-axis light sweep separates inverted green data from orientation and tangent-frame mismatches.",
+      "version": 1,
+      "fingerprint": "f07c0c7b7fcf45aae8d61ab16665c353f8962cb3a20c390d3291ad9fb7f6d872",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Parallel normals and a uniform strip become alternating tilts with matching red-channel shifts. Their bases stay on one flat line even at full strength.",
+      "version": 1,
+      "fingerprint": "715460bbb695dece1cf2f0b4aaf3c9a6a369c8286f1c509080e5962411f32a4c",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The sun becomes visible as the normal scale rises. Tilting the tile still exposes only a flat edge.",
+      "version": 1,
+      "fingerprint": "6aebcf02bf97da7d1119bac776829a73837abf706e35ba641fec9e007b713eb7",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

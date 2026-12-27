@@ -1,0 +1,20 @@
+{
+  "id": 203,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The arch exercise shows where a stencil comparison passes. A foreground guard and a second overlapping portal expose order and bit ownership constraints.",
+      "version": 1,
+      "fingerprint": "59727fc182f93eec7b94151530b6e5c35de43f36cb9adcf77597ff9349438927",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The tree and sun occupy the arch marked 1 while the surrounding brickwork stays visible. The top curve makes the clipping boundary easy to follow.",
+      "version": 1,
+      "fingerprint": "f7bd8dca29f1a7dd6ca2f838f2cf0f54fdd1a05cf53c9f804351ac79a01fc662",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

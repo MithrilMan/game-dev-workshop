@@ -1,0 +1,27 @@
+{
+  "id": 87,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A bounded distance example identifies the affected band. Two related thresholds generate an ember rim and expose the difference between field width and screen width.",
+      "version": 1,
+      "fingerprint": "caccfecf013dc9f4372cf3c65eae8ba8dd4fcb8ce51570829ba983b5f9e0aba5",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The smooth circular outline becomes irregular at full amplitude, but the center remains a continuous filled region with no added interior holes.",
+      "version": 1,
+      "fingerprint": "68fa9a9014cc5e776e4c0a428b855ebcb209ee007c7f7db3f250634fcfc11ee5",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Amplitude controls how deeply cuts enter the circular mask. The bounded radial example explains why this control alone cannot produce detached islands or holes in the center.",
+      "version": 1,
+      "fingerprint": "0afe7193573f8400d620807c1d1995c54bc2560e08e41b128a8762123fe6e2fe",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

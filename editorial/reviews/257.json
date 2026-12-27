@@ -1,0 +1,27 @@
+{
+  "id": 257,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The cube and paving examples distinguish locating old evidence from accepting it. A moving torch illustrates why geometrically aligned history can go stale.",
+      "version": 1,
+      "fingerprint": "a0933238554c86e38e08d519a0eadb793d36cf70048adcc3c9ae4d0871cf3089",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The sample stays put at zero displacement. At maximum the white marker reaches the moved cube while the amber silhouette identifies the old footprint.",
+      "version": 1,
+      "fingerprint": "286b564a61cca711348ad93cd7857b194b297930973935da2b61b9991ecc334f",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Displacement reveals an amber footprint as the sample follows the cube. The chapter contrasts newly uncovered pixels with valid geometric matches that can still have outdated lighting.",
+      "version": 1,
+      "fingerprint": "17cd94d00f2389f8cc11407a002aab6474c2a061e9f23281acad35cf70604231",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

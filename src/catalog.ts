@@ -1,3 +1,5 @@
+import { scenes } from './worlds/lessons'
+import { surfaces } from './surfaces'
 import { comparisons, comparisonPath } from './comparisons'
 import data from './generated.json'
 import sources from '../content/sources.json'
@@ -14,7 +16,7 @@ export const term = (id: number) => entries[id - 1]
 const examples = [112, 219, 197, 83, 172]
 export const interactive = [
   ...examples,
-  ...Object.keys(demos)
+  ...Object.keys({ ...demos, ...surfaces, ...scenes })
     .map(Number)
     .filter((n) => !examples.includes(n)),
 ].map(term)
@@ -41,7 +43,13 @@ export function page(path: string) {
     : (comparison?.title ??
       item?.title ??
       group?.name ??
-      (saved ? 'Bookmarks' : lab ? 'Effect labs' : path === indexPath ? 'All entries' : 'Page not found'))
+      (saved
+        ? 'Bookmarks'
+        : lab
+          ? 'Interactive labs'
+          : path === indexPath
+            ? 'All entries'
+            : 'Page not found'))
   const description =
     comparison?.question ??
     item?.intro ??

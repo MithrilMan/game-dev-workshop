@@ -1,0 +1,34 @@
+{
+  "id": 66,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The wind diagram distinguishes bend weight from gust phase. A marked field and tall reed show why rigid offsets cause sliding or stretch.",
+      "version": 1,
+      "fingerprint": "5c89aba390ff82eb4ec0df0dde2f3a9d522c17c4e61a54df48111623998587da",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The row starts upright and the gust curves the tips to the right by varying amounts. Every blade remains attached to its original position on the baseline.",
+      "version": 1,
+      "fingerprint": "3979e8b50621d073b42599d0b393e9a1598cb692fdec160231f05df291e28fa7",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The foreground grain heads sweep right in successive rows while lower stems curve up from below. Direction reads at phone width as a still pose.",
+      "version": 1,
+      "fingerprint": "1e720fdb2f70ea1cadee9aae801d58544dbc817cb67d3ba0d82fd4e08894f799",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Increasing Wind separates rooted bases from responsive tips. The chapter uses that pose to explain point weights, then identifies phase progression and stretching as further motion problems.",
+      "version": 1,
+      "fingerprint": "77aefecd60d7323c153e376f0eca2f41e53bb30984d2d17b228d821201a2a6ee",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 283,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A red rug distinguishes finding a ray hit from looking up its lighting. Independent camera rotation and door movement isolate missing representation from delayed light updates.",
+      "version": 1,
+      "fingerprint": "840b6cef987526a90aab199a9993f05ba99069637fae0650b638084d0cca11bc",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The pink termination at the viewport boundary becomes a cyan continuation to the offscreen tree. The on-screen portion of the trace stays unchanged.",
+      "version": 1,
+      "fingerprint": "4285ffda7f508461e22af135784fe28ae2c02065287c2639a1e3dfd51aa2f601",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

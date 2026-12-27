@@ -1,0 +1,27 @@
+{
+  "id": 173,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The equal-population spark test distinguishes birth rate from update workload and identifies the CPU illustration’s scope.",
+      "version": 1,
+      "fingerprint": "4f8877f894b46214b94beb3e3806c47e89a00db9d6f801e1ffc7f0b81f664c4b",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "All three records begin at zero. At one second their distances are 42, 84 and 126 pixels, exposing different speeds at the same age.",
+      "version": 1,
+      "fingerprint": "93b803f5cbacd49b946011e7e74271b3021f26cdd7a26257c472c422a3173453",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Holding emission at 240 and changing lifetime moves the estimate from 96 to 768. Longer flight paths become visible in the paused frame.",
+      "version": 1,
+      "fingerprint": "fabd7151e612a7c8f1531e13dfb490945167ddb0a21d4500211300c1900c394e",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

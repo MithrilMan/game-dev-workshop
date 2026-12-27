@@ -1,0 +1,27 @@
+{
+  "id": 43,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The flat triangle experiment distinguishes refinement from displacement, then tests adaptive subdivision with moving views and shared-edge constraints.",
+      "version": 1,
+      "fingerprint": "286012dc96d5e40408d4421c7eec23777e30f8d7fef0dea431e96073b99b98ff",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Starting from a few triangles, the second patch gains a fine regular lattice while all three corners match the original boundary.",
+      "version": 1,
+      "fingerprint": "2ddbc4e3c5c80a10a8f9ad10d4dc6eff604deacef2a344f0f3a26926d1f4f64d",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The coarse grid misses the thin rays. The dense grid reveals the sun and the CPU subdivision limit is stated.",
+      "version": 1,
+      "fingerprint": "6bb21ca824c8504dcbde1a8fdb1cab23e42f41d6003179453a537ca1c5ae7548",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

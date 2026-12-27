@@ -1,0 +1,34 @@
+{
+  "id": 73,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The variation control separates blade-scale repetition from large patches. Moving clouds and rotating sunlight distinguish a material variation from baked lighting.",
+      "version": 1,
+      "fingerprint": "fbdd8f7650745cc1f3f3efed4b2d6dc1d27dcefedce17281db23dff972856b3c",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The same rows of blades acquire large diagonal regions of warmer and cooler greens as variation increases. Blade spacing remains independent of the color pattern.",
+      "version": 1,
+      "fingerprint": "0f8c90c07f6fb368c12e65b1c6f328e4049349f8d990c29a1d9302d92988556e",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Green and gold fields remain distinct well beyond the windmill where blade detail is gone. Color grouping survives reduction to phone size.",
+      "version": 1,
+      "fingerprint": "5f52bdddb6544de0894497fb3efd979a1e69a0e8d49a00d970f7f623c794620b",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Variation changes broad groups of blade colors independently of their positions. The repeated flower example identifies the regular spacing a color mask alone cannot hide.",
+      "version": 1,
+      "fingerprint": "89da5eb4d41a2775702b06b39e69b0179b5f629333c33a35671119ba1ce0f71b",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

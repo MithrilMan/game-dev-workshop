@@ -1,0 +1,27 @@
+{
+  "id": 48,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A worked dust and chipped paint calculation connects masks with layer order. The wet varnish comparison separates area coverage from optical layering.",
+      "version": 1,
+      "fingerprint": "2a86f1643c710dfe256d6a1df07b043cb17cc13f1544a6d7c327f81b1b0ac983",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Gold dust crosses the jagged paint break and settles over both the purple coating and bare metal, making the layer order visible.",
+      "version": 1,
+      "fingerprint": "1f2baf170aba001706da49a7def9057fb0d799dbd2547589bf53d60ef75649a5",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Pale dust catches in the gold scrolls and a dark substrate appears under broken red paint on the lower right, both readable at phone size.",
+      "version": 1,
+      "fingerprint": "7c707106fa951d9b0ebebb3e13339a35d9080ffcdd37acbb3358ec4b58e52ff5",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

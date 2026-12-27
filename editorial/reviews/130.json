@@ -1,0 +1,20 @@
+{
+  "id": 130,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Distinguishes view-dependent source color from missing depth layers and contrasts two ways of losing a bounce.",
+      "version": 1,
+      "fingerprint": "2ed19c284e22810aa79941d209156985e2bd5d9b462b606c525f5e3951d54231",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The camera boundary excludes the violet wall in the second panel. The wall is still drawn but its bounce arrow and floor color vanish.",
+      "version": 1,
+      "fingerprint": "9635af0977e477469d7441dfa98289af576e52697801cdb8360afaf32be70663",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

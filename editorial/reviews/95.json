@@ -1,0 +1,34 @@
+{
+  "id": 95,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The index slider is distinguished from a numerical refraction solver. A pool step and parallel pane separate angle, path length and lateral displacement.",
+      "version": 1,
+      "fingerprint": "d2ddfe6d6da95591fa3763aa878abf475470e73379c8305c6a13dcc2057b7a1b",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At minimum contrast the path continues straight through the boundary. At maximum the lower ray turns toward the vertical normal and reaches the floor closer to it.",
+      "version": 1,
+      "fingerprint": "c384d14afc882db1c045d7307559e5e7bea2f3f2c978deae8084dd8827675dae",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The wand meets the bright waterline near the center of the glass, then continues on a slightly steeper diagonal below. Both segments remain traceable at 320 px.",
+      "version": 1,
+      "fingerprint": "e3f0418e241f3ae23bd647305c942d3ae32bb4e15e3861b83ecf544e2dfa0ee6",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Index contrast draws the transmitted ray toward the normal. The lesson identifies the fixed-angle sketch as schematic and explains what an exact Snell calculation requires.",
+      "version": 1,
+      "fingerprint": "300c432a2d37db046f9846e2a928e2308ebd8dc617d4b3d7e916d957191d9360",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

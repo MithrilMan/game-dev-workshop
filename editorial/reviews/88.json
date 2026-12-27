@@ -1,0 +1,34 @@
+{
+  "id": 88,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The rain control connects narrow highlights to a smoother surface. Local drying and a mixed-material street distinguish water supply from accumulated state.",
+      "version": 1,
+      "fingerprint": "29a7d360a6f4ab20bf24b691d96644fef4495e2a17225f5b0a1fcd75abf415b1",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The dry paving matches at zero coverage. The wet stones darken and develop short bright streaks while the reference keeps the original matte appearance.",
+      "version": 1,
+      "fingerprint": "540f121ca0a4b4e1c96c0c007ab92aeaa24d10cfb24cc6313e4e32249a68fca9",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "An amber lantern reflection extends toward the viewer through dark paving and breaks at the uneven pale dry strip on the right at 320 px.",
+      "version": 1,
+      "fingerprint": "0aa67f2f0211cfc10b16ed48eb3c1f2be12c3737f6150c2f2cc51148a7d829e1",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Increasing Rain coverage selects more stones for both darkening and narrow reflections. The chapter explains why actual reflected marks depend on view direction and local drying needs stored water.",
+      "version": 1,
+      "fingerprint": "71ad40442d7288a38042f88bbf33eb84b2d36159d533df403b6b26853b79511d",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

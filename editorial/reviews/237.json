@@ -1,0 +1,20 @@
+{
+  "id": 237,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A two-tool neutral ramp follows input, working and output transforms. The roughness map example separates scene color from numeric texture data.",
+      "version": 1,
+      "fingerprint": "0d6ca61ed060b4527707fb9fc22de8822e6f5c0fc93facef22a71c5661cd6e95",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Separate Log and Linear blocks feed a single ACES block before the display. The arrows make the shared stage explicit.",
+      "version": 1,
+      "fingerprint": "16a480a85778c703c321769e3a8f5e45133536033581da06c365f859f1d2eb03",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

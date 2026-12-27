@@ -1,0 +1,20 @@
+{
+  "id": 152,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Shows why partial marker observations need a solve and uses a planted step to distinguish capture, retargeting and smoothing errors.",
+      "version": 1,
+      "fingerprint": "2be211a4f54cdef22a3d9fec3fd81b330c2558618371fd35e60c376d856f4eac",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The same marker layout is visible before and after the skeleton fit. The head, hands, hips and feet meet their corresponding cyan points.",
+      "version": 1,
+      "fingerprint": "0a7a8c23dd1b472bd8b8f0a5a883e4faa335cf63456d33fdfc43edd1b048efee",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

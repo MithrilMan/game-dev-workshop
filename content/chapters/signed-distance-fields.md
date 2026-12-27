@@ -9,3 +9,15 @@ Color everything below zero as land. Change the cutoff to plus two and a two-met
 ## Where distance earns its name
 
 In empty space the distance to the nearest surface gives a conservative step for tracing a ray when the field is exact. A sampled grid, a warped shape or a combination of fields may lose that guarantee. An exaggerated estimate can skip a thin wall. A sign alone is enough for some masks, but a tracing algorithm needs to know how much it can trust the magnitude.
+
+## Move the shore past a stationary probe
+
+Return to the lab and place the probe just outside the white circle. Leave it there and increase Radius by ten units. The signed reading should fall by ten. If it started at plus four, it now reads minus six. The yellow segment shrinks to zero at the crossing and then grows again on the other side.
+
+Adjust Band without moving the probe. The highlighted strip changes width, but the reading stays the same. Radius changed the shape whose distance you asked for. Band changed which answers you chose to highlight.
+
+## When several answers point to the shore
+
+At the center of the island every point on the circular coast is equally near. The distance is perfectly well defined even though a unique direction towards the nearest shore no longer exists. A diagram can draw one valid segment there. A character using that direction to decide which way to swim may need an additional preference.
+
+The lab evaluates the circle directly. A stored field on a grid has a different limitation. A channel narrower than the spacing between samples can pass through the grid without any sample falling inside it. Interpolating the surrounding positive values then misses the channel entirely. Choose the grid spacing with the narrowest important opening in mind.

@@ -1,0 +1,34 @@
+{
+  "id": 211,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A sideways camera move distinguishes parallax from wind. The amber pickup exercise shows why particle size and contrast matter independently of count.",
+      "version": 1,
+      "fingerprint": "4951d0338f1df6c9f10943df664296c84c7e57ff328ec5045059e3b0de71a733",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Empty space gains gold flecks of several sizes across the trees, crate and sky. The background landmarks stay fixed at both limits.",
+      "version": 1,
+      "fingerprint": "bf1df849709489a97250c2a2563a249bf2e465c9adbb0d63ec078b60b35fe389",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Gold flecks remain individually visible in the central pool of light, well separated against dark trunks on either side. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "version": 1,
+      "fingerprint": "db19cbba8c37a0f5ae8708a9a0b72b265e84bfeb9868cfba2b043e571cbd1f35",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Particle count fills the quiet gaps in front of the trees. The collectible example makes density a readability decision and separates the static size cue from motion parallax.",
+      "version": 1,
+      "fingerprint": "92098e4f7e9cd90fabd4cdbb6445c39aa224f1ed960e2e67516c289b13cc7adc",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

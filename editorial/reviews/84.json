@@ -1,0 +1,27 @@
+{
+  "id": 84,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The coverage control distinguishes an advancing mask from global interpolation. A persistent ash trail explains world coordinates and the boundary with gameplay state.",
+      "version": 1,
+      "fingerprint": "3020e72060f43745ceedd5c3464bc05dc0fcc3690c2932472889f6d7b306ebcc",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "A cyan oval grows from nothing over the tiled ground, covering the central joints first while preserving the original tile layout underneath.",
+      "version": 1,
+      "fingerprint": "8ff646b07b38a46dab766e4f4fd5b16549843e4ac35a1e3dd1f103930dcc3e0e",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Snow retreats up the island as the shared thaw value rises. The observation distinguishes the mask from a heat simulation.",
+      "version": 1,
+      "fingerprint": "7f2e0e97216b67d229d13bb2f2f6ca1ad0ea5112947ffe80514a916dc0c99e2f",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

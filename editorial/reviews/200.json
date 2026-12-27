@@ -1,0 +1,27 @@
+{
+  "id": 200,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A doorway and a layered canopy expose the limits of single-ray tests, explain hysteresis and connect camera fading to gameplay information.",
+      "version": 1,
+      "fingerprint": "d41ea9149f6d4f73977069c2d74083dbbb64951e6c118f982d131b880bbd0aae",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The wall conceals the character at zero fade. At full fade it disappears over the character while both trees retain their original colors.",
+      "version": 1,
+      "fingerprint": "b4cb5be16f3cdb87505dd0af073e597f397f85630d40bd91c8f1b66eafd09cfa",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Fade removes the obstructing wall while keeping the tree line stable. The chapter separates exposing the hero to the camera from granting gameplay visibility and explains how to select the obstruction.",
+      "version": 1,
+      "fingerprint": "618a3277c1eaf690c9712377cf8e7982b4a7398b142973da2b037a11c1a38248",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

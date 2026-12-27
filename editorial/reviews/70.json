@@ -1,0 +1,27 @@
+{
+  "id": 70,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The vertical scale experiment distinguishes image values from elevation units. Worked examples separate horizontal sample spacing from finite height precision.",
+      "version": 1,
+      "fingerprint": "56df3769054beee9a98b187209d4758f04e1fa05766c316f2604721b3c2f7b9c",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At zero scale the cross-section stays level. At full scale its highest point corresponds to the brightest samples near the center of the unchanged strip.",
+      "version": 1,
+      "fingerprint": "b6a99a9a6a7c3fb3ee43cdbb24f587f4d17a5dcdba4ddbfc3006b625e5720379",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Four divisions collapse the island into broad planes. At the high end a second summit resolves under the wire grid.",
+      "version": 1,
+      "fingerprint": "2ab64cf46cf7041529e10456c91d398dd1529e62a4ad69b36dccb643bbf0d206",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -164,6 +164,7 @@
       const formats = {
         'Has a comparison': (r) => r.facts.comparisons.length,
         'With reading notes': (r) => r.facts.guidedSources,
+        'Unchecked link': (r) => r.facts.checkedLinks < r.facts.sourceCount,
         'Single source': (r) => r.facts.sourceCount === 1,
         'Multiple sources': (r) => r.facts.sourceCount > 1,
         'Missing chapter': (r) => !r.facts.sections,
@@ -215,7 +216,7 @@
                   r.facts.proseWords + ' words',
                   r.facts.sourceCount + (r.facts.sourceCount === 1 ? ' source' : ' sources'),
                   r.facts.sourceHosts + (r.facts.sourceHosts === 1 ? ' host' : ' hosts'),
-                  ...['diagram', 'slider', 'lab', 'materialLab', 'video', 'imagegen'].filter(
+                  ...['diagram', 'slider', 'lab', 'materialLab', 'sceneLab', 'video', 'imagegen'].filter(
                     (k) => r.facts[k],
                   ),
                 ].join(' · '),
@@ -233,7 +234,22 @@
                 ),
               )
             }
-            for (const v of ['sources/single', 'chapters/missing', 'schema/migrate'])
+            list.append(create('dt', 'Destination checks · separate from editorial review'))
+            for (const { title, url, check } of r.sourceLinks) {
+              const anchor = create('a', title)
+              anchor.href = url
+              anchor.rel = 'noreferrer'
+              anchor.target = '_blank'
+              const note = create(
+                'dd',
+                check
+                  ? check.checked + (check.method === 'http' ? ' · HTTP 200 · ' : ' · web index · ')
+                  : 'Unchecked · ',
+              )
+              note.append(anchor)
+              list.append(note)
+            }
+            for (const v of ['links/unchecked', 'sources/single', 'chapters/missing', 'schema/migrate'])
               if (r.backlog.includes(v)) tags.append(create('li', v, v.split('/')[1]))
             const link = create('a', 'Inspect on local server ↗')
             link.href = 'http://127.0.0.1:4173' + r.path

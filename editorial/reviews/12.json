@@ -1,0 +1,34 @@
+{
+  "id": 12,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A catchlight size experiment connects recognition to pupil coverage. A blinking eye separates decorative sparkle from a surface highlight.",
+      "version": 1,
+      "fingerprint": "fe68f46557a3da04416956c9dcbda4dfc1cc187d615dc91e26af7f6e356d78ca",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Against a fixed soft catchlight the four-point glint grows from a small sparkle to a bold graphic mark spanning the iris.",
+      "version": 1,
+      "fingerprint": "bea5e72ea831e5cf105a174c2b0521177c97c670b1bcde3caec6aa4cfa2008e9",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "A large four-point white star fills the dark pupil and remains distinct from the smaller glint in the amber iris at phone width.",
+      "version": 1,
+      "fingerprint": "a26d8c9f1eae38eae808f372093591d856a5f9abf7f60c0a5c611a3fe56a928a",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Varying a four-point glint against a stable pupil demonstrates the balance between a readable symbol and an unobstructed eye. The portrait comparison makes scale part of that judgment.",
+      "version": 1,
+      "fingerprint": "4cbdc2edadc9fe2201a394c1688b728c84951143073c8d4577c302d02e1fb45c",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

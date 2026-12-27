@@ -1,0 +1,27 @@
+{
+  "id": 10,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The reader traces fixed coordinates across a changing ramp. A comparison of signed and clamped inputs explains how one strip can produce different shadow detail.",
+      "version": 1,
+      "fingerprint": "085207bfa1dafaf6c282856fe9f9862f1312d0d6e332cdd7e9d0e1477298333d",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The first threshold moves from the start to just before the final orange band. The arrow and sampled strip stay aligned across both views.",
+      "version": 1,
+      "fingerprint": "74675177e5e5c4bc02610f1a38ee42bbdf5d5b47fcbdf5faa548ac0df5e6c017",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Sweeping the first threshold past one fixed position changes its sampled color while distant positions retain theirs. The lesson identifies the shader's input range as a separate choice.",
+      "version": 1,
+      "fingerprint": "6e92894a244c74636bca845447dd6826f7321d07ee46a9f9f44835bfef45a46f",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 3,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The Bands experiment distinguishes quantization from deliberate grouping. An archway and a shared brightness histogram illustrate why location matters.",
+      "version": 1,
+      "fingerprint": "f36d01fd822d5c17a0e890ce42483d07292d818d773428c546d0836c01a15e98",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "With two bands the pedestal merges into the brightest steps. Restoring nine recovers midtones without changing the source view.",
+      "version": 1,
+      "fingerprint": "25cb259c8b724a78ffe872144d4eb62e148aae0edffa3044b9b44a1998eeb2f3",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

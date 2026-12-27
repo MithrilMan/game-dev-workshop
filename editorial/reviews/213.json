@@ -1,0 +1,27 @@
+{
+  "id": 213,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The three-cell thought experiment distinguishes light falling on fog from transmission to the viewer. Grid range and temporal lag receive separate diagnostics.",
+      "version": 1,
+      "fingerprint": "90c0a4421a6f0a9bf92b7671e15dd9695c4b095cf614c5611b79a8ccf95930f8",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At zero weight the blocker sits within a continuous bright cone. At full weight a dark wedge widens behind the same blocker, leaving lit fog beside it.",
+      "version": 1,
+      "fingerprint": "328ae26644f94621ae6b2556329c85e23e95a0aecd1271f51534eecb69b92e65",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Shadow weight darkens a wedge under the obstacle. Imagining a second lamp in that wedge distinguishes reduced illumination from a hole in the density.",
+      "version": 1,
+      "fingerprint": "72f948b607cad5640e0ff192bdcf0d34cb05d83d3a5747b526bb670465efa724",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 253,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The two drawing orders produce the same nearest surface. The glass and wall example explains why depth reads, writes and visualized brightness need separate interpretations.",
+      "version": 1,
+      "fingerprint": "ccc4867cda8dfa15fd9a335cd51d605f20dbe491c66d9d87b2b89881a6fc5b55",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Depth bands preserve the tree, crate and ridge outlines. The foreground crate is brightest and the farther trunk has the same value as its branches.",
+      "version": 1,
+      "fingerprint": "3044abf2579ed055819bc28c51baa8c14ac0d1f85605561c6070f45f58ab2b6a",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

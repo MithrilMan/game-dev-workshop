@@ -1,0 +1,20 @@
+{
+  "id": 264,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The 1080p-to-2160p count separates the number of input pixels from reconstruction quality. A corner reveal and moving sparks explain history rejection in TSR.",
+      "version": 1,
+      "fingerprint": "21f90683eaea51c32a852813b51f068d7130b8fe66c3a7af0389f5e0ec76f9ed",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The coarse staircase becomes a much finer diagonal on the output grid, which the caption explicitly identifies as a sample-density example.",
+      "version": 1,
+      "fingerprint": "e1573c6756149ea5bc553a748399c5b7188d6d30dc4bf5536efd643909e763b2",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": 187,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Uses isolated receiver tests to separate emission, light and image bloom, followed by a light-lifetime check for visible popping.",
+      "version": 1,
+      "fingerprint": "887fc09a71b5f9400c953f1b76daf28ab0238e0bc32c82cbbd2ae0a037bf19e4",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The wall starts uniformly dark behind the specks. At full power only the four larger particles contribute amber patches to the wall.",
+      "version": 1,
+      "fingerprint": "17173937f116bc8523c01ca40cca4f8ed191ecd14e4890d859898fe9097ad992",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Three floating points line up with three separate pools of cyan, gold and cyan light. The pools remain visible on the stone at 320 px.",
+      "version": 1,
+      "fingerprint": "4bbc8fbd49e095ecc687b0dabb2289cb1200d6968de7e81e72cd729345f7b044",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Light power reveals local wall illumination around selected embers. The wall-only test distinguishes a few attached lights from the larger population of visible sparks.",
+      "version": 1,
+      "fingerprint": "776648e5d9761931b6492134e7c6c3d2b7464474268ee8faf9f38d7c0d7e1398",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

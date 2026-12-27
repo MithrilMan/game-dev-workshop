@@ -1,0 +1,20 @@
+{
+  "id": 180,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Explains reverse sampling with a ten-pixel shift and connects the two sine offsets and clamped edges to the actual temple lab.",
+      "version": 1,
+      "fingerprint": "8eca0c61bcb0ac14fed6ddbb521a16af7df2cd14fd55ce6c6ca5509c34b293a4",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "At zero amplitude the straight steps match. At maximum the same edges curve repeatedly on the right, with a two-wave approximation identified.",
+      "version": 1,
+      "fingerprint": "f8c842b2f9b808405406f495f6abbd66aee60c296792d98f0ebac9d821673761",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

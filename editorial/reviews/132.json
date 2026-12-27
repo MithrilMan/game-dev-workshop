@@ -1,0 +1,27 @@
+{
+  "id": 132,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The camera path connects the floor to the wall and lamp. Reversing it explains the flow of light. Additional bounces and more samples solve different problems.",
+      "version": 1,
+      "fingerprint": "af65cb17a9b2520d01e6aa6db32ccad9819f01a1cdd45d492ec8caec500ca04c",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The single path runs from the viewer to the floor, wall face and lamp. More paths vary both surface hits without passing through the wall.",
+      "version": 1,
+      "fingerprint": "5f14113898ad6773b6049841abb614be7719f45d17dab290f18727d84b2995f1",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Increasing Paths produces more estimates at the same bounce count. The chapter separates averaging away noise from allowing enough bounces to reach a dark corner.",
+      "version": 1,
+      "fingerprint": "4c739591620993f05f4049378e1780631fc451774e05afbca46b58f55a6e0af9",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

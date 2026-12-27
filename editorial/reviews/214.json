@@ -1,0 +1,27 @@
+{
+  "id": 214,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A half-density example distinguishes altitude falloff from accumulated transmission. Two landmarks and a layered skyline pin down what a single curve can express.",
+      "version": 1,
+      "fingerprint": "1a7044e97a6012e5d8eff1de3ef34aa2fa2356133eb44a4bb3d551c33bfba0ae",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The zero-falloff bars are identical across views. At maximum falloff the floor bar keeps its original length while higher bars shorten rapidly.",
+      "version": 1,
+      "fingerprint": "784f5b0e696e6e12832ba6c39feaa077672ebae8d3627aa07da9822a53920a4b",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Falloff changes the upper bars without changing the base density. The path-length example explains why these plotted densities alone cannot give a pixel brightness.",
+      "version": 1,
+      "fingerprint": "0b6e41a91f8f2d5eeb4885ad71e95e1ff79dd99611d001c55ca9eb66af2e76d1",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 162,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Separates strip curvature from painted flow and tests how the layer arrangement survives filtering at distance.",
+      "version": 1,
+      "fingerprint": "b19524e63121f940fe5e155152954cb41146c9e96888d6ed015166b10824be1f",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The same overlapping curved strips carry multiple fine strand marks. Their shared curvature shows how a few cards imply a fuller lock.",
+      "version": 1,
+      "fingerprint": "167e65dab5fa7f0f4ac50eb76e7185aa16707c6ea13eb31c63fc8629dcfb9b08",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

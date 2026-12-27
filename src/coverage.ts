@@ -1,3 +1,4 @@
+import { scenes } from './worlds/lessons'
 import { readings, video, type Term } from './catalog'
 import { plates } from './illustrations'
 import { demos } from './demos'
@@ -12,9 +13,11 @@ export function coverage(t: Term) {
     slider: !!p?.control,
     lab: !!demos[id],
     materialLab: !!surfaces[id],
+    sceneLab: !!scenes[id],
+    three: !!(surfaces[id] || scenes[id]),
     art: !!t.study,
     video: !!video[id],
-    interactive: !!(p?.control || demos[id] || surfaces[id]),
+    interactive: !!(p?.control || demos[id] || surfaces[id] || scenes[id]),
     imagegen: !!t.study,
     comparisons: comparisons.filter((c) => c.ids.includes(id) || c.overview === id).map((c) => c.slug),
     guidedSources: sources.filter((s) => s.guide).length,

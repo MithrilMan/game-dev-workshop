@@ -1,0 +1,27 @@
+{
+  "id": 64,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The jittered stamps reveal which lattice cues persist. Overlapping leaf images explain stable priority and the difference between texture patterns and scene placement.",
+      "version": 1,
+      "fingerprint": "c7b05437520995d77afbebc8bbef3e9ab5f1e0fa4b5ace93d4e142a6faf7de3a",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The two arrays coincide at zero jitter. Maximum jitter changes the green stamps' sizes and orientations, with the cyan dot making rotations legible.",
+      "version": 1,
+      "fingerprint": "38a248871cf7e9c7f77767669c8526a64f2bc376d84c0a6006eebe17b0d506eb",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Jitter varies the orientation, size and position of repeated stamps while traces of the row layout persist. The chapter makes residual structure and neighbor overlap explicit.",
+      "version": 1,
+      "fingerprint": "7d313ac0e0ba2671c1d355a2acf45b2a42c42d900c5aac47d5922f1069fb4ba8",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

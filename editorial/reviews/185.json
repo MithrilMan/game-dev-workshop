@@ -1,0 +1,34 @@
+{
+  "id": 185,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Connects the grid’s returning dots to a displacement field and uses a width-speed calculation to distinguish visual and gameplay timing.",
+      "version": 1,
+      "fingerprint": "21ea6c39cb1ede15b782f434ca23ed132b3c5ca849d8a28e9acedc2d0867927b",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The front expands from the center to the outer grid. Amber points move outward near that front and the inner grid returns to regular spacing.",
+      "version": 1,
+      "fingerprint": "83d7543c288431006f70b16d8ae09d28991f1985009d3728a31786261a68c887",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "A complete dust ring encloses a broad patch of bare ground around the small central crater. The gap stays visible at 320 px.",
+      "version": 1,
+      "fingerprint": "a90242a2292c55aa2d53c3b3fabd8beb82063cd5af167ca0ad5d49f6a4aa5368",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Wave time sends a displacement band over individual dots and releases them afterward. The prose separates this visual return from irreversible movement of debris.",
+      "version": 1,
+      "fingerprint": "bba4dc1e3cea5c5fc109c6b38962b5bc00a884aa81569e46136db743082e8305",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

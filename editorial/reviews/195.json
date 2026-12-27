@@ -1,0 +1,27 @@
+{
+  "id": 195,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The wave experiment separates offset magnitude from vertex spacing. A displaced walkway illustrates why render bounds and actual collision require separate checks.",
+      "version": 1,
+      "fingerprint": "a6059a9327e497807984ab351382e6cdba6eadc8fb6e378d780246a4f4da3225",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Both strips coincide at zero offset. At full offset the vertex dots crest above the unchanged flat band and vertical guides show each displacement.",
+      "version": 1,
+      "fingerprint": "1d132056863cd583184e4e39aef2b4fcb317a5f7b1b5769f2bf4af5d6cda831b",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Vertex offset raises the same set of points relative to the old bounds. The fence-post example explains why this cannot add mesh samples or automatically move collision geometry.",
+      "version": 1,
+      "fingerprint": "f8243546590aa641100f74ac18b1d0d09f3e7da99372f1e983475640a981e4f8",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

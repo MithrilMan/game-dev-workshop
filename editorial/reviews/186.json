@@ -1,0 +1,27 @@
+{
+  "id": 186,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Shows why an occluded stripe can stay blue under a second lamp and uses a moving headlamp to test projection scale and coordinates.",
+      "version": 1,
+      "fingerprint": "f4ab4e4d0085d8a9fb94b6dceead879cac3fcd6dea3019052ece04c58d37e1e8",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The lamp and cone remain fixed. Six mask marks correspond to six dark gaps in the previously continuous illuminated strip.",
+      "version": 1,
+      "fingerprint": "aed14261dd65a917af8f13886e63c08ecc0bafc8aef525c52b5cedd063150fec",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The bright radial pattern changes direction at the wall and stretches across the floor. Individual projected petals remain readable on a phone.",
+      "version": 1,
+      "fingerprint": "44443d8117773cc8827e6a70d3cd46b501604e7d5660268840a2b298ea91ab69",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

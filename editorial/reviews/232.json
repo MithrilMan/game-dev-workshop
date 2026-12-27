@@ -1,0 +1,27 @@
+{
+  "id": 232,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The three-patch calculation compares clipping and compression. The torch example separates exposure from the choice of display curve.",
+      "version": 1,
+      "fingerprint": "7e7f5e65aac2954b2127b0f73508195e61520a034321ca1a2b0176b8114bad28",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The clipped reference has a single white plateau. The compressed side keeps visible steps over a longer interval as the curve changes, with no gaps between the bars.",
+      "version": 1,
+      "fingerprint": "3a9cf4f57ef48aaa7b2e1718e1aab0fe17d88314d94f69d6b2bea066adabe8ee",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Compression reallocates contrast across the ramp as the reference whites remain clipped. The chapter identifies its numerical example as one possible curve and explains what a prior cutoff permanently removes.",
+      "version": 1,
+      "fingerprint": "2e949457509623978ed8429878b6bf6c042433a1f2849b358a969784a44843ef",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

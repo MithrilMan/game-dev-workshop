@@ -18,23 +18,23 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "At 200 sparks per second the estimate changed from 200 to 400 when lifetime doubled. Both keyboard ranges, the paused state and the CPU disclosure were inspected.",
+      "reason": "With emission fixed at 200 per second, doubling lifetime from one to two seconds changes the live estimate from 200 to 400 on both viewport sizes. The note identifies CPU simulation.",
       "version": 1,
-      "fingerprint": "85bed232cf49035cdb62d57c4b38c9f8d3726c986570bc9f911545d2b321f4a4",
+      "fingerprint": "dec1c2fb530bd6222ca58cbb2b6a6125caa59732e6dab8e3de9b8a04202e2c9a",
       "reviewed": "2026-12-27"
     },
     "sources": {
       "status": "verified",
-      "reason": "Godot documents particle amount and lifetime. The Niagara scalability discussion explains simulation trade-offs. VFXDoc describes the general particle system.",
+      "reason": "Godot documents amount and lifetime. VFXDoc describes a particle’s life and Niagara’s scalability guide discusses CPU and GPU trade-offs.",
       "version": 1,
-      "fingerprint": "d320360e2936518bd81166efd366e9b8014545412f64a9275bdc6319a7a3ed93",
+      "fingerprint": "611e8be74d302666e8399e1bcdc3ba6e1be534e6ddd3aa4059d8e44b45a0936e",
       "reviewed": "2026-12-27"
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "The count is exposed as a live status and reduced motion starts paused. Listen to rapid slider changes with a screen reader to check announcement frequency.",
+      "reason": "Reduced motion opens the scene paused. The count changes with lifetime. Check live announcement frequency during repeated key presses with a screen reader.",
       "version": 1,
-      "fingerprint": "82edba003b10947631e48ae449c18ed6fa1a98691ee1ef9e6cf07a45cb14a73d",
+      "fingerprint": "7f5c35286ff4bb13bbc18c1c81a08841f30c0ec8e5a522ce4377696f14634a3f",
       "reviewed": "2026-12-27"
     }
   }

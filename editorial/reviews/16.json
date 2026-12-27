@@ -1,0 +1,20 @@
+{
+  "id": 16,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The emblem experiment distinguishes depth, normals and identity. A numerical near/far comparison explains threshold choice and which side gets the ink.",
+      "version": 1,
+      "fingerprint": "946acc749d72303c6fa4efbd6b8c3df371d55babbf04f36fb479f7ab920ae0be",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The central diamond disappears entirely from the depth-edge view, leaving a single rectangle at the door boundary.",
+      "version": 1,
+      "fingerprint": "8f5d7b37e560830f3c266a38f06971400108fe7bb993616a857b2ec445db0671",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -51,19 +51,24 @@ const sky = (b: boolean) =>
   rect(0, 0, 240, 140, b ? '#754d80' : '#4878ae', 0) + lamp(169, b ? 84 : 34, 16, O) + hill(100, D)
 const axes = path('M25 14V118H219', S, 1)
 const levels = (fn: (x: number) => number) =>
-  loop(32, (i) => rect(20 + i * 6.28, 33, 6.4, 74, color(fn(i / 31)), 0))
+  '<g shape-rendering="crispEdges">' +
+  loop(20, (i) => rect(20 + i * 10, 33, 10, 74, color(fn(i / 19)), 0)) +
+  '</g>'
 const marks = (offset = 0) => loop(7, (i) => tree(26 + i * 32 - offset, 110, 0.8, i % 2 ? S : V))
 const windowScene = (gain: number, light: number) =>
   rect(12, 13, 216, 114, color(0.14 * gain)) +
   rect(83, 22, 74, 74, color(light)) +
   tree(116, 91, 1.4, color(light * 0.56)) +
   box(47, 97, 0.88, color(0.27 * gain))
-const crack = path('M74 22L124 55 162 16M124 55L97 82 114 119M97 82L58 75M124 55L183 80', B, 3)
+const crack =
+  path('M74 22L124 55 162 16M124 55L97 82 114 119M97 82L58 75M124 55L183 80', B, 3) +
+  path('M103 41L139 40 146 64 113 66Z', B, 2)
+const blades = (p: number) => 3 + Math.round(6 * p)
 export const camera: Plates = {
   190: pic(
     'Intact stone',
     'Prepared fracture lines',
-    'The fracture network is authored before impact. Narrower cells concentrate around the weak point.',
+    'The fracture network is authored before impact. Follow the seams that meet at the marked impact point.',
     (b) => rect(58, 18, 125, 102, S, 4) + (b ? crack + dot(124, 55, 7, O, 2) : ''),
   ),
   191: pic(
@@ -87,7 +92,7 @@ export const camera: Plates = {
       floor +
       group(
         95 + (b ? 72 * p : 0),
-        84 - (b ? 42 * sin(p * pi) : 0),
+        84 - (b ? 34 * sin(p * pi) : 0),
         rect(-32, -32, 64, 64, V) + dot(16, -15, 6, B),
         1,
         b ? 90 * p : 0,
@@ -102,9 +107,9 @@ export const camera: Plates = {
     (b, p) =>
       floor +
       loop(b ? 49 : 5, (i) => {
-        const t = b ? p : 0.58
+        const t = p
         return poly(
-          118 + t * (noise(i) - 0.5) * 202,
+          118 + t * (noise(i) - 0.5) * (i < 5 ? 116 : 202),
           107 - t * (1 - t) * 346 * noise(i + 9),
           i < 5 ? 9 : 2 + noise(i) * 2,
           5,
@@ -186,7 +191,9 @@ export const camera: Plates = {
     'A changing fraction of the foreground fragments is discarded. Every surviving fragment is still opaque.',
     (b, p) =>
       actor(120, 122, 1.7, O) +
-      grid(24, 16, (x, y, i) => (b && noise(i) < p ? '' : rect(44 + x * 6.4, 20 + y * 6.4, 6.5, 6.5, V, 0))),
+      '<g shape-rendering="crispEdges">' +
+      grid(24, 16, (x, y, i) => (b && noise(i) < p ? '' : rect(36 + x * 7, 14 + y * 7, 7, 7, V, 0))) +
+      '</g>',
     'Discard fraction',
   ),
   202: pic(
@@ -240,7 +247,7 @@ export const camera: Plates = {
   207: pic(
     'Empty clearing',
     'Local mist',
-    'Only the region near the crate fills with mist. Distant trees stay clear.',
+    'Mist gathers around the crate. As the bank widens it reaches the trees, leaving the sky clear.',
     (b, p) => ruins() + (b ? alpha(0.67, soft(11, oval(120, 89, p * 88, 34, W))) : ''),
     'Volume radius',
   ),
@@ -256,14 +263,14 @@ export const camera: Plates = {
     'Radial streaks',
     'Streaks follow lines from the sun through the gaps between branches.',
     (b, p) =>
-      lamp(98, 18) +
-      loop(6, (i) => tree(20 + i * 40, 108, (i % 3) * 0.51 + 1, S)) +
+      lamp(120, 14) +
       (b
         ? alpha(
             p,
-            loop(5, (i) => solid('M98 18L' + i * 51 + ' 133h17Z', '#ffdb8166')),
+            loop(5, (i) => solid('M120 14L' + (i * 55 + 2) + ' 133h16Z', '#ffdb8166')),
           )
-        : ''),
+        : '') +
+      loop(6, (i) => tree(20 + i * 40, 108, 1 + (i % 2) * 0.25, S)),
     'Shaft intensity',
   ),
   210: pic(
@@ -272,9 +279,9 @@ export const camera: Plates = {
     'Move the cloud and follow its offset shadow on the ground below.',
     (b, p) =>
       hill(93, G) +
-      tree(54, 91, 1.08) +
+      tree(54, 121, 1.08) +
       clouds(43 + 113 * p, 42, 1) +
-      (b ? alpha(0.52, soft(5, oval(69 + 113 * p, 106, 47, 10, D))) : ''),
+      (b ? alpha(0.52, soft(4, oval(69 + 113 * p, 121, 43, 7, D))) : ''),
     'Cloud position',
   ),
   211: pic(
@@ -316,9 +323,9 @@ export const camera: Plates = {
   214: pic(
     'Constant density',
     'Exponential falloff',
-    'The thickness of each band shows density at that height. Higher falloff leaves mist close to the floor.',
+    'The length of each band shows density at that height. Higher falloff leaves mist close to the floor.',
     (b, p) =>
-      floor + loop(15, (i) => rect(23, 110 - i * 6.6, b ? 188 * Math.exp(-i * 0.38 * p) : 92, 4.4, C, 1)),
+      floor + loop(15, (i) => rect(23, 110 - i * 6.6, b ? 188 * Math.exp(-i * 0.38 * p) : 188, 4.4, C, 1)),
     'Falloff',
   ),
   215: pic(
@@ -342,9 +349,9 @@ export const camera: Plates = {
     'Blue light scatters out of the direct beam more strongly. The distant source looks warmer.',
     (b) =>
       lamp(32, 64) +
-      loop(3, (i) => line(48, 64 + i * 6, 205, 64 + i * 6, [P, G, b ? D : '#5895fc'][i], 3)) +
+      loop(3, (i) => line(48, 64 + i * 6, b ? 205 : 115, 64 + i * 6, [P, G, b ? D : '#5895fc'][i], 3)) +
       (b ? loop(6, (i) => arrow(62 + i * 22, 75, 81 + i * 22, i % 2 ? 111 : 29, '#5895fc')) : '') +
-      dot(209, 70, 12, b ? O : W),
+      dot(b ? 209 : 119, 70, 12, b ? O : W),
   ),
   217: pic(
     'Isotropic',
@@ -354,7 +361,7 @@ export const camera: Plates = {
       arrow(15, 70, 98, 70, O) +
       loop(28, (i) => {
         const a = (i * pi) / 14,
-          r = b ? 11 + 84 * Math.pow((1 + cos(a)) / 2, 1 + p * 7) : 49
+          r = b ? 49 + p * (84 * Math.pow((1 + cos(a)) / 2, 1 + p * 7) - 38) : 49
         return line(105, 70, 105 + r * cos(a), 70 + r * sin(a), C, 1.5)
       }) +
       dot(105, 70, 5, W),
@@ -371,13 +378,13 @@ export const camera: Plates = {
         ? loop(3, (i) =>
             solid(
               'M' +
-                (75 + 41 * i) +
+                (63 + 53 * i) +
                 ' 42l' +
                 (i * 35 - 35) +
                 ' 81h' +
                 32 * p +
                 'L' +
-                (75 + 41 * i + 9 * p) +
+                (63 + 53 * i + 9 * p) +
                 ' 42Z',
               '#ffdf9a77',
             ),
@@ -397,12 +404,13 @@ export const camera: Plates = {
             24 + noise(i) * 192,
             23 + noise(i + 55) * 96,
             8 + 14 * noise(i + 12),
-            b ? 3 + Math.round(6 * p) : 36,
+            b ? blades(p) : 36,
             [O, C, V][i % 3],
           ),
         ),
       ),
     'Blade count',
+    (p) => String(blades(p)),
   ),
   221: pic(
     'Short shutter',
@@ -427,8 +435,8 @@ export const camera: Plates = {
     'Scrub the impact. The entire scene oscillates relative to the stationary crosshair and then settles.',
     (b, p) =>
       group(
-        b ? 27 * sin(p * 27) * Math.exp(-p * 1.6) : 0,
-        b ? 20 * cos(p * 21) * Math.exp(-p * 1.8) : 0,
+        b ? 27 * sin(p * 27) * (1 - p) * Math.exp(-p) : 0,
+        b ? 20 * cos(p * 21) * (1 - p) * Math.exp(-p) : 0,
         ruins(),
       ) + path('M106 68H134M120 54V82', W, 2),
     'Time after hit',
@@ -620,7 +628,7 @@ export const camera: Plates = {
     (b) =>
       path('M30 118L111 17 194 118Z', W, 1.5, D) +
       loop(7, (i) =>
-        group(112, 81, dot((b ? 26 : 83) * cos(i * 0.9), (b ? 24 : 60) * sin(i * 0.9), 6, hue(i * 51))),
+        group(112, 81, dot((b ? 26 : 95) * cos(i * 0.9), (b ? 24 : 53) * sin(i * 0.9), 6, hue(i * 51))),
       ),
   ),
 }

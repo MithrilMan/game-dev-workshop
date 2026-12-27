@@ -1,0 +1,27 @@
+{
+  "id": 118,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Uses the violet wall to connect color and projected area with a tabletop reflector experiment for shaded faces.",
+      "version": 1,
+      "fingerprint": "9c942f1443ba79a7648eaffaa21222471724ca6421e82c6654c9e9a98cdddb07",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The floor patch is amber on the direct route and violet after a detour via the wall. Both arrows end at the same floor point.",
+      "version": 1,
+      "fingerprint": "d40b052a8f41ae42fd6f43194da4652e2398b7be9a1d3727848961a5ad40b0cb",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The wall directly above the sunlit carpet picks up red which fades toward the top. The white window frame offers a useful comparison at phone size.",
+      "version": 1,
+      "fingerprint": "aeb7148118ea8f16c1d6d1e5eace1842c0aec2472194b2451f5b3a080c4d3adc",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

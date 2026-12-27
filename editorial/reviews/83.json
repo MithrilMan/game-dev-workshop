@@ -1,0 +1,20 @@
+{
+  "id": 83,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The lab experiment predicts a signed change of ten units while the probe stays still. A narrow submerged channel distinguishes continuous distance from stored samples.",
+      "version": 1,
+      "fingerprint": "b245a6ef94bcc26f5a6bf192ce5b62dda52b5e6ef35f965aecfb8f83e44d5402",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Changing the radius from 32 to 112 reduces the distance by 80 units at the same external probe. The boundary and sign are labeled.",
+      "version": 1,
+      "fingerprint": "908e53171464e023ddead0ed0ee45d5c7b4b6c29bfcf824c47cdfba6c976ace6",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

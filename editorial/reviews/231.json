@@ -1,0 +1,27 @@
+{
+  "id": 231,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The glare sweep isolates a fixed texture from moving illumination. Timing across a camera cut shows how a lens effect contributes to the identity of a viewpoint.",
+      "version": 1,
+      "fingerprint": "1edb16a6d40d582c54cda430a9d99e505c86ef4c6ef0fb3b681ba091d7e030bc",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Only the view with lens dirt shows bright rings near the source. The cluster by the left light fades when the source reaches the right.",
+      "version": 1,
+      "fingerprint": "066f720a5b454771a5ad1f27e110de33a25cd51c33ff9b220b4b2fc727a71470",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Following Glare position reveals a fixed spot pattern that fades with distance from the source. The chapter contrasts this glare-dependent mask with opaque mud that can hide the track in overcast light.",
+      "version": 1,
+      "fingerprint": "762320909a93f150f4ef00deb38b10d9ed2e91950559640063047cfb5960d40a",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 123,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Distinguishes stored surface lighting from position and orientation in the volume, with a stairway test and explicit three-dimensional cost.",
+      "version": 1,
+      "fingerprint": "1f51c6cee4846db57c74b62d1d41d26652ed3a227fa60823b29f2204e21d3be7",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The same staircase appears under both grids. The extra amber samples hug the stair profile while distant cells keep their coarse spacing.",
+      "version": 1,
+      "fingerprint": "5cc610ee11c022a64d112b2728fa9ffebc51283076d15c3c762fd986e3a2d9b8",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

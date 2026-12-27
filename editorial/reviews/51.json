@@ -1,0 +1,34 @@
+{
+  "id": 51,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The beam and stacked tinted panes separate interface reflection from material absorption. A background grid distinguishes displacement from loss of sharpness.",
+      "version": 1,
+      "fingerprint": "6e176c7e93792228272b3a0320c2980f140e345df52fd1cacc9fdf3592b0baca",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "No beam emerges at zero transmission. As the transmitted fraction rises the five outgoing paths brighten while the opaque reference stops every beam.",
+      "version": 1,
+      "fingerprint": "6205522d71234bded6beaadbaa30062e3e8178b593631283a756920d74211b3c",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Crisp tower edges and orange sky inside the pane contrast with the bright blue landscape outside at phone width.",
+      "version": 1,
+      "fingerprint": "fbbc38414aed125acd17a77d7dff5623bc699ee7d962bfc0d81291f6e1bae24c",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Varying Transmission changes how much of each beam emerges at the far side. The lesson explicitly leaves repeated internal reflections and wavelength-dependent absorption outside the simplified beam.",
+      "version": 1,
+      "fingerprint": "c38f0d22034c4079666eebb423cedd7a8e1bc77aa89e952e9c0122064284fb58",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

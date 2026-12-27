@@ -1,0 +1,27 @@
+{
+  "id": 32,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A four-sprite layout separates padding from edge extrusion. UV remapping and wrapping explain why packing behaves differently from separate textures.",
+      "version": 1,
+      "fingerprint": "b1d8b4281fe1ae4e81ef52629aa1dd55892ed1e87d0cc470e64c6c87c45dc093",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "All four sprite shapes retain their scale inside one shared frame. Increasing padding opens gutters between neighboring cells without cropping the sprites.",
+      "version": 1,
+      "fingerprint": "144dd983a4622bdb32001b7318ba490f60fcf576741ff1de6b96fa63df1c4833",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Increasing padding moves each sprite's interior rectangle within the sheet. The lesson distinguishes space reserved by the packer from repeated edge pixels needed during filtering.",
+      "version": 1,
+      "fingerprint": "300789540a945a974794199547c50036c376a1176bd4310f94c915e92cd0dcd8",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

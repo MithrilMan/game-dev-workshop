@@ -1,0 +1,34 @@
+{
+  "id": 178,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Constructs a cell boundary with the perpendicular bisector, then separates seed identity, distance and edge signals with a tile example.",
+      "version": 1,
+      "fingerprint": "ecd241ab86103a3b1e3d77943fd641c79aec19b15887d797bcf9acab39601fce",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Moving the amber seed toward the center shifts its shared borders. The other seed markers stay fixed and the colored cells track their nearest samples.",
+      "version": 1,
+      "fingerprint": "79372de2eeb2296a4de060a29be4363109fc3009f50557871d680a2ca89f9cf4",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Dark branching cracks enclose distinct irregular clay cells at phone size. The caption frames the clay as a visual analogy.",
+      "version": 1,
+      "fingerprint": "7f9c1a731d47e47ec466331277eaa503b65750b33c4858d77cd95131d836109b",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Seed position shifts boundaries and can abruptly change the owner of a fixed cell. The perpendicular bisector example explains the nearest-distance rule and incomplete searches.",
+      "version": 1,
+      "fingerprint": "3bb2201ff8e33e3158755052b84fb53c832631b5e78901a30a798b8139163d19",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

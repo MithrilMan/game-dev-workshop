@@ -1,0 +1,27 @@
+{
+  "id": 8,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The sphere example works through a numerical threshold and explains why a cast shadow or second lamp can break the intended two-tone design.",
+      "version": 1,
+      "fingerprint": "8e1149bcf34ef2e3ca6f80c2f3234870fa5c92809380dc034dfbbe5d17c973ca",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The top-left highlight, broad midtone and dark lower rim keep the smooth sphere's lighting direction while replacing gradients with three flat regions.",
+      "version": 1,
+      "fingerprint": "5624d79c9af9666c282d8a063b66f71d71121885072210193c30e1ac1b25bb7a",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "At 320 px a single dark wedge follows the jaw across the neck with a distinct hard edge, separating the two planes.",
+      "version": 1,
+      "fingerprint": "c69c5f719c59028db6815314d4a487997d71d78084f21944dd6c5950ef062fd0",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

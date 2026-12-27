@@ -1,0 +1,27 @@
+{
+  "id": 134,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Numerical wall angles establish the horizon rule and the wall-versus-post example distinguishes angular and radial sampling gaps.",
+      "version": 1,
+      "fingerprint": "9ac423805a1f7a96848ccaa8c7f872d478eed3070eef1a5248cab946491da066",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The distant ridge sets the horizon at minimum height. Raising the near ridge shifts the limiting slope toward the observer.",
+      "version": 1,
+      "fingerprint": "bfac9114ede0161a5c63493117289fa5d7f5d13634145170db40da642e8b0000",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Raising the near ridge changes which line sets the horizon. The two-wall calculation explains the role of angle, then discusses thin blockers missed by coarse stepping.",
+      "version": 1,
+      "fingerprint": "9a4bfa42148f83f96b113e2d0c6347d46597779ea75689ed683e2eb3c0bfcc4e",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -45,8 +45,8 @@ const arm = (a: number, c = V, w = 10) =>
   dot(114, 81, 6, C)
 const face = (smile: number, eyes = 1) =>
   dot(120, 68, 49, '#9277d5') +
-  oval(100, 58, 5, eyes * 9, B) +
-  oval(140, 58, 5, eyes * 9, B) +
+  oval(100, 58, 5, 1 + eyes * 8, B) +
+  oval(140, 58, 5, 1 + eyes * 8, B) +
   path('M98 85Q120 ' + (85 + 24 * smile) + ' 142 85', B, 5)
 const rig = (x: number, y: number, a: number, c = V) =>
   group(
@@ -70,7 +70,7 @@ export const motion: Plates = {
   147: pic(
     'Parent at rest',
     'Rotate parent bone',
-    'The elbow and wrist inherit shoulder rotation. The wrist keeps its angle relative to the forearm.',
+    'The elbow and wrist inherit shoulder rotation. The angle between the two bones stays fixed.',
     (b, p) =>
       group(
         54,
@@ -111,27 +111,28 @@ export const motion: Plates = {
     'Smile weight',
   ),
   150: pic(
-    'Collapsed inside bend',
+    'Pinched elbow',
     'Volume correction',
     'A pose-linked adjustment restores the missing volume around the elbow.',
-    (b, p) => arm(68, V, 23) + (b ? dot(115, 82, 12 + 7 * p, V) + path('M98 93Q124 115 131 72', C, 2) : ''),
+    (b, p) =>
+      arm(68, V, 23) +
+      (b ? dot(115, 82, 11 + 7 * p, V) + path('M98 93Q124 115 131 72', C, 2) + dot(114, 81, 6, C) : ''),
     'Correction',
   ),
   151: pic(
-    'Eye and jaw controls',
+    'Eye and mouth controls',
     'Blink and smile',
     'Independent control handles drive eyelid closure and lip curvature.',
     (b, p) =>
       face(b ? 0.7 : 0, b ? 1 - p : 1) +
-      loop(4, (i) =>
-        dot(i < 2 ? 100 + 40 * i : 98 + (i - 2) * 44, i < 2 ? 47 + (b ? p * 10 : 0) : 85, 3.8, C),
-      ),
+      loop(2, (i) => dot(100 + 40 * i, 46 + (b ? p * 7 : 0), 3.8, C)) +
+      dot(120, b ? 94 : 85, 3.8, C),
     'Blink',
   ),
   152: pic(
     'Tracked markers',
     'Reconstructed joints',
-    'The recorded points locate head, shoulders, hips and feet. Connecting them recovers the pose.',
+    'The recorded points locate the head, hands, hips and feet. Fitting a skeleton estimates the pose.',
     (b) =>
       (b ? rig(120, 115, 13, S) : '') +
       [
@@ -194,7 +195,7 @@ export const motion: Plates = {
     'Whole body reach',
     'The feet stay pinned while the hips and shoulders shift toward the same goal.',
     (b, p) => {
-      const a = b ? p * 32 : 0
+      const a = b ? p * 36 : 0
       return (
         ground +
         target(190, 33) +
@@ -216,7 +217,8 @@ export const motion: Plates = {
     'The right ankle rises to the stair. Bending the knee maintains ground contact.',
     (b) =>
       path('M18 113H117V84H220', S, 5) +
-      path('M81 109L92 69 115 41 143 66 158 ' + (b ? 79 : 109), V, 8) +
+      path('M81 109L92 69 115 41 ' + (b ? '152 34 158 79' : '143 66 158 109'), V, 8) +
+      dot(b ? 152 : 143, b ? 34 : 66, 4, O) +
       line(157, b ? 79 : 109, 175, b ? 79 : 109, b ? C : P, 6) +
       arrow(177, 37, 177, 76, O),
   ),
@@ -315,17 +317,20 @@ export const motion: Plates = {
     'Release',
     'The arm draws behind the shoulder before swinging forward. Scrub the release to check the silhouette.',
     (b, p) =>
-      actor(108, 115, 1.4) +
-      group(108, 63, line(0, 0, 65, 0, O, 8) + dot(65, 0, 7, C), 1, b ? 193 + 164 * p : 193),
+      dot(108, 47, 13, V) +
+      rect(108, 43, 13, 6, B) +
+      rect(96, 61, 25, 32, V, 7) +
+      path('M101 68L83 84 92 95M104 88L87 117M115 88L132 117', V, 9) +
+      group(115, 70, line(0, 0, 59, 0, O, 8) + dot(59, 0, 7, C), 1, b ? 193 + 164 * p : 193),
     'Release phase',
   ),
   164: pic(
     'Warning begins',
     'Approaching impact',
-    'The inner ring grows until it matches the fixed damage radius. A character outside remains safe.',
+    'The inner fill grows until it matches the fixed damage radius. A character outside remains safe.',
     (b, p) =>
       oval(98, 86, 68, 32, R, 2) +
-      alpha(0.4, oval(98, 86, 68 * (b ? p : 0.1), 32 * (b ? p : 0.1), P)) +
+      (b ? alpha(0.4, oval(98, 86, 68 * p, 32 * p, P)) : '') +
       actor(188, 89, 0.94, C),
     'Countdown',
   ),
@@ -368,6 +373,7 @@ export const motion: Plates = {
       )
     },
     'Samples',
+    (p) => String(3 + Math.floor(p * 18)),
   ),
   168: pic(
     'Flat sprites',
@@ -387,9 +393,9 @@ export const motion: Plates = {
   169: pic(
     'Animation atlas',
     'Selected frame',
-    'Age picks one cell from the sprite sheet. The burst expands and fades through the sequence.',
+    'Age picks one cell from the sprite sheet. The ring expands and thins as the central spark shrinks.',
     (b, p) => {
-      const n = Math.round(p * 7),
+      const n = Math.min(7, Math.floor(p * 8)),
         frame = (f: number) =>
           rect(-21, -21, 42, 42, n === f ? V : D) +
           dot(0, 0, 3 + f * 2, O, 5 - f * 0.55) +
@@ -418,15 +424,16 @@ export const motion: Plates = {
         return (
           line(22, y, 171, y, D, 3) +
           spark(x, y) +
-          text(200, y + 4, Math.round((x - 33) * 10) / 10 + ' px', W, 10)
+          text(202, y - 2, Math.round((x - 33) * 10) / 10 + ' px', W, 11) +
+          text(202, y + 11, (b ? p : 0).toFixed(2) + ' s', C, 10)
         )
       }),
     'Elapsed time',
   ),
   174: pic(
     'Incoming velocity',
-    'Damped bounce',
-    'The horizontal component stays fixed while the vertical component reverses and loses energy.',
+    'Outgoing velocity',
+    'The horizontal component stays fixed. Restitution sets the fraction of vertical speed returned, from none to a full rebound.',
     (b, p) =>
       ground +
       arrow(49, 31, 116, 110, O, 3) +
@@ -441,12 +448,12 @@ export const motion: Plates = {
     (b) =>
       grid(10, 5, (i, j) => {
         const x = 25 + i * 21,
-          y = 24 + j * 23
-        return i === 5 && j === 2
-          ? arrow(x, y, x + 12, y - 11, O, 3)
-          : b
-            ? arrow(x, y, x + 14 * cos(j * 0.5 + i * 0.38), y - 13 * sin(j * 0.5 + i * 0.38), C, 1.6)
-            : dot(x, y, 1.8, D)
+          y = 24 + j * 23,
+          a = j * 0.5 + i * 0.38 - 2.2,
+          selected = i === 5 && j === 2
+        return b || selected
+          ? arrow(x, y, x + 14 * cos(a), y - 13 * sin(a), selected ? O : C, selected ? 3 : 1.6)
+          : dot(x, y, 1.8, D)
       }),
   ),
   176: pic(
@@ -500,7 +507,9 @@ export const motion: Plates = {
               42,
               22,
               (x, y) => {
-                const ds = pts.map(([a, d]) => Math.hypot(18 + x * 5 - a, 15 + y * 5 - d))
+                const u = 16 + ((x + 0.5) * 208) / 42,
+                  v = 14 + ((y + 0.5) * 112) / 22,
+                  ds = pts.map(([a, d]) => Math.hypot(u - a, v - d))
                 return colors[ds.indexOf(Math.min(...ds))]
               },
               0,
@@ -519,11 +528,13 @@ export const motion: Plates = {
   181: pic(
     'Cartesian grid',
     'Radius and angle',
-    'Vertical strips wrap into spokes and horizontal rows become concentric rings.',
+    'Each column becomes a spoke. Follow the highlighted column to its spoke and the horizontal rows to concentric rings.',
     (b) =>
       b
         ? loop(7, (i) => dot(120, 70, 7 + i * 8, V, 1.2)) +
-          loop(14, (i) => group(120, 70, line(0, 0, 0, -56, C, 1.4), 1, (i * 360) / 14))
+          loop(14, (i) =>
+            group(120, 70, line(0, 0, 0, -56, i === 5 ? C : S, i === 5 ? 3 : 1.4), 1, (i * 360) / 14),
+          )
         : grid(14, 7, (i, j) => rect(20 + i * 14, 22 + j * 14, 12, 12, i === 5 ? C : V)),
   ),
   182: pic(
@@ -534,7 +545,7 @@ export const motion: Plates = {
       line(16, 93, 224, 93, S, 3) +
       loop(69, (i) =>
         alpha(
-          b ? Math.min(1, (69 - i) / (65 * p + 1)) : 0.96,
+          b ? Math.min(1, (69 - i) / (65 * p + 1)) : 1,
           line(
             120 - Math.sqrt(48 ** 2 - (i - 48) ** 2),
             24 + i,
@@ -637,16 +648,11 @@ export const motion: Plates = {
     'Each layer stores a different cross-section. The highlighted index selects the depth to sample.',
     (b, p) => {
       const n = Math.round(5 * p)
-      return loop(6, (i) =>
-        group(
-          82 + 14 * i,
-          95 - i * 11,
-          alpha(
-            b && i === n ? 1 : 0.42,
-            solid('M-55 0L0 -24 55 0 0 24Z', i === n ? V : D) + oval(0, 0, 14 + 15 * sin(i * 0.6), 9, C),
-          ),
-        ),
-      )
+      const slice = (i: number) =>
+        solid('M-55 0L0 -24 55 0 0 24Z', i === n ? V : D) + oval(0, 0, 14 + 15 * sin(i * 0.6), 9, C)
+      return b
+        ? group(120, 70, slice(n), 1.75)
+        : loop(6, (i) => group(82 + 14 * i, 95 - i * 11, alpha(i === n ? 1 : 0.32, slice(i))))
     },
     'Slice index',
   ),

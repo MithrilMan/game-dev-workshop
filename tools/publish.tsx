@@ -44,6 +44,14 @@ for (const [from, to] of Object.entries(redirects)) {
 }
 const shell = readFileSync('dist/index.html', 'utf8')
 const escape = (s: string) => s.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;')
+function lessons(items: typeof entries) {
+  const chapters = Object.fromEntries(items.map((t) => [t.id, t.chapters]))
+  return (
+    '<script id="lessons" type="application/json">' +
+    JSON.stringify(chapters).replaceAll('<', '\\u003c') +
+    '</script>'
+  )
+}
 const list = []
 for (const path of [...routes, '/404/']) {
   const { item, title, description } = page(path)
@@ -53,6 +61,7 @@ for (const path of [...routes, '/404/']) {
   )
   const noindex = [savedPath, '/404/'].includes(path)
   const meta = [
+    item ? lessons([item]) : '',
     '<title>' + name + '</title>',
     '<meta name="description" content="' + escape(description) + '">',
     '<meta property="og:title" content="' + name + '">',
@@ -114,7 +123,10 @@ if (base)
 copyFileSync('node_modules/three/LICENSE', 'dist/three-LICENSE.txt')
 for (const family of ['inter', 'space-grotesk'])
   copyFileSync('node_modules/@fontsource-variable/' + family + '/LICENSE', 'dist/' + family + '-LICENSE.txt')
-writeFileSync('dist/offline.html', shell.replace('</head>', '<meta name="robots" content="noindex"></head>'))
+writeFileSync(
+  'dist/offline.html',
+  shell.replace('</head>', () => lessons(entries) + '<meta name="robots" content="noindex"></head>'),
+)
 const assets = [
   '/offline.html',
   '/mark.svg',

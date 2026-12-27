@@ -1,0 +1,27 @@
+{
+  "id": 189,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Uses changing cross sections to explain interpolation and contrasts a continuous third coordinate with discrete texture-array layer selection.",
+      "version": 1,
+      "fingerprint": "cd05e76ba9cab2ca805c7c7304f42b55bcff2a38e43deb82ec7a34049158a899",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The selected layer moves from the bottom to the top of the volume. Its isolated cross section broadens through the middle and narrows again at the far end.",
+      "version": 1,
+      "fingerprint": "fd862c7aff03ff35c4f416d665eeb3582ba3afaaf2a0ce354de9da4036a9c67b",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Slice index selects a single cross section from the stack. The sphere example explains how adjacent samples describe depth and why interpolation cannot recreate unstored cavities.",
+      "version": 1,
+      "fingerprint": "ddccf43761069959726623c827c04ab252adbc516e1b7dfd87eb098f280e227f",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": 102,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Distinguishes intersection, hit shading and sampling variance with an occluding cart and the roughness experiment.",
+      "version": 1,
+      "fingerprint": "8dac67c9bee4b002963dd015b3adda1b2459c4b0a5ae78bc873f8620323bc638",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "One floor hit sends a single mirror ray at zero roughness. At full roughness a fan reaches different points along the same bar.",
+      "version": 1,
+      "fingerprint": "4fde8bc6a326f1aa07b43da185034d479decdf3b888ecce535c8d94a3234357d",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Roughness separates the hit points from one floor pixel. The sign example connects that spread to noisy sampling and separates finding a hit from evaluating its color.",
+      "version": 1,
+      "fingerprint": "35147d1e29c5b9acccb7b9fc763b42dc0e46852bdfbb5aae9cf8e4c0ca52b1ac",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

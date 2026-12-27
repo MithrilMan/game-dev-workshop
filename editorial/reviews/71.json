@@ -1,0 +1,20 @@
+{
+  "id": 71,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A three-tile field separates spatial continuity from a shared seed. Coordinate slicing and origin shifts clarify the limits of world anchoring.",
+      "version": 1,
+      "fingerprint": "2bc04fe3d9aec96b979ca7c54ee66b3a7b956b1627ba041ad209808903df518b",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Three identical local traces restart at the vertical guides. The world trace carries its slope and position across the guides without restarting the pattern.",
+      "version": 1,
+      "fingerprint": "fc7efcf17d9ab9dcca65767199e6ae8c6ac89c7ce129fbe7c03bd210ac8419c7",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

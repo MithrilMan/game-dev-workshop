@@ -1,0 +1,34 @@
+{
+  "id": 220,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The blade-count comparison links a single defocused light to the aperture and explains how overlapping points change the character of a blurred background.",
+      "version": 1,
+      "fingerprint": "36daacb89a3a38d88c3e0713c9d5bc4a6137a25dde5892bb4ef1752072a1f25d",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The same arrangement of soft disks becomes triangles at the low end and many-sided polygons at the high end. The larger teal and amber patches make the count legible.",
+      "version": 1,
+      "fingerprint": "1e8ad27ebaef8d42fbba6fdf8209e90a11e2e3ccbe41056111c9566a7f1ca3b2",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The sharp jewel contrasts with overlapping golden polygons. The revised caption and lesson no longer imply that every highlight has six sides.",
+      "version": 1,
+      "fingerprint": "ae7f0ca3344e78f85de700185ba7bb0425d899e32c9365233a29b90fadd70c4e",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Stepping Blade count through the range reveals discrete changes from triangles to nearly round polygons. The caption asks readers to count corners and the chapter separates straight blades from brightness and lens-edge clipping.",
+      "version": 1,
+      "fingerprint": "232c5b89fc9b3221383007dc440f59c2b29cab2072f12d074de267efa2544ec2",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

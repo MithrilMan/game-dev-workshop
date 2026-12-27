@@ -1,0 +1,27 @@
+{
+  "id": 260,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A four-sample tally explains the ideal linear resolve. The cable and cutout leaf show which edges standard geometric coverage can miss.",
+      "version": 1,
+      "fingerprint": "38626092975ce47f9dc4441b3439748663405e54895813ec64dc54c2ca448550",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Four samples lie inside the low-setting triangle. At the opposite limit two lie inside even though the single center sample misses it.",
+      "version": 1,
+      "fingerprint": "369430743859471cc6c42d0a1cec2c6994d5d9f4389cb12f7230abfede1d3514",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Edge position lets the reader count covered dots and compare the fraction with one center test. The chapter describes the enlarged equal-weight example and the limits of real sample patterns on thin geometry.",
+      "version": 1,
+      "fingerprint": "0169ca70b893a54e515879761be1fc40395dc782d562cc6d53493f64eec39521",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

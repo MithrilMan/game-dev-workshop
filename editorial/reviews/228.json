@@ -1,0 +1,20 @@
+{
+  "id": 228,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The radial-offset experiment separates apparent fringe width from source pigmentation. The account distinguishes lateral aberration from wavelength-dependent focus.",
+      "version": 1,
+      "fingerprint": "27b0125a0b4179f287383c3e6459af104360ccbdf4bf20e28b4441cdf00da055",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "At large offsets the edges by the stairs split into colors while the central sword stays aligned. The note names the two displaced channels.",
+      "version": 1,
+      "fingerprint": "b3d2f9fde6aca1d2f7fe5da564696bfcabd87f05581d78be75636f77a798b2b3",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

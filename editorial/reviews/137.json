@@ -1,0 +1,20 @@
+{
+  "id": 137,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Interprets the diagram’s circles as clearance estimates relative to a widening cone and diagnoses a coarse lattice representation.",
+      "version": 1,
+      "fingerprint": "5c23923d55d7a78792952f52404a4486cc689f83e3341033ff79e832eabdc1e4",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The first clearance circle touches the post, inner circles meet the roof and the outer ones clear its corner. Corresponding sky arrows stop only under the roof.",
+      "version": 1,
+      "fingerprint": "5c7bba12606495d5e163a3cb75563f44c511a9985997bcc78e091e010e597720",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

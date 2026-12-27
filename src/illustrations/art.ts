@@ -59,19 +59,21 @@ const ball = (flat: boolean) =>
   flat
     ? dot(120, 70, 53, '#432d74') + oval(111, 61, 44, 43, V) + oval(96, 42, 19, 12, '#dac8ff')
     : sphere(120, 70, 53, V, 0.8)
-const mesh = (n: number) =>
-  loop(n, (i) =>
-    group(
+const mesh = (n: number, teeth = false) => {
+  const radius = (i: number) => (teeth && i % 4 < 2 ? 44 : 55)
+  const angle = (2 * pi) / n
+  return loop(n, (i) => {
+    const r = radius(i + 1)
+    return group(
       120,
       70,
-      solid(
-        'M0 0L0 -55 ' + 55 * sin((2 * pi) / n) + ' ' + -55 * cos((2 * pi) / n) + 'Z',
-        i % 2 ? V : '#8667dc',
-      ) + line(0, 0, 0, -55, D, 1),
+      solid(`M0 0L0 ${-radius(i)} ${r * sin(angle)} ${-r * cos(angle)}Z`, i % 2 ? V : '#8667dc') +
+        line(0, 0, 0, -radius(i), D, 1),
       1,
       (i * 360) / n,
-    ),
-  )
+    )
+  })
+}
 const bevel = (w: number) =>
   solid('M38 115V45H' + (185 - w) + 'L185 ' + (45 + w) + 'V115Z', '#7460bf') +
   path('M38 45H' + (185 - w) + 'L185 ' + (45 + w) + 'V115', V, 4) +
@@ -86,7 +88,7 @@ export const art: Plates = {
       floor +
       dot(120, 33, 12, O) +
       (b
-        ? solid('M120 16L152 82 110 67 85 81Z', C) + path('M117 65L91 112M127 63L153 110', C, 9)
+        ? solid('M120 46L152 82 110 67 85 81Z', C) + path('M117 65L91 112M127 63L153 110', C, 9)
         : rect(78, 47, 84, 46, V, 6) + rect(86, 87, 27, 27, V) + rect(127, 87, 27, 27, V)) +
       rect(111, 30, 18, 5, B),
   ),
@@ -195,18 +197,29 @@ export const art: Plates = {
       solid('M35 72Q120 -15 205 72Q120 157 35 72', W) +
       dot(120, 72, 39, V) +
       dot(120, 72, 24, B) +
-      (b ? star(102, 53, 1 + 1.5 * p, W) : soft(5, dot(102, 53, 10, W))),
+      (b ? star(102, 53, 0.8 + p, W) : soft(5, dot(102, 53, 10, W))),
     'Glint size',
   ),
   13: pic(
-    'View direction',
+    'Sphere in cross-section',
     'Grazing rim',
-    'The center faces the camera. The sides glow where the viewing angle becomes shallow.',
+    'Gold sight lines meet the surface. Where the cyan normals turn away from the viewer, the rim brightens.',
     (b, p) =>
-      sphere(120, 70, 51, D, 0.1) +
-      (b
-        ? loop(12, (i) => alpha((12 - i) / 12, dot(120, 70, 51 - i * (1.9 - 1.6 * p), C, 2)))
-        : loop(3, (i) => arrow(94 + 26 * i, 74, 94 + 26 * i, 36, i === 1 ? W : V))),
+      b
+        ? sphere(120, 70, 51, D, 0.1) +
+          loop(12, (i) => alpha((12 - i) / 12, dot(120, 70, 51 - i * (1.9 - 1.6 * p), C, 2)))
+        : dot(145, 70, 44, D) +
+          loop(3, (i) => {
+            const a = (i - 1) * 1.23
+            const x = 145 - 44 * cos(a),
+              y = 70 + 44 * sin(a)
+            return (
+              line(145, 70, x, y, S, 1) +
+              arrow(24, y, x, y, O) +
+              arrow(x, y, x - 24 * cos(a), y + 24 * sin(a), C) +
+              dot(x, y, 2.5, W)
+            )
+          }),
     'Rim tightness',
   ),
   14: pic(
@@ -278,18 +291,25 @@ export const art: Plates = {
     'World position',
     'Clamped marker',
     'When the objective leaves the viewport, the indicator stays at the safe edge and points toward it.',
-    (b, p) =>
-      rect(34, 22, 166, 96, D, 6) +
-      actor(110, 106, 0.96) +
-      line(110, 68, 152 + 77 * p, 42, S, 1) +
-      (b ? group(Math.min(187, 152 + 77 * p), 42, poly(0, 0, 9, 3, O, 81)) : gem(152 + 77 * p, 42, 0.53, O)),
+    (b, p) => {
+      const dx = 42 + 77 * p
+      const scale = b ? Math.min(1, 77 / dx) : 1
+      const x = 110 + dx * scale,
+        y = 68 - 26 * scale
+      return (
+        rect(34, 22, 166, 96, D, 6) +
+        actor(110, 106, 0.96) +
+        line(110, 68, x, y, S, 1) +
+        (scale < 1 ? poly(x, y, 10, 3, O, 90 - (Math.atan2(26, dx) * 180) / pi) : gem(x, y, 0.53, O))
+      )
+    },
     'Target position',
   ),
   21: pic(
     'Base topology',
     'Dense source',
     'Closely spaced triangles hold the small cuts along the outside edge.',
-    (b) => mesh(b ? 48 : 10) + (b ? loop(12, (i) => group(120, 70, rect(-3, -54, 6, 10, B), 1, 30 * i)) : ''),
+    (b) => mesh(b ? 48 : 10, b),
   ),
   22: pic(
     'Detailed outline',
@@ -308,7 +328,7 @@ export const art: Plates = {
           70,
           (j) => [
             15 + 3 * j,
-            50 + i * 7 - (b ? 36 * Math.exp(-((j - 34) ** 2) / (10 + 110 * p)) * sin((i * pi) / 9) : 0),
+            50 + i * 7 - (b ? (35 - 2 * Math.abs(i - 4)) * Math.exp(-((j - 34) ** 2) / (10 + 110 * p)) : 0),
           ],
           i === 5 ? O : V,
           1.5,
@@ -317,9 +337,9 @@ export const art: Plates = {
     'Brush radius',
   ),
   24: pic(
-    'Irregular edges',
+    'Grid across an eye',
     'Loops around an eye',
-    'The new loops follow the eyelid so a blink can close the opening without tearing the surrounding skin.',
+    'The new loops follow the eyelid. An animator can now close the opening by moving the upper and lower arcs together.',
     (b) =>
       b
         ? loop(6, (i) => oval(120, 70, 36 + 11 * i, 9 + 8 * i, i ? V : C, 1.4)) +
@@ -339,12 +359,22 @@ export const art: Plates = {
   25: pic(
     'Control cage',
     'Rounded limit shape',
-    'Support edges keep the corners tighter as the surface smooths.',
-    (b, p) =>
-      rect(49, 23, 142, 94, D, 1) +
-      rect(49, 23, 142, 94, V, b ? 46 - 40 * p : 1) +
-      rect(54, 28, 132, 84, B, b ? 41 - 38 * p : 1) +
-      loop(4, (i) => dot(i % 2 ? 191 : 49, i < 2 ? 23 : 117, 4, O)),
+    'Bring the cyan support edges closer to the corners of the cage. The smoothed outline holds a tighter curve.',
+    (b, p) => {
+      const d = 43 - 34 * p
+      return (
+        rect(49, 23, 142, 94, V, b ? d : 1) +
+        rect(54, 28, 132, 84, B, b ? d - 5 : 1) +
+        (b
+          ? ''
+          : loop(2, (i) => {
+              const x = i ? 191 - d : 49 + d,
+                y = i ? 117 - d : 23 + d
+              return line(x, 23, x, 117, C, 1.5) + line(49, y, 191, y, C, 1.5)
+            })) +
+        loop(4, (i) => dot(i % 2 ? 191 : 49, i < 2 ? 23 : 117, 4, O))
+      )
+    },
     'Edge support',
   ),
   26: pic(
@@ -386,7 +416,7 @@ export const art: Plates = {
       loop(2, (i) => {
         const x = 120 + (i ? 1 : -1) * (22 + 75 * p)
         return (
-          solid('M' + x + ' 114L89 40 149 40Z', '#79deec22') +
+          solid('M' + x + ' 114L87 20 153 20Z', '#79deec22') +
           rect(x - 9, 108, 18, 12, C) +
           (b ? line(x, 109, 120, 31, O) : '')
         )
@@ -442,8 +472,9 @@ export const art: Plates = {
   32: pic(
     'Separate sprites',
     'Packed atlas',
-    'The four sprites share one texture. The gutters prevent colors from bleeding across cell boundaries.',
+    'The four sprites share one texture. Wider gutters leave room to extend border colors and reduce bleeding between sprites.',
     (b, p) =>
+      (b ? rect(62, 12, 116, 116, S, 5) + rect(64, 14, 112, 112, B, 4) : '') +
       loop(4, (i) => {
         const d = b ? 22 + 8 * p : 33
         return group(

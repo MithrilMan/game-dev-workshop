@@ -1,0 +1,27 @@
+{
+  "id": 156,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The boot offset and split-level stair probes explain why ground height alone cannot determine a believable shoe target.",
+      "version": 1,
+      "fingerprint": "69333071d17b747a868076ca0f855776cd8f1dbbdc9d0dd807dd418a38aa403e",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The original foot intersects the step. The raised knee and corrected ankle bring the cyan sole to the tread indicated by the downward arrow.",
+      "version": 1,
+      "fingerprint": "8278de282a4630bf6c28c62ff49799fae8dbcc73f0dac5cfce2f56389c3bf613",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Two boots meet different stone treads. The contact along each sole and the height difference can both be traced at phone width.",
+      "version": 1,
+      "fingerprint": "1de41975181b12b118618fd0cb2388b953825f826d8e0f671daa590ccb672004",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

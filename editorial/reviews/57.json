@@ -1,0 +1,34 @@
+{
+  "id": 57,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The second optical path explains color cycles. The studio range is distinguished from the schematic ray colors and from an actual thickness map.",
+      "version": 1,
+      "fingerprint": "4eaeca5fb2cb163839bba4ff8f22c997330b34cc54ce535d5958ad67994cff2d",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Increasing thickness lengthens both internal segments at constant angle. The lower reflection exits farther along the film and stays parallel to the top reflection.",
+      "version": 1,
+      "fingerprint": "01d7f355355533cd4c71b1220e3d002b59ee504bd3c0e030b67b4513bae799d2",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Multiple undulating rainbow bands cross one transparent bubble at 320 px. They illustrate thickness variation qualitatively without suggesting a calibrated thickness scale.",
+      "version": 1,
+      "fingerprint": "384fb1c1fb83dbd3dffc4bbb408752e2829c229a2917999c8c023af255566bba",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The readout spans 100 to 900 nm. Warm glints shift to cool on the adjustable sphere under the same light.",
+      "version": 1,
+      "fingerprint": "43d40044d5fa6c0920971fc58de1a78588fae28dfd696f618a7fcc519e6936d0",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

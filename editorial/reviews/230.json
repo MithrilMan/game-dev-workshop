@@ -1,0 +1,20 @@
+{
+  "id": 230,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The sky and stone comparison demonstrates texture masking. The fixed seed is distinguished from per-frame grain and from low-sample rendering noise.",
+      "version": 1,
+      "fingerprint": "b2b75424f7b8e7663ac71dd4002a3c9c4432217c387d94f12e19718f6a82c951",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Noise becomes visible on the sky and pillars at maximum strength. The caption identifies a static seeded pattern.",
+      "version": 1,
+      "fingerprint": "61b1f24987599a1866ddf73358e0aeb008bb0a3f3e0e8ceb4a973b0ca304f697",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

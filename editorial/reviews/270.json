@@ -1,0 +1,20 @@
+{
+  "id": 270,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A 1024-pixel chain explains why filtered copies add roughly one third of the original storage. A tilted floor distinguishes level selection from directional filtering.",
+      "version": 1,
+      "fingerprint": "e3ade00a92568a70d352e05204ce85882fc8788db953fcab56a5a5dc95d99903",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The first reductions preserve four checks across the image while halving texel counts on each axis. At one eighth the two-by-two patch is evenly gray.",
+      "version": 1,
+      "fingerprint": "ec248567651722b69551161867fd5e014580ffc2f36c5917fe4d96828d5ae7a6",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

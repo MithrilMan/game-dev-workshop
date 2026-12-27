@@ -1,0 +1,34 @@
+{
+  "id": 109,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Separates the distribution of wave energy from the transform used to evaluate it, including the limited scope of the Short waves diagram.",
+      "version": 1,
+      "fingerprint": "92ed04a25c468628a9f2b1b476d66103de817a5461cd104ac711d5005194d74a",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The short-wave bar begins absent. Raising it adds fine oscillations while retaining the two long components and their broad profile.",
+      "version": 1,
+      "fingerprint": "73faaa0c57d291ca0a697122aa687276771c0ac2b49669569f4d07f02c7bf6e6",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The sailboat sets the scale. Long dark ridges and short glints on their faces survive the reduction to phone size.",
+      "version": 1,
+      "fingerprint": "8da394db50e9dc41ba75527808a8347d2ca42c8f9570b18c1968bb217a159dd0",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Short waves adds chop while the main swell remains legible. The few visible components explain summation before the text introduces the much larger spectrum used at sea.",
+      "version": 1,
+      "fingerprint": "c82a4ff6603304cfe91a1cbfed23b9573eb30f903773f4829058075ed3b18c0f",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

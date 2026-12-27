@@ -1,0 +1,34 @@
+{
+  "id": 188,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Separates the diagram’s prescribed transport from a pressure solve and explains how tracer density can vary in an incompressible flow.",
+      "version": 1,
+      "fingerprint": "819d741ff801a842780a6767abc64ff9307a5811afbf1035bc4fc3d085d168ea",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The initial smoke blob matches the reference. The advected patch stretches into a curved streak around the fixed amber center.",
+      "version": 1,
+      "fingerprint": "f40d1bb0881cd75afad800a27dbb3748eb4d1e1f8214baa8ba948482c8bb4402",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The bright violet plume starts at the bottle neck and unfurls into broad curls on a dark field. Its changing width reads clearly at phone scale.",
+      "version": 1,
+      "fingerprint": "b18577d33ca491eb201e8162adff67c4444151d29bf2aabde581741aa83dbb44",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Advancing the smoke stretches a compact patch around the center. The chapter explicitly separates advection by a prescribed flow from solving for velocity and pressure.",
+      "version": 1,
+      "fingerprint": "3d7c8714d9e46b875b3f5bf86cf1c474f69b61f792c87232249d9170e5dd1fda",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

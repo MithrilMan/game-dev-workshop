@@ -1,0 +1,34 @@
+{
+  "id": 215,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The airship exercise separates view thickness from solar self-shadowing and explains why smaller marching steps only address some missing cloud detail.",
+      "version": 1,
+      "fingerprint": "ba993ce996bc452ea7498ce932c3925e926178888f66c28fef025298b007db95",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The flat silhouette contrasts with a stack of lobes. Increasing self-shadow darkens the lower lobes while preserving bright caps near the sun.",
+      "version": 1,
+      "fingerprint": "b81555cb4d2cbecc3a10e62c6519a09232e3b28e23383817d714af82942081c1",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Bright edges overlap recessed violet forms in the central cloud. The small airship remains recognizable against the open sky. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "version": 1,
+      "fingerprint": "208a365741bc679787c68b2ffc9dca95dc2baf759d99b7737722c75d89ab0561",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Self-shadow makes lower cloud lobes darker. The two sight lines in the lesson distinguish the illustrated shading cue from density sampling and repeated scattering.",
+      "version": 1,
+      "fingerprint": "a08a2c803ebf3ae579bbf30b90c565bf9fd1f7c0de19e43144f0772cd361ba0d",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": 106,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Compares height and local compression as foam triggers, then traces transport and decay at a pier.",
+      "version": 1,
+      "fingerprint": "c7f99df0b7e7da01272d940ce9dcc579f6905758e469791e7f384fb4e8ae40fd",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "White arcs cover broad crests at low threshold and contract to short marks around the same peaks at the high end.",
+      "version": 1,
+      "fingerprint": "7cae41457060680e47a430e86ad20c9d8067741122e8704ba8e0ca83e237c5d3",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Broken white bands cling to the rocks and the shore while the channels between them stay dark and clear at 320 px.",
+      "version": 1,
+      "fingerprint": "1a5c359993de88120757ae3014a1d053d98960e875ac335634d91bb976980c42",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Increasing Threshold contracts the white arcs toward the wave tips. The chapter explains where this height test misses a breaking crest in a larger trough.",
+      "version": 1,
+      "fingerprint": "3f0c6f64fdfc2621ebcc65fe76df45f4183107444561379e97da2a92283fa986",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

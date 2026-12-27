@@ -1,0 +1,27 @@
+{
+  "id": 11,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The worn chest distinguishes lifted edges, scaled UV detail and directional painted light. The four-chest scene tests repeated wear.",
+      "version": 1,
+      "fingerprint": "584d1f842801643cb41810f7c5ca20322304542abc94b04bd5088c267ededb1f",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The crate braces stay fixed as dark and pale broken strokes appear across the face and narrow chips pick out corners of the rim.",
+      "version": 1,
+      "fingerprint": "25f16f75a7d8b48b8eb7b1f660cd5b9324eaa93883aca3226b7efc9389d95ebc",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The long curls of ochre in the chest lid and the short gold chips at the strap corners survive the reduction to 320 px.",
+      "version": 1,
+      "fingerprint": "0d7306a9b80eecee03c5b0ef87b25fd1c80a2648f96ef9df1834fdb3e8017f97",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

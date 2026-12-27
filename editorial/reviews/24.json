@@ -1,0 +1,20 @@
+{
+  "id": 24,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The blink example connects edge loops with local motion. The mouth corner and armor bake distinguish surface fit, deformation and polygon reduction.",
+      "version": 1,
+      "fingerprint": "ac478596ddec4fcf64855c982762ce8355fb914a7e087ad521497c4f9d1565e6",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The reference grid cuts through the eye. Concentric loops instead follow the cyan upper and lower eyelids, illustrating where a blink can bend the mesh.",
+      "version": 1,
+      "fingerprint": "9edaac0fdceefc8c0b49fde9fc89e9c79fe7e19b456f1f72dcdff7600c27d79c",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

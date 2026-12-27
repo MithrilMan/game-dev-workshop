@@ -1,0 +1,27 @@
+{
+  "id": 142,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A four-depth calculation shows why the comparison comes first, and a wire demonstrates the cost of a broad filter.",
+      "version": 1,
+      "fingerprint": "7d0ea2892edee8a78f75d52dc4fd81f3a310955ee3701f8111df6db96e1af5de",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The empty and full comparison grids give black and white averages with matching 0/16 and 16/16 readouts.",
+      "version": 1,
+      "fingerprint": "e3484177eb49e086ef322695652cd8fec7327c623f59800e3918e7bfafa2ea75",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "At fixed light angle the roof shadow becomes diffuse as the filter radius grows. Narrow post shadows fade first.",
+      "version": 1,
+      "fingerprint": "9ad6740dc3c2bd773e4432b8fb403bf0de73b73d51615cae7a0ec65ce23413bb",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

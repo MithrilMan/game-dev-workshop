@@ -5,7 +5,8 @@ import { readdirSync, readFileSync, existsSync, mkdirSync } from 'node:fs'
 import { serve } from './serve.mjs'
 
 const { entries, groups, base } = JSON.parse(readFileSync('src/generated.json', 'utf8'))
-const labs = []
+const labs = [],
+  studies = []
 let videoCount = 0
 let links = 0
 for (const { path } of [
@@ -28,7 +29,13 @@ for (const { path } of [
     )
     assert.ok(html.includes('class="lab"') || html.includes('class="diagram"'), path)
     const data = JSON.parse(readFileSync('dist/api' + path.slice(0, -1) + '.json', 'utf8'))
+    const lessons = JSON.parse(
+      html.match(/<script id="lessons" type="application\/json">([^<]+)<\/script>/)?.[1] ?? '{}',
+    )
+    assert.deepEqual(Object.keys(lessons), [String(data.id)], path)
+    assert.deepEqual(lessons[data.id], data.sections, path)
     if (data.video) videoCount++
+    if (data.coverage.three) studies.push(path)
     assert.ok(
       data.url.endsWith(base + path) &&
         data.furtherReading.length &&
@@ -188,6 +195,10 @@ try {
   await button('With video').click()
   assert.equal(await p.locator('.entry').count(), videoCount)
   await snap('collection')
+  await go('/demo/')
+  assert.equal(await p.locator('.entry').count(), new Set([...labs, ...studies]).size)
+  await button('3D studies').click()
+  assert.equal(await p.locator('.entry').count(), studies.length)
   await p.setViewportSize({ width: 320, height: 710 })
   for (const path of labs) {
     await go(path)
@@ -215,6 +226,7 @@ try {
   )
   await context.setOffline(true)
   await go('/terms/normal-mapping/')
+  await p.locator('#part0 section h2').first().waitFor()
   await p.getByRole('heading', { name: 'Normal Mapping' }).waitFor()
   await go('/terms/depth-of-field/')
   await p.getByLabel('Focus', { exact: true }).waitFor()

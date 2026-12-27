@@ -1,0 +1,34 @@
+{
+  "id": 115,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Uses two shaded pavements to explain sky visibility and a sun-off test to identify leaks indoors.",
+      "version": 1,
+      "fingerprint": "6e17712beb3fe49193db05128244fb870279202bd302948ac24ef11c9babf393",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At zero sky intensity the sheltered sphere matches the sun-only panel. At full intensity cool fill arrives from the open side while the roof stays fixed.",
+      "version": 1,
+      "fingerprint": "899e443e19553e6fcb31b35b8098f8acb5f1412b83b95302d21e6597a8d78542",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Both the blue shaded wall and the deeper porch shadow are readable despite the bright daylight at the left.",
+      "version": 1,
+      "fingerprint": "f20370650399a7deb3e926a0bc21fdf53e0add16ddf9fd78ca43543c6ca43e20",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Sky intensity reveals cool fill under a fixed roof. The courtyard and alley comparison explains why one ambient value cannot reproduce the varying amount of visible sky.",
+      "version": 1,
+      "fingerprint": "913076e289938c5f6b04b16867a84b8a0319f9f8284cdc9b29ea5de569061fa2",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

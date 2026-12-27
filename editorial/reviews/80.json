@@ -1,0 +1,27 @@
+{
+  "id": 80,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "An orbit isolates card orientation from view selection. A forked branch demonstrates interpolation artifacts and why distant scale alone cannot solve parallax.",
+      "version": 1,
+      "fingerprint": "0ae3ba971bde73880fb3ba876f5463e9892cc455e82c918fc64f6aa8a8280b10",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "From above the crossed branches stay fixed while the single card pivots to face the incoming camera arrow from either side.",
+      "version": 1,
+      "fingerprint": "8d9c3b9792a0addc67371cbd8cfc4f470b41ed4569fba0311627d1a90a18daa0",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Moving the viewing arrow turns the card while the original branches stay fixed. The chapter distinguishes facing the viewer from choosing the matching image of a tree.",
+      "version": 1,
+      "fingerprint": "10cabb5af1bf9f4c234a07777cbab2ab863210f90db0bbb1473f782510c6f2b9",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 266,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The railing and smoke example explains the role and cost of a reactive mask. A fixed-output comparison distinguishes spatial reconstruction, temporal reuse and generated frames.",
+      "version": 1,
+      "fingerprint": "6394ff97417d4dee6ca6ca538822ae8fa6b0b2980ba95dcae7d8bc944f4f821a",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The spatial route ends in sharpening. The temporal route shows motion and a distinct reactive input reaching history before the resolve.",
+      "version": 1,
+      "fingerprint": "50c0004ceb74dcf0ea6c0a8543062cfbc3b9a12cf4a7d3683230961b3104293c",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

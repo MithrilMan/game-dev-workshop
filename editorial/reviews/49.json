@@ -1,0 +1,27 @@
+{
+  "id": 49,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The knot control distinguishes a coordinate warp from noise added to color. A repeated prop exercise separates procedural generation from runtime evaluation.",
+      "version": 1,
+      "fingerprint": "2a628a8337033bfeb1576368e816961073d34fabe3bfde13bbbb22712b92da4c",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Originally straight bands spread around a central knot as the warp increases. Farther away their spacing remains close to the unwarped grain.",
+      "version": 1,
+      "fingerprint": "ddfc77b430c8b321807988e404c8e05d1cabf24185517d2d003de27e26617e03",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Knot strength bends neighboring bands around a shared center. Following one band shows why editing the input coordinates does more than adding color noise after pattern generation.",
+      "version": 1,
+      "fingerprint": "6c584f440764e44ca034735714f13125078b9ae8ef69574ab5233ee0c7c9b2ef",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

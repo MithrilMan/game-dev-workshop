@@ -1,0 +1,27 @@
+{
+  "id": 99,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Uses the object control to distinguish transition width from projection error and explains how box parallax correction changes the lookup.",
+      "version": 1,
+      "fingerprint": "681085cab29583c16e78234620e4c526f1ee79ecf45f02a580f11570122dac29",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The marker crosses overlapping boxes. The sphere takes the warm and cool probe colors at opposite ends and a mixture in the overlap.",
+      "version": 1,
+      "fingerprint": "a5adc0fc9e87ef4bff4d37a84add6bd68a1323ba21a12dd525e6cd3b99745186",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Sliding across the doorway reveals the span of the two-probe blend. The window and chair example explains why a wider color transition cannot repair local parallax.",
+      "version": 1,
+      "fingerprint": "82c53b1564fabd6db7cf9792f329665575443009fe92aa27814a70b239a07c72",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

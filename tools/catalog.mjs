@@ -18,6 +18,7 @@ const studies = {
   ...JSON.parse(read('content/studies.json')),
   ...JSON.parse(read('content/studies-extra.json')),
   ...JSON.parse(read('content/studies-field.json')),
+  ...JSON.parse(read('content/studies-expedition.json')),
 }
 const redirections = { '/indice/': '/browse/', '/salvati/': '/saved/' }
 const entries = []
@@ -114,7 +115,9 @@ for (const file of readdirSync('content/chapters'))
   assert.ok(chapterNames.has(file), 'Unmatched chapter ' + file)
 const readings = JSON.parse(read('content/sources.json'))
 assert.equal(new Set(readings.map((s) => s.url)).size, readings.length, 'Duplicate source URL')
-for (const { url, title, terms } of readings) {
+for (const { url, title, terms, guide } of readings) {
+  assert.ok(typeof guide === 'string' && guide.trim(), 'Missing reading note for ' + title)
+  assert.equal(terms.length, new Set(terms).size, 'Repeated term for ' + title)
   const address = new URL(url)
   assert.ok(
     address.protocol === 'https:' && !address.username && !address.password && title.trim() && terms.length,
@@ -129,6 +132,8 @@ assert.equal(entries.length, notes.length)
 for (const field of ['path', 'guide', 'intro', 'use', 'limit'])
   assert.equal(new Set(entries.map((t) => t[field])).size, entries.length)
 for (const t of entries) {
+  assert.ok(t.chapters.length >= 2, 'Missing lesson sections for ' + t.title)
+  assert.ok(readings.filter((r) => r.terms.includes(t.id)).length >= 2, 'Missing references for ' + t.title)
   assert.ok(
     t.related.every((id) => id !== t.id && entries[id - 1]),
     'Invalid related ID on ' + t.title,

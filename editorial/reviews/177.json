@@ -1,0 +1,27 @@
+{
+  "id": 177,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The shared-slope and zero-at-lattice observations explain gradient noise sampling, then the control links added detail to distance filtering.",
+      "version": 1,
+      "fingerprint": "6adb2dfb9f585998334b3ccac9d9c57e2ca0ae47894c25a00e8ea10777d2f0bb",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At minimum detail the two profiles match. The fine layers add short ridges while keeping the main trough and broader hills identifiable.",
+      "version": 1,
+      "fingerprint": "64231a612ebc02744e954a6d4c640f19f244d1fb5d3871c42225205c40701c45",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Fine detail changes the shorter ridges while retaining the main depression. The text connects the one-dimensional profile to a sampling limit when viewed at distance.",
+      "version": 1,
+      "fingerprint": "25585c3da433ec82df4ad4b178a8d33a9adb33299a56a1148eb270a847744a33",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": 208,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Separate camera and lamp paths explain why a beam can illuminate air beside a shadowed wall. The shaft example distinguishes scattering from an image halo.",
+      "version": 1,
+      "fingerprint": "95afa4ed66a2e05cc739be618398ab555ec0303ec54e091f8c5b110d776c6679",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At minimum scattering both lamps project the same pool. At maximum a cone joins the lamp to the existing pool in the second view.",
+      "version": 1,
+      "fingerprint": "f731a82f10bacdd56071bdbc1a1736c57897370670eda1bd9cd6404af2a15801",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Scattering brings out the cone while holding the pool fixed. The text explicitly explains that dense smoke can also reduce the light reaching the ground.",
+      "version": 1,
+      "fingerprint": "881ebf237b13676ad30d655b94ebb9473204faac1503baa4d3b4da393cba465d",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

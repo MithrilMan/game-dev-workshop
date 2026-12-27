@@ -1,0 +1,27 @@
+{
+  "id": 222,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The ball experiment connects a velocity discontinuity to edge bleeding. A rolling wheel shows why rotation creates different speeds across one mesh.",
+      "version": 1,
+      "fingerprint": "b32c72134a0efdcb5684fc945b0373c053e31023c0350bec81e04a592709ef45",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At zero speed the ball is a single disk. At high speed a horizontal trail appears only behind it while the tree edges remain sharp.",
+      "version": 1,
+      "fingerprint": "cd36f9d4897d87a82e82d6483b408d98927eded159d23c822a533931e6d9fa18",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Object speed lengthens the ball trail without blurring the trees. The wheel example identifies why the straight streak is only a local approximation for rotation.",
+      "version": 1,
+      "fingerprint": "806442dc86e2875a67c8230da81e92d42f3aa1484424c3541f8a9c566cfe3ccb",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

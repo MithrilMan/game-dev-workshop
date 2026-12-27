@@ -1,0 +1,34 @@
+{
+  "id": 207,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The chord through a fog bank explains a soft-looking edge at constant density. A cave with a foreground fence distinguishes path length from a painted overlay.",
+      "version": 1,
+      "fingerprint": "abfcf78d02a1271e440a5b0555b769b383f0f5f881b5997619ae0930ede629da",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The crate is clear at minimum radius. The local bank grows over the crate and reaches the tree trunks while the upper sky remains clear.",
+      "version": 1,
+      "fingerprint": "f1bd2f2eed911706340a04e531d2344f1ef573a7a0e0637f946989ca9b353688",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The strongest blue haze sits just inside the arch and dwindles at ground level. The trees to the left give a clear adjacent comparison. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "version": 1,
+      "fingerprint": "d6e61556b72c886dab5dba1cc28b8f6d3a8fd4403fe22ca8c7ef7992e96a2139",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Volume radius moves the edge of the local bank from the crate to the trees. The fence experiment distinguishes this flat overlap from fog located in front of or behind a real object.",
+      "version": 1,
+      "fingerprint": "ce63010546103701a841c91c83c2a4ad5e438a9c5239db71def74bda52dd5768",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

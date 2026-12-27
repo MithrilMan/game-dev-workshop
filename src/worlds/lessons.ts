@@ -1,0 +1,208 @@
+export type Axis = readonly [label: string, min: number, max: number, initial: number, unit: string]
+type Theme = 'forge' | 'relief' | 'island' | 'waves' | 'shadows' | 'ruins'
+type Experiment = { theme: Theme; controls: readonly [Axis, Axis]; observation: string; method: string }
+const orbit: Axis = ['View angle', -180, 180, 25, '°']
+const tilt: Axis = ['View tilt', 0, 89, 34, '°']
+const sun: Axis = ['Sun angle', -130, 130, 38, '°']
+const percent = (label: string, n = 60): Axis => [label, 0, 100, n, '%']
+function scene(theme: Theme, a: Axis, b: Axis, observation: string, method: string): Experiment {
+  return { theme, controls: [a, b], observation, method }
+}
+export const scenes: Record<number, Experiment> = {
+  21: scene(
+    'forge',
+    ['Radial cuts', 6, 96, 56, ''],
+    orbit,
+    'Turn the brass coupling and compare its silhouette with the lines on the second copy. At what point do extra cuts stop changing the rim?',
+    'Both views use the same revolved profile. The wire view exposes the triangle cost.',
+  ),
+  22: scene(
+    'forge',
+    ['Sides', 3, 24, 7, ''],
+    orbit,
+    'Reduce the side count and watch the flat facets cross the highlight. Compare the outer edge with the wire cage.',
+    'Flat shading exposes each face of a low-resolution mechanical part.',
+  ),
+  26: scene(
+    'forge',
+    percent('Bevel width', 40),
+    orbit,
+    'Follow the bright lip on the right casing as its bevel grows. Its outer dimensions stay fixed.',
+    'The left housing has sharp edges. The right uses rounded geometry with the same base paint.',
+  ),
+  27: scene(
+    'forge',
+    percent('Face weighting'),
+    orbit,
+    'Turn the two housings under the light. The broad face on the right becomes flatter in shading as its corners inherit more of its normal.',
+    'Positions are fixed. The vertex normals interpolate between equal face contributions and triangle-area weighting.',
+  ),
+  28: scene(
+    'forge',
+    ['Lid opening', 0, 115, 74, '°'],
+    orbit,
+    'Watch the gold hinge and the gap under the lid. Rotate to the side and check its clearance at the back.',
+    'An authored pivot drives a rigid lid. No collision solver prevents intersections.',
+  ),
+  39: scene(
+    'relief',
+    percent('Normal scale'),
+    tilt,
+    'Tilt the brass tile almost edge-on. The embossed sun catches the light but the edge stays flat.',
+    'A generated tangent-space normal map perturbs shading on a two-triangle plane.',
+  ),
+  40: scene(
+    'relief',
+    percent('Bump scale'),
+    tilt,
+    'Increase the strength and compare the slopes beside the rays of the sun with their flat centers.',
+    'The shader estimates slope from a sampled height texture. The mesh remains flat.',
+  ),
+  41: scene(
+    'relief',
+    percent('Relief height'),
+    tilt,
+    'Turn the brass tile nearly edge-on. The center now rises above the rim.',
+    'The height field moves real vertices. Surface normals are recomputed from the resulting triangles.',
+  ),
+  43: scene(
+    'relief',
+    ['Grid divisions', 3, 70, 21, ''],
+    tilt,
+    'Look for thin rays missing on the coarse grid. Add vertices until the points of the star come back.',
+    'The CPU rebuilds the triangular grid to demonstrate subdivision. This is not a GPU tessellation stage.',
+  ),
+  65: scene(
+    'island',
+    percent('Tree line'),
+    orbit,
+    'Raise the altitude limit for trees and inspect the summit. The same candidate locations are used on every run.',
+    'Deterministic points are admitted by elevation and slope. This distribution does not simulate plant competition.',
+  ),
+  68: scene(
+    'island',
+    percent('Trail width', 32),
+    orbit,
+    'Watch where grass, rock and soil meet on the trail. More earth takes a share of the existing surface weights.',
+    'Procedural weights at each sample stand in for painted mask channels.',
+  ),
+  69: scene(
+    'island',
+    ['Steepness limit', 0, 90, 35, '°'],
+    orbit,
+    'Compare the snowy shelves and bare cliffs at the same elevation. Raise the angle to let snow stay on steeper faces.',
+    'The mask tests the upward component of the local normal. It has no information about wind or shelter.',
+  ),
+  70: scene(
+    'island',
+    ['Grid divisions', 4, 110, 28, ''],
+    orbit,
+    'Check the smaller summit from the side as you reduce the grid. A missed peak changes the silhouette.',
+    'One height sample per horizontal grid point describes the island.',
+  ),
+  76: scene(
+    'island',
+    percent('Rutting'),
+    orbit,
+    'Follow the two wheel tracks across the hillside. View them from the side as they cut the slope.',
+    'The wheels follow a prescribed path. Only the displayed surface is deformed.',
+  ),
+  79: scene(
+    'island',
+    ['Tree candidates', 5, 360, 195, ''],
+    orbit,
+    'Find the same conical crown among the changing positions, sizes and colors. Read how many trees share the geometry.',
+    'The trees are actual mesh instances, batched separately for trunks and crowns.',
+  ),
+  84: scene(
+    'island',
+    percent('Thaw'),
+    orbit,
+    'Raise the thaw control and follow the snow retreat from low ground towards the summits.',
+    'A shared value shifts a procedural blend mask. No temperature or flow is simulated.',
+  ),
+  196: scene(
+    'island',
+    percent('Blast radius', 36),
+    orbit,
+    'Look from the side to distinguish the raised rim, darkened soil and depression at the center.',
+    'A radial profile displaces a dense grid. No physics or terrain persistence is involved.',
+  ),
+  108: scene(
+    'waves',
+    percent('Steepness', 66),
+    ['Wave phase', 0, 360, 42, '°'],
+    'Trace the gold marker through one cycle. Sideways motion crowds the white grid lines near crests.',
+    'The marker follows one point on a single Gerstner wave. It is not a free-floating rigid body.',
+  ),
+  110: scene(
+    'waves',
+    ['Elapsed time', 0, 100, 48, '%'],
+    ['Source spacing', 0, 100, 56, '%'],
+    'Scrub two wave fronts through each other. Where the rings cross, one crest can lift or cancel its neighbor.',
+    'Two expanding damped wave packets add their vertical displacement on a common surface.',
+  ),
+  113: scene(
+    'shadows',
+    percent('Foot clearance', 12),
+    sun,
+    'Watch the shadow separate from the feet as the lantern rises. Rotate the sun to see the gap open in a different direction.',
+    'The shadow is rendered from a light camera. This isolates the contact cue without a screen-space contact pass.',
+  ),
+  117: scene(
+    'shadows',
+    percent('Direct light', 82),
+    sun,
+    'Set direct light to zero. The courtyard keeps its sky fill, but loses the sunlit faces and their directional shadow.',
+    'One directional light and a constant hemisphere light illuminate the same courtyard.',
+  ),
+  140: scene(
+    'shadows',
+    ['Map level', 0, 5, 2, ''],
+    sun,
+    'Enlarge the shadow map and follow the stair steps along the diagonal edge of the lantern shadow.',
+    'A real depth map is rendered from the sun. Its light-space bounds stay fixed.',
+  ),
+  142: scene(
+    'shadows',
+    ['Filter radius', 0, 12, 4, ''],
+    sun,
+    'Compare the shadow of the narrow posts with that of the roof. Increasing the filter radius softens both.',
+    'Three.js samples a depth comparison map with a variable filter radius. It does not derive softness from distance.',
+  ),
+  168: scene(
+    'ruins',
+    percent('Flight time', 37),
+    orbit,
+    'Scrub through the burst and follow the different facets of each tumbling crystal.',
+    'Instanced solid fragments follow analytic paths with prescribed launch speeds and rotations.',
+  ),
+  190: scene(
+    'ruins',
+    percent('Separation', 43),
+    orbit,
+    'Follow the slanted seams of the wall as the blocks move apart. Look at the freshly exposed interior faces.',
+    'Each irregular block exists before the separation starts. The slider opens an exploded view.',
+  ),
+  191: scene(
+    'ruins',
+    ['Break stage', 0, 2, 1, ''],
+    orbit,
+    'Separate whole panels first, then release the pieces within each panel. Color identifies the parent groups.',
+    'Two levels of grouping illustrate a hierarchy. This is a staged model, not an Unreal physics simulation.',
+  ),
+  194: scene(
+    'ruins',
+    ['Damage state', 0, 2, 1, ''],
+    orbit,
+    'The gate first loses stones at the center, then opens a breach. Watch which outer stones remain in exactly the same place.',
+    'The slider selects three fixed arrangements. Collision and navigation are outside this model.',
+  ),
+  277: scene(
+    'ruins',
+    ['Columns', 2, 14, 9, ''],
+    orbit,
+    'Every crystal uses the same solid shape. Inspect the changes in size and color across rows while the crystal batch stays at one draw call.',
+    'One Three.js InstancedMesh holds all crystals. The pedestal is a separate draw.',
+  ),
+}

@@ -1,0 +1,34 @@
+{
+  "id": 76,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Crater depth isolates height and rim changes. Repeated tire passes expose combination rules, update frequency and persistence across streamed regions.",
+      "version": 1,
+      "fingerprint": "baffbafd9051fd1ae5f93c0d09cac23ef1ed51d866019297123a43b63770cee2",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Intact and modified profiles coincide at zero. At full depth the center sinks below the original level and two raised lips frame the depression.",
+      "version": 1,
+      "fingerprint": "149b104e82d1e022ea0721123e383f10a4d7b1d1989f29316551eae4df6c0bda",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The first footprint shows an inset tread pattern below an uneven snow lip, with shadows along the near-vertical walls clearly visible at 320 px.",
+      "version": 1,
+      "fingerprint": "966d6b9b1db012ea9400c913f8e1cbb0a56b9573bde2ad617184aa462c159fea",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "At high rutting two parallel grooves cross the same hill visible beneath the smooth path at zero.",
+      "version": 1,
+      "fingerprint": "837b12c286f2af4e800a68eb6337cfd126dee0e0c5c6d010c6ce29e15477c206",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

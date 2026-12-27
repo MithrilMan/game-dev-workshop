@@ -1,0 +1,27 @@
+{
+  "id": 147,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Tracks the wrist under parent and child rotation and explains why identical rotations can miss a target on a larger rig.",
+      "version": 1,
+      "fingerprint": "bc0f1c6db9f0acbb01116f060884da8af5d5fc87f0e716635b9ecbe508e7faa4",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "From rest to full rotation the elbow and hand follow the shoulder while the angle between the violet and turquoise bones stays fixed.",
+      "version": 1,
+      "fingerprint": "4c763d9153d6401ee1eb0fa07131de39ff259cdf5de804dbbd8b1944482f6e75",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Shoulder angle moves the wrist without an extra elbow rotation. The retargeting example explains why inherited rotation alone cannot guarantee contact on a longer arm.",
+      "version": 1,
+      "fingerprint": "f429fb058a6a5e22251212737c37f2a398ca3661a4c221a132112900f3a6095f",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

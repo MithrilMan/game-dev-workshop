@@ -1,0 +1,27 @@
+{
+  "id": 153,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Separates similar poses by velocity and future path and connects the discrete trajectory choice to the limits of recorded coverage.",
+      "version": 1,
+      "fingerprint": "401b418271ba9ee5d3dc15f72d922da3e2c6714cd318e21be70d0ef49e69acde",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Opposite requested turns place amber points on opposite sides of the fan. The selected cyan clip follows the appropriate curve in each case.",
+      "version": 1,
+      "fingerprint": "859c54cea389fd40af8c953d1dba375d102e046f3ffe253acd6b48061f4c072a",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Desired turn changes the selected continuation among a few candidates. The chapter explicitly isolates trajectory matching and identifies pose and velocity features omitted from this view.",
+      "version": 1,
+      "fingerprint": "47fd5fa9dde81d5a0a5c5a8a71e8f859ef5873097195065db2f29e07682f8f3f",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

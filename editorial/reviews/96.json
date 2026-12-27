@@ -1,0 +1,34 @@
+{
+  "id": 96,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The panning tree distinguishes a missing sample from a hidden intersection. The sign experiment separates trace precision, thickness and fallback continuity.",
+      "version": 1,
+      "fingerprint": "e07bfa96ce201da9524db0684767cc040249521f7b2b71ad938e1e44b5c43db2",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "With both views aligned the tree has a complete reflection. Lowering the white frame removes the crown and then the remaining reflection while the water stays in view.",
+      "version": 1,
+      "fingerprint": "c1271671837afd52f6f1c2bda31aa08fbe8c33dc30e26ab3b72ac0c9205de28e",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Both the crescent and its reflection remain visible at once, so the proposed camera tilt has a clear subject.",
+      "version": 1,
+      "fingerprint": "dec30800556b64dac044563627e85078864acbccf666feda3a3e33ec3b3c0f43",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Panning down removes the tree from the view before the water leaves it. The loss of reflection distinguishes missing screen data from an intersection a finer search could recover.",
+      "version": 1,
+      "fingerprint": "19c12548d6987d9ffc12e5894a7f31fb878d77fbee72baf1ee432df65bd421fd",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

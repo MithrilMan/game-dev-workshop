@@ -1,0 +1,20 @@
+{
+  "id": 100,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Explains a direction lookup with a scaled arrow and separates face orientation errors from cross-face filtering artifacts.",
+      "version": 1,
+      "fingerprint": "dd18501712cd9bfcd2cabeb01b189b156c436b5189acaec9b4727618fa8d1d4d",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The six signed axes have separate tiles. The top and two visible sides retain the corresponding axis labels on the folded cube.",
+      "version": 1,
+      "fingerprint": "9f841e6cd4d4a1a04933e3adf2f26366b44b3a0efe6796fa9eb64ed71f0b6aae",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

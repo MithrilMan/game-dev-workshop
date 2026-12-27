@@ -1,0 +1,27 @@
+{
+  "id": 42,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A thread-through-relief model explains the viewing-angle slider and first hit. A mortar stripe demonstrates why all material maps need the same offset.",
+      "version": 1,
+      "fingerprint": "b7093b5d596ad3ff42d62298e774de31272d721178b46578bc7ea19a9a829055",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "A perpendicular ray gives no lateral shift. The oblique ray passes the same cyan entry point and lands farther along the recessed bottom, with the offset marked below.",
+      "version": 1,
+      "fingerprint": "9e5ac43fad2e3f53e5482071ed5180dba434e11ace4766ad2c65843d318ecf1e",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Tilting the view separates the entry point from the sample on the recessed floor. The exercise isolates the lookup offset and the chapter explains the fixed outer silhouette and separate light search.",
+      "version": 1,
+      "fingerprint": "2758a435122cb5c494af238426ad19795a42121908d5b385659797cebb191cd2",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

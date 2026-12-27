@@ -1,0 +1,27 @@
+{
+  "id": 158,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Shows why matched landing phases still leave different contact intervals and tests an upper-body mask through a radio-to-ear contact.",
+      "version": 1,
+      "fingerprint": "393b0d3cc8a30821001b842236f927d310d12b54e6b51b141772af7c2a21f649",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The blended stride matches the narrow walk and wide run at opposite weights, with torso height and phase held steady.",
+      "version": 1,
+      "fingerprint": "67c5f62c9f8c1f695727b0382de5037b0e1b0d4db6d0be1feeea8f78db288721",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Run weight lets the reader compare the in-between stride with both extremes. The fixed phase is explicit, along with the sliding possible when two running clips lose sync.",
+      "version": 1,
+      "fingerprint": "8c381132a517340277756eb4b00f090a4be8e267b7b8924cad3b1c835170bba3",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

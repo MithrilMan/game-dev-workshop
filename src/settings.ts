@@ -10,7 +10,7 @@ export function useSettings(key: string, ranges: Range[]) {
       const hash = new URLSearchParams(location.hash.slice(1))
       const incoming = hash.get(key)?.split(',')
       if (!incoming) {
-        if (!location.hash || ['lab', 'surface', 'diagram'].some((k) => hash.has(k)))
+        if (!location.hash || ['lab', 'surface', 'diagram', 'scene'].some((k) => hash.has(k)))
           set(initial.current.map(([, , v]) => v))
         return
       }

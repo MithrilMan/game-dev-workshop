@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The copper stripe changes from warm orange to cyan, while the chalk response remains diffuse. Compared both lighting conditions on the paired diagram after correcting the source color.",
+      "reason": "Warm orange and cyan reflected bands follow the same copper surface in the paired views. The chalk responds more diffusely under both light colors.",
       "version": 1,
-      "fingerprint": "aade607cf4ffd28b5943ad2647e219945de6fbb666a6161391a11b3f8f8fd549",
+      "fingerprint": "91764bc4419571db67aa8d30b3c9db2e3fd55b13041562eda0c4ea248b93e2a8",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,23 +25,23 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The 3D pair remains side by side. Keyboard input reaches both roughness limits and both light-angle limits on phone and desktop. The minimum reference is identified.",
+      "reason": "Roughness softens the gold reflection without moving the polished reference. Light angle works across the full range on both viewport sizes.",
       "version": 1,
-      "fingerprint": "340fc4ba8aff994595ae07e9b8c7414ee0ddd923b44988b03d7e2895b02c4148",
+      "fingerprint": "19ed05afc18b201f9071e4b9e71d2cad001c402f2a2fa883e87d871656e96bb4",
       "reviewed": "2026-12-27"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL explains energy conservation and the microfacet model. Filament and the Unreal material guide give practical parameter meanings and examples.",
+      "reason": "LearnOpenGL separates energy conservation from microfacet behavior. Filament, Unreal and the Principled BSDF document practical surface controls.",
       "version": 1,
-      "fingerprint": "9bd1fc9d4c7634f124bdabfe84e3ec7cd62222231b8d7f002cfc882796b4f1d9",
+      "fingerprint": "987a070eea872965ef0e6fd75cfca367986029b6135b95cac8056f369839fbac",
       "reviewed": "2026-12-27"
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Check the spoken order of the static illustration and the asynchronously opened studio in a screen reader. Keyboard operation and narrow widths have been exercised.",
+      "reason": "Both controls work from the keyboard on mobile and desktop. Confirm the announcement order when the WebGL studio opens with a screen reader.",
       "version": 1,
-      "fingerprint": "71251b4731d6f53306905a194489dc4038f9cc101a84b7a15b6ac1e0cebe70f0",
+      "fingerprint": "8a5e0ed4f0c94c7f9ed90c795dd522b94f42e011790e741ca677d483a46d43db",
       "reviewed": "2026-12-27"
     }
   }

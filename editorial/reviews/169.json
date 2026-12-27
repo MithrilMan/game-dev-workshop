@@ -1,0 +1,27 @@
+{
+  "id": 169,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Traces the eight-cell order, uses lifetime to predict frame dwell and explains how inconsistent cropping can erase expansion.",
+      "version": 1,
+      "fingerprint": "3f4cd6e26de5ef36f334b3825b689fa068a0f5afae0b88dccfacae2437f81304",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The highlighted tile advances from the first to the last atlas cell. The enlarged selection matches the thinning ring and shrinking spark at each end.",
+      "version": 1,
+      "fingerprint": "cd234dd68b9859af1257f5b2bd82ec3636664f7ff14540c903878481e71d147c",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Particle age steps across the atlas and into its second row while the preview stays fixed. The text explains lifetime scaling, cell padding and the limits of blending flat frames.",
+      "version": 1,
+      "fingerprint": "107f8f3a20144ca3b3d6f0c65cdbc669dfae76e687114797146143a0170ba873",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": 128,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Clarifies the meaning of polar lobe length and predicts how a change of mounting height alters footprint and illumination.",
+      "version": 1,
+      "fingerprint": "99dab6b36e3a02d63f75915fe3ba0bfbb0a612f11ac59061ebd3713832b12971",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Equal mounting heights expose the contrast between a broad intensity fan and a profile with a strong downward lobe and weaker side lobes.",
+      "version": 1,
+      "fingerprint": "7b7ee884b5806d2ece23c63028160283fecf1f4e4e5d68538e1c081c4cd3b4cc",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "Three wall lights produce recognizably different patterns on one wall. The two fans on the right remain distinct.",
+      "version": 1,
+      "fingerprint": "28f8e95e11ac33dd8c1e0fa1c7fbe307aea284cca7da24507fd7bb871664ff79",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

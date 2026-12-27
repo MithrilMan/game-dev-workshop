@@ -1,0 +1,27 @@
+{
+  "id": 136,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Contrasts off-screen coverage with the selected ray length and quantifies the uncertainty of a sparse equal-weight estimate.",
+      "version": 1,
+      "fingerprint": "01c91ebd9b45d0a4232565ab0346915e99e6c75a19642fe718beffbac67bd39c",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Short traces stop before the wall. At full length amber rays terminate at the wall face while the remaining rays reach open space.",
+      "version": 1,
+      "fingerprint": "24f4c7decc94cda7854bd43b08332cc24f714e77514b6cbb7d370b8b714097cb",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Ray length changes whether the fixed fan reaches the wall. The four-ray example shows why individual hits matter more with sparse samples than in a converged estimate.",
+      "version": 1,
+      "fingerprint": "e7cd65b643495e3ded8f337eeb3b1d2d87e2ebea70a123adcbb17a0c8d932225",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

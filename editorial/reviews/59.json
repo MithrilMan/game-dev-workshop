@@ -1,0 +1,27 @@
+{
+  "id": 59,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The grid illustrates depth visibility. A four-sample example shows how filtering before a cutoff can erase stems and change canopy coverage.",
+      "version": 1,
+      "fingerprint": "cb441718012d80f99b9a853ccd7b714a70b34bf899d7d7842c4ad652db9bf4c3",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The rectangular background disappears around the pointed leaf and narrow stem. The checker pattern continues through all four discarded corners.",
+      "version": 1,
+      "fingerprint": "17ea3f23fec9352d0680da5a547d04f8c3815ff3e1b8f66b276d948810578ca0",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The blue sky remains visible through the smaller scattered holes as well as the large irregular openings. All have crisp leaf edges at 320 px.",
+      "version": 1,
+      "fingerprint": "11eda6fc3f3d6994f50369939e00183f6b7c2c26142d60d3ad6ff99fe9a3349e",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

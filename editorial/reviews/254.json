@@ -1,0 +1,20 @@
+{
+  "id": 254,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Aligned samples on a rug explain how packed attributes differ from color. A four-byte attachment at 1080p quantifies the storage cost and identifies which costs remain unknown.",
+      "version": 1,
+      "fingerprint": "e5c812a38dcfe2934a7423d221660598227a46f369c0017f75392e04518533c0",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The ring in the lit highlight corresponds to the same position in the albedo, varying normal field and roughness maps.",
+      "version": 1,
+      "fingerprint": "942cf9114594971835e38948451a6ab4893814324a2b35b2cdd7972e89462427",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

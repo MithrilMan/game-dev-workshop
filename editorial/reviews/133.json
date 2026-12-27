@@ -1,0 +1,27 @@
+{
+  "id": 133,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Uses the screen radius and two depths of a single pole to separate real contact, unrelated foreground depth and blur leakage.",
+      "version": 1,
+      "fingerprint": "40411538c86929c945a56646bb22d695baa6528525d4e766acfaebf61c1570ca",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "A tight screen radius keeps all samples on the open side. At maximum radius amber candidates lie behind the nearer step seen by the camera.",
+      "version": 1,
+      "fingerprint": "d039ff8e83252214573e38820b86bd323dcb5a6fbbc06f7d2f5c1808cc9607ca",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Screen radius brings depth comparisons across the step. The camera-depth explanation limits the inference to visible fronts and identifies missing off-screen occluders.",
+      "version": 1,
+      "fingerprint": "abba24f81a6d5c484f01a63d77e7fd56c83d9b441080415d4c6bbac2e5538d08",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

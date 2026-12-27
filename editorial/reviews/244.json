@@ -1,0 +1,20 @@
+{
+  "id": 244,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The leaf and marble filter is distinguished from hue and context effects. The route marker example adds a real-world test for cues that survive different backgrounds.",
+      "version": 1,
+      "fingerprint": "fd50366dc112b274243345057569b704aa56815a190baa83de2102d1f9e6f383",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The flat low-contrast right half gives way to separated dark leaves and bright stone. The unchanged scene supports judging readability.",
+      "version": 1,
+      "fingerprint": "20e59a08874b3c2c748c85e18987c3ae228f9feac0d72b239ba428b9e86b5430",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

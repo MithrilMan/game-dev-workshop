@@ -1,0 +1,20 @@
+{
+  "id": 135,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Explains cosine weighting via an inclined paving stone and distinguishes the reference integral from incomplete screen evidence.",
+      "version": 1,
+      "fingerprint": "9cd49b2ea3aad53d71fe4c90b1c16022bdb220202d43065c2d86a06026f609f3",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Orange segments reach the wall in both slices. Open directions close to the normal are longer than grazing ones in the weighted view.",
+      "version": 1,
+      "fingerprint": "7d8722857ae63e8923ab17be81cd5791c3cc335502d08fc2565eba988da514e6",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

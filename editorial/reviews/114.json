@@ -1,0 +1,34 @@
+{
+  "id": 114,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Relates the two limiting rays to partial coverage and separates the apparent angular size of an emitter from its physical size.",
+      "version": 1,
+      "fingerprint": "5c3aade9c20dbc28ae479e6a1c4ccfd983de47ec6467fe47c12fa08213be032c",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At the widest source each pair of limiting rays meets a marked blocker edge. The partial shadow spans their endpoints and narrows for the small source.",
+      "version": 1,
+      "fingerprint": "ed88ccfdf5320358a004c8d21f0d432cab9253eb12398c4623b9a7cdb62d682c",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "A hard edge directly under the pot broadens into the purple shadow on the right. The change in sharpness survives downsampling.",
+      "version": 1,
+      "fingerprint": "6177e17a4492591ad12ce1be993cb453a76d6468715b59b08e35163bf04b404e",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Emitter size moves the limiting ray endpoints apart on the table. The chapter explains partial visibility and how blocker distance can also change the transition.",
+      "version": 1,
+      "fingerprint": "c796ebf34c926f4a8fc2d030798e08e3ac20a16785f0d9e432dd6d61dc7d255e",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

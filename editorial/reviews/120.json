@@ -1,0 +1,27 @@
+{
+  "id": 120,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "Extends the crate exercise to baked color spill and separates a permanent museum plinth from its movable exhibit.",
+      "version": 1,
+      "fingerprint": "fd862261dfa0d0e0baca72193ed535a9035218fd8f506a85baeeb2bd6ab12161",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At the initial position the shadow sits beneath the box. Moving the box completely away leaves the baked patch in the same floor location.",
+      "version": 1,
+      "fingerprint": "746240189bca594ba7f2d3059f45788ddd39181ec650908c4132d6553181f3b9",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Crate position exposes a dark patch that fails to travel with its caster. The removable sculpture example explains when a separate moving shadow is needed.",
+      "version": 1,
+      "fingerprint": "0f872b1ce1b87d295e607db6a3f6451837d4d67eec0be4638458e8a007309dae",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

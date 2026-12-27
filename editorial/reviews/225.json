@@ -1,0 +1,27 @@
+{
+  "id": 225,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A post and bridge distinguish widening the lens from moving the viewpoint. Comparing horizontal and vertical framing explains why aspect ratio changes the result.",
+      "version": 1,
+      "fingerprint": "8c31acacf43346e9d08735061502dec6418e35406b2eed8278448d4186c2d8c0",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Both frame centers stay fixed while the character shrinks and the outer pair of trees enters the frame with the wider angle.",
+      "version": 1,
+      "fingerprint": "f571ca8614d9294e6683cc5e3868ae6a28a5e527f2d4a8c1f61c8391a03dda2d",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Field of view trades subject size against visible side scenery. The fence-post example explains the stationary viewpoint and the parallax expected from a physical camera pullback.",
+      "version": 1,
+      "fingerprint": "3867c9af41c7ca301186c56421d6e40b3cbf40f8988570533293bf06ebb1d8f5",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

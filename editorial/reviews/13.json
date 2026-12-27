@@ -1,0 +1,27 @@
+{
+  "id": 13,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "A worked power calculation explains rim narrowing. The shield example separates orientation from contour distance and actual optical reflection.",
+      "version": 1,
+      "fingerprint": "77b6f0ca5e6a297100338dca805e3bcc3db54ed291dbb4ea4848efd8afe45a13",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The cross-section shows three parallel gold sight lines and radial cyan normals. The glow on the sphere narrows toward the same grazing region as tightness increases.",
+      "version": 1,
+      "fingerprint": "060fe77f15556d597d39ebe8d8a8abee658b369c219dd5ccab23271993569c3b",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Rim tightness changes the falloff inside the contour while the sight lines stay fixed. The text explicitly separates this artistic control from a viewing angle or fixed pixel width.",
+      "version": 1,
+      "fingerprint": "959f5109f6211c90de1b2acce3b58570294ce0e72b7662a8cf4e4d44267ed4f3",
+      "reviewed": "2026-12-27"
+    }
+  }
+}
