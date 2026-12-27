@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "0126e9034727d6659dd0e5e842c641157b73effbf0d42c74cb698c4fa90daf32",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "A shallow bend leaves both profiles almost identical. Near the upper bend limit the corrected sleeve gains width as the offset increases, with the same end fittings.",
+      "version": 1,
+      "fingerprint": "09dc393b526c447f908f4358e1bfe6cf85681ca4b792d98fd5952eef7377768b",
+      "reviewed": "2026-12-27"
     }
   }
 }

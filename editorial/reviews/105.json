@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "f8c2a1b85c812bfcbb68924c80813cab6874046a170a4a04026158d1f7547cdd",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The flat surface distributes landing rays evenly. Increased curvature and depth move crossing bundles onto bright floor bands. The histogram uses 2,200 rays through one slice.",
+      "version": 1,
+      "fingerprint": "fa262c1d94dea50297914d0656e96e5fa085b578af8ff44ebf9a60abd9b35f66",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "e3e211c0a29a03ccaa445ebf4ae2df63b26662652111f5ec7df92b39ce9b3280",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Sparse coverage leaves dark stripes in the facing wall. Restoring surface samples extends the red bounce across the gaps.",
+      "version": 1,
+      "fingerprint": "24d9da1aad976939c4b99d8ebac344d9d6e2a2250a2ee22bf5f4e63da0479486",
+      "reviewed": "2026-12-27"
     }
   }
 }

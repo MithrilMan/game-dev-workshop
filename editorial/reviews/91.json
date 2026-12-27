@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "efdac5e0c93ff4a0d04f1f088411e5f08b003814e5728bb82668a606715247e8",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Local scratches spread the moving strip highlight. Reducing scuff roughness restores a clean narrow reflection while the underlying paint remains fixed.",
+      "version": 1,
+      "fingerprint": "3f7ea4dc49b6d2e1ed21bcf43049f57f2d4b5180b358a53ef809a2af8cdffeea",
+      "reviewed": "2026-12-27"
     }
   }
 }

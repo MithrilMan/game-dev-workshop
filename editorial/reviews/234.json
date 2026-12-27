@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "258a88a1013b29d0409bd9ae370a4f6d2655c0d953c53e08a6684926c1ff96e8",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "A sparse lookup table changes the sky gradient and car paint most at full grade. Reducing the mix restores the original colors.",
+      "version": 1,
+      "fingerprint": "f073a5a0aef5e1d2f7b30732f9f0ea454c48bea36fb85f79514777434a8b6aa0",
+      "reviewed": "2026-12-27"
     }
   }
 }

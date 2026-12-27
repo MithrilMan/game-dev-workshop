@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "43b5f02cc92faf951176f5ed928088a66efcc712f3239533c9921624f8738f0f",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Changing phase reverses the sweep across the reed tips. At zero displacement the leading tips meet their red rest dots, and stronger wind leaves the roots fixed.",
+      "version": 1,
+      "fingerprint": "a14d0ac49f21ccdda52743f0b179f667f5548f61160b99e18e07bc8ed70d60c5",
+      "reviewed": "2026-12-27"
     }
   }
 }

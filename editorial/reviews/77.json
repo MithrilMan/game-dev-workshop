@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "8380a20aca9b6c70136896ac6d1f611c0f7f39e0be57d84f4d5062a87fc43529",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Reversing bend swaps the two road curves. The width control moves the colored borders apart while the center dashes continue to follow the same route.",
+      "version": 1,
+      "fingerprint": "93e400de97c6c8ebcd7b38a2756c818501cd0c941c4c882d5031da243a02a1b2",
+      "reviewed": "2026-12-27"
     }
   }
 }

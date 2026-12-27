@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "1e1a4dea52ebd3c7c258e99e8eee00083eff3e6e430b05f4b4e4b68ec57fc841",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Extending the overhang reduces safe radii near its underside. Larger requested probes turn red where the clearance to the nearest slab or wall is insufficient.",
+      "version": 1,
+      "fingerprint": "096ad3cbfb9849edb76746fd2fb07433a8e5110719f04b34b76f8f4f349dbb3f",
+      "reviewed": "2026-12-27"
     }
   }
 }

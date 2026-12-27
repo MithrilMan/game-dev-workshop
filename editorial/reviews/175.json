@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "1e431163926e5b80c9c87208f08789dc633ac276968d959a0926a43040d19624",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Swirl reversal flips the gold paths above or below the vortex. Increasing column count fills in the cyan vector samples while preserving six tracers.",
+      "version": 1,
+      "fingerprint": "9b5c7bd6c0cb0a18eba7d25ecf2363bfe1c54ae6b082e5017e1867dd34224e29",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "fb76153d322781b933b757179e74db78a9a31e38677b36fcebc97c4c3713ef02",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Moving under cover first hides road detail. Advancing adaptation lifts the tunnel interior at the cost of clipping the exit.",
+      "version": 1,
+      "fingerprint": "4966a120454f996eb287b2fac1c9ab6fadcec3a27dd351d7c36f782cdbb89490",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "97ba306baf7b2d872a3614d24980cffe995eb506b32e8eba27716a4142c690fb",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The selection frame and large crop change together from the first to the fourth icon. Wider gutters reveal more dark spacing while the star remains intact.",
+      "version": 1,
+      "fingerprint": "f4e87d5b6bd0a4b4186fda76e7a99498c340bd450dfa875cfb6159453bdad088",
+      "reviewed": "2026-12-27"
     }
   }
 }

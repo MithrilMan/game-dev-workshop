@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "0e4dea3fd584dd2fcf523aada0212229fe1dae8cac89c5e800628f81a1b22971",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Removing contrast hides the crossed threads. More repeats shrink the thread pattern without moving the large dyed diamonds.",
+      "version": 1,
+      "fingerprint": "bc4aa7b3750c0fce5bfaabeb2b833bcf7ca0b6942993074aa3af596056534552",
+      "reviewed": "2026-12-27"
     }
   }
 }

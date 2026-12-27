@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "120e76ec9df9455717d08555050c9fc06febae91b992da969e80ce39165f54a3",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Close inspection exposes missing trim until the fine texture level is admitted. The coarse surface stays in place during the swap.",
+      "version": 1,
+      "fingerprint": "43c8ed7f17bcaddf303374eac7a7af7713739d3529c401555b6af662e4ff6463",
+      "reviewed": "2026-12-27"
     }
   }
 }

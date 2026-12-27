@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "f963cd99b395b871d8023d7584d25a34eab713a7ccb308dd235bc77fe6c16113",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Increasing texture strokes fills the gaps in the isolated strip. At a grazing turn the strip nearly disappears while the layered lock retains a visible silhouette.",
+      "version": 1,
+      "fingerprint": "c9aa0fb43462b3cbe3ec6ed2114f195d23519068cf89cf13fb230f74e55c979e",
+      "reviewed": "2026-12-27"
     }
   }
 }

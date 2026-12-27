@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "d7e6b17b9675eb952f09ff58aec5550b6a23d354aee3961ebab2cfd369e1e4f3",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Jitter breaks the repeated rows into individually oriented clusters. Greater density fits more, smaller lichen groups into the same slab.",
+      "version": 1,
+      "fingerprint": "1ec420baef4059fef9f4fa45fc0c4ddb6b32001b8e20228c1755abffb2576702",
+      "reviewed": "2026-12-27"
     }
   }
 }

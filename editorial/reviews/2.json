@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "fa28e828055084f84e6102cdcea5bb6ae5b80b3f555b95fc88f30a2f7fff7216",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Extending the arm takes the spear out of the helmet silhouette. At a side view the shaft comes back close to the head even at the same reach.",
+      "version": 1,
+      "fingerprint": "06d7d4d967564a965ac5f0bd12bb84c494e4fac17fa960f067678c143d292e53",
+      "reviewed": "2026-12-27"
     }
   }
 }

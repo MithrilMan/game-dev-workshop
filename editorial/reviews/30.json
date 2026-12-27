@@ -39,9 +39,16 @@
     },
     "accessibility": {
       "status": "verified",
-      "reason": "With reduced motion, keyboard endpoints and reset shift the spacing between pods. The distinction remains visible in both narrow and wide layouts without relying on color.",
+      "reason": "Keyboard endpoints change the engine count and exploded view with reduced motion at 375 and 1440 pixels. The canvas description names the reusable parts. The separate spacing diagram explains the cargo gap and resets from the keyboard.",
       "version": 1,
-      "fingerprint": "eee4e1c11b6f3efc8335a72619cbded283b1066e84223afc889d6b598df2a65e",
+      "fingerprint": "7d4f45feee867671504516b817b110ce4998f4efab096a4862086bccfe9514f2",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The pod count changes symmetrically from one to three pairs. Exploding the assembly separates the canopy and engine banks from the same central hull.",
+      "version": 1,
+      "fingerprint": "92b5faf88d2d7e544d85e72a06b16e4cacadd81c29b8abaf4aaf8ce886984154",
       "reviewed": "2026-12-27"
     }
   }

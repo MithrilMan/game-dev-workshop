@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "33bfa7b011ea076894678431dba222dc41b3377d3e1805009c09079bd2b84731",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The turquoise bounce disappears when its source leaves the cropped view. Smaller sample reach also removes distant contributions. This uses a strip estimator without history.",
+      "version": 1,
+      "fingerprint": "1719d3dd5e41c92a06637235369fdacc9345f3eac7c43bf6fbc3e4250aec37fa",
+      "reviewed": "2026-12-27"
     }
   }
 }

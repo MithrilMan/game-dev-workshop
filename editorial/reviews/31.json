@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "4f7b8b8861be06d6c918d82d14e45eb28adf161bbaad0cd05d43c3c7f1ba8513",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Selecting another strip replaces the motif on the lintel and both posts. Repeat count changes how many copies fit on those spans without repainting the sheet.",
+      "version": 1,
+      "fingerprint": "87a876c4cb0a96b083dee885bbbc6d518c4ed63a38faf368220b13d59490ba08",
+      "reviewed": "2026-12-27"
     }
   }
 }

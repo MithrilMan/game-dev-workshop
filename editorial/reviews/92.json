@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "70ba23c5adb20c41a117d6604878c7bd72e358dc2ec0e1c9c31d62f3d2eb45f9",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Changing the sheet position moves the spray across two analytic rock depths. A wider fade softens the intersection without moving the rocks.",
+      "version": 1,
+      "fingerprint": "1451bb085c0312a80c9dad79a3ed6b7da313303990788f177c60ad98d3edd21a",
+      "reviewed": "2026-12-27"
     }
   }
 }

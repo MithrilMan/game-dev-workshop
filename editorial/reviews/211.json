@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "034fe9350dd731de9c6cc7e43d1751c71b148c62253f23d803eebec298563e61",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The high count fills gaps across the clearing. Camera travel shifts the larger nearby motes farther than the smaller ones against the stationary treetops.",
+      "version": 1,
+      "fingerprint": "5fb4e02705a866fc6f2fb4e05dfe39338d068e4a3a3dd26a2dd35cb75d3a4b9b",
+      "reviewed": "2026-12-27"
     }
   }
 }

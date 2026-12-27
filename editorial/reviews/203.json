@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "735a679bbeaebf82ca9174ceff353e9c0125c660ff040716c79413c7719dcd5b",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Moving the stencil door reveals different fixed towers. Enlarging its width uncovers the sun beside the peaks, while the rest of the landscape remains masked.",
+      "version": 1,
+      "fingerprint": "ebd2c70ef7394e720e0a64c8e017146fd35742ff3d551a98d237f73d288fa212",
+      "reviewed": "2026-12-27"
     }
   }
 }

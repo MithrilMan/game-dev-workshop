@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "89b750e98f4f5e6df6561893ca2efbde17fc5ec9e33d72596aa14b2e83a88e1a",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Zero smoothing locks the car to the center. Increasing lag opens a visible gap during travel without losing the car at the edge.",
+      "version": 1,
+      "fingerprint": "d37795ca4d6b9ffce0be49d653ea67e26ee5614e4559310d53e1adc228ff9ae7",
+      "reviewed": "2026-12-27"
     }
   }
 }

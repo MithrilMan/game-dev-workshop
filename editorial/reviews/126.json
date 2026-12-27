@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "3bf20699f9ee6d9fa180137896d9e2b9c772b8cc11710e0165331404dcf9c180",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The rectangular source stretches along each of its dimensions in the sphere reflection. Analytic reflected rays measure emitter shape without evaluating a penumbra.",
+      "version": 1,
+      "fingerprint": "95315360c87f8d3b5e0cac9ba0b34be6f414d826bdd1c505dcab299313422af6",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "b44e1a3e89f9752a302588d1dd0218a9ab40cb78a1f53901e374aeeded1bd38c",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Negative and positive anisotropy place the turquoise lobe on opposite sides of the origin. Changing viewing angle sweeps the gold observer from forward to backward.",
+      "version": 1,
+      "fingerprint": "398f48b74d11cffe9a9c49bbe88b1db4752c31b855f0ee890366300b50e2fcbe",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -99,24 +99,39 @@ export const lighting: Plates = {
     'Door opening',
   ),
   112: pic(
-    'Open surface',
-    'Next to a wall',
-    'Purple rays escape. Amber rays hit the column within the sampled radius. This is a slice of the hemisphere.',
-    (b) =>
-      floor +
-      (b
-        ? occluder + fan(15, 89)
-        : loop(15, (i) =>
-            line(
-              112,
-              115,
-              112 + 89 * cos(((i + 0.5) * pi) / 15),
-              115 - 89 * sin(((i + 0.5) * pi) / 15),
-              V,
-              1.5,
-            ),
-          )) +
-      dot(112, 115, 4, W),
+    'Open sky · 15 clear paths',
+    'Sky blocked by the pillar',
+    'Each line tests a direction from the same floor point. A dot at the end means open sky. A square marks a hit within reach. Move the pillar away to open more paths. This slice counts directions equally.',
+    (b, p) => {
+      const gap = 96 - 80 * p
+      let hits = 0
+      const paths = loop(15, (i) => {
+        const angle = ((i + 0.5) * pi) / 15,
+          hit = b && cos(angle) * 89 > gap
+        const reach = hit ? gap / cos(angle) : 89
+        const x = 112 + cos(angle) * reach,
+          y = 115 - sin(angle) * reach
+        if (hit) hits++
+        return (
+          line(112, 115, x, y, hit ? O : '#8dbeec', 1.25) +
+          (hit ? rect(x - 2, y - 2, 4, 4, O, 0.4) : dot(x, y, 2, C))
+        )
+      })
+      return (
+        rect(9, 115, 222, 10, '#465579', 2) +
+        (b ? rect(112 + gap, 22, 23, 93, '#67558d', 1) + rect(112 + gap, 22, 3, 93, V, 1) : '') +
+        paths +
+        dot(112, 115, 5, B) +
+        dot(112, 115, 3.2, W) +
+        text(112, 136, 'Sample point', W, 9) +
+        text(41, 15, 15 - hits + ' clear', C, 10) +
+        text(194, 15, hits + ' blocked', hits ? O : W, 10)
+      )
+    },
+    'Pillar proximity',
+    (p) =>
+      Array.from({ length: 15 }, (_, i) => cos(((i + 0.5) * pi) / 15) * 89).filter((x) => x > 96 - 80 * p)
+        .length + ' hits',
   ),
   113: pic(
     'Coarse shadow',
@@ -491,16 +506,50 @@ export const lighting: Plates = {
     'Groove width',
   ),
   140: pic(
-    'Nearest light depth',
-    'Shadow test',
-    'The upper receiver passes. The lower point falls behind an earlier depth sample from the lamp.',
-    (b) =>
-      lamp(31, 67) +
-      rect(110, 65, 11, 51, S) +
-      line(199, 14, 199, 124, S, 5) +
-      arrow(37, 67, 196, 29, C) +
-      arrow(37, 67, 110, 85, O) +
-      (b ? line(121, 89, 199, 110, D, 3) + dot(199, 110, 6, P) + dot(199, 29, 6, C) : ''),
+    '1 · Store the first hit',
+    '2 · Compare the wall depth',
+    'Trace A and B from the lamp. The wall is 6 m away along each ray. Slide the blocker past B. When the stored distance changes from 3 m to 6 m, the wall receives direct light.',
+    (test, p) => {
+      const x = 22,
+        y = 66,
+        end = 204,
+        mid = (x + end) / 2
+      const top = 104 - 36 * p,
+        blocked = top <= 85
+      const ray = (r: number) => 'M22 66L204 ' + r
+      const label = (yy: number, value: string, c: string) =>
+        rect(128, yy - 9, 59, 16, '#111a30', 5) + text(157, yy + 2, value, c, 9)
+      const mark = (yy: number, name: string, col: string) =>
+        dot(end, yy, 7, B) + dot(end, yy, 5, col) + text(221, yy + 3, name, W, 10)
+      return (
+        solid('M22 66L204 19V113Z', '#473528') +
+        rect(202, 14, 7, 103, '#7584a7', 2) +
+        rect(200, 14, 3, 103, '#bec9d9', 1) +
+        '<path d="' +
+        ray(104) +
+        '" stroke="#f59ea9" stroke-width="1.5" stroke-dasharray="3 4"/>' +
+        arrow(x, y, end, 28, C, 1.8) +
+        arrow(x, y, blocked ? mid : end, blocked ? 85 : 104, blocked ? O : C, 1.8) +
+        solid('M113 ' + top + 'l9 3V119H113Z', '#8a6eaa') +
+        rect(mid, top, 2, 119 - top, '#f3d9ff', 1) +
+        lamp(x, y) +
+        text(24, 46, 'Light', O, 9) +
+        text(102, 132, 'Blocker', W, 9) +
+        text(204, 132, 'Wall', W, 9) +
+        label(20, test ? '6 = 6 m' : '6 m', C) +
+        label(81, test ? (blocked ? '6 > 3 m' : '6 = 6 m') : blocked ? '3 m' : '6 m', blocked ? O : C) +
+        mark(28, 'A', C) +
+        (test || !blocked
+          ? mark(104, 'B', blocked ? P : C)
+          : dot(mid, 85, 4, O) + text(221, 107, 'B', W, 10)) +
+        (test
+          ? text(66, 18, 'A · LIT', C, 9) +
+            text(51, 112, blocked ? 'B · SHADOW' : 'B · LIT', blocked ? P : C, 9)
+          : text(59, 18, 'Light view', W, 9))
+      )
+    },
+    'Blocker height',
+    (p) => (p < 19 / 36 ? 'B lit' : 'B blocked'),
   ),
   141: pic(
     'One shadow map',

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "62eea9e453ee6a73cede8ac5d4cf5cad383abf98ad576369c6c23918ca446044",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The specks light up in different places as the sun moves but stay registered to the screen. The dirt control changes their visibility.",
+      "version": 1,
+      "fingerprint": "356b060348abc28b3a858827c75077af35e8af80a329e08b29824b146f4a67bc",
+      "reviewed": "2026-12-27"
     }
   }
 }

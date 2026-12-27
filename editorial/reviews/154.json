@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "14df8eaf3492c5fc0e09bc23f52cfeed5c63ee1a29284a248127d991de5cb816",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Dragging the target horizontally to the far limit leaves a red gap beyond the straightened arm. Changing its height at the default reach bends the elbow to meet it.",
+      "version": 1,
+      "fingerprint": "675735a6f82e910d21ba21865156d8a66df68e61b9740b41367930c6ebafe7f0",
+      "reviewed": "2026-12-27"
     }
   }
 }

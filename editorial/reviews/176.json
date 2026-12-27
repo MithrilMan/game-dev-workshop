@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "9337b882f9b974939755929f57d699a2957aaaae8df9280f61235c603cef19bd",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Higher noise scale splits the large arcs into tighter eddies. Extending trace time turns the isolated short marks into curled paths around the seeded potential.",
+      "version": 1,
+      "fingerprint": "53d81908af04421983939b447d0aa37514596fa4aa85eb6d8e54227b036aff17",
+      "reviewed": "2026-12-27"
     }
   }
 }

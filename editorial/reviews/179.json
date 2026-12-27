@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "f9ac46ae118439c6e2065784348ccec16cd36d2ff8a1cd17eb5464177766ba61",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Both tiles gain samples together. With one candidate the positions coincide across tiles, while more candidates reduce clustering in the right tile.",
+      "version": 1,
+      "fingerprint": "2325ff943317c693798335214fc55775d5e07ee6ac010237f926d41fbc685c68",
+      "reviewed": "2026-12-27"
     }
   }
 }

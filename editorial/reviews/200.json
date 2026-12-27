@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "4aa9292507fb047db90fe34bd2092fb8781bf6fb9d70556df6ed7cc4b28016c5",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The runner is visible outside the pillars at both route extremes. At the middle pier, increasing fade reveals the runner and leaves the neighboring piers solid.",
+      "version": 1,
+      "fingerprint": "caa88e0297d2ffb57df615bf0ce437201999d40903a23bb014b9f7d62b64f10c",
+      "reviewed": "2026-12-27"
     }
   }
 }

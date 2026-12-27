@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "1f0c5201608898d96c5f4ad36a1187104dc4ca498dbcc2c1973bb2031c5f1d89",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Phase shifts the curved bands through the eddy. At zero strength both views agree, while stronger flow exposes the difference between single and blended offsets.",
+      "version": 1,
+      "fingerprint": "2d91a46e733400b2d2e3ddb038873272f5408c134720c53e13d2180827e404e3",
+      "reviewed": "2026-12-27"
     }
   }
 }

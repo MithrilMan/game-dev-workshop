@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "40ffc3b264eec5c85ac78d86affa2433a69d339d1153d5751d58b43a63c5f67a",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Changing gust phase moves the bends along the row of reeds. Removing bend strength straightens the field while the roots remain attached to the bed.",
+      "version": 1,
+      "fingerprint": "0bd5bd572af6300e6e7a9539b5e64fbb4450bcebc838cb8a4735aac17b712e03",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "b477be597e8c4597ab4008f2c3466cee1276a67bb801bddbe51651b1b6de0195",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Car positions spread over intact lane markings. Cutting the shutter interval restores one silhouette even with substantial travel.",
+      "version": 1,
+      "fingerprint": "3bf6a8af50ed88cc32c56cfe144be993a3c7543e61dd4f53637bd0c647272b3f",
+      "reviewed": "2026-12-27"
     }
   }
 }

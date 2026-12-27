@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "d2bf4f74a7105835dfc3feef469103dea5019eee0cd53c95821569241b4a5b15",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The glider’s twin descends as the glider rises. Opposite bank angles keep their wingtips equidistant from the mirror. This uses a reflected mesh copy.",
+      "version": 1,
+      "fingerprint": "c4b4034726bd0242a7ff343880873af5b6636d80150b40792b2c9781ea2ff1c7",
+      "reviewed": "2026-12-27"
     }
   }
 }

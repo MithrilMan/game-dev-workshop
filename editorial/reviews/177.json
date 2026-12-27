@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "24afc242b5cb018b047d6796fbd1813828619e4aaee876c86d5ce503c1b36129",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "One octave matches the left terrain. Extra octaves subdivide the heights on the right, and greater persistence amplifies the fine ridges.",
+      "version": 1,
+      "fingerprint": "a37fb0bb4066a4b9fd9d3a8e84ea265cd3292157c6cf636478b51a4568b4b389",
+      "reviewed": "2026-12-27"
     }
   }
 }

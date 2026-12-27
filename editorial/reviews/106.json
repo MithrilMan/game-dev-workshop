@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "247f7a85b92585db167ce36bb270bf25e525444f88594515da2e16abbd320637",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Raising the crest threshold contracts the foam into isolated patches. Phase moves those patches with the crests. Height alone cannot identify breaking water.",
+      "version": 1,
+      "fingerprint": "313fe26a0a06fc9d008bff09e7d7f98ced927248e706b27d44feca222e227bae",
+      "reviewed": "2026-12-27"
     }
   }
 }

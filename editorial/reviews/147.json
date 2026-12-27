@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "526c6980ba9a3f79c3c92bda5576350d5f36899368230ca9f0f118f35dd0d54d",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The rest dots stay horizontal. The shoulder control carries both links across that guide, while the elbow control swings just the second link and the pincers.",
+      "version": 1,
+      "fingerprint": "92a5a4f143f1a8229c6afe32a4b9581b5d3637f66ea080b1e526432e5d9b93a2",
+      "reviewed": "2026-12-27"
     }
   }
 }

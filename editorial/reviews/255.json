@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "501a95f55f6cf28fbb2eda107616df2444dbb67bc5310862b833c34d0c003cba",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "A pan creates road arrows even when the car has little remaining screen displacement. Changing travel alters the car vector relative to the road.",
+      "version": 1,
+      "fingerprint": "465abf7342a0206cf55f8a3b0ff4efe982ca89be81cc6872f82fa89468ca1c8a",
+      "reviewed": "2026-12-27"
     }
   }
 }

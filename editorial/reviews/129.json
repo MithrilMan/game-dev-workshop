@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "37c09a010abc66081dc781e00ed354ff3a83d90c6116884982063088ee3deaf0",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Each receiver mask routes a different lamp to one, both or neither actor. The colored lines and surface responses change together without any motion of the lamps.",
+      "version": 1,
+      "fingerprint": "bcef2acb88575c1da507c79992804329ea191d99ea8e778ec6647cf6dfd5af67",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "0b81d909a54bced5268806ccd1568b8d7f962fef9411336aabe1870d2439263b",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The strongest impulse tilts the skyline relative to the frame. Scrubbing to the end removes the offset as well as the roll.",
+      "version": 1,
+      "fingerprint": "4f41611ed8e16843abc4204a8502cc7a18938b2fa69ac838a99358ddfdd23099",
+      "reviewed": "2026-12-27"
     }
   }
 }

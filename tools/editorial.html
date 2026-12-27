@@ -164,6 +164,9 @@
       for (const st of ['unreviewed', 'needs-work', 'deferred', 'stale', 'migrate', 'verified', 'absent'])
         choice('#status', st)
       const formats = {
+        'Inline example': (r) => r.facts.embedded,
+        'Three.js study': (r) => r.facts.study,
+        'Temple experiment': (r) => r.facts.engineLab,
         'Has a comparison': (r) => r.facts.comparisons.length,
         'With reading notes': (r) => r.facts.guidedSources,
         'Unchecked link': (r) => r.facts.checkedLinks < r.facts.sourceCount,
@@ -218,7 +221,7 @@
                   r.facts.proseWords + ' words',
                   r.facts.sourceCount + (r.facts.sourceCount === 1 ? ' source' : ' sources'),
                   r.facts.sourceHosts + (r.facts.sourceHosts === 1 ? ' host' : ' hosts'),
-                  ...['diagram', 'slider', 'lab', 'materialLab', 'sceneLab', 'engineLab', 'video', 'imagegen'].filter(
+                  ...['diagram', 'slider', 'lab', 'materialLab', 'sceneLab', 'study', 'engineLab', 'video', 'imagegen'].filter(
                     (k) => r.facts[k],
                   ),
                 ].join(' · '),

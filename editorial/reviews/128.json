@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "d95d2b0a4fc94aa9443a4141db4e8927b45d559510aab75957b3e92911af4b56",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Tilting the fixtures moves the floor pools. Raising the exponent separates two peaks on the right and narrows the single peak on the left. Both profiles are synthetic.",
+      "version": 1,
+      "fingerprint": "6b350d0e0415e661e33bbcfd5666a8d9b3310de4d4f1e7b8062f3b88452ef4c5",
+      "reviewed": "2026-12-27"
     }
   }
 }

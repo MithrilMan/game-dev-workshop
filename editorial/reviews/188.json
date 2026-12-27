@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "a38d082279a7469b938d2110adfcb7a246665b7aa07946b1ce954ca0333e5d0d",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The two compact dye spots stretch into opposing plumes as simulation advances. At zero pressure iterations the streams remain much more compact than in the projected solve.",
+      "version": 1,
+      "fingerprint": "69f3d5412844dca3fe0066aeb13be2dfcff876ad21f1cebe7d3ae03cbd30aed6",
+      "reviewed": "2026-12-27"
     }
   }
 }

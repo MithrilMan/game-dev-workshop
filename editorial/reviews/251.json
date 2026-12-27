@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "6ab6eb527585bd4870b6efd39059c5e47ff70f05c323b18af3eb6301132691c6",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Coarse steps jump the narrow ridge in the blue profile. The finite march terminates at the profile or its range instead of tracing hidden geometry.",
+      "version": 1,
+      "fingerprint": "79ae524d4977c38b65ec90b94fa4b60766c0b8a08a597c1c7ef40785f6d48be2",
+      "reviewed": "2026-12-27"
     }
   }
 }

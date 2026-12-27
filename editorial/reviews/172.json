@@ -32,16 +32,16 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Opening with reduced motion pauses emission playback and the count follows lifetime adjustments. Listen for excessive announcements on repeated keys.",
+      "reason": "Reduced motion opens on a paused frame and the three primary inputs work by keyboard. Check announcement frequency when birth rate and lifetime change in succession.",
       "version": 1,
-      "fingerprint": "2fd3523bdecd1118a2464574d8e05482deb1ee61792ea3943943d3e14e52e630",
+      "fingerprint": "8a8df218d1f369c441586de3ac0e25e34793bfd161eea2da3961bb79daec9c0c",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "With playback paused the population responds to rate and lifetime, while wind bends the older sparks. Playback and pause were checked separately.",
+      "reason": "With reduced motion the spark cloud stays paused while lifetime and birth rate change its extent. Wind displaces older particles in the emission view.",
       "version": 1,
-      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
       "reviewed": "2026-12-27"
     }
   }

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "c506ae495f49b6c9923a13bfe22e53fb5576b9afbe30240b6f4f83f2d08b920a",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Changing receiver height tilts the connected beam. Removing jitter produces a straight core, while maximum jitter bends the interior without freeing either socket.",
+      "version": 1,
+      "fingerprint": "8557bbfa435a7e021aee0fcc0105afa5ace696f5b4189a8d95dd7c5779a917c1",
+      "reviewed": "2026-12-27"
     }
   }
 }

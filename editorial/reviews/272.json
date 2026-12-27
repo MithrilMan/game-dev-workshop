@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "cf0a1d276617286ace9a3e680a3507acb6fdf341b84d5b514883ef6d26679065",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Raising the resident budget replaces scaffold segments with station panels. Turning the station reveals the boundaries of the arrived sections.",
+      "version": 1,
+      "fingerprint": "d3636e5a9f8a6c097bc2421c4665ad82e11f9c7a03a20529dd3a95facd74186a",
+      "reviewed": "2026-12-27"
     }
   }
 }

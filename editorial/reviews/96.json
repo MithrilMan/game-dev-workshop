@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "2cd04ea303d0316c7be4b9ceaa54fd2879eb426237d264c191e1753d162d46db",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "A crop removes the upper sail and the corresponding reflection. Choppier water perturbs the surviving sample but cannot restore the missing source. This test isolates screen bounds.",
+      "version": 1,
+      "fingerprint": "ce514f6a251d1d6f7a4fb74ce578def3dfb7c428493198abee2e93768553ddec",
+      "reviewed": "2026-12-27"
     }
   }
 }

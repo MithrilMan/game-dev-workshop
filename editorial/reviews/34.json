@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "f60d2602b0e7392ffa43e78e5a32de555758cbb5eaaf3f23dcca8bd79f319857",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The reflected lobe swings across the vertical normal when the incident ray switches sides. Increasing roughness widens and lowers its peak.",
+      "version": 1,
+      "fingerprint": "aae2a203356acdacd7531248fd15442fcce3df5a1749314db9e7bbd3e714e2da",
+      "reviewed": "2026-12-27"
     }
   }
 }

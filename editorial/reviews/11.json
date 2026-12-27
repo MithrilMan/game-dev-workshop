@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "7eaf1e73a577ba816419ef32b440a264d0cc5e6875fc004dc222d9cf984d8254",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Wear adds pale marks along the five planks. Moving the light shifts the shaded side of the chest while the marks stay registered to the wood.",
+      "version": 1,
+      "fingerprint": "0e47cd410cf53083bd5f2e31ca1707cf7e31485c0ee9ead7d30ad4f977063739",
+      "reviewed": "2026-12-27"
     }
   }
 }

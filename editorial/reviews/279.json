@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "8286b649255fb23c9e3856a50a08dd495e0c35aa3ed0e613274d8bf9d3e61e22",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Moving the high-rate band shifts sharp shading across the stationary car. Coarser rates enlarge the blocks outside it.",
+      "version": 1,
+      "fingerprint": "5d6ee57854ce42cf2062263ba0de633556ddd2652352adb3000d81011576dbbe",
+      "reviewed": "2026-12-27"
     }
   }
 }

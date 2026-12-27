@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "9bd1d215ee052d3512992c8bb93799f347f455cb0d372e2ae7d4e7dfde41dc71",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Three crossbars form a conspicuous angular shortcut across the dotted blade path. Higher sample counts follow the arc, and the sweep angle controls how far the fan opens.",
+      "version": 1,
+      "fingerprint": "e31cc8455f07559361f58923e2dd4e9b2ea94f1e8d37da48c96cebc2a018b890",
+      "reviewed": "2026-12-27"
     }
   }
 }

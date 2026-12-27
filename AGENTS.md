@@ -21,7 +21,8 @@ This repository is a public, English-language visual wiki for people learning ga
 ## Evidence and visual coverage
 
 - Run `npm run editorial` after changing a lesson, rendering code or the rubric. Inspect changed rows in `editorial/coverage.json` or `editorial/index.html`. Commit both with the corresponding reviews in `editorial/reviews/`. Keep working captures and temporary batches out of Git.
-- Record observations by stable ID and criterion as described in `docs/maintaining.md`. A format flag establishes presence only. Revisit stale evidence and leave unavailable checks explicit. An adjustable diagram, an article lab, a small Three.js study and a linked live studio pass are separate formats.
+- Record observations by stable ID and criterion as described in `docs/maintaining.md`. A format flag establishes presence only. Revisit stale evidence and leave unavailable checks explicit. Keep the inline example, paired illustration, optional effect lab and additional material studies distinct. Never count multiple uses of one temple pass as separate rendering implementations.
+- Each article must mount a live example in `#playground`. Register focused studies in `src/labs/` by stable ID. Keep renderers lazy, give each control an observable consequence and describe any simplifications. Inspect the result in the article and in `/studio/#lesson=<id>`. Check both control extremes, shared settings, keyboard use and fallbacks. Record `study` evidence for a new focused model and `engine` evidence for a temple pass.
 - For a studio experiment, inspect the real output with the camera, comparison and isolated signal. Check that controls change pixels, explain their limitations, exercise the offline deep link and keep a usable lesson when WebGL is unavailable.
 
 ## Contributions and moderation

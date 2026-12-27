@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "3e9c9396d87569c5f15e995be23e87ffebace1def39450f3b2fe23e5d3aef184",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Diffusion broadens the right red streak while the left streak remains narrow. Light position carries the bright core across both medallions together.",
+      "version": 1,
+      "fingerprint": "79b0b3d190f7a57ab8542aed96db81da1de68464ebfdcedaa683efd5de92bc9a",
+      "reviewed": "2026-12-27"
     }
   }
 }

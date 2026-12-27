@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "40d02d86fb69cc78c3674bbe02d3c70e0570e1e23c13f5f6557bd72a53222b2e",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "More taps along the footprint calm interference in the receding runway marks. Angle changes where the far surface begins to break up.",
+      "version": 1,
+      "fingerprint": "8c078286c07a05f20c2c0ca0a461c3c5dbec2151cdcde2986b5d4f2201fb96f7",
+      "reviewed": "2026-12-27"
     }
   }
 }

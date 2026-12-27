@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "a804ff25c545d541cc75366f4b73a666e21bdce9cc9b003c96c278c009fbc248",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Offsetting the second sample separates features at the tail lights and road markings. Coincident samples provide little extra information at low input width.",
+      "version": 1,
+      "fingerprint": "9f8640a3319132fdc4add2aa53acb6ef4a51adc023c2531361c3f93532d8b7f4",
+      "reviewed": "2026-12-27"
     }
   }
 }

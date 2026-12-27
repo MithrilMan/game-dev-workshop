@@ -1,0 +1,286 @@
+import type { Lesson } from '../contract'
+type Axis = Lesson['controls'][number]
+const percent = (label: string, value = 65): Axis => [label, 0, 100, value, '%']
+const angle = (label: string, value = 24, limit = 70): Axis => [label, -limit, limit, value, '°']
+function lab(first: Axis, second: Axis, observation: string, method: string): Lesson {
+  return { controls: [first, second], observation, method }
+}
+
+export const lessons: Record<number, Lesson> = {
+  1: lab(
+    percent('Shape contrast', 78),
+    percent('Head size', 40),
+    'Match the helmets, then exaggerate the shoulders. Which explorer looks ready to hold a doorway and which looks ready to sprint?',
+    'Boxy shoulder guards widen one silhouette. Tapered plating narrows the other. The impression depends on pose and context.',
+  ),
+  2: lab(
+    percent('Arm extension', 72),
+    ['Turn', 0, 90, 20, '°'],
+    'Find a clear wedge of sky between the spear and the head. Turn the sentry sideways and watch that wedge close.',
+    'The same meshes are rendered in solid ink against a luminous panel. Depth collapses when a weapon lines up with the torso.',
+  ),
+  3: lab(
+    percent('Plane separation', 75),
+    percent('Path brightness', 80),
+    'Lower separation and follow the trail to the tower. Can a bright route guide you even when the mountain layers merge?',
+    'Unlit gray materials group a landscape into large depth planes. Brightnesses are assigned by hand, without a color conversion.',
+  ),
+  4: lab(
+    percent('Warm arrival', 88),
+    percent('Midpoint darkness', 65),
+    'Read the three frames from left to right. How dark must the middle beat become for the last clearing to feel like relief?',
+    'Three miniature landscapes reuse a composition. Separate sky, sun and ground palettes script the transition without simulating light.',
+  ),
+  6: lab(
+    percent('Tower gap', 54),
+    ['Viewer shift', -100, 100, 16, '%'],
+    'Frame the glowing beacon between two towers. Now shift the viewpoint until a wall swallows it.',
+    'Near and far layers slide by different amounts to approximate lateral parallax. The opening is a shape made entirely by its neighbors.',
+  ),
+  11: lab(
+    percent('Worn edges', 72),
+    angle('Key light', -40),
+    'Move the key light from one side of the chest to the other. The painted chips keep their pale edges even when that face turns dark.',
+    'A brush-like texture is drawn procedurally on each plank. The strokes mimic authored wear and stay fixed to the UVs.',
+  ),
+  12: lab(
+    angle('Catchlight angle', 30),
+    percent('Star shape', 84),
+    'Compare the soft reflection on the left with its stylized twin. Move the light and sharpen the star without changing the iris.',
+    'A shader places both marks in eye coordinates and blends a soft spot with a four-point star. It is an art-directed response to a light control.',
+  ),
+  14: lab(
+    ['Shell offset', 0, 18, 8, ' mm'],
+    angle('Object turn', 22),
+    'Set the offset to zero and restore it gradually. Find the new border around the object and check which internal details lack a line.',
+    'An expanded mesh renders only its back faces in ink. Each unit represents ten centimeters. The method follows the silhouette and cannot trace paint boundaries.',
+  ),
+  18: lab(
+    percent('Team paint', 60),
+    ['Squad hue', 0, 290, 170, '°'],
+    'Shrink the team paint on all three drones. Does the center drone still read as the outsider? Follow the crest and shoulder panels.',
+    'A shared tint changes selected panels on two chassis. The opposing hull uses a fixed coral accent and its own crest. Nearby hues can still conflict.',
+  ),
+  19: lab(
+    percent('Hue overlap', 82),
+    percent('Symbol size', 75),
+    'Make both signal colors identical. Can you still distinguish a pickup from a hazard on the lower row?',
+    'The upper row relies on hue alone. The lower row repeats the same signals with independent shapes. Converging hues is a stress test, not a medical vision simulation.',
+  ),
+  20: lab(
+    ['Target bearing', -135, 135, 62, '°'],
+    ['Elevation', -65, 65, 21, '°'],
+    'Move the objective beyond a corner of the viewfinder. The arrow remains inside the frame and rotates toward the missing target.',
+    'A front-facing target uses perspective division. Off-screen directions intersect a safe rectangle. Behind the camera the arrow uses the lateral direction without dividing by negative depth.',
+  ),
+  23: lab(
+    percent('Brush radius', 48),
+    ['Push or pull', -100, 100, 75, '%'],
+    'Pull up the center of the clay, then press a crater into it. Widen the brush and watch where the contour rings begin to move.',
+    'A radial falloff displaces densely sampled vertices on a clay tablet. The ring marks the tool footprint. The operation has no remeshing or volume preservation.',
+  ),
+  24: lab(
+    ['Radial edges', 6, 32, 14, ''],
+    percent('Eye opening', 62),
+    'Close the eyelid. Which edges follow the opening and which run across it? Reduce the loop count to expose the coarse corners.',
+    'Left shows an unadapted triangular patch over the aperture. Right reconstructs the same region with concentric quad loops. No facial solver is involved.',
+  ),
+  25: lab(
+    ['Refinement', 0, 4, 2, ' passes'],
+    percent('Corner support', 45),
+    'Compare the control cage and the refined body. Bring support rings close to the ends to hold a sharper shoulder.',
+    'Catmull–Clark face, edge and vertex rules refine a closed quad cage. Finite iterations approximate the limit surface. The original points remain visible at left.',
+  ),
+  29: lab(
+    percent('Camera spacing', 60),
+    ['Feature error', -10, 10, 3, '°'],
+    'Separate the cameras before introducing a small matching error. Compare the reconstructed coral point with the gold reference on the rock.',
+    'Two known camera rays intersect in a horizontal slice. Perturbing one bearing shows triangulation sensitivity. A real reconstruction estimates many correspondences and poses.',
+  ),
+  30: lab(
+    ['Engine pairs', 1, 3, 2, ''],
+    percent('Exploded view', 44),
+    'Separate the ship into its canopy, fins and engine pods. Assemble a light courier and a heavier tug from the same parts.',
+    'Mirrored pod pairs attach at regular sockets. The modular kit illustrates reuse and clearances without testing thrust or flight.',
+  ),
+  31: lab(
+    ['Trim band', 1, 3, 2, ''],
+    ['Repeat count', 1, 8, 4, '×'],
+    'Pick a strip on the sheet at left. The same strip runs along the parapet and two side posts. Change repeat count to spot the seams.',
+    'Each trim samples a selected V interval and scales U across the motif strip. Corners are capped separately to avoid sampling outside the intended band.',
+  ),
+  32: lab(
+    ['Atlas cell', 1, 4, 3, ''],
+    ['Gutter', 0, 20, 6, ' px'],
+    'Pick an icon in the shared sheet. Compare its large crop on the right while changing the distance between icons.',
+    'Four procedural icons share a 256-pixel texture. A second mesh uses UVs from one cell. The dark gap shows reserved spacing only, without mip-safe edge extrusion.',
+  ),
+  34: lab(
+    angle('Incident direction', 36, 62),
+    percent('Roughness', 42),
+    'Move the golden incoming ray. A blue lobe peaks across the normal. Roughen the surface to spread that peak across more outgoing directions.',
+    'A polar plot shows a cross-section of a normalized cosine-power reflection model. The display compresses the peak to fit and omits the diffuse term.',
+  ),
+  42: lab(
+    angle('View tilt', 48, 72),
+    ['Depth samples', 2, 48, 18, ''],
+    'The flat brickwork at left keeps its UVs. Tilt the view and inspect the recessed joints on the right. Reduce the step count to reveal terraces.',
+    'The fragment shader marches through a procedural brick height field until a sample crosses the surface. Discrete layers shift UVs without changing the plane silhouette.',
+  ),
+  44: lab(
+    percent('Thread contrast', 72),
+    ['Weave repeats', 4, 40, 19, ''],
+    'Follow the broad diamond motif under the thread pattern. The weave can change density without resizing the dye pattern.',
+    'A fine crossed thread function modulates a lower-frequency cloth pattern. At small scales the display may undersample it.',
+  ),
+  45: lab(
+    ['Blend exponent', 1, 16, 5, ''],
+    ['Texture scale', 2, 12, 5, '×'],
+    'The three projection directions have different tints. Tighten the blend on the curved stone and watch the transition bands shrink.',
+    'A fragment shader samples three axis planes and normalizes powered absolute normal components. Diagnostic tints expose the weights.',
+  ),
+  46: lab(
+    ['Mask channel', 1, 3, 2, ''],
+    percent('Mask coverage', 58),
+    'Compare packed color on the left with the chosen data channel in gray. Grow the mask and track which parts of the packed image change.',
+    'The GPU assembles three scalar functions as RGB and extracts one before display conversion. The exercise isolates swizzling, without texture compression.',
+  ),
+  47: lab(
+    ['Bake size', 4, 96, 24, ' px'],
+    angle('Light direction', 40),
+    'The left tile shows encoded normals. Turn the light on the right and look for the relief that survives a tiny bake.',
+    'The CPU samples a carved height function into a normal texture. A flat mesh shades from it. This bake uses analytic gradients rather than a projection cage.',
+  ),
+  48: lab(
+    percent('Paint loss', 47),
+    percent('Dust cover', 30),
+    'Chip away the teal coating until bare steel shows. Add dust and watch it cross the paint boundary.',
+    'Two independent noise masks mix metal, enamel and dust in order. The graphic shader blends colors only, without a layered reflection model.',
+  ),
+  49: lab(
+    percent('Knot distortion', 81),
+    ['Growth bands', 3, 22, 10, ''],
+    'Straight grain goes around a knot when you raise distortion. Increasing the band count tightens growth rings across the entire board.',
+    'A warped coordinate drives a periodic color ramp. Fine ripples add irregularity. The function describes a plank surface instead of a biological growth model.',
+  ),
+  50: lab(
+    percent('Diffusion radius', 65),
+    ['Light position', -100, 100, 8, '%'],
+    'Slide the narrow light across the two wax medallions. The right surface lets red light leak farther than green and blue.',
+    'A separate blur width per channel approximates a diffusion profile on the receiving surface. The highlight stays sharp. No internal paths are traced.',
+  ),
+  51: lab(
+    percent('Transmission', 76),
+    ['Glass thickness', 1, 35, 12, ' mm'],
+    'Compare the bare pattern with the one behind the green slab. Changing thickness removes more red than green.',
+    'The shader scales incoming color by a transmission weight and exponential absorption per channel. Flat parallel viewing omits refraction and surface reflections.',
+  ),
+  52: lab(
+    percent('Scattering', 65),
+    ['Light offset', -100, 100, -18, '%'],
+    'Move the bright disc behind the curtain. Increase scattering until the window bars soften while the broad glow remains.',
+    'A disk of offset samples averages a backlit scene on the right. The left stays clear. This screen-space model omits thickness and internal light transport.',
+  ),
+  59: lab(
+    percent('Alpha cutoff', 48),
+    percent('Edge softness', 54),
+    'The gray source mask stays visible at left. On the right, watch where the checkerboard appears through discarded leaf fragments.',
+    'The shader discards samples below a threshold. Softness changes the source gradient, but the result at each sample is still a binary choice.',
+  ),
+  60: lab(
+    ['Output levels', 2, 10, 4, ''],
+    percent('Dither amount', 82),
+    'Compare the banded sky on the left with its dithered copy. Reduce the level count and watch the checker structure emerge.',
+    'A repeating four-by-four Bayer threshold perturbs a scalar gradient before quantization. It trades broad steps for a spatial pattern.',
+  ),
+  61: lab(
+    ['Wall modules', 3, 7, 5, ''],
+    ['Door slot', 1, 7, 4, ''],
+    'Move the entrance along the facade and change the number of wall bays. The arch, pillars and parapets still meet at the same joints.',
+    'Each bay snaps to fixed sockets. Door position is remapped to the available span. The kit uses a straight wall with two end towers.',
+  ),
+  62: lab(
+    ['Grid divisions', 2, 24, 7, ''],
+    percent('Brush radius', 48),
+    'Shrink the green brush, then subdivide the ground. Follow the white vertex dots to see why a coarse mesh produces angular patches.',
+    'The CPU assigns colors only at vertices. Rasterization interpolates them over each triangle. A brush can fall entirely between samples.',
+  ),
+  63: lab(
+    ['Block shift', -100, 100, 80, '%'],
+    ['Stripe count', 2, 12, 6, ''],
+    'Slide the raised blocks along their walls. The left block carries its stripes. On the right they stay registered with the lower wall.',
+    'One shader uses local position and the other uses the transformed position in global axes. This illustrates texture swimming when geometry moves.',
+  ),
+  64: lab(
+    percent('Stamp jitter', 80),
+    ['Stamp density', 2, 9, 5, ''],
+    'Trace a gold lichen cluster near a cell edge. Jitter breaks the rows while the spots that cross a boundary stay intact.',
+    'A seeded set of irregular stamps varies offset, rotation and size on a shared substrate. The complete stamps are drawn on a texture without per-cell clipping.',
+  ),
+  66: lab(
+    ['Gust phase', 0, 300, 90, '°'],
+    percent('Bend strength', 68),
+    'Scrub the passing gust from side to side. The tips of the reeds move together in patches while their roots stay attached.',
+    'A position-dependent sine drives curved blade geometry. Deflection increases quadratically with height. There is no aerodynamic solver.',
+  ),
+  67: lab(
+    ['Walker position', -100, 100, -15, '%'],
+    percent('Reach', 59),
+    'Move the walker through the reeds. Compare the nearest stalks with those outside the influence radius.',
+    'Each plant bends away from the contact center using a smooth distance falloff. This instantaneous response has no memory or recovery time.',
+  ),
+  71: lab(
+    ['Noise frequency', 1, 6, 3, '×'],
+    ['World offset', 0, 150, 35, '%'],
+    'Watch the center seam between tiles. On the upper shelf each block starts its own noise patch. The lower shelf samples one continuous field.',
+    'Smooth value noise is sampled in local or shared coordinates. The offset pans through that field while the actual tile boundaries remain fixed.',
+  ),
+  72: lab(
+    percent('Random offset', 78),
+    ['Patch count', 2, 8, 5, ''],
+    'Compare the regular pebble pattern with the blended version. Increase offsets until the repeating diagonal is hard to follow.',
+    'The shader mixes randomly shifted samples using smooth grid weights. It omits histogram correction, so stronger blending can reduce contrast.',
+  ),
+  73: lab(
+    percent('Tint variation', 70),
+    ['Patch scale', 1, 6, 3, '×'],
+    'Watch the broad bands of straw and grass change size. The spacing of individual tufts remains fixed.',
+    'Low-frequency value noise modulates the color of a repeated grass mesh. This is a material change without an extra shadow term.',
+  ),
+  74: lab(
+    ['Arc length', 15, 160, 103, '°'],
+    ['Sticker height', -70, 70, 26, '%'],
+    'Move the striped hazard tape along the drum and wrap it farther around the cylinder. Orbit to check the silhouette.',
+    'An open cylindrical mesh follows the barrel with a small radial offset. The strip has separate UVs and leaves the underlying paint intact.',
+  ),
+  75: lab(
+    ['Page column', 1, 6, 3, ''],
+    ['Resident pages', 1, 4, 3, ''],
+    'Shift the gold request window over the large texture. Inspect its four slots at right. A missing page replaces detail with a coarse patch.',
+    'A small CPU page table copies resident tiles from a generated source. The pool mirrors the selected pages without real streaming or eviction timing.',
+  ),
+  77: lab(
+    ['Bend', -100, 100, 60, '%'],
+    ['Road width', 15, 95, 52, ' cm'],
+    'Turn the straight road into an S bend. Widen the strip and watch the inside edge pinch near the sharpest turn.',
+    'A Catmull–Rom spline supplies sampled positions and tangents. Perpendicular offsets form the two sides. Dashes are spaced by arc length.',
+  ),
+  78: lab(
+    ['Layout seed', 1, 90, 31, ''],
+    percent('Path clearance', 55),
+    'Generate another grove with the same trail. Increase the clearance and inspect the empty verge beside the path.',
+    'Seeded candidate points survive only outside a fixed path buffer. The filter enforces a local rule without testing overall navigability.',
+  ),
+  80: lab(
+    angle('Viewing angle', -47, 65),
+    percent('Card alignment', 90),
+    'Turn around the faceted tree and its painted stand-in. Let the card face the viewer, then reduce alignment and look for its thin edge.',
+    'A local turntable simulates a viewer moving around the tree. The right mesh counter-rotates a single cutout. Its captured details cannot reveal new sides.',
+  ),
+  81: lab(
+    ['Branch phase', 0, 300, 75, '°'],
+    percent('Sway', 65),
+    'Follow the gold sockets as the branches sway. Each fan of leaves rotates about its own attachment to the trunk.',
+    'A vertex shader decodes per-vertex pivot positions and phases and rotates offsets before projection. The example uses attributes instead of an exported pivot texture.',
+  ),
+}

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "8d9837ea98afcf19320ab23039aba035326616f6021eb023205a1eb3d6da6932",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The towers conceal the diamond at minimum gap. Opening the gap reveals it and lateral shift can still put a near wall in front of it.",
+      "version": 1,
+      "fingerprint": "14d5af5465cdbaa2401dbf94fda8dfaa924a905fe4e5f894a9713587dfa3aadb",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "50f522fb1c7e9d1a8773796cd196de61192d5d369d1dd74178e5c695bfe7509d",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Lowering the puff cuts the left copy against the ledge. Increasing the fade distance softens the right contact and leaves the upper part of the puff visible.",
+      "version": 1,
+      "fingerprint": "014169f8c22e4c4397bcf1bbdacf5cc9a9afeaf3be37ed93b907019153e5fb49",
+      "reviewed": "2026-12-27"
     }
   }
 }

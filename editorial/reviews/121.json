@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "3ccfdbe735c98582b4f31157fddcbf4c458d0a428e801b38c8d2f3a95a4d31c2",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Low map width produces blocky diagonal window edges. More samples resolve the window bars as the projected angle changes. Lighting uses nearest texel sampling.",
+      "version": 1,
+      "fingerprint": "c3033d0412c812c4d255276afbc06bea1eb8626ad880bc26976eef9e31a636ec",
+      "reviewed": "2026-12-27"
     }
   }
 }

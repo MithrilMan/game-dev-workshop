@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Changing the sun azimuth moves both the illuminated planes and the cast shadows. Isolate removes the ambient contribution.",
+      "reason": "Rotating the sun moves both the illuminated planes and the cast shadows. In isolation the faces without direct light go black.",
       "version": 1,
-      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
       "reviewed": "2026-12-27"
     }
   }

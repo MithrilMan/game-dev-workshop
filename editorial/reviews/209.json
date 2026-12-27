@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "3dfe75bfdd6615d3f8c130fb7a6b4e004f477aa48a1241b2b6451ee930bbeb2e",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The light source crosses the line of treetops. At zero gain the trees retain sharp silhouettes, while stronger gain stretches streaks from the gaps toward the foreground.",
+      "version": 1,
+      "fingerprint": "a98b7d65ef76ccc71366aaa19135675a92451ca476c93f855740398c7d63bdb2",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "3b0bb81bfb161696d087f5a2dab4591df9654827e86e4043dc5edd2dc59e0fee",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "At zero contrast the two chest shapes match. Greater contrast broadens the guard and pinches the scout while head size changes both helmets together.",
+      "version": 1,
+      "fingerprint": "bc9425ecf3f2d3c338866061bb0e0e211a11b953f3c3abe4e0a4332aa4feee6e",
+      "reviewed": "2026-12-27"
     }
   }
 }

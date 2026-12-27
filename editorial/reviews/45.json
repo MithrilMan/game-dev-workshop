@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "24224252d2e8e943667c6bcfd1c460914e126031c981b5b6d4fa326632d3a8e5",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Increasing the exponent narrows the blended colors along curved edges. Scale increases stripe density on all three projections of the same stone.",
+      "version": 1,
+      "fingerprint": "e33f7b9a1970ca8fb2538dd4d8fe21c155966336f9e1bdd225eae17702b0ece6",
+      "reviewed": "2026-12-27"
     }
   }
 }

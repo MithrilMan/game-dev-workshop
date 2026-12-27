@@ -1,3 +1,4 @@
+import { lessons } from '../src/labs/registry'
 import { findExperiment, experiment } from '../src/temple/experiments'
 import { scenes } from '../src/worlds/lessons'
 import { coverage } from '../src/coverage'
@@ -27,6 +28,7 @@ export function exportCatalog(origin: string) {
         materialLab: !!surfaces[t.id],
         sceneLab: !!scenes[t.id],
         engineLab: !!findExperiment(t.id),
+        study: !!lessons[t.id],
         art: !!t.study,
         video: !!video[t.id],
       },
@@ -40,6 +42,18 @@ export function exportCatalog(origin: string) {
     const key = findExperiment(t.id)
     const lab = key && experiment(key)
     const entry = {
+      study: lessons[t.id] && {
+        ...lessons[t.id],
+        linkKey: 'model',
+        controls: lessons[t.id].controls.map(([name, min, max, initial, unit]) => ({
+          name,
+          min,
+          max,
+          initial,
+          unit,
+        })),
+      },
+      liveExample: origin + t.path + '#playground',
       engineLab: lab && {
         url: site + '/studio/#' + key,
         title: lab.title,

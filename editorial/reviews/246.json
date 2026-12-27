@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "a8c82895dbae4bbdc958fb8be303d148b3b98b03ce77e5ae9e7494476cac40b2",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "As the columns move, different pools reach their surfaces. Adding lights increases the number of potential shading pairs.",
+      "version": 1,
+      "fingerprint": "7fd057494032ab5896b801c50a833fb1b79022f56bc73b4cf5c7d172d40d9196",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Increasing the depth threshold removes small surface seams while the edges against the distant backdrop remain.",
+      "reason": "Raising the relative threshold removes fine seams before it removes the column silhouette against the sky. The mask follows the camera.",
       "version": 1,
-      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
       "reviewed": "2026-12-27"
     }
   }

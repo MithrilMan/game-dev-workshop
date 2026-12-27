@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "f932ffcbb3880995f6e9ed0e6abd42a510a8226020af9afd1866c9f83cb8e0a0",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Moving the strike above or below center reverses the cyan corner loop while leaving the dotted center arc fixed. The time control advances translation and rotation together.",
+      "version": 1,
+      "fingerprint": "fee5a810294a0bdaccc739b902960cf6c1e1124339330d8f6d9953fc2e93321f",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The amber rays stop at the column while the remaining rays reach the radius shown above. The caption identifies the hemispherical slice.",
+      "reason": "Fifteen paths share one origin. As the pillar moves closer, up to seven stop at square markers while circular markers remain visible on clear paths. Counts and symbols are legible at phone width.",
       "version": 1,
-      "fingerprint": "ef5d99e6ba6bce53d164746172107e6cfb5a1a95f25cb5fe2f91a87cf6c4f51a",
+      "fingerprint": "bb20440ecb1dad61ec01dff8e1cd320a39e75577a03cc31b03c064115929cf39",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "At zero strength the split disappears. At full strength the base and pillar corners darken. The browser method explains how the two radii are blended.",
+      "reason": "Home and End change the slice from zero to seven hits in the enlarged view. Reset restores the default. The separate effect comparison, radius and strength also respond at 375 and 1440 pixels.",
       "version": 1,
-      "fingerprint": "60c329662da1ec665b7a8c81438bf509a377b6fe4ce7aae325d61cbb30c87f8b",
+      "fingerprint": "1847646b9d3f8f13a48eeed8ce479ef48b95a937363cfbf31b4d8b171d162c66",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,16 +39,16 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "The labeled comparison divider works from the keyboard. Check the sequence of image labels and the divider with a screen reader.",
+      "reason": "The divider responds to keys and touch from both ends. Check the spoken ordering of the comparison percentages, visibility counts and the second comparison in the effect lab.",
       "version": 1,
-      "fingerprint": "5d21a041ef9519b5c2730c69b46e20dcc0c9d6ba4aa34ba7de168f8ef483611f",
+      "fingerprint": "7c1e3bd12aebd6c8451154e2b8e57c730e644d9906937a7b885dd75ba21c3f4a",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "At the plinth, radius spreads occlusion from seams to wider creases. The isolated estimate distinguishes local shading from a directional shadow.",
+      "reason": "The radius broadens the dark seams around the plinth. The isolated visibility mask separates contact darkening from the sun shadow.",
       "version": 1,
-      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
       "reviewed": "2026-12-27"
     }
   }

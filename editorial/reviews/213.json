@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "4492d364e8c24064d178a6c1671a059a749c058ab2446226c57c7c9b3a69544b",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The dark wedge has broad steps in the coarse grid and finer edges at higher resolution. Reducing the shadow weight removes the wedge but leaves the hanging blocker.",
+      "version": 1,
+      "fingerprint": "671899868039814e20cf269a5518f410279590c2bf6a387e40b00b33d61d6041",
+      "reviewed": "2026-12-27"
     }
   }
 }

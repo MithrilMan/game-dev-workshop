@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "ccd0b86d8c07efaebf2876840d75dba60abd21e8a440e1827f3f4d3472ec8699",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "With zero density the floor pool remains but the beam is absent. Adding medium produces a visible cone, and the angle steers it between opposite sides of the room.",
+      "version": 1,
+      "fingerprint": "0136fb99b9d11df2830ed3539062ea7204d15c878c5e26827aecd47d07f6f7d9",
+      "reviewed": "2026-12-27"
     }
   }
 }

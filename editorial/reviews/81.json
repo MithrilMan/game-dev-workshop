@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "887f4481b03c5ccf151c1768492ef7b47963e4f090123ddb8b2c73d39eff8bcd",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The branch phase changes the relative slopes of the leaf fans. Removing sway levels the branches while the six gold sockets remain anchored to the trunk.",
+      "version": 1,
+      "fingerprint": "9f0ae5d7bde5d79c96de4197fc0928e775ff12fcc410452fda11461cc37eb45a",
+      "reviewed": "2026-12-27"
     }
   }
 }

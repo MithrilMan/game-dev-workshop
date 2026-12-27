@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "a3d634491459084684afd73f55df707479aa5c639ff833082e6920d6a778e540",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Short traces miss the stone. Longer traces produce red hits and increasing sample count refines the blocked fraction. These are 3D ray-sphere tests.",
+      "version": 1,
+      "fingerprint": "d98af9a67e6c5f3c7e31568a3ae6fbd054adc916127c4b15bfc5582317d39f3c",
+      "reviewed": "2026-12-27"
     }
   }
 }

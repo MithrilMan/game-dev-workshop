@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "07943497a56aed9d2e93e6da1ca3eb291d6ea67ae46dd19465be45ca8ccd35e1",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The distant group loses individual roofs and windows together when the proxy takes over. The switch distance moves the transition.",
+      "version": 1,
+      "fingerprint": "88e3a5c19696fc85087b58055a148142663fa8f167bfb212c60b900895df8448",
+      "reviewed": "2026-12-27"
     }
   }
 }

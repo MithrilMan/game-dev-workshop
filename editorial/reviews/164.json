@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "48860c4bd8a18151a17ccf41765d7a6832dcaf26346226b47477aa5669232207",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The inner gold ring reaches the red boundary at the end of the countdown. Moving the pawn outside changes its base ring from red to cyan.",
+      "version": 1,
+      "fingerprint": "45a080405fb9853050f5e72374c9c744576b8184128def9e347af4e66d56adab",
+      "reviewed": "2026-12-27"
     }
   }
 }

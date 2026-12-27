@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "ae6569b59d0ab4e9e08cb7de9daa444ac66fda3bc9fe700e2888de7f652bda4d",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The tire marks follow the moving stamp only within the resident tiles. Increasing residency exposes more of the curve.",
+      "version": 1,
+      "fingerprint": "d178c4b2eea6e7c40126803ed3738d1ae12758f73600cd4960c51462d0120a25",
+      "reviewed": "2026-12-27"
     }
   }
 }

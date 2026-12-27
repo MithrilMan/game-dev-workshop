@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "52a6a865b8e62e087c96a108b85a09668a417562f6f591d31f134cf263905759",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Faster travel widens the visible roadside as the field of view ramps up. The center of convergence stays put.",
+      "version": 1,
+      "fingerprint": "a16a77d0bb6b6af12fc89780d17ddb09895ec6349e4c9a648f845d6255fcb62d",
+      "reviewed": "2026-12-27"
     }
   }
 }

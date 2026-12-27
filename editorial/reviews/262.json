@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "aec4704f708ebf030230f72a634ca028c6bcb6732570ccd1bda6f8043735482e",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The longer search redistributes coverage along more of the wing steps. Reducing coverage weight exposes the original steps.",
+      "version": 1,
+      "fingerprint": "e2bc0f09bd0f1237e7040c5c540e1b1b4d6f1ce30737f3c85a0e9263ff76a645",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "5eb5d53e3fc10e3776f7c7a8bb0e40e4aa48983f621a81222a7db47891c9a0df",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Moving the lamp toward the coral wall increases red spill onto the floor. Lowering reflectance leaves direct light but removes the returned tint.",
+      "version": 1,
+      "fingerprint": "f84ca94309a82c5cf9505779dc9701a88b936956b5c62ec4556e0e109b63bbc8",
+      "reviewed": "2026-12-27"
     }
   }
 }

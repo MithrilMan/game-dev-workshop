@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "5856a91178f32e6c8ed793f3717f823e199b4e5e296450e7391165d907d37c57",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "A clear medium hides the torch beam. Higher silt density brightens the nearby cone but attenuates its far end as the torch rotates.",
+      "version": 1,
+      "fingerprint": "fd556c7648dd79ab93fc7b273f4491003d243df3c1f696ed0b8a33e35e7ab788",
+      "reviewed": "2026-12-27"
     }
   }
 }

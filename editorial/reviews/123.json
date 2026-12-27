@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "8263e74c2d6bfa8c0804c591f6a638ceef1dec5b2a174a28de7a6b099ead4833",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The local sample count grows cubically around the stone. Its refinement region changes with radius while separate outer samples stay coarse.",
+      "version": 1,
+      "fingerprint": "e18cc2ff77616caa02d2fe2ad5e08b574f33653a4bc72db5d931be8a1c146dae",
+      "reviewed": "2026-12-27"
     }
   }
 }

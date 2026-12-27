@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "ebfcf52a2946786fd094d874c3d3816bc97818e373da311248de14ad8943da82",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Sliding both upper blocks moves the left stripes with their block. The right stripes align across the gap. Higher stripe counts make the registration easier to inspect.",
+      "version": 1,
+      "fingerprint": "b284164674df9be579bf42e37f81a22ff7bbc8c5469b92576b1ac5eb943bfb71",
+      "reviewed": "2026-12-27"
     }
   }
 }

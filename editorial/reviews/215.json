@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "93e4ce376728b8e568bc6b43bcb3630f6adc9bdfa25403841429cc174629b0ca",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Erosion breaks up the continuous cloud bank and opens gaps between wisps. Maximum self-shadow darkens the lower lobes while the upper rim stays bright.",
+      "version": 1,
+      "fingerprint": "f9daeb2caae950249e492e0a6fd6f260cfaa5e62702d220a827f983e9442a8ce",
+      "reviewed": "2026-12-27"
     }
   }
 }

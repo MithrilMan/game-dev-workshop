@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "b07b76704c95e60658401ca95392efbe53758b6be16b48ca7547e1d039fa940d",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Rotating the inspection cone swaps the highlighted towers. Opening the cone admits more towers without moving them.",
+      "version": 1,
+      "fingerprint": "c1759b2f7721c4f66fce9d89ef7c7b54ac694ca272352f936c24a7e3dc0f2913",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -1,0 +1,82 @@
+import type { Lesson } from '../contract'
+import { exercise as lab } from './axes'
+export const fieldLessons: Record<number, Lesson> = {
+  175: lab(
+    ['Swirl', -100, 100, 62, '%'],
+    ['Grid columns', 4, 19, 10, ''],
+    'Follow the gold tracks from left to right. Reverse the cyan arrows near the vortex, then reduce the grid density to lose detail near its core.',
+    'A sampled velocity grid guides a set of tracers using bilinear interpolation. This exercise sets velocity directly. It does not integrate a force or solve for pressure.',
+  ),
+  176: lab(
+    ['Noise scale', 1, 5, 2, ''],
+    ['Trace time', 5, 52, 30, ' steps'],
+    'Follow neighboring paths as they separate around the same turn. Longer traces reveal closed swirls hiding in the short segments.',
+    'Finite differences of a smooth seeded potential give a rotated gradient in two dimensions. Midpoint integration approximates each path. Numerical sampling can still change particle spacing.',
+  ),
+  177: lab(
+    ['Octaves', 1, 6, 4, ''],
+    ['Persistence', 12, 72, 48, '%'],
+    'The left ridge uses one octave. Add smaller details to the same terrain on the right, then change how much each successive layer contributes.',
+    'A two-dimensional gradient lattice with a quintic fade displaces a finite mesh. Frequencies double with each octave. Small waves eventually become undersampled.',
+  ),
+  178: lab(
+    ['Seed drift', -100, 100, 20, '%'],
+    ['Crack width', 1, 20, 7, '%'],
+    'Follow the gold seed as it moves. The nearest region changes shape and a bright seam appears where two distances agree.',
+    'A fragment shader searches a fixed set of twelve sites, tracks the nearest two distances and shades their difference. Seam width in this metric varies with direction.',
+  ),
+  179: lab(
+    ['Sample count', 24, 240, 111, ''],
+    ['Candidates', 1, 42, 18, ''],
+    'Compare random points on the left with the same count on the right. Give each new point more candidate positions and check whether large empty patches shrink.',
+    'Best-candidate sampling prefers positions far from their nearest neighbor, including across tile edges. It illustrates the spacing sought in blue noise without proving the frequency spectrum.',
+  ),
+  181: lab(
+    ['Spokes', 3, 28, 12, ''],
+    ['Twist', -180, 180, 69, '°'],
+    'The straight stripes at left wrap around a portal at right. Follow a stripe as it bends toward the center. Count the repetitions around the rim.',
+    'A shader maps angle and radius to a repeating band pattern. Integer angular repetition closes the seam. The central singularity is hidden by a dark core.',
+  ),
+  182: lab(
+    ['Sprite height', -60, 72, 12, ' cm'],
+    ['Fade depth', 1, 80, 48, ' cm'],
+    'Slide the dust through both ledges. The left crop cuts sharply at contact. Increase the fade range to soften the contact on the right.',
+    'A procedural puff compares its depth with an analytic sloping plane. The right view scales opacity by the positive gap. Transparent depth layers are absent.',
+  ),
+  183: lab(
+    ['Cycle phase', 0, 94, 85, '%'],
+    ['Flow strength', 0, 150, 95, '%'],
+    'Follow the gold streaks around the central eddy. The left panel uses one offset. The right mixes a second sample as the first resets.',
+    'An analytic vector map offsets UVs in two staggered cycles, using complementary triangular weights. The underlying pattern stays fixed. There is no moving water mesh.',
+  ),
+  184: lab(
+    ['Shimmer', 0, 100, 72, '%'],
+    ['Rising phase', 0, 160, 40, '%'],
+    'Inspect the straight rails above the burner. Increase the offset and scrub the rising heat. Watch the far edges of the frame stay straight.',
+    'A shader perturbs the lookup coordinates of a generated backdrop under a tapered plume mask. The opaque burner is drawn after the distortion. There is no general depth test against other foreground objects.',
+  ),
+  186: lab(
+    ['Grate bars', 2, 14, 6, ''],
+    ['Mask turn', -75, 75, 25, '°'],
+    'Follow the bright stripes from the wall onto the buttresses. Rotate the pattern while the masonry stays put. More bars divide the same light footprint.',
+    'A single Three.js spotlight projects a procedurally painted cookie onto the geometry. Its texture modulates incidence without any real grate or blocker shadows.',
+  ),
+  187: lab(
+    ['Ember age', 0, 100, 45, '%'],
+    ['Light power', 0, 100, 72, '%'],
+    'The three largest sparks each carry a lamp. Turn power down to zero and watch the brick faces lose their warm pools while the sparks remain.',
+    'Point lights follow three analytic particle paths. Their power decays with age. The smaller sparks stay unlit and the lights have no shadow maps.',
+  ),
+  188: lab(
+    ['Simulation step', 1, 56, 40, ''],
+    ['Pressure iterations', 0, 20, 9, ''],
+    'Watch the amber and blue dye move through the same stream. Raise the pressure solve count and compare the remaining divergence in the readout.',
+    'A small grid advects velocity and two dye concentrations, then projects velocity with an iterative pressure solve. Bilinear sampling diffuses dye and the zero boundary values limit this toy solver.',
+  ),
+  189: lab(
+    ['Slice', 0, 31, 16, ' / 31'],
+    ['Density threshold', 5, 95, 44, '%'],
+    'Move the selected plane through the stack on the left. Inspect the matching texels on the right. Different depth layers cut the two lobes in different places.',
+    'The GPU reads a generated 32 × 32 × 32 red-channel texture with trilinear filtering. Each step samples the center of one layer. The wire cube marks the domain, not the solid shape.',
+  ),
+}

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "d29ae2e1ccc0a71026ab1f0da9389c0c32a31f7925fbf090258d08f70a267fe0",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Stronger scattering softens the right window bars into their surroundings. The bright disc moves to either side in both the clear and diffused views.",
+      "version": 1,
+      "fingerprint": "4b92b23beec02ca5fe867aadd77f03556367f58712d4cd67bf8054701968216c",
+      "reviewed": "2026-12-27"
     }
   }
 }

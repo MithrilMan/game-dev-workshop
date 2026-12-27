@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "5f37209aa4b53da5a732b06cf653c262fd8a4c7650ec928c8583f2abc075af7a",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Six radial edges give the right lid angular corners. More edges round the loops. Closing the eye narrows those loops while the left grid continues across the iris.",
+      "version": 1,
+      "fingerprint": "f043c6e22b2923014272245ba6be6358e1b08d070ca66c3e953e89b7e07687eb",
+      "reviewed": "2026-12-27"
     }
   }
 }

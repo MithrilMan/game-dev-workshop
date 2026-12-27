@@ -1,0 +1,641 @@
+.lessonGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+  margin: 24px 0 46px;
+}
+.reading,
+.lessonPlay {
+  min-width: 0;
+  container-type: inline-size;
+}
+.lessonPlay:has(.expanded),
+.lessonPlay:has(dialog[open]) {
+  container-type: normal;
+  z-index: 101;
+}
+.inlineStudio {
+  padding: 0;
+}
+.inlineStudio .studioTitle,
+.benchHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0 0 10px;
+}
+.inlineStudio .studioTitle button,
+.benchHead button,
+.openTemple {
+  font-size: 13px;
+  font-weight: 600;
+  gap: 6px;
+  min-height: 36px;
+  padding: 6px 11px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+}
+.inlineStudio .studioTitle button svg,
+.benchHead svg,
+.openTemple svg {
+  width: 16px;
+  height: 16px;
+}
+.benchHead span,
+.openTemple {
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-right: auto;
+  font-size: 13px;
+  font-weight: 620;
+}
+.openTemple {
+  padding: 6px 0;
+  border: none;
+}
+.benchHead button,
+.benchHead span {
+  background: none;
+}
+.benchHead button:hover,
+.openTemple:hover {
+  color: var(--accent);
+  background: var(--dim);
+}
+.benchInner,
+.inlineStudio .rig {
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  background: var(--panel);
+  overflow: hidden;
+}
+.benchHead {
+  margin: 0;
+  padding: 9px 14px;
+}
+.benchGlass {
+  width: 100%;
+  aspect-ratio: 2;
+  background: #101829;
+  position: relative;
+}
+.benchGlass canvas,
+.benchGlass [role='status'] {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+.benchGlass canvas[tabindex='0'] {
+  cursor: grab;
+  touch-action: none;
+}
+.benchGlass canvas:active {
+  cursor: grabbing;
+}
+.benchGlass canvas:focus-visible {
+  outline-offset: -4px;
+}
+.benchGlass [role='status'] {
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  color: white;
+  padding: 22px;
+  text-align: center;
+}
+.glassTools {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  display: flex;
+  background: #070a15bb;
+  border-radius: 10px;
+  color: white;
+}
+.glassTools button {
+  padding: 8px;
+}
+.glassTools svg {
+  width: 18px;
+  height: 18px;
+}
+.benchReadout {
+  font-size: 13px;
+  padding: 10px 18px;
+  font-weight: 550;
+  line-height: 1.55;
+  border-bottom: 1px solid var(--line);
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+.benchInner fieldset {
+  margin: 0;
+  min-width: 0;
+  border: none;
+  padding: 17px 18px 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
+}
+.benchInner label {
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 550;
+}
+.benchInner label span {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.benchInner label output {
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.benchInner input {
+  width: 100%;
+  margin: 0;
+  height: 35px;
+  display: block;
+  cursor: pointer;
+  accent-color: var(--accent);
+}
+.benchInner p,
+.behind p {
+  padding: 8px 18px 17px;
+  font-size: 14px;
+  color: var(--body);
+  line-height: 1.6;
+}
+.behind {
+  border-top: 1px solid var(--line);
+}
+.behind summary {
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 550;
+  padding: 12px 18px;
+  display: list-item;
+}
+.inlineStudio .behind {
+  border: 0;
+}
+.inlineStudio .behind summary {
+  padding: 12px 0;
+}
+.inlineStudio .rig {
+  gap: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+.inlineStudio .monitor,
+.inlineStudio .settingsPanel {
+  border: none;
+  border-radius: 0;
+}
+.inlineStudio .monitor:not(.expanded) .stage {
+  height: clamp(230px, 50cqw, 430px);
+  flex: auto;
+  min-height: 0;
+}
+.inlineStudio .settingsPanel {
+  padding: 13px 18px;
+  gap: 12px;
+  border-top: 1px solid var(--line);
+}
+.inlineStudio .settingsPanel .eyebrow {
+  display: none;
+}
+.inlineStudio .settingsPanel h2 {
+  font-size: 19px;
+  margin: 0;
+}
+.inlineStudio .settingsPanel fieldset {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.inlineStudio .settingsPanel label {
+  font-size: 13px;
+  margin: 0;
+}
+.inlineStudio .settingsPanel input {
+  height: 32px;
+}
+.inlineStudio .settingsPanel p {
+  font-size: 14px;
+  padding-top: 0;
+  border: none;
+}
+.inlineStudio .displays {
+  gap: 3px;
+  padding: 8px;
+}
+.inlineStudio .displays button {
+  padding: 6px 8px;
+  min-height: 34px;
+}
+.inlineStudio .telemetry {
+  font-size: 12px;
+  padding: 9px 14px;
+}
+.inlineStudio .telemetry code {
+  font-size: 11px;
+}
+.bench dialog {
+  width: min(94vw, 140vh);
+  max-width: 1390px;
+  max-height: 94dvh;
+  padding: 0;
+}
+.bench dialog .benchInner {
+  border: 0;
+}
+.reading .tabs {
+  position: sticky;
+  top: var(--bar);
+  z-index: 3;
+  gap: clamp(14px, 4cqw, 30px);
+  margin: 0 0 18px;
+  background: var(--bg);
+}
+.reading .tabs button {
+  padding-block: 14px;
+  font-size: 14px;
+}
+.reading .prose {
+  max-width: none;
+}
+.reading .prose p {
+  max-width: 71ch;
+}
+.reading h2 {
+  font-size: clamp(20px, 4.7cqw, 26px);
+  line-height: 1.22;
+}
+.reading .prose h2:first-child {
+  margin-top: 14px;
+}
+.reading .diagram {
+  border-radius: 16px;
+  margin-block: 23px;
+}
+.reading .diagram section {
+  padding: 12px;
+  gap: 12px;
+}
+.reading .diagram section div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 9px;
+  min-width: 0;
+  text-wrap: balance;
+  font-size: 14px;
+  padding-bottom: 4px;
+}
+.reading .diagram section svg {
+  background-image: radial-gradient(ellipse at 42% 42%, #232d48, #11162b);
+  background-size: cover;
+  margin: 0;
+  border-color: #404961;
+  height: auto;
+  max-height: none;
+  aspect-ratio: 12/7;
+}
+.reading .diagram figcaption {
+  font-size: 14px;
+  color: var(--body);
+  line-height: 1.6;
+}
+.reading .diagram .controls,
+.reading .material .controls {
+  gap: 10px;
+  padding: 10px 14px;
+}
+.reading .diagram .control {
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.reading .diagram .control input {
+  min-width: 60px;
+}
+.reading .diagram .control output {
+  width: auto;
+  min-width: 58px;
+}
+.backToLab {
+  display: none;
+}
+@media (min-width: 1240px) {
+  main:has(article) {
+    padding-inline: max(2.6vw, calc((100vw - var(--rail) - 1470px) / 2));
+  }
+  .lessonGrid {
+    grid-template-columns: minmax(0, 1.24fr) minmax(0, 1fr);
+    gap: clamp(26px, 2.4vw, 48px);
+  }
+  .lessonPlay {
+    position: sticky;
+    top: calc(var(--bar) + 10px);
+  }
+  .lessonPlay:has(.expanded) {
+    position: static;
+  }
+  .reading .prose p {
+    font-size: 15.5px;
+  }
+  .reading .tabs {
+    margin-top: -3px;
+  }
+  .reading .tabs button {
+    gap: 6px;
+  }
+  .inlineStudio .monitor:not(.expanded) .stage {
+    height: clamp(216px, min(53cqw, 38dvh), 438px);
+  }
+}
+@media (max-width: 1239px) {
+  .reading .prose {
+    margin-inline: auto;
+    max-width: 80ch;
+  }
+  .reading .tabs {
+    margin-bottom: 0;
+  }
+  .reading .backToLab {
+    display: flex;
+    font-size: 13px;
+    color: var(--accent);
+    padding-block: 12px 0;
+    width: fit-content;
+  }
+}
+@container (max-width:615px) {
+  .reading .diagram section {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .reading .diagram section div {
+    width: 100%;
+  }
+  .reading .study {
+    display: block;
+  }
+  .reading .study figcaption {
+    padding: 16px;
+    font-size: 14px;
+  }
+  .reading .study img {
+    display: block;
+  }
+  .inlineStudio .settingsPanel fieldset {
+    gap: 10px;
+  }
+  .inlineStudio .settingsPanel label span {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 2px 6px;
+  }
+  .inlineStudio .settingsPanel label + label {
+    border-left: 1px solid var(--line);
+    padding-left: 9px;
+  }
+  .reading .lab .controls {
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px;
+  }
+  .reading .lab .control {
+    flex-basis: 100%;
+  }
+}
+@container (max-width:510px) {
+  .inlineStudio .settingsPanel fieldset,
+  .benchInner fieldset {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .inlineStudio .settingsPanel label span {
+    display: flex;
+    justify-content: space-between;
+  }
+  .inlineStudio .settingsPanel label + label {
+    border: 0;
+    padding: 0;
+  }
+  .inlineStudio .settingsPanel {
+    gap: 8px;
+    padding: 12px;
+  }
+  .inlineStudio .settingsPanel h2 {
+    font-size: 17px;
+  }
+  .inlineStudio .telemetry code {
+    display: none;
+  }
+  .reading .tabs {
+    justify-content: flex-start;
+    gap: 16px;
+  }
+  .reading .tabs button {
+    font-size: 13px;
+  }
+  .reading .tabs svg {
+    display: none;
+  }
+  .benchInner fieldset {
+    padding: 12px 14px 0;
+  }
+  .benchHead {
+    padding: 8px 12px;
+  }
+}
+@container (max-width:380px) {
+  .inlineStudio .studioTitle button {
+    font-size: 0;
+    gap: 0;
+    padding: 7px;
+  }
+  .reading .tabs {
+    gap: 10px;
+    justify-content: space-between;
+  }
+  .reading .tabs button {
+    font-size: 12px;
+  }
+  .reading .diagram .control {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    width: 100%;
+  }
+  .reading .diagram .control input {
+    grid-row: 2;
+    grid-column: 1/-1;
+    width: 100%;
+  }
+  .reading .diagram .control output {
+    grid-row: 1;
+    grid-column: 2;
+  }
+  .inlineStudio .displays button {
+    padding: 6px;
+    font-size: 12px;
+  }
+}
+@media (min-width: 1240px) {
+  .lessonPlay:not(:has(.expanded)) {
+    scrollbar-width: thin;
+    max-height: calc(100dvh - var(--bar) - 16px);
+    overflow: auto;
+  }
+}
+.labPicker,
+.labPicker label,
+.labPicker div,
+.selectedStudy > a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.labPicker {
+  max-width: 1640px;
+  padding: 20px 4vw 0;
+  margin: auto;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+.labPicker label {
+  font-weight: 550;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+.labPicker select {
+  min-width: 0;
+  max-width: 100%;
+  font: inherit;
+  background: var(--tile);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  border-radius: 8px;
+  padding: 9px;
+}
+.labPicker button,
+.labPicker > a {
+  padding: 9px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+}
+.labPicker button:hover,
+.labPicker > a:hover,
+.labPicker > a[aria-current] {
+  background: var(--dim);
+  color: var(--accent);
+}
+.labPicker svg {
+  width: 18px;
+  height: 18px;
+}
+.selectedStudy {
+  margin: 28px auto;
+  max-width: 1050px;
+  padding: 0 4vw;
+  container-type: inline-size;
+}
+.selectedStudy h1 {
+  font-size: clamp(28px, 4vw, 48px);
+}
+.selectedStudy > a {
+  margin-block: 14px 20px;
+  color: var(--accent);
+  width: fit-content;
+}
+@media (max-width: 640px) {
+  .labPicker {
+    gap: 6px;
+  }
+  .labPicker label {
+    order: 3;
+    gap: 6px;
+    flex: 1 1 100%;
+  }
+}
+.figureHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 600;
+  gap: 8px;
+  margin: 17px 0 7px;
+}
+.figureHead span {
+  color: var(--muted);
+}
+.figureHead button {
+  padding: 7px 10px;
+  border-radius: 8px;
+  background: var(--dim);
+  color: var(--accent);
+  gap: 6px;
+}
+.figureHead svg {
+  width: 15px;
+  height: 15px;
+}
+.reading .visualPair .diagram {
+  margin-top: 0;
+}
+.visualPair dialog {
+  width: min(97vw, 1250px);
+  max-width: 98vw;
+  max-height: 96dvh;
+  padding: 0 12px 12px;
+  container-type: inline-size;
+}
+.visualPair dialog .figureHead {
+  position: sticky;
+  top: 0;
+  background: var(--panel);
+  margin: 0;
+  padding: 10px 0;
+  z-index: 1;
+}
+.visualPair dialog .diagram {
+  margin-bottom: 0;
+}
+.visualPair dialog .diagram section {
+  display: flex;
+}
+.visualPair dialog .diagram section svg {
+  max-height: 58dvh;
+}
+@media (max-width: 680px) {
+  .visualPair dialog .diagram section {
+    display: grid;
+  }
+  .visualPair dialog .diagram section svg {
+    max-height: 27dvh;
+  }
+  .visualPair dialog .diagram .controls {
+    position: sticky;
+    bottom: 0;
+  }
+}
+@media (min-width: 1240px) {
+  .lessonPlay:has(.expanded) {
+    overflow: visible;
+    max-height: none;
+  }
+}
+.inlineStudio .toolrow button:focus-visible,
+.benchHead button:focus-visible {
+  outline-offset: 1px;
+}

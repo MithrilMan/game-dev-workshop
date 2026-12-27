@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "98c7c5cef94c0d52c8b267a7fcf8bbe433becb5dbd73c2b457394b43a0dd42c3",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Moving the beacon leaves the bright spot on the orb behind until the captured position changes. A frozen synthetic environment stands in for a saved capture.",
+      "version": 1,
+      "fingerprint": "b529b66cc45796819c0c286ccb1164c0d574ca6ca55c6c0d93ed7a77aa522a45",
+      "reviewed": "2026-12-27"
     }
   }
 }

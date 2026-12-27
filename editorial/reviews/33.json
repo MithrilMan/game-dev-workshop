@@ -39,16 +39,16 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Both material controls work by keyboard at phone and desktop sizes. Screen reader order when entering the WebGL view still needs listening.",
+      "reason": "Checked keyboard adjustment of the embedded metalness and roughness controls and the secondary material at two widths. Listen to the reading order between these views with a screen reader.",
       "version": 1,
-      "fingerprint": "81ca1713086c0f574f26862fb30ab0f20fdbd8072365e700bdbcdbf3b7704201",
+      "fingerprint": "fe3c30ba0e01b653726cd25b35cb7262ed34481eab627d1599cce5b5152ea2c2",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "The lit guard changes from painted diffuse yellow to strongly reflected room light. Isolate removes the key and sky lights.",
+      "reason": "The guard loses diffuse yellow as the metallic response dominates. Room-only lighting separates the environment contribution from direct light.",
       "version": 1,
-      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
       "reviewed": "2026-12-27"
     }
   }

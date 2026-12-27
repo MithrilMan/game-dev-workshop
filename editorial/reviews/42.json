@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "a36e76c3eadc1decaf16ed3f0226c6d499e823185675a17bbed214dd8c7b2826",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Reversing the tilt shifts which side of the recessed brick joints is visible on the right. Two samples give coarse tonal steps compared with the larger sample budget. The left stays flat.",
+      "version": 1,
+      "fingerprint": "02dbb15e4e6bb4dceca5e320402660f158d25e56cb858a808657d8f7af264037",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "51b1c1cf3c49ee66dd93b02411498e13ed48196910db64cd4cb5366c73744864",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Reducing panel coverage removes the colored shoulder patches but preserves the crests. Changing squad hue recolors the outer pair and leaves the center rival coral.",
+      "version": 1,
+      "fingerprint": "bdd19700b7216c8d2a1d13563be99d95a7b12a70a23aa429e89ac3a77f2ae357",
+      "reviewed": "2026-12-27"
     }
   }
 }

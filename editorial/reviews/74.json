@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "c8709fda27bd3c8d2fa70c0433ade3d93289a5602e36a90c84eb11305ad0a334",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Changing arc length takes the hazard strip from a narrow patch to a broad wrap. Moving its height slides it between the two barrel rims.",
+      "version": 1,
+      "fingerprint": "0dfe04e3dc271c2dbfccb0bca9bc76124cf0dd9a55f2835884610d517828c492",
+      "reviewed": "2026-12-27"
     }
   }
 }

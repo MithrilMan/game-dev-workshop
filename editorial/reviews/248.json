@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "877c63ff64aaa4dc7c3c676312bb710961709ca884eaa147c1e3cfd77cf609ae",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Increasing the radius lights more cells. Adding depth slices changes the shape of the affected volume in the frustum.",
+      "version": 1,
+      "fingerprint": "3ede3e8c6f114c17c61cbb595ee3f76363284254d3ec8095bf1e2d53793c1f8e",
+      "reviewed": "2026-12-27"
     }
   }
 }

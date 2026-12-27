@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "4172555bc3cf6cb24b7032c508b0639576d240629708b6d0921b56f4f2efc3d5",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Removing the detail slope reveals the broad underlying highlight. Increasing frequency packs more glints into the same flat surface.",
+      "version": 1,
+      "fingerprint": "f90c59ce91e297a983f120eceafdd15eedcc82dde82611bf94a33022c55b519e",
+      "reviewed": "2026-12-27"
     }
   }
 }

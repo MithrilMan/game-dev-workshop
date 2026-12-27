@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "e9c2fbba270360b5745f40ea33905f4281965d3495b63d6fd7d42f7fcf5f6117",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "One blocked ray produces an abrupt footprint. Increasing the number of samples introduces partial visibility around it. Moving the source changes the visible fraction.",
+      "version": 1,
+      "fingerprint": "6bbce0501ba33a74ca34825c7d4987c773a35b16f0ba57508bd7a57e1d241818",
+      "reviewed": "2026-12-27"
     }
   }
 }

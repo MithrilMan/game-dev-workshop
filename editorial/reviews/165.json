@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "6a2ebd953d1775052d786378e92f4383f43311083a5e513f4405e7cd3e178bf6",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The before and after poses move the sword and crate around one high-contrast frame. At contact the emphasis control changes the burst from a tiny spot to long spikes.",
+      "version": 1,
+      "fingerprint": "a69d9b13d6faaa93d4a807e3aae71d5181dc45bf67c6527c20b61ebdd70fbd8b",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Setting falloff to zero removes height variation. Increasing it separates paths close to the floor from higher rays.",
+      "reason": "Varying falloff changes how quickly the low mist clears with height. Orbiting shows different transmission along low and high sight lines.",
       "version": 1,
-      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
       "reviewed": "2026-12-27"
     }
   }

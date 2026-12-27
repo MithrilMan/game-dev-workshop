@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "c12c9b443e98273c227a7d860fac4b545d4c2e4e07d5b3f50169a1e8b7fcfe84",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The same gear teeth line up across base color, normal, depth and lit output. Rotation changes the projected channels together.",
+      "version": 1,
+      "fingerprint": "34e1cb3c587e11f89461f6fef92d0433f5a7eb638e60cf7806011a3759f0b5a8",
+      "reviewed": "2026-12-27"
     }
   }
 }

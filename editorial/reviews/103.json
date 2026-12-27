@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "f329802eb5c7248684570f33f037c10e13c4aa5d471a25c4da103e8035ea3708",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Extending the wedge suppresses red before blue. Changing red absorption alters the red channel while leaving the others intact. Only transmission is modeled.",
+      "version": 1,
+      "fingerprint": "7481289400350aaddfbdc98f1e610bad9368b606598682ea65330b2b28155cd9",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "b7d782c882f232d9bfd43e8b24db835c1a1d1e72fd963a1e57719c78affa2c30",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Moving the cut plane leaves part of the last accepted group beyond it. Larger clusters increase the amount of retained geometry.",
+      "version": 1,
+      "fingerprint": "370217004bd69f61187a76c4405cded56ec19f2ffdaeee24741b4cad85f4927d",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "c6e015a939b3180bc220eadaebd9ea1c63c510db083ec9394af45f87dd75313f",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The ridges disappear into one gray when separation falls to zero. Brightening the winding path restores a distinct route to the tower without moving it.",
+      "version": 1,
+      "fingerprint": "b2e858521cc1eab1c911059f004d9ff63fd248ee616abda7064604a63a470eb3",
+      "reviewed": "2026-12-27"
     }
   }
 }

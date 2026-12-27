@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "6fba24c7ec476e08f2d22be7f6e8c3d9a4e7111ca02d8dc9587fa629d79364cf",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Zero restitution stops the path at the first floor contact. Higher restitution restores the arc. Maximum friction leaves a vertical rebound above the pin.",
+      "version": 1,
+      "fingerprint": "1299dc413099de4feede763eaed2f8cfac822c77fc922191457c61d9750f6507",
+      "reviewed": "2026-12-27"
     }
   }
 }

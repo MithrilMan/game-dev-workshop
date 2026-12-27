@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "bd03b3f40f4fae02fc3d19b103c42afe7fc388f2e7a24e74ef987f8ae0907d1a",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Two levels create a broad hard step. More levels add intermediate bands. Dither strength introduces an ordered pattern only on the right gradient.",
+      "version": 1,
+      "fingerprint": "514d02115eb92255eb43cc842920e6cc99dcb5fb03051c8d70fb3f34817b9beb",
+      "reviewed": "2026-12-27"
     }
   }
 }

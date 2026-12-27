@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "97f10d22f6ab6b4aa0cbfb6b0fdd212413207a36e19e4623f9a33ff5b6024bbd",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Rejecting history at the bright exhaust removes its old trail while the body retains detail. The model isolates the reactive mask.",
+      "version": 1,
+      "fingerprint": "4b81251e3834170c81feb5fb41db108e1589aa7996dd621bbafa57d1fc894c47",
+      "reviewed": "2026-12-27"
     }
   }
 }

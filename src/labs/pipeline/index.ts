@@ -1,0 +1,317 @@
+import type { Lesson } from '../contract'
+import type { Axis } from '../../worlds/lessons'
+const pct = (name: string, value = 65): Axis => [name, 0, 100, value, '%']
+const count = (name: string, min: number, max: number, value: number): Axis => [name, min, max, value, '']
+const lab = (a: Axis, b: Axis, observation: string, method: string): Lesson => ({
+  controls: [a, b],
+  observation,
+  method,
+})
+const speed = pct('Travel', 70),
+  source = pct('Sun position', 68)
+const grid = count('Source width', 24, 150, 56)
+const exposure: Axis = ['Exposure', -3, 4, 1, ' EV']
+const distance: Axis = ['Distance', 1, 20, 11, ' m']
+const stages: Axis = ['Frame', 0, 20, 13, '']
+export const lessons: Record<number, Lesson> = {
+  221: lab(
+    pct('Shutter interval', 24),
+    pct('Pan speed', 80),
+    'Follow the skyline and taillights as the camera sweeps horizontally. Shorten the exposure to freeze both.',
+    'The GPU averages 16 translated views of a layered illustration during one exposure. Strong motion reveals the separate taps. A real pan also changes perspective.',
+  ),
+  222: lab(
+    pct('Car travel', 84),
+    pct('Shutter interval', 26),
+    'Keep an eye on the sharp lane markers while the moving car spreads over them.',
+    'Integrate 16 car positions over the same stationary background. Separate layers preserve the newly visible road, which a single velocity buffer cannot always recover.',
+  ),
+  223: lab(
+    pct('Impact strength', 76),
+    pct('After impact', 19),
+    'Scrub forward after the hit. The horizon rolls and slides, then settles as the impulse decays.',
+    'Combine damped translation and roll with different frequencies. A small crop reserves overscan. This models image motion without any camera collision.',
+  ),
+  224: lab(
+    pct('Smoothing', 83),
+    pct('Turn progress', 72),
+    'Watch the car drift right while the camera catches up. At zero smoothing the car stays centered throughout the move.',
+    'Evaluate a first-order follower for a target moving at constant speed across the frame. The growing gap is the tracking error during that move.',
+  ),
+  225: lab(
+    ['Horizontal FOV', 40, 100, 78, '°'],
+    pct('Speed response', 70),
+    'Watch how much of the roadside enters the view as speed increases. The vanishing point stays fixed.',
+    'A focal-length ratio rescales a wide pinhole view around its center. Only the crop changes. Moving the camera instead would introduce parallax.',
+  ),
+  226: lab(
+    source,
+    pct('Ghost intensity', 81),
+    'Move the sun sideways. The colored ghosts cross the image center and travel in opposite directions.',
+    'The shader places soft disks along the light-to-center axis. They approximate internal reflections without tracing lens elements.',
+  ),
+  231: lab(
+    source,
+    pct('Residue', 68),
+    'Follow a few specks as the sun moves. They brighten and fade in place while the source travels.',
+    'A deterministic screen mask modulates a broad halo. It represents dirt lit by scattered light on the lens, independent of world depth.',
+  ),
+  234: lab(
+    count('Steps per axis', 2, 14, 6),
+    pct('Grade mix', 88),
+    'Reduce the table size to two steps per axis. Compare the sky and the car paint as the stylized grade fades in.',
+    'A generated 3D RGB lookup texture remaps each pixel with trilinear interpolation. A coarse table misses the curved response between samples.',
+  ),
+  237: lab(
+    exposure,
+    pct('Display shoulder', 86),
+    'Raise exposure until sky colors clip, then compress the upper range. Notice what the sun loses when a display has no more headroom.',
+    'This display exercise blends a hard clamp and a simple RGB shoulder. It illustrates one output problem in ACES. It omits color-space transforms, gamut compression and the official output transform.',
+  ),
+  238: lab(
+    pct('Shadow toe', 50),
+    pct('Highlight roll-off', 72),
+    'Compare the darkest bumper trim and brightest sky as you adjust opposite ends of the curve.',
+    'A custom rational curve compresses the upper range. A separate low-end factor darkens deep tones. Neither represents a measured film stock.',
+  ),
+  239: lab(
+    pct('Tunnel cover', 63),
+    pct('Adaptation time', 64),
+    'Cover the sky with the tunnel and wait by scrubbing the second control. The shaded road becomes readable and the exit gets brighter.',
+    'A fixed grid estimates average scene luminance after the tunnel mask. A single exposure scale approaches a middle-gray target over time. Metering has a bounded range.',
+  ),
+  240: lab(
+    pct('Local correction', 78),
+    pct('Meter radius', 31),
+    'Look for detail inside the tunnel. Increase the radius until the bright sky begins to influence nearby dark panels.',
+    'Every pixel adapts to a nine-tap neighborhood. The crude spatial average intentionally exposes halos at large contrast changes.',
+  ),
+  243: lab(
+    count('Aperture spokes', 2, 12, 6),
+    pct('Streak length', 73),
+    'Count the bright rays at the sun and follow their tips as you lengthen the response.',
+    'A radial intensity pattern around one bright source illustrates a diffraction star. It omits wavelength and wave-optics calculations.',
+  ),
+  245: lab(
+    pct('Chroma boost', 77),
+    pct('Compress to fit', 89),
+    'Look at bright paint and sunset gradients. Reduce compression to clip channels, then fit saturated colors back into range.',
+    'Expand color around luminance, then shorten the chroma vector until all RGB components fit a unit display cube. This simple projection is not perceptually uniform.',
+  ),
+  246: lab(
+    count('Lights', 1, 8, 5),
+    pct('Object spread', 65),
+    'Move the columns across the pools of light. Follow the number of potential object–light pairs as you add lights.',
+    'Point lights shade visible meshes in the Three.js forward renderer. The readout counts candidate pairs before culling, not fragment shader executions.',
+  ),
+  247: lab(
+    count('Light passes', 1, 6, 4),
+    pct('Lamp offset', 50),
+    'Move the lights over the sphere on the right. The stored normals on the left do not follow the lights.',
+    'The left view encodes view normals. A separate shader reconstructs normals for the matching analytic sphere and adds the lights. This illustrates deferred data reuse without allocating a full G-buffer.',
+  ),
+  248: lab(
+    count('Depth slices', 1, 8, 4),
+    pct('Light reach', 48),
+    'Follow the bright cells in the frustum as the sphere of influence grows or the slices become thinner.',
+    'An orthographic inspection of a perspective frustum tests one light against conservative cell bounds. The highlighted cells need that light on their list.',
+  ),
+  250: lab(
+    ['Ray angle', -29, 29, 9, '°'],
+    count('Bounce limit', 0, 6, 3),
+    'Follow the gold path to the first curved mirror. Rotate it toward a second mirror and inspect the new reflected direction.',
+    'A geometric ray query intersects actual spheres and room planes. Each reflection begins just off the preceding hit to avoid immediately hitting the same surface.',
+  ),
+  251: lab(
+    pct('Ray slope', 41),
+    count('Step count', 3, 35, 16),
+    'Look for the sample that crosses the blue depth profile. Can the ray step completely over the narrow ridge?',
+    'An edge-on view of a sampled screen depth strip. A crossing counts only within a small thickness. There is no information beyond the viewport.',
+  ),
+  254: lab(
+    count('Buffer channel', 0, 3, 1),
+    ['Model turn', -75, 75, 27, '°'],
+    'Turn the gear and switch between base color, normals, depth and shaded output. Compare the same teeth across channels.',
+    'Each view renders the same geometry with a different material override. A deferred renderer could store several of these channels in one pass.',
+  ),
+  255: lab(
+    speed,
+    pct('Camera pan', 24),
+    'Compare the long arrow over the moving car with the arrows over the road. Pan until the car displacement nearly cancels.',
+    'Arrow tails mark previous sample positions and heads mark current positions. Only horizontal translation is modeled.',
+  ),
+  256: lab(
+    pct('Amber opacity', 55),
+    pct('Cyan opacity', 72),
+    'Follow the shared region of the two circular panes. The left favors the last layer. The right balances both tints.',
+    'The shader compares ordered alpha compositing with color accumulated by opacity and revealage. The weighted result is independent of order but approximates depth.',
+  ),
+  257: lab(
+    speed,
+    pct('Motion correction', 86),
+    'Slide history into alignment with the moving car. Pay attention to the old road position near the bumper.',
+    'A previous layer is warped by a fraction of its known displacement and averaged with the current one. No rejection mask catches mismatches.',
+  ),
+  258: lab(
+    pct('Noise level', 66),
+    count('Filter radius', 0, 5, 2),
+    'Inspect the sky, then check whether the rear grille survives a wider filter.',
+    'A small bilateral kernel gives less weight to neighbors with a different color. It reduces synthetic noise in one frame without a temporal history.',
+  ),
+  259: lab(
+    count('Long-axis taps', 1, 12, 6),
+    pct('Surface tilt', 72),
+    'Watch the receding runway marks. More samples along the elongated footprint reduce distant interference while retaining cross-lane detail.',
+    'Sample a perspective checker texture repeatedly along its foreshortened direction. The footprint is estimated from the projection rather than the hardware sampler.',
+  ),
+  260: lab(
+    count('Coverage samples', 1, 8, 4),
+    ['Edge angle', 6, 60, 24, '°'],
+    'Compare the stepped diagonal on the left with partial coverage on the right. Look for intermediate edge colors.',
+    'A magnified pixel grid evaluates one flat surface at a fixed sample pattern and resolves coverage. This is a shader model of MSAA, independent of the canvas sample count.',
+  ),
+  261: lab(
+    pct('Contrast threshold', 18),
+    pct('Blend strength', 84),
+    'Raise the threshold until lower-contrast edges stop softening. Check the fine stripe beside the wing.',
+    'This reduced FXAA example checks local luminance contrast and chooses a blend using edge direction. It omits the full endpoint search.',
+  ),
+  262: lab(
+    count('Search distance', 1, 10, 5),
+    pct('Coverage weight', 90),
+    'Look for the ends of long stair steps along the sloped wing. Increasing search length lets more steps share a ramp.',
+    'A simplified morphological filter measures horizontal edge runs and estimates subpixel coverage. It omits SMAA lookup textures and diagonal pattern tables.',
+  ),
+  263: lab(
+    count('Jittered frames', 1, 12, 6),
+    pct('History weight', 85),
+    'Inspect the thin wing stripe. The right side combines displaced subpixel samples while the left retains a single sample.',
+    'A static demonstration averages a short deterministic jitter sequence and blends it into the current frame. No moving geometry is reprojected.',
+  ),
+  264: lab(
+    grid,
+    count('Accumulated phases', 1, 12, 5),
+    'Change the internal width, then gather additional jitter phases. Watch detail return at a fixed display size.',
+    'This stationary reconstruction illustrates temporal super resolution by gathering staggered sample locations. Unreal TSR also handles motion, disocclusion and changing content.',
+  ),
+  265: lab(
+    grid,
+    pct('Motion-vector error', 21),
+    'Look for two bumpers as motion error grows. A sharper input can still disagree with its history.',
+    'This DLSS input study resamples a low-resolution current frame and a deliberately misregistered history. It runs no NVIDIA model and predicts no vendor output.',
+  ),
+  266: lab(
+    grid,
+    pct('Reactive mask', 77),
+    'Follow the bright exhaust. Increase the mask to reject old emission while keeping the rear body stable.',
+    'This temporal FSR input model illustrates how a reactive region reduces history trust for changing particles. It does not execute AMD code.',
+  ),
+  267: lab(
+    grid,
+    pct('Jitter offset', 71),
+    'Inspect the tail lights and lane markings with coincident samples, then offset the second sample within its cell.',
+    'This XeSS input study combines two low-resolution samples to show how distinct subpixel locations can supply extra information. The illustration uses no Intel neural network.',
+  ),
+  270: lab(
+    count('Mip level', 0, 6, 2),
+    pct('Surface tilt', 62),
+    'Choose a coarser mip to calm the far grid. Inspect the nearest tiles for lost detail.',
+    'A repeating texture has a GPU-generated mip chain. The shader forces a single level across the ground to expose the compromise that automatic selection handles locally.',
+  ),
+  271: lab(
+    count('Resident mips', 1, 7, 4),
+    pct('Inspection zoom', 47),
+    'Admit finer levels and follow the fine trim inside the nearest tile as you zoom in.',
+    'The highest available mip limits detail. All levels are already local, so this models residency without a disk transfer.',
+  ),
+  272: lab(
+    count('Arrived sections', 1, 8, 5),
+    pct('Inspection turn', 42),
+    'Watch missing sections of the station resolve from a coarse scaffold into solid panels.',
+    'Eight chunks stand in for independently loaded mesh payloads. The display orders their arrival without reading external files.',
+  ),
+  273: lab(
+    distance,
+    count('Switch distance', 2, 19, 8),
+    'Move the probe away until the silhouette becomes angular. Change the threshold without moving the probe.',
+    'Distance controls projected size and selects one of two meshes. The wire view shows the chosen topology.',
+  ),
+  274: lab(
+    distance,
+    count('Merge threshold', 2, 19, 8),
+    'Follow the beacon towers as a distant block replaces the separate structures. Windows and roof details disappear together.',
+    'The cluster proxy combines the entire block into one mesh instead of simplifying each tower separately.',
+  ),
+  275: lab(
+    ['Camera yaw', -38, 38, 12, '°'],
+    ['Field of view', 24, 100, 54, '°'],
+    'Rotate the view cone. The dim towers outside it remain visible only in this inspection view.',
+    'The ground-plane slice tests tower bounds against both side planes. Touching a side keeps the tower as a candidate.',
+  ),
+  276: lab(
+    pct('Wall opening', 35),
+    pct('Observer position', 43),
+    'Move the observer. Which beacons can be skipped entirely behind the wall?',
+    'Two sight lines test the edges of each beacon. This is a top-down conservative example with one opaque wall.',
+  ),
+  278: lab(
+    count('Cluster length', 1, 10, 4),
+    pct('Clip position', 63),
+    'Move the red cut plane. Coarser clusters retain more triangles beyond the visible portion.',
+    'A strip of triangles is grouped into bounded batches. The test discards only batches entirely beyond the cut.',
+  ),
+  279: lab(
+    count('Peripheral rate', 1, 6, 4),
+    pct('Focus position', 56),
+    'Move the high-rate band across the road. The coarse blocks change shading frequency without moving the car.',
+    'The shader shares a color sample per block outside the focus band. It illustrates a shading-rate image without configuring hardware VRS or measuring savings.',
+  ),
+  280: lab(
+    pct('Between frames', 44),
+    speed,
+    'Compare the double image on the left with the interpolated position on the right.',
+    'One pane crossfades two car poses. The other warps the car layer using known travel. There is no optical-flow estimator and no prediction of newly exposed surfaces.',
+  ),
+  281: lab(
+    count('Fine cluster budget', 0, 12, 7),
+    pct('View center', 30),
+    'Pan the detail priority across the cliff. Individual patches acquire smaller facets while distant patches remain coarse.',
+    'This Nanite concept model selects patches by distance from a focus point. It omits virtualized streaming, rasterization policy and crack repair.',
+  ),
+  282: lab(
+    count('Page budget', 1, 16, 10),
+    pct('Receiver position', 64),
+    'Move the receiver over the light grid. The closest requested shadow tiles gain fine depth samples first.',
+    'This virtual shadow map exercise visualizes demand and a finite physical pool. It is not the Unreal page allocator.',
+  ),
+  283: lab(
+    pct('Card coverage', 60),
+    pct('Bounce strength', 74),
+    'Look for dark gaps on the facing wall as the colored surface loses cached coverage.',
+    'A few surface cards relay a red bounce to the opposite wall. This Lumen illustration isolates surface-cache coverage, omitting ray traversal and temporal final gather.',
+  ),
+  284: lab(
+    count('Bursts', 1, 7, 4),
+    stages,
+    'Scrub through the bursts. The same emitter creates short gold sparks and longer violet arcs at each spawn event.',
+    'The scene separates spawn count, particle age and update forces to illustrate Niagara module roles without executing a Niagara graph.',
+  ),
+  285: lab(
+    count('Resident pages', 0, 16, 9),
+    pct('Track position', 54),
+    'Move the tire track over the field. Only resident pages can display the stamp in the ground material.',
+    'A procedural page mask gates a track written in world coordinates. Missing pages keep their coarse ground color. There is no real feedback queue.',
+  ),
+  286: lab(
+    pct('Global frost', 62),
+    pct('Glow strength', 57),
+    'Observe different surfaces respond together. The separate beacon cores share one intensity.',
+    'The same two parameters drive several materials. The exercise models a shared collection through Three.js rather than an Unreal asset.',
+  ),
+  288: lab(
+    pct('Impulse', 67),
+    stages,
+    'Scrub past impact and compare the pieces near the center with the intact border.',
+    'This Chaos concept scene releases blocks whose impulse exceeds a bond threshold. Analytic trajectories replace collision detection and a rigid-body solver.',
+  ),
+}

@@ -1,0 +1,46 @@
+import type { Lesson } from '../contract'
+import { exercise as lab, pct } from './axes'
+export const worldLessons: Record<number, Lesson> = {
+  192: lab(
+    ['Strike offset', -54, 54, 33, ' cm'],
+    ['After impact', 0, 740, 475, ' ms'],
+    'Aim the horizontal impulse through the center, then hit above or below it. The crate’s center follows the same arc while the marked corner changes direction.',
+    'A fixed impulse sets linear speed. Its moment about the center sets angular speed using rectangular inertia. Gravity then drives free flight with no drag or ground contact in this interval.',
+  ),
+  193: lab(
+    ['Flight time', 0, 1600, 695, ' ms'],
+    ['Spread', 15, 90, 54, '°'],
+    'Follow the heavy turquoise rubble against the smaller golden chips. Widen the initial launch cone and scrub past the moment when most of the fine particles disappear.',
+    'Seeded velocities place the chips and chunks on ballistic paths. All share gravity, settle on first impact and have separate lifetime budgets. Fragments do not collide with each other.',
+  ),
+  195: lab(
+    ['Wind phase', 0, 230, 102, '°'],
+    pct('Tip motion', 74),
+    'Follow the red rest markers at the tips of the reeds. Scrub the gust and check the roots against the stone ledge. The blade tips move beyond their original locations.',
+    'The vertex shader applies a world-space displacement scaled by a per-vertex height weight. CPU positions and collision data stay unchanged. This mirrors a material operation without using an Unreal runtime.',
+  ),
+  199: lab(
+    ['Scout X', -230, 230, 72, ' cm'],
+    ['Scout range', 0, 240, 158, ' cm'],
+    'Move the amber scout behind the barricade. Compare amber-only cells with the white overlap. Set range to zero to withdraw the scout’s contribution.',
+    'Two cell masks test distance and visibility against a wall before forming a union. Cyan belongs to the first scout. This board stores no exploration history.',
+  ),
+  200: lab(
+    ['Runner X', -245, 245, 18, ' cm'],
+    pct('Wall fade', 77),
+    'Slide the runner between the stone piers and watch just the blocking pier fade. Turn the fade down to see the player disappear without changing the route.',
+    'An orthographic sight ray tests whether a pier covers the runner’s center. The wall fades as one unit. The test deliberately omits hysteresis and does not affect gameplay visibility.',
+  ),
+  201: lab(
+    pct('Opaque coverage', 46),
+    ['Cell size', 1, 14, 5, ' px'],
+    'Watch the orange shield through the blue barrier. Enlarge the dots to resolve individual holes. Reduce their size until the pattern appears to blend.',
+    'A repeating 4 × 4 ordered threshold pattern discards fragments in screen space. Surviving samples are opaque. No temporal anti-aliasing or blending hides the grid.',
+  ),
+  203: lab(
+    ['Door position', -175, 175, -26, ' cm'],
+    ['Door width', 60, 245, 174, ' cm'],
+    'Move the arch from side to side. The distant sun and spires stay fixed while the opening reveals a different part of the view.',
+    'One mesh writes stencil ID 1 with color and depth writes disabled. A second draw tests for equality before shading the landscape. This is a real one-value stencil mask without recursive portal cameras.',
+  ),
+}

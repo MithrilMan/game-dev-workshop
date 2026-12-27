@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "deb2806c02042ca8a4fdf4e6eef77e9f5c2cc9f4dc60b6065c5b18ea49fa50a8",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Removing short-wave energy reveals broad swells beneath the moving chop. A 64 by 64 inverse FFT reconstructs the authored spectrum rather than computing a wind-driven sea.",
+      "version": 1,
+      "fingerprint": "58211edb3e28a39d10d5d740424f9c9f9366e6dd1f55fcd7be73735b4f0d1b89",
+      "reviewed": "2026-12-27"
     }
   }
 }

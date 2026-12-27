@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "c06da0d64e35962768d2aa7d3abc148381f48b866844e309912bdfccae08a5d4",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Decoded flow offsets turn straight white dashes into arcs around two eddies. At zero advection the original rows reappear. The example uses one sampled interval.",
+      "version": 1,
+      "fingerprint": "e93c76d094cc78c5061e64e1583e7a0ee6cadfe47ada7204c0ecdf9be5c58497",
+      "reviewed": "2026-12-27"
     }
   }
 }

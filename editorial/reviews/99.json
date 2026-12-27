@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "fede9dff98fafc4f14b1bc76d1fa3ba768971a869635db7711ce37c78de5863f",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The sphere changes from a cool to a warm reflection at the doorway. Broad overlap retains portions of both windows, exposing the limitation of linear probe blending.",
+      "version": 1,
+      "fingerprint": "aa7d5c07eee7584564fcbdd18ab09cf2007e3f78e4a16641d7bd50496ec72d0d",
+      "reviewed": "2026-12-27"
     }
   }
 }

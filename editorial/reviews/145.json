@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "b077cbe55061ea51bcae7f853a3a9bcba33dd1d5f760cb4bcaacc0ca17feefde",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The grounding patches separate with the feet. Swinging arm capsules also moves their softer projected contribution. Clothing geometry is excluded.",
+      "version": 1,
+      "fingerprint": "9aec2421b4ff28a077ab87c99dc315396bd49391efc9748fdfcae8b6e1fa106e",
+      "reviewed": "2026-12-27"
     }
   }
 }

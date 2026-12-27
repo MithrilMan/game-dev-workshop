@@ -1,3 +1,4 @@
+import { lessons } from './labs/registry'
 import { findExperiment } from './temple/experiments'
 import { scenes } from './worlds/lessons'
 import { surfaces } from './surfaces'
@@ -18,7 +19,7 @@ const examples = [112, 219, 197, 83, 172]
 export const interactive = [
   ...examples,
   ...entries
-    .filter((t) => demos[t.id] || surfaces[t.id] || scenes[t.id] || findExperiment(t.id))
+    .filter((t) => lessons[t.id] || demos[t.id] || surfaces[t.id] || scenes[t.id] || findExperiment(t.id))
     .map((t) => t.id)
     .filter((n) => !examples.includes(n)),
 ].map(term)

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "450445a191f27072c58702a092d0707102d25f989576cd9237a05474cdfda9f6",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The moving aperture widens the direct pool on the floor. Reducing the return gain removes the wall glow without shuttering the opening. This estimates one bounce.",
+      "version": 1,
+      "fingerprint": "6c7059e21721f55994e3207c45c284a26642ed8339b0532bc4b4af13a7b975cf",
+      "reviewed": "2026-12-27"
     }
   }
 }

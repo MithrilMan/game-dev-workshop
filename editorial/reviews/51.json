@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "2edabe4e6f114e1286f76c9c3f1400304bce8ba9d2002d5ee40b89244f792a73",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Zero transmission blacks out the covered target. Increasing slab thickness suppresses the red more strongly than the green while the uncovered pattern stays fixed.",
+      "version": 1,
+      "fingerprint": "bca2e21551ec21680cc88b27217b32ffdd7f7c2a36c3bc76837e765d7784bcb4",
+      "reviewed": "2026-12-27"
     }
   }
 }

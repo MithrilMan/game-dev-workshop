@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "3f451a961b86f7a7bf551debd326bf98552001b6c80405517d2b134bd04cc201",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Filtering reduces speckles in the sky but can erase grille detail at the largest footprint. Source noise changes the amount to remove.",
+      "version": 1,
+      "fingerprint": "f691fe236d5b12cec74b0484fd4e2f360888f6a6659b34dec2ed9c143d92179f",
+      "reviewed": "2026-12-27"
     }
   }
 }

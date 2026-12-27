@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "3561fbaf144bbef2d43faf412d540cf90cc4038b7c7e8cb578fc2f8dae79e28f",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Repeated refinement rounds the block and multiplies its quad edges. Tightening support rings in the left cage keeps the corresponding right shoulders flatter.",
+      "version": 1,
+      "fingerprint": "eccea780d9245401bdab32d973894446099b2134d6bde9ab2870b0b6ccdaab51",
+      "reviewed": "2026-12-27"
     }
   }
 }

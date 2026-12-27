@@ -1,3 +1,4 @@
+import { coverage } from '../src/coverage'
 import { createHash } from 'node:crypto'
 import { readFileSync, writeFileSync, mkdirSync, copyFileSync, readdirSync } from 'node:fs'
 import { renderToString } from 'react-dom/server'
@@ -13,6 +14,7 @@ const origin = process.env.SITE_URL ? new URL(process.env.SITE_URL).origin : ''
 const base = origin + prefix
 for (const entry of entries) {
   const { id, title } = entry
+  assert.ok(coverage(entry).embedded, 'Missing inline example: ' + title)
   assert.ok(demos[id] || plates[id], title)
   assert.ok(entry.chapters.length, title + ' needs an expanded lesson')
   assert.ok(readings(entry).length, title + ' needs a reading')

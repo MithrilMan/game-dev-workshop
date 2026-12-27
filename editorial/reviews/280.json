@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "5fd5d5e5d5f0407fc1cecae38cbd380ee486e3c6f341a94d1fd44eb19002a76e",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Two ghost positions in the blend separate as travel increases. The motion-guided side places one car at the selected intermediate time.",
+      "version": 1,
+      "fingerprint": "49a45c1f67c71482d83412f4d24791b8ff8f547b05ae90a06f485655955af1fa",
+      "reviewed": "2026-12-27"
     }
   }
 }

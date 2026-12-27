@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "71f4bcb14b7376dc3cf9c15b0405bac4ab0f86f4929f85eeaace8fa24f03e28f",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Increasing distortion splits the straight bands around a dark knot. More growth bands tighten their spacing across the whole plank.",
+      "version": 1,
+      "fingerprint": "e423dc182c975192f48625002ba8ff1237c331b5848a6138a85b697fc3978023",
+      "reviewed": "2026-12-27"
     }
   }
 }

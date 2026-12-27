@@ -1,3 +1,5 @@
+import { Divider } from './Divider'
+import { settingsHash } from '../settings'
 import { useState, useRef, useEffect } from 'react'
 import {
   ArrowUpRight,
@@ -37,7 +39,8 @@ export function StudioLink({ id }: { id?: number }) {
     <a className="studioLink" href={studioPath + (key ? '#' + key : '')}>
       <Box />
       <span>
-        <strong>3D studio</strong> {key ? experiment(key).question : 'Explore The Sunken Temple in real time'}
+        <strong>3D studio</strong>{' '}
+        {key ? experiment(key).question : 'Explore The Sunken Temple and browse every technique'}
       </span>
       <ArrowUpRight />
     </a>
@@ -75,8 +78,8 @@ function describe({ key, view }: Setup) {
       return 'Mesh topology'
   }
 }
-export function Studio({ notify }: { notify: (s: string) => void }) {
-  const [setup, set] = useState(() => initial('focus'))
+export function Studio({ notify, embedded }: { notify: (s: string) => void; embedded?: Key }) {
+  const [setup, set] = useState(() => initial(embedded ?? 'focus'))
   const [playing, play] = useState(false)
   const [large, expand] = useState(false)
   const { key, knobs, view, split } = setup
@@ -88,7 +91,10 @@ export function Studio({ notify }: { notify: (s: string) => void }) {
   const viewport = useRef<HTMLDivElement>(null)
   useEffect(() => {
     function sync() {
-      set(parse(location.hash))
+      if (embedded) {
+        const hash = new URLSearchParams(location.hash.slice(1)).get('temple')
+        if (hash?.startsWith('#' + embedded + '?')) set(parse(hash))
+      } else set(parse(location.hash))
       setLink('')
     }
     function escape(e: KeyboardEvent) {
@@ -102,7 +108,7 @@ export function Studio({ notify }: { notify: (s: string) => void }) {
       window.removeEventListener('hashchange', sync)
       window.removeEventListener('keydown', escape)
     }
-  }, [])
+  }, [embedded])
   useEffect(() => {
     if (!large) return
     const before = document.body.style.overflow
@@ -132,8 +138,12 @@ export function Studio({ notify }: { notify: (s: string) => void }) {
     set(initial(k))
   }
   async function share() {
-    const target = location.origin + studioPath + fragment(setup)
-    history.replaceState(null, '', target)
+    const target =
+      location.origin +
+      (embedded && location.pathname !== studioPath
+        ? location.pathname + settingsHash()
+        : studioPath + fragment(setup))
+    if (!embedded || location.pathname !== studioPath) history.replaceState(null, '', target)
     try {
       await navigator.clipboard.writeText(target)
       notify('Camera and settings copied')
@@ -143,20 +153,31 @@ export function Studio({ notify }: { notify: (s: string) => void }) {
   }
   const debug = views.indexOf(view) >= 3
   return (
-    <div className="studio">
+    <div
+      className={embedded ? 'studio inlineStudio' : 'studio'}
+      data-setting={embedded ? 'temple=' + encodeURIComponent(fragment(setup)) : undefined}
+    >
       <div className="studioTitle">
-        <div>
-          <div className="eyebrow">
-            <Box /> Real-time 3D studio
+        {embedded ? (
+          <a className="openTemple" href={studioPath + fragment(setup)}>
+            <Box />
+            Open in studio
+            <ArrowUpRight />
+          </a>
+        ) : (
+          <div>
+            <div className="eyebrow">
+              <Box /> Real-time 3D studio
+            </div>
+            <h1>The Sunken Temple</h1>
           </div>
-          <h1>The Sunken Temple</h1>
-        </div>
+        )}
         <div className="toolrow">
           <button
             onClick={() => {
               set(initial(key))
               setLink('')
-              history.replaceState(null, '', '#' + key)
+              if (!embedded) history.replaceState(null, '', '#' + key)
             }}
           >
             <RotateCcw /> Reset
@@ -175,43 +196,45 @@ export function Studio({ notify }: { notify: (s: string) => void }) {
           onFocus={(e) => e.target.select()}
         />
       )}
-      <div className="experiments" role="group" aria-label="Experiments">
-        <button
-          aria-label="Previous experiment"
-          onClick={() => choose(keys[(keys.indexOf(key) + keys.length - 1) % keys.length])}
-        >
-          <ChevronLeft />
-        </button>
-        <select aria-label="Choose experiment" value={key} onChange={(e) => choose(e.target.value as Key)}>
-          {Array.from(new Set(keys.map((k) => experiment(k).group))).map((group) => (
-            <optgroup key={group} label={group}>
-              {keys
-                .filter((k) => experiment(k).group === group)
-                .map((k) => (
-                  <option key={k} value={k}>
-                    {experiment(k).title}
-                  </option>
-                ))}
-            </optgroup>
-          ))}
-        </select>
-        <button
-          aria-label="Next experiment"
-          onClick={() => choose(keys[(keys.indexOf(key) + 1) % keys.length])}
-        >
-          <ChevronRight />
-        </button>
-        <span>
-          {keys.indexOf(key) + 1} / {keys.length}
-        </span>
-        <div className="quickPick">
-          {(['focus', 'occlusion', 'sight', 'distance', 'sparks'] as Key[]).map((k) => (
-            <button key={k} aria-pressed={key === k} onClick={() => choose(k)}>
-              {experiment(k).title}
-            </button>
-          ))}
+      {!embedded && (
+        <div className="experiments" role="group" aria-label="Experiments">
+          <button
+            aria-label="Previous experiment"
+            onClick={() => choose(keys[(keys.indexOf(key) + keys.length - 1) % keys.length])}
+          >
+            <ChevronLeft />
+          </button>
+          <select aria-label="Choose experiment" value={key} onChange={(e) => choose(e.target.value as Key)}>
+            {Array.from(new Set(keys.map((k) => experiment(k).group))).map((group) => (
+              <optgroup key={group} label={group}>
+                {keys
+                  .filter((k) => experiment(k).group === group)
+                  .map((k) => (
+                    <option key={k} value={k}>
+                      {experiment(k).title}
+                    </option>
+                  ))}
+              </optgroup>
+            ))}
+          </select>
+          <button
+            aria-label="Next experiment"
+            onClick={() => choose(keys[(keys.indexOf(key) + 1) % keys.length])}
+          >
+            <ChevronRight />
+          </button>
+          <span>
+            {keys.indexOf(key) + 1} / {keys.length}
+          </span>
+          <div className="quickPick">
+            {(['focus', 'occlusion', 'sight', 'distance', 'sparks'] as Key[]).map((k) => (
+              <button key={k} aria-pressed={key === k} onClick={() => choose(k)}>
+                {experiment(k).title}
+              </button>
+            ))}
+          </div>
         </div>
-      </div>
+      )}
       <div className="rig">
         <div
           className={'monitor' + (large ? ' expanded' : '')}
@@ -314,18 +337,7 @@ export function Studio({ notify }: { notify: (s: string) => void }) {
                     : ''}
                 </span>
                 {view === 'Compare' && (
-                  <>
-                    <i className="divider" style={{ left: split + '%' }} />
-                    <input
-                      type="range"
-                      className="scrubber"
-                      aria-label="Comparison divider"
-                      value={split}
-                      min="0"
-                      max="100"
-                      onChange={(e) => change({ split: e.target.valueAsNumber })}
-                    />
-                  </>
+                  <Divider value={split} move={(n) => change({ split: n })} labels={describe(setup)} />
                 )}
                 <div className="zoom">
                   <button aria-label="Zoom out" onClick={() => move(0, 0, 0.6)}>
@@ -359,7 +371,9 @@ export function Studio({ notify }: { notify: (s: string) => void }) {
           </div>
           <div className="telemetry">
             <span>
-              <Move3d /> Drag to orbit {key === 'focus' && !debug ? '· Tap to focus' : ''}
+              <Move3d />{' '}
+              {view === 'Compare' ? 'Drag the line to compare · Drag elsewhere to orbit' : 'Drag to orbit'}{' '}
+              {key === 'focus' && !debug ? '· Tap to focus' : ''}
             </span>
             {stats && !failed && (
               <code>
@@ -403,51 +417,64 @@ export function Studio({ notify }: { notify: (s: string) => void }) {
           <p id="hint">{info.tryIt}</p>
         </div>
       </div>
-      <div className="studioNotes">
-        <div>
-          <h2>Inside the pass</h2>
+      {embedded ? (
+        <details className="behind">
+          <summary>How this pass works</summary>
           <p>{info.method}</p>
-          <p className="lessonLinks">
-            {info.terms.map((id) => (
-              <a href={term(id).path} key={id}>
-                {term(id).title} <ArrowUpRight />
+          <p>
+            Drag to orbit or use the arrow keys. Press + / − to zoom and W / S to change height. In Compare,
+            drag the white line or use the arrow keys on its handle.
+          </p>
+        </details>
+      ) : (
+        <>
+          <div className="studioNotes">
+            <div>
+              <h2>Inside the pass</h2>
+              <p>{info.method}</p>
+              <p className="lessonLinks">
+                {info.terms.map((id) => (
+                  <a href={term(id).path} key={id}>
+                    {term(id).title} <ArrowUpRight />
+                  </a>
+                ))}
+              </p>
+            </div>
+            <div>
+              <h2>Inspect the scene</h2>
+              <p>
+                Compare splits one camera between two renders. Isolate reveals the signal behind the effect.
+                Depth maps distance to brightness. Normals reconstruct surface direction from nearby depths.
+                Wireframe hides occluded edges with a depth prepass.
+              </p>
+              <p>
+                Focus the viewport and use the arrow keys to orbit, + / − to zoom and W / S to change height.
+                Escape closes the expanded view.
+              </p>
+            </div>
+          </div>
+          <div className="moreLabs">
+            <h2>{keys.length} temple experiments</h2>
+            {keys.map((k, i) => (
+              <a
+                key={k}
+                href={'#' + k}
+                onClick={() => {
+                  choose(k)
+                  window.scrollTo(0, 0)
+                }}
+                aria-current={key === k ? 'true' : undefined}
+              >
+                <small>{String(i + 1).padStart(2, '0')}</small>
+                <div>
+                  <strong>{experiment(k).title}</strong>
+                  <p>{experiment(k).question}</p>
+                </div>
               </a>
             ))}
-          </p>
-        </div>
-        <div>
-          <h2>Inspect the scene</h2>
-          <p>
-            Compare splits one camera between two renders. Isolate reveals the signal behind the effect. Depth
-            maps distance to brightness. Normals reconstruct surface direction from nearby depths. Wireframe
-            reveals the triangles.
-          </p>
-          <p>
-            Focus the viewport and use the arrow keys to orbit, + / − to zoom and W / S to change height.
-            Escape closes the expanded view.
-          </p>
-        </div>
-      </div>
-      <div className="moreLabs">
-        <h2>All {keys.length} experiments</h2>
-        {keys.map((k, i) => (
-          <a
-            key={k}
-            href={'#' + k}
-            onClick={() => {
-              choose(k)
-              window.scrollTo(0, 0)
-            }}
-            aria-current={key === k ? 'true' : undefined}
-          >
-            <small>{String(i + 1).padStart(2, '0')}</small>
-            <div>
-              <strong>{experiment(k).title}</strong>
-              <p>{experiment(k).question}</p>
-            </div>
-          </a>
-        ))}
-      </div>
+          </div>
+        </>
+      )}
     </div>
   )
 }

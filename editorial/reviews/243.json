@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "28835329052326aea01433b8530c872416de941eb441a2994f0caec4b1d7c1fb",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The ray count changes the star pattern around the sun. Length extends the tips without spreading the center of the image.",
+      "version": 1,
+      "fingerprint": "6d87ca5bbfbc8349d1ba7351cfe933f59b75a1c3ef0b426ed2ac9dd66f911921",
+      "reviewed": "2026-12-27"
     }
   }
 }

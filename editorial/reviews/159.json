@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "749ae9412d8906dbadd7d2b656e1a2fe5ba4f0b8af90eb3d5be5c0cdedb9b554",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The carrier travels right and stops. A lightly damped load swings past it, while stronger damping leaves the payload closer to the attachment at the comparison time.",
+      "version": 1,
+      "fingerprint": "3eb50f0f718450a9b6b3f07dffe834c20d7c55f66a41fd7994d403ec39c792ac",
+      "reviewed": "2026-12-27"
     }
   }
 }

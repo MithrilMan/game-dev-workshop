@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The upper ray reaches the receiver directly. The lower ray encounters the nearer blocker and its continuation ends at a marked shadowed point.",
+      "reason": "At the raised blocker the stored distance for B reads 3 m against the wall at 6 m. Lowering it restores 6 m in both panels. A remains lit throughout. Checked the enlarged and narrow views.",
       "version": 1,
-      "fingerprint": "be8dc61ad92dcc196c97e6dcc4fd102dacd8a0526430657337718bef8cb8fdee",
+      "fingerprint": "22f7501cf03642d1a7aff6bec4fd1f766fa0cc11f756f33ad84d2b38f3d30d4f",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The lowest map level exposes square steps around the roof shadow. A higher resolution restores the diagonal edge.",
+      "reason": "The height control changes both the first hit and the lit or shadowed result for B. Escape preserves the setting. The secondary model also responds to map level and sun angle at both widths.",
       "version": 1,
-      "fingerprint": "ea0906f3e0513d5de926befa89e3206e5ca696210a023a438ce4bbe638d911c2",
+      "fingerprint": "cd5c45b0c6d6a54ee6f853819bc2c08a46051adbc36d0ecf5c7f4d2f02a4f8fd",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Reducing the map level coarsens the stair steps on the paving. Rotating the sun moves those steps with the shadow projection.",
+      "reason": "Low map levels expose stair steps on the paving. Rotating the sun moves the shadow and Isolate displays attenuation without the surface colors.",
       "version": 1,
-      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
       "reviewed": "2026-12-27"
     }
   }

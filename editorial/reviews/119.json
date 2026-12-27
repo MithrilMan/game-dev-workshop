@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "fb8edb7d23faa2bb4bb77cf4d17e951b9afb5567a6a70f25900432a9941d3676",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Increasing the hop count progressively adds patches on alternating surfaces. Low reflectance suppresses the later patches. This uses fixed transfer factors.",
+      "version": 1,
+      "fingerprint": "913126c1e3a110d20b00403702229b27013263d97d3fdad813e6a72872ec9500",
+      "reviewed": "2026-12-27"
     }
   }
 }

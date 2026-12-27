@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "b5489d5ae597dfcb599f66344455b01ccd77543839c6baf9f2424e1f849d2090",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Longer reach pulls the hand away from the torso. Unlocking the hips bends both knees and reduces the gap while the feet remain on their two ledges.",
+      "version": 1,
+      "fingerprint": "3c02d4cfabde8cc9b5e7edb9c4be11e2023868d4841d1ec8fbd91b387d7095ad",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "486cbf3d668b9841935327b851bef7ae8826026a1f19d7b625b279a2f22f1deb",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The sphere changes lighting while its stored normal colors stay fixed. Moving light position makes the separation particularly clear.",
+      "version": 1,
+      "fingerprint": "abe344b9a0d4a47a91da8eb33f0336a2828cd87901299815ba051a8f4fe929b9",
+      "reviewed": "2026-12-27"
     }
   }
 }

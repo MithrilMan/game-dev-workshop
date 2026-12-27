@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "633ac808f96fe7ac494a20aae26d3e195aef7cf4f18334acded3e51c56c1f44b",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "With zero offset both pebble grids line up. Larger offsets soften the recurring diagonal on the right. Patch count changes the scale on both tiles.",
+      "version": 1,
+      "fingerprint": "a51987fb1541213127e5d62cff2419c5c37b072f9e4d6b289d07996a8608473c",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "6f62ef079249eda7c22d6ecf4df4fa0d4073e558a25a62cd67e6bdb19168efa3",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The coarse level removes distant tile shimmer patterns but also softens the near grid. Changing the view changes the compression at the horizon.",
+      "version": 1,
+      "fingerprint": "c98431b7f76949f83f1e6527d8c811a155d3eb2c86749f2b60cec1e987079f21",
+      "reviewed": "2026-12-27"
     }
   }
 }

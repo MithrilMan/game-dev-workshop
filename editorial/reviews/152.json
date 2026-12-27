@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "6e2e5c095ecbd1556a89dc2580d518efab18d396bc540d6c68087de35dd94744",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The sampled reach lifts both arms along the marker track. Scaling the cyan arm puts its tip short of the target at 65% and beyond it at 135%.",
+      "version": 1,
+      "fingerprint": "2a4d670116e2cc1f32b8ff0dc1751f6e8166d4534166032f2b7b2bc62b517aab",
+      "reviewed": "2026-12-27"
     }
   }
 }

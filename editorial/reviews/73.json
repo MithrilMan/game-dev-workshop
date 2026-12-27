@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "7d561d659aeb14e8e58e66da82a2ddef83d50f287b1d7a71ee1be4e41551a1d2",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Increasing tint variation adds warm straw patches to a uniform green meadow. The scale control changes the size of the color patches without redistributing the blades.",
+      "version": 1,
+      "fingerprint": "c7230459974d6c472f24053e87561e9061e86f3f44f44070b603a6345db9a9f3",
+      "reviewed": "2026-12-27"
     }
   }
 }

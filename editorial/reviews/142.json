@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Filter radius changes the width of the shadow transition without changing map size. The isolated ratio reveals attenuation on the paving.",
+      "reason": "At constant map size the filter changes transition width in the attenuation image. Map level separately changes the spacing of samples.",
       "version": 1,
-      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
       "reviewed": "2026-12-27"
     }
   }

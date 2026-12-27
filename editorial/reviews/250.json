@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "b1631fb91f0b3f9ec53659540c225bbd296bc3b726d783fba9d287640c45d007",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Mirror orientation steers the outgoing gold segment. The path limit removes later reflections without erasing the incoming ray.",
+      "version": 1,
+      "fingerprint": "6d1145e3f206d705c77bf1f6c3ceef69f1eca8ea38a4d6c6b91ab15b951e8988",
+      "reviewed": "2026-12-27"
     }
   }
 }

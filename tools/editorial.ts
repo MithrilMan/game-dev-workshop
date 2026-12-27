@@ -1,3 +1,4 @@
+import { lessons, domain } from '../src/labs/registry'
 import { scenes } from '../src/worlds/lessons'
 import { createHash } from 'node:crypto'
 import { existsSync, readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs'
@@ -29,6 +30,25 @@ const workshop = sha([
   ),
   createHash('sha256').update(readFileSync('public/art/temple.glb')).digest('hex'),
 ])
+const benchCode = scriptDigest('labs/Bench.tsx', 'labs/lessons.css')
+const studyRenderer = scriptDigest('labs/runtime.ts', 'worlds/primitives.ts')
+const implementations = new Map<string, string>()
+function modelDigest(id: number) {
+  const group = domain(id)!
+  if (!implementations.has(group)) {
+    const dir = 'labs/' + group + '/'
+    implementations.set(
+      group,
+      scriptDigest(
+        ...readdirSync('src/' + dir)
+          .sort()
+          .filter((f) => f.endsWith('.ts'))
+          .map((f) => dir + f),
+      ),
+    )
+  }
+  return [lessons[id], benchCode, studyRenderer, implementations.get(group)]
+}
 const settings = scriptDigest('settings.ts')
 const plateCode = scriptDigest('Diagram.tsx')
 const labCode = scriptDigest('Lab.tsx', 'filters.ts', 'simulation.ts')
@@ -42,7 +62,7 @@ const modules = {
   relief: 'workbench',
   forge: 'workbench',
 }
-const articleCode = scriptDigest('App.tsx', 'styles.css')
+const articleCode = scriptDigest('App.tsx', 'styles.css', 'labs/Illustration.tsx')
 const assets = readdirSync('public/studies')
 const renders = sha(
   readdirSync('public/art')
@@ -119,8 +139,9 @@ function report(t: Term) {
     prose: [t.title, t.aliases, t.intro, t.guide, t.chapters, t.use, t.limit, t.related],
     references: [readings(t), video[id]],
     drawing: p ? [plateCode, diagram] : null,
+    model: facts.study ? modelDigest(id) : null,
     workshop: facts.engineLab ? workshop : null,
-    presentation: articleCode,
+    presentation: [articleCode, benchCode],
     art: [image, t.study],
     behavior: facts.interactive
       ? [

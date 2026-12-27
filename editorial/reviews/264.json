@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "b5705f2d47520ae5a211d2e2e16c995c2692808c03b824caffb124caa18322ae",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "More jitter phases recover edge detail on a fixed output grid. Raising the source width reduces the visible reconstruction burden.",
+      "version": 1,
+      "fingerprint": "e8d6cd2fe1b159e83103c3290b56800f47561add71610bf756cf68f8894bd713",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "92791d07ff340111b3efa2997f1974a69a25645adc772a59b59d2e72564385f8",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Only the right mask smiles as the corners rise. The blink control reduces the eye openings to narrow lines while leaving the mouth in place.",
+      "version": 1,
+      "fingerprint": "d719b79d14f8ef3e52958f3e47714a1375938077f9ef17ae1196861dfc3d706b",
+      "reviewed": "2026-12-27"
     }
   }
 }

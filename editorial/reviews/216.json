@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "27361d3c13ee709128a5e76ecdc12b145f9547945a7591e330002dc7a5f148a8",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Extending the path darkens the blue and green bands faster than red, warming the direct-light disk. More gray extinction dims the recombined disk further.",
+      "version": 1,
+      "fingerprint": "3bdd38f3c8944fc4a150ca408be96f90ebaff174ef614a2a784d531d111df02f",
+      "reviewed": "2026-12-27"
     }
   }
 }

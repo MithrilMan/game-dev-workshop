@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "0911b465c8579eb8bf0bace32daf1169b064410df6f08747f81f93e8377e1731",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Paint loss reveals a steel-colored substrate beneath the teal and gold. Increasing dust covers both sides of that boundary with the same granular layer.",
+      "version": 1,
+      "fingerprint": "61145cdbf945df83ecdd69b2c496bfae2cb0ef3bb495771d0036701d75db0ae5",
+      "reviewed": "2026-12-27"
     }
   }
 }

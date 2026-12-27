@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "9f00f2edd4f52a977c51830af5e6e197af7648bba12d9d403829b0673eda83d6",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "High exposure loses color near the sun. The fitted curve brings variation back into the upper range. This is a display approximation.",
+      "version": 1,
+      "fingerprint": "40924dbc551f3ef5d337e6a471fd8c2ecdb3a094aa35a330e0a600803f012a91",
+      "reviewed": "2026-12-27"
     }
   }
 }

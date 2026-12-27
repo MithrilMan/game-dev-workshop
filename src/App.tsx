@@ -1,4 +1,7 @@
-import { Studio, StudioLink } from './temple/Studio'
+import { StudioHome } from './labs/StudioHome'
+import { Studio } from './temple/Studio'
+import { findExperiment } from './temple/experiments'
+import { Bench } from './labs/Bench'
 import { scenes } from './worlds/lessons'
 import { comparisons, comparisonPath } from './comparisons'
 import { Discover } from './Discover'
@@ -40,7 +43,7 @@ import {
 import { demos } from './demos'
 import { Header, Listing, Sidebar } from './Navigation'
 import { Lab } from './Lab'
-import { Diagram } from './Diagram'
+import { Illustration } from './labs/Illustration'
 
 export function App({ path }: { path: string }) {
   const current = page(path)
@@ -87,7 +90,7 @@ export function App({ path }: { path: string }) {
         {current.landing ? (
           <Discover />
         ) : current.studio ? (
-          <Studio notify={setMessage} />
+          <StudioHome notify={setMessage} />
         ) : current.comparison ? (
           <Compare group={current.comparison} />
         ) : item ? (
@@ -133,13 +136,24 @@ type ArticleProps = {
 function Article({ current, item: t, saved, notify, toggle }: ArticleProps) {
   const [copied, mark] = useState(false)
   const [section, choose] = useState(0)
+  const temple = findExperiment(t.id)
+  const secondary = temple && (surfaces[t.id] || scenes[t.id])
+  useEffect(() => {
+    const restore = () => {
+      const hash = new URLSearchParams(location.hash.slice(1))
+      if (demos[t.id] && hash.has('lab')) choose(1)
+    }
+    restore()
+    window.addEventListener('hashchange', restore)
+    return () => window.removeEventListener('hashchange', restore)
+  }, [t.id])
   const bookmark = saved ? 'Remove bookmark' : 'Bookmark entry'
   const otherNames = t.aliases.filter((a) => a !== t.acronym)
   const next = term((t.id % entries.length) + 1),
     prev = term(t.id === 1 ? entries.length : t.id - 1)
   const tabs = [
     ['Overview', BookOpen],
-    ['Lab notes', FlaskConical],
+    ['Effect lab', FlaskConical],
     [video[t.id] ? 'Sources & video' : 'Sources', Clapperboard],
   ] as const
   const issue = (type: 'Source' | 'Correction') =>
@@ -205,124 +219,149 @@ function Article({ current, item: t, saved, notify, toggle }: ArticleProps) {
         )}
       </h1>
       <p className="intro">{t.intro}</p>
-      <StudioLink id={t.id} />
-      {demos[t.id] && <Lab id={t.id} />}
-      {!demos[t.id] && <Diagram id={t.id} />}
-      {(surfaces[t.id] || scenes[t.id]) && <MaterialLab id={t.id} />}
-      <div className="tabs" role="group" aria-label="Entry sections">
-        {tabs.map(([title, Icon], i) =>
-          !demos[t.id] && i === 1 ? null : (
-            <button
-              key={title}
-              aria-pressed={i === section}
-              aria-controls={'part' + i}
-              onClick={() => choose(i)}
-            >
-              <Icon />
-              {title}
-            </button>
-          ),
-        )}
-      </div>
-      <div className="prose" id="part0" hidden={section !== 0}>
-        <h2>How it works</h2>
-        <p>{t.guide}</p>
-        {demos[t.id] && <Diagram id={t.id} />}
-        {t.study && (
-          <figure className="study">
-            <img
-              loading="lazy"
-              src={base + '/studies/' + t.id + '.webp'}
-              width="744"
-              height="496"
-              alt={t.study}
-            />
-            <figcaption>
-              <span className="overline">Concept art · ImageGen</span>
-              <span aria-hidden="true">{t.study}</span>
-            </figcaption>
-          </figure>
-        )}
-        {t.chapters.map(({ heading, paragraphs }) => (
-          <section key={heading}>
-            <h2>{heading}</h2>
-            {paragraphs.map((p) => (
-              <p key={p}>{p}</p>
-            ))}
-          </section>
-        ))}
-        <h2>In practice</h2>
-        <p>{t.use}</p>
-        {otherNames.length > 0 && (
-          <p>
-            <b>Also searchable as</b>
-            <br />
-            {otherNames.join(' · ')}
-          </p>
-        )}
-        <h2>
-          <TriangleAlert />
-          Trade-off
-        </h2>
-        <p>{t.limit}</p>
-        {comparisons
-          .filter((c) => c.ids.includes(t.id) || c.overview === t.id)
-          .map((c) => (
-            <a key={c.slug} className="relatedCompare" href={comparisonPath(c.slug)}>
-              {c.question}
-              <ArrowUpRight />
-            </a>
-          ))}
-        <button
-          className="button"
-          onClick={() => {
-            choose(2)
-            const sources = document.querySelector<HTMLButtonElement>('.tabs [aria-controls="part2"]')
-            sources?.focus({ preventScroll: true })
-            sources?.scrollIntoView({ block: 'center' })
-          }}
-        >
-          <BookOpen />
-          Explore {readings(t).length} {readings(t).length === 1 ? 'source' : 'sources'}
-        </button>
-      </div>
-      {demos[t.id] && (
-        <div className="prose" id="part1" hidden={section !== 1}>
-          {demos[t.id] && (
-            <>
-              <h2>What to look for</h2>
-              <p>{demos[t.id].hint}</p>
-              <h2>About this demo</h2>
-              <p>{demos[t.id].method}</p>
-            </>
-          )}
-          <h2>Compare with</h2>
-          {t.related
-            .slice(0, 2)
-            .map(term)
-            .map((r) => (
-              <p key={r.id}>
-                <a href={r.path}>
-                  {r.title} <ArrowDownRight />
-                </a>
-                <br />
-                {r.intro}
-              </p>
-            ))}
+      <div className="lessonGrid">
+        <div className="lessonPlay" id="playground">
+          {temple ? <Studio embedded={temple} notify={notify} /> : <Bench id={t.id} />}
         </div>
-      )}
-      <div className="prose" id="part2" hidden={section !== 2}>
-        <h2>Further reading</h2>
-        {readings(t).map(({ title: label, url, guide }) => (
-          <a key={url} className="reference" href={url} target="_blank" rel="noreferrer">
-            <span>
-              {label}
-              {guide && <small>{guide}</small>}
-            </span>
-            <ExternalLink />
+        <div className="reading">
+          <div className="tabs" role="group" aria-label="Entry sections">
+            {tabs.map(([title, Icon], i) =>
+              !demos[t.id] && i === 1 ? null : (
+                <button
+                  key={title}
+                  aria-pressed={i === section}
+                  aria-controls={'part' + i}
+                  onClick={(e) => {
+                    choose(i)
+                    const bar = e.currentTarget.parentElement!
+                    if (
+                      bar.getBoundingClientRect().top <=
+                      document.querySelector('header')!.getBoundingClientRect().bottom + 3
+                    )
+                      bar.parentElement!.scrollIntoView()
+                  }}
+                >
+                  <Icon />
+                  {title}
+                </button>
+              ),
+            )}
+          </div>
+          <a
+            tabIndex={section === 2 ? -1 : 0}
+            className="backToLab"
+            href="#playground"
+            onClick={(e) => {
+              e.preventDefault()
+              document.getElementById('playground')?.scrollIntoView()
+              document.querySelector<HTMLCanvasElement>('#playground canvas')?.focus({ preventScroll: true })
+            }}
+          >
+            ↑ Back to demo
           </a>
-        ))}
-        {video[t.id] && <Movie data={video[t.id]} active={section === 2} />}
+          <div className="prose" id="part0" hidden={section !== 0}>
+            <h2>How it works</h2>
+            <p>{t.guide}</p>
+            <Illustration id={t.id} />
+            {secondary && <MaterialLab id={t.id} />}
+            {t.study && (
+              <figure className="study">
+                <img
+                  loading="lazy"
+                  src={base + '/studies/' + t.id + '.webp'}
+                  width="744"
+                  height="496"
+                  alt={t.study}
+                />
+                <figcaption>
+                  <span className="overline">Concept art · ImageGen</span>
+                  <span aria-hidden="true">{t.study}</span>
+                </figcaption>
+              </figure>
+            )}
+            {t.chapters.map(({ heading, paragraphs }) => (
+              <section key={heading}>
+                <h2>{heading}</h2>
+                {paragraphs.map((p) => (
+                  <p key={p}>{p}</p>
+                ))}
+              </section>
+            ))}
+            <h2>In practice</h2>
+            <p>{t.use}</p>
+            {otherNames.length > 0 && (
+              <p>
+                <b>Also searchable as</b>
+                <br />
+                {otherNames.join(' · ')}
+              </p>
+            )}
+            <h2>
+              <TriangleAlert />
+              Trade-off
+            </h2>
+            <p>{t.limit}</p>
+            {comparisons
+              .filter((c) => c.ids.includes(t.id) || c.overview === t.id)
+              .map((c) => (
+                <a key={c.slug} className="relatedCompare" href={comparisonPath(c.slug)}>
+                  {c.question}
+                  <ArrowUpRight />
+                </a>
+              ))}
+            <button
+              className="button"
+              onClick={() => {
+                choose(2)
+                const sources = document.querySelector<HTMLButtonElement>('.tabs [aria-controls="part2"]')
+                sources?.focus({ preventScroll: true })
+                document.querySelector('.reading')?.scrollIntoView()
+              }}
+            >
+              <BookOpen />
+              Explore {readings(t).length} {readings(t).length === 1 ? 'source' : 'sources'}
+            </button>
+          </div>
+          {demos[t.id] && (
+            <div className="prose" id="part1" hidden={section !== 1}>
+              {demos[t.id] && (
+                <>
+                  <Lab id={t.id} />
+                  <h2>What to look for</h2>
+                  <p>{demos[t.id].hint}</p>
+                  <h2>About this demo</h2>
+                  <p>{demos[t.id].method}</p>
+                </>
+              )}
+              <h2>Compare with</h2>
+              {t.related
+                .slice(0, 2)
+                .map(term)
+                .map((r) => (
+                  <p key={r.id}>
+                    <a href={r.path}>
+                      {r.title} <ArrowDownRight />
+                    </a>
+                    <br />
+                    {r.intro}
+                  </p>
+                ))}
+            </div>
+          )}
+          <div className="prose" id="part2" hidden={section !== 2}>
+            <h2>Further reading</h2>
+            {readings(t).map(({ title: label, url, guide }) => (
+              <a key={url} className="reference" href={url} target="_blank" rel="noreferrer">
+                <span>
+                  {label}
+                  {guide && <small>{guide}</small>}
+                </span>
+                <ExternalLink />
+              </a>
+            ))}
+            {video[t.id] && <Movie data={video[t.id]} active={section === 2} />}
+          </div>
+        </div>
       </div>
       <div className="contribute">
         <h2>

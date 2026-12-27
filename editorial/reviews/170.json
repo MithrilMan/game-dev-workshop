@@ -29,6 +29,13 @@
       "version": 1,
       "fingerprint": "5449401bebe9b4984d375f3e42c62a2c0282ff83f47802f0b53149900e7e25a3",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The cutoff moves the right crystal from a solid mesh to an empty pedestal. A wider rim colors more of the surviving surface while the left noise field stays fixed.",
+      "version": 1,
+      "fingerprint": "069f1aa5974173cb2d5b1615ded69b3a5baa2a6f45846922e0523a903c2545bf",
+      "reviewed": "2026-12-27"
     }
   }
 }

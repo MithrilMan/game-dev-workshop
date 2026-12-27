@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "7c29b2ca846d27a1d8c768d42aa82906a0ffd89ef288eb8ef6e8246a44cada0a",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The free hem blows to opposite sides of the fixed pins. Additional constraint passes reduce the central sag and visible mesh stretch.",
+      "version": 1,
+      "fingerprint": "6738d5febcf2fa17ce61636ec1788ab6cee77d83c50693bdf3a67b1e9473fda9",
+      "reviewed": "2026-12-27"
     }
   }
 }

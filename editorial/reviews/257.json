@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "5174584f24e472800c0c427b4bb7b533123a2fb489ca0dc923fe63af4de1d31f",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Correcting the history offset pulls the old car into place. Increasing travel makes uncorrected errors around the bumper conspicuous.",
+      "version": 1,
+      "fingerprint": "f69effebe66a3b4f93de52cfa9636bc32bcc2263fc891c2b5d2e47501ada4d48",
+      "reviewed": "2026-12-27"
     }
   }
 }

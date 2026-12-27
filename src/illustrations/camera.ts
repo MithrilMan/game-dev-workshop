@@ -441,11 +441,43 @@ export const camera: Plates = {
     (p) => String(blades(p)),
   ),
   221: pic(
-    'Short shutter',
-    'Camera in motion',
-    'A longer exposure spreads the whole scene in the direction of camera travel.',
-    (b, p) => (b ? loop(10, (i) => alpha(0.19, marks(i * p * 4))) : marks()),
+    'Instant exposure',
+    'During a camera pan',
+    'Pan right and the scene slides left across the sensor. Compare the bright windows with the fixed viewfinder. The second image blends 16 samples while the shutter is open.',
+    (blur, p) => {
+      const length = blur ? 40 * p : 0
+      const skyline = (dx: number) =>
+        group(
+          -dx,
+          0,
+          rect(0, 0, 284, 119, '#222c50', 0) +
+            dot(42, 35, 12, '#586490') +
+            loop(7, (i) => {
+              const y = 44 + ((i * 17) % 42),
+                x = 6 + 42 * i
+              return (
+                rect(x, y, 36, 117 - y, '#6575ad', 1) +
+                rect(x + 3, y - 3, 30, 4, V, 0) +
+                grid(3, 3, (a, b) =>
+                  rect(x + 5 + a * 10, y + 6 + b * 9, 5, 5, (i + a + b) % 3 ? O : '#303554', 0),
+                )
+              )
+            }),
+        )
+      return (
+        (length ? loop(16, (i) => alpha(1 / (i + 1), skyline((i * length) / 15))) : skyline(0)) +
+        path('M102 80V70H112M128 70H138V80M138 93V103H128M112 103H102V93', W, 1.5) +
+        line(115, 86, 125, 86, W, 1) +
+        line(120, 81, 120, 91, W, 1) +
+        text(119, 17, 'Camera pan', W, 10) +
+        arrow(157, 14, 205, 14, C, 2) +
+        (length > 3 ? arrow(140, 126, 140 - length, 126, O, 2) : dot(140, 126, 2, O)) +
+        text(49, 130, 'Image travel', W, 9) +
+        text(186, 130, Math.round(length) + ' px', O, 10)
+      )
+    },
     'Shutter time',
+    (p) => Math.round(p * 40) + ' ms',
   ),
   222: pic(
     'Frozen object',

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "e01cdf1fa5646ef41db72e6f012d8c223f8430811fbd26f48b1a6ace9eb9b8d8",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Moving the bank shifts the cool veil along the arcade. A larger radius covers more piers while the nearer faces remain darker than the distant background.",
+      "version": 1,
+      "fingerprint": "d489cd56f9d988a4e2a85bf7154b4407ea90ff6038bd01fad5ba080d26c9e63a",
+      "reviewed": "2026-12-27"
     }
   }
 }

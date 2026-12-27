@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "5a49e014d4be963542750fedaf0210e6011131a9c5b1c1192d681bbd247add0e",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Additional flat bands become additional radial spokes. Reversing twist reverses their slant and the direction of the curl around the dark center.",
+      "version": 1,
+      "fingerprint": "237e2e182c32453a4994f13be92db3a849df7071918ef536697f0863849b6d6b",
+      "reviewed": "2026-12-27"
     }
   }
 }

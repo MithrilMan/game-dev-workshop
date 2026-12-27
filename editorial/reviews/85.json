@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "81ec29fb1634953a77e304583ed4eb8c8b7876e106a7cf6ad6b60d4580691bfd",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The first sediment appears in recessed seams. Raising the level buries the high rock. A broad transition softens the masking on a fixed plane.",
+      "version": 1,
+      "fingerprint": "348d22ff29e5d9707900765c16fd8eb24a2baec9540e9a0e64b42e6874e723ce",
+      "reviewed": "2026-12-27"
     }
   }
 }

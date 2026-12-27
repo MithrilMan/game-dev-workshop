@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "376b5924bf99d28f22b0e0041eda9e48a05dabe260d59e22fd189995e754c7fd",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The right jaw drops with its chin plate. Lip curl then lifts the mouth corners independently, leaving the left neutral mask unchanged.",
+      "version": 1,
+      "fingerprint": "bb685aef42d10c75ff7bff9276f28eb2fe965c499878f600e6b81bec38eb5011",
+      "reviewed": "2026-12-27"
     }
   }
 }

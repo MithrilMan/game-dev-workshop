@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "dbfcc371241b151ddf55445b60b611d4bb3627b342963a9a7f44735191b2d08c",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Moving the source carries the ghosts through the center, with the opposite ghost moving against the sun. Raising the response makes the chain clearer.",
+      "version": 1,
+      "fingerprint": "368a4324c791fc92401b91ea0c6107ffdf67b18b3cf6fd635fb2c208113be4ff",
+      "reviewed": "2026-12-27"
     }
   }
 }

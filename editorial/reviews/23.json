@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "5eeedf0a7c5a3c8ff8d1359fe0601528e32e831f48bb047286639bba39ad9ae4",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Brush radius changes how many contour lines bend. Reversing the displacement changes the raised clay peak into a depression within the same ring.",
+      "version": 1,
+      "fingerprint": "b33f518eb889310c3e90f73086450580cff6925cdb0a5e8b2a25f03defe36410",
+      "reviewed": "2026-12-27"
     }
   }
 }

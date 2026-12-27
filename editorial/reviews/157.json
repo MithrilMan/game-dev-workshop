@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "627b29c4f16ab0e9c0e4d4c6bb89a12fde9752f3c67f991a78d3d5fc9c3100d6",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The amber travel arrow and footprints rotate to opposite sides of the dotted guide. Full counterturn brings the cyan aim back onto that guide.",
+      "version": 1,
+      "fingerprint": "ed84bf63169883f45d511b092c586a561db8099b5865b1841bd23dbb9fed1a78",
+      "reviewed": "2026-12-27"
     }
   }
 }

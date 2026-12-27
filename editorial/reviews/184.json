@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "1df9ceff13fdcf4bb30dfcc6794a4a00e704d0658833e31de889374cb2f30eca",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "At zero shimmer the rails remain straight. Stronger offsets bend the central section, and phase changes the bends while the outer supports and burner stay fixed.",
+      "version": 1,
+      "fingerprint": "8941978db2dc492b203ce69ddb951d2753483303505f0fe2ae72b25d717c9856",
+      "reviewed": "2026-12-27"
     }
   }
 }

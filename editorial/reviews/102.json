@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "718f706d27b29a61c1e0c2619055875301f1bd28496c6a861015a25c0c18e484",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Rotating the lamp shifts its image in the orb. Higher roughness scatters the finite ray samples into a mottled streak. Secondary rays test a spherical emitter.",
+      "version": 1,
+      "fingerprint": "099238b02805969b04db86d20edcaf17196f36ca080934b79fb26e05580a9324",
+      "reviewed": "2026-12-27"
     }
   }
 }

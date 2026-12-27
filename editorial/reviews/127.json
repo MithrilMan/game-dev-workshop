@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "5678a3cf6df0dd36cc85321b0aa9e5ee774fe1629d95bd5f2b661d016467a375",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Offset slides the slats across the tiles while spacing changes the bar count. The spotlight boundary remains fixed.",
+      "version": 1,
+      "fingerprint": "59fe32300bd324b6f46f03804b699eb81cbe0fab8be71fd8c7e732f74317d00e",
+      "reviewed": "2026-12-27"
     }
   }
 }

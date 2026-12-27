@@ -32,9 +32,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "An exposure increase drives more pixels into the clipped-channel mask before the display curve. The control is in stops.",
+      "reason": "Raising exposure in stops admits more stone pixels into the clipped-channel mask. The comparison shows how mapping handles the brighter input.",
       "version": 1,
-      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
       "reviewed": "2026-12-27"
     }
   }

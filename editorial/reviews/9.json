@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "The stepped diffuse pass simplifies the foliage and stone. The isolated albedo distinguishes the original paint from the cartoon lighting treatment.",
+      "reason": "Simplified planes persist across the masonry as the light turns. The isolated base colors separate this lighting style from drawn outlines.",
       "version": 1,
-      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
       "reviewed": "2026-12-27"
     }
   }

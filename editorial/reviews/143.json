@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "330a9ba46bb0fd3eefb38327f3ef74adb85eda14306bfb7d5727aaf3f854293e",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Lowering the disk sharpens its projected edge. Increasing the source width creates a wider transition at a fixed gap. The mask averages a finite set of emitter samples.",
+      "version": 1,
+      "fingerprint": "80a16dda2515c0e3c1abdc9cbeb8ff24cdf28a912ad5e6078ae26db3b9eb8b9e",
+      "reviewed": "2026-12-27"
     }
   }
 }

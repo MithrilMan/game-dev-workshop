@@ -15,6 +15,11 @@ export async function checkReader(context, origin, entries) {
         await page.goto(origin + path)
         await page.evaluate(() => document.fonts.ready)
         const article = page.getByRole('article')
+        await article
+          .locator('.monitorLabel, .benchInner fieldset:enabled input')
+          .first()
+          .waitFor({ timeout: 20000 })
+        assert.ok(await article.locator('#playground canvas').isVisible(), path + ' inline demo')
         const headings = article.locator('#part0 section').getByRole('heading', { level: 2 })
         assert.deepEqual(
           await headings.allTextContents(),

@@ -1,3 +1,4 @@
+import { lessons } from './labs/registry'
 import { findExperiment } from './temple/experiments'
 import { StudioLink } from './temple/Studio'
 import { scenes } from './worlds/lessons'
@@ -340,7 +341,7 @@ export function Listing({ current, saved }: { current: Page; saved: number[] }) 
       (!mode ||
         (mode === 'demo' && demos[t.id]) ||
         (mode === 'schema' && plates[t.id]?.control) ||
-        (mode === '3d' && (surfaces[t.id] || scenes[t.id])) ||
+        (mode === '3d' && (surfaces[t.id] || scenes[t.id] || lessons[t.id])) ||
         (mode === 'engine' && findExperiment(t.id)) ||
         (mode === 'video' && video[t.id])),
   )
@@ -354,16 +355,17 @@ export function Listing({ current, saved }: { current: Page; saved: number[] }) 
       {!current.saved && (
         <p className="intro" role="status">
           {list.length} {list.length === 1 ? 'entry' : 'entries'} · {list.filter((t) => demos[t.id]).length}{' '}
-          effect labs · {list.filter((t) => surfaces[t.id] || scenes[t.id]).length} 3D studies ·{' '}
-          {list.filter((t) => plates[t.id]?.control).length} adjustable diagrams ·{' '}
-          {list.filter((t) => findExperiment(t.id)).length} studio lessons ·{' '}
+          effect labs · {list.filter((t) => surfaces[t.id] || scenes[t.id] || lessons[t.id]).length} 3D
+          studies · {list.filter((t) => plates[t.id]?.control).length} adjustable diagrams ·{' '}
+          {list.filter((t) => findExperiment(t.id)).length} temple lessons ·{' '}
           {list.filter((t) => video[t.id]).length} videos
         </p>
       )}
       {current.lab && <StudioLink />}
       {current.lab && (
         <p className="intro">
-          Try a live comparison or open a 3D study to explore the scene from a different angle.
+          Open any entry to try its live example alongside the explanation. Temple lessons also open in the
+          shared 3D studio.
         </p>
       )}
       {current.saved && <p className="intro">Entries saved in this browser.</p>}
@@ -397,7 +399,7 @@ export function Listing({ current, saved }: { current: Page; saved: number[] }) 
         </button>
         <button aria-pressed={mode === 'engine'} onClick={() => filterBy(mode === 'engine' ? '' : 'engine')}>
           <Boxes />
-          3D studio
+          Temple scenes
         </button>
         <button aria-pressed={mode === 'video'} onClick={() => filterBy(mode === 'video' ? '' : 'video')}>
           <Monitor />
@@ -449,7 +451,7 @@ function Entry({ t }: { t: Term }) {
             {plates[t.id].control ? 'Adjustable' : 'Illustrated'}
           </small>
         )}
-        {(surfaces[t.id] || scenes[t.id]) && (
+        {(surfaces[t.id] || scenes[t.id] || lessons[t.id]) && (
           <small>
             <Box />
             3D
@@ -458,7 +460,7 @@ function Entry({ t }: { t: Term }) {
         {findExperiment(t.id) && (
           <small>
             <Boxes />
-            Studio
+            Temple
           </small>
         )}
         {video[t.id] && (

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "81ec1d4e65df9ed5c59b0426953787460857f9691a6103a69c266f250801bf09",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Several beacon cores brighten together with the shared scalar. Changing the companion parameter alters the surfaces across the same group.",
+      "version": 1,
+      "fingerprint": "0bb9208f41712c41a41db27e5689f2ecb77108a40dfe0df508e18596d8816657",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "6eaf44b41dab0021eaabd173c9c2cd5438c1b57137ff5c21e48b471f8aba09c5",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Bright saturated paint flattens under clipping. Compression brings gradients back at the expense of saturation.",
+      "version": 1,
+      "fingerprint": "a99956b5ca9b9d5c3e224f561338ac221c5d947c2ac8c6dc01a7dc7b3c0ba820",
+      "reviewed": "2026-12-27"
     }
   }
 }

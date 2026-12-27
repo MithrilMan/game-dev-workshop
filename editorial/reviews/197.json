@@ -32,16 +32,16 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Keyboard movement changes the scout position and visibility. Check announcement order for patrol and area updates with a screen reader.",
+      "reason": "Keyboard endpoints work in the scout and map views at both widths. Listen to the sequence of patrol and revealed-area announcements when changing observers.",
       "version": 1,
-      "fingerprint": "2ecd1c511128de27dc020cfffcf0165a7ccb9efbe0dcf31368516be8ecdba692",
+      "fingerprint": "47a9db2b1a9d6cb405bb18f802b9e10af9b2796d114d46886bf84d8c99fab997",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "The gold scout reveals only the current field around the stone blockers. Moving it shifts the dark wedges. The separate map lesson covers explored history.",
+      "reason": "The visibility mask moves with the scout and stops behind stone. This pass represents current sight. The map exercise adds exploration memory.",
       "version": 1,
-      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
       "reviewed": "2026-12-27"
     }
   }

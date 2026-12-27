@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "f6fbb6732fccc33a0c705b360e432c2cf29c6361c4a79d3614c9336dae7cece7",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Crossing the wall changes the orange-only and white shared cells. Zero range removes the second scout contribution while the original cyan field remains.",
+      "version": 1,
+      "fingerprint": "ce7b3c5928abad0bb9f9fa3365d0991a4e4c8090f661e5f99b96edd2f765b2df",
+      "reviewed": "2026-12-27"
     }
   }
 }

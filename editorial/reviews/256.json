@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "11c07f83b875174fa4dac7ad4b05b69ad651ea1d1285bc3effcd48cebd4d5b29",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "When both panes are opaque the ordered side favors the last pane. The weighted overlap still includes amber and cyan.",
+      "version": 1,
+      "fingerprint": "993b6b2035272de61c0c36d7a6cb20cd73e5716326fd303e3c18d02d11f3ffe1",
+      "reviewed": "2026-12-27"
     }
   }
 }

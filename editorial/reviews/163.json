@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "b4d84e6e114fd664bdf9388b348a7da7f1edd025ce8b013bdee822429d4cf711",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The throw progresses from a held ball to the distant crosshair. Wider wind-up draws the hand farther back along the cyan arc before release.",
+      "version": 1,
+      "fingerprint": "904d751d85a3494825886b06e24b662bb98e9009661726617f7df0b5a90aa271",
+      "reviewed": "2026-12-27"
     }
   }
 }

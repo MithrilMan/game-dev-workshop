@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "266ca5243dcaae93c3f3043985242aa0724ebdf295c0272bed4d114c12a17b5f",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The disturbance follows the walker from the left edge to the right. Increasing reach bends a broader swath of nearby reeds while distant tips stay upright.",
+      "version": 1,
+      "fingerprint": "ce5b4186e914bc8e7a3baa3bc989ab8acae23bfdad6df7723cb0dea6ed149129",
+      "reviewed": "2026-12-27"
     }
   }
 }

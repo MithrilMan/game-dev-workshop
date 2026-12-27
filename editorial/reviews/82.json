@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "4d19b674c22d7e006dfcee1062524fce6898cb60013fa7f1c9cf97b36bd59cb0",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Frame changes move the gold trim with the cloth. Setting motion scale to zero flattens every row. Each vertex reads an offset from the same column of a 12-row texture.",
+      "version": 1,
+      "fingerprint": "b5fc25980473a81b22839af5e753ccedd5a5b03cb5cd34006ff4339d651ad2a4",
+      "reviewed": "2026-12-27"
     }
   }
 }

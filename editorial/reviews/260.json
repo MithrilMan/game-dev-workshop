@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "b1dbe65a97d749e77a820c719066e9c0d7338be51c1bf79ea0f83a6f53bb90a9",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The sloping edge gains intermediate coverage values on the sampled side. Changing the angle moves the stair steps on both sides.",
+      "version": 1,
+      "fingerprint": "99d4bfad3b0df2e7e8d4c6dd5af686a540a075a7581096f1803d0674ca029607",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "60496f5ac728b1cbd610c2c6dd9f108222a75d49cdb60dfab9184626504e6d87",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Low elevation gives a narrow warm horizon and high elevation raises the disk into blue sky. Additional aerosols broaden the pale region around the sun.",
+      "version": 1,
+      "fingerprint": "7c1059e7fb12cfd1944dc856a9749d51efa0deab004af47d527a4119639068c2",
+      "reviewed": "2026-12-27"
     }
   }
 }

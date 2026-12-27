@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "4bf4dfafb938ce269a9a3a153606ee36bf233c64605f94430c09079ca14c592e",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Increasing cosine-weighted rays reduces speckle in the lit floor. A smaller source gives fewer hits at the same budget. The integral covers one diffuse bounce.",
+      "version": 1,
+      "fingerprint": "6591d2ea274e78c13b381b0ed321fb66e3a8a7ebe9cc3b6f012c5e2c10a44a86",
+      "reviewed": "2026-12-27"
     }
   }
 }

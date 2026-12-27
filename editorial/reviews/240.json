@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "6a3cc11c62ae15138a2b9f9ec4d579c7abdbe7c9d944685dd0dc0c3f3df07e05",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Small neighborhoods recover dark wall detail. With wider support the bright tunnel opening affects the correction inside.",
+      "version": 1,
+      "fingerprint": "b3f0f2e40de745f15e9547d859383ea21dda03d1ab60e94e64c970564d4d1ee9",
+      "reviewed": "2026-12-27"
     }
   }
 }

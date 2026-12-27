@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "bc923739d073ac8316f6e60b6045a21a8a5b02de11911c47ac8ff9bfdfc5a88b",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Channel selection changes the extracted grayscale image from a ring to a diagonal band or dots. Increasing coverage broadens the selected band and changes its green contribution to the packed image.",
+      "version": 1,
+      "fingerprint": "66ba13f56ccc70b6d12fcef0606a12bb97b7c219c7aa96ce9c146fca6d43b411",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "63983fa551d68946b793b1d7607fff3b8d231b240e393710281940690427a21f",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Moving the cyan split redistributes the near and middle depth cells. The far band stays in place. Map width changes the count in each slice.",
+      "version": 1,
+      "fingerprint": "15ac96477bd23d789732cef131685714919a46148ec17ab1025fd03dd9bf8d5a",
+      "reviewed": "2026-12-27"
     }
   }
 }

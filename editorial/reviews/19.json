@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "60bd073f749550c16f3165cd3cc98c1eb4fe737f9406c4ef220669608a6c74f4",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "At full overlap the upper row loses its color distinction. Increasing symbol size makes the lower crosses and rings distinguishable under the same colors.",
+      "version": 1,
+      "fingerprint": "365929be8a6f9a0c29d43a16b62c145d733459abd4990ac5313b6e2449c82258",
+      "reviewed": "2026-12-27"
     }
   }
 }

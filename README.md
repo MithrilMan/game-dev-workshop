@@ -2,7 +2,9 @@
 
 A collaborative visual wiki for game artists, developers and curious players. Look up a term, see what changes on screen and learn why a team would use it. The focus is on clear introductions, hands-on comparisons and sources worth exploring.
 
-Explore **288 entries across 25 topics**, each with an original concept illustration and an interaction. The wiki includes 272 paired diagrams (254 adjustable), 21 effect labs and 39 compact Three.js studies. In the [3D studio](http://127.0.0.1:4173/studio/), orbit a Blender-built temple and inspect 25 rendering experiments linked to 55 lessons. Formats overlap. The bibliography has 301 sources with reading notes. Each entry links to at least two.
+Explore **288 entries across 25 topics**. Every article includes an interactive example, an original illustration and at least two references. Adjust the controls as you read, enlarge a diagram or copy a link with your settings.
+
+The [3D studio](http://127.0.0.1:4173/studio/) indexes all 288 examples. Of these, 233 are focused Three.js studies and 55 use one of 25 rendering experiments in a Blender-built temple. The site also includes 272 paired diagrams (256 adjustable), 21 effect labs and 301 sources with reading notes. Each study explains what it models and where the analogy ends.
 
 ## Run locally
 

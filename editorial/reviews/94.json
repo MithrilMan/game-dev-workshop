@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "0fb0580d70e54b0d38af25249dde388bd5f14f35fe608ff1908b980e4bb361d6",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Changing phase moves the concentric glints. Zero slope removes them and leaves the pool rim straight. Only the lighting normal moves.",
+      "version": 1,
+      "fingerprint": "cb9406c01a5313c56fd4b97bc67be5c2f4a8b3ec7e7a7f216a96e564fafc40a3",
+      "reviewed": "2026-12-27"
     }
   }
 }

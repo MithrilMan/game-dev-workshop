@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "be9e20785d3fff2f4e614c4339b788b1cbf0d7bcf9b3a2a439cf72228a88aa83",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Increasing frequency divides broad teal and gold regions into smaller patches. Offset pans the field across fixed seams. The upper tiles repeat and the lower row stays continuous.",
+      "version": 1,
+      "fingerprint": "c5436319279b773f73d9f487d7f6e132a331edf730f4b7bdd97f8b8ed5a0edf6",
+      "reviewed": "2026-12-27"
     }
   }
 }

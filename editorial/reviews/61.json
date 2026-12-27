@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "b87b54ee99906771730dc6d928f66c6203c228159599e7889fb5d0e56fff6d74",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The facade grows from three to seven bays with end towers retained. Moving the door slot relocates the arch and stairs without breaking the top ledge.",
+      "version": 1,
+      "fingerprint": "86c58c6d56204db0f6d8f43a799f54472bff3a3cefb86e2e9428e60defe653f5",
+      "reviewed": "2026-12-27"
     }
   }
 }

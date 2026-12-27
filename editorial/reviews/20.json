@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "999dbe5ef8ea10e93afeb0bf329869c9bb4d06228cce959a14ae89e83992637a",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Changing bearing carries the edge arrow from left to right. Elevation sends it toward the lower and upper margins while the line stays anchored to the reticle.",
+      "version": 1,
+      "fingerprint": "251d001da8b113f02ef7884c0e0f774f6787cdd9cce3486f40ecf512e4bab6a2",
+      "reviewed": "2026-12-27"
     }
   }
 }

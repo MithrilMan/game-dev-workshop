@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "8f14c10a40328a04f5f09a26b0c34e3bcf2835d37f1a22799ed26e9a7ae06d05",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Displaced samples stabilize the thin stripe compared with the single-sample side. Reducing history weight makes the two sides converge.",
+      "version": 1,
+      "fingerprint": "f53b1a805e0ddf5e93c8062a3d623bd0898ba66b582491cae4d1a5aeeb6f8f08",
+      "reviewed": "2026-12-27"
     }
   }
 }

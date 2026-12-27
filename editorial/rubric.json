@@ -32,6 +32,12 @@
       ],
       "question": "Do the controls teach cause and effect, work on mobile and keyboard, and state what they approximate?"
     },
+    "study": {
+      "version": 1,
+      "requires": "study",
+      "watch": ["model"],
+      "question": "Does the inline Three.js study demonstrate the distinction in this lesson with two useful controls? Check the extremes and the limits of the model."
+    },
     "engine": {
       "version": 1,
       "requires": "engineLab",

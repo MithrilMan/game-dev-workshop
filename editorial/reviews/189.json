@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "19baea6eca8280009cddd291b5e7bb79a4a67d99c3159f8ed80bf64a40f8843d",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The selected plane crosses the cube from back to front and its enlarged section changes lobes. Raising the threshold shrinks the bright interior and shifts the contour.",
+      "version": 1,
+      "fingerprint": "7eafe340fb02ee05489c2115349a1498965b37efd532f7ed8d78857d5f438a5a",
+      "reviewed": "2026-12-27"
     }
   }
 }

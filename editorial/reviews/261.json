@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "cef2550f3bcff5af484060456391d2aec22c650396feb4a7241d94b5ded7443c",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Higher contrast thresholds leave more of the stripe untouched. The post-filter visibly smooths accepted edges after shading.",
+      "version": 1,
+      "fingerprint": "987fb7756fda3c112ce011e28b29db19024b05c74de09f0c4a728e36f10af46e",
+      "reviewed": "2026-12-27"
     }
   }
 }

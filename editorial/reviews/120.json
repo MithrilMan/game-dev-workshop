@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "0136663771fe544f348633e81e2339377b654c23e40e85a5555ec275caa123a9",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Moving the crate alone leaves an orphaned dark patch. The baked position control relocates that patch independently of the object transform.",
+      "version": 1,
+      "fingerprint": "c0b113c5dedaeb62b681e1fbde992a4d74f8b1c98a2cacb8538a64b275f79cfc",
+      "reviewed": "2026-12-27"
     }
   }
 }

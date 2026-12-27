@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "d7d60758a7d35b1c191ee351c2d5cfb47773c0e7a75254751af7c1498094545f",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The middle pose takes the shorter or longer stride of its neighbors as run weight changes. Phase moves the arms and legs of all three figures together.",
+      "version": 1,
+      "fingerprint": "11af0a9b6b15a74eb02e9bb4917140571e7a08846e47333dddb4e0786c84a839",
+      "reviewed": "2026-12-27"
     }
   }
 }

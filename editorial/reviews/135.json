@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "92c321c3c95139bdec6c59d73f91578448be9d2422e291a9b5d65d6790a53bd5",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Tilting the normal lengthens differently weighted samples. Moving the blocker changes the blocked sector and visible cosine integral in a single slice.",
+      "version": 1,
+      "fingerprint": "77ee6e4cc908fd3b79bb6ddf3c60dc0198eab06a2ca43da8ca78161803ef6e74",
+      "reviewed": "2026-12-27"
     }
   }
 }

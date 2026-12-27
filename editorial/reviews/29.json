@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "133fae112eb0ecae3b4e16cb41b965e40914c54e07a14a7e68e95fc7cf7a983a",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Camera spacing opens the ray intersection angle. Perturbing one bearing moves the reconstructed point above or below the fixed gold feature and can put it out of frame.",
+      "version": 1,
+      "fingerprint": "cd00486415679640690c45653b83fae02f9a36cb717a7a4355076bec50885cc1",
+      "reviewed": "2026-12-27"
     }
   }
 }

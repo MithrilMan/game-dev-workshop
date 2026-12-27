@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "ee306683b965b1816708c239bd1140f1127d22a323643312f845c6c7358293b6",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Wider channels broaden the stamped mask. Removing the dust leaves dark recesses in the same locations. Local material shading supplies the relief.",
+      "version": 1,
+      "fingerprint": "24510473b92e06a88650517f7b27c77b8848214bbfd7be6c6b81e22ea41a6984",
+      "reviewed": "2026-12-27"
     }
   }
 }

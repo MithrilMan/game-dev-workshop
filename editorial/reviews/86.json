@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "e1624f0627a98305228037ddff1fae756f198cf75225d02870cbd50b3141156e",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Zero warp restores parallel veins, while high field scale breaks the same curves into tight folds. Only lookup coordinates move.",
+      "version": 1,
+      "fingerprint": "02c5ca0bbbe7aeb74cb327ed2e33a0dfa926b656ded2e1b313ca8d927827e4d8",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "3a00dde7c42e135d29790ce8dedc234220671cd8b03b011729e674abf8637d4d",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Changing the requested angle moves the dotted white path and switches the cyan candidate. Biasing the lead foot also changes the winning clip at a fixed heading.",
+      "version": 1,
+      "fingerprint": "7bcf9d3adb0a95663745c26555cf37ef6d94f67237a95eca172c321f4696be00",
+      "reviewed": "2026-12-27"
     }
   }
 }

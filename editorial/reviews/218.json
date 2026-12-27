@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "dc08b1d93e7da2ecb8e2475e491dfbe52703809b233de00b09887ec62c7c6337",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Wider canopy gaps broaden the bright columns and the floor bands. Moving the source reverses the slant of the fan through the same openings.",
+      "version": 1,
+      "fingerprint": "559c1f382194fb5669581b27fe8201381248a1f0ce9d5f0299a031a131e7bfc1",
+      "reviewed": "2026-12-27"
     }
   }
 }

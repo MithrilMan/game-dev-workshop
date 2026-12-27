@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "051930bf5fb897416a195ff2afd83521b3e4074e5ddd7bd540e7b64e372fd9e6",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Moving the observer shifts the group hidden behind the wall. Closing the opening rejects more beacons in this visibility sketch.",
+      "version": 1,
+      "fingerprint": "ca354a4c6e4ca58e6c37ce9a6e6123eae2554eaa909d8d650de10a79926932ee",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "a45a2ae90166049be85f73b1ee8e39a1a4752e55bc3ebe65d043679ce76cb724",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Coarse divisions stretch the green patch across large triangles. Subdivision makes its boundary more circular. A broader brush affects more white vertex locations.",
+      "version": 1,
+      "fingerprint": "58c438ac754a308c50add41efff3726ef9c0892dc54786b8cf41a7611530b200",
+      "reviewed": "2026-12-27"
     }
   }
 }

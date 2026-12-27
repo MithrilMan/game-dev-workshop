@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "79e8d6c4e5ecccc23fc70741a793f657cc9dd0955dc4064b9cc1486684b796cb",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Turning the pair changes the visible ornaments on the solid tree. Reducing card alignment exposes a thin profile on the cutout. At full alignment its front stays visible.",
+      "version": 1,
+      "fingerprint": "c152c4e66ad59f85827487b983bb90e803858574297e0c6ebaa37b1020e310c2",
+      "reviewed": "2026-12-27"
     }
   }
 }

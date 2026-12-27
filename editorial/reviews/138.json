@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "84dc34a0f354c51a08b0e63971cbb96befb14a9930b684fa04fc23928451ab7e",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Moving the blocker changes which rays are rejected. The normalized sum of surviving directions leans away from the obstruction while the white normal stays vertical.",
+      "version": 1,
+      "fingerprint": "88d5e6711a81dd6f020211958438401733c39b021f344acbdd35a94cd4bfa23e",
+      "reviewed": "2026-12-27"
     }
   }
 }

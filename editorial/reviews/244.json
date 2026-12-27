@@ -32,9 +32,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Changing the contrast pivot response alters adjacent planes even at zero saturation. The difference view highlights the altered values.",
+      "reason": "Contrast separates neighboring stone values even when saturation is low. The difference view highlights the changed planes.",
       "version": 1,
-      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
       "reviewed": "2026-12-27"
     }
   }

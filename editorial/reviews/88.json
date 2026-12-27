@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "f6b621b573e347f2214e7c09387b134606b6141ac0991fe33c12ebb38ef48af2",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Dry stones have broad dim reflections. Wet regions darken and reflect a moving window with sharper dividers. The synthetic window does not require a live environment capture.",
+      "version": 1,
+      "fingerprint": "0bc49df4cfe47d891ef7e8689d4ff67c49bd45c0fc83cdf7b1950444edd539e5",
+      "reviewed": "2026-12-27"
     }
   }
 }

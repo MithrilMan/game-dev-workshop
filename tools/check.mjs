@@ -110,6 +110,18 @@ try {
   await p.locator('#scene-note a').click()
   await p.waitForURL('**/terms/aerial-perspective/')
   await go('/terms/ambient-occlusion/')
+  await p.locator('.inlineStudio .monitorLabel').waitFor()
+  await button('Compare').click()
+  const divider = p.locator('.splitInput')
+  await divider.press('ArrowRight')
+  assert.equal(await divider.inputValue(), '46')
+  const rect = await divider.boundingBox()
+  await p.mouse.move(rect.x + rect.width / 2, rect.y + rect.height * 0.22)
+  await p.mouse.down()
+  await p.mouse.move(rect.x + 100, rect.y + rect.height * 0.22, { steps: 5 })
+  await p.mouse.up()
+  assert.ok(+(await divider.inputValue()) > 50, 'Dragging the rail outside the handle moves the comparison')
+  await button('Effect lab').click()
   const scrubber = p.getByLabel('Compare images')
   await scrubber.focus()
   await key('End')
@@ -142,11 +154,15 @@ try {
   }
   await key('Enter')
   await p.waitForURL('**/terms/signed-distance-fields/')
-  await p.locator('canvas').focus()
-  const status = () => p.locator('.stage [role=status]').innerText()
+  await button('Effect lab').click()
+  await p.locator('.lab canvas').focus()
+  const status = () => p.locator('.lab .stage [role=status]').innerText()
   const before = await status()
   await key('ArrowRight')
-  await p.waitForFunction((old) => document.querySelector('.stage [role=status]').innerText !== old, before)
+  await p.waitForFunction(
+    (old) => document.querySelector('.lab .stage [role=status]').innerText !== old,
+    before,
+  )
   await go('/terms/roughness/#diagram=20')
   const diagram = p.locator('.diagram input')
   await p.waitForFunction(() => document.querySelector('.diagram input').value === '20')
@@ -173,7 +189,8 @@ try {
     console.log('WebGL 2 unavailable. Verified fallback.')
   }
   await go('/terms/fog-of-war/')
-  await p.locator('canvas').click({ position: { x: 200, y: 90 } })
+  await button('Effect lab').click()
+  await p.locator('.lab canvas').click({ position: { x: 200, y: 90 } })
   await snap('map')
   await go('/terms/ambient-occlusion/')
   await p.locator('.diagram').scrollIntoViewIfNeeded()
@@ -204,20 +221,25 @@ try {
   await snap('collection')
   await go('/demo/')
   assert.equal(await p.locator('.entry').count(), new Set([...labs, ...studies, ...studio]).size)
-  await button('3D studio').click()
+  await button('Temple scenes').click()
   assert.equal(await p.locator('.entry').count(), studio.length)
   await button('3D studies').click()
   assert.equal(await p.locator('.entry').count(), studies.length)
   await p.setViewportSize({ width: 320, height: 710 })
   for (const path of labs) {
     await go(path)
-    const control = p.locator('.control input').first()
+    await button('Effect lab').click()
+    const control = p.locator('.lab .control input').first()
     await control.focus()
     await key('Home')
     await button('Reset parameters').click()
-    await p.waitForFunction(() => [...document.images].every((img) => img.complete && img.naturalWidth > 0))
     await p.waitForFunction(() =>
-      [...document.querySelectorAll('canvas')].every(
+      [...document.images].every(
+        (img) => (!img.complete && img.loading === 'lazy') || (img.complete && img.naturalWidth > 0),
+      ),
+    )
+    await p.waitForFunction(() =>
+      [...document.querySelectorAll('.lab canvas')].every(
         (c) => c.getContext('2d').getImageData(c.width / 2, c.height / 2, 1, 1).data[3] > 0,
       ),
     )
@@ -249,8 +271,15 @@ try {
   await p.locator('#part0 section h2').first().waitFor()
   await p.getByRole('heading', { name: 'Normal Mapping' }).waitFor()
   await go('/terms/depth-of-field/')
+  await button('Effect lab').click()
   await p.getByLabel('Focus', { exact: true }).waitFor()
-  assert.ok(await p.evaluate(() => [...document.images].every((img) => img.complete && img.naturalWidth > 0)))
+  assert.ok(
+    await p.evaluate(() =>
+      [...document.images].every(
+        (img) => (!img.complete && img.loading === 'lazy') || (img.complete && img.naturalWidth > 0),
+      ),
+    ),
+  )
   assert.deepEqual(errors, [])
   console.log('Verified offline navigation, images, no external requests or script errors')
 } finally {

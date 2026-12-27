@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "6e446c6e8b92e20b7b87e177857374457a8b56221e56df2477e6c76bfa343b0f",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The probe gets more angular with distance. Moving the threshold switches silhouette density at the same projected position.",
+      "version": 1,
+      "fingerprint": "12db4624d0e0bb350e9b7931719d10eb055611596ef63ff78e9dc7d75a6cdbe1",
+      "reviewed": "2026-12-27"
     }
   }
 }

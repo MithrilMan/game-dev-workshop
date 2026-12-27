@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "dcff5dfefc536325eab934dc1d6aeb84c07f9c7d820b561804d75d5422aa828e",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Coverage moves the barrier from fully absent to fully opaque. Larger cells expose a clear alternating discard pattern across the two orange shields.",
+      "version": 1,
+      "fingerprint": "3a7f915f21d2389896824f59e1272b67058fec540e2c1e798b79a431d72a2847",
+      "reviewed": "2026-12-27"
     }
   }
 }

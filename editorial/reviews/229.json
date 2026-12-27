@@ -32,9 +32,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Radius and feather separately alter the clear region and transition in the transmission map. The center remains bright.",
+      "reason": "Feather controls the transition width around the clear central patch. Changing radius instead moves the boundary in the transmission map.",
       "version": 1,
-      "fingerprint": "9076f083f2ad0779dbc50f18172b4949aa0cad9280f7e02380070ffefba27d92",
+      "fingerprint": "62cb65dbc07b58cbd267cfccf1975fcdf255d8f0d06b8b3e8992cc281a8fbdaa",
       "reviewed": "2026-12-27"
     }
   }

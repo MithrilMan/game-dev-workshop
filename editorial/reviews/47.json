@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "fb4fdd76d68efb4e8f4d048161ebfaa19af07cdc6e754ac9c3875f845f924fb2",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The smallest normal bake loses the carved flower. A finer bake resolves the petals. Moving the light changes the apparent relief while the encoded normal tile stays fixed.",
+      "version": 1,
+      "fingerprint": "e74d0b13554d7ee60c49c5320d36603e1df79a335c83804358099e9672c79ee9",
+      "reviewed": "2026-12-27"
     }
   }
 }

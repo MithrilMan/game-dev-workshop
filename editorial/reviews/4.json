@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "3d63078e3dc88b2022ea9b55fbf699444ea33e5f17ef0dcde6e14d9f4443bf50",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Warmth shifts the last clearing from blue to orange. Darkening the middle beat hides almost the entire middle valley while the opening view stays blue.",
+      "version": 1,
+      "fingerprint": "01ae04b2c7773766174e896c35dc6e5d548d9a38d4d585ce04b3daf422cac3d9",
+      "reviewed": "2026-12-27"
     }
   }
 }

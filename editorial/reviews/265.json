@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "7288c5187a65b221f408824f76850575c9ba704d01abf9500363006460dc51ca",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Increasing motion error separates the bumper from its history even at high source width. This illustrates misregistration without running a vendor network.",
+      "version": 1,
+      "fingerprint": "14c465ced941bfd8ccf486443d8336d08ff24aacfe86a55b4af36e0e96a0a4ec",
+      "reviewed": "2026-12-27"
     }
   }
 }

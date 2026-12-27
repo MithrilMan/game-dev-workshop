@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "cd1b9246b603c84011fedf0712838481a04d8e5e4c74d112f5f555b393a13b31",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The fine triangles follow the priority point across the cliff while unrelated patches remain coarse. The budget limits the refined area.",
+      "version": 1,
+      "fingerprint": "bc4113732610b6507c3fe44afb8c1ecc89b3dfcd9f86bfecb785f6ffd46f1d4f",
+      "reviewed": "2026-12-27"
     }
   }
 }

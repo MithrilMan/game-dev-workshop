@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "0e983be280979d814d9e07c12421fc7523cd82795262d6a2442a6930e576e15d",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Comb sweeps all three gold guides and their fibers together. Higher frizz spreads the cyan tips out around the same guide shapes.",
+      "version": 1,
+      "fingerprint": "6d83e07e95e44bfa25902f9f481ff196794f9eb9db52feee0b619cb092bfbb58",
+      "reviewed": "2026-12-27"
     }
   }
 }

@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "fdb330589eedeb0a97bccea547b265f823fa35bf10d03417af117bceac0f1755",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Offset thickens a dark shell around the head and ear pieces. Turning the model changes which outlines overlap without tracing the yellow eyes.",
+      "version": 1,
+      "fingerprint": "a06d41cf29f2c45af1203f63debccba7021ae6f122f5aa02b303612cfb9c0634",
+      "reviewed": "2026-12-27"
     }
   }
 }

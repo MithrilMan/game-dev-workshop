@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "8ba3685d3dcca3248b5fac0d83b54703df74dd5de45941d6cc1e32e06ff61413",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The higher contact lifts the right sole and bends the knee. At opposite slope settings the foot follows the surface and its cyan normal tilts with the tread.",
+      "version": 1,
+      "fingerprint": "e7619e9efd822d3a791e61dbd8252cd56aad01f318def85a1352fdb7dbf2a285",
+      "reviewed": "2026-12-27"
     }
   }
 }

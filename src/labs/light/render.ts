@@ -1,0 +1,11 @@
+import type { Study } from '../../worlds/primitives'
+import { surfaces } from './surfaces'
+import { optics } from './optics'
+import { lights } from './radiance'
+import { visibility } from './visibility'
+export function draw(s: Study): string {
+  if (s.id < 98) return surfaces(s)
+  if (s.id < 111) return optics(s)
+  if (s.id < 134) return lights(s)
+  return visibility(s)
+}

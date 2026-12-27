@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "d5573e8970ecb97d93022fcf157ba0e69b9d8b427806cb246b4db0cd445744bc",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "At reduced exposure the clipped left pair stays equally dim. Higher original radiance lets the right lamp remain bright. The output itself stays standard range.",
+      "version": 1,
+      "fingerprint": "6132c6dd20b72d71c001a33f7d8dec066107853e53e93f69ce71d1e616681e87",
+      "reviewed": "2026-12-27"
     }
   }
 }

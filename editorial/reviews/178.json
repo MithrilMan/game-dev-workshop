@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "3307fc43b5e4b087d4cb7918aa777908be4c04926d3299ed5ddff967ef07a7ae",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The orange seed moves with its cell and shifts the nearby bright seams. Greater crack width spreads cyan across the borders without moving the sites.",
+      "version": 1,
+      "fingerprint": "222671d54eebefecc69c5c6097c3c39e7a9464bac2fc347108dd25ee3ce490b9",
+      "reviewed": "2026-12-27"
     }
   }
 }

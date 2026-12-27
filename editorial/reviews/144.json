@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "879a93a6ba07d7e2ad888a9c54d5f705c97d74e842134308a789088e280f47d8",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The amber circles contract along a grazing path. Changing the sphere height or ray slope changes the number of distance steps and whether the lamp is reached.",
+      "version": 1,
+      "fingerprint": "8a8e015b78b18593a5315b2d38c5b8e3d8fd5812b0f6397e2bfb36ed4971c259",
+      "reviewed": "2026-12-27"
     }
   }
 }

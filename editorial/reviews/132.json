@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "bb12167fa089e20b12ee084f9a1630886366760297eb603fdd2c0e9adce6d483",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "At one hit only the emissive ceiling is visible. Deeper paths reveal the box and sphere. More paths reduce the grain at fixed depth. Samples restart after each adjustment.",
+      "version": 1,
+      "fingerprint": "c05c7f861537e866555b1fb9e571d49ca26ebfcaa491a8754f16b8427fe323ea",
+      "reviewed": "2026-12-27"
     }
   }
 }

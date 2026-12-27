@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "567c0b5eadca076ae0a2459e17fd845f873415040cc50cd02c5c2265a808fda8",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The selected page column changes the numbers in the pool. Raising residency from one to four fills empty slots and restores the corresponding numbered cells on the left.",
+      "version": 1,
+      "fingerprint": "800b632aa7ce7c6644354326654ed5975b07e65c61e8b659c8acede36d977b68",
+      "reviewed": "2026-12-27"
     }
   }
 }

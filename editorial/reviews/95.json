@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "c422807daf310c5743dbc257f0cfb38654ce5bf432178a5583e365937a564a07",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "With equal indices the gold ray tracks its dashed continuation. Increasing the lower index bends it toward the vertical by Snell’s law.",
+      "version": 1,
+      "fingerprint": "ead74c694e5e0c2a20d93b70248fe70e672e682c0f6a2204fb12d4ab71b6de1c",
+      "reviewed": "2026-12-27"
     }
   }
 }

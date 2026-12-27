@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "506624e3709a8f3c3bd9ba20279e50b44fe6ab56ce75bfeab5c487e94f898ed4",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Bend takes the banded sleeve from straight to visibly pinched. At wider spans the gold transition covers more rings and rounds the bend.",
+      "version": 1,
+      "fingerprint": "da55100cfc40d21b414d40803f5daf076fdfb11f1be2dd1b2ca8fd4c02478caf",
+      "reviewed": "2026-12-27"
     }
   }
 }

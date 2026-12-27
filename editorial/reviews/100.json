@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "af608354d4224d4bb2dd456492955ed4d6c7d79269fc4d6507986370eaa281e5",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Sweeping elevation selects opposite cube faces. The adjacent square shows local coordinates of the same direction hit, without seam filtering.",
+      "version": 1,
+      "fingerprint": "ccd3ad620ee018dcd3dca4d397f8ad73344c95566cfd49d7ccc822b78afcb112",
+      "reviewed": "2026-12-27"
     }
   }
 }

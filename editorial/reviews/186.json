@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "b11376c1a556a6ae7b30cf92ee3b6de614b17b38f32a245d0c0230d4550911d5",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The projected grate and its corner swatch acquire more stripes together. Rotating the cookie changes the slope of the bands on both the back wall and protruding piers.",
+      "version": 1,
+      "fingerprint": "69f907adcef6b078879355becb37a94afd6f4120301815ac9723b1ebf1bc4a6c",
+      "reviewed": "2026-12-27"
     }
   }
 }

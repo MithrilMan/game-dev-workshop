@@ -36,6 +36,13 @@
       "version": 1,
       "fingerprint": "a59bcfb703d00dafc79954516b856a0995229f6373129a227fb299c7fd474109",
       "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Moving the receiver shifts requested cells on the light grid. Additional pages fill in fine depth along the boundary.",
+      "version": 1,
+      "fingerprint": "8b68eb72d1adcb0ccf303e23f25d89d71b143db247f9be91059863e6d25a6fce",
+      "reviewed": "2026-12-27"
     }
   }
 }
