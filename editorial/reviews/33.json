@@ -1,0 +1,48 @@
+{
+  "id": 33,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The chipped paint example distinguishes metalness from roughness. The studio experiment holds geometry and lighting consistent, and explains why a black environment can mislead.",
+      "version": 1,
+      "fingerprint": "703745b6a69c9015ad7a662538f843ead6b12bd7aecbca73ed306a65cb99ef4e",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The copper stripe changes from warm orange to cyan, while the chalk response remains diffuse. Compared both lighting conditions on the paired diagram after correcting the source color.",
+      "version": 1,
+      "fingerprint": "aade607cf4ffd28b5943ad2647e219945de6fbb666a6161391a11b3f8f8fd549",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The window reflection on copper, diffuse chalk and distorted glass remain distinguishable on the small screen. The illustration has an explicit generation credit.",
+      "version": 1,
+      "fingerprint": "0541f184dfe3c11b06e9acacf360f11f717d3e5a86902f58534170520f1f5b9f",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The 3D pair remains side by side. Keyboard input reaches both roughness limits and both light-angle limits on phone and desktop. The minimum reference is identified.",
+      "version": 1,
+      "fingerprint": "340fc4ba8aff994595ae07e9b8c7414ee0ddd923b44988b03d7e2895b02c4148",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "LearnOpenGL explains energy conservation and the microfacet model. Filament and the Unreal material guide give practical parameter meanings and examples.",
+      "version": 1,
+      "fingerprint": "9bd1fc9d4c7634f124bdabfe84e3ec7cd62222231b8d7f002cfc882796b4f1d9",
+      "reviewed": "2026-12-27"
+    },
+    "accessibility": {
+      "status": "deferred",
+      "reason": "Check the spoken order of the static illustration and the asynchronously opened studio in a screen reader. Keyboard operation and narrow widths have been exercised.",
+      "version": 1,
+      "fingerprint": "71251b4731d6f53306905a194489dc4038f9cc101a84b7a15b6ac1e0cebe70f0",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

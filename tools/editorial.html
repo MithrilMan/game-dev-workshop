@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Editorial inventory · Game Dev Workshop</title>
+<style>
+:root{color-scheme:dark;font:15px/1.5 system-ui;background:#101118;color:#e3e3f2}
+body{max-width:1450px;padding:3vw;margin:auto}h1{font-size:clamp(28px,4vw,48px);letter-spacing:-.04em;margin:8px 0}
+a,summary,b{color:#c1acff}p,small{color:#b4b8cd}label{display:flex;flex-direction:column;font-size:13px;gap:4px}input,select,button{padding:9px;font:inherit;font-size:15px;background:#1f2332;color:inherit;border:1px solid #44445d;border-radius:8px}button,summary{cursor:pointer}form{display:flex;align-items:end;gap:12px;flex-wrap:wrap;margin:20px 0}article{padding:14px 0;border-top:1px solid #34354c}summary{font-size:17px;font-weight:650}summary small{font-weight:400;margin-left:12px}ul{padding:0;display:flex;gap:5px;flex-wrap:wrap;margin:8px 0}li{display:inline;padding:3px 9px;border-radius:6px;background:#242638;color:#cbd0e1;font-size:13px}.verified{color:#88e7cd;background:#173333}.stale,.migrate,.needs-work,.single,.missing{background:#402634;color:#ffb6b8}.absent{color:#9292af;background:transparent}dl{max-width:95ch}dt{font-weight:600;margin-top:8px}dd{color:#b4b8cd;overflow-wrap:anywhere;margin:3px 0 8px}code{overflow-wrap:anywhere}button:hover{border-color:#b09afa}
+</style>
+<body><b>GAME DEV WORKSHOP / LOCAL</b><h1>Editorial inventory</h1>
+<p>Presence is measured. Quality decisions require a review. Expand an entry for evidence and source files.</p>
+<form onsubmit="return false"><label>Title, alias or ID<input type="search" id="query"></label><label>Topic<select id="topic"><option value="">All topics</option></select></label><label>Format<select id="format"><option value="">All formats</option></select></label><label>Criterion<select id="field"><option value="">Any criterion</option></select></label><label>Status<select id="status"><option value="">Any status</option></select></label><button type="reset">Reset</button></form>
+<p id="count" role="status"></p><main></main>
+<script>
+const {rubric,rows}=/*REPORT*/
+const $=s=>document.querySelector(s)
+const create=(tag,text,cl)=>{const el=document.createElement(tag);el.textContent=text;if(cl)el.className=cl;return el}
+const choice=(s,v,label=v)=>$(s).add(new Option(label,v))
+for(const t of new Set(rows.map(r=>r.topic)))choice('#topic',t)
+for(const field of Object.keys(rubric.criteria))choice('#field',field)
+for(const st of ['unreviewed','needs-work','deferred','stale','migrate','verified','absent'])choice('#status',st)
+const formats={'Has a comparison':r=>r.facts.comparisons.length,'With reading notes':r=>r.facts.guidedSources,'Single source':r=>r.facts.sourceCount===1,'Multiple sources':r=>r.facts.sourceCount>1,'Missing chapter':r=>!r.facts.sections,'Has chapter':r=>r.facts.sections,'No interactive demo':r=>!r.facts.interactive,'No ImageGen':r=>!r.facts.imagegen,'Migration required':r=>r.backlog.some(b=>b.endsWith('/migrate')),'No open checks':r=>!r.backlog.length}
+for(const k of Object.keys(rows[0].facts))if(typeof rows[0].facts[k]==='boolean')formats[k]=r=>r.facts[k]
+for(const f of Object.keys(formats))choice('#format',f)
+function render(){
+const q=$('#query').value.toLowerCase().trim(),t=$('#topic').value,f=$('#format').value,k=$('#field').value,s=$('#status').value
+const found=rows.filter(r=>(!q||[r.title,...r.aliases].some(a=>a.toLowerCase().includes(q))||String(r.id)===q)&&(!t||r.topic===t)&&(!f||formats[f](r))&&r.review.some(c=>(!k||c.field===k)&&(!s||c.status===s)))
+$('#count').textContent=found.length+' of '+rows.length+' entries · '+found.filter(r=>r.facts.interactive).length+' interactive · '+found.filter(r=>r.facts.imagegen).length+' ImageGen · '+found.filter(r=>r.backlog.length).length+' with open checks'
+$('main').replaceChildren(...found.map(r=>{
+ const item=create('article',''),detail=create('details',''),title=create('summary',r.id+' · '+r.title),tags=create('ul',''),list=create('dl','')
+ title.append(create('small',[r.topic,r.facts.proseWords+' words',r.facts.sourceCount+(r.facts.sourceCount===1?' source':' sources'),r.facts.sourceHosts+(r.facts.sourceHosts===1?' host':' hosts'),...['diagram','slider','lab','materialLab','video','imagegen'].filter(k=>r.facts[k])].join(' · ')))
+ for(const c of r.review){
+  tags.append(create('li',c.field+' · '+c.status,c.status))
+  list.append(create('dt',rubric.criteria[c.field].question),create('dd',c.decision?c.decision.reviewed+' · '+c.decision.status+' · '+c.decision.reason:c.status))
+ }
+ for(const v of ['sources/single','chapters/missing','schema/migrate'])if(r.backlog.includes(v))tags.append(create('li',v,v.split('/')[1]))
+ const link=create('a','Inspect on local server ↗');link.href='http://127.0.0.1:4173'+r.path
+ detail.append(title,list,create('code',r.chapter+' · Review location '+r.file),document.createElement('br'),link)
+ item.append(detail,tags);return item
+}))
+}
+$('form').oninput=render;$('form').onreset=()=>setTimeout(render);render()
+</script></body></html>

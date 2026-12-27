@@ -1,3 +1,4 @@
+import { comparisons, comparisonPath } from './comparisons'
 import data from './generated.json'
 import sources from '../content/sources.json'
 import { demos } from './demos'
@@ -20,17 +21,29 @@ export const interactive = [
 export const indexPath = base + '/browse/',
   labsPath = base + '/demo/',
   savedPath = base + '/saved/'
-export const routes = [home, indexPath, labsPath, savedPath, ...[...groups, ...entries].map((t) => t.path)]
+export const routes = [
+  home,
+  ...comparisons.map((c) => comparisonPath(c.slug)),
+  indexPath,
+  labsPath,
+  savedPath,
+  ...[...groups, ...entries].map((t) => t.path),
+]
 export function page(path: string) {
-  const item = path === home ? term(112) : entries.find((t) => t.path === path)
+  const landing = path === home
+  const comparison = comparisons.find((c) => comparisonPath(c.slug) === path)
+  const item = entries.find((t) => t.path === path)
   const group = item ? groups[item.group] : groups.find((g) => g.path === path)
   const saved = path === savedPath
   const lab = path === labsPath
-  const title =
-    item?.title ??
-    group?.name ??
-    (saved ? 'Bookmarks' : lab ? 'Effect labs' : path === indexPath ? 'All entries' : 'Page not found')
+  const title = landing
+    ? 'The visual game development encyclopedia'
+    : (comparison?.title ??
+      item?.title ??
+      group?.name ??
+      (saved ? 'Bookmarks' : lab ? 'Effect labs' : path === indexPath ? 'All entries' : 'Page not found'))
   const description =
+    comparison?.question ??
     item?.intro ??
     (lab
       ? 'Explore game graphics with interactive comparisons and simulations.'
@@ -41,7 +54,7 @@ export function page(path: string) {
               .join(', ')
               .slice(0, 100) + '…'
           : 'Explore ' + entries.length + ' illustrated terms, with examples and sources.'))
-  return { path, item, group, saved, lab, title, description }
+  return { path, landing, comparison, item, group, saved, lab, title, description }
 }
 export type Page = ReturnType<typeof page>
 const normalize = (s: string) =>

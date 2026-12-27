@@ -19,7 +19,7 @@ function image(label: string, hint: string, param: Parameter, method: string): D
 const vision: Demo = {
   hint: 'Move the scout across the map. A wall blocks vision, while previously explored ground stays dimly visible.',
   method:
-    'A 2D grid tests rays against walls and optionally adds a second observer. The scout arrives from the west. Red dots indicate visible enemies.',
+    'A 2D grid tests rays against walls and optionally adds a second observer. The scout arrives from the west. Red dots indicate visible enemies. A gold ring marks the patrol when visible.',
   params: [
     ['Sight range', 4, 19, 12, ' cells'],
     ['Observers', 1, 2, 1],

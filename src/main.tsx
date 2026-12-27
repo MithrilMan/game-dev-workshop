@@ -2,6 +2,7 @@ import { createRoot, hydrateRoot } from 'react-dom/client'
 import { App } from './App'
 import { routes, base, redirects } from './catalog'
 import './styles.css'
+import './discover.css'
 const root = document.getElementById('root')!
 const pathname = location.pathname.replace(/index\.html$/, '').replace(/\/?$/, '/')
 const app = <App path={redirects[pathname] ?? pathname} />

@@ -39,12 +39,12 @@ import {
   type Plates,
 } from './ink'
 const sample = (r: number, c = V) => sphere(120, 70, 53, c, 0.1 + r * 0.96)
-const metal = (k: number) =>
+const metal = (k: number, reflection = '#ffd290') =>
   sample(0.35, '#b77147') +
   alpha(
     k,
     solid('M67 70Q115 48 173 70Q169 123 120 123Q74 120 67 70', '#673421') +
-      path('M74 63Q116 41 166 63', '#ffd290', 11),
+      path('M74 63Q116 41 166 63', reflection, 11),
   )
 const relief = (h: number) => plot(81, (i) => [20 + i * 2.5, 83 - h * cos((i * pi) / 10)], V, 3)
 const ridges = (d: number) =>
@@ -72,7 +72,7 @@ export const materials: Plates = {
     (b) =>
       rect(5, 8, 230, 124, b ? '#253356' : '#613741', 9) +
       sphere(64, 72, 44, W, 0.95) +
-      group(61, 14, metal(0.95), 0.83) +
+      group(61, 14, metal(0.98, b ? '#a1f2ff' : '#ffb053'), 0.83) +
       alpha(0.4, soft(6, path('M27 48Q62 5 97 48M131 48Q159 7 197 48', b ? C : O, 18))),
   ),
   34: pic(

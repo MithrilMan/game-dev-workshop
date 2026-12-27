@@ -1,7 +1,7 @@
 import { chromium } from 'playwright-core'
 import { once } from 'node:events'
 import assert from 'node:assert/strict'
-import { readFileSync, existsSync, mkdirSync } from 'node:fs'
+import { readdirSync, readFileSync, existsSync, mkdirSync } from 'node:fs'
 import { serve } from './serve.mjs'
 
 const { entries, groups, base } = JSON.parse(readFileSync('src/generated.json', 'utf8'))
@@ -10,6 +10,7 @@ let videoCount = 0
 let links = 0
 for (const { path } of [
   ...[...entries, ...groups].map((t) => ({ path: t.path.slice(base.length) })),
+  ...readdirSync('dist/compare').map((slug) => ({ path: '/compare/' + slug + '/' })),
   { path: '/' },
   { path: '/browse/' },
   { path: '/demo/' },
@@ -28,7 +29,13 @@ for (const { path } of [
     assert.ok(html.includes('class="lab"') || html.includes('class="diagram"'), path)
     const data = JSON.parse(readFileSync('dist/api' + path.slice(0, -1) + '.json', 'utf8'))
     if (data.video) videoCount++
-    assert.ok(data.url.endsWith(base + path) && data.furtherReading.length && data.explanation, path)
+    assert.ok(
+      data.url.endsWith(base + path) &&
+        data.furtherReading.length &&
+        data.explanation &&
+        data.sections.length === data.coverage.sections,
+      path,
+    )
     if (html.includes('class="lab"')) labs.push(path)
   }
   for (const [, url] of html.matchAll(/(?:href|src)="(\/[^"]*)"/g)) {
@@ -85,6 +92,10 @@ try {
   await go('/')
   await p.evaluate(() => navigator.serviceWorker.ready)
   await snap('final')
+  await button('Explore Aerial Perspective').click()
+  await p.locator('#scene-note a').click()
+  await p.waitForURL('**/terms/aerial-perspective/')
+  await go('/terms/ambient-occlusion/')
   const scrubber = p.getByLabel('Compare images')
   await scrubber.focus()
   await key('End')

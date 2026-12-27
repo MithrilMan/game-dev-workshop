@@ -1,0 +1,13 @@
+{
+  "id": 194,
+  "schema": 1,
+  "reviews": {
+    "sources": {
+      "status": "needs-work",
+      "reason": "The Unreal destruction overview is useful background. Add a direct runtime mesh replacement example that covers collision and persistence.",
+      "version": 1,
+      "fingerprint": "c61644952c3a715bc16909d05db97667aaa1f2575fe19ff7fb2cd3bc6a670337",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

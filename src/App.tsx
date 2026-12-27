@@ -1,3 +1,6 @@
+import { comparisons, comparisonPath } from './comparisons'
+import { Discover } from './Discover'
+import { Compare } from './Compare'
 import { MaterialLab } from './MaterialLab'
 import { surfaces } from './surfaces'
 import { settingsHash } from './settings'
@@ -73,11 +76,17 @@ export function App({ path }: { path: string }) {
   return (
     <>
       <Header current={current} count={saved.length} />
-      <aside>
-        <Sidebar current={current} />
-      </aside>
-      <main id="content">
-        {item ? (
+      {!current.landing && (
+        <aside>
+          <Sidebar current={current} />
+        </aside>
+      )}
+      <main id="content" className={current.landing ? 'landing' : undefined}>
+        {current.landing ? (
+          <Discover />
+        ) : current.comparison ? (
+          <Compare group={current.comparison} />
+        ) : item ? (
           <Article
             {...{ item, current }}
             saved={saved.includes(item.id)}
@@ -195,15 +204,6 @@ function Article({ current, item: t, saved, notify, toggle }: ArticleProps) {
       {demos[t.id] && <Lab id={t.id} />}
       {!demos[t.id] && <Diagram id={t.id} />}
       {surfaces[t.id] && <MaterialLab id={t.id} />}
-      {t.study && (
-        <figure className="study">
-          <img src={base + '/studies/' + t.id + '.webp'} width="744" height="496" alt={t.study} />
-          <figcaption>
-            <span className="overline">Concept art · ImageGen</span>
-            {t.study}
-          </figcaption>
-        </figure>
-      )}
       <div className="tabs" aria-label="Entry sections">
         {tabs.map(([title, Icon], i) =>
           !demos[t.id] && i === 1 ? null : (
@@ -223,6 +223,29 @@ function Article({ current, item: t, saved, notify, toggle }: ArticleProps) {
         <h2>How it works</h2>
         <p>{t.guide}</p>
         {demos[t.id] && <Diagram id={t.id} />}
+        {t.study && (
+          <figure className="study">
+            <img
+              loading="lazy"
+              src={base + '/studies/' + t.id + '.webp'}
+              width="744"
+              height="496"
+              alt={t.study}
+            />
+            <figcaption>
+              <span className="overline">Concept art · ImageGen</span>
+              {t.study}
+            </figcaption>
+          </figure>
+        )}
+        {t.chapters.map(({ heading, paragraphs }) => (
+          <section key={heading}>
+            <h2>{heading}</h2>
+            {paragraphs.map((p) => (
+              <p key={p}>{p}</p>
+            ))}
+          </section>
+        ))}
         <h2>In practice</h2>
         <p>{t.use}</p>
         {otherNames.length > 0 && (
@@ -237,6 +260,24 @@ function Article({ current, item: t, saved, notify, toggle }: ArticleProps) {
           Trade-off
         </h2>
         <p>{t.limit}</p>
+        {comparisons
+          .filter((c) => c.ids.includes(t.id) || c.overview === t.id)
+          .map((c) => (
+            <a key={c.slug} className="relatedCompare" href={comparisonPath(c.slug)}>
+              {c.question}
+              <ArrowUpRight />
+            </a>
+          ))}
+        <button
+          className="button"
+          onClick={() => {
+            choose(2)
+            document.querySelector('.tabs')?.scrollIntoView({ block: 'center' })
+          }}
+        >
+          <BookOpen />
+          Explore {readings(t).length} {readings(t).length === 1 ? 'source' : 'sources'}
+        </button>
       </div>
       {demos[t.id] && (
         <div className="prose" id="part1" hidden={section !== 1}>
@@ -265,9 +306,12 @@ function Article({ current, item: t, saved, notify, toggle }: ArticleProps) {
       )}
       <div className="prose" id="part2" hidden={section !== 2}>
         <h2>Further reading</h2>
-        {readings(t).map(({ title: label, url }) => (
+        {readings(t).map(({ title: label, url, guide }) => (
           <a key={url} className="reference" href={url} target="_blank" rel="noreferrer">
-            {label}
+            <span>
+              {label}
+              {guide && <small>{guide}</small>}
+            </span>
             <ExternalLink />
           </a>
         ))}

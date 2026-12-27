@@ -1,0 +1,48 @@
+{
+  "id": 30,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The courier and freighter scenario explains reuse, silhouette and what must change before a concept is playable. The exercise refers to the actual pod control.",
+      "version": 1,
+      "fingerprint": "1868c264fcca41a2c35b8b630d5fe598043156f631110d0d4f54c309a3b6ad8a",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The same two yellow engines, fuselage, canopy and wing are visible at both spacing extremes. The gap beside the cargo bay grows without scaling the parts.",
+      "version": 1,
+      "fingerprint": "fc334947ef040a9a28004317b40769e6dbec91532b3b345a75bf54a87629bbc2",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The paired ships retain distinct outlines on a phone. Matching yellow engines and turquoise bands support the observation. ImageGen credit is present.",
+      "version": 1,
+      "fingerprint": "096edb7bf5fc94e438bf830fae061ba55792a632e071da0f3e6c12a4d085152b",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The keyboard and narrow-screen slider move the pods independently of the hull. The caption identifies the simplified assembly and the gap to inspect.",
+      "version": 1,
+      "fingerprint": "38b438dfd88dfedb664033025a41ffc531cdf434aa7190baef33fd7e3ab77a90",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "The Adobe spider breakdown shows repurposed components. KitBash3D explains how compatible parts are built. Polycount supplies the related modular workflow.",
+      "version": 1,
+      "fingerprint": "dd623571eec3ea119684490dae7891dde211703c298b5074a6cf5b414aadef13",
+      "reviewed": "2026-12-27"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The part colors have shape and position cues. Keyboard adjustment and reset are available, and the caption plus the compact and wide descriptions explain the result without motion.",
+      "version": 1,
+      "fingerprint": "df2aa6aa65c5b6a0c7ec9ea29a735c77dfc3bd978c88171a29a449f12ff8b0a1",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

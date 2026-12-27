@@ -14,15 +14,7 @@ export function Diagram({ id }: { id: number }) {
   if (!plate) return null
   return (
     <figure className="diagram" data-setting={plate.control ? share : undefined} aria-label={plate.caption}>
-      <svg width="0" height="0" className="defs" aria-hidden="true">
-        <defs>
-          <radialGradient id="shade" cx=".35" cy=".28" r=".74">
-            <stop offset="0" stopColor="#ffffff" stopOpacity=".14" />
-            <stop offset=".44" stopColor="#100e35" stopOpacity=".06" />
-            <stop offset="1" stopColor="#0d0e25" stopOpacity=".81" />
-          </radialGradient>
-        </defs>
-      </svg>
+      <Shade />
       <section>
         {plate.labels.map((label, i) => (
           <div key={i}>
@@ -60,5 +52,18 @@ export function Diagram({ id }: { id: number }) {
         {plate.caption}
       </figcaption>
     </figure>
+  )
+}
+export function Shade() {
+  return (
+    <svg width="0" height="0" style={{ position: 'absolute', width: 0, height: 0 }} aria-hidden="true">
+      <defs>
+        <radialGradient id="shade" cx=".35" cy=".28" r=".74">
+          <stop offset="0" stopColor="#ffffff" stopOpacity=".14" />
+          <stop offset=".44" stopColor="#100e35" stopOpacity=".06" />
+          <stop offset="1" stopColor="#0d0e25" stopOpacity=".81" />
+        </radialGradient>
+      </defs>
+    </svg>
   )
 }

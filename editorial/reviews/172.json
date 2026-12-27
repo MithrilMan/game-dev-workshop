@@ -1,0 +1,41 @@
+{
+  "id": 172,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The smithy separates a gameplay event from its visual consequence. The article predicts the live population and identifies both sprite overlap and the limits of the CPU example.",
+      "version": 1,
+      "fingerprint": "9bbeb9fac2e98e63d304e1f02148ea1edba5eb95c685a51b33c236252c08af0e",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "A dense central source, individual curved trajectories and cooler falling embers remain distinct on the phone crop. The generated study is identified separately from the simulator.",
+      "version": 1,
+      "fingerprint": "3e493bf4b2cd31eaeb935a15936b78e57f027399309084f04085866b3aad9b5e",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "At 200 sparks per second the estimate changed from 200 to 400 when lifetime doubled. Both keyboard ranges, the paused state and the CPU disclosure were inspected.",
+      "version": 1,
+      "fingerprint": "85bed232cf49035cdb62d57c4b38c9f8d3726c986570bc9f911545d2b321f4a4",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Godot documents particle amount and lifetime. The Niagara scalability discussion explains simulation trade-offs. VFXDoc describes the general particle system.",
+      "version": 1,
+      "fingerprint": "d320360e2936518bd81166efd366e9b8014545412f64a9275bdc6319a7a3ed93",
+      "reviewed": "2026-12-27"
+    },
+    "accessibility": {
+      "status": "deferred",
+      "reason": "The count is exposed as a live status and reduced motion starts paused. Listen to rapid slider changes with a screen reader to check announcement frequency.",
+      "version": 1,
+      "fingerprint": "82edba003b10947631e48ae449c18ed6fa1a98691ee1ef9e6cf07a45cb14a73d",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

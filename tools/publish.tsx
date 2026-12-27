@@ -14,6 +14,7 @@ const base = origin + prefix
 for (const entry of entries) {
   const { id, title } = entry
   assert.ok(demos[id] || plates[id], title)
+  assert.ok(entry.chapters.length, title + ' needs an expanded lesson')
   assert.ok(readings(entry).length, title + ' needs a reading')
   if (plates[id]) {
     const snapshots = [0, 76, 100].map((value) => drawing(id, false, value) + drawing(id, true, value))
@@ -64,7 +65,11 @@ for (const path of [...routes, '/404/']) {
         canonical +
         '"><meta property="og:image" content="' +
         base +
-        (item?.study ? '/studies/' + item.id + '.webp">' : '/art/far-1000.webp">')
+        (path === home
+          ? '/art/observatory.webp">'
+          : item?.study
+            ? '/studies/' + item.id + '.webp">'
+            : '/art/far-1000.webp">')
       : '',
     item
       ? '<script type="application/ld+json">' +
@@ -93,7 +98,7 @@ for (const path of [...routes, '/404/']) {
   const file = path.slice(prefix.length)
   mkdirSync('dist' + file, { recursive: true })
   writeFileSync('dist' + file + 'index.html', html)
-  if (!noindex && path !== home) list.push(canonical)
+  if (!noindex) list.push(canonical)
 }
 writeFileSync(
   'dist/robots.txt',

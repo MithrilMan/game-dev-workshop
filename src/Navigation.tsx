@@ -132,7 +132,7 @@ export function Sidebar({ current }: { current: Page }) {
     </nav>
   )
 }
-function SearchDialog({ close }: { close: () => void }) {
+export function SearchDialog({ close }: { close: () => void }) {
   const dialog = useRef<HTMLDialogElement>(null)
   const [query, update] = useState(''),
     [cursor, select] = useState(0)
@@ -239,7 +239,7 @@ export function Header({ current, count }: { current: Page; count: number }) {
   }, [])
   const label = light ? 'Use dark theme' : 'Use light theme'
   return (
-    <header>
+    <header className={current.landing ? 'front' : undefined}>
       <a className="skip" href="#content">
         Skip to content
       </a>
@@ -250,6 +250,15 @@ export function Header({ current, count }: { current: Page; count: number }) {
         <img src={base + '/mark.svg'} width="36" height="38" alt="" />
         Game Dev Workshop
       </a>
+      {current.landing && (
+        <nav className="frontnav">
+          <a href={indexPath}>Encyclopedia</a>
+          <a href={labsPath}>Effect labs</a>
+          <a href={repo}>
+            GitHub <ArrowUpRight />
+          </a>
+        </nav>
+      )}
       <button
         className="search"
         aria-label="Search the catalog"

@@ -395,23 +395,38 @@ export const art: Plates = {
     'Camera baseline',
   ),
   30: pic(
-    'Reusable parts',
-    'Assembled drone',
-    'Reposition the same engine pair and canopy around a central hull.',
-    (b) =>
-      group(
+    'Loose components',
+    'Assembled ship',
+    'Watch the yellow pods. Spreading them along the wing rails opens a cargo gap without changing either engine.',
+    (built, p) => {
+      const rail = built ? 31 + p * 48 : 91
+      const engine =
+        rect(-10, 22, 20, 10, D, 1) +
+        rect(-8, 28, 16, 4, C, 1) +
+        path('M-12 -20 L-7 -30 L7 -30 L12 -20 V20 L8 25 H-8 L-12 20 Z', B, 2, O) +
+        solid('M6 -27 L11 -19 V19 L7 23 H4Z', '#d68641') +
+        rect(-12, -14, 24, 7, D, 1) +
+        rect(-9, -12, 18, 2, C, 1) +
+        loop(4, (i) => rect(-7, 4 + 4 * i, 14, 2, D, 1))
+      const hull =
+        path('M0 -50 L10 -32 L19 7 L16 36 H-16 L-19 7 L-10 -32 Z', B, 2, S) +
+        solid('M0 -47 L0 33 H-14 L-17 8 L-9 -31Z', V) +
+        rect(-12, 10, 24, 23, D, 3) +
+        loop(3, (i) => rect(-9, 14 + i * 6, 18, 2, S, 1))
+      const cockpit =
+        path('M0 -20 Q12 -10 10 5 L6 11 H-6 L-10 5 Q-12 -10 0 -20Z', B, 3, C) + line(-5, 1, -1, -10, W, 2)
+      const wing = path('M-61 7 L-55 -4 L-15 -12 H15 L55 -4 L61 7Z', B, 2, S) + rect(-58, 1, 116, 3, V)
+      return group(
         120,
         70,
-        loop(2, (i) =>
-          group(
-            (i ? 1 : -1) * (b ? 37 : 80),
-            0,
-            rect(-11, -28, 22, 56, S, 7) + rect(-9, 18, 18, 7, C) + rect(-10, -24, 20, 9, V),
-          ),
-        ) +
-          poly(0, b ? 0 : 16, 36, 6, V) +
-          oval(0, b ? -15 : -40, 14, 18, C),
-      ),
+        group(0, built ? 0 : 52, wing) +
+          (built ? rect(-rail, 0, 2 * rail, 5, D) + rect(-rail, 1, 2 * rail, 1, C) : '') +
+          group(0, built ? 0 : 6, hull, built ? 1 : 0.84) +
+          group(0, built ? -12 : -50, cockpit, built ? 1 : 0.8) +
+          loop(2, (i) => group((i ? 1 : -1) * rail, 10, engine)),
+      )
+    },
+    'Engine spacing',
   ),
   31: pic(
     'Trim sheet',

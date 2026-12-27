@@ -85,6 +85,8 @@ export function drawMap(c: Context, [x, y]: Point, [r, count]: number[], known: 
   let players: Point[] = [[u, v]]
   if (count === 2) players.push([39, 12])
   players = players.filter(([a, b]) => !wall(a, b))
+  const patrol = 9 * 60 + 20
+  let patrolVisible = false
   let total = 0
   for (let j = 0; j < 30; j++)
     for (let i = 0; i < 60; i++) {
@@ -123,6 +125,11 @@ export function drawMap(c: Context, [x, y]: Point, [r, count]: number[], known: 
         circle(c, X + 4.5, Y + 4, 3.8, k > 0.85 ? '#2a7243' : '#408447')
         circle(c, X + 4, Y + 3, 2, '#83bd5a')
       } else if (visible && index % 43 === 1) {
+        if (index === patrol) {
+          patrolVisible = true
+          circle(c, X + 5, Y + 5, 9, '#171120', 4)
+          circle(c, X + 5, Y + 5, 9, '#ffec89', 2)
+        }
         circle(c, X + 5, Y + 5, 4, '#7a2523')
         circle(c, X + 5, Y + 4, 3, '#ff684f')
       }
@@ -139,7 +146,14 @@ export function drawMap(c: Context, [x, y]: Point, [r, count]: number[], known: 
     circle(c, a * 10 + 5, b * 10 + 5, 7, '#fff')
     circle(c, a * 10 + 5, b * 10 + 5, 5, '#7756f5')
   }
-  return wall(u, v) ? 'Wall · move scout' : total + ' visible cells'
+  return {
+    summary: wall(u, v) ? 'Wall · move scout' : total + ' visible · ' + known.size + ' explored',
+    patrol: patrolVisible
+      ? 'Patrol in sight'
+      : known.has(patrol)
+        ? 'Patrol out of sight'
+        : 'Patrol undiscovered',
+  }
 }
 
 export function drawSparks(c: Context, time: number, rate: number, life: number, bounce: number) {

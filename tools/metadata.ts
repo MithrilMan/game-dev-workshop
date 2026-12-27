@@ -1,3 +1,4 @@
+import { coverage } from '../src/coverage'
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { entries, groups, repo, video, readings, base, type Term } from '../src/catalog'
 import { plates } from '../src/illustrations'
@@ -16,6 +17,7 @@ export function exportCatalog(origin: string) {
       url: origin + t.path,
       json: site + endpoint(t),
       intro: t.intro,
+      coverage: coverage(t),
       visuals: {
         diagram: !!plates[t.id],
         slider: !!plates[t.id]?.control,
@@ -34,6 +36,7 @@ export function exportCatalog(origin: string) {
     const entry = {
       ...summary(t),
       explanation: t.guide,
+      sections: t.chapters,
       example: t.use,
       limitation: t.limit,
       diagram: p && { compare: p.labels, observation: p.caption, adjust: p.control },
@@ -72,7 +75,8 @@ export function exportCatalog(origin: string) {
 ## Read
 - [Catalog](${site}/api/catalog.json) gives stable IDs, titles, aliases, topics, permalinks and JSON links.
 - [Browse](${site}/browse/) lists the human-readable entries.
-- Follow the json field for examples, limitations, visual descriptions and further reading. Cite the term URL.
+- Follow the json field for full sections, examples, limitations, visual descriptions and further reading. Cite the term URL.
+- Coverage reports available formats and counts. Use the repository review workflow to assess quality.
 - Distinguish a teaching diagram, an artistic interpretation and an engine implementation.
 
 ## Contribute

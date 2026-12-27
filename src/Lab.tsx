@@ -277,11 +277,16 @@ function Scene({ id, values, paused, point, setPoint, explored }: SceneProps) {
     map = id >= 197
   const ref = useRef<HTMLCanvasElement>(null)
   const [status, update] = useState('')
+  const [patrol, observe] = useState('')
   useAnimation(ref, !paused, values, id)
   useEffect(() => {
     const ctx = ref.current!.getContext('2d')!
     if (field) update(drawField(ctx, point, values))
-    if (map) update(drawMap(ctx, point, values, explored.current))
+    if (map) {
+      const result = drawMap(ctx, point, values, explored.current)
+      update(result.summary)
+      observe(result.patrol)
+    }
   }, [field, map, point, values, explored])
   function place(x: number, y: number) {
     setPoint([Math.max(4, Math.min(x, 596)), Math.max(4, Math.min(y, 296))])
@@ -328,8 +333,16 @@ function Scene({ id, values, paused, point, setPoint, explored }: SceneProps) {
           if (e.currentTarget.hasPointerCapture(e.pointerId)) pointer(e)
         }}
       />
+      {map && (
+        <span className="tag before" role="status" style={{ top: 'auto', bottom: 10 }}>
+          {patrol}
+        </span>
+      )}
       <span className="tag before" role="status">
-        {status || '2D simulation · CPU'}
+        {status ||
+          (id === 172 || id === 173
+            ? '≈ ' + Math.round((values[0] * values[1]) / 1000) + ' live sparks'
+            : '2D simulation · CPU')}
       </span>
     </>
   )

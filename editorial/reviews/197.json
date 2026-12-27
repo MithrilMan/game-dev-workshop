@@ -1,0 +1,41 @@
+{
+  "id": 197,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The scout story separates current vision, memory and line of sight. A second observer tests shared vision, and the text explains which map state survives a shared link.",
+      "version": 1,
+      "fingerprint": "68c2804bc7074c87953a5da2f3fe9e07cd1dfba61fecce97250788c14080c453",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The same path passes through full color and dim memory. The unknown area is visibly separate on a narrow phone. ImageGen attribution is present.",
+      "version": 1,
+      "fingerprint": "af198c0f7d77f62b430f5e5d1b86cda5fad64bf57eb374e4d39b924a50397d2d",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The patrol is visible at twelve cells, lost at four and recovered at seven while the explored area persists. Verified keyboard movement and observer ranges at desktop and phone widths.",
+      "version": 1,
+      "fingerprint": "c2c43518c0e2d9df5b88d3ac5f3cabd854585add2a62b77ab8998d7c26b73e71",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "OpenRA documents RevealsShroud, Keesing describes the fog data and texture, and Red Blob Games covers geometric field of view.",
+      "version": 1,
+      "fingerprint": "e11d73edc3de29517fa2fa704b66fae8c1f709cb3f30251d301290304fc893f2",
+      "reviewed": "2026-12-27"
+    },
+    "accessibility": {
+      "status": "deferred",
+      "reason": "A separate live status now announces the marked patrol. Verify how a screen reader sequences the patrol and area announcements during repeated arrow key input.",
+      "version": 1,
+      "fingerprint": "584bbc00a0fc24fe0027ed0c51e5397e0984e603daf97f015fc834015256b962",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

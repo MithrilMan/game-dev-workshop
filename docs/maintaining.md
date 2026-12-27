@@ -3,13 +3,34 @@
 ## Edit an entry
 
 1. Find its stable ID in `content/topics.json`. The English name determines the slug. The optional search field and legacy routes support earlier bookmarks and searches. Keep existing public paths stable. Use the next unused integer when adding a term to any topic. ID order controls previous and next links. Do not assign a legacy route to a new topic.
-2. Update the matching line in `content/art.txt`, `world.txt`, `lighting.txt`, `effects.txt` or `pipeline.txt`. The pipe-separated fields are ID, comma-separated aliases, introduction, example, limitation, space-separated related IDs and explanation. Keep each entry on one line. The catalog generator validates identity and related links.
-3. Link a reading in `content/sources.json`. Use a direct public HTTPS link, publisher or author, recognizable title and the relevant IDs. Explain the exact evidence and any version limits in your pull request. Confirm that redirects still lead to the intended work.
+2. Update the matching line in `content/art.txt`, `world.txt`, `lighting.txt`, `effects.txt` or `pipeline.txt`. The pipe-separated fields are ID, comma-separated aliases, introduction, example, limitation, space-separated related IDs and explanation. Keep each entry on one line. The catalog generator validates identity and related links. Add the substantive lesson in `content/chapters/<slug>.md`. Use plain text with level-two headings and blank lines between paragraphs. The same content feeds the HTML and term JSON. Inline Markdown, scripts and HTML are not interpreted.
+3. Link a reading in `content/sources.json`. Use a direct public HTTPS link, publisher or author, recognizable title and the relevant IDs. Explain the exact evidence and any version limits in your pull request. Confirm that redirects still lead to the intended work. An optional `guide` string on a reading identifies the useful section or experiment for all linked entries.
 4. Illustrate the distinction in the relevant module under `src/illustrations/`. The paired views take a normalized parameter. Only authored geometry and static text belong in the SVG builder. Never interpolate issue content, query strings or other untrusted text. Interactive scenes live in `src/Lab.tsx` and `src/demos.ts`. The optional WebGL studio uses `src/surfaces.ts` and `src/studio.ts`.
 5. Add any supporting WebP study to `public/studies/` under its numeric ID. Provide a visual description in a studies JSON file and credit the asset in `public/credits.txt`. Strip metadata. Keep source captures and drafts outside version control.
 6. Run `npm run build` and `npm run verify` with Chrome installed. Review both themes and mobile widths. Use the copy-link control to share numeric settings. It omits bookmarks, theme, elapsed time and exploration history. A shared 3D setup takes effect when the reader opens the lab.
 
 The ruins are original geometry. To regenerate the six render pairs from the repository root, create a local `.work` folder, run `blender -b -t 0 -P tools/ruins.py -- final` with Blender 5 and then `node tools/images.mjs`.
+
+## Editorial inventory
+
+Run `npm run editorial` once after checkout and after content changes. The production build runs it too. Open `.work/editorial/index.html` without a server to filter the backlog or query `.work/editorial/coverage.json` programmatically. Start the local site to follow entry links. Both files are regenerated locally and stay out of distribution. The public catalog and term endpoints expose factual coverage only.
+
+Each row contains the stable ID, article and review paths, measured facts, individual reviews, retired criteria and open tasks. A term can have several formats. Interactive includes adjustable diagrams, effect labs and material labs. A single-source flag requests investigation. Two URLs, even from different hosts, cannot establish credibility or independent support. Missing optional formats are visible without creating an obligation to add a demo where a diagram works better.
+
+The rubric asks distinct questions about explanation, diagrams, artwork, interaction, sources and accessibility. Review the rendered result against the relevant question. Keep evidence concise and safe for a public repository. Describe the observation behind a pass, the correction needed, or the reason for deferral. Use a command like the following only after establishing the finding.
+
+```sh
+npm run editorial -- record 112 sources needs-work "Find a direct comparison of radius choices on the same scene."
+```
+
+The command creates or updates just that decision under `editorial/reviews/112.json`. Git history preserves previous judgments. Each review stores its date, criterion version and a digest of its watched inputs. Reports distinguish these cases.
+
+- **Absent** means a required format is missing. **Unreviewed** means applicable with no decision yet.
+- **Verified**, **needs-work** and **deferred** are explicit judgments. Only verified closes that check.
+- **Stale** means a dependency changed. Inspect the old evidence and the change before recording a fresh decision. Some dependencies are shared, so changing a renderer can reopen multiple reviews.
+- **Migrate** means the file schema or criterion version differs. Retired criteria also appear in the backlog until their records are reconciled.
+
+Add a criterion in `editorial/rubric.json` with a positive version, a question, optional boolean coverage prerequisite and watched inputs from `tools/editorial.ts`. A new criterion immediately appears on applicable rows. Bump its version when the definition changes. Existing decisions need reassessment. For a structural change, bump the schema, implement a conversion that preserves old evidence and verify it on a copy before updating sidecars. Do not copy an old pass into a different criterion. Keep repository-safe records under version control and exclude work files, reviewer identities and local details.
 
 ## Review proposals
 

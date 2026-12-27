@@ -1,5 +1,266 @@
 [
   {
+    "title": "ACM Studio at UCLA · Outline shaders in Unity URP",
+    "terms": [14, 15],
+    "url": "https://studio.uclaacm.com/byte-sized-tutorials/unity-urp-outline-shaders"
+  },
+  {
+    "title": "Young Archaeologists’ Club · Capturing a photogrammetry model",
+    "terms": [29],
+    "url": "https://www.yac-uk.org/activity/how-to-do-photogrammetry/"
+  },
+  {
+    "title": "Khronos · Iridescence in glTF",
+    "terms": [55, 57],
+    "url": "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_iridescence/README.md"
+  },
+  {
+    "title": "Alexander Ameye · Planar reflections in Stylized Water",
+    "terms": [101],
+    "url": "https://alexander-ameye.gitbook.io/stylized-water/features/planar-reflections"
+  },
+  {
+    "title": "Cyanilux · Shoreline shader breakdown",
+    "terms": [107, 106],
+    "url": "https://www.cyanilux.com/tutorials/shoreline-shader-breakdown/"
+  },
+  {
+    "title": "Catlike Coding · Looking through water",
+    "terms": [103, 95],
+    "url": "https://catlikecoding.com/unity/tutorials/flow/looking-through-water/"
+  },
+  {
+    "title": "VFX Apprentice · Animation timing for effects",
+    "terms": [165],
+    "url": "https://www.vfxapprentice.com/blog/the-soul-of-effects-what-is-timing-in-vfx"
+  },
+  {
+    "title": "Unity HDRP · Create a local fog effect",
+    "terms": [207],
+    "url": "https://github.com/Unity-Technologies/Graphics/blob/master/Packages/com.unity.render-pipelines.high-definition/Documentation~/create-a-local-fog-effect.md"
+  },
+  {
+    "title": "AMD · Temporal upscaling inputs and integration",
+    "terms": [266, 264],
+    "url": "https://gpuopen.com/manuals/fsr_sdk/techniques/super-resolution-temporal/"
+  },
+  {
+    "title": "NVIDIA · Cache-aware horizon-based ambient occlusion",
+    "terms": [134],
+    "url": "https://github.com/nvpro-samples/gl_ssao"
+  },
+  {
+    "title": "Flax Engine · Exponential height fog",
+    "terms": [214],
+    "url": "https://docs.flaxengine.com/manual/graphics/fog-effects/exponential-height-fog.html"
+  },
+  {
+    "title": "Unity · 3D textures",
+    "terms": [189],
+    "url": "https://docs.unity3d.com/2022.3/Documentation/Manual/class-Texture3D.html"
+  },
+  {
+    "title": "Unity · Lens flare component",
+    "terms": [226],
+    "url": "https://docs.unity3d.com/2022.3/Documentation/Manual/class-LensFlare.html"
+  },
+  {
+    "title": "Unity · Post-processing anti-aliasing",
+    "terms": [261, 263],
+    "url": "https://docs.unity3d.com/2018.2/Documentation/Manual/PostProcessing-Antialiasing.html"
+  },
+  {
+    "title": "GPU Gems 3 · Volumetric light scattering as a post-process",
+    "terms": [209, 218],
+    "url": "https://developer.nvidia.com/gpugems/gpugems3/part-ii-light-and-shadows/chapter-13-volumetric-light-scattering-post-process"
+  },
+  {
+    "title": "Adobe Substance 3D · Kitbash a mechanical spider",
+    "url": "https://www.adobe.com/products/substance3d/magazine/3diy-kitbashing-a-mechanical-spider.html",
+    "terms": [30],
+    "guide": "Follow a finished creature back to the mechanical parts used to build it."
+  },
+  {
+    "title": "KitBash3D · Building modular kits",
+    "url": "https://kitbash3d.com/a/blog/inside-kitbash3d-episode-1-how-we-build-kits",
+    "terms": [30, 61],
+    "guide": "See how a production kit is planned so its pieces can work together."
+  },
+  {
+    "title": "GPU Gems · Ambient occlusion",
+    "url": "https://developer.nvidia.com/gpugems/gpugems/part-iii-materials/chapter-17-ambient-occlusion",
+    "terms": [112, 138],
+    "guide": "Look at the hemisphere sampling figures and the relationship between accessibility and bent normals."
+  },
+  {
+    "title": "Godot · GPUParticles3D",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_gpuparticles3d.html",
+    "terms": [172],
+    "guide": "Compare amount, lifetime and the visibility bounds in an actual emitter."
+  },
+  {
+    "title": "OpenRA · Shroud and visibility traits",
+    "url": "https://docs.openra.net/en/release/traits/",
+    "terms": [197, 198, 199],
+    "guide": "Find RevealsShroud to see how individual game actors contribute vision."
+  },
+  {
+    "title": "Riot Games · Visual clarity in League",
+    "url": "https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/",
+    "terms": [1, 2, 3, 5, 6, 18, 164]
+  },
+  {
+    "title": "Game Accessibility Guidelines · Color blindness",
+    "url": "https://gameaccessibilityguidelines.com/resource/colour-blindness-experience-it/",
+    "terms": [19]
+  },
+  {
+    "title": "Polycount · Topology",
+    "url": "https://wiki.polycount.com/wiki/Topology",
+    "terms": [21, 22, 24, 25, 148]
+  },
+  {
+    "title": "GPU Gems 2 · Per-pixel displacement with distance functions",
+    "url": "https://developer.nvidia.com/gpugems/gpugems2/part-i-geometric-complexity/chapter-8-pixel-displacement-mapping-distance-functions",
+    "terms": [41, 42, 83]
+  },
+  {
+    "title": "Epic Games · Material layers",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-material-layers-in-unreal-engine",
+    "terms": [48, 84]
+  },
+  {
+    "title": "Epic Games · Subsurface shading",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/subsurface-shading-model-in-unreal-engine?lang=en-US",
+    "terms": [50]
+  },
+  {
+    "title": "Google Filament · Material parameters",
+    "url": "https://google.github.io/filament/main/materials.html",
+    "terms": [33, 36, 37, 46, 53, 54, 56],
+    "guide": "Use the parameter definitions to interpret a base color, metallic and roughness combination."
+  },
+  {
+    "title": "Epic Games · Blueprint spline components",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/blueprint-spline-components-overview-in-unreal-engine?lang=en-US",
+    "terms": [77]
+  },
+  {
+    "title": "SideFX · Vertex Animation Textures 3.0",
+    "url": "https://www.sidefx.com/docs/houdini/nodes/out/labs--vertex_animation_textures-3.0.html",
+    "terms": [82]
+  },
+  {
+    "title": "Epic Games · Pivot Painter examples",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/pivot-painter-content-examples?application_version=4.27",
+    "terms": [81]
+  },
+  {
+    "title": "Epic Games · Lumen technical details",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-technical-details-in-unreal-engine",
+    "terms": [96, 111, 251, 283]
+  },
+  {
+    "title": "Epic Games · Indirect lighting cache",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/indirect-lighting-cache-in-unreal-engine?lang=en-US",
+    "terms": [122, 123]
+  },
+  {
+    "title": "LearnOpenGL · Specular image-based lighting",
+    "url": "https://learnopengl.com/PBR/IBL/Specular-IBL",
+    "terms": [99, 124, 125]
+  },
+  {
+    "title": "Unity · Creating a spotlight cookie",
+    "url": "https://docs.unity3d.com/2018.3/Documentation/Manual/HOWTO-LightCookie.html",
+    "terms": [127, 186]
+  },
+  {
+    "title": "Physically Based Rendering · Surface light transport",
+    "url": "https://www.pbr-book.org/4ed/Light_Transport_I_Surface_Reflection",
+    "terms": [119, 131, 132]
+  },
+  {
+    "title": "Epic Games · Capsule Shadows setup",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/capsule-shadows-quick-start-in-unreal-engine?lang=en-US",
+    "terms": [145]
+  },
+  {
+    "title": "LearnOpenGL · Skeletal animation",
+    "url": "https://learnopengl.com/Guest-Articles/2020/Skeletal-Animation",
+    "terms": [147, 148]
+  },
+  {
+    "title": "Epic Games · Groom cards and meshes",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/setting-up-cards-and-meshes-for-grooms-in-unreal-engine",
+    "terms": [161, 162]
+  },
+  {
+    "title": "Animation Mentor · Anticipation",
+    "url": "https://www.animationmentor.com/blog/anticipation-the-12-basic-principles-of-animation/",
+    "terms": [163]
+  },
+  {
+    "title": "The Book of Shaders · Cellular noise",
+    "url": "https://thebookofshaders.com/12/?lan=en",
+    "terms": [178]
+  },
+  {
+    "title": "NVIDIA · Spatiotemporal blue noise samples",
+    "url": "https://github.com/NVIDIA-RTX/STBN/blob/main/README.md",
+    "terms": [179]
+  },
+  {
+    "title": "Epic Games · Clustering fractured geometry",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/cluster-geometry-collections-user-guide-in-unreal-engine?lang=en-US",
+    "terms": [190, 191, 288]
+  },
+  {
+    "title": "Godot · Environment and post-processing",
+    "url": "https://docs.godotengine.org/en/latest/tutorials/3d/environment_and_post_processing.html",
+    "terms": [206, 208, 213]
+  },
+  {
+    "title": "GPU Gems 2 · Atmospheric scattering",
+    "url": "https://developer.nvidia.com/gpugems/gpugems2/part-ii-shading-lighting-and-shadows/chapter-16-accurate-atmospheric-scattering",
+    "terms": [205, 212, 216]
+  },
+  {
+    "title": "Epic Games · Camera shakes",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/camera-shakes-in-unreal-engine",
+    "terms": [223]
+  },
+  {
+    "title": "Epic Games · Spring arm camera lag speed",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/GameFramework/USpringArmComponent/CameraLagSpeed?application_version=5.5",
+    "terms": [224]
+  },
+  {
+    "title": "Unity · Camera field of view",
+    "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Camera-fieldOfView.html",
+    "terms": [225]
+  },
+  {
+    "title": "Unity · Film grain",
+    "url": "https://docs.unity3d.com/Packages/com.unity.postprocessing@3.4/manual/Grain.html",
+    "terms": [230]
+  },
+  {
+    "title": "Microsoft · Variable-rate shading",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d12/vrs",
+    "terms": [279]
+  },
+  {
+    "title": "AMD · FSR frame generation",
+    "url": "https://gpuopen.com/amd-fsr-framegeneration/",
+    "terms": [280]
+  },
+  {
+    "title": "Epic Games · Nanite technical details",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/nanite-technical-details",
+    "terms": [272, 281]
+  },
+  {
     "title": "Polycount · Modular environments",
     "url": "https://wiki.polycount.com/wiki/Modular_environments",
     "terms": [30, 31, 61]
@@ -67,7 +328,8 @@
   {
     "title": "Red Blob Games · 2D visibility",
     "url": "https://www.redblobgames.com/articles/visibility/",
-    "terms": [197, 198, 199]
+    "terms": [197, 198, 199],
+    "guide": "Move the observer to see how obstacle corners determine the visible polygon."
   },
   {
     "title": "Polycount · Normal map",
@@ -92,17 +354,20 @@
   {
     "title": "Blender · Ambient Occlusion node",
     "url": "https://docs.blender.org/manual/en/4.5/render/shader_nodes/input/ao.html",
-    "terms": [112, 139]
+    "terms": [112, 139],
+    "guide": "Use the distance and sample controls as a reference for a real occlusion query."
   },
   {
     "title": "LearnOpenGL · Theory of PBR",
     "url": "https://learnopengl.com/PBR/Theory",
-    "terms": [33, 34, 35, 36, 37, 38, 90, 91, 117, 118, 249]
+    "terms": [33, 34, 35, 36, 37, 38, 90, 91, 117, 118, 249],
+    "guide": "Start with the microfacet illustrations, then follow how the model divides incoming energy."
   },
   {
     "title": "LearnOpenGL · SSAO",
     "url": "https://learnopengl.com/Advanced-Lighting/SSAO",
-    "terms": [112, 133, 135, 253]
+    "terms": [112, 133, 135, 253],
+    "guide": "Follow how a depth sample becomes evidence of a nearby blocker and where screen space loses information."
   },
   {
     "title": "LearnOpenGL · Depth testing",
@@ -147,7 +412,8 @@
   {
     "title": "Epic Games · Physically based materials",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/physically-based-materials-in-unreal-engine",
-    "terms": [33, 35, 36, 37, 38, 54, 91, 249]
+    "terms": [33, 35, 36, 37, 38, 54, 91, 249],
+    "guide": "Compare the real-world base color examples with the values used in your material."
   },
   {
     "title": "Epic Games · Sky Atmosphere properties",
@@ -207,10 +473,7 @@
   {
     "title": "Epic Games · Post-process effects",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/post-process-effects-in-unreal-engine",
-    "terms": [
-      96, 102, 130, 131, 133, 136, 171, 219, 220, 221, 222, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235,
-      238, 239, 240, 241, 242, 243
-    ]
+    "terms": [96, 102, 130, 131, 133, 136, 171, 219, 220, 221, 222, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 238, 239, 240, 241, 242, 243]
   },
   {
     "title": "Epic Games · Cinematic depth of field",
@@ -225,7 +488,8 @@
   {
     "title": "Brendan Keesing · Fog of War",
     "url": "https://brendankeesing.com/blog/fog_of_war/",
-    "terms": [197, 198, 199]
+    "terms": [197, 198, 199],
+    "guide": "Trace the path from visibility data to a softened mask on the map."
   },
   {
     "title": "GPU Gems · Water simulation with physical models",
@@ -325,7 +589,7 @@
   {
     "title": "Blender · Boolean Modifier",
     "url": "https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/booleans.html?highlight=boolean+union",
-    "terms": [28, 30]
+    "terms": [28]
   },
   {
     "title": "Epic Games · Photogrammetry camera movement",
@@ -625,7 +889,8 @@
   {
     "title": "Epic Games · Scalability and Best Practices for Niagara",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/scalability-and-best-practices-for-niagara?lang=en-US",
-    "terms": [168, 172, 173, 187, 284]
+    "terms": [168, 172, 173, 187, 284],
+    "guide": "Read the CPU and GPU trade-offs before choosing where an emitter should run."
   },
   {
     "title": "Godot · 3D particle collisions",

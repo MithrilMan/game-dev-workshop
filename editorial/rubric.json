@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "criteria": {
+    "explanation": {
+      "version": 1,
+      "watch": [
+        "prose"
+      ],
+      "question": "Can a newcomer reason from a visible problem to the mechanism, a decision, a boundary and a concrete example?"
+    },
+    "diagram": {
+      "version": 1,
+      "requires": "diagram",
+      "watch": [
+        "drawing"
+      ],
+      "question": "Does the comparison isolate this technique and stay accurate at the control extremes?"
+    },
+    "artwork": {
+      "version": 1,
+      "requires": "imagegen",
+      "watch": [
+        "art"
+      ],
+      "question": "Does the image visibly support the caption and remain legible on a phone, with appropriate provenance?"
+    },
+    "interaction": {
+      "version": 1,
+      "requires": "interactive",
+      "watch": [
+        "behavior"
+      ],
+      "question": "Do the controls teach cause and effect, work on mobile and keyboard, and state what they approximate?"
+    },
+    "sources": {
+      "version": 1,
+      "watch": [
+        "references",
+        "prose"
+      ],
+      "question": "Do direct, credible and complementary references support the important claims? Record gaps and the relevant sections."
+    },
+    "accessibility": {
+      "version": 1,
+      "watch": [
+        "prose",
+        "art",
+        "drawing",
+        "behavior",
+        "presentation"
+      ],
+      "question": "Can the lesson be followed with a keyboard, reduced motion and nonvisual descriptions at phone and desktop sizes?"
+    }
+  }
+}

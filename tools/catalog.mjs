@@ -1,4 +1,5 @@
-import { readFileSync, writeFileSync } from 'node:fs'
+import { chapters } from './chapters.mjs'
+import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import assert from 'node:assert/strict'
 
 const read = (file) => readFileSync(file, 'utf8')
@@ -16,6 +17,7 @@ assert.equal(byId.size, notes.length, 'Duplicate text ID')
 const studies = {
   ...JSON.parse(read('content/studies.json')),
   ...JSON.parse(read('content/studies-extra.json')),
+  ...JSON.parse(read('content/studies-field.json')),
 }
 const redirections = { '/indice/': '/browse/', '/salvati/': '/saved/' }
 const entries = []
@@ -99,6 +101,7 @@ const groups = topics.map(({ name, legacy, terms }, group) => {
       path: base + path,
       search,
       study: studies[id] || '',
+      chapters: chapters(slug(title)),
     }
     return id
   })
@@ -106,6 +109,9 @@ const groups = topics.map(({ name, legacy, terms }, group) => {
 })
 assert.ok(groups.length >= 25 && entries.length >= 288, 'The original catalog must remain available')
 assert.equal(new Set(groups.map((g) => g.path)).size, groups.length, 'Duplicate group')
+const chapterNames = new Set(entries.map((t) => slug(t.title) + '.md'))
+for (const file of readdirSync('content/chapters'))
+  assert.ok(chapterNames.has(file), 'Unmatched chapter ' + file)
 const readings = JSON.parse(read('content/sources.json'))
 assert.equal(new Set(readings.map((s) => s.url)).size, readings.length, 'Duplicate source URL')
 for (const { url, title, terms } of readings) {

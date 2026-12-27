@@ -1,0 +1,48 @@
+{
+  "id": 112,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The contact seam is compared with a moving cast shadow. The reader can vary radius independently of strength and diagnose excess darkening. The two measured radii are distinguished from interpolation.",
+      "version": 1,
+      "fingerprint": "7f78289a49fd4082626a7610dd056e910131b83a80e6e92e1c65b4b23e6a188b",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The open and obstructed semicircles show the same origins with rays ending at the blocker. Position, length and the caption reinforce the color distinction.",
+      "version": 1,
+      "fingerprint": "52678327d40aca35e5f0a617168823c9b01dc766f039404ce79dabf81c678037",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The step junctions and contact patch beneath the sphere remain visible on a phone. The caption separates this generated image from the interactive render.",
+      "version": 1,
+      "fingerprint": "cdc7578bbc478e44c32ddcd73480a020da8e106484e3fea8dc298327ae3000b0",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "The keyboard divider, strength, radius and reset operate on the original ruin renders. The method discloses the two sampled radii and browser interpolation.",
+      "version": 1,
+      "fingerprint": "92571b25f800e2155264b696a630a1a03549db5418db036a7ed56dd6bfff87a0",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "GPU Gems chapter 17 covers hemisphere visibility and bent normals. LearnOpenGL explains the screen-space depth estimate. The local lab documents the separate render interpolation.",
+      "version": 1,
+      "fingerprint": "305668e293e93641502e325c84d925ddb5fe079c94def574b03c84a3e032abbd",
+      "reviewed": "2026-12-27"
+    },
+    "accessibility": {
+      "status": "deferred",
+      "reason": "The controls have accessible names and values. Confirm the divider and before and after labels are announced in the intended order by a screen reader.",
+      "version": 1,
+      "fingerprint": "92dbcbba92adc78d9cdc7a322790fced63322f1a1abe887c692c4e4e30fc10ba",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

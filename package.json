@@ -5,11 +5,12 @@
   "scripts": {
     "start": "node tools/serve.mjs",
     "dev": "vite --host 127.0.0.1",
-    "build": "tsc --noEmit && vite build && tsx tools/publish.tsx",
+    "build": "tsc --noEmit && vite build && tsx tools/publish.tsx && tsx tools/editorial.ts",
     "preview": "vite preview --host 127.0.0.1",
     "verify": "node tools/check.mjs",
     "prebuild": "node tools/catalog.mjs",
-    "predev": "node tools/catalog.mjs"
+    "predev": "node tools/catalog.mjs",
+    "editorial": "node tools/catalog.mjs && tsx tools/editorial.ts"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.2.5",
