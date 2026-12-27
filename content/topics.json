@@ -1436,6 +1436,10 @@
         "search": "Antialiasing multicampione"
       },
       {
+        "id": 289,
+        "name": "Alpha-to-Coverage (A2C)"
+      },
+      {
         "id": 261,
         "name": "FXAA",
         "search": "Antialiasing approssimato rapido"

@@ -1,0 +1,55 @@
+{
+  "id": 289,
+  "schema": 1,
+  "reviews": {
+    "explanation": {
+      "status": "verified",
+      "reason": "The fern explains why a geometric edge and a textured edge behave differently. The 0.49 to 0.51 cutoff example, intersecting masks and overlapping cards describe the mechanism and its limits.",
+      "version": 1,
+      "fingerprint": "0d3b921e2581c71fb7e15df0367e80e6413249fe7ea6be7a6009c8b08744e043",
+      "reviewed": "2026-12-27"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At zero alpha the result was sky. At full alpha the upper right sample stayed outside the triangle, leaving three of four green. The partial mask and its resolved swatch agreed at intermediate values.",
+      "version": 1,
+      "fingerprint": "2303c70cc34caea51ca76a74a4c11d952aef92d7e6d5d64474f080b1ebd192fc",
+      "reviewed": "2026-12-27"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The original ImageGen fern and the blue-green transition inside the magnifier are legible at 320 px. The caption identifies the painting as an illustration of the resolved color.",
+      "version": 1,
+      "fingerprint": "13d14dca9e6b6f59b593f5179fa35652294245c6d888dd990f49818ca6a35b68",
+      "reviewed": "2026-12-27"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Played, paused, stepped the leaf and reset with the keyboard. Restored a copied 0.01 px, 8× link and the zero-alpha diagram offline. The studio opened lesson 289 and the no-WebGL run switched to simulated coverage.",
+      "version": 1,
+      "fingerprint": "cff5c00162cd64c40a34e0262296801a65cb9e91e8f1636c1102ed7de26e817f",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Chrome reported 2×, 4× and 8× multisample targets. At a 0.50 px shift the 4× resolve showed 50% leaf against a 0% cutoff. At 8× the tip rose from 0% to 87% across the slider. The diagram is labelled as a model.",
+      "version": 1,
+      "fingerprint": "93c5dcf27663c911d267a848af1cb9df0819b7be1f209b9c0db133e3f0b287b9",
+      "reviewed": "2026-12-27"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Microsoft’s Alpha-To-Coverage section describes foliage and color blending independence. Khronos OpenGL ES 3.0.6 §4.1.3 specifies the mask intersection and leaves the intermediate sample pattern implementation dependent.",
+      "version": 1,
+      "fingerprint": "f18b5c1fb3aa3875f1b02e3102209661722619670197ae598beb6c319bf37dad",
+      "reviewed": "2026-12-27"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Checked the study at 320 and 1440 px, both themes, reduced motion and keyboard operation. Motion starts paused. Text gives the two leaf percentages, alpha, mode and count. The diagram has a numeric readout and the illustration has descriptive alt text.",
+      "version": 1,
+      "fingerprint": "7f8877b038df2715601c248d03dbfba4bc95869fd9de45d1f5e97d45d0dc64fa",
+      "reviewed": "2026-12-27"
+    }
+  }
+}

@@ -48,6 +48,7 @@ the vector studies and the simulations were created for this project.
 The mithril controller emblem (mithril.webp) was created for the workshop
 with OpenAI ImageGen. The compact vector mark is an original adaptation.
 The observatory panorama and the concept illustrations in studies/ were generated with OpenAI ImageGen.
+The fern illustration (studies/289.webp) is separate from the original procedural leaf mask in the A2C experiment.
 They are artistic interpretations. The controls and vector comparisons
 illustrate principles independently of these paintings.
 

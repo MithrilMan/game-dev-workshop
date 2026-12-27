@@ -30,7 +30,7 @@ const workshop = sha([
   ),
   createHash('sha256').update(readFileSync('public/art/temple.glb')).digest('hex'),
 ])
-const benchCode = scriptDigest('labs/Bench.tsx', 'labs/lessons.css')
+const benchCode = scriptDigest('labs/OrbitBench.tsx', 'labs/lessons.css')
 const studyRenderer = scriptDigest('labs/runtime.ts', 'worlds/primitives.ts')
 const implementations = new Map<string, string>()
 function modelDigest(id: number) {
@@ -42,11 +42,13 @@ function modelDigest(id: number) {
       scriptDigest(
         ...readdirSync('src/' + dir)
           .sort()
-          .filter((f) => f.endsWith('.ts'))
+          .filter((f) => /\.(tsx?|css)$/.test(f))
           .map((f) => dir + f),
       ),
     )
   }
+  if (group === 'foliage')
+    return [lessons[id], scriptDigest('labs/Bench.tsx', 'labs/lessons.css'), implementations.get(group)]
   return [lessons[id], benchCode, studyRenderer, implementations.get(group)]
 }
 const settings = scriptDigest('settings.ts')
@@ -155,6 +157,7 @@ function report(t: Term) {
     behavior: facts.interactive
       ? [
           settings,
+          ...(domain(id) === 'foliage' ? [modelDigest(id)] : []),
           p?.control ? [plateCode, diagram] : null,
           facts.lab ? [demos[id], labCode, renders] : null,
           facts.materialLab ? [surfaces[id], materialCode] : null,

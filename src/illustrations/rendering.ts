@@ -112,6 +112,56 @@ function coveragePixel(samples: number[][], left: number, right: number, unit: '
 }
 const scaledRows = (p: number) => 5 + Math.round(p * 17)
 export const rendering: Plates = {
+  289: pic(
+    'Triangle and alpha',
+    'Surviving samples and resolve',
+    'Follow the same four positions. The triangle misses the upper right dot. Alpha selects gold dots. Only shared positions turn green, leaving sky in the other samples. The model uses a fixed order.',
+    (right, p) => {
+      const positions = [
+        [26, 22],
+        [76, 17],
+        [56, 76],
+        [19, 61],
+      ]
+      const count = Math.round(p * 4)
+      const hits = count - Number(count >= 2)
+      const sky = '#ade5ff',
+        leaf = '#15765d'
+      const square = (x: number, kind: 'triangle' | 'alpha' | 'result') =>
+        group(
+          x,
+          12,
+          rect(0, 0, 96, 96, B, 7) +
+          (kind === 'triangle' ? solid('M0 0H40L96 74V96H0Z', '#36467b') : '') +
+            positions
+              .map(([u, v], i) => {
+                const on = (kind === 'alpha' || i !== 1) && (kind === 'triangle' || i < count)
+                return dot(
+                  u,
+                  v,
+                  10,
+                  on ? (kind === 'alpha' ? O : kind === 'triangle' ? W : G) : S,
+                  on ? 0 : 2,
+                )
+              })
+              .join(''),
+        )
+      return right
+        ? square(10, 'result') +
+            arrow(110, 60, 130, 60) +
+            rect(134, 12, 96, 96, sky, 7) +
+            alpha(hits / 4, rect(134, 12, 96, 96, leaf, 7)) +
+            text(58, 128, hits + ' of 4', G, 13) +
+            text(182, 128, 'Pixel color', W, 13)
+        : square(10, 'triangle') +
+            text(120, 66, '∩', W, 20) +
+            square(134, 'alpha') +
+            text(58, 128, 'Triangle', W, 13) +
+            text(182, 128, 'Alpha', O, 13)
+    },
+    'Filtered alpha',
+    (p) => Math.round(p * 100) + '% · ' + (Math.round(p * 4) - Number(Math.round(p * 4) >= 2)) + '/4 kept',
+  ),
   246: pic(
     'Local light assignment',
     'Shade each surface',
