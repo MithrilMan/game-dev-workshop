@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The seven white mouth vertices form a straight line at zero. At full smile the outer pair sits above the rest dots and the middle point below. The face shell stays unchanged.",
-      "version": 1,
-      "fingerprint": "ae764c15efbf822c3fb9eaefb5a2465b365f198c28df879ee3e2b83758db1f14",
+      "reason": "The white corner vertices move upward while the center descends. The dark neutral dots stay in a straight line, making the local offsets readable independently of the face outline.",
+      "version": 2,
+      "fingerprint": "8c3e177cc3013dc67115f00078c73d4a184a0f176c7eb20649496472969513b2",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Smile weight moved the same mouth points between their rest and target positions at 320 px by touch and at 1440 px by keyboard. Reset restored the partial smile.",
+      "reason": "The smile weight moves the corners and center in different directions. Returning to zero puts each of the seven vertices back on its own rest point, a direct check of one morph target.",
       "version": 1,
-      "fingerprint": "4b693e1a57670e136cfe71bd6e3d0db5f24af1a12a856bc6bacd2d3107d1caff",
+      "fingerprint": "a9d744ac0a5d0e287aa33a1646635e5017362912bb01d34c8c94de5765444809",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Only the right mask smiles as the corners rise. The blink control reduces the eye openings to narrow lines while leaving the mouth in place.",
-      "version": 1,
-      "fingerprint": "d719b79d14f8ef3e52958f3e47714a1375938077f9ef17ae1196861dfc3d706b",
+      "reason": "Zero smile and blink match the left mask. At full smile the mouth corners lift while the eyes stay open. Adding a full blink closes them without losing the smile. The eyelid is a procedural approximation.",
+      "version": 2,
+      "fingerprint": "db8304e12cfba0b67597059ade560298dc3ec8441505a149298aef3990d14642",
       "reviewed": "2026-12-27"
     }
   }

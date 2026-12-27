@@ -4,13 +4,13 @@ export const fieldLessons: Record<number, Lesson> = {
   175: lab(
     ['Swirl', -100, 100, 62, '%'],
     ['Grid columns', 4, 19, 10, ''],
-    'Follow the gold tracks from left to right. Reverse the cyan arrows near the vortex, then reduce the grid density to lose detail near its core.',
+    'Follow the gold tracks from left to right. At zero swirl all paths are straight. Reverse the swirl to bend them the other way. A coarser grid also changes their route.',
     'A sampled velocity grid guides a set of tracers using bilinear interpolation. This exercise sets velocity directly. It does not integrate a force or solve for pressure.',
   ),
   176: lab(
     ['Noise scale', 1, 5, 2, ''],
     ['Trace time', 5, 52, 30, ' steps'],
-    'Follow neighboring paths as they separate around the same turn. Longer traces reveal closed swirls hiding in the short segments.',
+    'Follow neighboring paths as they separate around the same turn. White dots mark the heads. Longer traces reveal closed swirls hiding in the short segments.',
     'Finite differences of a smooth seeded potential give a rotated gradient in two dimensions. Midpoint integration approximates each path. Numerical sampling can still change particle spacing.',
   ),
   177: lab(
@@ -28,7 +28,7 @@ export const fieldLessons: Record<number, Lesson> = {
   179: lab(
     ['Sample count', 24, 240, 111, ''],
     ['Candidates', 1, 42, 18, ''],
-    'Compare random points on the left with the same count on the right. Give each new point more candidate positions and check whether large empty patches shrink.',
+    'Compare random points on the left with the same count on the right. With one candidate the tiles match. Try more and inspect the closest pair, circled in white. Opposite edges touch when tiled.',
     'Best-candidate sampling prefers positions far from their nearest neighbor, including across tile edges. It illustrates the spacing sought in blue noise without proving the frequency spectrum.',
   ),
   181: lab(
@@ -38,27 +38,27 @@ export const fieldLessons: Record<number, Lesson> = {
     'A shader maps angle and radius to a repeating band pattern. Integer angular repetition closes the seam. The central singularity is hidden by a dark core.',
   ),
   182: lab(
-    ['Sprite height', -60, 72, 12, ' cm'],
+    ['Sprite height', -60, 72, -15, ' cm'],
     ['Fade depth', 1, 80, 48, ' cm'],
-    'Slide the dust through both ledges. The left crop cuts sharply at contact. Increase the fade range to soften the contact on the right.',
-    'A procedural puff compares its depth with an analytic sloping plane. The right view scales opacity by the positive gap. Transparent depth layers are absent.',
+    'Slide the dust through both ledges. The left crop cuts sharply at contact. A negative center gap puts the middle behind the ledge. Increase the fade range to soften the contact on the right.',
+    'The dust sits on a flat billboard. A sloping surface gives a synthetic depth gap that increases toward the top of each panel. The right view scales opacity by the positive gap. Transparent depth layers are absent.',
   ),
   183: lab(
-    ['Cycle phase', 0, 94, 85, '%'],
+    ['Cycle phase', 0, 100, 85, '%'],
     ['Flow strength', 0, 150, 95, '%'],
-    'Follow the gold streaks around the central eddy. The left panel uses one offset. The right mixes a second sample as the first resets.',
+    'Compare the gold streaks at 100% just before reset and at 0% just after. The single lookup on the left jumps. The second sample on the right hides that reset.',
     'An analytic vector map offsets UVs in two staggered cycles, using complementary triangular weights. The underlying pattern stays fixed. There is no moving water mesh.',
   ),
   184: lab(
     ['Shimmer', 0, 100, 72, '%'],
     ['Rising phase', 0, 160, 40, '%'],
     'Inspect the straight rails above the burner. Increase the offset and scrub the rising heat. Watch the far edges of the frame stay straight.',
-    'A shader perturbs the lookup coordinates of a generated backdrop under a tapered plume mask. The opaque burner is drawn after the distortion. There is no general depth test against other foreground objects.',
+    'A shader perturbs the lookup coordinates of a generated backdrop under a tapered plume mask. Only the backdrop is sampled, so the burner stays sharp. There is no general depth test against other foreground objects.',
   ),
   186: lab(
-    ['Grate bars', 2, 14, 6, ''],
+    ['Grate frequency', 2, 14, 6, ''],
     ['Mask turn', -75, 75, 25, '°'],
-    'Follow the bright stripes from the wall onto the buttresses. Rotate the pattern while the masonry stays put. More bars divide the same light footprint.',
+    'Follow the bright stripes from the wall onto the buttresses. Rotate the pattern while the masonry stays put. The frequency counts repeats across the unrotated mask.',
     'A single Three.js spotlight projects a procedurally painted cookie onto the geometry. Its texture modulates incidence without any real grate or blocker shadows.',
   ),
   187: lab(
@@ -74,9 +74,9 @@ export const fieldLessons: Record<number, Lesson> = {
     'A small grid advects velocity and two dye concentrations, then projects velocity with an iterative pressure solve. Bilinear sampling diffuses dye and the zero boundary values limit this toy solver.',
   ),
   189: lab(
-    ['Slice', 0, 31, 16, ' / 31'],
+    ['Slice index', 0, 31, 16, ' / 31'],
     ['Density threshold', 5, 95, 44, '%'],
-    'Move the selected plane through the stack on the left. Inspect the matching texels on the right. Different depth layers cut the two lobes in different places.',
+    'Move the selected plane through the stack on the left. Inspect the matching cross section on the right. Gold traces the threshold. Dim areas fall below it. Different depth layers cut the two lobes in different places.',
     'The GPU reads a generated 32 × 32 × 32 red-channel texture with trilinear filtering. Each step samples the center of one layer. The wire cube marks the domain, not the solid shape.',
   ),
 }

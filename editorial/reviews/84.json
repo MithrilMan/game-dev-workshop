@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "On the 320 px plate the outlined tile stays fixed while coverage changes its blue tint and local wetness from 0% to 100%. The grout lines still line up with the dry panel.",
-      "version": 1,
-      "fingerprint": "f147488740326509a2b0c1884a97ebe3946e069491bcc69b8d303f97c845a46e",
+      "reason": "Wetness spreads from the center across fixed joints. The outlined tile is dry before the front reaches it and visibly blue at full wetness, matching its numerical readout.",
+      "version": 2,
+      "fingerprint": "d06768d734b259535e97d0abf84acb2c4030544eff26aac4dbdd414269e84953",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Touch and Home/End reached both coverage limits. Reset restored the wet center, dry outer columns and fully wetted marker in this spreading mask.",
+      "reason": "Thaw shrinks the summit cap and lowers the mean snow weight. Rotating the hill keeps the boundary anchored to the terrain.",
       "version": 1,
-      "fingerprint": "e7c03a58236e217a39e76b95fde4c86c4eef8805e25e60a0f8357f28fe9d2063",
+      "fingerprint": "99d942c3e28632fa31fb78a2b814d9a937b647b0edb85cbaded89573d0db2265",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "The armour retains its structure across a bright, irregular material transition. Ice spikes also suggest extra geometry.",
       "version": 1,
       "fingerprint": "19c9b782749f1564a61574926213c40ff1c390998e34ee26a02463d2decd0afa",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "At the cold end almost the whole island is white. Thaw removes snow from low ground first and eventually clears the summit. The blend depends on height and slope, without simulating meltwater.",
+      "version": 2,
+      "fingerprint": "489e291e467e2a937b3c5a6fc3fdc736b68e9cff7c840790aa5a0aee5486c032",
       "reviewed": "2026-12-27"
     }
   }

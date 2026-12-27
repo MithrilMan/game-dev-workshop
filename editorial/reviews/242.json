@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The rune keeps its sharp central stroke at both spread settings. A compact turquoise fringe becomes wider and softer around the same corners.",
-      "version": 1,
-      "fingerprint": "ce87bfedb06c950845ac2eb6ff8ff72e00237f9f84ed62f05f5d40f791ad8f1f",
+      "reason": "A narrow rune stays crisp at the center as its soft halo expands. At zero the two views coincide, establishing the source of the spread.",
+      "version": 2,
+      "fingerprint": "6b16f77a411b47cf8c28e6e27d8bced2a84ee2b3430db5f94f9a96d94ce0c3a5",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Spread widens the fringe around a constant sharp stroke. The chapter distinguishes blur extent from strength and uses a hand in front of the light to test the limits of screen-space glow.",
+      "reason": "Spread changes the radius of the glow around an unchanged stroke. Taking it back to zero demonstrates the contribution of the blurred layer alone.",
       "version": 1,
-      "fingerprint": "d05b15181224046f94d0ca504ca848d7a2a7f5482d10333bc973784632333857",
+      "fingerprint": "4a2a105b445c0fa4e055bc034e150d9483ceac44a3ab0138fc51073173cb11e9",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "The turquoise gem remained visible in the isolated bright pass. Spread and gain changed the resized halo even though their effects cover relatively few pixels.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "At zero threshold the full temple fed the glow. At 1.1 the masonry vanished from Isolate while the cyan gem remained. With gain at zero the halo disappeared but the gem stayed bright. Spread changed the halo footprint.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

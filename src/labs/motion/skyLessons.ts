@@ -23,20 +23,20 @@ export const skyLessons: Record<number, Lesson> = {
   210: lab(
     ['Cloud travel', -150, 150, 22, ' cm'],
     ['Sun tilt', -42, 42, 18, '°'],
-    'Use the pale cloud silhouette as a reference. Move it and follow the dark patch over the ridges. Tilt the sun to offset the patch from the cloud.',
-    'The vertex shader displaces a gridded landscape. Each ground fragment projects toward a cloud layer and uses its mask to reduce direct light. The soft edge is authored.',
+    'The dotted line traces a ray blocked by the cloud. Follow it to the dark patch on the hills. At zero sun tilt the shadow sits directly below the cloud.',
+    'Each hillside fragment projects toward a flat cloud mask that attenuates direct light. The rounded cloud is a visual guide. The readout assumes level ground and the soft edge is authored.',
   ),
   211: lab(
     ['Motes', 20, 460, 148, ''],
     ['Camera travel', -100, 100, 28, ' cm'],
-    'Translate the camera through the clearing. Large nearby specks cross the frame faster than distant ones. Those in the bright wedge pick up warm light.',
+    'Move the camera and compare the two circled motes. The lower one is four times closer and its trail grows four times as long. Motes brighten inside the sunbeam.',
     'Seeded particles use an explicit perspective divide and edge fade on a fixed forest view. Only the particles receive parallax. No wind or fluid solver moves them.',
   ),
   212: lab(
     ['Sun elevation', 0, 52, 9, '°'],
     ['Aerosol load', 0, 100, 38, '%'],
     'Lower the sun toward the horizon and compare the warm glow with the blue overhead sky. Add aerosol scattering around the sun.',
-    'A spherical single-scattering model samples altitude, molecular density and aerosol density along each ray. A short secondary integration estimates sunlight. Coarse steps and omitted multiple scattering limit accuracy.',
+    'A spherical single-scattering model samples altitude, molecular density and aerosol density along each ray. A short secondary integration estimates sunlight. The angular sky map stretches the high sun. Coarse steps and omitted multiple scattering limit accuracy.',
   ),
   213: lab(
     ['Grid cells high', 6, 78, 17, ''],
@@ -59,7 +59,7 @@ export const skyLessons: Record<number, Lesson> = {
   217: lab(
     ['Anisotropy', -70, 78, 45, '%'],
     ['Viewing angle', 0, 180, 42, '°'],
-    'The beam enters from the left. Compare the long end of the turquoise lobe with the gold observer direction. Switch to zero anisotropy to recover a sphere.',
+    'The beam enters from the left. Compare the long end of the turquoise lobe with the gold observer direction. The white ring marks the sampled radius. At zero anisotropy every angle gives the same intensity.',
     'A Henyey–Greenstein phase function sets radius relative to its peak. The readout compares the sampled direction with isotropic scattering. Radius shows relative density, not travel distance.',
   ),
   218: lab(

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The same soft leaf mask yields a full rectangular card at zero cutoff and a smaller cutout at higher values. The checkerboard shows where samples disappear.",
-      "version": 1,
-      "fingerprint": "c5e3fc19943f0eb1a20b62b553914c0025dd8258b0d622ec87fdc574952e54ff",
+      "reason": "A zero threshold retains even black cells. At the highest threshold only fully white source samples yield opaque green, and the checker is visible everywhere else.",
+      "version": 2,
+      "fingerprint": "b8ccf170c82eafdb0caefcf095e6e40438fbab653b200e3dbabddfefd3eb4512",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Raising the alpha cutoff rejects darker mask values first. Each output cell either covers the grid or exposes it, demonstrating a binary visibility test.",
+      "reason": "Home admits every cell of the rectangular mask. Raising the cutoff progressively removes dim samples, including the gray stalk at the highest setting. No partially blended pixels remain.",
       "version": 1,
-      "fingerprint": "c11536a82e5475699f6bf8aa8b14532c09ef9effea6f73982630889f37f626dc",
+      "fingerprint": "6cebaf81f28995d64ba14dfff15982c5dfe7f6aff860f7d503028b5dceaf151f",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "The right card changes from a full rectangle to a cutout as the threshold rises. Softness widens the gray source transition but the checkerboard still appears through a sharp edge.",
-      "version": 1,
-      "fingerprint": "e75254b8a4c5e21ac408ddf5e8a597e6aefe3d1ca711985cde0ed0ec87d427ff",
+      "reason": "Zero cutoff keeps the entire square and one keeps only the opaque core. Softness spreads the grayscale transition while the checker remains either visible or covered at each tested sample. This is a strict alpha test.",
+      "version": 2,
+      "fingerprint": "f24a4c97fbee71e083bacbbb543e1a901eb0418176ea18884fe898cf95f22533",
       "reviewed": "2026-12-27"
     }
   }

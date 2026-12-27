@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The stone retains its outline. The prepared network divides it into large outer pieces and four smaller cells around the marked impact.",
-      "version": 1,
-      "fingerprint": "8f709e373e7f721582e145851517a23b50e6f6459d923ba0b226318773dad8d8",
+      "reason": "The four cuts meet at one junction in the assembled block. Opening the gaps keeps each colored face and its matching edges intact, making the pre-existing pieces identifiable.",
+      "version": 2,
+      "fingerprint": "fc611c9210fbde1a290ba636ac7e3729bf5073ef3eac10c9be25a32fbecaa405",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing separation exposes the inner faces along the same slanted block seams visible on the intact wall.",
+      "reason": "Separation opens existing seams and leaves the count at 24. Turning exposes the thickness of the pieces while retaining the same fracture pattern.",
       "version": 1,
-      "fingerprint": "722475607526e6c850dc1eb7fe6c0dba1ab1f8c31a64575681f3bff863d6666e",
+      "fingerprint": "654f3597afff7aee2037ff20446dd3ecfa89271c1819eefbd3d1436f50ae8255",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "Epic’s Destruction Overview describes constructing simulation assets from pre-fractured geometry and constraints. The clustering guide shows how fracture levels organize that prepared geometry.",
       "version": 1,
       "fingerprint": "6df99a76718a6914a86a34eb864380c65fca828891d42dc471d35851b6d23b94",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The wall closes into one fitted surface at zero separation. At full separation the same 24 irregular pieces expose their matching edges, also from behind. No crack is computed at runtime.",
+      "version": 2,
+      "fingerprint": "9d2692ae2a37a387c65dc0af4105f03db6809879b82d2f8d07f64d417691bfbc",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The cyan ray reflects from the lower interface while the gold ray reflects from the upper one. A thicker film increases the internal detour and shifts the cyan wave relative to the gold reference.",
-      "version": 1,
-      "fingerprint": "09a0e7fecdb403880ec9bbb94f76983e8c8d9c4d86a6dcbd2122cd272ec50133",
+      "reason": "Increasing film thickness lengthens the cyan detour while the gold path remains fixed. A larger relative phase shift appears in the wave pair. The text flags the omitted interface shifts.",
+      "version": 2,
+      "fingerprint": "eea194ad26b147885e7a5cd579cd17642affa1dff403f1cfa229389aba62ac5f",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The thickness readout moved from 1.0× to 4.3× on both tested widths. The bottom interface and wave phase responded to the keys. Reset returned to the shorter path. The caption identifies the single-wavelength simplification.",
+      "reason": "The displayed thickness spans 100 to 900 nm, with the left piece fixed at the actual minimum. Lamp rotation changes the lit area independently.",
       "version": 1,
-      "fingerprint": "2d58d51d0507951c2394f7aaca2c8ed36d07898b98948a8dbfc84755bb0e01a6",
+      "fingerprint": "f90772ac52017bb1d8bc36099f322a112c6d055f957117cf9012f462b799adbd",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "The Khronos iridescence extension describes reflections at two interfaces and specifies thickness and film index. Blender's Thin Film controls support varying these separately from viewing angle.",
       "version": 1,
       "fingerprint": "fd9cca3bbbd3d28038c0a161502a1e2eca8dbfa3483a8b6263be501a856b5905",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "At 100 nm both crowns appear warm. The 740 nm sample is cyan beside the fixed 100 nm reference. Backlighting shifts the glints on both. This tests an RGB approximation of interference.",
+      "version": 2,
+      "fingerprint": "8d3554a63aa24c9fbdb230a8883ac112b28b1939e28ef43a554c1712d5d95e20",
       "reviewed": "2026-12-27"
     }
   }

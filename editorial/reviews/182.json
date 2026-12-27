@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero fade the sprite cuts sharply into the floor. A wide fade progressively reveals the background near the floor while retaining the top of the puff.",
-      "version": 1,
-      "fingerprint": "435be9fc1ed7a291c98e866a2cf180456467f3ad344d9e5c1ec70ca56c861b09",
+      "reason": "The sharp purple floor cut disappears progressively from the bottom up as the fade widens. The caption distinguishes the drawn height proxy from the depth gap used in a shader.",
+      "version": 2,
+      "fingerprint": "14db07b74019f4467c2b07a7edd4a37768fed2f0bcec652ee35e323c96bfd3f2",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Fade width weakens the puff close to the floor while preserving its top. The worked depth-gap example explains the interpolation and why a missing depth surface defeats it.",
+      "reason": "Widening the fade softens the floor contact before the upper dust. The caption identifies height as a side-view proxy for the scene depth difference.",
       "version": 1,
-      "fingerprint": "04eca4d9b544fa1cc6b2efc9d89e1e6cb8e9759cf84386ca1154935f210989e3",
+      "fingerprint": "ce0ebfdf41b4d4f71f3c1a339139abd025228d3b60cf162f562313c2d8414ca9",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Lowering the puff cuts the left copy against the ledge. Increasing the fade distance softens the right contact and leaves the upper part of the puff visible.",
-      "version": 1,
-      "fingerprint": "014169f8c22e4c4397bcf1bbdacf5cc9a9afeaf3be37ed93b907019153e5fb49",
+      "reason": "At −25 cm the sprite center meets the ledge. A 1 cm fade nearly matches the hard crop, while 80 cm softens only the right edge. Raising the sprite above the ledge removes the hard cut. The depth gap is analytic and uses the same units as the fade.",
+      "version": 2,
+      "fingerprint": "35c27be091a29ab7689617afe985b61555545764c0dad2dad41df3252ecc19fd",
       "reviewed": "2026-12-27"
     }
   }

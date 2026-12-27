@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The cross-section shows three parallel gold sight lines and radial cyan normals. The glow on the sphere narrows toward the same grazing region as tightness increases.",
-      "version": 1,
-      "fingerprint": "060fe77f15556d597d39ebe8d8a8abee658b369c219dd5ccab23271993569c3b",
+      "reason": "In section the center normal faces the viewer, while the top and bottom normals turn aside. Increasing the rim exponent narrows the cyan glow to the corresponding silhouette.",
+      "version": 2,
+      "fingerprint": "94c771177a2ca670de82cf60c0b04a6c2504151879fd4f500a3094d0265b9079",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Rim tightness changes the falloff inside the contour while the sight lines stay fixed. The text explicitly separates this artistic control from a viewing angle or fixed pixel width.",
+      "reason": "Moving the exponent from 0.50 to 3.50 shrinks the bright area toward the perimeter. The sight lines stay still, separating the stylized falloff from a camera change.",
       "version": 1,
-      "fingerprint": "959f5109f6211c90de1b2acce3b58570294ce0e72b7662a8cf4e4d44267ed4f3",
+      "fingerprint": "33b67efc54fd52e622af4b580330a8ee0441382f80e6d71281201424defd8116",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "The rim cutoff and exponent both changed the frame offline. The grazing mask follows the surface under orbit, unlike an expanded silhouette mesh.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "Higher Exponent narrowed the white mask inside the sample sphere, while the nearby faceted surfaces produced broken patches. With Rim strength at zero the cyan line disappeared from Scene and the mask survived.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

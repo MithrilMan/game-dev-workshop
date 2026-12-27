@@ -3,27 +3,27 @@ import { exercise as lab, pct } from './axes'
 
 export const rigs: Record<number, Lesson> = {
   147: lab(
-    ['Shoulder', -36, 34, 8, '°'],
+    ['Shoulder', -36, 34, 24, '°'],
     ['Elbow', -55, 55, 32, '°'],
-    'Turn the shoulder. The forearm and tongs travel with it. Now turn just the elbow and watch which joint stays put.',
-    'Each Three.js group inherits its parent transform. The two dials expose one planar hinge each. The pale dots mark the rest direction.',
+    'Both arms share the same elbow angle. Turn the right shoulder and follow the cyan dots. The forearm inherits that new direction before adding its own bend.',
+    'Each Three.js group inherits its parent transform. The two dials expose one planar hinge each. White dots mark rest. Cyan dots extend the upper arm.',
   ),
   148: lab(
     ['Bend', 0, 102, 74, '°'],
-    ['Blend span', 1, 12, 6, ' rings'],
-    'Look at the gold region around the sleeve’s center. A wider blend shares the bend with more neighbors. Check how the cross section pinches.',
-    'The CPU blends two transformed positions per vertex. Color shows the transition in bone weights. This example uses a planar bend and linear skinning.',
+    ['Blend half-span', 1, 12, 6, ' rings'],
+    'Look at the gold region around the sleeve’s center. A wider blend shares the bend with more neighbors. The center stays evenly weighted. Bend the elbow to see it pinch.',
+    'The CPU blends two transformed positions per vertex. Color shows the transition in bone weights. Dark seams mark every third mesh ring. This example uses a planar bend and linear skinning.',
   ),
   149: lab(
     pct('Smile', 76),
     pct('Blink', 28),
     'Compare the neutral mask on the left with its twin. Mix the smile with a blink and follow the mouth corners and the eyelid rim separately.',
-    'Corresponding lip and eyelid vertices interpolate between sculpted targets. The simplified controls affect separate regions and have no collision checks.',
+    'The lips and eyelids interpolate between procedural shapes. The eyes flatten to simulate a closing lid. The simplified controls affect separate regions and have no collision checks.',
   ),
   150: lab(
-    ['Bend', 5, 108, 88, '°'],
+    ['Bend', 0, 108, 88, '°'],
     pct('Correction', 82),
-    'Compare the two elbow silhouettes. Increase the bend before raising the correction. The wrist should stay fixed while the outer fold fills in.',
+    'Bend both sleeves and compare the white tick marks across the pinched center. Raise correction. Only the right sleeve regains thickness. Straighten both and the difference disappears.',
     'A pose-dependent radial offset restores part of the cross section lost during linear skinning. The offset is illustrative and does not guarantee constant volume.',
   ),
   151: lab(
@@ -41,13 +41,13 @@ export const rigs: Record<number, Lesson> = {
   153: lab(
     ['Desired turn', -65, 65, 16, '°'],
     ['Lead foot bias', -100, 100, 30, '%'],
-    'Aim the white path between candidates. Change the preference for the left or right foot and see the cyan selection switch discretely.',
-    'The search minimizes normalized angle and lead-foot errors over five authored candidates. A production database can contain many more pose features.',
+    'Aim the white path between candidates. The gold step marks the leading foot. Favor left (negative) or right (positive) and watch the cyan selection jump between clips.',
+    'The search minimizes the sum of squared, normalized turn and lead-foot errors over five authored candidates. Lower cost wins. A production database can contain many more pose features.',
   ),
   154: lab(
     ['Handle X', -50, 270, 95, ' cm'],
     ['Handle Y', -100, 110, 66, ' cm'],
-    'Move the crosshair. The elbow folds to meet nearby goals. At the far right the arm straightens and a red line marks the unreachable distance.',
+    'Move the crosshair through the dotted reach limit. The elbow folds to meet nearby goals. At the far right the arm straightens and a red line marks the unreachable distance.',
     'An analytic two-link solver chooses one elbow branch and clamps reach to the triangle limits. It does not enforce mechanical joint stops.',
   ),
   155: lab(
@@ -77,7 +77,7 @@ export const rigs: Record<number, Lesson> = {
   159: lab(
     ['After start', 0, 1600, 640, ' ms'],
     pct('Damping', 26),
-    'Move time forward past the stop at 450 ms. The payload overshoots its attachment. Add damping and compare how quickly it stops swinging.',
+    'Move time forward past the stop at 450 ms. The payload swings past the dotted vertical. The lower trail plots its position, with newer samples higher. Add damping and compare how quickly it stops swinging.',
     'A damped spring pulls a free mass toward a rest offset below the moving carrier. The strap can stretch. This is a fixed-step planar simulation.',
   ),
   160: lab(

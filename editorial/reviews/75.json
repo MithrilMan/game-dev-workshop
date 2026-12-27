@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Four highlighted addresses in the large page grid match the four numbers in the smaller resident pool at each inspected selection.",
-      "version": 1,
-      "fingerprint": "33386598df2c52ee5d307294ff7f4f10e52e3cc049e65a60c35dbb4840d492f0",
+      "reason": "The first highlighted pages are 0, 7, 15 and 20. The last set is 5, 6, 14 and 19. Both requests map to the same four cache slots, with loading latency explicitly excluded.",
+      "version": 2,
+      "fingerprint": "730d804db2eb3dc7d28b81fc6d8d58054b6681da389f9ae76f87ba3360cd46e9",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing the requested pages reassigns the same cache slots to different addresses. The control isolates the mapping after loading has finished.",
+      "reason": "The six request sets change the page identifiers in four fixed slots. The caption excludes loading time, so each abrupt replacement reads as a residency snapshot.",
       "version": 1,
-      "fingerprint": "567c0b5eadca076ae0a2459e17fd845f873415040cc50cd02c5c2265a808fda8",
+      "fingerprint": "84d2159e7872cdd55dd97fe891b371b667ed65960b5e4b932a33f67899fa97d6",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "The selected page column changes the numbers in the pool. Raising residency from one to four fills empty slots and restores the corresponding numbered cells on the left.",
-      "version": 1,
-      "fingerprint": "800b632aa7ce7c6644354326654ed5975b07e65c61e8b659c8acede36d977b68",
+      "reason": "Moving the request window changes the numbered slots. At column 3 one resident slot keeps page 10, and four restore 10, 11, 17 and 18. Missing tiles show flat color. A static CPU model omits streaming latency.",
+      "version": 2,
+      "fingerprint": "5f5bd89dfaaacaca43f815812a0e9ee5180fe93da90618e0c241fac1bbc448c2",
       "reviewed": "2026-12-27"
     }
   }

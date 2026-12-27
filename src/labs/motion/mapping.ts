@@ -41,10 +41,11 @@ const soft = /* glsl */ `
   vec2 p=(st-.5)*vec2(4.,2.);
   bool softSide=p.x>0.;
   p.x-=softSide?1.:-1.;
+  p *= 1.35;
   float gap=p.y+.25+.14*p.x;
   vec3 color=mix(vec3(.09,.13,.22),vec3(.026,.05,.13),st.y);
   if(gap<=0.)color=vec3(.12,.22,.33)+.025*floor(fract(p.x*4.+.8*gap)*3.);
-  vec2 uv=p-vec2(0.,center*.58);
+  vec2 uv=p-vec2(0.,center);
   float puff=1.-smoothstep(.06,.72,length(uv)+.37*(fbm(uv*5.)-.46));
   puff*=step(0.,gap)*(softSide?smoothstep(0.,depth,gap):1.);
   color=mix(color,vec3(1.,.74,.35)+vec3(.0,.27,.48)*fbm(uv*8.),puff);
@@ -188,8 +189,10 @@ export function mapping(s: Study) {
   cuboid(root, v(0, 0, 0.08), 0.035, 3.32, 0.04, ink)
   if (id === 182) {
     gpu(root, noise + soft, { center: { value: a * 0.01 }, depth: { value: b * 0.01 } })
-    return 'Hard intersection → fade over ' + b + ' cm'
+    return 'Center gap ' + (25 + a) + ' cm · right fades over ' + b + ' cm'
   }
   gpu(root, noise + flow, { phase: { value: a * 0.01 }, power: { value: b * 0.01 } })
-  return 'Single offset → two-phase blend · ' + a + '%'
+  return (
+    'Right blend · ' + (100 - Math.abs(2 * a - 100)) + '% first cycle · ' + Math.abs(2 * a - 100) + '% second'
+  )
 }

@@ -1,4 +1,4 @@
-export const surfaces: Record<number, { label: string; observation: string }> = {
+export const surfaces: Record<number, { label: string; observation: string; method?: string }> = {
   33: {
     label: 'Roughness',
     observation: 'Turn the light. The gold remains gold while the reflected shapes soften.',
@@ -25,10 +25,18 @@ export const surfaces: Record<number, { label: string; observation: string }> = 
     label: 'Clear coat',
     observation: 'Look for a sharp second reflection over the broad base highlight.',
   },
-  55: { label: 'Iridescence', observation: 'Track the changes of hue around the rim as you move the light.' },
+  55: {
+    label: 'Iridescence',
+    observation:
+      'Look for a colored band around the right crown. Turn the light to see a different part of the curved film catch the bright room.',
+    method:
+      'The left pawn has bare lacquer. The right blends in a 390 nm film. Reflections from the two boundaries interfere, favoring different wavelengths at different angles. The shader approximates the resulting color in RGB.',
+  },
   56: { label: 'Sheen', observation: 'The raised rim picks up a soft pink response from simulated fibers.' },
   57: {
     label: 'Film thickness',
+    method:
+      'Both pawns have the same coating material and share the rotating lights. The left film stays at 100 nm. Thickness changes the path through the film, shifting the wavelengths that reinforce one another. This is a thin-film approximation.',
     observation: 'Compare interference colors as the film grows from 100 to 900 nanometers.',
   },
   58: {

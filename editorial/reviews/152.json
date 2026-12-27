@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Individual elbow and hand markers line up with the moving joints in the connected pose. Shoulder, hips and feet stay fixed.",
-      "version": 1,
-      "fingerprint": "9785b64d59c4b9b2778f993627ef44dd35082472f7738b9b01ca3b505f8b6d73",
+      "reason": "The isolated wrist and elbow samples move from below the shoulder to above it. Connecting those same dots in the fitted view reconstructs the raised arm without moving the legs.",
+      "version": 2,
+      "fingerprint": "bacbf3ea6297e6e7b7b33a4bca6e5913dd6b5f051f1221ecccc5327fdf8bbc6d",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Scrubbing a simulated one-second reach distinguishes sampled positions from a skeleton fitted to them. The example uses ideal landmarks without calibration errors.",
+      "reason": "Scrubbing the one-second mock capture moves the same two arm markers in both views. The fitted links clarify what the pose reconstruction adds to the observations.",
       "version": 1,
-      "fingerprint": "6e2e5c095ecbd1556a89dc2580d518efab18d396bc540d6c68087de35dd94744",
+      "fingerprint": "14cc22c99c9feef49f3d7a4d5d3f4a16e7c1032ca235d7844d78a6e82b7c6439",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "The sampled reach lifts both arms along the marker track. Scaling the cyan arm puts its tip short of the target at 65% and beyond it at 135%.",
-      "version": 1,
-      "fingerprint": "2a4d670116e2cc1f32b8ff0dc1751f6e8166d4534166032f2b7b2bc62b517aab",
+      "reason": "The wrist follows the synthetic gold samples from the low reach to the high reach. At 100% arm scale the cyan wrist hits the marker at both ends. At 65% it falls short and at 135% it overshoots, despite matching segment directions.",
+      "version": 2,
+      "fingerprint": "f2b0372d4baafd7691a99e8e0fc0d782cbd5b1356d930ca02e0c3cd190c74b62",
       "reviewed": "2026-12-27"
     }
   }

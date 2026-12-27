@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Matching reticles mark a single sample in color and depth. The caption separates the displayed linear distance from the hardware representation.",
-      "version": 1,
-      "fingerprint": "19cd5223c4fa10e2c19520c485b8cbed59607fc4c4cb4d23e22164a91745a3aa",
+      "reason": "A fixed probe reads the tree at 8 m until a closer crate covers it. The corresponding 3 m depth is brighter in the illustrative linear display.",
+      "version": 2,
+      "fingerprint": "1c268f67e9efd0178b31dd0dfa859c28cde04389df490b47eed0799ab664cdc8",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The selected surface changed from the tree at 8 m to the crate at 3 m as its leading edge covered the reticle.",
+      "reason": "Moving the crate across the probe switches the distance rather than averaging the two surfaces. The caption identifies the display as a linear visualization.",
       "version": 1,
-      "fingerprint": "59ad0ed728ddb3949fb9308f92e812a973ff00bf1b2676696a7df369f1af9ce0",
+      "fingerprint": "fdcbd6651207847bdaa12921625b972e3088a4779756a3205310e3effcee58fa",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "The linear and perspective images stayed aligned as the view widened. Changing the near plane and display exponent produced different frames. Isolate still exposes depth.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "Moving the near plane from 0.1 to 6 meters kept the center hit at 7.23 m but changed its projected value from 0.9877 to 0.1881. The raw display regained contrast. The readout is projected from a ray hit before depth quantization.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

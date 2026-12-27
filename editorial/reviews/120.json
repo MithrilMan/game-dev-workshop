@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At the initial position the shadow sits beneath the box. Moving the box completely away leaves the baked patch in the same floor location.",
-      "version": 1,
-      "fingerprint": "746240189bca594ba7f2d3059f45788ddd39181ec650908c4132d6553181f3b9",
+      "reason": "Moving the crate leaves a conspicuous dark patch at its starting point. The reference keeps the crate aligned with the baked lighting through the whole comparison.",
+      "version": 2,
+      "fingerprint": "3c4ee9cfef0de214beac16ac07670a46aa8034c3cfa26dea57cb9f843fb14cf7",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Crate position exposes a dark patch that fails to travel with its caster. The removable sculpture example explains when a separate moving shadow is needed.",
+      "reason": "A 112 px crate offset exposes the entire baked patch. Returning to zero brings object and shadow back together without updating the ground lighting.",
       "version": 1,
-      "fingerprint": "0f872b1ce1b87d295e607db6a3f6451837d4d67eec0be4638458e8a007309dae",
+      "fingerprint": "aa1c6b18cfce525085d5ba80d4df464964942181a971352a58dd540bd3e50798",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Moving the crate alone leaves an orphaned dark patch. The baked position control relocates that patch independently of the object transform.",
-      "version": 1,
-      "fingerprint": "c0b113c5dedaeb62b681e1fbde992a4d74f8b1c98a2cacb8538a64b275f79cfc",
+      "reason": "Matching the two positions put the crate over its footprint. Moving only the crate exposed the old shadow, and moving the bake changed the patch without moving the crate. A stored floor mask stands in for precomputed lighting.",
+      "version": 2,
+      "fingerprint": "59b8c13e99c6ea84e006da5145165bae8ff2a40bf4fbb033b361cdb4ee68bdeb",
       "reviewed": "2026-12-27"
     }
   }

@@ -232,7 +232,11 @@ function Article({ current, item: t, saved, notify, toggle }: ArticleProps) {
       <p className="intro">{t.intro}</p>
       <div className="lessonGrid">
         <div className="lessonPlay" id="playground">
-          {temple ? <Studio embedded={temple} notify={notify} /> : <Bench id={t.id} />}
+          {temple ? (
+            <Studio topic={t.id} key={t.id} embedded={temple} notify={notify} />
+          ) : (
+            <Bench id={t.id} />
+          )}
         </div>
         <div className="reading">
           <div className="tabs" role="group" aria-label="Entry sections">

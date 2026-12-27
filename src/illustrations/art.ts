@@ -14,6 +14,7 @@ import {
   rect,
   dot,
   oval,
+  text,
   arrow,
   plot,
   poly,
@@ -55,20 +56,16 @@ const scene = (t: number) =>
   tree(80, 113, 1, hue(t, 18))
 const crate = (c: string) =>
   rect(67, 21, 106, 98, c, 5) + path('M73 28H167V112H73ZM76 31L165 110M165 31L76 110', D, 6)
-const ball = (flat: boolean) =>
-  flat
-    ? dot(120, 70, 53, '#432d74') + oval(111, 61, 44, 43, V) + oval(96, 42, 19, 12, '#dac8ff')
-    : sphere(120, 70, 53, V, 0.8)
-const mesh = (n: number, teeth = false) => {
-  const radius = (i: number) => (teeth && i % 4 < 2 ? 44 : 55)
+const toonFace = dot(120, 70, 53, '#432d74') + oval(111, 61, 44, 43, V) + oval(96, 42, 19, 12, '#dac8ff')
+const mesh = (n: number) => {
+  const r = 55
   const angle = (2 * pi) / n
   return loop(n, (i) => {
-    const r = radius(i + 1)
     return group(
       120,
       70,
-      solid(`M0 0L0 ${-radius(i)} ${r * sin(angle)} ${-r * cos(angle)}Z`, i % 2 ? V : '#8667dc') +
-        line(0, 0, 0, -radius(i), D, 1),
+      solid(`M0 0L0 ${-r} ${r * sin(angle)} ${-r * cos(angle)}Z`, i % 2 ? V : '#8667dc') +
+        line(0, 0, 0, -r, D, 1),
       1,
       (i * 360) / n,
     )
@@ -78,22 +75,27 @@ const bevel = (w: number) =>
   solid('M38 115V45H' + (185 - w) + 'L185 ' + (45 + w) + 'V115Z', '#7460bf') +
   path('M38 45H' + (185 - w) + 'L185 ' + (45 + w) + 'V115', V, 4) +
   line(185 - w, 45, 185, 45 + w, O, 4)
-const hull = (x: number) => group(x, 72, poly(0, 0, 44, 6, V) + poly(0, 0, 36, 6, D) + dot(0, 0, 18, S))
+// Concentric contours sample the same stylized light ramp at two resolutions.
+const celRamp = (n: number) =>
+  loop(n, (i) => {
+    const k = i / n
+    return dot(120 - 23 * k, 70 - 24 * k, 53 - 41 * k, hue(256, 27 + (62 * i) / (n - 1)))
+  })
 export const art: Plates = {
   1: pic(
-    'Guardian • stable',
-    'Scout • agile',
-    'Widen the guardian and sharpen the scout’s angles. Watch how the two roles diverge while head size stays constant.',
+    'Guardian · square',
+    'Scout · triangular',
+    'Start with matching bodies. Widen the guardian’s blocky stance and sharpen the scout’s angles. Which one feels faster at the same height?',
     (b, p) =>
       floor +
       dot(120, 33, 12, O) +
       (b
         ? solid(
             `M${96 + 23 * p} 47H${144 - 23 * p}L${144 + 11 * p} 87L120 ${87 - 20 * p}L${96 - 11 * p} 87Z`,
-            C,
+            V,
           ) +
-          line(110, 75, 110 - 23 * p, 110, C, 12 - 4 * p) +
-          line(130, 75, 130 + 23 * p, 110, C, 12 - 4 * p)
+          line(110, 75, 110 - 23 * p, 110 + 2 * p, V, 12 - 4 * p) +
+          line(130, 75, 130 + 23 * p, 110 + 2 * p, V, 12 - 4 * p)
         : rect(96 - 23 * p, 47, 48 + 46 * p, 40 + 6 * p, V, 4) +
           rect(104 - 15 * p, 80, 12 + 15 * p, 36, V) +
           rect(124, 80, 12 + 15 * p, 36, V)) +
@@ -103,16 +105,18 @@ export const art: Plates = {
   2: pic(
     'Merged weapon',
     'Readable silhouette',
-    'Move the lance away from the torso to recover its outline.',
+    'Pull the lance away from the head. The sliver of empty space lets you identify the weapon even when the figure and the shaft share one color.',
     (b, p) => floor + guard(b ? p : 0),
     'Lance separation',
+    (p) => Math.round(35 * p) + ' px',
   ),
   4: pic(
     'Cold passage',
-    'Warm release',
+    'Next story beat',
     'The horizon and tree line stay fixed. A change of palette turns the same view into a new story beat.',
     (b, p) => scene(b ? 224 + 170 * p : 224),
     'Palette shift',
+    (p) => Math.round(170 * p) + '° hue',
   ),
   5: pic(
     'Equal emphasis',
@@ -146,8 +150,8 @@ export const art: Plates = {
     'Emphasis',
   ),
   6: pic(
-    'Tangent edges',
-    'Open sky',
+    'Touching towers',
+    'Framed beacon',
     'The opening between the towers frames the distant beacon. Closing the gap hides its shape.',
     (b, p) =>
       hill(100, D) +
@@ -161,11 +165,12 @@ export const art: Plates = {
         ),
       ),
     'Gap',
+    (p) => Math.round(80 * p) + ' px',
   ),
   7: pic(
-    'Smooth surface',
+    'Smooth shading',
     'Ink hatching',
-    'Increase the stroke count and watch the shadow side darken first as the lines crowd together.',
+    'Look at the lower right. The ink lines bunch up where the shaded sphere is darkest. More black strokes give the illusion of a deeper shadow.',
     (b, p) => {
       const count = 7 + Math.round(30 * p)
       return b
@@ -176,22 +181,16 @@ export const art: Plates = {
               return group(120, 70, line(x, -y, x, y, B, 1.5), 1, 34)
             }) +
             dot(120, 70, 54, V, 3)
-        : ball(false)
+        : sphere(120, 70, 53, V, 0.8)
     },
     'Hatch density',
+    (p) => 7 + Math.round(30 * p) + ' lines',
   ),
   8: pic(
-    'Continuous light',
+    'Smooth gradient',
     'Stepped lighting',
-    'Watch the hard boundaries move closer together as the ramp gains more tones. The light stays above and to the left.',
-    (b, p) => {
-      if (!b) return ball(false)
-      const count = 2 + Math.round(6 * p)
-      return loop(count, (i) => {
-        const k = i / (count - 1)
-        return dot(120 - 20 * k, 70 - 23 * k, 53 - 38 * k, hue(256, 30 + 59 * k))
-      })
-    },
+    'Compare the same lighting gradient at two resolutions. With two tones a single hard line divides light from shadow. Each extra tone splits a band into smaller steps.',
+    (b, p) => celRamp(b ? 2 + Math.round(6 * p) : 64),
     'Tone count',
     (p) => String(2 + Math.round(6 * p)),
   ),
@@ -200,10 +199,11 @@ export const art: Plates = {
     'Cartoon face',
     'Turn the light. The graphic shadow moves across the face while the painted eye glints stay with the eyes.',
     (b, p) =>
-      group(120, 70, group(-120, -70, b ? ball(true) : sphere(120, 70, 53, V)), 1, 125 * p - 25) +
+      group(120, 70, group(-120, -70, b ? toonFace : sphere(120, 70, 53, V)), 1, 125 * p - 25) +
       loop(2, (i) => oval(100 + 40 * i, 67, 6, 11, B) + (b ? dot(102 + 40 * i, 62, 3, W) : '')) +
       path('M105 87Q120 98 135 87', B, 4),
-    'Light angle',
+    'Light rotation',
+    (p) => Math.round(125 * p - 25) + '°',
   ),
   10: pic(
     'Light input',
@@ -244,7 +244,7 @@ export const art: Plates = {
       crate('#bd7645') +
       (b
         ? loop(33, (i) => {
-            const x = 76 + 87 * noise(i),
+            const x = 84 + 79 * noise(i),
               y = 30 + i * 2.35
             return path('M' + x + ' ' + y + 'q-7 -3 -12 0', i % 3 ? '#744631' : O, 1.3)
           }) +
@@ -265,73 +265,96 @@ export const art: Plates = {
           )
         : ''),
     'Corner wear',
+    (p) => 2 * Math.round(9 * p) + ' marks each',
   ),
   12: pic(
     'Soft catchlight',
     'Graphic glint',
-    'A sharp star replaces the soft circular highlight on the iris.',
+    'Grow the star over the pupil. The eye stays round, but the artist chooses the outline and size of the reflected sparkle.',
     (b, p) =>
       solid('M35 72Q120 -15 205 72Q120 157 35 72', W) +
       dot(120, 72, 39, V) +
       dot(120, 72, 24, B) +
-      (b ? star(102, 53, 0.8 + p, W) : soft(5, dot(102, 53, 10, W))),
-    'Glint size',
+      (b ? star(107, 58, 0.8 + p, W) : soft(5, dot(107, 58, 10, W))),
+    'Glint height',
+    (p) => Math.round(24 * (0.8 + p)) + ' px',
   ),
   13: pic(
     'Sphere in cross-section',
     'Grazing rim',
-    'Gold sight lines meet the surface. Where the cyan normals turn away from the viewer, the rim brightens.',
+    'Look from the left along the gold rays. At the center the cyan normal points back at you. Near the edge it turns sideways. Raise the exponent to concentrate the glow at grazing angles.',
     (b, p) =>
       b
         ? sphere(120, 70, 51, D, 0.1) +
-          loop(12, (i) => alpha((12 - i) / 12, dot(120, 70, 51 - i * (1.9 - 1.6 * p), C, 2)))
+          loop(51, (i) => {
+            const radius = 51 - i
+            const nDotV = Math.sqrt(1 - (radius / 51) ** 2)
+            return alpha((1 - nDotV) ** (0.5 + 3 * p), dot(120, 70, radius, C, 1.3))
+          })
         : dot(145, 70, 44, D) +
           loop(3, (i) => {
-            const a = (i - 1) * 1.23
+            const a = (i - 1) * 1.18
             const x = 145 - 44 * cos(a),
               y = 70 + 44 * sin(a)
             return (
               line(145, 70, x, y, S, 1) +
               arrow(24, y, x, y, O) +
-              arrow(x, y, x - 24 * cos(a), y + 24 * sin(a), C) +
+              arrow(x, y, x - 21 * cos(a), y + 21 * sin(a), C) +
               dot(x, y, 2.5, W)
             )
           }),
-    'Rim tightness',
+    'Rim exponent',
+    (p) => (0.5 + 3 * p).toFixed(2),
   ),
   14: pic(
     'Original mesh',
     'Expanded back faces',
-    'Only the part of the larger dark shell extending past the front mesh is visible.',
+    'Expand the dark shell behind the turquoise mesh. Its back faces show only beyond the silhouette, leaving the interior gem untouched.',
     (b, p) =>
       rect(31, 8, 178, 124, S, 8) +
       (b ? group(120, 70, poly(0, 0, 41 + 12 * p, 6, B), 1) : '') +
       poly(120, 70, 41, 6, C) +
       gem(120, 70, 1.4, V),
-    'Extrusion',
+    'Shell expansion',
+    (p) => Math.round((1200 * p) / 41) + '%',
   ),
   15: pic(
-    'Surface colors',
-    'Detected transitions',
-    'Raise the cutoff. The faint disk boundary falls below the threshold before the bright outer rim. This sketch tests contrast between flat regions.',
-    (b, p) =>
-      b
-        ? poly(120, 72, 45, 6, C) +
-          poly(120, 72, 42, 6, B) +
-          (p < 0.92 ? poly(120, 72, 37, 6, C) + poly(120, 72, 34, 6, B) : '') +
-          (p < 0.62 ? dot(120, 72, 18, C, 2) : '')
-        : hull(120),
-    'Contrast cutoff',
+    'Input brightness',
+    'Edges above cutoff',
+    'Compare neighboring shades. The disk differs from its background by 25 percentage points, the inner rim by 60 and the outer rim by 90. Raise the cutoff until even the strongest edge disappears.',
+    (b, p) => {
+      const edges = [25, 60, 90].filter((step) => step > p * 100).length
+      return (
+        rect(18, 8, 204, 124, B, 6) +
+        (b
+          ? (p < 0.9 ? poly(120, 67, 45, 6, C) + poly(120, 67, 42, 6, B) : '') +
+            (p < 0.6 ? poly(120, 67, 37, 6, C) + poly(120, 67, 34, 6, B) : '') +
+            (p < 0.25 ? dot(120, 67, 18, C, 2.4) : '') +
+            text(120, 124, edges + (edges === 1 ? ' edge' : ' edges'), C)
+          : rect(18, 8, 204, 124, color(0), 6) +
+            poly(120, 67, 44, 6, color(0.9)) +
+            poly(120, 67, 36, 6, color(0.3)) +
+            dot(120, 67, 18, color(0.55)) +
+            text(120, 70, '55', B, 11) +
+            text(120, 44, '30', W, 10) +
+            text(62, 70, '0', W) +
+            text(120, 124, 'Rim 90%', W, 10))
+      )
+    },
+    'Cutoff',
+    (p) => Math.round(p * 100) + ' pts',
   ),
   16: pic(
     'Painted emblem',
     'Depth edges',
-    'Pull the door away from the back wall. A depth edge appears above 28% separation in this example. The painted emblem stays flush.',
+    'Pull the door forward. This filter marks neighbors whose depths differ by more than 28 cm. The door gains an outline, but the painted emblem stays flush and produces no depth edge.',
     (b, p) =>
       b
-        ? rect(26, 12, 188, 116, B) + (p > 0.28 ? path('M73 117V26H167V117Z', C, 4) : '')
+        ? rect(26, 12, 188, 116, B) +
+          (p > 0.28 ? path('M73 117V26H167V117Z', C, 4) : text(120, 72, 'No edge yet', W, 12))
         : rect(26, 12, 188, 116, D) + rect(73, 26, 94, 91, color(0.26 + 0.38 * p)) + gem(120, 72, 1.3, O),
-    'Depth separation',
+    'Depth gap',
+    (p) => Math.round(100 * p) + ' cm',
   ),
   17: pic(
     'Ally behind cover',
@@ -339,16 +362,18 @@ export const art: Plates = {
     'Raise the wall. Cyan marks only the part behind cover while the exposed portion keeps its original color.',
     (b, p) => {
       const top = 126 - 79 * p
+      // The actor's head starts at 121 − 60 × 1.8 = 13 in the drawing.
       return (
         actor(120, 121, 1.8) +
         rect(50, top, 140, 126 - top, D, 0) +
         wall(50, top, 140, 126 - top) +
         (b
-          ? `<g style="clip-path:inset(${top - 13}px 0 0 0)">${alpha(0.84, actor(120, 121, 1.8, C))}</g>`
+          ? `<g style="clip-path:inset(${top - 13}px -8px -8px -8px) fill-box">${alpha(0.84, actor(120, 121, 1.8, C))}</g>`
           : '')
       )
     },
     'Cover height',
+    (p) => Math.round(79 * p) + ' px',
   ),
   18: pic(
     'Matching uniforms',
@@ -363,7 +388,8 @@ export const art: Plates = {
             (b ? rect(-24 * p, -55, 48 * p, 13, i ? O : C, 5) + poly(0, -37, 8, i ? 4 : 3, i ? O : C) : ''),
         ),
       ),
-    'Team color coverage',
+    'Band width',
+    (p) => Math.round(48 * p) + ' px',
   ),
   19: pic(
     'Hue alone',
@@ -374,11 +400,12 @@ export const art: Plates = {
       dot(164, 70, 34, hue(32 + 140 * (1 - p), b ? 37 : 56)) +
       (b ? dot(76, 70, 17, B, 6) + path('M152 58L176 82M176 58L152 82', W, 6) : ''),
     'Hue similarity',
+    (p) => Math.round(140 * (1 - p)) + '° apart',
   ),
   20: pic(
-    'World position',
+    'Projected position',
     'Clamped marker',
-    'When the objective leaves the viewport, the indicator stays at the safe edge and points toward it.',
+    'Move the gold objective past the cyan frame. The arrow stops at an inset margin but keeps pointing from the player toward the off-screen target.',
     (b, p) => {
       const dx = 42 + 77 * p
       const scale = b ? Math.min(1, 77 / dx) : 1
@@ -386,16 +413,19 @@ export const art: Plates = {
         y = 68 - 26 * scale
       return (
         rect(34, 22, 166, 96, D, 6) +
+        path('M34 22H200V118H34Z', C, 1.3) +
+        (b ? line(187, 30, 187, 110, S, 1) : '') +
         actor(110, 106, 0.96) +
         line(110, 68, x, y, S, 1) +
         (scale < 1 ? poly(x, y, 10, 3, O, 90 - (Math.atan2(26, dx) * 180) / pi) : gem(x, y, 0.53, O))
       )
     },
-    'Target position',
+    'Target offset',
+    (p) => Math.round(42 + 77 * p) + ' px right',
   ),
   21: pic(
-    'Sparse rim',
-    'Dense source',
+    '12 rim vertices',
+    '48 rim vertices',
     'Compare the gold vertices along the rim. With four vertices per tooth, the dense source keeps narrow notches that the coarse silhouette loses.',
     (b) => {
       const n = b ? 48 : 12
@@ -420,16 +450,17 @@ export const art: Plates = {
     },
   ),
   22: pic(
-    'Detailed outline',
+    '42 sides',
     'Reduced mesh',
-    'Straight edges become visible first around the silhouette as triangles are removed.',
-    (b, p) => mesh(b ? Math.round(4 + 16 * p) : 42),
+    'Reduce the number of triangles. Their tips still sit on the same circle, but each straight edge cuts farther inside it. Watch the gap to the cyan guide.',
+    (b, p) => mesh(b ? Math.round(4 + 16 * p) : 42) + dot(120, 70, 55, C, 1.2),
     'Side count',
+    (p) => String(Math.round(4 + 16 * p)),
   ),
   23: pic(
-    'Clay block',
-    'Brush impression',
-    'The brush pulls a ridge out of the surface. The falloff sets how far the surrounding clay follows.',
+    'Flat surface',
+    'Raised ridge',
+    'Each line follows one row of clay. Widen the brush and watch the gold row spread sideways without raising its peak. Here the brush radius is the distance from the center to where the ridge drops to half height.',
     (b, p) =>
       loop(9, (i) =>
         plot(
@@ -438,11 +469,12 @@ export const art: Plates = {
             15 + 3 * j,
             50 + i * 7 - (b ? (35 - 2 * Math.abs(i - 4)) * Math.exp(-((j - 34) ** 2) / (10 + 110 * p)) : 0),
           ],
-          i === 5 ? O : V,
+          i === 4 ? O : V,
           1.5,
         ),
       ),
     'Brush radius',
+    (p) => Math.round(3 * Math.sqrt((10 + 110 * p) * Math.LN2)) + ' px',
   ),
   24: pic(
     'Grid across an eye',
@@ -466,11 +498,12 @@ export const art: Plates = {
             oval(120, 70, 36, opening, C, 2)
     },
     'Blink',
+    (p) => Math.round(40 - 38 * p) + ' px gap',
   ),
   25: pic(
     'Control cage',
     'Rounded limit shape',
-    'Bring the cyan support edges closer to the corners of the cage. The smoothed outline holds a tighter curve.',
+    'Bring the cyan support edges closer to the corners of the cage. The corners round off less. This cross-section illustrates the effect without subdividing a mesh.',
     (b, p) => {
       const d = 43 - 34 * p
       return (
@@ -487,6 +520,7 @@ export const art: Plates = {
       )
     },
     'Edge support',
+    (p) => Math.round(43 - 34 * p) + ' px gap',
   ),
   26: pic(
     'Sharp corner',
@@ -510,6 +544,7 @@ export const art: Plates = {
       )
     },
     'Bevel width',
+    (p) => Math.round(42 * p * Math.SQRT2) + ' px',
   ),
   27: pic(
     'Equal face weights',
@@ -530,7 +565,7 @@ export const art: Plates = {
   28: pic(
     'Solid casing',
     'Serviceable panel',
-    'Read the angled front seam around the cover. The fasteners stay outside the vents, and the orange hinge sits along the top edge.',
+    'Trace the angled seam around the cover. Where would you put a screwdriver to open it? The four screws, two orange hinges and recessed vents suggest how the casing was built.',
     (b) => {
       const panel = 'M40 43L53 30H187L200 43V103L187 116H53L40 103Z'
       return (
@@ -571,7 +606,7 @@ export const art: Plates = {
   29: pic(
     'Overlapping views',
     'Triangulated feature',
-    'Two camera rays meet at the same distinctive corner. Their intersection locates it in space.',
+    'Separate the cameras. The blue fields must overlap at the gold corner. Matching that corner in both photos provides two rays whose intersection determines its position.',
     (b, p) =>
       box(120, 55, 1.12) +
       loop(2, (i) => {
@@ -583,12 +618,13 @@ export const art: Plates = {
         )
       }) +
       dot(120, 31, 4, O),
-    'Camera baseline',
+    'Camera spacing',
+    (p) => Math.round(44 + 150 * p) + ' px',
   ),
   30: pic(
     'Loose components',
     'Assembled ship',
-    'Watch the yellow pods. Spreading them along the wing rails opens a cargo gap without changing either engine.',
+    'Watch the yellow pods. Spreading them along the wing rails opens a cargo gap without changing either engine. Spacing is measured between their centers.',
     (built, p) => {
       const rail = built ? 31 + p * 48 : 91
       const engine =
@@ -618,6 +654,7 @@ export const art: Plates = {
       )
     },
     'Engine spacing',
+    (p) => Math.round(62 + 96 * p) + ' px',
   ),
   31: pic(
     'Trim sheet',
@@ -641,7 +678,7 @@ export const art: Plates = {
     (b, p) =>
       (b ? rect(62, 12, 116, 116, S, 5) + rect(64, 14, 112, 112, B, 4) : '') +
       loop(4, (i) => {
-        const d = b ? 22 + 8 * p : 33
+        const d = b ? 22 + Math.round(8 * p) : 33
         return group(
           120 + (i % 2 ? d : -d) * (b ? 1 : 1.55),
           70 + (i < 2 ? -d : d),
@@ -649,6 +686,7 @@ export const art: Plates = {
             [gem(0, 0, 0.8), star(0, 0, 1.2), dot(0, 0, 12, V), poly(0, 0, 14, 6, P)][i],
         )
       }),
-    'Padding',
+    'Sprite gap',
+    (p) => 2 + 2 * Math.round(8 * p) + ' px',
   ),
 }

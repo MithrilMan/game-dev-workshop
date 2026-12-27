@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Increasing interior gain brightens the wall and cube while leaving both halves of the tree outside the window unchanged.",
-      "version": 1,
-      "fingerprint": "52d1264e42e06157354dec92d76c86209c0946351ce7ea284de9371666f3ab8d",
+      "reason": "The room lifts while the tree remains distinguishable outside. Matching window boundaries show where the simplified local mask protects bright detail.",
+      "version": 2,
+      "fingerprint": "1755374af5ac7a537f03771ee5946890d24b266e7570528b40e569c7061fcd18",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Interior gain lifts the shaded cube independently of the tree outside. The lesson explains the idealized boundary and how actual neighborhoods can introduce halos.",
+      "reason": "Raising interior gain leaves the outdoor tree readable at maximum. The fixed-region caption explains how the example separates the two brightness ranges.",
       "version": 1,
-      "fingerprint": "d91b3162ff732f3f16a8a0c145d5d5467930b0440d89c1b38fb9acbf10864b3a",
+      "fingerprint": "dc4bcfec5a6215765ad8aa0667c4e7c8bc7a34de3dc8977a3ee8ba001a534b40",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Small neighborhoods recover dark wall detail. With wider support the bright tunnel opening affects the correction inside.",
-      "version": 1,
-      "fingerprint": "b3f0f2e40de745f15e9547d859383ea21dda03d1ab60e94e64c970564d4d1ee9",
+      "reason": "Turning local correction off removes the ring around the exit. At high strength a wide meter lets the bright sky influence dark neighbors. Nine samples make the halo easy to see.",
+      "version": 2,
+      "fingerprint": "dcc137430e2a7b626d3b26a0069505c0054c9100f7b868207cf34033d16f7aa0",
       "reviewed": "2026-12-27"
     }
   }

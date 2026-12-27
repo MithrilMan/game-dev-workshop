@@ -230,7 +230,11 @@ function Course({
           </div>
         </div>
         <div className="lessonPlay" id="playground">
-          {experiment ? <Studio embedded={experiment} notify={notify} /> : <Bench id={topic.id} />}
+          {experiment ? (
+            <Studio topic={topic.id} key={topic.id} embedded={experiment} notify={notify} />
+          ) : (
+            <Bench id={topic.id} />
+          )}
         </div>
         <div className="stepFollow">
           <details>

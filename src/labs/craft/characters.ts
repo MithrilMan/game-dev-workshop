@@ -31,9 +31,11 @@ function automaton(parent: T.Group, hue: number, contrast: number, helm: number,
   const shade = (color: number) => (solid ? dark : color)
   for (const sign of [-1, 1]) {
     const x = sign * (0.28 + contrast * 0.07)
-    box(parent, shade(ink), x, -0.69, 0, 0.26, 0.56, 0.47, 0.09)
+    box(parent, shade(0x465577), x, -0.69, 0, 0.26, 0.56, 0.47, 0.09)
     box(parent, shade(petrol), x, -0.97, 0.09, 0.43, 0.27, 0.68, 0.09)
-    box(parent, shade(ink), sign * (0.58 + contrast * 0.26), -0.02, -0.06, 0.24, 0.68, 0.36, 0.1)
+    const arm = sign * (0.58 + contrast * 0.26)
+    box(parent, shade(0x465577), arm, -0.02, -0.06, 0.24, 0.68, 0.36, 0.1)
+    box(parent, shade(petrol), arm, -0.34, 0, 0.29, 0.25, 0.42, 0.06)
     const pad = nest(parent, sign * (0.58 + contrast * 0.26), 0.31, 0)
     pad.rotation.z = sign * (contrast - 1) * 0.19
     box(pad, shade(0x67758e), 0, 0, 0, 0.42 + contrast * 0.26, 0.46, 0.61, 0.09)
@@ -68,14 +70,22 @@ function ridge(root: T.Group, base: number, c: number, z: number, phase: number)
   s.lineTo(1, -1)
   shape(root, new T.ShapeGeometry(s), flat(c), 0, 0, z)
 }
-function valley(root: T.Group, skyColor: number, horizon: number, slope: number, route: number) {
+function valley(
+  root: T.Group,
+  skyColor: number,
+  horizon: number,
+  slope: number,
+  route: number,
+  sunColor = 0xfffadc,
+) {
   surface(root, flat(skyColor), 0, 0, -0.4, 2, 2)
-  disc(root, flat(mix(skyColor, 0xfffadc, 0.7)), 0.4, 0.51, -0.32, 0.29)
+  disc(root, flat(mix(skyColor, sunColor, 0.7)), 0.4, 0.56, -0.32, 0.225).scale.x =
+    root.scale.y / root.scale.x
   ridge(root, 0.05, horizon, -0.25, 1)
   ridge(root, -0.3, slope, -0.16, 18)
   // Beacon and the path end at the same horizon.
   box(root, flat(slope), 0, -0.01, -0.1, 0.16, 0.46, 0.03)
-  disc(root, flat(slope), 0, 0.2, -0.08, 0.14, 3)
+  disc(root, flat(slope), 0, 0.2, -0.08, 0.14, 3).rotation.z = PI / 2
   box(root, flat(route), 0, 0.09, 0.01, 0.038, 0.12, 0.02)
   const s = new T.Shape()
   s.moveTo(-0.45, -1)
@@ -84,14 +94,25 @@ function valley(root: T.Group, skyColor: number, horizon: number, slope: number,
   s.bezierCurveTo(-0.19, -0.55, 0.65, -0.56, 0.29, -1)
   shape(root, new T.ShapeGeometry(s), flat(route), 0, 0, 0.02)
   for (const side of [-1, 1])
-    for (let i = 0; i < 6; i++) {
-      const h = 0.29 + random(i + side * 7) * 0.7
-      const x = side * (0.4 + i * 0.089)
-      for (let j = 0; j < 3; j++)
-        disc(root, flat(slope), x, -0.63 + h * (0.12 + j * 0.23), 0.08, 0.2 * h, 3).scale.y = 1.6
+    for (let i = 0; i < 4; i++) {
+      const h = 0.53 + random(i + side * 7) * 0.54
+      const x = side * (0.43 + i * 0.15)
+      for (let j = 0; j < 3; j++) {
+        const crown = disc(
+          root,
+          flat(slope),
+          x,
+          -0.57 + h * (0.12 + j * 0.23),
+          0.08,
+          (0.15 - j * 0.025) * h,
+          3,
+        )
+        crown.rotation.z = PI / 2
+        crown.scale.x = 2.3
+      }
     }
 }
-function plank() {
+function plank(row: number, chips: number) {
   return canvas(
     (ctx) => {
       ctx.fillStyle = '#92502e'
@@ -109,6 +130,22 @@ function plank() {
       ctx.strokeStyle = '#572432'
       ctx.lineWidth = 7
       ctx.strokeRect(0, 0, 512, 128)
+      // Bake both halves of each painted bevel into the same UVs as the grain.
+      for (let i = 0; i < chips; i++) {
+        const seed = i + row * 132
+        const x = 10 + 480 * random(seed)
+        const y = 7 + random(seed + 47) ** 2 * 36
+        const w = 9 + random(seed + 62) * 29
+        for (const shadow of [1, 0]) {
+          ctx.fillStyle = shadow ? '#5d2427' : i % 3 ? '#ffdb91' : '#f79544'
+          ctx.beginPath()
+          ctx.moveTo(x, y + shadow * 3)
+          ctx.lineTo(x + w * 0.3, y - 4 + shadow * 3)
+          ctx.lineTo(x + w, y - 3 + shadow * 3)
+          ctx.lineTo(x + w * 0.58, y + 3 + shadow * 3)
+          ctx.fill()
+        }
+      }
     },
     512,
     128,
@@ -121,10 +158,10 @@ export function characters({ root, id, a, b, sun }: Study) {
   if (id === 1) {
     for (const s of [-1, 1]) {
       const g = nest(root, s * 1.52, -0.04, 0)
-      automaton(g, s < 0 ? cyan : coral, -s * u, 0.7 + 0.65 * v)
+      automaton(g, cyan, -s * u, 0.7 + 0.65 * v)
       tube(g, petrol, 0, -1.2, 0, 1.05, 1.13, 0.14, 28)
     }
-    return 'Broad guard · Tapered scout'
+    return a ? 'Broad guard · Tapered scout' : 'Matching silhouettes'
   }
   if (id === 2) {
     surface(root, flat(0xffdf96), 0, 0, -1.3, 6.12, 3.1)
@@ -132,19 +169,19 @@ export function characters({ root, id, a, b, sun }: Study) {
     g.rotation.y = -b * turn
     automaton(g, cyan, 0, 0.9, 1, true)
     const x = 0.14 + 1.68 * u
-    rod(g, flat(ink), 0.11, [0.53, 0.29, 0.45], [x, 0.0, 0.62])
-    tube(g, flat(ink), x, -0.04, 0.62, 0.034, 0.034, 2.24)
-    tube(g, flat(ink), x, 1.24, 0.62, 0, 0.16, 0.46, 5)
+    rod(g, flat(ink), 0.11, [0.53, 0.29, 0.45], [x, 0.0, 0.81])
+    tube(g, flat(ink), x, -0.04, 0.81, 0.034, 0.034, 2.24)
+    tube(g, flat(ink), x, 1.24, 0.81, 0, 0.16, 0.46, 5)
     return 'Sentry facing ' + b + '° · ' + Math.round(x * 100) + ' cm reach'
   }
   if (id === 3) {
     const g = nest(root)
     g.scale.set(2.77, 1.39, 1)
     const gray = (n: number) => Math.round(n) * 0x10101
-    valley(g, gray(128 + 99 * u), gray(126 - 10 * u), gray(128 - 96 * u), gray(32 + 223 * v))
+    valley(g, gray(128 + 99 * u), gray(128 - 12 * u), gray(128 - 96 * u), gray(32 + 223 * v), gray(255))
     return (
-      'Sky / ridge / foreground · ' +
-      [128 + 99 * u, 126 - 10 * u, 128 - 96 * u].map((n) => Math.round(n)).join(' / ')
+      'Sky / ridge / land / path · ' +
+      [128 + 99 * u, 128 - 12 * u, 128 - 96 * u, 32 + 223 * v].map((n) => Math.round(n)).join(' / ')
     )
   }
   if (id === 4) {
@@ -152,13 +189,14 @@ export function characters({ root, id, a, b, sun }: Study) {
       const g = nest(root, 2.07 * (i - 1), 0)
       g.scale.set(0.98, 1.31, 1)
       const t = i === 2 ? u : 0
-      const tint = (c: number, d: number) => (i === 1 ? mix(c, 0x030833, v) : mix(c, d, t))
+      const tint = (c: number, d: number) => (i === 1 ? mix(c, 0x030833, v * 0.94) : mix(c, d, t))
       valley(
         g,
         tint(0x699feb, 0xffab5d),
         tint(0x4165a1, 0xc35b4c),
         tint(0x183e70, 0x712a55),
         tint(0x96edff, 0xffffae),
+        tint(0xfffadc, 0xffefb5),
       )
     }
     return 'Approach · Descent · Arrival'
@@ -167,39 +205,31 @@ export function characters({ root, id, a, b, sun }: Study) {
     const g = nest(root)
     g.scale.set(3.2, 1.55, 1)
     valley(g, 0x2a7195, 0x355b80, 0x274265, 0x428ea8)
+    const halfGap = u * 1.54
     const goal = nest(root, v * 0.2, 0.2, 0.17)
     shape(goal, new T.OctahedronGeometry(0.34), flat(gold)).scale.y = 1.65
     shape(goal, new T.OctahedronGeometry(0.18), flat(milk), 0, 0, 0.32).scale.y = 1.65
     for (const sign of [-1, 1]) {
-      const tower = nest(root, v * 1.4 + sign * (1.71 + u * 1.54), -0.33, 0.89)
-      box(tower, ink, 0, 0, 0, 3.54, 2.74, 0.33)
-      for (let j = 0; j < 3; j++) box(tower, petrol, 0, 1.35 - j * 0.8, 0.16, 3.64, 0.15, 0.19)
-      for (let k = 0; k < 8; k++) box(tower, ink, -1.6 + 0.45 * k, 1.4, 0, 0.31, 0.42, 0.35)
-      for (let k = 0; k < 5; k++) box(tower, flat(0xe38b55), -1.47 + 0.73 * k, 0.94, 0.18, 0.09, 0.35, 0.035)
+      const tower = nest(root, v * 1.4 + sign * (1.82 + halfGap), -0.33, 0.89)
+      box(tower, ink, sign * 0.68, 0, 0, 5, 2.74, 0.33)
+      for (let j = 0; j < 3; j++) box(tower, petrol, sign * 0.68, 1.35 - j * 0.8, 0.16, 5, 0.15, 0.19)
+      for (let k = 0; k < 11; k++) box(tower, ink, sign * (-1.6 + 0.45 * k), 1.4, 0, 0.31, 0.42, 0.35)
+      for (let k = 0; k < 7; k++)
+        box(tower, flat(0xe38b55), sign * (-1.47 + 0.73 * k), 0.94, 0.18, 0.09, 0.35, 0.035)
     }
-    return 'Opening · ' + Math.max(0, Math.round((u * 3.08 - 0.22) * 100)) + ' cm'
+    const clearance = halfGap - Math.abs(v * 1.2)
+    const state = !halfGap || clearance <= -0.34 ? 'hidden' : clearance < 0.34 ? 'partly visible' : 'clear'
+    return Math.round(halfGap * 200) + ' cm opening · Beacon ' + state
   }
   if (id === 11) {
     sun.position.set(6 * sin(b * turn), 4, 6 * cos(b * turn))
     const g = nest(root, 0, -0.16)
     g.rotation.set(0.21, -0.31, 0)
-    const wood = new T.MeshStandardMaterial({ map: plank(), roughness: 0.92 })
+    const chips = Math.round(36 * u)
     for (let j = 0; j < 5; j++) {
       const y = j * 0.4 - 0.78
+      const wood = new T.MeshStandardMaterial({ map: plank(j, chips), roughness: 0.92 })
       box(g, wood, 0, y, 0, 3.68, 0.388, 1.63, 0.045)
-      for (let i = 0; i < Math.round(36 * u); i++) {
-        const x = 3.56 * (random(i + 132 * j) - 0.5)
-        box(
-          g,
-          flat(i % 3 ? 0xffc079 : 0xe37c32),
-          x,
-          y + 0.14 - random(i + 17) * 0.09,
-          0.827,
-          0.035 + random(i + 7) * 0.17,
-          0.015 + random(i + 12) * 0.042,
-          0.016,
-        ).rotation.z = random(i + 1) * 0.4
-      }
     }
     for (const x of [-1.52, 1.52]) {
       box(g, 0x395375, x, 0, 0, 0.32, 2.11, 1.74, 0.055)
@@ -208,7 +238,7 @@ export function characters({ root, id, a, b, sun }: Study) {
     box(g, ink, 0, 0.28, 0.88, 3.73, 0.11, 0.07)
     box(g, gold, 0, 0.19, 0.95, 0.5, 0.68, 0.14, 0.075)
     disc(g, flat(ink), 0, 0.2, 1.032, 0.087)
-    return Math.round(36 * u) * 5 + ' painted chips · Rotating key'
+    return chips + ' brush marks per plank · Key light ' + b + '°'
   }
   if (id === 12) {
     for (const j of [0, 1]) {
@@ -291,7 +321,7 @@ export function characters({ root, id, a, b, sun }: Study) {
           else shape(g, new T.RingGeometry(0.138 * v, 0.251 * v, 24), flat(ink), 0, 0, 0.156)
         }
       }
-    return 'Hue alone · Symbols below (+ pickup, ○ hazard)'
+    return 'Color alone · Symbols below (+ pickup, ○ hazard)'
   }
   if (id === 20) {
     const g = nest(root)

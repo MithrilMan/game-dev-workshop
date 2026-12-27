@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The tower fades into the sky at full haze. The foreground pines stay dark with sharp edges, distinguishing aerial perspective from blur.",
-      "version": 1,
-      "fingerprint": "65b13fb3226f9874a5e386b8ff804f04a40e46daa0f00ac07e27fd11d0b4aa84",
+      "reason": "The distant tower loses contrast against the sky faster than the foreground trees. Its sharp outline distinguishes a change in atmospheric color from lost focus.",
+      "version": 2,
+      "fingerprint": "aa18a073cc2e7060e7cd4e111733c4bad3d5c6d15ec9c497381c3a74cccdb963",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Home matched both valley views. End removed the distant ridge. Reset restored the pale tower behind the middle ridge.",
+      "reason": "Increasing haze washes out the distant ridge before the near trees. Watching a single tower edge isolates distance-dependent contrast loss in this layered scene.",
       "version": 1,
-      "fingerprint": "0ba3cf1032f4741080d5ad0550d7f4d2b5d4bcc472db98ebb6944c8d7c1f3405",
+      "fingerprint": "b127aa96108c4c8f102734de1f76d7c9eec93f37714d80af67c4dca2a3d3b567",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "The mist comparison kept distance-dependent contrast loss visible after the viewport change. The isolated transmission image still reflected the path length through this layer.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "At zero falloff the distant arch faded toward blue more than the nearby blade. Removing density restored the paving. Maximum density nearly erased the entire scene. This is path attenuation with a fixed sky color.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

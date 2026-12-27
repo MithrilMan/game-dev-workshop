@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The road follows the marked control points from a straight line to a double bend. Short center dashes rotate with the local road direction.",
-      "version": 1,
-      "fingerprint": "46fc21bca7dc6a6601d157978d38534e6fad17002b359776e6d44c325a109dc1",
+      "reason": "The five knots line up in both views. The road develops two bends and its dashed center follows the changing local direction while the narrow guide remains visible for comparison.",
+      "version": 2,
+      "fingerprint": "6dccefa5fe14c3372f15cd2b1d1136b2b15b14ad69b6f45193199f13670ee6ae",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Bend rotates the short dashes along changing local tangents. The inside-radius example marks the point where a wider road would pinch despite adding more segments.",
+      "reason": "Changing bend moves guide points and redirects the center marks along the road. The ribbon makes the effect on a strip of geometry clear without simulating traffic.",
       "version": 1,
-      "fingerprint": "a8e64e403b8fdbd4f2407a0009458b578bafb369aa2dd3f09f858680d508bd14",
+      "fingerprint": "344c2228721c810ae5cc42520972cf95a8feb0e266d8ad205ee213048d7667a1",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Reversing bend swaps the two road curves. The width control moves the colored borders apart while the center dashes continue to follow the same route.",
-      "version": 1,
-      "fingerprint": "93e400de97c6c8ebcd7b38a2756c818501cd0c941c4c882d5031da243a02a1b2",
+      "reason": "Zero bend lines up all five control points. Reversing bend swaps the inside edges. Widening the strip pushes the colored borders apart without changing the center dashes at fixed bend. A sampled ribbon models the road.",
+      "version": 2,
+      "fingerprint": "16950ba80713a60718af72c8531ac9376f0e4de238d34d63ea639b9b3cf110b9",
       "reviewed": "2026-12-27"
     }
   }

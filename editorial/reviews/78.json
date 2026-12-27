@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Changing seed moves the clusters of tree roots to match the new candidate points. The winding path and gold destination retain their positions.",
-      "version": 1,
-      "fingerprint": "e6a430da6be27b9b53e509c853901068fc8df57ee0468927a3b7716018fc85f9",
+      "reason": "Each inspected seed changes accepted green sites and corresponding tree positions while preserving the road and gold goal. Roots lie outside the route even where a crown overhangs it.",
+      "version": 2,
+      "fingerprint": "62208335fb7b44ef6c1b937cd7fbb4fd0594630730f579e1d30e265d8741dae5",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Different seeds rearrange the trees without moving the protected route. The bridge and lock examples show why a placement rule alone cannot validate a whole generated level.",
+      "reason": "Returning to the default seed restores the same layout after the endpoints generate different trees. Fixed landmarks expose the road clearance rule across seeds.",
       "version": 1,
-      "fingerprint": "c1cacdd8ba7510eea5a9765de953eb99fc2af73eec11b73287723097a5e516cc",
+      "fingerprint": "ba82795f8ebf2d1c7f12c5fd5427438cfefcd23fd919eef4808bd7ba0383f371",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Changing the seed rearranges the grove around the same marked trail. Increasing clearance removes trees close to the trail without moving the two gold markers.",
-      "version": 1,
-      "fingerprint": "cd3d8aef6d3e6f40abec493b15f46ab9e7199bdc5dd76f0b01c1f3b9c6889ac6",
+      "reason": "At seed 31 increasing clearance replaces trail-side pines with crosses and reduces the accepted count from 103 to 21. Changing seed redistributes candidates around the same path. The filter tests trunk positions only.",
+      "version": 2,
+      "fingerprint": "cee75bfc253793fdc05abd2581ae16d284dc820ebe90311ec9bf2277204e4574",
       "reviewed": "2026-12-27"
     }
   }

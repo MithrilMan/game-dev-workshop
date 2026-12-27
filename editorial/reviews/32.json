@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "All four sprite shapes retain their scale inside one shared frame. Increasing padding opens gutters between neighboring cells without cropping the sprites.",
-      "version": 1,
-      "fingerprint": "144dd983a4622bdb32001b7318ba490f60fcf576741ff1de6b96fa63df1c4833",
+      "reason": "All four sprite shapes remain intact inside a single square texture. Increasing the gap widens the dark internal gutters and leaves less margin at the atlas perimeter.",
+      "version": 2,
+      "fingerprint": "87dfc390f10f9a1c85c05c8d90d5c16f3dec959f21597acf7212614ab4840661",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing padding moves each sprite's interior rectangle within the sheet. The lesson distinguishes space reserved by the packer from repeated edge pixels needed during filtering.",
+      "reason": "The gutter grows from 2 to 18 px with sprite sizes fixed. The sheet shows where padding could go before edge extension or filtering.",
       "version": 1,
-      "fingerprint": "300789540a945a974794199547c50036c376a1176bd4310f94c915e92cd0dcd8",
+      "fingerprint": "a1eed3b286e0cc6053cfabbbb6b1a8868430e9f38fbc5c11eace79a03ebcf666",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The selection frame and large crop change together from the first to the fourth icon. Wider gutters reveal more dark spacing while the star remains intact.",
-      "version": 1,
-      "fingerprint": "f4e87d5b6bd0a4b4186fda76e7a99498c340bd450dfa875cfb6159453bdad088",
+      "reason": "Selecting a corner cell moves the outline and copies its icon into the large crop. Increasing gutter from zero to 20 px shrinks the usable width from 128 to 88 px. The gap illustrates spacing without mip extrusion.",
+      "version": 2,
+      "fingerprint": "74cf88e70d495c6330e347d759a0561c9539c1ea6901a101c2b55cb743572227",
       "reviewed": "2026-12-27"
     }
   }

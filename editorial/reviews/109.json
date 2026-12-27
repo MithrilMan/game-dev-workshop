@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The two long-wave bars stay fixed while the short amplitude goes from 0 to 9. The gold sum coincides with the smooth baseline at zero and develops fine alternating crests at full strength.",
-      "version": 1,
-      "fingerprint": "702463ba2e65d5ee178a58ec6680cae3a114fe6693aa72af8485a71eb1ad6b8e",
+      "reason": "Changing the short-wave bar from zero to nine adds golden ripples over the unchanged cyan swell. The three-component sum is distinguished from the separate inverse FFT study.",
+      "version": 2,
+      "fingerprint": "a11c0474949aed955c341ee06d613b3eec01f03c1b92f0307afc30f41664bdd2",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Tapping the range ends or using Home/End at phone width changed the amplitude and corresponding chop. Reset restored the intermediate three-wave sum.",
+      "reason": "Reducing short waves to zero reveals the long and mid swell. The added fine oscillations are explicitly described as a three-wave reconstruction, distinct from the separate FFT study.",
       "version": 1,
-      "fingerprint": "b62f18a346cffdb6b3cff8f6971e80d2a65d25af17c371073913e800e4bc17ed",
+      "fingerprint": "dedb4eae48772f58125d7328a47b8f0f2a544ef3ff201766e985f0e58a087d54",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Removing short-wave energy reveals broad swells beneath the moving chop. A 64 by 64 inverse FFT reconstructs the authored spectrum rather than computing a wind-driven sea.",
-      "version": 1,
-      "fingerprint": "58211edb3e28a39d10d5d740424f9c9f9366e6dd1f55fcd7be73735b4f0d1b89",
+      "reason": "Removing short-wave energy exposed the smooth long modes. Restoring it added fine crests to the same grid, and phase moved the crests without moving the camera. A 64 × 64 inverse FFT reconstructs an authored spectrum.",
+      "version": 2,
+      "fingerprint": "02b3c64ef818d71f304cff7f9d8c02011544ac16c10f508706ade2ad9feaf9d2",
       "reviewed": "2026-12-27"
     }
   }

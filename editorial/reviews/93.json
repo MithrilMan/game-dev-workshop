@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "A neutral red-green field corresponds to stationary points. Increasing channel variation produces a clockwise vector field with the longest arrows near the corners.",
-      "version": 1,
-      "fingerprint": "6280ee8e3d914030eea54063e4e57cd0e5c48c42c156a5e534f86e9f0c2e5552",
+      "reason": "At rest all cells have identical channel values and all vectors collapse. At high speed the yellow upper right corner has a downward-right arrow, matching the two positive channel offsets.",
+      "version": 2,
+      "fingerprint": "2832d92b7cdade7bb4b8309d65ee322d21f57e9e3b1bf71e1f9063f67dc4b8cf",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Flow speed scales the red and green offsets and their corresponding arrow components. The decoded field represents intended velocity before any texture advection.",
+      "reason": "The speed control increases both arrow length and channel deviation from neutral. The caption gives the screen axes, so the yellow corner can be decoded as positive right and down.",
       "version": 1,
-      "fingerprint": "c06da0d64e35962768d2aa7d3abc148381f48b866844e309912bdfccae08a5d4",
+      "fingerprint": "1b8c767a21b2cc87bdf9bd739f825139a427467739c499d3c1e03f376c75c9b3",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Decoded flow offsets turn straight white dashes into arcs around two eddies. At zero advection the original rows reappear. The example uses one sampled interval.",
-      "version": 1,
-      "fingerprint": "e93c76d094cc78c5061e64e1583e7a0ee6cadfe47ada7204c0ecdf9be5c58497",
+      "reason": "At time zero the arrows turned with eddy strength while the gold stripe stayed straight. Advancing time bent the stripe across both eddies. At zero eddy strength the dashes translated uniformly. One upstream texture lookup models advection.",
+      "version": 2,
+      "fingerprint": "a85933aadaf6cefe5e6024246950581ecc92c2676f3991c99496bc8807c03c91",
       "reviewed": "2026-12-27"
     }
   }

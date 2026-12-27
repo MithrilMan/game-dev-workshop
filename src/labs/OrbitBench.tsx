@@ -1,9 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
 import { Minus, Plus, RotateCcw, Expand, Shrink, Box } from 'lucide-react'
-import { scenes, type Axis } from '../worlds/lessons'
+import { scenes } from '../worlds/lessons'
 import { surfaces } from '../surfaces'
 import { useSettings } from '../settings'
-import { lessons } from './registry'
+import { compactStudy } from './studies'
+import { base } from '../catalog'
 import { clamp } from '../temple/experiments'
 
 type View = {
@@ -16,16 +17,10 @@ async function create(el: HTMLCanvasElement, id: number): Promise<View> {
   return (await import('./runtime')).makeView(el, id)
 }
 export function Bench({ id }: { id: number }) {
-  const study = scenes[id] ?? lessons[id]
-  const material = surfaces[id]
-  const observation = study?.observation ?? material.observation
-  const axes: readonly Axis[] = study?.controls ?? [
-    [material.label, 0, 100, 80, '%'],
-    ['Light angle', -180, 180, -50, '°'],
-  ]
-  const custom = !!lessons[id]
+  const { observation, controls: axes, method, linkKey } = compactStudy(id)!
+  const custom = linkKey === 'model'
   const { values, update, share, reset } = useSettings(
-    custom ? 'model' : material ? 'surface' : 'scene',
+    linkKey,
     axes.map(([, min, max, start]) => [min, max, start] as const),
   )
   const camera = useSettings('orbit', [
@@ -39,6 +34,7 @@ export function Bench({ id }: { id: number }) {
   const [large, expand] = useState(false)
   const canvas = useRef<HTMLCanvasElement>(null)
   const box = useRef<HTMLDivElement>(null)
+  const toggle = useRef<HTMLButtonElement>(null)
   const dialog = useRef<HTMLDialogElement>(null)
   const handle = useRef<View | null>(null)
   const ptr = useRef<{ px: number; py: number; x: number; y: number } | null>(null)
@@ -92,6 +88,7 @@ export function Bench({ id }: { id: number }) {
       document.body.style.overflow = before
       parent.insertBefore(host, modal)
       modal.close()
+      toggle.current?.focus({ preventScroll: true })
     }
   }, [large])
   function orbit(h: number, v: number) {
@@ -118,6 +115,7 @@ export function Bench({ id }: { id: number }) {
             <RotateCcw /> Reset
           </button>
           <button
+            ref={toggle}
             aria-label={large ? 'Close enlarged study' : 'Enlarge study'}
             onClick={() => expand(!large)}
           >
@@ -129,7 +127,7 @@ export function Bench({ id }: { id: number }) {
             ref={canvas}
             aria-label={observation}
             aria-describedby="studyHelp"
-            tabIndex={custom ? 0 : -1}
+            tabIndex={custom && status === 'ready' ? 0 : -1}
             onPointerDown={(e) => {
               if (!custom || e.button !== 0 || !e.isPrimary) return
               ptr.current = { px: e.clientX, py: e.clientY, x, y }
@@ -178,7 +176,21 @@ export function Bench({ id }: { id: number }) {
             }}
           />
           {status !== 'ready' && (
-            <div role="status">
+            <div
+              role="status"
+              style={
+                status === 'unavailable'
+                  ? {
+                      background:
+                        'linear-gradient(#091024a8, #091024ea), url(' +
+                        base +
+                        '/studies/' +
+                        id +
+                        '.webp) center / cover',
+                    }
+                  : undefined
+              }
+            >
               {status === 'loading'
                 ? 'Preparing the live study…'
                 : 'Live study unavailable. This view needs WebGL 2. Continue with the illustrated lesson.'}
@@ -196,12 +208,14 @@ export function Bench({ id }: { id: number }) {
           )}
         </div>
         <div className="benchReadout" role="status">
-          {result ||
-            (material
-              ? 'Left at minimum · Right adjusted'
-              : custom
-                ? 'Drag to orbit · Arrow keys rotate · Home centers'
-                : 'Adjust the settings below')}
+          {status === 'unavailable'
+            ? 'Illustration · Controls unavailable'
+            : result ||
+              (linkKey === 'surface'
+                ? 'Left at minimum · Right adjusted'
+                : custom
+                  ? 'Drag to orbit · Arrow keys rotate · Home centers'
+                  : 'Adjust the settings below')}
         </div>
         <fieldset disabled={status !== 'ready'}>
           {axes.map(([label, min, max, , unit], i) => {
@@ -228,10 +242,7 @@ export function Bench({ id }: { id: number }) {
         <p id="studyHelp">{observation}</p>
         <details className="behind">
           <summary>How this study works</summary>
-          <p>
-            {study?.method ??
-              'A matching pair of physically shaded pieces shares the same environment and direct light. The left stays at minimum and the right follows the material control.'}
-          </p>
+          <p>{method}</p>
           {custom && (
             <p>
               Drag the view or use the arrow keys to orbit. Press + or − to zoom and Home to center the view.

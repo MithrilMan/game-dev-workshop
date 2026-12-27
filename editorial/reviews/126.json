@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The narrow panel produces a compact reflection. The wide setting lengthens the reflected strip across the same curved surface.",
-      "version": 1,
-      "fingerprint": "c672c5767e2c57b87ada332a01981f1eab151479205b7755dd50b66a59915b9d",
+      "reason": "Widening the upper orange emitter lengthens the white reflection horizontally on the same glossy ball. The caption distinguishes the strip’s extent from a brightness calculation.",
+      "version": 2,
+      "fingerprint": "e309cd931c044ec04a38ed6e8b93a570900ffc5e2afc919a2b5cf38d23b58f3c",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Panel width stretches the reflected strip without changing the surface. The chapter cautions that the glossy response alone cannot establish how the light casts shadows.",
+      "reason": "Panel width now starts at 24 px and reaches 138 px. Only the adjustable sphere develops a broad horizontal glint, an illustration of angular spread with no brightness calculation.",
       "version": 1,
-      "fingerprint": "a08ff65142d2d426b6d5b19ba7e11756cba9761d012b93716824166427093c0e",
+      "fingerprint": "37d0fd30c6cef37093b8ae0babcb0941756e5e08c34b3c02c66ab53e6475511e",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The rectangular source stretches along each of its dimensions in the sphere reflection. Analytic reflected rays measure emitter shape without evaluating a penumbra.",
-      "version": 1,
-      "fingerprint": "95315360c87f8d3b5e0cac9ba0b34be6f414d826bdd1c505dcab299313422af6",
+      "reason": "Narrowing the panel produced a vertical sliver in the polished orb. Reducing height instead produced a shallow arc at fixed width. The reflection intersects a finite rectangle and excludes diffuse lighting and shadowing.",
+      "version": 2,
+      "fingerprint": "49dbc0d1a18fcdd026c7b7fa0876e05579a507ba797123b1d8862b300e7fa750",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The compact white spot stretches horizontally across the unchanged vertical brush marks. At full anisotropy the short axis clearly contracts.",
-      "version": 1,
-      "fingerprint": "6a2d1d78c5fea69643c6770444e7cf4e191802402c3aa880ba35b78051c9cd32",
+      "reason": "With a round source held fixed, the circular spot widens across newly visible vertical brush lines. At the minimum both spots coincide in shape.",
+      "version": 2,
+      "fingerprint": "2bfc994406ff8ac969d637487d389a442884fb22810a8e11539344efcd9589f6",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The reflected spots stretch into arcs on the turned metal as anisotropy increases. The reference retains the circular spots.",
+      "reason": "Increasing anisotropy spreads the highlights in a band around the right crown. Light rotation moves the bright parts of the room while leaving the geometry unchanged.",
       "version": 1,
-      "fingerprint": "23dd3680713ca177b61282bf27fed8d161ef3d82dd0c4d387951d51945e2190b",
+      "fingerprint": "a92b7b4aadd7f84473a88e1419dedd25591b4e148f11fff8c53c121f1ee35ec5",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "Filament's anisotropy amount and direction specify the tangent frame. Blender's Anisotropic Rotation and Godot's spatial shader outputs illustrate how orientation and strength are controlled separately.",
       "version": 1,
       "fingerprint": "f726d685be0b4b0f4ecc681945ad377cd774d4188f0b902b60719fb69713a3f6",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "At zero anisotropy the gold pawns match. The right crown develops an elongated band instead of separate small room highlights. The direction is tied to this turned surface.",
+      "version": 2,
+      "fingerprint": "db25e915e2332f325aac32ea208392b5bd7f7d2996a0b4c2f906865ca295934f",
       "reviewed": "2026-12-27"
     }
   }

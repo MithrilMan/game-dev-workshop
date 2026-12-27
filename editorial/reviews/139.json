@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Three recessed chevrons correspond to white regions against a dark mask. Flat surrounding areas remain unmarked.",
-      "version": 1,
-      "fingerprint": "eb0e83e3bb4f9e9b3a81e8f7182c8db747a8e3a69ffeb06b3b6e634a81175bca",
+      "reason": "The mask follows all three chevrons from thin marks to broad channels. Widening the cuts adds white area only in the recessed regions, leaving flat material black.",
+      "version": 2,
+      "fingerprint": "0c74a259652dba1eeb9f8f62bfbddf5c80c4922975711ca364de4eeec1ed57f6",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing groove width regenerates the same footprint in the mask. This demonstrates the area eligible for a material effect before adding actual dust.",
+      "reason": "Widening the grooves from 3 to 18 px increases the white area in the mask. Only the selection is shown, so it remains clear where a later dust effect could be applied.",
       "version": 1,
-      "fingerprint": "ee306683b965b1816708c239bd1140f1127d22a323643312f845c6c7358293b6",
+      "fingerprint": "86109e25d9cf7a3f6c0bb68735a7b1267fcd6d7215cce082a0c33e60dcbe684a",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Wider channels broaden the stamped mask. Removing the dust leaves dark recesses in the same locations. Local material shading supplies the relief.",
-      "version": 1,
-      "fingerprint": "24510473b92e06a88650517f7b27c77b8848214bbfd7be6c6b81e22ea41a6984",
+      "reason": "Widening the grooves expanded the deposit on the ring and engraving. Removing dust exposed the same dark recesses while the center stud stayed clean. The local mask affects material appearance without casting distant shadows.",
+      "version": 2,
+      "fingerprint": "2cc2092e76a16f675dc1c9f3ec96ce00ae3a33e54324fd4d90a4055bce8ae782",
       "reviewed": "2026-12-27"
     }
   }

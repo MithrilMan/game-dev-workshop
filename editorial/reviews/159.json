@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The stopped figure starts with the same trailing scarf as the runner. The gold tip passes below its white clasp before swinging ahead, with the clasp fixed at both extremes.",
-      "version": 1,
-      "fingerprint": "7f4131abdc8ba0506845d97db42ea1bae32f90967e65307be173152afb60ca4b",
+      "reason": "After braking the gold tip sweeps below the white clasp and then to its right while the runner stays put. The arc makes the delayed motion legible without playback.",
+      "version": 2,
+      "fingerprint": "e96a3a55d371c6fdecd92e151023e5f60beb740fa3de3038032a8a47e2d413fc",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The Follow-through control carried the scarf tip from behind to ahead of the stationary torso. Touch and keyboard reached both ends and reset placed it partway along the arc.",
+      "reason": "Scrubbing the stop moves the scarf tip across the fixed clasp after the body has halted. The drawn arc identifies the sequence as a timing sketch.",
       "version": 1,
-      "fingerprint": "b16b215bc4b555ff4d001172416dfb31fd58344ea0b45c97fe5235d4a4e4f517",
+      "fingerprint": "3c6eed096bd3d22db8122b48fa1138a9835093923cb9dcb1d605698257e6d029",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The carrier travels right and stops. A lightly damped load swings past it, while stronger damping leaves the payload closer to the attachment at the comparison time.",
-      "version": 1,
-      "fingerprint": "3eb50f0f718450a9b6b3f07dffe834c20d7c55f66a41fd7994d403ec39c792ac",
+      "reason": "With low damping the payload still sits 105 cm off the vertical at the 450 ms stop and then crosses to the other side. The trail keeps oscillating at 1600 ms. Full damping settles the load under the carrier. The strap can stretch.",
+      "version": 2,
+      "fingerprint": "40637e6c7d61e3fd474cbe1d7b487c38c2217235d1871d1c4fa50e31ee5eceaf",
       "reviewed": "2026-12-27"
     }
   }

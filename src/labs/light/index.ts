@@ -14,8 +14,8 @@ export const lessons: Record<number, Lesson> = {
   82: study(
     ['Frame', 0, 11, 4, ''],
     pct('Motion scale', 85),
-    'Scrub the cloth clip. The gold border stays attached to the same strip of vertices even when the flag folds back.',
-    'Each vertex fetches its own offset from a floating-point texture. The 12 rows contain precomputed poses. Scaling the offsets cannot make the fabric respond to a new collision.',
+    'Scrub the clip. The gold row selects a pose. The white dots mark one vertex in the table and on the cloth. At zero motion scale, reading a different row leaves the flag flat.',
+    'Every vertex fetches its offset from a floating-point texture. The table shows eight vertices along the middle seam. Teal marks displacement toward you and violet away. The poses are precomputed.',
   ),
   85: study(
     pct('Sediment level', 46),
@@ -26,17 +26,17 @@ export const lessons: Record<number, Lesson> = {
   86: study(
     pct('Warp strength'),
     ['Field scale', 1, 12, 4, ''],
-    'Follow one turquoise vein through the marble. Increase field scale to turn broad bends into tight curls.',
+    'Trace the pale center vein. Start with zero warp, then raise the strength. Increasing field scale turns broad bends into tight curls.',
     'Two noise samples offset the coordinates before the vein pattern is evaluated. The slab itself stays rectangular.',
   ),
   87: study(
     pct('Edge displacement'),
-    ['Lobe count', 2, 27, 9, ''],
+    ['Main lobes', 2, 27, 9, ''],
     'Look for the amber molten rim as the cut in the steel changes. Compare a few deep bites with many small ones.',
     'A bounded combination of angular waves perturbs the radius. The mask can undulate but cannot split into separate islands.',
   ),
   88: study(
-    pct('Rain coverage', 48),
+    pct('Rain level', 48),
     angle('Reflected window'),
     'Sweep the bright window over the paving. Pools first collect in the low spots and make the reflected bars sharper.',
     'The same procedural mask darkens diffuse stone and narrows a synthetic window reflection. It stores no water between frames.',
@@ -55,15 +55,15 @@ export const lessons: Record<number, Lesson> = {
   ),
   92: study(
     ['Fade distance', 1, 140, 68, ' cm'],
-    ['Spray position', -100, 100, 16, ' cm'],
-    'Move the pale spray sheet across the rocks. Watch the hard outline soften only where the spray nearly meets opaque stone.',
-    'The shader compares a translucent plane with analytic sphere depths along parallel viewing rays. A single opaque depth cannot represent multiple translucent layers.',
+    ['Spray offset', -100, 100, 16, ' cm'],
+    'At minimum fade distance, look for a sharp cut where spray meets rock. Increase the fade, then pull the spray toward you with a positive offset.',
+    'A translucent plane starts 60 cm in front of two sphere centers. The shader fades the spray by its depth gap to the nearest opaque surface, along parallel viewing rays.',
   ),
   93: study(
     pct('Advection time', 66),
-    pct('Eddy strength', 90),
-    'Watch the dashed currents curl around the two eddies. Step time backward to see where each streak started.',
-    'Red and green flow components are decoded from a vector texture and offset the texture coordinates. This is one advection interval without feedback or looping.',
+    pct('Eddy strength', 74),
+    'Rewind time to zero and vary the eddies. Only the arrows change. Advance time and watch the gold stripe bend along those currents.',
+    'The arrows sample a two-channel velocity texture. The shader looks upstream to find the pattern that arrives at each pixel. This single advection step stretches at long intervals.',
   ),
   94: study(
     phase,
@@ -74,7 +74,7 @@ export const lessons: Record<number, Lesson> = {
   95: study(
     ['Incident angle', 5, 75, 54, '°'],
     ['Lower index × 100', 100, 235, 150, ''],
-    'Look below the waterline. The white dashed line shows the original direction. Increasing the lower index bends the gold ray toward the vertical.',
+    'Match the two indices at 100. The gold ray follows the dashed line. Raise the lower index and compare the two arcs measured from the vertical.',
     'Snell’s law gives one transmitted direction from air into a denser medium. The model omits the reflected fraction.',
   ),
   96: study(
@@ -87,12 +87,12 @@ export const lessons: Record<number, Lesson> = {
     pct('Detail slope', 68),
     ['Detail frequency', 5, 70, 26, ''],
     'Start at zero detail and locate the broad highlight. Increase the fine slope and follow the small glints across the same arc.',
-    'Two height gradients combine before the shader constructs a unit normal. No geometry moves and no texture filtering is modeled.',
+    'Two procedural slope fields add together before the shader constructs a unit normal. No geometry moves and no texture filtering is modeled.',
   ),
   98: study(
     ['Beacon position', -200, 200, 119, ' cm'],
     ['Captured position', -200, 200, -73, ' cm'],
-    'Move the amber light and watch the chrome sphere. Move the capture to match it, then change the light again.',
+    'Move the solid beacon. The reflection still follows the white outline of the saved position. Align the outline with the beacon, then move only the beacon again.',
     'The backdrop and the reflected direction sample different beacon states. The second control stands for rebaking a frozen environment, with no parallax correction.',
   ),
   99: study(
@@ -102,15 +102,15 @@ export const lessons: Record<number, Lesson> = {
     'The reflected ray samples two synthetic environments. Linear interpolation can soften a switch but can also show two copies of a light.',
   ),
   100: study(
-    ['Azimuth', -170, 170, 31, '°'],
+    ['Azimuth', -170, 170, -28, '°'],
     ['Elevation', -85, 85, 18, '°'],
-    'Steer the bright pointer toward the corners of the transparent cube. Its marker changes faces where a different direction component takes the lead.',
-    'Intersecting a ray with a unit cube gives the face and lookup point used by a cubemap. Grid lines represent face coordinates, without image filtering at seams.',
+    'Steer the pointer toward a corner. Watch the square on the right switch faces as the ray crosses an edge. The dot locates the hit on that face.',
+    'A ray from the center hits the face selected by its largest absolute direction component. The square plots the other two coordinates from −1 to 1, before texture orientation and filtering.',
   ),
   101: study(
     ['Altitude', 48, 82, 61, ' cm'],
     ['Bank angle', -25, 25, 18, '°'],
-    'Raise and bank the glider. Compare the distance of each wingtip above the mirror with its twin below.',
+    'Bank the glider. Follow either dashed guide from wingtip to reflection. The mirror always bisects that distance, even when one wing nearly touches it.',
     'A reflected copy of the glider uses the same pose and an inverted vertical axis. This shows mirror geometry without the cost of a second camera render.',
   ),
   102: study(
@@ -132,9 +132,9 @@ export const lessons: Record<number, Lesson> = {
     'A single-scatter approximation multiplies local density by attenuation along a conical beam. The particles are illustrative samples.',
   ),
   105: study(
-    pct('Surface curvature', 64),
+    pct('Surface curvature', 83),
     ['Pool depth', 25, 180, 118, ' cm'],
-    'Follow the bundles of light to the pool floor. Move the floor through a focus and watch the bright bands split again.',
+    'Follow the bundles of rays to the floor. Start shallow and increase depth through a focus. Compare the bright bands with the even wash under a flat surface.',
     'Parallel rays refract through a sinusoidal surface using Snell’s law. A histogram of landing positions colors the floor. Rays travel in a single vertical slice.',
   ),
   106: study(
@@ -170,8 +170,8 @@ export const lessons: Record<number, Lesson> = {
   119: study(
     ['Bounce limit', 0, 4, 2, ''],
     pct('Surface reflectance', 74),
-    'Trace the warm patch as it spreads from the left panel across the floor to the shaded wall. Dull surfaces cut the exchange short.',
-    'An illustrative chain transfers energy between diffuse patches, losing a fraction at each hop. Whole-patch factors replace full visibility integrals.',
+    'Begin at zero bounces. Add one hop at a time and follow the arrows between lit patches. Lower reflectance and compare the last patch with the direct one.',
+    'Each illustrated hop passes 90% of the reflected energy to the next patch. This fixed transfer factor stands in for geometry and mutual visibility.',
   ),
   120: study(
     ['Crate position', -205, 205, 108, ' cm'],
@@ -188,31 +188,31 @@ export const lessons: Record<number, Lesson> = {
   122: study(
     ['Receiver position', -200, 200, -36, ' cm'],
     ['Probe spacing', 60, 480, 338, ' cm'],
-    'Move the pale figure between the blue and gold samples. Move the probes closer and look for the shorter transition on the figure.',
+    'Move the figure between the blue and gold probes. Line thickness and the bar below show how much each contributes. Move the probes closer to shorten the transition.',
     'The receiver linearly blends two stored colors at its center. A real probe can store directional lighting rather than a single tint.',
   ),
   123: study(
     ['Fine grid width', 2, 9, 5, ' samples'],
-    ['Detail radius', 45, 165, 102, ' cm'],
-    'Inspect the cluster of small probes around the standing stone. Increasing density in three dimensions costs more than adding a row.',
+    ['Grid half-width', 45, 165, 102, ' cm'],
+    'Count the samples around the stone. Doubling the number along each axis creates eight times as many. Widening the same grid increases the gap between samples.',
     'The local lattice is a real 3D arrangement of sample positions, surrounded by sparse probes. It illustrates storage density without solving their lighting.',
   ),
   125: study(
     ['Exposure', -5, 1, -2, ' EV'],
     ['Lamp radiance', 2, 40, 16, '×'],
-    'Darken both scenes. The clipped lamp on the left fades with its surround. The brighter source on the right can survive several stops.',
-    'A synthetic environment is clamped before exposure on the left and after exposure on the right. The display is still standard range.',
+    'Each building has a white reference window and a lamp to its right. Lower exposure. On the left they dim together. On the right the lamp can stay bright for several more stops.',
+    'The left skyline clips each channel to 1 before exposure. The right retains high radiance until display. Both views use a synthetic environment and standard display range.',
   ),
   126: study(
     ['Panel width', 12, 330, 180, ' cm'],
     ['Panel height', 10, 170, 110, ' cm'],
-    'Change one dimension of the emitter at a time. Follow the rectangle in the polished curved surface below it.',
-    'Analytic reflection rays intersect a finite rectangular emitter. The footprint demonstrates specular shape only, with no integrated diffuse lighting or soft shadow.',
+    'Change one dimension of the gold panel at a time. Follow its reflection in the orb below. Compare a tall strip with a wide, shallow panel of similar area.',
+    'Reflection rays intersect a rectangular emitter. Its diagram above the orb is compressed vertically to fit. The model isolates the highlight and omits diffuse light and shadows.',
   ),
   127: study(
     ['Pattern offset', -125, 125, 24, ' cm'],
     ['Slat spacing', 11, 95, 46, ' cm'],
-    'Move the projected stripes over the tiled wall. The circular cone boundary stays fixed even as the bright bars cross it.',
+    'Move the projected stripes over the tiled wall. The edge of the spotlight stays fixed even as the bright bars cross it.',
     'A periodic mask multiplies a spotlight footprint in projector coordinates. The shader does not trace a physical blind.',
   ),
   128: study(
@@ -228,16 +228,16 @@ export const lessons: Record<number, Lesson> = {
     'Two membership masks independently assign lamp contributions to the two materials. Shadow casting is outside this receiver test.',
   ),
   130: study(
-    pct('Screen crop', 19),
+    pct('Crop progress', 32),
     ['Sample reach', 10, 420, 248, ' cm'],
-    'Slide the dark screen edge across the luminous window. The patch on the visible floor loses its source before the floor itself is cropped.',
-    'Finite taps of a projected luminous strip contribute to a nearby surface. The crop rejects missing screen samples. No previous frames fill the gap.',
+    'Watch the ring on the desk. White ticks on the monitor mark samples within reach. Crop the monitor away and the cyan spill vanishes even though the ring stays in view.',
+    'The desk gathers color from 32 projected locations on the monitor. Distance and the screen edge limit which samples contribute. The model skips depth reconstruction and frame history.',
   ),
   131: study(
     ['Rays per pixel', 1, 32, 8, ''],
-    ['Window width', 20, 330, 145, ' cm'],
-    'Shrink the emissive window and compare the noisy floor with a high sample count. Nearby pixels can disagree even on a flat receiver.',
-    'Cosine-weighted hemisphere rays intersect a finite window on a vertical wall. The average estimates one diffuse bounce, without denoising.',
+    ['Sunlit width', 20, 330, 145, ' cm'],
+    'Shrink the sunlit patch on the brick wall. Fewer rays find it and the red spill on the floor becomes sparse. Raise the ray count to recover a smoother estimate.',
+    'Cosine-weighted rays from each floor pixel sample the light reflected by sunlit bricks. This estimates one diffuse bounce, with an authored sun pattern and no denoising.',
   ),
   132: study(
     ['Paths per pixel', 1, 24, 7, ''],
@@ -254,19 +254,19 @@ export const lessons: Record<number, Lesson> = {
   135: study(
     ['Blocker offset', 20, 250, 102, ' cm'],
     angle('Normal tilt', 14),
-    'Tilt the long white normal into the blocked sector. Long samples carry more weight than grazing ones even when the exposed arc stays fixed.',
+    'Move the blocker away and watch the dotted sector narrow. Tilt the white normal toward it. Longer spokes carry more weight, so losing those directions lowers visibility most.',
     'A numerical cosine integral over one hemisphere slice separates angular visibility from surface orientation. Full GTAO combines multiple slices and depth searches.',
   ),
   136: study(
     ['Ray radius', 24, 270, 177, ' cm'],
     ['Ray count', 8, 96, 38, ''],
-    'Lengthen the hemisphere traces until they reach the stone. Red ends mark hits. Raise the count to see the estimate settle.',
-    'Cosine-weighted 3D rays are intersected against a sphere. The reported blocked fraction uses a finite radius and no temporal history.',
+    'Lengthen the rays until some reach the stone. Large red dots mark hits. Raise the count and compare the fraction blocked.',
+    'Cosine-weighted rays test a sphere in 3D. A ray that appears to cross it can pass in front or behind. The estimate uses a finite radius and no temporal history.',
   ),
   137: study(
     ['Overhang width', 35, 340, 210, ' cm'],
     ['Probe radius', 8, 79, 64, ' cm'],
-    'Extend the slab over the probes. The nearest clearance limits each green sphere. A red shell marks a probe whose requested radius no longer fits.',
+    'Extend the slab over the probes. A shell that turns red has shrunk to fit. Compare its radius with the pale ring showing the requested size.',
     'A signed box-distance query gives the safe radius at each point. These clearance probes expose a signal used in distance-field occlusion, without a complete cone integral.',
   ),
   138: study(
@@ -290,25 +290,25 @@ export const lessons: Record<number, Lesson> = {
   143: study(
     ['Blocker height', 0, 143, 78, ' cm'],
     ['Emitter width', 10, 210, 130, ' cm'],
-    'Lower the disk toward the floor. The penumbra contracts while the width of the finite light stays constant.',
-    'Uniform area samples on a horizontal emitter cast rays through a circular blocker. The receiver averages the visible fraction without a shadow-map filter.',
+    'Lower the disk until it touches the floor. The lines above converge at each edge and the shadow below sharpens. Lift it and widen the light until the dark core disappears.',
+    'The upper slice traces rays past opposite edges. The floor view below averages visibility across 64 points on a disk emitter. Edge spread can exceed the width of the shadow core.',
   ),
   144: study(
     ['Blocker height', 54, 177, 112, ' cm'],
     ['Ray slope', -7, 23, 6, '°'],
-    'Move the sphere close to the ray. The amber step circles shrink near contact and grow again after a miss.',
+    'Move the sphere close to the ray. Each amber circle reaches the next safe step. At a hit the solid ray stops and the dashed line shows the remaining distance to the lamp.',
     'Each circle uses the exact sphere distance at the current ray point. A small hit tolerance and step cap bound this sphere trace.',
   ),
   145: study(
-    ['Stance', 18, 106, 65, ' cm'],
-    angle('Arm swing', 24),
-    'Spread the feet and swing the arms. Compare the limb proxies with the soft footprints they stamp onto the floor.',
-    'Capsules follow a stylized skeleton. The projected grounding mask uses a height-dependent falloff rather than tracing the character mesh.',
+    ['Foot offset', 18, 106, 65, ' cm'],
+    angle('Arm elevation', -32),
+    'Spread the feet to separate the contact patches. Follow the dashed lines from the wrists. As the arms rise, their shadows weaken and spread while the foot shadows stay put.',
+    'Samples along the arms and legs cast soft footprints that weaken with height. A single wider footprint represents the torso. This proxy mask skips the head and fine mesh detail.',
   ),
   146: study(
     ['Source samples', 1, 36, 9, ''],
     ['Source offset', -158, 158, 66, ' cm'],
-    'Slide the light past the obstacle. Each red segment ends at a blocker. More samples give smaller jumps in the visible fraction.',
-    'A stratified set of rays tests a line emitter against a sphere from one receiver. This is a visibility query, separate from lighting and denoising.',
+    'Slide the light past the obstacle. Each red ray stops at the stone. The white dot above and ring on the floor mark the same receiver. Add samples to smooth the shadow steps.',
+    'Each floor point traces evenly spaced rays to a line emitter. Its brightness represents the fraction that miss the sphere. The upper slice shows only the central query.',
   ),
 }

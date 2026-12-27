@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The newest temporal sample carries a gold ring. Unlike the MSAA diagram, this edge stays fixed while samples accumulate over time.",
-      "version": 1,
-      "fingerprint": "1ae505bcbbf4d9f70548c38bf6edc62d808310f145b60cf8f9ab11746a8c64fc",
+      "reason": "One fixed diagonal receives successively jittered tests, with the newest circled in gold. Eight covered samples out of sixteen yield the displayed 50% blend.",
+      "version": 2,
+      "fingerprint": "7c753ebcb6a3bc27eaa77db1ce288587a96b2722182b6a534520e731a163d71d",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "One frame missed the triangle. With sixteen frames eight samples were covered and the resulting color showed a half contribution.",
+      "reason": "Advancing history adds a circled test point each frame. The fraction follows all accumulated hits on a fixed edge under the stated equal-weight assumption.",
       "version": 1,
-      "fingerprint": "26c7ef1bf784736a2d581bf23cd28b9805b351e5d07bc0070e51c6c279dba47c",
+      "fingerprint": "846b218219690b8d58c9211af66d1d4fab6e94f8149d6a2361dd7547b80a5ccb",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Displaced samples stabilize the thin stripe compared with the single-sample side. Reducing history weight makes the two sides converge.",
-      "version": 1,
-      "fingerprint": "f53b1a805e0ddf5e93c8062a3d623bd0898ba66b582491cae4d1a5aeeb6f8f08",
+      "reason": "With one frame or zero history the two wings match. More phases mix intermediate shades into fixed right-hand cells. The static jitter sequence does not test motion reprojection.",
+      "version": 2,
+      "fingerprint": "1fc3ece5937b274258184da8a54a4d6db05b9b315b50162cd63bc1032c3d23d4",
       "reviewed": "2026-12-27"
     }
   }

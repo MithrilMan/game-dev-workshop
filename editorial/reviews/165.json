@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Approaching sword tips leave a gap. The held contact frame brings them together in silhouette, keeping the burst centred on the tips even at its largest size.",
-      "version": 1,
-      "fingerprint": "def6ee570dff44834f15b982a04eba8e7642f9c34094e07b4d8ed7553630731e",
+      "reason": "The sword tips leave a gap in the approach. At contact the black silhouettes meet on a white field. Scaling the burst keeps its center on the same collision point.",
+      "version": 2,
+      "fingerprint": "e56c87dd5be9273ed63383d266dd8f79401e3d143294fa6cd46147a1a0c1c7e1",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Phone taps and Home/End resized the burst around a stationary contact point. Reset returned to the intermediate burst without playing a flashing sequence.",
+      "reason": "Burst size changes the emphasis at the blade contact point without advancing time. The frozen contact frame and approach reference keep this a styling comparison.",
       "version": 1,
-      "fingerprint": "44df0e34cbe0d14b99590a68a076546c0b80ebbdafcfce79573699393a27bb0a",
+      "fingerprint": "6dbf7d8821413e25a01dee526aa14da59595b3ffaa8a0138d851412261adcf50",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "The before and after poses move the sword and crate around one high-contrast frame. At contact the emphasis control changes the burst from a tiny spot to long spikes.",
-      "version": 1,
-      "fingerprint": "a69d9b13d6faaa93d4a807e3aae71d5181dc45bf67c6527c20b61ebdd70fbd8b",
+      "reason": "Stepping from −2 through +2 isolates the silhouette and burst to frame zero. The gold hit now sits where the blade tip meets the crate face in front view. Emphasis grows the burst on that frame without extending its duration.",
+      "version": 2,
+      "fingerprint": "53103111ceeaeda4118ffd1f7528e105b948edc08adf46590e49103128c8bd12",
       "reviewed": "2026-12-27"
     }
   }

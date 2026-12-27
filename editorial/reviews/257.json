@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The white sample moves with the tile. The striped area marks background without valid previous-frame samples, separate from the cyan motion arrow.",
-      "version": 1,
-      "fingerprint": "4cca1e58e4b58ac4f33cb73f1f261e4552f93b279ece1d9f81c3ed590663e7a4",
+      "reason": "A cyan link follows a point on the moving surface. The newly exposed striped band widens to 62 px, separating reusable history from pixels with no previous view.",
+      "version": 2,
+      "fingerprint": "145e691ed2b474c28f1be70c240462578f3f706063c8124946edf1f44e5fdb15",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At zero no background is revealed. At maximum the tile has moved beyond the old footprint and the newly visible width is capped at 62 pixels.",
+      "reason": "With no displacement there is no newly uncovered strip. Moving farther widens the striped area where carrying history forward would reuse the wrong surface.",
       "version": 1,
-      "fingerprint": "07a2a2fc6c63c37922430a252a9cf2a5596390aa597fa8798edb40cdfea26ef3",
+      "fingerprint": "cf1854abb9f2981a7c3a127bd445cecc99b9b64a84f3c7ee70f0a01c72fbfc4b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Correcting the history offset pulls the old car into place. Increasing travel makes uncorrected errors around the bumper conspicuous.",
-      "version": 1,
-      "fingerprint": "f69effebe66a3b4f93de52cfa9636bc32bcc2263fc891c2b5d2e47501ada4d48",
+      "reason": "Increasing travel reveals two rear lamp positions when history is uncorrected. At full correction they coincide. The example uses known translation and has no visibility rejection.",
+      "version": 2,
+      "fingerprint": "ff4a6ca82785cec449a774efd50d7755420580534b11d708ec9fafdd6973a204",
       "reviewed": "2026-12-27"
     }
   }

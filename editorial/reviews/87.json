@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The smooth circular outline becomes irregular at full amplitude, but the center remains a continuous filled region with no added interior holes.",
-      "version": 1,
-      "fingerprint": "68fa9a9014cc5e776e4c0a428b855ebcb209ee007c7f7db3f250634fcfc11ee5",
+      "reason": "Only the outline changes from circle to notched perimeter. The solid center persists even at maximum amplitude, separating an edge perturbation from overall surface noise.",
+      "version": 2,
+      "fingerprint": "ed3c4203724f14cdf6af55686c697d7d385b2f617813b04eb1c065ff00f55344",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Amplitude controls how deeply cuts enter the circular mask. The bounded radial example explains why this control alone cannot produce detached islands or holes in the center.",
+      "reason": "Amplitude controls excursions around an initially round boundary. Even at maximum the middle stays filled, isolating a change in radius by direction.",
       "version": 1,
-      "fingerprint": "0afe7193573f8400d620807c1d1995c54bc2560e08e41b128a8762123fe6e2fe",
+      "fingerprint": "e1512a7c95242f4323639c5f7cb97dff89d09d0c1c6d6bca15580171f241752d",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "A smooth circular rim acquires deep bites with displacement. More lobes subdivide the edge without producing interior holes.",
-      "version": 1,
-      "fingerprint": "9794490de5c4388b5562ff07024bbc331ae9b27d14ace2e1bdecc9906501c095",
+      "reason": "Both lobe settings gave a circular rim at zero displacement. Increasing displacement produced deeper cuts, with many more narrow peaks at 27 main lobes than at two. Angular waves perturb one continuous contour.",
+      "version": 2,
+      "fingerprint": "d304d594e35dd2ddf2411804b345f91829087c6b19f265081a42a2c32476df78",
       "reviewed": "2026-12-27"
     }
   }

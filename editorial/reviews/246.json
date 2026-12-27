@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Three separate draw labels align with the three lamp assignments. An inactive source has a hollow marker and no downward arrow.",
-      "version": 1,
-      "fingerprint": "9d3d670e57a3d3951df4c7bdafada41ecd8caed873d12951e827f137f37df402",
+      "reason": "The active lamp markers are attached to individual objects. As lights enter the lists, their respective spheres brighten on the matching draws, making per-object shading traceable.",
+      "version": 2,
+      "fingerprint": "63b062ba5958c6d91e1efaf5d88005983f0e13cc3a854349a60f399485ce6d19",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The controls changed from no lamps to three colored responses. Reset restored the pink and cyan lamps with the third sphere still dim.",
+      "reason": "Stepping through the lamp count lights one additional sphere per assignment. One lamp per object keeps the example focused on when shading occurs.",
       "version": 1,
-      "fingerprint": "49f21938ceee37ee1b7f5d5f16477719ec7fc10389dfd2ffcc773aa110ca2f2e",
+      "fingerprint": "0f901ff642145e7dafbf219c7f32248c26e4f2317758e49b6efae406680c29e3",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "As the columns move, different pools reach their surfaces. Adding lights increases the number of potential shading pairs.",
-      "version": 1,
-      "fingerprint": "7fd057494032ab5896b801c50a833fb1b79022f56bc73b4cf5c7d172d40d9196",
+      "reason": "Adding point lights changes the color pools across seven columns. Bringing columns together changes which pools overlap without changing the candidate pair count. This count cannot measure GPU time.",
+      "version": 2,
+      "fingerprint": "69254f6ba6b79d24fd4e441f7e19f1f867703fc18dd135d0ed4b65b41aeac89f",
       "reviewed": "2026-12-27"
     }
   }

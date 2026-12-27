@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Trees of different heights and tints retain the same three tiers of foliage and trunk shape as the single reference mesh.",
-      "version": 1,
-      "fingerprint": "f88fc1f2899cf96901aaaa6594c918c2e5b667f19a27fbd3418f5eab8e8f3b67",
+      "reason": "The mesh count stays at one as the instance count reaches fifteen. Different tint and scale preserve the tiered branch shape of the source tree.",
+      "version": 2,
+      "fingerprint": "75aaf627376a70926b1e97011aef1d392a579266d5de4090e5ec79c59af3e927",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing the candidate count changes the visible population while the same conical tree shape repeats at different scales.",
+      "reason": "Increasing the pool fills additional sites. The readout separates tree population from the two instanced parts, which stay constant as the view rotates.",
       "version": 1,
-      "fingerprint": "be3113c364957ab72fee7adbb6b3159e4a109b3e88622d1531e4099f85993886",
+      "fingerprint": "75790ae9244357cb9275a8e417049a013c7767b17300427d507b3c74c6111823",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "The repeated tiered crowns remain recognizable at several sizes in the 320 px image, illustrating a shared silhouette without claiming a draw-call count.",
       "version": 1,
       "fingerprint": "c75e7976999fbbda4b72821dda6bd1b89f012f60cd367e7360fd94e473f385a3",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Five and 306 accepted trees at the candidate limits still use two batches, one for trunks and one for crowns. Turning the island reveals the depth of the forest. Counts are not measured frame times.",
+      "version": 2,
+      "fingerprint": "a343ef9b686e6480d77c23c49836ef692a21937fa29011fb0c14e0eee85c9cd8",
       "reviewed": "2026-12-27"
     }
   }

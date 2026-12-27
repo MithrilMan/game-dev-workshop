@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "A marked viewport edge terminates the white trace. The cyan continuation reaches an offscreen tree where the first view has no samples.",
-      "version": 1,
-      "fingerprint": "938ff0f136f39e5842b06b9efa04245c81e60ae1468f428b6bb0acedc9f117c6",
+      "reason": "The white screen trace stops at a pink boundary once the tree leaves the visible area. A cyan fallback still reaches it. Both representations agree when the tree fits.",
+      "version": 2,
+      "fingerprint": "c4d0ff8d51ce2baf69733e7571bc64ffb5b50a8ab45251ae7c046ffe1959b0ef",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing view width moves the cutoff along a fixed path. Once the tree is in view the fallback segment disappears, illustrating why scene data matters.",
+      "reason": "Narrowing the view interrupts the screen trace while the auxiliary representation still finds the tree. The control demonstrates the fallback decision alone.",
       "version": 1,
-      "fingerprint": "e3e211c0a29a03ccaa445ebf4ae2df63b26662652111f5ec7df92b39ce9b3280",
+      "fingerprint": "4e5421d7b12f05d7d8cc7e2c4d8f20d5be684524f7ea743f23ed01470811fee5",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Sparse coverage leaves dark stripes in the facing wall. Restoring surface samples extends the red bounce across the gaps.",
-      "version": 1,
-      "fingerprint": "24d9da1aad976939c4b99d8ebac344d9d6e2a2250a2ee22bf5f4e63da0479486",
+      "reason": "Without cached strips the far wall stays dark even beside the red surface. Gold tabs mark which strips can receive red as bounce strength rises. The cache model omits actual traversal.",
+      "version": 2,
+      "fingerprint": "e132d673335033d10823bb41dca3c8ee05e7b420033c634bf2a8961d1fa0746f",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The two stored values remain readable beneath the square and lamp as the displayed brightness changes.",
-      "version": 1,
-      "fingerprint": "a48e069b6e76dd5812869e8a9d7519fc497a5ec63581570001f2b8661de37299",
+      "reason": "Both white subjects look alike at full exposure. Four stops down the clipped lamp darkens with the paper, while the 16.0 HDR source retains a bright core. Stored values remain labeled.",
+      "version": 2,
+      "fingerprint": "5d487e72551f13997c2926ada14d2b9ed333f1419d39e894c5ed0968768d0161",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Reducing exposure by four stops darkens both clipped patches together. The lamp stored at 16 still reaches white, exposing the lost radiance information.",
+      "reason": "At 0 EV both lamps can show a white core. Lowering exposure to −4 EV separates the stored 16 from the clipped 1 while the two paper patches still agree.",
       "version": 1,
-      "fingerprint": "d5573e8970ecb97d93022fcf157ba0e69b9d8b427806cb246b4db0cd445744bc",
+      "fingerprint": "dee85ad94ea8255e399fd123e647d64fbec11addd59e4da0ce4f7d72934e14a7",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "At reduced exposure the clipped left pair stays equally dim. Higher original radiance lets the right lamp remain bright. The output itself stays standard range.",
-      "version": 1,
-      "fingerprint": "6132c6dd20b72d71c001a33f7d8dec066107853e53e93f69ce71d1e616681e87",
+      "reason": "At −2 EV the clipped lamp and reference window dimmed together on the left. Raising lamp radiance kept the right lamp bright at lower exposures. Both skylines share geometry and a standard display, with different clipping order.",
+      "version": 2,
+      "fingerprint": "b06c4cb05ae85d974b222e2ec41c5ac6c540ef3b70426e7c2da812afae2f6654",
       "reviewed": "2026-12-27"
     }
   }

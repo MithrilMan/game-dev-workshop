@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Opposite requested turns place amber points on opposite sides of the fan. The selected cyan clip follows the appropriate curve in each case.",
-      "version": 1,
-      "fingerprint": "859c54cea389fd40af8c953d1dba375d102e046f3ffe253acd6b48061f4c072a",
+      "reason": "At the midpoint the gold request runs straight along clip 3. At the two extremes clips 1 and 5 light up. Continuous steering and discrete clip selection are separate, with pose cost held constant.",
+      "version": 2,
+      "fingerprint": "0ce42bbd708bb6c93148251197eb6febe305a8abdf99aa4c8ef1d71b17c29aa0",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Desired turn changes the selected continuation among a few candidates. The chapter explicitly isolates trajectory matching and identifies pose and velocity features omitted from this view.",
+      "reason": "At the shared midpoint the control reads Straight and the selected path reads Clip 3. Steering to either extreme switches clips in steps. The caption holds the pose cost constant.",
       "version": 1,
-      "fingerprint": "47fd5fa9dde81d5a0a5c5a8a71e8f859ef5873097195065db2f29e07682f8f3f",
+      "fingerprint": "4b7713ee846feaa2019effb595e562a313373de3ccf92f800f0c72ec731cce5a",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Changing the requested angle moves the dotted white path and switches the cyan candidate. Biasing the lead foot also changes the winning clip at a fixed heading.",
-      "version": 1,
-      "fingerprint": "7bcf9d3adb0a95663745c26555cf37ef6d94f67237a95eca172c321f4696be00",
+      "reason": "For a straight requested path the left-foot preference selects the straight clip. Reversing the preference selects the −28° right-foot clip instead. The turn endpoints highlight opposite branches. The search compares only five candidates.",
+      "version": 2,
+      "fingerprint": "80e57d1f41efa7237e7d5d19ada07990efeacbb622a4983857f20e77918685c6",
       "reviewed": "2026-12-27"
     }
   }

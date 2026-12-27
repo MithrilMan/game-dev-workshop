@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The selected row moves from the first to the last frame. Nine color-matched vertices keep their column order while their vertical offsets change.",
-      "version": 1,
-      "fingerprint": "2f4ad7e715e586c937aec9c1e481ea9cea2aafe787c08833e0b6c2611447407c",
+      "reason": "The row outline selects the first, seventh and last frames in the inspected views. A brighter fifth texel corresponds to a higher gold marker. The chart keeps all nine vertices in texture column order.",
+      "version": 2,
+      "fingerprint": "47f07363b2cfcf2611cdae0ee3b0f319fff31b53d07a2237f8804c7398530278",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Advancing Frame moves the highlighted row while each column keeps its vertex. The text explains that the diagram colors identify samples and that real clips need their own encoding.",
+      "reason": "The eight frame stops select different rows of height samples. On frame 5 the dim highlighted texel and its low vertex are readable together at phone width.",
       "version": 1,
-      "fingerprint": "9ee52bde1e6558e9a3cf83ea6d09183afe40f733fc13ef3a1d8cadb2c3358116",
+      "fingerprint": "35e164f602756ff1bb0e80bcc395db04eb8cdf5d687a31b3108fb90961af887f",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Frame changes move the gold trim with the cloth. Setting motion scale to zero flattens every row. Each vertex reads an offset from the same column of a 12-row texture.",
-      "version": 1,
-      "fingerprint": "b5fc25980473a81b22839af5e753ccedd5a5b03cb5cd34006ff4339d651ad2a4",
+      "reason": "Scrubbing rows 0 to 11 moved the selected white vertex on the flag and the marker in the table. At zero scale the table still advanced while the flag stayed flat. Both shaders fetch the same baked offsets, with no cloth simulation.",
+      "version": 2,
+      "fingerprint": "219ec134014bd6b590d7c8063fc7970ae97188e71c238bd4897d37c53935b233",
       "reviewed": "2026-12-27"
     }
   }

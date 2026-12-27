@@ -9,12 +9,12 @@
       "question": "Can a newcomer reason from a visible problem to the mechanism, a decision, a boundary and a concrete example?"
     },
     "diagram": {
-      "version": 1,
+      "version": 2,
       "requires": "diagram",
       "watch": [
         "drawing"
       ],
-      "question": "Does the comparison isolate this technique and stay accurate at the control extremes?"
+      "question": "Can a beginner locate the reference, identify the mechanism and predict what changes? Inspect the rendered labels, visual evidence, fixed conditions and limits at the default and both extremes where adjustable."
     },
     "artwork": {
       "version": 1,
@@ -33,16 +33,16 @@
       "question": "Do the controls teach cause and effect, work on mobile and keyboard, and state what they approximate?"
     },
     "study": {
-      "version": 1,
+      "version": 2,
       "requires": "study",
       "watch": ["model"],
-      "question": "Does the inline Three.js study demonstrate the distinction in this lesson with two useful controls? Check the extremes and the limits of the model."
+      "question": "Does the primary study teach the named mechanism? Inspect the rendered default and both controls at their limits. Identify the visible consequence, the invariant or reference and the boundary of the model."
     },
     "engine": {
-      "version": 1,
+      "version": 2,
       "requires": "engineLab",
       "watch": ["workshop"],
-      "question": "Can the live 3D experiment demonstrate this lesson? Check the named pass, controls, comparison and limits of the implementation."
+      "question": "What feature proves the lesson in the live renderer? Check one variable at a time, reference, isolated signal, limits and failure cases. Test the lesson and studio, saved state, narrow screens and fallback. Record the observed behavior for this specific topic."
     },
     "sources": {
       "version": 1,

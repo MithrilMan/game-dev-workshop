@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The angled boundary cuts through some surviving rings. Visible candidates are counted separately from the twenty original towers.",
-      "version": 1,
-      "fingerprint": "6532e08396c3da3f5df96ba082fab1a7d812fb2900c0adcb4e830554f2a8912a",
+      "reason": "Opening the view wedge increases the included bounds from 12 to 18 of 20. Partly intersecting markers are retained along the edges, clarifying the conservative test.",
+      "version": 2,
+      "fingerprint": "c09e75fa93c271875b0e454f4327f05fb5704192f69e68e829ba1fcfd2304749",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The narrow view retained twelve towers. Widening the cone admitted additional outer towers. Reset reported eighteen retained at 53 degrees.",
+      "reason": "Widening the view admits bounds that straddle a wedge edge. Checking the tower center separately explains why the example tests a circular extent.",
       "version": 1,
-      "fingerprint": "bfbe2d72db0a2dd0235e1779cf493e2d59d258a0c3f2837995669a8b097b8ce1",
+      "fingerprint": "ec0d32f0bf0c440a83144921a5dd7917e2f6aed09c848c661bf6d7a6208d4f16",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Rotating the inspection cone swaps the highlighted towers. Opening the cone admits more towers without moving them.",
-      "version": 1,
-      "fingerprint": "c1759b2f7721c4f66fce9d89ef7c7b54ac694ca272352f936c24a7e3dc0f2913",
+      "reason": "The gold side lines rotate and spread around a fixed eye. Boundary towers remain bright when their bounds still overlap. Only the two side planes are tested in this ground slice.",
+      "version": 2,
+      "fingerprint": "630aec6448038d7509461c256c5a2df78fc526074285e1d4a1e371fec1174d8c",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The same eleven columns connect camera depth to candidate points in the second view. At full radius four squares fall behind the step. The other seven markers remain in open space.",
-      "version": 1,
-      "fingerprint": "f5fe8a933b819d047d4aa19d2b812db4b70bfc4d603f6309b5b14384f3f894f6",
+      "reason": "The depth columns all land on the low floor at minimum radius. The widest neighborhood puts four gold squares behind the first surface, matching the four depth probes that reach the higher step.",
+      "version": 2,
+      "fingerprint": "1359eb3e799c30073db489cccf4f17e1df2254288507a27d242ac4c012c6613e",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Mobile taps and Home/End enlarged the radius from zero blocked candidates to four out of eleven. Reset restored three. The caption notes the omitted depth rejection step.",
+      "reason": "Increasing radius from 20 to 80 px sends four of eleven candidates behind the depth step. The square markers count potential blockers before any distant-depth rejection.",
       "version": 1,
-      "fingerprint": "22ac4420c9eba0ac601e0dd14fbeba60dae469a71ad1d894e8ca7e2b3e5b31b2",
+      "fingerprint": "4146e7d3d4aa7adc96c7c564c239a2c42802ddc4039145e7c5bc35362c5dd527",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "The screen-space visibility signal changed under camera motion after resize. Sample count, radius and strength all affected the estimate from visible depth.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "Four depth taps left grain across the pedestal and in the creases. At 32 the dark lower joint remained with less speckle. Orbit changed the sampled neighborhood. The camera depth cannot supply hidden blockers.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

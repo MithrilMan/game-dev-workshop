@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The decorated door becomes more distinct against the wall, yet only its rectangular perimeter enters the depth result. The painted gem never produces a depth edge.",
-      "version": 1,
-      "fingerprint": "0447a7e1bcf0bc1c375a65908efbc46bfc4c390ec8122069268da8babcecd942",
+      "reason": "At zero depth gap the result explicitly reports no edge. Above the 28 cm cutoff only the door outline appears, even though its painted diamond has a strong color boundary.",
+      "version": 2,
+      "fingerprint": "8cfba750c8b570baf7589e9c9af94a924fc21a1f4bfd32b5d34d427ccc809b94",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Separation moves continuously on the left and triggers the right outline above the example threshold of 28%. This makes the difference between pigment and depth testable.",
+      "reason": "The depth test is strict. A gap of 28 cm yields no contour and 29 cm outlines the door. Changing depth never outlines the painted symbol.",
       "version": 1,
-      "fingerprint": "14a6d3537e5fc5041f6b731c588911cffc402a0d1851ae2554b3cc26e79e9f22",
+      "fingerprint": "9b443ed485b92c5037424ecd03f25c37e0a174c350a18215b605326040cf5e4a",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "Comparison stayed responsive after the canvas re-entered the viewport. The relative depth test preserves the distinction between fine seams and the outer profile.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "Wider spacing thickened the contours around both sides of the blade and merged fine foliage. At zero ink opacity the scene was clean but Isolate still showed the same detected breaks.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

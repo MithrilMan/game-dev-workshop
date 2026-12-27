@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Equal-length spokes distinguish a broad fixture from the central and side lobes of the directional profile.",
-      "version": 1,
-      "fingerprint": "25469445e44e9daff3026a504d57143fbfc062675831692af188eb3a6fe313ff",
+      "reason": "Across both tilt limits the broad fixture has equal spokes. The directional example rotates a longer central beam and its weaker side lobes together. The curves are marked illustrative.",
+      "version": 2,
+      "fingerprint": "724b6eed379fbbda9536a6846c9dc2ce75b90973a6ec64ed7ee509800a4620ba",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Tilting both fixtures rotates the strongest direction without changing any spoke lengths. The lobes illustrate directional intensity rather than a specific lamp measurement.",
+      "reason": "Sweeping from −30° to +30° tilts the long central lobe past the vertical. The equal-length fan provides a comparison for two illustrative angular distributions.",
       "version": 1,
-      "fingerprint": "d95d2b0a4fc94aa9443a4141db4e8927b45d559510aab75957b3e92911af4b56",
+      "fingerprint": "8fab0feeca7ec85d64ca8d5a9eb1bd0136a02aa743274c480af85036fef0cea6",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Tilting the fixtures moves the floor pools. Raising the exponent separates two peaks on the right and narrows the single peak on the left. Both profiles are synthetic.",
-      "version": 1,
-      "fingerprint": "6b350d0e0415e661e33bbcfd5666a8d9b3310de4d4f1e7b8062f3b88452ef4c5",
+      "reason": "Both fixtures and their pools followed tilt. A high exponent separated two narrow lobes on the right while the left retained one peak. The floor reads synthetic angular profiles with distance falloff, without a measured IES file.",
+      "version": 2,
+      "fingerprint": "8d21bbe1c19b6b6ea9d471895a3e35847bcffa15f732e512bc147c19dba9db1c",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both islands keep their footprints while a diagonal shadow breaks up on the coarsest grid and resolves on the finer one.",
-      "version": 1,
-      "fingerprint": "9141f68ce7a7318e1cb7fcb1891c6efb741382cfc6ffcb14d054cee317a24c30",
+      "reason": "The cyan island maps to the diagonal shadow. At four texels per side there are gaps between hits, while the sixteen-wide grid resolves a continuous stripe over the same wall.",
+      "version": 2,
+      "fingerprint": "f4953f540c38fa7934bd9e1d3d3f1b2c750a88661152f16f22340291994be4b2",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing wall resolution from four to sixteen texels per side links the improved shadow outline to a larger sample budget.",
+      "reason": "The cyan wall starts with 16 texels and ends with 256. Comparing the matching diagonal at both settings connects finer shadow coverage to the square texture budget.",
       "version": 1,
-      "fingerprint": "3ccfdbe735c98582b4f31157fddcbf4c458d0a428e801b38c8d2f3a95a4d31c2",
+      "fingerprint": "d237b91e6bc216a2075544d07caf899e0b21209e9c07703676c21f2c46ade25f",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Low map width produces blocky diagonal window edges. More samples resolve the window bars as the projected angle changes. Lighting uses nearest texel sampling.",
-      "version": 1,
-      "fingerprint": "c3033d0412c812c4d255276afbc06bea1eb8626ad880bc26976eef9e31a636ec",
+      "reason": "At the default angle a four-texel map showed two large steps. At 64 texels the four slanted panes separated. Rotating the bake left the sampling grid fixed. Lighting is evaluated at texel centers with nearest filtering.",
+      "version": 2,
+      "fingerprint": "c15056cee8eb0d97d85b4cefb97ea719f935469393d7b780e8826e01a28597a6",
       "reviewed": "2026-12-27"
     }
   }

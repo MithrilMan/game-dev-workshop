@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "For a nearby target the elbow sits on the lower intersection of the two reach circles. At maximum distance the circles touch and both links align with the goal.",
-      "version": 1,
-      "fingerprint": "d75f9c9dff95cf45fa403fe4f30555b7d1115139163d87cb665d8ea9e8d5fb92",
+      "reason": "The cyan elbow initially occupies the lower of two possible circle crossings. Pulling the wrist target to maximum reach leaves a single tangency and a straight arm.",
+      "version": 2,
+      "fingerprint": "abfda32f2800a0b7ef839fa49e6b853a3fc74670eaa40f62ea190de6371edf3c",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving the target with touch and keyboard extended the solved arm without changing the reference wrist. Both end poses and the reset pose kept the solved wrist centred on the target.",
+      "reason": "Extending the target reduces two possible elbow positions to one at full reach. The chosen lower crossing and final tangency explain the solver's branch and reach limit.",
       "version": 1,
-      "fingerprint": "8aec99bb6c9b50e1bf8a392eb25869852aaaa56a92dd3c25668f69680797de6d",
+      "fingerprint": "6fa46fb4c7df996176d944024a01364990aff7dfca14739542beea7f6bfb4613",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Dragging the target horizontally to the far limit leaves a red gap beyond the straightened arm. Changing its height at the default reach bends the elbow to meet it.",
-      "version": 1,
-      "fingerprint": "675735a6f82e910d21ba21865156d8a66df68e61b9740b41367930c6ebafe7f0",
+      "reason": "At Y = 14 cm the straight arm meets X = 147 cm on the dotted arc. At 148 cm it reports a 1 cm miss. Moving the handle above and below that line bends the same pair of links on one chosen elbow branch.",
+      "version": 2,
+      "fingerprint": "07bbd278b18c40fce7fbcada69d6263751a2cc80412b9e7fbdab2bb68ad5bc8b",
       "reviewed": "2026-12-27"
     }
   }

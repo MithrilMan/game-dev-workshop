@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The damage boundary and outside character stay fixed. The inner fill starts empty, reaches half radius midway and covers the marked region at impact.",
-      "version": 1,
-      "fingerprint": "179399d7d30aa734d69a28f8e9add59380f757517239e52f128e63e934d5e1f5",
+      "reason": "The filled warning starts empty and reaches the red perimeter at impact. The cyan actor remains beyond that fixed perimeter, separating danger area from elapsed warning time.",
+      "version": 2,
+      "fingerprint": "6f1d0e4ce5b5848c9934441b5f8054f84b361dc8fa41b5d34fba4c7312d7f04b",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Countdown fills a fixed danger boundary. The staging exercise distinguishes the location of the hit from the time and visibility a player needs to react.",
+      "reason": "Elapsed warning time grows the fill up to the Impact setting. The outside actor remains safe throughout because the rim already defines the final area.",
       "version": 1,
-      "fingerprint": "60f44bef27cb6bcd6c1a06575bbe09e2aeea1273195ee0b87d23c3c693451a14",
+      "fingerprint": "e11ec215ec38e184dada0fc0bf48037fc084bcd2241273bf8eb62c8ce5ca7597",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The inner gold ring reaches the red boundary at the end of the countdown. Moving the pawn outside changes its base ring from red to cyan.",
-      "version": 1,
-      "fingerprint": "45a080405fb9853050f5e72374c9c744576b8184128def9e347af4e66d56adab",
+      "reason": "The expanding ring almost meets the red edge at 999 ms. At 1000 ms the strike appears. A player center at 148 cm is inside and at 149 cm is clear even though the body overlaps the boundary. This test ignores player radius.",
+      "version": 2,
+      "fingerprint": "c57bb7f7e40d73ec9dbdfd4e7491860a7a5f67eb3ebf385ba857411fae7cb693",
       "reviewed": "2026-12-27"
     }
   }

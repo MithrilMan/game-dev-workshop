@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Brush radius broadens a narrow peak in the highlighted row while the crest height and distant flat segments stay fixed. Neighboring contour lines remain distinct.",
-      "version": 1,
-      "fingerprint": "9cee714a87210bc9efa7b6293ee2f13101fadfe6f0ac931b8e94470709ea03ee",
+      "reason": "The gold row peaks at the same height under narrow and broad brushes. At the wide setting a much longer stretch of each neighboring row rises with the crest.",
+      "version": 2,
+      "fingerprint": "31564a0345b53b2ccc534aee2e211bcc79e1b50f6429e5d6d032634a4567cc18",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Brush radius moves the shoulders of the ridge while preserving its crest. The lesson separates this single falloff profile from mesh resolution and the brush's weight curve.",
+      "reason": "The brush radius is defined at half height. Going from 8 to 27 px widens the gold profile while leaving its crest level, separating reach from stroke strength.",
       "version": 1,
-      "fingerprint": "b334677dd8c6ff6b790853a7b690a3cbf7550aaad9ebd1f64b4f3bf748f2ae5e",
+      "fingerprint": "61bd76445dc48f446817bab5558e1d4bcedca6b9f10378d88f58a41d1c814265",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Brush radius changes how many contour lines bend. Reversing the displacement changes the raised clay peak into a depression within the same ring.",
-      "version": 1,
-      "fingerprint": "b33f518eb889310c3e90f73086450580cff6925cdb0a5e8b2a25f03defe36410",
+      "reason": "Widening the turquoise ring from 23 to 170 mm bends more parallel lines. Reversing the stroke replaces the peak with a hollow and leaves distant lines straight. The tablet has fixed tessellation.",
+      "version": 2,
+      "fingerprint": "bfe3c3f6316b8532612fbb065ff35dd282bdce2c0e9dd59f394204f8dc950ebe",
       "reviewed": "2026-12-27"
     }
   }

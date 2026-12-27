@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The marker crosses overlapping boxes. The sphere takes the warm and cool probe colors at opposite ends and a mixture in the overlap.",
-      "version": 1,
-      "fingerprint": "a5adc0fc9e87ef4bff4d37a84add6bd68a1323ba21a12dd525e6cd3b99745186",
+      "reason": "Beyond either box overlap the sphere uses a single probe. Inside the overlap at the default position, the displayed shares read 7% warm and 93% cool, consistent with the marker near the cool end.",
+      "version": 2,
+      "fingerprint": "51452a6602c921a8660974784de574b7653cf8948f8369a52f997ea48a9e6120",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Sliding across the doorway reveals the span of the two-probe blend. The window and chair example explains why a wider color transition cannot repair local parallax.",
+      "reason": "The halfway position reads 50% warm and 50% cool on mobile. Moving beyond either side of the overlap gives a single room color in this two-probe blend.",
       "version": 1,
-      "fingerprint": "82c53b1564fabd6db7cf9792f329665575443009fe92aa27814a70b239a07c72",
+      "fingerprint": "5614cbdf4e2ece303805920e6b3efce6cf11d99f5216bedf4e8e460d938f6bca",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The sphere changes from a cool to a warm reflection at the doorway. Broad overlap retains portions of both windows, exposing the limitation of linear probe blending.",
-      "version": 1,
-      "fingerprint": "aa7d5c07eee7584564fcbdd18ab09cf2007e3f78e4a16641d7bd50496ec72d0d",
+      "reason": "Moving across a 10 cm overlap gave the blue room at −6 cm, both windows at the center and the copper room at +6 cm. Widening the blend let both appear farther from the doorway. Two environment samples are interpolated.",
+      "version": 2,
+      "fingerprint": "8e6ece3c0793c6004b6f115203fb5e1528e6b990142b856f9436bc731061598a",
       "reviewed": "2026-12-27"
     }
   }

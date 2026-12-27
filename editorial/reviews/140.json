@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At the raised blocker the stored distance for B reads 3 m against the wall at 6 m. Lowering it restores 6 m in both panels. A remains lit throughout. Checked the enlarged and narrow views.",
-      "version": 1,
-      "fingerprint": "22f7501cf03642d1a7aff6bec4fd1f766fa0cc11f756f33ad84d2b38f3d30d4f",
+      "reason": "The rising blocker changes the first hit for B from 6 m to 3 m. The second panel compares that value to the 6 m wall and marks B in shadow while A stays lit.",
+      "version": 2,
+      "fingerprint": "140577363c6a77b4e9777417119b057a52e94475ce169abecb6568433bf05cfa",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The height control changes both the first hit and the lit or shadowed result for B. Escape preserves the setting. The secondary model also responds to map level and sun angle at both widths.",
+      "reason": "The small map breaks the roof shadow into coarse steps. Increasing map level refines those steps on the same slab while sun angle moves the footprint.",
       "version": 1,
-      "fingerprint": "cd5c45b0c6d6a54ee6f853819bc2c08a46051adbc36d0ecf5c7f4d2f02a4f8fd",
+      "fingerprint": "9fe6f9e2529fd8450b5f3ced7ede80bf97ceb8301abe4bcf4a1f3bc9dc545744",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Map level, azimuth and filter radius each changed the offline frame. The resized attenuation signal removes surface colors so the paving shadow can be inspected.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "The sun view showed large square texels at 64 by 64 and finer silhouettes at 2048 by 2048. Rotating the sun turned the map. The scene showed stair steps along the shadow across the plinth. Light map estimates depth through comparisons at texel centers.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

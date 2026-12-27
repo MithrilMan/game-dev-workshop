@@ -32,16 +32,16 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Retested birth rate, lifetime, wind and the secondary lab under reduced motion in both layouts after the header change. Announcement timing remains untested.",
+      "reason": "At both widths the keyboard reached 0 to 400 births and the wind limits. In the separate effect lab it reached both emission and lifetime limits under reduced motion. Spoken updates remain untested.",
       "version": 1,
-      "fingerprint": "200eefb76dcaf18541804e18a51d3b17761c7e30fd089d4c246685e348f2375c",
+      "fingerprint": "a40c5f1eb5e72162774070a895cce019ef5f1250b85373a9f2f2149029bdd3f0",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "The paused spark field still responded to birth rate, lifetime and wind after resizing. The isolated emission view changed with the camera under reduced motion.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "With motion paused at 2.9 seconds lifetime, zero rate produced an empty isolated frame and 400 births per second gave 1160 sparks. Wind moved the upper trail farther than the new births. The vertex shader evaluates paths without collisions.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

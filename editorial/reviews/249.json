@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Equal incoming directions strike three facets with matching normals. The outgoing gold arrows mirror them about those normals, unlike the neighboring tilted facets.",
-      "version": 1,
-      "fingerprint": "5708e9d26d2810cd6aacd1fda144b31708d850dd928462bfb822bb1226930786",
+      "reason": "Five parallel incident rays hit facets that start level. Opposite tilts send the gold reflections in different directions, illustrating a rough surface through individual mirror reflections.",
+      "version": 2,
+      "fingerprint": "14db0df48e3bdebdafbd3c13492c81dcca71a91ff84826935962c5cd56b2c77a",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The painted diffuse piece becomes reflective metal at full metalness. The fixed reference separates the material change from a lighting change.",
+      "reason": "The supplementary sample changes how the orange body reflects its environment. A full metallic response shows distinct room highlights, which move with light rotation. This view isolates material response from the larger scene.",
       "version": 1,
-      "fingerprint": "5a1b713d709e3f278cbc59da168cea0b72031cffca0e49a2981d2729c1a4eff3",
+      "fingerprint": "0bd4d662327480d7605a63d579556cb47c4355b4de0c4a36656dcf68bd72186e",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Compare retained the original fittings beside the adjusted physical material after exit and re-entry. The room-only pass exposes the indirect response.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "With Metalness at one and Roughness at 0.03 the sphere reflected bright panels against dark room shapes. Orbiting shifted the panels. The guard responded to the same controls on its flatter faces. Both samples use the same local shading model.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

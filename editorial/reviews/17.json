@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero height both figures are fully visible. At greater heights the cyan overlay stops at the wall edge and the exposed head keeps its color.",
-      "version": 1,
-      "fingerprint": "4c630ec628e326a0b5b9f9f428746607852755d544bf53c0c45ea9a182b952b6",
+      "reason": "The unoccluded figures match at zero cover. With the raised wall the cyan fill aligns with the top row of bricks and still includes the forearms and feet. The visible head stays violet.",
+      "version": 2,
+      "fingerprint": "2a908cb0c7c727d817f670f493924836505023ea6ebdd3c30192119a6028972e",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Raising cover progressively hides the ally and selects the corresponding lower fragments for highlighting. A clipped overlay illustrates the result of a depth comparison.",
+      "reason": "Increasing cover from 0 to 79 px raises the cyan cutoff exactly with the wall. The exposed head retains its original color in this single-layer occlusion example.",
       "version": 1,
-      "fingerprint": "b8866aa37944e7209b80c39fc9d4dfd662ea4b5d9ab94c9083a6e14af8b65a67",
+      "fingerprint": "7faab9138e3a5d9dab19fa0846de88c6531c392dd5989c4caf4946c4776c29ae",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "The isolated hidden sword moved under orbit after resizing. The depth margin changed a small localized set of pixels, as expected for this occluded selection.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "The planter hides most of the blade but leaves the pommel exposed. Only the hidden fragments turn white in Isolate. Orbiting right reduces that mask, an 8 m margin clears it, and changing stripe spacing affects the overlay alone.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

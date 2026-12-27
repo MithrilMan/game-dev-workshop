@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The chain of colored ghosts switches sides as the source moves from the far left to the far right. The center remains on the chain in both cases.",
-      "version": 1,
-      "fingerprint": "50a2f27b9048e27a0486cbfd1a905273185405fe48859fe4cc45af25955f29b9",
+      "reason": "The source, image center and faint ghosts lie on a shared line. The farther ghosts shift opposite the source, making their optical relationship evident.",
+      "version": 2,
+      "fingerprint": "456c2c0cd84965a6d9be4bb2f4528726c1f9545e16a09859cb060fd2f2e6204e",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Source position carries the lens ghosts across the opposite side of the image. The lesson identifies the center-line approximation and separately describes the visibility test needed behind a pillar.",
+      "reason": "Sweeping the source past the center reverses the far ghost’s side. The center guide makes the simplified alignment predictable.",
       "version": 1,
-      "fingerprint": "55f93eccc78e7f8fac2e792d6b061ee7dbca03af55fa48018f6e384c54d3c7f1",
+      "fingerprint": "cb45b4159c8079d2f2381722c386974d3af66057af455cac2724979f85a270e4",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Moving the source carries the ghosts through the center, with the opposite ghost moving against the sun. Raising the response makes the chain clearer.",
-      "version": 1,
-      "fingerprint": "368a4324c791fc92401b91ea0c6107ffdf67b18b3cf6fd635fb2c208113be4ff",
+      "reason": "As the sun crosses the frame the colored disks line up through the center on different diagonals. At zero intensity only the source remains. The disks are authored ghosts, independent of lens geometry.",
+      "version": 2,
+      "fingerprint": "f6e6c512882165d0526c5f5653fc2c07aeab7dc015a29bb45bec557bb52515e4",
       "reviewed": "2026-12-27"
     }
   }

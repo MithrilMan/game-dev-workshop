@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The leaning arrows alternate direction along the surface as phase advances. Their bases stay on the same level line as the upright reference normals.",
-      "version": 1,
-      "fingerprint": "ad88a6d986e2e5e11bb6305598b85e6f057c458bf1cf777ff9f9324a0f679c9a",
+      "reason": "The flat reference yields one continuous light level. The brightest cells in the second strip travel with normals tilted toward the upper left light even though every normal starts on a level surface.",
+      "version": 2,
+      "fingerprint": "51e866fb27e8798579493b386c949aaab941c3d6fb67439faf33eebdbed2e1a6",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing Wave phase swings each exaggerated direction around a fixed base. The wake example identifies which visible motion would still need displacement.",
+      "reason": "At 135 degrees the brightest patches sit below arrows facing the light. Phase moves that pattern while the baseline stays level, separating shading from actual wave height.",
       "version": 1,
-      "fingerprint": "d8cf166bb3c504ff6b14da83393a0055474a22a0258c7f09cc916b1074ab5bc7",
+      "fingerprint": "8de20b273cf94c74a0c5e9adea7bf110fa6ce4456ddda5a0b483c28f081a1b13",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Changing phase moves the concentric glints. Zero slope removes them and leaves the pool rim straight. Only the lighting normal moves.",
-      "version": 1,
-      "fingerprint": "cb9406c01a5313c56fd4b97bc67be5c2f4a8b3ec7e7a7f216a96e564fafc40a3",
+      "reason": "Phase moved the rings of glints without disturbing the brass border. With slope amplitude at zero, opposite phase settings showed the same flat pool. The shader changes lighting normals only.",
+      "version": 2,
+      "fingerprint": "719f8e8e201d69dbd1009545e2ae38411ffaa1a43cb21fe52154d431c3293808",
       "reviewed": "2026-12-27"
     }
   }

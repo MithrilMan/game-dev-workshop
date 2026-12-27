@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "With both views aligned the tree has a complete reflection. Lowering the white frame removes the crown and then the remaining reflection while the water stays in view.",
-      "version": 1,
-      "fingerprint": "c1271671837afd52f6f1c2bda31aa08fbe8c33dc30e26ab3b72ac0c9205de28e",
+      "reason": "As the white viewport moves down, the reflected crown disappears before the trunk. At the final position water is still inside the frame but none of the tree is available to reflect.",
+      "version": 2,
+      "fingerprint": "dccc7ea745898ba0de6f524bd6ede543daa4a41d50863256a2fba7073058c1db",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Panning down removes the tree from the view before the water leaves it. The loss of reflection distinguishes missing screen data from an intersection a finer search could recover.",
+      "reason": "Panning changes which tree pixels remain inside the frame. The final loss of the reflection with the water still visible demonstrates the screen data limit directly.",
       "version": 1,
-      "fingerprint": "19c12548d6987d9ffc12e5894a7f31fb878d77fbee72baf1ee432df65bd421fd",
+      "fingerprint": "b35c13fb477885a91765d927e1e2a8f7e1704430a7e5321ed8b7c8be17663fda",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "A crop removes the upper sail and the corresponding reflection. Choppier water perturbs the surviving sample but cannot restore the missing source. This test isolates screen bounds.",
-      "version": 1,
-      "fingerprint": "ce514f6a251d1d6f7a4fb74ce578def3dfb7c428493198abee2e93768553ddec",
+      "reason": "The sail tips disappeared from the reflection as the crop crossed them. Full crop left water with no boat. Increasing chop distorted the remaining samples without restoring the missing sail. This isolates screen bounds without a depth march.",
+      "version": 2,
+      "fingerprint": "884dfba9a2bcf201d47a07cc518872ade448f5d4f32b481bd6b27386a2c54be2",
       "reviewed": "2026-12-27"
     }
   }

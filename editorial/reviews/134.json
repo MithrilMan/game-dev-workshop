@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The far ridge sets a 30 degree horizon when the near ridge subtends 17 degrees. Raising the near ridge makes its 54 degree direction win, shown by the angular sector from the same origin.",
-      "version": 1,
-      "fingerprint": "0020e554b8fa7f5e8372bb9fbcc74aef2a4a54db5c51a4580383a848ec33698b",
+      "reason": "The distant crest initially wins at 30 degrees. At maximum the lower but closer peak subtends 54 degrees and the gold horizon ray touches it instead.",
+      "version": 2,
+      "fingerprint": "6e24f36112ad39f7e9112c5256b192657d2580890e042709dca7337ef4b172fe",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The nearer peak crossed the far horizon with taps and Home/End at 320 px. The winning ridge and angle changed together and reset restored the intermediate height.",
+      "reason": "Raising the near ridge changes the winning horizon from the far 30° slope to the nearer 54° slope. The comparison is confined to the indicated depth slice.",
       "version": 1,
-      "fingerprint": "966c34334e6bb494a0c4101e55f8296c93d834364d95e7c2b2c917f57a8ddb3a",
+      "fingerprint": "e1f6767f84867fe443d74b1b56cd02864b61c5856715adc64e6c21f4870a1bb0",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The gold horizon changes from the far ridge to the near one when its elevation angle wins. Both heights vary independently in the same profile.",
-      "version": 1,
-      "fingerprint": "801ec1e1c5f52a2a5ba62679f2d4d1318b356294dcd510da302c63f341a56d2d",
+      "reason": "With the far ridge at 174 cm, lifting the near ridge from 81 to 82 cm switched the gold horizon from far to near. Raising the distant peak could reverse the choice. This compares elevations along a single direction.",
+      "version": 2,
+      "fingerprint": "b71ae7752ab22186a0ea0c924faacb4102fd78866bc7a2994859f9218541c4a5",
       "reviewed": "2026-12-27"
     }
   }

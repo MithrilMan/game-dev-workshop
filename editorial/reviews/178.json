@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Moving the amber seed toward the center shifts its shared borders. The other seed markers stay fixed and the colored cells track their nearest samples.",
-      "version": 1,
-      "fingerprint": "79372de2eeb2296a4de060a29be4363109fc3009f50557871d680a2ca89f9cf4",
+      "reason": "The white ring initially belongs to the cyan seed. When the moving gold seed becomes closer, the highlighted distance segment changes direction and the matching cell changes to gold.",
+      "version": 2,
+      "fingerprint": "dff5bc118650b806860362f6bd08db950263bf75bbfb578b0db9707da2812294",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Seed position shifts boundaries and can abruptly change the owner of a fixed cell. The perpendicular bisector example explains the nearest-distance rule and incomplete searches.",
+      "reason": "At half travel the white probe is still cyan on the phone view. Continuing toward it switches both the winning distance and cell color. The caption identifies discrete grid samples.",
       "version": 1,
-      "fingerprint": "3bb2201ff8e33e3158755052b84fb53c832631b5e78901a30a798b8139163d19",
+      "fingerprint": "79a922dba18ac213ebecf723c39d359c268da7b1d0feb68ebf1dc13da76e8daf",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The orange seed moves with its cell and shifts the nearby bright seams. Greater crack width spreads cyan across the borders without moving the sites.",
-      "version": 1,
-      "fingerprint": "222671d54eebefecc69c5c6097c3c39e7a9464bac2fc347108dd25ee3ce490b9",
+      "reason": "Moving the gold site across the field switches which neighboring cells share its edges. Widening the bright seams leaves all twelve sites in place. The seam follows the gap between the two shortest distances, so its screen width varies.",
+      "version": 2,
+      "fingerprint": "c759c947d7724d65079557756d9f199464cfe73fd4317992a6cf2f27d02bf69a",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero alpha the result was sky. At full alpha the upper right sample stayed outside the triangle, leaving three of four green. The partial mask and its resolved swatch agreed at intermediate values.",
-      "version": 1,
-      "fingerprint": "2303c70cc34caea51ca76a74a4c11d952aef92d7e6d5d64474f080b1ebd192fc",
+      "reason": "The four positions reveal the intersection of geometric and alpha coverage. Zero shows only sky, while the missing upper-right sample limits even fully opaque coverage to three of four.",
+      "version": 2,
+      "fingerprint": "6e34677e91413496828ef4ab9adb420e4fb41112542f4c6364c8d2bd9fcbd06c",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,16 +25,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Played, paused, stepped the leaf and reset with the keyboard. Restored a copied 0.01 px, 8× link and the zero-alpha diagram offline. The studio opened lesson 289 and the no-WebGL run switched to simulated coverage.",
+      "reason": "The coverage sketch caps the visible count at the three geometrically covered positions. The leaf control changes which edge crosses the gold pixel. Sample buttons reported GPU resolve at 2×, 4× and 8× in the tested browser.",
       "version": 1,
-      "fingerprint": "cff5c00162cd64c40a34e0262296801a65cb9e91e8f1636c1102ed7de26e817f",
+      "fingerprint": "65f84b3b295790f5b0daeae3287dd1442e0bc6e4594b926f58a85038a1cb61c7",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Chrome reported 2×, 4× and 8× multisample targets. At a 0.50 px shift the 4× resolve showed 50% leaf against a 0% cutoff. At 8× the tip rose from 0% to 87% across the slider. The diagram is labelled as a model.",
-      "version": 1,
-      "fingerprint": "93c5dcf27663c911d267a848af1cb9df0819b7be1f209b9c0db133e3f0b287b9",
+      "reason": "At a half-pixel shift the gold sample read alpha 0.47. Cutoff left sky while 4× resolved 50% leaf. The 2× and 8× selectors changed the sample display. The dots are a prediction, distinct from the measured resolve.",
+      "version": 2,
+      "fingerprint": "ecef930dabd3965b350498a88530d231267c31fc62f3ac0e0f744b164d76ac86",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -46,9 +46,9 @@
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Checked the study at 320 and 1440 px, both themes, reduced motion and keyboard operation. Motion starts paused. Text gives the two leaf percentages, alpha, mode and count. The diagram has a numeric readout and the illustration has descriptive alt text.",
+      "reason": "At 320 and 1440 px the fern responded to Leaf shift under reduced motion. The readout reached alpha 0.94 at 4×. The separate Filtered alpha control reached 100% and the diagram reported three of four samples.",
       "version": 1,
-      "fingerprint": "7f8877b038df2715601c248d03dbfba4bc95869fd9de45d1f5e97d45d0dc64fa",
+      "fingerprint": "63e1a85b865262eddf8f496b5558c24fb3cdcb22afb3b73a130e55f31a3f518b",
       "reviewed": "2026-12-27"
     }
   }

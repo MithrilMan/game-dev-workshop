@@ -76,9 +76,11 @@ function thrower({ root, a, b }: Study) {
   cuboid(root, v(-1.8, -1.34), 2, 0.05, 0.4, ocean)
   return a <= 8
     ? 'Wind-up · frame ' + a
-    : a <= 13
+    : a < 13
       ? 'Forward swing · frame ' + a
-      : 'Released · ' + (a - 13) + ' frames in flight'
+      : a === 13
+        ? 'Release · frame 13'
+        : 'In flight · frame ' + a
 }
 function warning({ root, a, b }: Study) {
   const arena = group(root, v(-0.58, -0.16))
@@ -118,12 +120,12 @@ function warning({ root, a, b }: Study) {
   sphere(hero, v(0, 0.815), 0.166, aqua)
   cuboid(hero, v(0, 0.86, 0.127), 0.27, 0.065, 0.09, ink)
   ring(hero, v(0, 0.059), 0.294, 0.037, glow(hit ? coral : aqua)).rotation.x = PI / 2
-  if (a === 1000) stick(arena, v(), v(0, 1.8), radius, glow(coral, 0.3))
+  if (a === 1000) stick(arena, v(), v(0, 1.04), radius, glow(coral, 0.3))
   return 1000 - a + ' ms to impact · ' + (hit ? 'inside danger zone' : 'clear of impact')
 }
 function strike({ root, a, b }: Study) {
   const impact = a === 0
-  const focal = v(0.42, 0.01)
+  const focal = v(0.77, 0.04)
   if (impact) plane(root, v(0, 0, -1), 6.6, 3.3, glow(snow))
   const fill = impact ? glow(ink) : ocean
   const edge = impact ? glow(ink) : glow(coral)
@@ -134,9 +136,9 @@ function strike({ root, a, b }: Study) {
     cuboid(enemy, v(0, s * 0.62, 0.34), 1.48, 0.16, 0.24, edge)
     cuboid(enemy, v(s * 0.59, 0, 0.37), 0.125, 1.46, 0.21, edge)
   }
-  const blade = group(root, focal.clone().add(v(-abs(a) * 0.67, 0)))
+  const blade = group(root, focal.clone().add(v(-0.41 - abs(a) * 0.67, 0)))
   blade.rotation.z = 0.14 * a
-  stick(blade, v(-2.51), v(-1.56), 0.084, amber)
+  stick(blade, v(-2.28), v(-1.56), 0.084, impact ? glow(ink) : amber)
   cuboid(blade, v(-1.55), 0.107, 0.79, 0.19, fill)
   cuboid(blade, v(-0.94), 1.21, 0.32, 0.115, impact ? glow(ink) : snow)
   stick(blade, v(-0.4), v(0.41), 0.18, impact ? glow(ink) : aqua, 0.01)
@@ -184,11 +186,18 @@ function beam({ root, a, b }: Study) {
   for (const s of [1, -1])
     line(
       root,
-      pts.map((p, i) => p.clone().add(v(0, s * 0.103 * sin(7 * i) * sin((i * PI) / 24), 0))),
+      pts.map((p, i) => p.clone().add(v(0, s * b * 0.00155 * sin(7 * i) * sin((i * PI) / 24), 0))),
       0.011,
       glow(s === 1 ? violet : skyTone, 0.8),
     )
-  return 'Socket separation · ' + left.position.distanceTo(right.position).toFixed(2) + ' m'
+  const length = pts.slice(1).reduce((sum, p, i) => sum + p.distanceTo(pts[i]), 0)
+  return (
+    'Socket gap ' +
+    left.position.distanceTo(right.position).toFixed(2) +
+    ' m · sampled path ' +
+    length.toFixed(2) +
+    ' m'
+  )
 }
 const skyTone = 0x5ca7ff
 function ribbon({ root, a, b }: Study) {

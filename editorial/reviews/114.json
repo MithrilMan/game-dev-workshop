@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At the widest source each pair of limiting rays meets a marked blocker edge. The partial shadow spans their endpoints and narrows for the small source.",
-      "version": 1,
-      "fingerprint": "ed88ccfdf5320358a004c8d21f0d432cab9253eb12398c4623b9a7cdb62d682c",
+      "reason": "The point gives one sharp transition per side. Widening the panel separates the rays skimming each blocker edge, and the partial shadow fills the distance between their floor intersections.",
+      "version": 2,
+      "fingerprint": "f033d8191cd48921c3457f94f281e99d5112b584b3a2cc589784883a9bd6cad6",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Emitter size moves the limiting ray endpoints apart on the table. The chapter explains partial visibility and how blocker distance can also change the transition.",
+      "reason": "Changing emitter width from 6% to 96% of the blocker spreads the two grazing rays apart at the floor. Their landing points bound the partial shadow in this cross-section.",
       "version": 1,
-      "fingerprint": "c796ebf34c926f4a8fc2d030798e08e3ac20a16785f0d9e432dd6d61dc7d255e",
+      "fingerprint": "454a9f06f7ddac52a3d9129fd4cabc396124529b97697775541c2ad1e7411600",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Filter radius changed the resized paving comparison and the attenuation view remained available. The filter footprint is fixed rather than driven by blocker distance.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "A point source left a crisp circular shadow on the plate. A disk of radius 1.6 m softened the edge at the same gap. Lifting the ball broadened the penumbra, and moving the light switched the shadow side. The 64 visibility tests affect the plate alone.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

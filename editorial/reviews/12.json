@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Against a fixed soft catchlight the four-point glint grows from a small sparkle to a bold graphic mark spanning the iris.",
-      "version": 1,
-      "fingerprint": "bea5e72ea831e5cf105a174c2b0521177c97c670b1bcde3caec6aa4cfa2008e9",
+      "reason": "A compact star grows across the pupil in place of a soft spot at the same location. The eye outline and iris diameter stay fixed.",
+      "version": 2,
+      "fingerprint": "68f87cc44887a01c845e8e91e57022dc8cb8f81c3829dcb8844e98a52376d99f",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Varying a four-point glint against a stable pupil demonstrates the balance between a readable symbol and an unobstructed eye. The portrait comparison makes scale part of that judgment.",
+      "reason": "Glint height runs from 19 to 43 px, so even the minimum keeps a small sparkle. The fixed soft spot gives a reference for judging the graphic treatment.",
       "version": 1,
-      "fingerprint": "4cbdc2edadc9fe2201a394c1688b728c84951143073c8d4577c302d02e1fb45c",
+      "fingerprint": "caa06de5e4f3e3ad51e7cd25f3abf8dbd8d8be82e40691d8137dc6aff3eb8795",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Both catchlights follow the angle control across the irises. At full shape strength only the right reflection develops a four-point star.",
-      "version": 1,
-      "fingerprint": "f61d01d07715335440c1b58ba9581312c5ed8cb9b9b0a04659a334344a567a0c",
+      "reason": "At zero star strength both irises show the same soft spot. Only the right gains four points at full strength. Changing angle moves both marks together in eye coordinates, independent of physical reflection.",
+      "version": 2,
+      "fingerprint": "60328ee42678535c78b8a84da8b7c4612e7b1cded4342ada30e0c2ebd62cb642",
       "reviewed": "2026-12-27"
     }
   }

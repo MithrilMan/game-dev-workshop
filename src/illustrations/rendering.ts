@@ -115,7 +115,7 @@ export const rendering: Plates = {
   289: pic(
     'Triangle and alpha',
     'Surviving samples and resolve',
-    'Follow the same four positions. The triangle misses the upper right dot. Alpha selects gold dots. Only shared positions turn green, leaving sky in the other samples. The model uses a fixed order.',
+    'Match the four positions. A sample survives only if the triangle covers it in white and alpha selects it in gold. Even at full alpha the upper right point lies outside the triangle. This model fixes the sample order.',
     (right, p) => {
       const positions = [
         [26, 22],
@@ -132,7 +132,7 @@ export const rendering: Plates = {
           x,
           12,
           rect(0, 0, 96, 96, B, 7) +
-          (kind === 'triangle' ? solid('M0 0H40L96 74V96H0Z', '#36467b') : '') +
+            (kind === 'triangle' ? solid('M0 0H40L96 74V96H0Z', '#36467b') : '') +
             positions
               .map(([u, v], i) => {
                 const on = (kind === 'alpha' || i !== 1) && (kind === 'triangle' || i < count)
@@ -165,7 +165,7 @@ export const rendering: Plates = {
   246: pic(
     'Local light assignment',
     'Shade each surface',
-    'Each lamp reaches one sphere here. Switch the lamps on in sequence and follow the arrows. The draw for each object evaluates its lights and writes the shaded color.',
+    'Switch on one lamp at a time. Here each reaches one sphere. Each draw uses its assigned light while drawing the surface, so it can write the finished color immediately.',
     (b, p) =>
       loop(3, (i) => {
         const x = 46 + i * 74,
@@ -173,7 +173,7 @@ export const rendering: Plates = {
           c = [P, C, O][i]
         return (
           (on ? lamp(x, 19, 6, c) + arrow(x, 31, x, 52, c) : dot(x, 19, 6, S, 1)) +
-          sphere(x, 82, 27, b ? (on ? c : D) : S) +
+          (b && on ? sphere(x, 82, 27, c) : dot(x, 82, 27, b ? D : S)) +
           text(x, 128, b ? 'Draw ' + (i + 1) : on ? 'Light ' + (i + 1) : 'Off', on ? c : W)
         )
       }),
@@ -183,7 +183,7 @@ export const rendering: Plates = {
   247: pic(
     'Record visible surfaces',
     'Light from the buffers',
-    'The three buffers at left survive a change in lighting. Follow their thumbnails into the lighting pass. Vary the intensity and compare the finished pixel colors with the unchanged inputs.',
+    'Vary the lamp. The geometry pass stores color, normal and depth once. The arrows show the lighting pass reading them to produce a new result from the same surfaces.',
     (b, p) => {
       const sample = (i: number, x: number, y: number, r: number) =>
         i === 1
@@ -193,8 +193,9 @@ export const rendering: Plates = {
             : loop(12, (j) => dot(x, y, r * (1 - j / 12), color(0.42 + j * 0.04)))
       return b
         ? loop(3, (i) => sample(i, 32, 28 + i * 42, 17) + arrow(56, 28 + i * 42, 111, 70, [V, C, W][i])) +
-            lamp(165, 15, 3 + 5 * p) +
-            alpha(0.12 + 0.88 * p, sphere(165, 73, 40, V)) +
+            (p ? lamp(165, 15, 3 + 5 * p) : dot(165, 15, 5, S, 1)) +
+            dot(165, 73, 40, B) +
+            alpha(p, sphere(165, 73, 40, V)) +
             text(165, 131, Math.round(p * 100) + '% light', O)
         : loop(
             3,
@@ -204,47 +205,65 @@ export const rendering: Plates = {
     'Light intensity',
   ),
   248: pic(
-    'All light volumes',
-    'Local light list',
-    'Only the circles intersecting the marked tile need to enter that cluster’s lighting calculation.',
+    'Light volumes in side view',
+    'Lights for the violet cell',
+    'Move deeper along one viewing direction. Circles show lamp reach in a slice through the clusters. Only lights touching the violet cell enter its list. Objects there can skip the dimmed lamps.',
     (b, p) => {
-      const x = 20 + Math.floor(p * 7) * 25
+      const x = 17 + 26 * Math.round(7 * p)
+      const list: number[] = []
+      const circles = loop(5, (i) => {
+        const cx = 35 + i * 42,
+          cy = i % 2 ? 74 : 39
+        const reach =
+          Math.hypot(Math.max(0, Math.abs(cx - x - 12.5) - 12.5), Math.max(0, Math.abs(cy - 59.5) - 12.5)) <=
+          30
+        if (reach) list.push(i + 1)
+        return alpha(
+          !b || reach ? 1 : 0.19,
+          dot(cx, cy, 30, i % 2 ? O : C, 2) + text(cx, cy + (i % 2 ? 10 : 4), i + 1, W, 12),
+        )
+      })
       return (
-        tiles(8, 4, () => D, 1) +
-        loop(5, (i) => {
-          const a = 35 + i * 42,
-            y = 42 + (i % 2) * 34
-          return alpha(
-            !b || Math.hypot(Math.max(0, Math.abs(a - x - 12) - 12), Math.max(0, Math.abs(y - 80) - 14)) < 35
-              ? 1
-              : 0.14,
-            dot(a, y, 35, i % 2 ? O : C, 2) + dot(a, y, 4, W),
-          )
-        }) +
-        rect(x, 70, 24, 26, V)
+        grid(8, 3, (i, j) => rect(17 + i * 26, 21 + j * 26, 25, 25, D, 0)) +
+        rect(x, 47, 25, 25, V, 0) +
+        circles +
+        text(38, 114, 'Near', W, 10) +
+        arrow(62, 110, 174, 110, W, 1.3) +
+        text(200, 114, 'Far', W, 10) +
+        text(120, 132, b ? 'Lights ' + list.join('  ·  ') : '5 candidate lights', W)
       )
     },
-    'Cluster position',
+    'Cluster depth',
+    (p) => 'Slice ' + (Math.round(7 * p) + 1) + ' of 8',
   ),
   249: pic(
-    'Microfacet orientations',
-    'Visible reflections',
-    'The angled facets that reflect into the viewing direction contribute most strongly to the highlight.',
-    (b) =>
-      loop(11, (i) => {
-        const aligned = i === 1 || i === 5 || i === 8
-        return group(
-          24 + i * 19,
-          103,
-          group(0, 0, line(-9, 0, 9, 0, V, 5) + line(0, 0, 0, -18, S), 1, aligned ? 0 : 32 * sin(i + 1)) +
-            (aligned ? arrow(-32, -74, -1, -3, W) + (b ? arrow(1, -3, 32, -74, O) : '') : ''),
-        )
-      }),
+    'A smooth surface',
+    'Rougher microfacets',
+    'Follow the white rays down to the violet facets. Each ray reflects about its local normal. Raise roughness to spread the gold reflections across more viewing directions. This sketch omits masking and multiple bounces.',
+    (b, p) => {
+      const angles = [-11, 6, 0, -8, 14]
+      const rays = angles
+        .map((a, i) => {
+          const x = 39 + i * 37,
+            tilt = b ? p * a : 0
+          const reflected = ((20 + 2 * tilt) * Math.PI) / 180
+          return group(
+            x,
+            101,
+            group(0, 0, line(-17, 0, 17, 0, V, 5) + line(0, 0, 0, -25, S, 1.4), 1, tilt) +
+              arrow(-27, -74, 0, 0, W, 1.8) +
+              arrow(0, 0, 64 * Math.sin(reflected), -64 * Math.cos(reflected), O, 2),
+          )
+        })
+        .join('')
+      return rays + text(120, 128, b && p ? 'Spread directions' : 'Parallel reflections', W)
+    },
+    'Surface roughness',
   ),
   250: pic(
     'Candidate intersections',
     'Nearest opaque hit',
-    'Move the sphere down through the ray and out again. The box is always a candidate, but the nearer intersection wins. Distance is measured from the gold origin.',
+    'Move the sphere down through the ray and out again. The box always intersects the ray. A nearer opaque sphere can hide it. Distance is measured from the gold origin.',
     (b, p) => {
       const dy = 30 - 60 * p,
         near = Math.abs(dy) <= 24
@@ -274,10 +293,12 @@ export const rendering: Plates = {
   251: pic(
     'Projected steps',
     'Depth crossing',
-    'Depth increases downward. Tilt the sampled ray to find the first point behind the stored depth, shown in gold. A shallow ray can leave the view without a hit.',
+    'Depth increases downward. Tilt the ray. Its first cyan sample behind the gray depth profile turns gold and stops the trace. A shallow ray can leave the screen without a crossing.',
     (b, p) => {
       let stopped = false
       return (
+        arrow(9, 24, 9, 108, W, 1.5) +
+        text(181, 14, 'Depth ↓', W, 11) +
         path('M18 105H87V85H149V54H222', S, 5) +
         loop(11, (i) => {
           if (stopped) return ''
@@ -293,7 +314,7 @@ export const rendering: Plates = {
   252: pic(
     'Back-to-front shading',
     'Prepass then depth test',
-    'Each pane is 48 units wide. Align all four and compare the shading counts for one row. The prepass can reject hidden fragments before expensive shading, but it adds its own geometry and depth work.',
+    'The four thin bars count shaded pixels for each layer on one row. Overlap the layers. A prepass finds the nearest surface first, so hidden pixels skip expensive shading. The depth pass itself still costs work.',
     (b, p) => {
       const stride = Math.round(48 * (1 - p)),
         width = 48 + 3 * stride,
@@ -332,7 +353,7 @@ export const rendering: Plates = {
   254: pic(
     'Visible material',
     'Stored properties',
-    'Move the ring across the sphere. The encoded normal changes under it while this material keeps the same base color and roughness.',
+    'Move the ring. It marks the same pixel in three buffers. The normal changes as the sphere curves while the base color and roughness stay constant.',
     (b, p) =>
       b
         ? loop(3, (i) =>
@@ -341,7 +362,7 @@ export const rendering: Plates = {
               63,
               (i === 1 ? normalMap(0, 0, 30) : dot(0, 0, 30, i ? S : O)) +
                 dot(44 * p - 22, -9, 4, W, 1.5) +
-                text(0, 53, ['Albedo', 'Normal', 'Rough'][i]),
+                text(0, 53, ['Albedo', 'Normal', 'Roughness'][i], W, 10),
             ),
           )
         : sphere(120, 70, 51, O, 0.62) + dot(120 + (44 * p - 22) * 1.7, 54.7, 6.8, W, 2),
@@ -371,7 +392,7 @@ export const rendering: Plates = {
   256: pic(
     'Standard alpha blending',
     'Equal-weight accumulation',
-    'The two stacks reverse draw order. Compare their centers as opacity rises. The approximation on the right averages both colors with equal weights and combines opacity separately. It loses which layer is in front.',
+    'Raise opacity and compare the overlaps. Standard blending favors the last color. This approximate method averages colors equally and combines opacity separately. The order stops mattering but the front layer loses priority.',
     (b, p) =>
       loop(2, (i) => {
         const red = rect(0, 0, 66, 61, R, 0),
@@ -392,7 +413,7 @@ export const rendering: Plates = {
   257: pic(
     'Previous frame',
     'Reproject or reject',
-    'The white sample belongs to the moving tile. Follow it to the new position. The striped region reveals background that was hidden last frame, so it needs fresh shading.',
+    'The cyan arrow follows one surface sample to its new position. Gold stripes mark newly exposed background. Reusing last frame’s tile color there would leave a ghost.',
     (b, p) => {
       const d = b ? Math.round(p * 118) : 0,
         w = Math.min(62, d)
@@ -401,7 +422,7 @@ export const rendering: Plates = {
         rect(29, 29, w, 63, '#613c31', 0) +
         loop(Math.floor(w / 6), (i) => line(31 + 6 * i, 30, 31 + 6 * i, 91, O, 2)) +
         rect(29 + d, 29, 62, 63, V, 0) +
-        dot(60, 61, 4, W) +
+        dot(60, 61, 4, W, 1) +
         (d > 0 ? arrow(60, 61, 60 + d, 61, C, 3) : '') +
         dot(60 + d, 61, 5, W) +
         text(120, 126, b ? w + ' px newly exposed' : 'Saved surface sample', b ? O : W)
@@ -410,37 +431,49 @@ export const rendering: Plates = {
     'Displacement',
   ),
   258: pic(
-    'Noisy samples',
-    'Edge-aware estimate',
-    'This illustration fades simulated noise separately on each side of the edge. A filter must estimate which samples belong together.',
-    (b, p) =>
-      tiles(
+    'One noisy observation',
+    'Average within each surface',
+    'Widen the filter. Each pixel averages nearby samples from its own side of the circle. Noise falls while the edge stays sharp. This model knows the boundary exactly. Real denoisers must estimate it.',
+    (b, p) => {
+      const radius = b ? Math.round(p * 4) : 0
+      const disk = (x: number, y: number) => Math.hypot(x - 15, y - 8) < 6
+      return tiles(
         30,
         16,
-        (x, y, i) =>
-          color(
-            (Math.hypot(x - 15, y - 8) < 6 ? 0.75 : 0.22) + (noise(i) - 0.5) * (b ? 0.74 * (1 - p) : 0.74),
-          ),
+        (x, y) => {
+          let total = 0,
+            count = 0
+          const inside = disk(x, y)
+          for (let i = Math.max(x - radius, 0); i <= Math.min(x + radius, 29); i++)
+            for (let j = Math.max(y - radius, 0); j <= Math.min(y + radius, 15); j++)
+              if (disk(i, j) === inside) {
+                total += Math.min(1, Math.max(0, (inside ? 0.75 : 0.22) + 0.74 * (noise(j * 30 + i) - 0.5)))
+                count++
+              }
+          return color(total / count)
+        },
         0,
-      ),
-    'Noise suppression',
+      )
+    },
+    'Filter radius',
+    (p) => Math.round(p * 4) + ' px',
   ),
   259: pic(
     'Isotropic footprint',
     'Anisotropic footprint',
-    'At grazing angles the projected footprint stretches along one axis. Multiple taps preserve detail across the short axis.',
+    'Tilt the view. A round filter grows across several stripes. The elongated filter instead places cyan taps along the projected strip, keeping the width across stripes small. These shapes illustrate the sampling trade-off.',
     (b, p) =>
       loop(12, (i) => line(25, 18 + i * 9, 215, 18 + i * 9, S, 1)) +
-      oval(120, 70, b ? 21 + 64 * p : 21, 21, O, 3) +
+      oval(120, 70, b ? 16 + 73 * p : 16 + 39 * p, b ? 16 : 16 + 39 * p, O, 3) +
       loop(b ? 7 : 1, (i) => dot(120 + (b ? (i - 3) * 24 * p : 0), 70, 4, C)),
     'Viewing angle',
   ),
   260: pic(
     'One center test',
     '4× MSAA',
-    'Move one edge across a pixel. White dots are covered and dark dots are outside. The swatch shows the resolved color. All four coverage tests happen within the same frame.',
+    'Slide the edge across a pixel. White dots are inside the triangle. A center test flips between two colors. Four coverage tests in one frame allow the resolved swatch to change in steps.',
     (b, p) => {
-      const v = 22 + 60 * p
+      const v = 10 + 84 * p
       return coveragePixel(
         b
           ? [
@@ -450,8 +483,8 @@ export const rendering: Plates = {
               [65, 91],
             ]
           : [[52, 52]],
-        v + 22,
-        v - 22,
+        v + 10,
+        v - 10,
         'tests',
       )
     },
@@ -486,7 +519,7 @@ export const rendering: Plates = {
   263: pic(
     'Current center test',
     'Jitter over time',
-    'Collect one sample per frame at a static edge. The gold ring marks the latest sample. The swatch averages the history equally here. Motion and rejection are omitted.',
+    'Keep the edge still and add one sample per frame. The gold ring marks the newest point. A white dot counts toward the purple area. This model averages all frames equally and omits motion.',
     (b, p) => {
       const count = b ? 1 + Math.round(15 * p) : 1
       const samples = Array.from({ length: count }, (_, i) =>
@@ -498,25 +531,47 @@ export const rendering: Plates = {
     (p) => 1 + Math.round(15 * p) + (p < 1 / 30 ? ' frame' : ' frames'),
   ),
   264: pic(
-    'Low-resolution input',
-    'Temporal reconstruction',
-    'Lower the current sample count and watch the diagonal break up. The target stays fixed. History can help fill this finer grid, shown here as an ideal reference.',
+    'One coarse frame',
+    'Reused subpixel samples',
+    'Add aligned frames to the same static edge. Each offset supplies another position inside a coarse pixel. The finer grid starts with repeated colors and gains detail. This simplified reconstruction omits motion and rejection.',
     (b, p) => {
-      const n = b ? 16 : 4 + Math.round(12 * p)
-      return tiles(2 * n, n, (x, y) => {
-        const distance = (x + 0.5) * 0.42 + n * 0.08 - y - 0.5
-        return color(0.18 + 0.76 * (b ? Math.min(1, Math.max(0, distance + 0.5)) : Number(distance > 0)))
-      })
+      const count = b ? 1 + Math.round(3 * p) : 1
+      const hit = (x: number, y: number) => Number((x + 0.5) * 0.42 + 1.28 > y + 0.5)
+      const offsets = [
+        [0, 0],
+        [1, 1],
+        [0, 1],
+        [1, 0],
+      ]
+      const n = b ? 2 : 1
+      return (
+        group(
+          12,
+          -2,
+          tiles(
+            16 * n,
+            8 * n,
+            (x, y) => {
+              const i = Math.floor(x / n) * 2,
+                j = Math.floor(y / n) * 2
+              const hasSample = offsets.slice(0, count).some(([u, v]) => u === x % 2 && v === y % 2)
+              return color(0.18 + 0.76 * (b && hasSample ? hit(x, y) : hit(i, j)))
+            },
+            0.7,
+          ),
+          0.9,
+        ) + text(120, 129, b ? count + ' of 4 offsets' : '16 × 8 pixels', W)
+      )
     },
-    'Current sample grid',
-    (p) => 2 * (4 + Math.round(12 * p)) + ' × ' + (4 + Math.round(12 * p)),
+    'Frame history',
+    (p) => 1 + Math.round(3 * p) + ' / 4',
   ),
   265: pic(
-    'Low-res color + motion',
-    'Neural reconstruction',
-    'Try aligning the old amber antenna with the current cyan one using the supplied motion vector. The network receives this evidence. The blocks show data flow, not a DLSS prediction.',
+    'Motion alignment',
+    'Inputs to reconstruction',
+    'Move the old antenna from gray toward cyan. At 6.5 pixels the amber estimate lines up with the current frame. The network uses motion and history as inputs. This diagram stops before inference.',
     (b, p) => {
-      const x = 42 + 156 * p
+      const x = 42 + Math.round(18 * p) * 8
       return b
         ? nodes(['History', 'Network', 'Output']) +
             arrow(120, 25, 120, 49, C) +
@@ -526,18 +581,26 @@ export const rendering: Plates = {
             line(124, 48, 168, 48, C, 6) +
             alpha(0.65, line(42, 28, 42, 118, S, 5) + line(20, 48, 64, 48, S, 5)) +
             alpha(0.75, line(x, 28, x, 118, O, 4) + line(x - 22, 48, x + 22, 48, O, 4)) +
-            arrow(42, 86, x, 86, W, 2)
+            arrow(42, 86, x, 86, W, 2) +
+            text(
+              120,
+              137,
+              Math.abs(146 - x) < 2 ? 'Aligned' : (Math.abs(146 - x) / 16).toFixed(1) + ' px error',
+              W,
+              11,
+            )
     },
     'Motion estimate',
-    (p) => Math.round(((p * 156) / 16) * 10) / 10 + ' px',
+    (p) => (Math.round(18 * p) / 2).toFixed(1) + ' px',
   ),
   266: pic(
     'Spatial input',
     'Temporal variant',
-    'Raise the reactive mask on a patch of changing smoke. In this temporal example the amber share of old data shrinks in favor of current cyan samples. The spatial path has no history.',
+    'Imagine smoke changing shape. Raise the reactive mask so the temporal blend relies less on amber history and more on the current cyan frame. The example weights are illustrative. A spatial upscaler uses only the current frame.',
     (b, p) =>
       b
-        ? nodes(['Motion', 'History', 'Resolve']) +
+        ? nodes(['History', 'Blend', 'Resolve']) +
+          text(120, 16, 'Old / current contribution', W, 10) +
           rect(42, 23, 156, 14, C, 0) +
           rect(42, 23, 125 * (1 - p), 14, O, 0) +
           rect(87, 110, 66, 17, O) +
@@ -547,26 +610,34 @@ export const rendering: Plates = {
     'Reactive mask',
   ),
   267: pic(
-    'Thin fence',
-    'XeSS-SR inputs',
-    'Shift the cyan frame relative to the amber one. Watch how different points land on the thin slats. This shows sampling offsets, before any XeSS reconstruction.',
-    (b, p) =>
-      loop(13, (i) => line(21 + 15 * i, 118, 39 + 15 * i, 22, S, 3)) +
-      (b
-        ? grid(
-            10,
-            4,
-            (x, y) =>
-              dot(26 + 20 * x, 32 + y * 24, 4, O, 1.8) + dot(26 + 20 * x + 15 * p, 32 + y * 24, 2.4, C),
-          )
-        : ''),
+    'Fence and previous samples',
+    'Shifted samples in cyan',
+    'Move the sample grid less than one pixel. A cyan point can hit a slat that the earlier gold ring missed. Green marks these new hits. Jitter supplies this evidence before XeSS reconstructs an image.',
+    (b, p) => {
+      const slats = loop(12, (i) => line(17 + 17 * i, 103, 33 + 17 * i, 15, S, 3))
+      let added = 0
+      const samples = grid(10, 4, (i, j) => {
+        const x = 26 + 20 * i,
+          y = 27 + 22 * j
+        const hits = (u: number) => {
+          const dx = u - 17 - ((103 - y) * 16) / 88
+          const index = Math.round(dx / 17)
+          return index >= 0 && index < 12 && Math.abs(dx - index * 17) < 1.53
+        }
+        const current = x + 15 * p,
+          fresh = !hits(x) && hits(current)
+        if (fresh) added++
+        return dot(x, y, 4, O, 1.6) + (b ? dot(current, y, fresh ? 4 : 2.4, fresh ? G : C) : '')
+      })
+      return slats + samples + text(120, 127, b ? added + ' new slat hits' : 'Previous frame', b ? G : W, 12)
+    },
     'Subpixel jitter',
     (p) => (0.75 * p).toFixed(2) + ' px',
   ),
   268: pic(
     'Native sample grid',
     'Internal resolution',
-    'Cut the width and height in half. The area falls to a quarter even though the image fills the same display. Pixel count alone does not predict total frame time.',
+    'At 50% per axis the same display area uses a quarter of the pixels. A game can lower this scale when frames take too long. Work outside pixel shading still affects frame time.',
     (b, p) => {
       const n = b ? scaledRows(p) : 22
       return (
@@ -584,7 +655,7 @@ export const rendering: Plates = {
   270: pic(
     'Base texture',
     'Mip chain',
-    'Make the checks smaller. Find the first level where every texel averages equal areas of light and dark. That level turns gray, and so do all smaller ones.',
+    'Increase texture frequency. Find the first smaller copy where every texel averages equal areas of light and dark. From that level onward the checks merge into a uniform gray.',
     (b, p) => {
       const width = 16 / checksAcross(p)
       const checks = (x: number, y: number) => (Math.floor(x / width) + Math.floor(y / width)) % 2
@@ -608,29 +679,31 @@ export const rendering: Plates = {
   271: pic(
     'Far mip resident',
     'Near mip loaded',
-    'As the camera approaches, a finer texture level enters memory. The mesh remains unchanged.',
+    'Approach the sign. Each cyan bar represents one resident texture level. Finer levels reveal the letters INN while the size of the sign stays fixed for comparison.',
     (b, p) =>
       group(76, 24, mipTexels(b ? 2 ** Math.round(4 * p) : 1, sign)) +
       loop(5, (i) => rect(69 + 22 * i, 122, 19, 6, i <= (b ? Math.round(p * 4) : 0) ? C : D)),
     'Proximity',
+    (p) => 2 ** Math.round(4 * p) + ' px across',
   ),
   272: pic(
     'Coarse geometry',
     'Detail streamed in',
-    'The nearest buildings receive windows and roof geometry first. The district remains recognizable while data loads.',
+    'Load the district from left to right. Roofs change the skyline and windows add surface detail. Until each building arrives, a simpler mesh fills its footprint.',
     (b, p) =>
       loop(5, (i) =>
         group(
           18 + i * 41,
           0,
           rect(0, 34 + i * 6, 39, 86 - i * 6, S) +
-            (b && i < 5 * p
+            (b && i < Math.round(5 * p)
               ? solid('M0 ' + (34 + i * 6) + 'l19 -18 20 18Z', O) +
                 grid(2, 3, (x, y) => rect(6 + x * 17, 68 + y * 17, 10, 10, D))
               : ''),
         ),
       ),
     'Resident detail',
+    (p) => Math.round(5 * p) + ' of 5 loaded',
   ),
   273: pic(
     'Full mesh',
@@ -646,11 +719,12 @@ export const rendering: Plates = {
       )
     },
     'Distance',
+    (p) => (p < 0.34 ? 'LOD 0' : p < 0.72 ? 'LOD 1' : 'LOD 2') + ' · ' + Math.round(p * 100) + '%',
   ),
   274: pic(
     'Six separate meshes',
     'Distant proxies',
-    'Combine neighboring buildings into larger proxies. Count the blocks that remain and notice which rooflines disappear in this simplified bake.',
+    'Merge neighboring buildings into proxies. Count the remaining blocks and compare the lost rooflines. The example keeps the windows to preserve the impression of a street.',
     (b, p) => {
       const count = b ? buildingsPerProxy(p) : 1
       return loop(6 / count, (i) => {
@@ -658,8 +732,8 @@ export const rendering: Plates = {
         return group(
           25 + i * 32 * count,
           114 - h,
-          rect(0, 0, 32 * count - 3, h, b ? V : S) +
-            grid(2 * count, 3, (x, y) => rect(4 + 16 * x, 6 + y * 16, 7, 10, b ? D : C)),
+          rect(0, 0, 32 * count - 3, h, S) +
+            grid(2 * count, 3, (x, y) => rect(4 + 16 * x, 6 + y * 16, 7, 10, C)),
         )
       })
     },
@@ -694,8 +768,8 @@ export const rendering: Plates = {
   ),
   276: pic(
     'Candidates behind the wall',
-    'Completely hidden bounds',
-    'Widen the wall in plan view. A box can be skipped only when both of its near corners are inside the shadow of the wall. The two outer boxes remain partly exposed.',
+    'Skip fully hidden boxes',
+    'Widen the gold wall in this top view. A box fades only when both near corners fit inside the blocked wedge. The outer boxes remain visible at least in part, so both stay in the draw list.',
     (b, p) => {
       const half = 3 + 23 * p,
         slope = half / 70
@@ -735,20 +809,29 @@ export const rendering: Plates = {
   277: pic(
     'Separate submissions',
     'One instanced draw',
-    'One mesh feeds several transforms. Scale and color can still vary per instance.',
-    (b) =>
-      loop(
-        5,
-        (i) =>
-          box(35 + i * 42, 98, (i + 4) * 0.1, i % 2 ? V : C) +
-          arrow(b ? 120 : 35 + 42 * i, 39, 35 + 42 * i, 73, S) +
-          (b ? '' : dot(35 + i * 42, 31, 6, O)),
-      ) + (b ? box(120, 29, 0.57, O) : ''),
+    'Add copies of the same mesh. Each gold marker represents one draw submission. Instancing sends a list of transforms and colors in one draw. Both views still produce the same number of boxes.',
+    (b, p) => {
+      const count = 1 + Math.round(4 * p)
+      return (
+        loop(count, (i) => {
+          const x = 120 + 42 * (i - (count - 1) / 2)
+          return (
+            box(x, 89, 0.4 + i * 0.1, i % 2 ? V : C) +
+            arrow(b ? 120 : x, 32, x, 65, S) +
+            (b ? '' : dot(x, 24, 7, O))
+          )
+        }) +
+        (b ? dot(120, 24, 7, O) : '') +
+        text(120, 129, b || count === 1 ? '1 draw' : count + ' draws', W)
+      )
+    },
+    'Instances',
+    (p) => String(1 + Math.round(4 * p)),
   ),
   278: pic(
     'Connected triangles',
     'Local meshlets',
-    'Group more triangles together. Each connected patch of one color forms a meshlet here. Larger groups share more vertices but offer fewer opportunities for separate rejection.',
+    'Count adjacent triangles of one color. A larger patch shares more vertices within its local list. The total triangle count stays fixed, but there are fewer patches to reject individually.',
     (b, p) => {
       const width = clusterWidth(p)
       return grid(8, 4, (x, y) =>
@@ -766,26 +849,27 @@ export const rendering: Plates = {
   279: pic(
     'Uniform shading',
     'Variable shading rate',
-    'Expand the full-rate center. Four small cyan cells replace each large outer cell, allowing more distinct shades without changing the display grid.',
-    (b, p) =>
-      b
-        ? grid(10, 5, (x, y) =>
-            Math.abs(x - 4.5) < fullRateWidth(p) / 2
-              ? group(
-                  20 + x * 20,
-                  20 + y * 20,
-                  grid(2, 2, (i, j) => rect(10 * i, 10 * j, 9, 9, C)),
-                )
-              : rect(20 + x * 20, 20 + y * 20, 19, 19, S),
-          )
-        : grid(20, 10, (x, y) => rect(20 + 10 * x, 20 + 10 * y, 9, 9, C)),
+    'Each square represents one shading evaluation. One gray square serves four pixels. Widen the cyan center and watch the count rise toward 200, even though display resolution stays fixed.',
+    (b, p) => {
+      const width = b ? fullRateWidth(p) : 10
+      const cells = grid(10, 5, (x, y) =>
+        Math.abs(x - 4.5) < width / 2
+          ? group(
+              20 + x * 20,
+              10 + y * 20,
+              grid(2, 2, (i, j) => rect(10 * i, 10 * j, 9, 9, C)),
+            )
+          : rect(20 + x * 20, 10 + y * 20, 19, 19, S),
+      )
+      return cells + text(120, 130, 50 + 15 * width + ' evaluations for 200 pixels', W, 11)
+    },
     'Full-rate width',
     (p) => 10 * fullRateWidth(p) + '%',
   ),
   280: pic(
     'Two rendered frames',
     'Synthetic frame',
-    'Choose a time between rendered poses. Assuming steady motion, the amber character moves along the path while the two game states remain fixed.',
+    'Choose a time between two rendered poses. The gold figure estimates a position assuming steady motion. No new game update or input sample is added between the violet poses.',
     (b, p) =>
       floor +
       alpha(b ? 0.5 : 1, actor(36, 110, 1.23, V) + actor(204, 110, 1.23, V)) +
@@ -796,7 +880,7 @@ export const rendering: Plates = {
   281: pic(
     'Uniform clusters',
     'View-dependent detail',
-    'Raise the detail demand. The near side at left refines first. This sketch shows a choice between scales, with a fixed reference mesh for comparison.',
+    'Raise the detail demand. Near patches on the left subdivide before distant ones on the right. The colors mark depth bands. This sketch illustrates local detail selection and omits streaming and culling.',
     (b, p) =>
       grid(5, 3, (x, y) => {
         const n = b ? Math.max(1, Math.min(5, 1 + Math.round(6 * p) - x)) : 3
@@ -815,23 +899,34 @@ export const rendering: Plates = {
     'Projected detail demand',
   ),
   282: pic(
-    'Virtual shadow space',
+    'Receiver in shadow space',
     'Requested shadow pages',
-    'Only tiles intersecting the needed region are populated. Move the receiver to change the requests.',
-    (b, p) =>
-      grid(10, 5, (x, y) => {
-        const active = Math.hypot(x - 8 * p, y - 2) < 2
+    'Slide the gold footprint across the grid. Every page it touches needs shadow data. Count the marked pages near the border. This example omits caching and neighboring filter taps.',
+    (b, p) => {
+      const cx = 9 * p,
+        r = 1.28
+      let count = 0
+      const pages = grid(10, 5, (x, y) => {
+        const active =
+          Math.hypot(Math.max(0, Math.abs(x - cx) - 0.5), Math.max(0, Math.abs(y - 2) - 0.5)) <= r
+        if (active) count++
         return (
-          rect(20 + 20 * x, 20 + y * 20, 19, 19, active ? (b ? V : C) : D) +
-          (active && b ? solid('M' + (20 + 20 * x) + ' ' + (20 + 20 * y) + 'h19v19Z', B) : '')
+          rect(20 + 20 * x, 9 + y * 20, 19, 19, active ? (b ? V : C) : D) +
+          (active && b ? solid('M' + (20 + 20 * x) + ' ' + (9 + 20 * y) + 'h19v19Z', B) : '')
         )
-      }),
+      })
+      return (
+        pages +
+        (b ? '' : dot(30 + 20 * cx, 59, 20 * r, B, 4) + dot(30 + 20 * cx, 59, 20 * r, O, 2)) +
+        text(120, 128, b ? count + ' of 50 pages' : 'Projected footprint', W)
+      )
+    },
     'Receiver position',
   ),
   283: pic(
     'Trace on screen',
     'Scene fallback',
-    'Shrink the camera view until the white trace loses the tree. The cyan continuation shows where a fallback scene representation could supply the missing hit.',
+    'Shrink the camera view. When the white trace leaves the image it loses the tree. Lumen can continue in a scene representation, shown in cyan. The sketch illustrates the fallback decision.',
     (b, p) => {
       const edge = 110 + 118 * p ** 3
       const x = Math.min(202, edge)
@@ -848,19 +943,41 @@ export const rendering: Plates = {
   ),
   284: pic(
     'Spark emitter',
-    'Two-emitter system',
-    'A short particle burst and a slower plume run on separate lifetimes in the same system.',
-    (b, p) =>
-      (b ? loop(16, (i) => alpha(0.34, soft(4, dot(120 + 20 * sin(i), 110 - 6 * i * p, 8 + i, S)))) : '') +
-      loop(24, (i) =>
-        star(120 + 135 * (noise(i) - 0.5), 105 - 79 * noise(i + 9), 0.34 + noise(i + 2) * 0.4, O),
-      ),
-    'Smoke age',
+    'Sparks and smoke',
+    'Scrub forward. The same gold sparks fly apart and fade in both panels. The second emitter gives smoke particles a longer lifetime, so its plume keeps rising after the burst ends.',
+    (b, p) => {
+      const flight = Math.min(1, p / 0.9)
+      const sparks = loop(24, (i) =>
+        alpha(
+          Math.min(1, (1 - flight) * 5),
+          star(
+            120 + 175 * (noise(i) - 0.5) * flight,
+            100 - (64 + noise(i + 9) * 82) * flight + 58 * flight ** 2,
+            0.34 + noise(i + 2) * 0.4,
+            O,
+          ),
+        ),
+      )
+      const smoke = b
+        ? loop(16, (i) => alpha(0.35, soft(4, dot(120 + 20 * sin(i) * p, 101 - 5.3 * i * p, 5 + p * i, S))))
+        : ''
+      return (
+        smoke +
+        sparks +
+        text(
+          120,
+          129,
+          flight < 1 ? (b ? 'Burst + plume' : 'Burst') : b ? 'Only smoke remains' : 'Burst ended',
+          W,
+        )
+      )
+    },
+    'System age',
   ),
   285: pic(
     'Write ground color',
     'Read at rock base',
-    'Raise the blend height. The cached ground color reaches higher up the rock while the silhouette stays fixed. Look for the seam where the two materials meet.',
+    'Follow the arrow from the terrain to the cached green swatch. The rock samples this color at its base. Raising the blend height hides the seam without changing the silhouette.',
     (b, p) =>
       hill(93, G) +
       box(123, 77, 1.62, S) +
@@ -873,15 +990,17 @@ export const rendering: Plates = {
     'Blend height',
   ),
   286: pic(
-    'Per-material values',
+    'Separate dry materials',
     'Shared rain parameter',
-    'One shared value drives wet highlights on a roof and a road, even though each uses a different material.',
+    'Increase rain. Both materials read one shared value but choose different responses. The roof gains a short highlight while a broader reflection appears across the road.',
     (b, p) =>
       solid('M21 86L66 48 110 86Z', R) +
       rect(137, 63, 78, 40, S) +
-      dot(120, 21, 9, C) +
+      text(66, 124, 'Roof') +
+      text(176, 124, 'Road') +
       (b
-        ? arrow(111, 25, 76, 53, C) +
+        ? text(120, 17, 'Rain ' + Math.round(100 * p) + '%', C) +
+          arrow(111, 25, 76, 53, C) +
           arrow(129, 25, 170, 59, C) +
           alpha(p, line(47, 76, 78, 69, W, 4) + line(143, 90, 201, 76, W, 4))
         : ''),
@@ -918,7 +1037,7 @@ export const rendering: Plates = {
   288: pic(
     'Cluster held together',
     'Constraint failure',
-    'An impact above the breaking threshold releases separate bodies under gravity.',
+    'Below 30% the cluster stays locked. Exceed that threshold and the blocks separate. This illustrative pose represents a stronger breakup, without simulating contacts.',
     (b, p) =>
       floor +
       grid(4, 4, (x, y) => {
@@ -933,5 +1052,6 @@ export const rendering: Plates = {
         )
       }),
     'Impact strength',
+    (p) => Math.round(p * 100) + '% · ' + (p > 0.3 ? 'released' : 'locked'),
   ),
 }

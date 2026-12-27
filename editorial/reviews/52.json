@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Trunks, branches and a round lamp are distinct through the clear pane. At maximum frost the same light and green masses survive as soft patches.",
-      "version": 1,
-      "fingerprint": "373bbf871721f7b019b256f50e2a374fdae6f0d32e8ad51e4eb4ab25a2121886",
+      "reason": "The tree edges and sun are clear at first. Frost obscures the trunks yet leaves a bright patch at the sun. The caption identifies blur as the proxy for angular mixing.",
+      "version": 2,
+      "fingerprint": "1bc45f764e3560b6602c032ef9084c2695f744b01ac8572ca73f925840aca4ed",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Frost softens the branch tips while the larger tree shapes and the lamp remain visible. The checkerboard thought experiment separates detail loss from simply reducing brightness.",
+      "reason": "Frost softens the pair of trees and the lamp without turning the pane dark. At minimum the two images align, exposing the blur approximation directly.",
       "version": 1,
-      "fingerprint": "fe87f4b75c0d1076e53d75ac1e7bf42aa756684fe343a059be947ab2e7ad6282",
+      "fingerprint": "76f16f02c76c5789830947579fdcce095222965e87a99b0e495161fa50ba8666",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Stronger scattering softens the right window bars into their surroundings. The bright disc moves to either side in both the clear and diffused views.",
-      "version": 1,
-      "fingerprint": "4b92b23beec02ca5fe867aadd77f03556367f58712d4cd67bf8054701968216c",
+      "reason": "At zero scatter the bars match. Raising it smears their edges on the right, but the broad glow follows the disc from side to side. The disk average approximates scattering in screen space.",
+      "version": 2,
+      "fingerprint": "ffdca468182c2d750554e28f308494c10e0571da1c83fb0d3711981b2dd5b350",
       "reviewed": "2026-12-27"
     }
   }

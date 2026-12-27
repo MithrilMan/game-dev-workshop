@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The cyan outlines correspond to a center disc and both sides of the hexagonal rim. The faint inner detail disappears before the strongest contour.",
-      "version": 1,
-      "fingerprint": "bff0e5c171fbb8a8b0af5a03e77d6aa5d9a9901d8057e6006e5b2f5b303f540f",
+      "reason": "The labeled brightness steps predict three edges at zero cutoff. At 76 points only the 90-point outside contour remains, and at 100 the image reports zero edges.",
+      "version": 2,
+      "fingerprint": "024c43d5b849d503fa968a2bd5feb0c019116d710670fccf42ad3a327a02df66",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Raising the contrast cutoff reduces three visible boundaries to two and then one. Thresholds illustrate relative contrast between regions without implementing an image filter.",
+      "reason": "The cutoff can be tested at 25, 60 and 90 points. Each crossing removes one contour, and the zero count explains the blank result at maximum.",
       "version": 1,
-      "fingerprint": "998593abda13bad95989f654cb35684f90c794bf28c080462607f8b8ba8cf5f0",
+      "fingerprint": "b9ee4afdf79c43da3993c24d4b5f4a02571b0f1b92a8bf8e79baef6954d63c96",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "The isolated depth edges moved with the resized camera. The spacing and threshold tests affect depth breaks without requiring a change to the painted stone.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "With one-pixel spacing and a 0.25 relative threshold the isolated detector preserved the outline of the sword and pennant while suppressing most paving details. At low thresholds even sloped surfaces triggered the depth test.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

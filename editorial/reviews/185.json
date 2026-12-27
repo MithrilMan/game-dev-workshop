@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The front expands from the center to the outer grid. Amber points move outward near that front and the inner grid returns to regular spacing.",
-      "version": 1,
-      "fingerprint": "83d7543c288431006f70b16d8ae09d28991f1985009d3728a31786261a68c887",
+      "reason": "The amber displaced points travel with the expanding ring. Interior rows recover their regular spacing before the front reaches the outer rows, which still fit inside the view.",
+      "version": 2,
+      "fingerprint": "8cd141312923db34fa7c7f48150310f96557bf3ab875f229637d50e008a081eb",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Wave time sends a displacement band over individual dots and releases them afterward. The prose separates this visual return from irreversible movement of debris.",
+      "reason": "Advancing wave time displaces each row as the ring passes, then restores it. The moving highlighted band distinguishes a traveling disturbance from a permanent scale change.",
       "version": 1,
-      "fingerprint": "bba4dc1e3cea5c5fc109c6b38962b5bc00a884aa81569e46136db743082e8305",
+      "fingerprint": "765c21eaca995ec0196fed44943e263a1f3009a06f1d29913874a1e8d2467dd7",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Changing radius moved the screen disturbance after resizing. The comparison and isolated band distinguish this visual pulse from a physical collision.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "At radius 0.15 the ring bent the blade. At 0.45 it crossed the flanking masonry while the blade straightened. By 0.85 the front had nearly left the phone viewport. The isolated band describes a screen pulse without collision or wall tests.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

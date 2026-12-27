@@ -4,16 +4,16 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The chipped paint example distinguishes metalness from roughness. The studio experiment holds geometry and lighting consistent, and explains why a black environment can mislead.",
+      "reason": "The sword introduces a visible material error. The lesson distinguishes what controls body color, reflection and roughness, then tests that distinction on the guard and an independently emissive gem.",
       "version": 1,
-      "fingerprint": "703745b6a69c9015ad7a662538f843ead6b12bd7aecbca73ed306a65cb99ef4e",
+      "fingerprint": "0aa7e655f37d2b5e0eea228999887a11e0f933e5992ac2e7e753647c49fd83d6",
       "reviewed": "2026-12-27"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Warm orange and cyan reflected bands follow the same copper surface in the paired views. The chalk responds more diffusely under both light colors.",
-      "version": 1,
-      "fingerprint": "91764bc4419571db67aa8d30b3c9db2e3fd55b13041562eda0c4ea248b93e2a8",
+      "reason": "The paint row separates an orange body from a neutral highlight. In the metal row the diffuse disk stays black and the tinted specular disk matches the result. The ray inset locates the two paths under a common light.",
+      "version": 2,
+      "fingerprint": "a7ea39052252c5e2de1b668b7846db507dea77ba75395f733d9707c5ecc73bc4",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,30 +25,30 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Roughness softens the gold reflection without moving the polished reference. Light angle works across the full range on both viewport sizes.",
+      "reason": "With the temple material comparison still available, the separate pawn control spreads reflected room lights across the curved gold base. Rotating the lamp leaves the polished reference sharp.",
       "version": 1,
-      "fingerprint": "19ed05afc18b201f9071e4b9e71d2cad001c402f2a2fa883e87d871656e96bb4",
+      "fingerprint": "fc3c2a6e2ba679bb20c748bd83eb6ae529f5d1958bd0c82e4af68ae41cb6ad19",
       "reviewed": "2026-12-27"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL separates energy conservation from microfacet behavior. Filament, Unreal and the Principled BSDF document practical surface controls.",
+      "reason": "Filament distinguishes the two base-color roles, LearnOpenGL links roughness to the microfacet distribution, Unreal describes paint over metal masks and Blender documents the conductor and dielectric endpoints.",
       "version": 1,
-      "fingerprint": "afaae41324fea240961cb002047a3c04ac20c0f498bac4926aa0a738f4c4b7bb",
+      "fingerprint": "8cfeeb405a1fb996d68d7cea0a460ec8d91eeccf668b615a6aba01ec9eb8fbe6",
       "reviewed": "2026-12-27"
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Retested both widths after enlarging the header emblem. Metalness, environment and the two roughness controls remained operable by keyboard. Spoken differentiation of the two studies remains untested.",
+      "reason": "Both widths exposed the divider, metalness, roughness, environment and the two diagram ranges to keyboard input. After the dialog closed, focus returned to Enlarge at both widths. Spoken navigation was not tested.",
       "version": 1,
-      "fingerprint": "6805a30c1d399254772832053a7b4b78051d1bd68deefada44edbc6f6ed9e6e8",
+      "fingerprint": "f17573f98f66dfed85598a1af222d8b477c3721b7a12e1304f47a382a69e0a08",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "The metal guard has a different response under the room-only view. Metalness, roughness and environment all changed the resized offline comparison.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "With Metalness at one and Environment at zero, Isolate left the cyan gem visible while the guard and sphere became black. Returning to Scene restored a direct highlight. Compare now keeps the room intensity identical on both sides.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

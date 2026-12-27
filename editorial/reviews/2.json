@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The tip and shaft initially intersect the helmet and torso. The extended arm and visible wedge of background make the lance recognizable at full reach.",
-      "version": 1,
-      "fingerprint": "cdb7da51e058ae1d021dded76ff9fee4f4877d9da252cd948147163d967b1a0e",
+      "reason": "At minimum the weapon tip almost merges with the helmet. At 35 px separation the shaft and tip read clearly through the gap beside the head, even in one color.",
+      "version": 2,
+      "fingerprint": "58d1225aae92787d49bde2d7da7ae0e88b099321a2c41903e03215c139641fcf",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing lance separation exposes the weapon through negative space while the shield stays in place. This isolates a single projected pose.",
+      "reason": "Moving the shaft from its starting pose to a 35 px offset gradually uncovers the helmet outline. The unlit figure tests readability from this single angle.",
       "version": 1,
-      "fingerprint": "fa28e828055084f84e6102cdcea5bb6ae5b80b3f555b95fc88f30a2f7fff7216",
+      "fingerprint": "53b206c8b11288c125cd85a3d663957acaeadbedeedf934c1a2eff5754df131d",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Extending the arm takes the spear out of the helmet silhouette. At a side view the shaft comes back close to the head even at the same reach.",
-      "version": 1,
-      "fingerprint": "06d7d4d967564a965ac5f0bd12bb84c494e4fac17fa960f067678c143d292e53",
+      "reason": "The extended spear clears the helmet at the front, merges with it around 50° and emerges on the opposite side at 90°. Short reach hides the shaft earlier. Solid ink tests only the outer contour.",
+      "version": 2,
+      "fingerprint": "6619fac240e8df6caf4c97dc42ff43b151bb2bc94a4c6eabc000e9a76485792d",
       "reviewed": "2026-12-27"
     }
   }

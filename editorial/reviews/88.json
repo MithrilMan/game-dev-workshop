@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Against the dry control, each wet stone has a dark body and a narrow bright reflection. The mobile tally agrees with the visible tiles at zero and full rain.",
-      "version": 1,
-      "fingerprint": "3612b50be3c0d2a688c127f13566f1fdf026ca73f102dd972b98420106bf753e",
+      "reason": "At 76% rain the count reads 11 of 15, with four pale dry stones left. At full rain all fifteen show darker bases and thinner highlights at the same angles.",
+      "version": 2,
+      "fingerprint": "91b558607cc495fa4047a6a037ccacbfb931c123750ee89199cdf39d6a42b96a",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Tapping either end of the range or pressing Home/End changed the count from 0 to 15 wet stones. Reset restored the patchy pattern.",
+      "reason": "Rain coverage changes how many stones switch to the dark, glossy state. The visible count separates the number of wet tiles from the intensity of a single reflection.",
       "version": 1,
-      "fingerprint": "ec3ca3c31283683638328fc7ff90e70f274683516321587161c5c5a7c8310e54",
+      "fingerprint": "1a055221c72e0c85f7aff4bf8b51128ad16bee0fcdef3d5a344eafc1ac44f142",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Dry stones have broad dim reflections. Wet regions darken and reflect a moving window with sharper dividers. The synthetic window does not require a live environment capture.",
-      "version": 1,
-      "fingerprint": "0bc49df4cfe47d891ef7e8689d4ff67c49bd45c0fc83cdf7b1950444edd539e5",
+      "reason": "Low rain revealed a broken reflection in the joints. At full rain the paving darkened and the window bars sharpened. Moving the window swept the highlight over the same cracks. The height mask has no water history.",
+      "version": 2,
+      "fingerprint": "d9b79a1f2917c2c6931d0dd924f344a01aa9044cd064c078503617ccebf5ddc3",
       "reviewed": "2026-12-27"
     }
   }

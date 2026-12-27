@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At 1× and 3× the left graph restarts at each divider. At the same positions in the right graph the endpoints coincide and the strip continues across the tile boundaries.",
-      "version": 1,
-      "fingerprint": "925c289449c8923d21016f040dccae1774309c176b8df767cf7726302bdb32f2",
+      "reason": "A step between the amber endpoint and white start ring appears twice in the repeated local graph. On the shared graph both markers coincide at both seams even at the highest frequency.",
+      "version": 2,
+      "fingerprint": "70131bbd72792410502a220da637d8cc2098dee0ca76332db323a1dfd2717d5f",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The 320 and 1240 px controls changed the example signal from 1.0× to 3.0× frequency. The local seam markers separated while world-space markers stayed together. Reset restored the intermediate signal.",
+      "reason": "Varying frequency changes the height gap at the locally reset seams. Shared coordinates keep each ring on its endpoint from 1× to 3× in this one-dimensional sample.",
       "version": 1,
-      "fingerprint": "5db6821a21bdea72eb6e68697b21c3fc3d02c2414c6176af0d6613901109e68d",
+      "fingerprint": "487b565edc0f114d1794590e1a571f30e01fa5df62a98a27002d28b9a8924962",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Increasing frequency divides broad teal and gold regions into smaller patches. Offset pans the field across fixed seams. The upper tiles repeat and the lower row stays continuous.",
-      "version": 1,
-      "fingerprint": "c5436319279b773f73d9f487d7f6e132a331edf730f4b7bdd97f8b8ed5a0edf6",
+      "reason": "At both offsets the upper shelves repeat identical local features. Sand and water continue through the lower seams. Higher frequency produces smaller patches in both rows. A single procedural field supplies the samples.",
+      "version": 2,
+      "fingerprint": "9ef67f295b1e09047870fb0f1513eda8cd570fe4ca6ca9e52a43bfacc3355d3c",
       "reviewed": "2026-12-27"
     }
   }

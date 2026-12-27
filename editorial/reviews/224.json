@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The cyan center positions plotted at quarter seconds cluster near the goal. The instant reference collapses all five positions onto one point.",
-      "version": 1,
-      "fingerprint": "a850ac0a816c68ba9d3963687c8f9e4f8c5a00708cbf5ca8a6483732bab1979c",
+      "reason": "Quarter-second positions bunch near the gold target. The cyan camera center closes the gap gradually beside the immediate snap, showing how following slows near the destination.",
+      "version": 2,
+      "fingerprint": "960c509308949b76526f6d935b9a51a7eb7e8968354b7853eb62ffd0b5a02d14",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Elapsed time moved the camera toward the stationary amber mark. The initial gap arrow disappeared as the two centers approached.",
+      "reason": "Stepping through equal time intervals reveals a large initial correction and a small final one. The instant view stays locked to the destination throughout.",
       "version": 1,
-      "fingerprint": "64d519af3ec1d03a877b973d46a28464fbff2822e3a0170ee76ff12e5b8817b2",
+      "fingerprint": "8d27f8df5bccd6a8d5a9874d532649852a493d8af5170b67e2d2f55b9fb0a58f",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Zero smoothing locks the car to the center. Increasing lag opens a visible gap during travel without losing the car at the edge.",
-      "version": 1,
-      "fingerprint": "d37795ca4d6b9ffce0be49d653ea67e26ee5614e4559310d53e1adc228ff9ae7",
+      "reason": "With smoothing off the car stays centered. Advancing the turn under heavy smoothing puts the car right of center. The measured gap comes from a constant-speed target and a first-order follower.",
+      "version": 2,
+      "fingerprint": "21326e6547f3a41c76cebc544c13b1b775e9d5373feec753e5fcf19dab8f823a",
       "reviewed": "2026-12-27"
     }
   }

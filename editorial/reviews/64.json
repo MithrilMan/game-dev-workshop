@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The two arrays coincide at zero jitter. Maximum jitter changes the green stamps' sizes and orientations, with the cyan dot making rotations legible.",
-      "version": 1,
-      "fingerprint": "38a248871cf7e9c7f77767669c8526a64f2bc376d84c0a6006eebe17b0d506eb",
+      "reason": "Cyan spots initially sit at the same end of each oval. The varied orientation of those spots at high jitter identifies rotation separately from the shifts and size changes.",
+      "version": 2,
+      "fingerprint": "d28267507505939e29ded0318072d15ad8e4051f929a56331633e9a6c60786dd",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Jitter varies the orientation, size and position of repeated stamps while traces of the row layout persist. The chapter makes residual structure and neighbor overlap explicit.",
+      "reason": "Zero jitter restores regular rows. Increasing it varies the spot direction as well as stamp placement. The caption explicitly groups size, offset and rotation under this one control.",
       "version": 1,
-      "fingerprint": "7d313ac0e0ba2671c1d355a2acf45b2a42c42d900c5aac47d5922f1069fb4ba8",
+      "fingerprint": "7fd26ad143100c76a3071293f5f2117fb12146173a6c3877bf89d36120cf6703",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Jitter breaks the repeated rows into individually oriented clusters. Greater density fits more, smaller lichen groups into the same slab.",
-      "version": 1,
-      "fingerprint": "1ec420baef4059fef9f4fa45fc0c4ddb6b32001b8e20228c1755abffb2576702",
+      "reason": "Zero jitter centers repeated clusters on the dotted grid. At full jitter complete spots span cell boundaries. Raising density changes the grid from 4 × 2 to 18 × 9. Stamps are composited onto one canvas.",
+      "version": 2,
+      "fingerprint": "dfdc4d0b2197126f28970df55deb250f89c781d959bd344efd85e6e8ca2f6fc5",
       "reviewed": "2026-12-27"
     }
   }

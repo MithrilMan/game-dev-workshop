@@ -75,7 +75,9 @@ function surface(id: number, value: number) {
     case 55:
     case 57:
       m.color.set(0x192138)
-      m.metalness = 0.45
+      m.metalness = 0
+      m.iridescenceIOR = 2.1
+      m.roughness = 0.29
       m.iridescence = id === 57 ? 1 : value
       m.iridescenceThicknessRange = [100, id === 57 ? 100 + value * 800 : 390]
       break
@@ -107,7 +109,7 @@ export function studio(canvas: HTMLCanvasElement, id: number) {
   const pmrem = new PMREMGenerator(renderer)
   const env = pmrem.fromScene(studioRoom, 0.015)
   scene.environment = env.texture
-  scene.environmentIntensity = 0.75
+  scene.environmentIntensity = id === 55 || id === 57 ? 1.65 : 0.75
   pmrem.dispose()
   studioRoom.dispose()
   const key = new DirectionalLight(0xfff8ee, 3)
@@ -126,6 +128,8 @@ export function studio(canvas: HTMLCanvasElement, id: number) {
       sample.material.copy(next)
       next.dispose()
       renderer.render(scene, camera)
+      if (id === 57) return 'Left 100 nm · Right ' + (100 + 8 * amount) + ' nm'
+      if (id === 55) return 'Bare lacquer vs. ' + amount + '% film response · 390 nm'
     },
     dispose() {
       model.dispose()

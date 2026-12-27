@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Six buildings are shown beside merged proxies with a repeated window pattern and a visibly simplified skyline.",
-      "version": 1,
-      "fingerprint": "6505af2ea1e74eee4d25bdc786f707e42ce5825f4c1d032c28acdf46feba290f",
+      "reason": "Six separate meshes become two groups and ultimately one simplified block. Windows provide landmarks for matching the combined proxy to its source buildings.",
+      "version": 2,
+      "fingerprint": "62c17f541ce2eae40b5758d2f712ab78ddb7c682b2946dfbb8ebe0a1d4e0983a",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing buildings per proxy reduces the number of blocks from six to one. Roofline changes expose the visual trade of merging objects.",
+      "reason": "Raising buildings per proxy reduces the remaining block count. Roof differences disappear while the repeated windows demonstrate a cue the simplified street retains.",
       "version": 1,
-      "fingerprint": "07943497a56aed9d2e93e6da1ca3eb291d6ea67ae46dd19465be45ca8ccd35e1",
+      "fingerprint": "11bc51565ee0c2145653f5deeb5e86b4c4309426ef36bbaa5a6bc469a41e9473",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "The distant group loses individual roofs and windows together when the proxy takes over. The switch distance moves the transition.",
-      "version": 1,
-      "fingerprint": "88e3a5c19696fc85087b58055a148142663fa8f167bfb212c60b900895df8448",
+      "reason": "The distant group loses individual windows and roof trim together while preserving the stepped outline. Raising the threshold restores all eight towers at once. The replacement is one extruded skyline.",
+      "version": 2,
+      "fingerprint": "67c4d21337f6d87a609e1aeaaa0e074c6100a39cd6799a4fd419f2d60dc43793",
       "reviewed": "2026-12-27"
     }
   }

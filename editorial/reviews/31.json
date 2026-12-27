@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The central trim strip and four frame edges carry matching diamond counts. Adjacent unused strips remain unchanged.",
-      "version": 1,
-      "fingerprint": "efb3c820e0ca50e3186669172496c17c768f2b0bb24aa04fffea0759c0cb3ff3",
+      "reason": "The violet strip changes from three diamonds to ten. The same count appears on each edge after the strip is rotated around the frame.",
+      "version": 2,
+      "fingerprint": "4e40fe86445de5278403003aa12219be6751c606a007444ebdd8f53c5a9fb7bd",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing motif density changes one shared pattern from three to ten motifs per side. The frame demonstrates reuse independently of a UV editor.",
+      "reason": "The control sets a count on one source strip. Going from three to ten diamonds updates every frame edge together, demonstrating shared decoration without an unwrap operation.",
       "version": 1,
-      "fingerprint": "4f7b8b8861be06d6c918d82d14e45eb28adf161bbaad0cd05d43c3c7f1ba8513",
+      "fingerprint": "be96ad28986d0cf1682c7f8efb596cf43afb3a0e51b984dcde0bd1cbe7f3efc0",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Selecting another strip replaces the motif on the lintel and both posts. Repeat count changes how many copies fit on those spans without repainting the sheet.",
-      "version": 1,
-      "fingerprint": "87a876c4cb0a96b083dee885bbbc6d518c4ed63a38faf368220b13d59490ba08",
+      "reason": "Changing the selected strip replaces circles with diamonds or crosses on the lintel and both posts. One to eight motifs fit each span while the sheet stays fixed. Shorter posts compress each copy.",
+      "version": 2,
+      "fingerprint": "28842b82daf3656b38aaf234c7db3e4e6395a13683e41d252956322ca425169e",
       "reviewed": "2026-12-27"
     }
   }

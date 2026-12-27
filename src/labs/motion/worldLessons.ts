@@ -9,9 +9,9 @@ export const worldLessons: Record<number, Lesson> = {
   ),
   193: lab(
     ['Flight time', 0, 1600, 695, ' ms'],
-    ['Spread', 15, 90, 54, '°'],
-    'Follow the heavy turquoise rubble against the smaller golden chips. Widen the initial launch cone and scrub past the moment when most of the fine particles disappear.',
-    'Seeded velocities place the chips and chunks on ballistic paths. All share gravity, settle on first impact and have separate lifetime budgets. Fragments do not collide with each other.',
+    ['Cone half-angle', 15, 90, 54, '°'],
+    'Compare the turquoise and violet chunks with the smaller, faster gold chips. Widen the initial launch cone and scrub past the moment when most of the fine particles disappear.',
+    'Seeded velocities place the chips and chunks on ballistic paths. All share gravity and settle on first impact. Only the small chips expire. Some pieces leave the frame. Fragments do not collide with each other.',
   ),
   195: lab(
     ['Wind phase', 0, 230, 102, '°'],
@@ -28,14 +28,14 @@ export const worldLessons: Record<number, Lesson> = {
   200: lab(
     ['Runner X', -245, 245, 18, ' cm'],
     pct('Wall fade', 77),
-    'Slide the runner between the stone piers and watch just the blocking pier fade. Turn the fade down to see the player disappear without changing the route.',
-    'An orthographic sight ray tests whether a pier covers the runner’s center. The wall fades as one unit. The test deliberately omits hysteresis and does not affect gameplay visibility.',
+    'Slide the gold sight across a pier. Only that pier fades. At zero fade it hides the runner. Orbit to see the dotted sight line from the side.',
+    'The gameplay ray stays fixed along the depth axis even when you rotate the preview. It tests the runner’s center, so a shoulder can still be hidden. Overlapping translucent faces accumulate opacity.',
   ),
   201: lab(
     pct('Opaque coverage', 46),
     ['Cell size', 1, 14, 5, ' px'],
     'Watch the orange shield through the blue barrier. Enlarge the dots to resolve individual holes. Reduce their size until the pattern appears to blend.',
-    'A repeating 4 × 4 ordered threshold pattern discards fragments in screen space. Surviving samples are opaque. No temporal anti-aliasing or blending hides the grid.',
+    'A repeating 4 × 4 ordered threshold pattern discards fragments in screen space. Coverage changes in steps of one cell out of sixteen. Surviving samples are opaque. No temporal anti-aliasing or blending hides the grid.',
   ),
   203: lab(
     ['Door position', -175, 175, -26, ' cm'],

@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At normal incidence the floor hit aligns with the cyan entry. The 56° view moves the pink hit across the recess, and the bracket measures the horizontal offset from the same entry.",
-      "version": 1,
-      "fingerprint": "ea2d7fedef013c69987b830e6b86d70938d4bbae8d65580e0df42d9baa6c681a",
+      "reason": "The straight ray lands below the entry. At the oblique limit the cyan bracket spans the offset from entry to the pink intersection. The reference lookup remains on the original column.",
+      "version": 2,
+      "fingerprint": "7055137faa8ca9cb8f1be84a7cfc4422953199ea669d95a55d24b30227809f0f",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The keyboard sweep from 0° to 56° lengthened the offset bracket while five intermediate samples followed the ray through the depth layers. Reset worked at 320 and 1240 px.",
+      "reason": "Home aligns the entry and hit horizontally. Increasing view angle lengthens the bracket continuously in the layered example while the reference lookup stays fixed.",
       "version": 1,
-      "fingerprint": "d9ab8073349c123223a654325ac486dcd9168ef4c2cc7597b8b2b411f831ea77",
+      "fingerprint": "6c01f9a103973057b03302304a13ea05dd6bda540c3a26edc0070bb1533d4007",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Reversing the tilt shifts which side of the recessed brick joints is visible on the right. Two samples give coarse tonal steps compared with the larger sample budget. The left stays flat.",
-      "version": 1,
-      "fingerprint": "02dbb15e4e6bb4dceca5e320402660f158d25e56cb858a808657d8f7af264037",
+      "reason": "At zero tilt both probes reach the mortar. Opposite tilts move the right hit to opposite brick faces while the straight lookup stays put. Two layers can miss the edge at steep angles. Interpolated hits change UVs only.",
+      "version": 2,
+      "fingerprint": "316a676808bd3b60833369066a680a9fdf7adf7c651f50eb2c2b1a7e31228f3a",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At phone and desktop sizes the same boot has a short bright gap at the heel on the left. The tight contact patch bridges the gap on the right while the long cast shadow stays in place.",
-      "version": 1,
-      "fingerprint": "7aebc4b5ad44294486a762a2a63afba0663bdafd45bb7a522f10a59e634d1ab8",
+      "reason": "The annotated heel exposes a narrow light gap between the boot and the long shadow. The contact patch closes it while preserving the original shadow direction and boot position.",
+      "version": 2,
+      "fingerprint": "a6732ecd50fb01d9ab8dea9e2a086ad48de571b07086b974d7fc717900b838f6",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Lifting the lantern separates the posts from the shadow. Moving the sun alters the gap direction without moving the base.",
+      "reason": "Clearance lifts the lantern through 0.70 units. Changing sun angle moves the cast shape across the receiver while keeping the foot gap fixed.",
       "version": 1,
-      "fingerprint": "cf183ad40b85937634bd095d33ab92611606f8c529ce8df12c16f5319131942b",
+      "fingerprint": "88eddc8a9678f4836b6cc23c85a27f5c246c632c086e335bbe63fe89e7be6bc8",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "Epic’s Shadowing section on Contact Shadows describes additional per-light screen traces. Light Properties ties their reach to the short-range detail missing from the primary shadow.",
       "version": 1,
       "fingerprint": "ca1a7b42c436fd12502c685dd95647f66bc40364ca4b19f53d9cde3d86b28c1f",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The shadow touches the lantern feet at zero clearance and separates at the high end. Opposite sun positions place the gap on different sides. This isolates grounding with a shadow map, without screen rays.",
+      "version": 2,
+      "fingerprint": "dfbb8aa21400f4035faf481eb45e78d99305849d81feda7b46cd7ab6bc70b170",
       "reviewed": "2026-12-27"
     }
   }

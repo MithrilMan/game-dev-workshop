@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At minimum angle the round footprints and sample points coincide. At maximum the ellipse grows along the stripe direction and seven taps separate along that axis.",
-      "version": 1,
-      "fingerprint": "bf947ef5ba316395b14d68ace4f1991ff2159bf6ee800bcd66a05a4a9d667999",
+      "reason": "A widening round footprint crosses the texture stripes. The seven taps in the narrow alternative spread along the long axis instead, showing how an oblique footprint preserves detail.",
+      "version": 2,
+      "fingerprint": "f086bd1b0018db02f0488e6200012f348b5c0ceaa4475b17417dadc1982b3784",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Viewing angle elongates one footprint axis and spreads sample points along it. The road example explicitly leaves exact tap counts and positions to the implementation.",
+      "reason": "Tilting spreads the taps along the projected strip. Comparing the round footprint across stripes explains the directional sampling tradeoff without simulating a texture unit.",
       "version": 1,
-      "fingerprint": "aca79d054c46f7f38a428e5ece6e9f2c55aff21f6a1454b766362bdce1a13f38",
+      "fingerprint": "7bc7ce270193f2d5e841251ae2b10d64c41c68c188f5fb78f5e774a9ae272a01",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "More taps along the footprint calm interference in the receding runway marks. Angle changes where the far surface begins to break up.",
-      "version": 1,
-      "fingerprint": "8c078286c07a05f20c2c0ca0a461c3c5dbec2151cdcde2986b5d4f2201fb96f7",
+      "reason": "Increasing tilt crowds the distant checks. A single tap leaves waviness near the horizon while more taps average along the long footprint. The shader estimates its own footprint.",
+      "version": 2,
+      "fingerprint": "c5f7e315a611d61b33e0a68a78ca142d215324c24a7856bed1463bf7e868767b",
       "reviewed": "2026-12-27"
     }
   }

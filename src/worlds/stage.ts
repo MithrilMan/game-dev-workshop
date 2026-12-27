@@ -66,7 +66,7 @@ export function workshop(canvas: HTMLCanvasElement, id: number) {
     rim.intensity = 0
   }
   if (theme === 'island' || theme === 'shadows' || id === 28) {
-    camera.zoom = 0.86
+    camera.zoom = id === 113 ? 1.16 : 0.86
     camera.updateProjectionMatrix()
   }
   let previous = -1,
@@ -91,12 +91,13 @@ export function workshop(canvas: HTMLCanvasElement, id: number) {
         Math.cos(angle) * Math.cos(elevation) * 10,
       )
       camera.lookAt(0, 0, 0)
+      if (id === 113) camera.position.y += a * 0.0035
       if (a !== previous || theme === 'waves' || theme === 'shadows') {
         release(root)
         description = themes[theme]({ id, root, sun, a, b })
         previous = a
       }
-      if (theme === 'relief') root.rotation.x = 0.24 - (b * Math.PI) / 180
+      if (theme === 'relief') root.children[0].rotation.x = -elevation - (b * Math.PI) / 180
       if (theme === 'forge' && id !== 28) {
         // Keep the paired models apart even when the viewer turns them edge on.
         for (const mesh of root.children) {

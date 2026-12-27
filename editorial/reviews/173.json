@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "All three records begin at zero. At one second their distances are 42, 84 and 126 pixels, exposing different speeds at the same age.",
-      "version": 1,
-      "fingerprint": "93b803f5cbacd49b946011e7e74271b3021f26cdd7a26257c472c422a3173453",
+      "reason": "The three records advance together from zero to one second. The increasing displacements of 42, 84 and 126 pixels match the distinct final spark positions.",
+      "version": 2,
+      "fingerprint": "170957340cbc8bc19e867035f5cc52051a610acd9efa9694630acd8b888ad693",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Holding emission at 240 and changing lifetime moves the estimate from 96 to 768. Longer flight paths become visible in the paused frame.",
+      "reason": "Three particle records advance different distances at the same time. In the paused CPU lab, increasing lifetime raises the reported live population while the source stays fixed.",
       "version": 1,
-      "fingerprint": "2fe21cfd7cd82afeb3688d5678960fa229be5561e9802919ac7616e4206612ea",
+      "fingerprint": "7de66be8146af8e56e852d4a4fcb7487578fec7fdc298a5603d1a83cc141413b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "More births fill the fountain with additional embers. Longer lifetime reveals the outer returning particles beyond the young white sparks near the burner.",
-      "version": 1,
-      "fingerprint": "27dc87af89499e289fd2a2ddd1780c41e59418d42279a8d0b52aa31d2d56c090",
+      "reason": "At 145 births per second, extending lifetime from 200 to 1900 ms raises the live count from 29 to 276. Only 242 of those remain above the floor. At the lowest rate and lifetime just one ember is active. These are counts, not timings.",
+      "version": 2,
+      "fingerprint": "e639f44a16486252b650f271383a47652212e9c74ca1eeaa676e16bdc005bb04",
       "reviewed": "2026-12-27"
     }
   }

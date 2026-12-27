@@ -32,9 +32,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "The isolate view remained a full field of noise with no temple texture. The cell and sample controls continued to change the pattern after resizing.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "The isolated field turned uniformly gray at zero amount. With 8 px cells at 0.55 the blocks rearranged between sample indices 0 and 60 without changing the temple. The noise is a repeatable screen sample, independent of the stone geometry.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

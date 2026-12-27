@@ -4,6 +4,7 @@ import {
   Vector2,
   Vector3,
   MeshStandardMaterial,
+  MeshBasicMaterial,
   Group,
   PlaneGeometry,
   WireframeGeometry,
@@ -170,12 +171,17 @@ export function relief({ id, root, a }: Study) {
   const g = new PlaneGeometry(2.56, 2.56, n, n)
   const m = new MeshStandardMaterial({ color: 0xe79845, roughness: 0.48, metalness: 0.19, side: DoubleSide })
   const mesh = new Mesh(g, m)
-  root.add(mesh)
+  mesh.position.x = 1.48
+  const map = texture(id === 39)
+  const source = new Mesh(new PlaneGeometry(2.56, 2.56), new MeshBasicMaterial({ map }))
+  source.position.x = -1.48
+  source.rotation.x = -0.24
+  root.add(mesh, source)
   if (id === 39) {
-    m.normalMap = texture(true)
+    m.normalMap = map
     m.normalScale.setScalar(a / 40)
   } else if (id === 40) {
-    m.bumpMap = texture(false)
+    m.bumpMap = map
     m.bumpScale = a / 3.5
   } else {
     const pos = g.attributes.position,
@@ -191,5 +197,11 @@ export function relief({ id, root, a }: Study) {
         ),
       )
   }
-  return n === 1 ? '2 triangles · flat silhouette' : 2 * n * n + ' triangles · elevated surface'
+  const sourceName = id === 39 ? 'RGB normals' : 'Height field'
+  return (
+    sourceName +
+    ' → ' +
+    2 * n * n +
+    (n === 1 ? ' triangles · flat silhouette' : ' triangles · vertex displacement')
+  )
 }

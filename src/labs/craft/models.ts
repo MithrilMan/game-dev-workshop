@@ -55,13 +55,14 @@ function retopo(root: T.Group, count: number, open: number) {
   for (const j of [0, 1]) {
     const g = nest(root, j ? 1.57 : -1.57)
     const h = 0.09 + open * 0.39
-    const iris = orb(g, cyan, 0, 0, -0.1, 0.42)
-    iris.scale.set(1, h / 0.42, 0.62)
-    disc(g, flat(ink), 0, 0, 0.179, 0.19).scale.y = h / 0.42
-    disc(g, flat(milk), 0.11, h * 0.26, 0.19, 0.059)
+    // The eyelid slides over a stationary iris during a blink.
+    const iris = orb(g, cyan, 0, 0, -0.19, 0.42)
+    iris.scale.z = 0.6
+    disc(g, flat(ink), 0, 0, 0.07, 0.19)
+    disc(g, flat(milk), 0.11, 0.11, 0.08, 0.059)
     const pt = (i: number, t: number) => {
       const v = (i * PI * 2) / count
-      return [(1 + t * 0.35) * cos(v), sin(v) * (h * (1 - t) + t * 1.12), 0.23 - 0.44 * t]
+      return [(1 + t * 0.35) * cos(v), sin(v) * (h * (1 - t) + t * 1.12), 0.23 - 0.44 * t * t]
     }
     const pos: number[] = []
     for (let k = 0; k < 4; k++)
@@ -80,7 +81,7 @@ function retopo(root: T.Group, count: number, open: number) {
     const geom = new T.BufferGeometry()
     geom.setAttribute('position', new T.Float32BufferAttribute(pos, 3))
     geom.computeVertexNormals()
-    shape(g, geom, 0x263953)
+    shape(g, geom, 0x476387)
     if (!j) {
       const patch = new T.PlaneGeometry(2.55, 2.13, Math.ceil(count / 2), Math.ceil(count * 0.38))
       const wires = new T.WireframeGeometry(patch)
@@ -102,6 +103,10 @@ function triangulate(root: T.Group, spacing: number, error: number) {
   const len = (2 * half) / (first + second)
   const hit = [-half + first * len, len - 1.02, 0.37]
   const g = nest(root, 0, 0.0, 0)
+  // Keep the entire intersection visible even for a poor, narrow baseline.
+  const scale = Math.min(1, 2.46 / len)
+  g.scale.setScalar(scale)
+  g.position.y = -1.02 * (1 - scale)
   shape(g, new T.DodecahedronGeometry(0.57, 0), petrol, 0, 0.83, -0.2).scale.x = 1.48
   for (const sign of [-1, 1]) {
     const camera = nest(g, sign * half, -1.02, 0.25)
@@ -110,7 +115,7 @@ function triangulate(root: T.Group, spacing: number, error: number) {
     tube(camera, sky, 0, 0.1, 0, 0.17, 0.1, 0.18, 12)
     box(camera, ink, 0, -0.12, 0.2, 0.29, 0.15, 0.035)
     const m = sign < 0 ? first : -second
-    const extent = Math.min(2.48, Math.max(2.2, len + 0.13))
+    const extent = Math.max(2.2, len + 0.13)
     rod(
       g,
       flat(sign < 0 ? cyan : coral),
@@ -120,14 +125,13 @@ function triangulate(root: T.Group, spacing: number, error: number) {
     )
   }
   disc(g, flat(gold), 0, 1.06, 0.4, 0.116)
-  const m = nest(g, hit[0], Math.min(1.43, hit[1]), 0.5)
-  if (hit[1] > 1.43) disc(m, flat(coral), 0, 0, 0, 0.143, 3)
-  else shape(m, new T.RingGeometry(0.106, 0.151, 22), flat(coral))
+  const m = nest(g, hit[0], hit[1], 0.5)
+  shape(m, new T.RingGeometry(0.119, 0.165, 32), flat(coral))
   return (
     'Intersection error · ' +
     Math.round(Math.hypot(hit[0], hit[1] - 1.06) * 100) +
     ' cm' +
-    (hit[1] > 1.43 ? ' · Above frame' : '')
+    (scale < 1 ? ' · Zoom ' + Math.round(100 * scale) + '%' : '')
   )
 }
 function shuttle(root: T.Group, pairs: number, spread: number) {
@@ -201,7 +205,7 @@ function trims(root: T.Group, band: number, n: number) {
     const uv = strip.geometry.getAttribute('uv')
     for (let k = 0; k < 4; k++) uv.setXY(k, (uv.getX(k) * n) / 4, (3 - band + 0.012 + 0.976 * uv.getY(k)) / 3)
   }
-  return 'Band ' + band + ' · ' + n + ' motifs per span'
+  return 'Band ' + band + ' · Motifs per span ' + n
 }
 function atlas(root: T.Group, selection: number, pad: number) {
   const map = canvas(
@@ -253,6 +257,7 @@ function reflect(root: T.Group, angle: number, rough: number) {
   const d = angle * turn
   const tip = [2.45 * sin(d), 2.45 * cos(d), 0.48]
   rod(g, flat(gold), 0.023, [0, 0, 0.48], tip)
+  disc(g, flat(gold), 0.61 * sin(d), 0.61 * cos(d), 0.5, 0.118, 3).rotation.z = -PI / 2 - d
   orb(g, flat(gold), tip[0], tip[1], tip[2], 0.109)
   for (let j = 0; j < 12; j++) box(g, flat(milk), 0, 0.1 + j * 0.21, 0.43, 0.021, 0.113, 0.02)
   const n = 1 + 45 * (1 - rough) ** 2
@@ -265,11 +270,17 @@ function reflect(root: T.Group, angle: number, rough: number) {
     const r = (2.58 * f) / (f + 0.66)
     const x = r * sin(t),
       y = r * cos(t)
-    path.push([x, y, 0.27])
-    area.lineTo(x, y)
+    if (r > 0.015) {
+      path.push([x, y, 0.27])
+      area.lineTo(x, y)
+    }
   }
   shape(g, new T.ShapeGeometry(area), flat(petrol), 0, 0, 0.18)
   line(g, flat(cyan), 0.024, path)
+  for (const end of [path[0], path[path.length - 1]]) rod(g, flat(cyan), 0.021, [0, 0, 0.27], end)
+  const peak = (2.58 * (n + 2)) / (n + 2 + 0.66 * 2 * PI)
+  rod(g, flat(cyan), 0.017, [0, 0, 0.36], [-peak * sin(d), peak * cos(d), 0.36])
+  disc(g, flat(cyan), -peak * sin(d), peak * cos(d), 0.37, 0.108, 3).rotation.z = PI / 2 + d
   orb(g, flat(milk), 0, 0, 0.5, 0.083)
   return 'Reflection axis ' + -angle + '° · Lobe exponent ' + n.toFixed(1)
 }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The depth profile and sample dots share a downward depth axis. A gold marker identifies the first crossing when present.",
-      "version": 1,
-      "fingerprint": "a2db045591f57250c01fbdb47b17e01487628321b2377bebdd53765b4a4ee557",
+      "reason": "The positive depth direction and sample steps put the projected ray and scene profile in one coordinate system. A shallow miss contrasts with the marked first depth crossing.",
+      "version": 2,
+      "fingerprint": "a50698a9b4a9f3d726ac79b1009d7767a62165744b8a55bebe9d896746965faa",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Tilting the ray changes a miss into a hit and moves the stopping point to an earlier step. Only the displayed depth profile is queried.",
+      "reason": "Tilting the ray changes which discrete step first passes behind the stored depth. The shallow setting can leave the screen without producing a hit.",
       "version": 1,
-      "fingerprint": "6ab6eb527585bd4870b6efd39059c5e47ff70f05c323b18af3eb6301132691c6",
+      "fingerprint": "ee8d779ec8a7ec1616069654437ae7d3a52e04128e715047e3cffa6353664c5a",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Coarse steps jump the narrow ridge in the blue profile. The finite march terminates at the profile or its range instead of tracing hidden geometry.",
-      "version": 1,
-      "fingerprint": "79ae524d4977c38b65ec90b94fa4b60766c0b8a08a597c1c7ef40785f6d48be2",
+      "reason": "At the opening slope the coral hit is sample 7. Three steps miss the ridge entirely while 35 find it at step 14. The thickness test only knows about this strip of visible depths.",
+      "version": 2,
+      "fingerprint": "1e833f582fba3172fa496fd0e3dbbe4846731ae19181407281857a9598439396",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The red projector outline and the white-bar symbol occupy corresponding positions at both limits. The wall joints hold still behind them.",
-      "version": 1,
-      "fingerprint": "d15569aa4a060b2ef16a643340210f5e1318d7630c1fbad93bcfdc07fc4e8efe",
+      "reason": "The symbol follows the square from the left to the right of the wall, crossing mortar lines. Its white center bar remains horizontal and brick boundaries never shift.",
+      "version": 2,
+      "fingerprint": "284a60245d5b05a71fab3711a504731f46ab2579699b2172641e57b8bbcbfc44",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving the projector slides the marking across several bricks without moving their geometry. A frontal wall isolates projected placement from grazing-angle distortion.",
+      "reason": "Moving the projector relocates the white bar across fixed mortar joints. The outlined footprint shows exactly which part of this flat wall receives the image.",
       "version": 1,
-      "fingerprint": "cd2e0a842dd59b8c17142d01d2fa5bf271b7897d12279688127a4958d7c66529",
+      "fingerprint": "b31608ac067e3a8506daa91d024b3306e40bfe44dc1a7a4284aae6aa8ab6e863",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "The rescue emblem crosses individual staggered bricks and their empty joints. The size control changes how many bricks receive the projected mark.",
-      "version": 1,
-      "fingerprint": "68504548d2089a5e5762608535cded458879be8c3d5b38bc579aa10af7cbed6f",
+      "reason": "Sliding the rescue emblem across the staggered wall left the joints bare. At the default center, increasing diameter changed the intersected brick count from 5 to 21. The shared planar projection omits occluder clipping.",
+      "version": 2,
+      "fingerprint": "f839a0ed936fa960cc7ad23b4703f85103f7eb393dbafb3565519328cec63961",
       "reviewed": "2026-12-27"
     }
   }

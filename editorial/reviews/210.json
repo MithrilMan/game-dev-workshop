@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At both ends the shadow remains on the hill and to the right of the cloud center. The fixed tree gives a ground reference as the cloud travels.",
-      "version": 1,
-      "fingerprint": "2cb7754e4b4f20b7dc3e567a9f9baccaf48b1531cc8fbd8069c261adf6cbfbbf",
+      "reason": "A sloping guide links the cloud to its offset patch of shade. Both shift over a fixed hillside while the light direction remains constant.",
+      "version": 2,
+      "fingerprint": "066e9c2905b957f23ab82392879d7ab41656dee30bb2313f35400a2e199342e2",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Cloud position carries the shadow at a constant lateral offset. The sun-angle and hillside examples explain both the offset and why terrain can change the projection.",
+      "reason": "The cloud position can be used to predict where the shadow lands by following the sunlight guide. The hill stays in place throughout.",
       "version": 1,
-      "fingerprint": "03abc7ebfe3e5755c4769d581763014396a4afee2361fc697b5c76f2bfc869c4",
+      "fingerprint": "78a984f34b848953818cb5d8c71cccd667becfe047bd347d5af2c1871ef1498b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Cloud travel carries the pale shape and its dark ground patch across the ridges. Reversing the sun tilt displaces the patch relative to the stationary cloud.",
-      "version": 1,
-      "fingerprint": "dc5d843751635f07e02d79164ea9e4298b7b7ff09207c33f0dd63be86a86f843",
+      "reason": "Moving the cloud carries the dark patch over successive ridges. At zero tilt the dotted guide is vertical. Opposite tilts send it toward opposite sides of the cloud. The shader projects a flat mask onto the terrain, so local offsets differ from the level-ground readout.",
+      "version": 2,
+      "fingerprint": "b642c82dabf9add9931a1f3707b7eb10e23aeb43403f63921c09535830c836b0",
       "reviewed": "2026-12-27"
     }
   }

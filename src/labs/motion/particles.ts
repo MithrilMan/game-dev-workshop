@@ -159,7 +159,7 @@ function collision({ root, a, b }: Study) {
   cuboid(root, v(0, -1.24), 6.2, 0.26, 0.85, ocean)
   const start = hit.clone().add(v(0, 0, 0.25))
   arrow(root, start, start.clone().add(v(0, 0.35 * after.y)), gold)
-  arrow(root, start, start.clone().add(v(0.64 * after.x, 0)), coral)
+  arrow(root, start, start.clone().add(v(0.35 * after.x, 0)), coral)
   return 'Outgoing velocity · ' + after.x.toFixed(2) + ' m/s across · ' + after.y.toFixed(2) + ' m/s up'
 }
 export function particles(s: Study) {

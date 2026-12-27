@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The plan view shows the wall and its two extreme sight lines. The partially exposed outer boxes remain candidates even at maximum width.",
-      "version": 1,
-      "fingerprint": "1a6773ba8b212af63fa68e8064997e06663709d0178fc418a420c7ca80222a0a",
+      "reason": "The advancing occluder fully hides three objects. Two partially exposed objects remain in the kept set, showing the distinction between overlap and complete occlusion.",
+      "version": 2,
+      "fingerprint": "0689f74654445eabf08c4ef38feffda257b9e08839efe482d177ca4a9796c3a3",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing wall width changed the hidden count from zero to three. The two outer bounds still extend past the exclusion region.",
+      "reason": "Wall width opens the blocked wedge. A box remains eligible while one near corner is exposed, demonstrating the particular top-view test described in the caption.",
       "version": 1,
-      "fingerprint": "2c3c0307e709150ac721371365527f5408d68401c9ab6da9361b33e4d66111a8",
+      "fingerprint": "66c6c115c67cac3642ae8c34a51cc9664e6abd44bb713f3b8aa0c18a1e3b95f2",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Moving the observer shifts the group hidden behind the wall. Closing the opening rejects more beacons in this visibility sketch.",
-      "version": 1,
-      "fingerprint": "ca354a4c6e4ca58e6c37ce9a6e6123eae2554eaa909d8d650de10a79926932ee",
+      "reason": "At the initial eye position opening the wall changes one visible beacon to eleven. Moving the eye changes which rays reach the far side. Only one opaque barrier is considered.",
+      "version": 2,
+      "fingerprint": "4bd978fa109ec1d036a4b0650e7faa1ad735346bd99a9f111c82a8148612a92b",
       "reviewed": "2026-12-27"
     }
   }

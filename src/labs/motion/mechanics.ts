@@ -63,7 +63,14 @@ function claws(root: Holder, point: T.Vector3, angle: number) {
     stick(mount, p, v(0.4, 0.125 * sign), 0.058, gold, 0.024)
   }
 }
-function sleeve(root: Holder, angle: number, span: number, correction: number, weighted: boolean) {
+function sleeve(
+  root: Holder,
+  angle: number,
+  span: number,
+  correction: number,
+  weighted: boolean,
+  corrected: boolean,
+) {
   const sides = 24,
     count = 37
   const colors: number[] = [],
@@ -84,10 +91,9 @@ function sleeve(root: Holder, angle: number, span: number, correction: number, w
         correction * bell * (1 - cos(angle * 0.5)),
       )
       points.push(newP)
-      const color = new T.Color(weighted ? aqua : coral).lerp(
-        new T.Color(weighted ? violet : aqua),
-        weighted ? w : correction,
-      )
+      const color = weighted
+        ? new T.Color(aqua).lerp(new T.Color(violet), w)
+        : new T.Color(corrected ? aqua : coral)
       if (weighted) color.lerp(new T.Color(amber), bell)
       colors.push(...color.toArray())
       if (i > 0) {
@@ -151,25 +157,35 @@ function face(root: Holder, x: number, smile: number, blink: number, jaw: number
 }
 export function mechanics({ id, root, a, b }: Study) {
   if (id === 147) {
-    root.scale.setScalar(0.65)
-    const origin = v(-1.28, 0)
-    const shoulder = group(root, origin)
-    shoulder.rotation.z = a * deg
-    const elbow = group(shoulder, v(1.28))
-    elbow.rotation.z = b * deg
-    for (const g of [shoulder, elbow]) {
-      hinge(g, v(), 0.205)
-      arm(g, v(), v(1.28), 0.16, g === shoulder ? aqua : amber)
+    for (const x of [-1.52, 1.52]) {
+      const rig = group(root, v(x, 0.02))
+      rig.scale.setScalar(0.625)
+      const origin = v(-1.28)
+      const shoulder = group(rig, origin)
+      shoulder.rotation.z = x < 0 ? 0 : a * deg
+      const elbow = group(shoulder, v(1.28))
+      elbow.rotation.z = b * deg
+      for (const g of [shoulder, elbow]) {
+        hinge(g, v(), 0.205)
+        arm(g, v(), v(1.28), 0.16, g === shoulder ? aqua : amber)
+      }
+      hinge(elbow, v(1.28), 0.144)
+      claws(elbow, v(1.28), 0)
+      batch(
+        rig,
+        range(25).map((i) => origin.clone().add(v((i * 2.56) / 24, 0, -0.42))),
+        0.027,
+        snow,
+      )
+      // The dotted extension is the child's zero-angle axis in shoulder space.
+      batch(
+        shoulder,
+        range(12).map((i) => v(1.43 + i * 0.1, 0, -0.3)),
+        0.039,
+        aqua,
+      )
     }
-    hinge(elbow, v(1.28), 0.144)
-    claws(elbow, v(1.28), 0)
-    batch(
-      root,
-      range(25).map((i) => origin.clone().add(v((i * 2.56) / 24, 0, -0.42))),
-      0.027,
-      snow,
-    )
-    return 'Wrist direction · ' + (a + b) + '° in world space'
+    return 'Wrist heading · ' + b + '° alone → ' + (a + b) + '° with shoulder'
   }
   if (id === 148 || id === 150) {
     const angle = a * deg
@@ -178,10 +194,23 @@ export function mechanics({ id, root, a, b }: Study) {
       g.rotation.z = -angle / 2
       g.position.y = -sin(angle / 2) * 0.75
       g.scale.setScalar(id === 148 ? 1.77 : 1.04)
-      sleeve(g, angle, id === 148 ? b : 7, x > 0 ? b / 100 : 0, id === 148)
+      const correction = x > 0 ? b / 100 : 0
+      sleeve(g, angle, id === 148 ? b : 7, correction, id === 148, x > 0)
+      if (id === 150) {
+        const halfWidth = 0.25 * (cos(angle / 2) + (1 - cos(angle / 2)) * correction)
+        const gauge = group(g, v(0, 0, 0.3))
+        gauge.rotation.z = angle / 2
+        cuboid(gauge, v(), 0.032, 2 * halfWidth, 0.02, glow(ink))
+        for (const sign of [-1, 1]) cuboid(gauge, v(0, sign * halfWidth, 0.02), 0.17, 0.04, 0.02, glow(snow))
+      }
     }
+    const mixedRings = 2 * b - 1
     return id === 148
-      ? 'Center ring · 50% influence from each bone'
+      ? mixedRings +
+          (b === 1 ? ' mixed ring' : ' mixed rings') +
+          ' · center width ' +
+          Math.round(cos(angle / 2) * 100) +
+          '% of rest'
       : 'Center width · ' +
           Math.round(cos(angle / 2) * 100) +
           '% → ' +
@@ -200,6 +229,12 @@ export function mechanics({ id, root, a, b }: Study) {
     const miss = goal.distanceTo(hand)
     const pivot = group(root, v(0, 0.29))
     pivot.scale.setScalar(0.73)
+    batch(
+      pivot,
+      range(41).map((i) => base.clone().add(polar(-0.86 + 0.0335 * i, 3.41, -0.33))),
+      0.03,
+      snow,
+    )
     hinge(pivot, base, 0.2)
     hinge(pivot, elbow, 0.19)
     hinge(pivot, hand, 0.135)

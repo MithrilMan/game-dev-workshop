@@ -32,9 +32,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "The grade changed the cast of the paving in the resized comparison. Its difference signal separates the simplified channel adjustment from the shape of the stone.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "With saturation and contrast fixed at one, the same pale steps swung from blue through near neutral to amber as warmth moved from −1 to +1. The red and blue gain adjustment also changed the shaded leaves. It is not a calibrated temperature control.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

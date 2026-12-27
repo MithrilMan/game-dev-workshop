@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The bevel endpoints are in the same positions on both housings. Only the gold joint normals rotate toward the cyan directions of the larger faces, separating weighting from a geometry edit.",
-      "version": 1,
-      "fingerprint": "55e606537b7b743a63deface8fc94b13d0220559cd8c61529327abd664dfe12d",
+      "reason": "At both ends of the bevel the gold arrows lean closer to the broad panels’ cyan normals in the weighted view. The bevel and the housing geometry are unchanged.",
+      "version": 2,
+      "fingerprint": "2247653f6e4d68062c59057b2eabe2d5b3811b8b95c32bcc550efbe7ab93b1f2",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing the weight narrows the reflected strip on the right case while the silhouettes and four fasteners stay aligned.",
+      "reason": "Face weighting moves the reflection away from the face center without moving a bolt. The paired angle control allows the same comparison from behind.",
       "version": 1,
-      "fingerprint": "50212f7f2fc62b701ca5087b017d4a25471793e9dd897bbc5113af2187d2777b",
+      "fingerprint": "6057cbceeca3c628ffdae2028620e6b2dc2cfa57496707bf8117dc49fed8a501",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "Broad reflections remain flat beside the bright chest bevels at 320 px. The caption describes the target appearance without inferring the underlying weights.",
       "version": 1,
       "fingerprint": "5b8e4ee7fe1ad04b5a47f4bcf4bc61c6ae6d2fceb06a259104b8aa2c64f2ad76",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Equal weights produce matching blue panels. Increasing the area weight flattens the highlight over the broad right face, especially when turned to the back. The silhouette stays fixed.",
+      "version": 2,
+      "fingerprint": "6faf0ec0e85dbb1b2751cead51746dace18f9bf04bdbd80d20426e12d7e8fb2b",
       "reviewed": "2026-12-27"
     }
   }

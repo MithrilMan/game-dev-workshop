@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero restitution the cyan velocity lies along the floor. At full restitution the two triangles have equal height and opposite vertical directions, with equal horizontal spans.",
-      "version": 1,
-      "fingerprint": "03fa5d5f9fc4745b430d3b169b07cd629edd70bb3df928ffc50aa565f358b4a9",
+      "reason": "With no restitution the cyan velocity lies along the floor. At full restitution the triangles span equal widths and equal vertical magnitudes, with the vertical direction reversed.",
+      "version": 2,
+      "fingerprint": "ad5850accdb16cb7988b952ee88d8af6bbe9ce10dfe864d35d4029566237cc0b",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Both touch and Home/End changed the vertical rebound while the horizontal component stayed fixed. Reset restored a partial rebound in the frictionless example.",
+      "reason": "The component sketch reverses the normal velocity as restitution rises. The effect lab shows sparks returning farther above the floor at high bounce with the emitter unchanged.",
       "version": 1,
-      "fingerprint": "b307efe5bd898b24120a52bd1dcf2290c68480363e658b01952c0eaab55a81be",
+      "fingerprint": "cb520e7fc194d8aa12bb9dccd5013a9d2eda8dba6db30319d745c5657123c49d",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Zero restitution stops the path at the first floor contact. Higher restitution restores the arc. Maximum friction leaves a vertical rebound above the pin.",
-      "version": 1,
-      "fingerprint": "1299dc413099de4feede763eaed2f8cfac822c77fc922191457c61d9750f6507",
+      "reason": "At zero restitution the cyan rebound disappears even with 2 m/s across the floor. At full restitution the upward component returns to 4.4 m/s. Full friction removes horizontal speed and the arc becomes vertical. Ground sliding is omitted.",
+      "version": 2,
+      "fingerprint": "10deeadc7b7ae8da4bec771d90b079d358b2a89120c56e96469dce0343ea6dfa",
       "reviewed": "2026-12-27"
     }
   }

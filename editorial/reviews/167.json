@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The coarse strip connects three crossbars with visible corners. Dense samples preserve the end poses while tracing smoother inner and outer arcs.",
-      "version": 1,
-      "fingerprint": "966d8e849d65d6ffabcd720d86196b665e42bb632cde3e5abf3710b935759dc5",
+      "reason": "The three-sample arc has angular joins between cyan blade positions. At 21 samples the same first and last positions bound a smoother trail on both edges.",
+      "version": 2,
+      "fingerprint": "13967a38ddd3ed067df9361d68c52bca007e66dd49145d01f36586ac137c53d4",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Samples makes the same sword arc look angular or smooth. The crossbars explain temporal sampling, and the chapter separates sparse history from an incorrectly joined strip.",
+      "reason": "Going from three recorded poses to twenty-one reduces the polygonal bends along both edges. Identical endpoints isolate how sample density affects a joined ribbon.",
       "version": 1,
-      "fingerprint": "eea25e94f2cf229f75733d4a85e68f214c0f742562a5f40c9caff890f81d0d59",
+      "fingerprint": "d403a00d1d939a9eba749e98439e643474d06feee5d553e82cf894d280c77418",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Three crossbars form a conspicuous angular shortcut across the dotted blade path. Higher sample counts follow the arc, and the sweep angle controls how far the fan opens.",
-      "version": 1,
-      "fingerprint": "e31cc8455f07559361f58923e2dd4e9b2ea94f1e8d37da48c96cebc2a018b890",
+      "reason": "On a 156° swing, three samples make two 78° chords that cut across the dotted blade arc. With 29 samples the subdivisions shrink to 5.6°. The same three samples fit a 30° swing more closely. The strip assumes continuous movement.",
+      "version": 2,
+      "fingerprint": "a5775d269938c9ba543f0296695c8a07ff6fc74633355ac9a32d2ececed6697b",
       "reviewed": "2026-12-27"
     }
   }

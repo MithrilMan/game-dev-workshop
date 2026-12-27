@@ -32,16 +32,16 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Verified keyboard endpoints for the scout and map settings with the updated header on phone and desktop. The order of spoken updates remains untested.",
+      "reason": "At both widths Home and End reached both scout positions, sight radii and eye heights. The separate lab allowed both observer counts. Spoken state changes remain untested.",
       "version": 1,
-      "fingerprint": "d15c2695e34fb4f205b72823b46fb7122e5b33361ae2bb643b74ab752230fc4b",
+      "fingerprint": "faebd09ec5b1cac60c21ed8ea1fc465a224da291103ebd02a28db8d71ea760f8",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "After leaving and re-entering the viewport the resized scene again showed different areas at opposite scout positions. The binary mask tracks current sight. Exploration memory is in the separate map lab.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "At a 1 m radius, the white footprint shrinks around the scout while the larger gray survey remains fixed. Moving across the courtyard shifts current sight but does not accumulate history. The blue temple uses one remembered visit.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

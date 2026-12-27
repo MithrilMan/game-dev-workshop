@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The ground pool and source stay fixed. A labeled cyan ray connects a scattering point within the cone to the eye outside it.",
-      "version": 1,
-      "fingerprint": "00ef9c97060b6106194bd7a9fc76f8f08c3a1256ecc97172c28b71b07c880ad6",
+      "reason": "The floor pool and light path establish the source. Inside the cone an outgoing path points toward the viewer, explaining why scattering makes the air itself visible.",
+      "version": 2,
+      "fingerprint": "6826107722fa005db7a950b1c904d74a245498464b94e2dddd7af088d15cbc1a",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At zero the clear-air panels match. Raising scattering adds both the shaft and the lateral contribution while the pool stays lit.",
+      "reason": "Increasing scattering brings out the cone along the outgoing path to the eye. Holding the illuminated floor steady isolates the visibility of the air.",
       "version": 1,
-      "fingerprint": "e2c5e434be432b70e3494a533be48044377569a7fc32bb95fdbcfc3984296fa5",
+      "fingerprint": "4dd1a86953bee40e436146525a330ae24c4fb2be3c8273a4e1c4342265e5297b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "With zero density the floor pool remains but the beam is absent. Adding medium produces a visible cone, and the angle steers it between opposite sides of the room.",
-      "version": 1,
-      "fingerprint": "0136fb99b9d11df2830ed3539062ea7204d15c878c5e26827aecd47d07f6f7d9",
+      "reason": "With clear air the lamp leaves a bright floor pool and no cone. Increasing density reveals the shaft and cuts back-wall transmission to 4% at maximum. Opposite tilts move the pool with the beam. The 28-sample integration stops at the projected floor.",
+      "version": 2,
+      "fingerprint": "10addbe1b59ba489893d8ba48a0e83f04f46d0e6925d932163182ce264a8c963",
       "reviewed": "2026-12-27"
     }
   }

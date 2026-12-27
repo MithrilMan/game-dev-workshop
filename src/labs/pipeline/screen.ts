@@ -37,8 +37,13 @@ const shaders: Record<number, string> = {
   col+=B*vec3(1.,.74,.35)*dust*hash(cell+2.)*exp(-2.8*length((uv-source)*aspect-n*.009));
  }`,
   234: `col=race(uv,.5);col=mix(col,texture(lut,(clamp(col,0.,1.)*(a-1.)+.5)/a).rgb,B);`,
-  237: `col=pow(race(uv,.5),vec3(2.2))*exp2(a);
- col=mix(col,col/(col+.65),B); col=pow(col,vec3(.4545));`,
+  237: `vec2 p=vec2(fract(uv.x*2.),uv.y);
+ vec3 code=clamp(race(vec2(.25+.5*p.x,p.y),.5),0.,1.);
+ if(p.y<.14)code=vec3((floor(p.x*7.)+.5)/7.);
+ vec3 decoded=mix(code/12.92,pow((code+.055)/1.055,vec3(2.4)),step(.04045,code));
+ vec3 lit=(uv.x<.5?code:decoded)*exp2(a);
+ vec3 mapped=mix(lit,lit/(1.+lit),B);
+ col=mix(12.92*mapped,1.055*pow(mapped,vec3(1./2.4))-.055,step(.0031308,mapped));`,
   238: `col=pow(race(uv,.5),vec3(2.2))*2.;
  col=col*(1.+.13*col)/(.74+col*(.25+1.5*B));col*=mix(vec3(1.),smoothstep(vec3(.02),vec3(.53),col),A);
  col=pow(col,vec3(.4545));`,
@@ -57,7 +62,9 @@ const shaders: Record<number, string> = {
  float fit=min(1.,min((1.-l)/max(.001,max(c.r,max(c.g,c.b))),l/max(.001,-min(c.r,min(c.g,c.b)))));
  col=l+c*mix(1.,fit,B);`,
   255: `float dx=.36*A-.27*B;
- col=race(uv,.34+dx);
+ vec2 pan=vec2(.27*B,0.);
+ vec2 q=vec2(.03,.0)+uv*vec2(.75,1.)+.75*pan;
+ col=race(q,.03+.75*(.34+dx+pan.x));
  for(int i=0;i<5;i++){
   float n=float(i);
   col=mix(col,vec3(.16,1.,.95),arrow(uv,vec2(.29+.147*n,.71+.04*mod(n,2.)),-.27*B));
@@ -71,17 +78,29 @@ const shaders: Record<number, string> = {
   float w=exp(-5.*dot(s-base,s-base));col+=s*w;weight+=w;
  }
  col/=weight;`,
-  265: `vec2 q=floor(uv*vec2(a,a*.5))/vec2(a,a*.5);
- col=mix(race(q,.57),race(q,.57-B*.22),.55);`,
-  266: `vec2 q=(floor(uv*vec2(a,a*.5))+.5)/vec2(a,a*.5);
- col=race(q,.51);
- float plume=exp(-length((q-vec2(.51,.16))*vec2(8.,18.)));
- float old=exp(-length((q-vec2(.35,.18))*vec2(7.,15.)));
- col+=vec3(.16,.87,1.)*mix(.28*plume+.95*old,1.2*plume,B);`,
+  265: `vec2 scale=vec2(a,.5*a);
+ vec2 p=vec2(.25+.5*fract(uv.x*2.),uv.y);
+ vec2 q=(floor(p*scale)+.5)/scale;
+ vec3 current=race(q,.56);
+ col=uv.x<.5?current:mix(current,race(q,.56-B*.22),.55);`,
+  266: `vec2 scale=vec2(a,.5*a);
+ vec2 p=vec2(.15+.5*fract(uv.x*2.),uv.y);
+ vec2 q=(floor(p*scale)+.5)/scale;
+ float plume=exp(-length((q-vec2(.51,.16))*vec2(12.,18.)));
+ float old=exp(-length((q-vec2(.29,.18))*vec2(10.,15.)));
+ float reactive=uv.x<.5?0.:B*smoothstep(.0,.08,max(old,plume));
+ col=race(q,.51)+vec3(.14,1.3,1.8)*mix(.28*plume+1.15*old,1.4*plume,reactive);`,
   267: `vec2 scale=vec2(a,.5*a);
- vec2 q=floor(uv*scale);
- vec2 offset=vec2(.65,.38)*B;
- col=.5*(race((q+.15)/scale,.5)+race((q+.15+offset)/scale,.5));`,
+ vec2 p=vec2(.4+.2*fract(uv.x*2.),.20+.40*uv.y);
+ vec2 q=floor(p*scale),delta=vec2(.65,.48)*B;
+ vec3 first=race((q+.15)/scale,.5);
+ col=uv.x<.5?first:.5*(first+race((q+.15+delta)/scale,.5));
+ if(uv.y<.22){
+  vec2 cell=fract(vec2(uv.x*10.,uv.y/.22));
+  col=vec3(.04,.09,.19)+.2*step(min(cell.x,cell.y),.024);
+  if(distance(cell,vec2(.15))<.098)col=vec3(.99,.74,.28);
+  if(uv.x>.5&&distance(cell,vec2(.15)+delta)<.075)col=vec3(.2,.94,.85);
+ }`,
   279: `vec2 stepSize=vec2(160.,80.)/a;
  float f=1.-step(.11,abs(uv.x-B));
  vec2 q=(floor(uv*stepSize)+.5)/stepSize;
@@ -126,7 +145,7 @@ vec3 wing(vec2 p){
  return abs(d)<.055?vec3(1.,.75,.28):d>.085?vec3(.11,.2,.39):vec3(.26,.86,.78);
 }
 vec3 sampleWing(vec2 p,float width){return wing((floor(p*vec2(width,width*.5))+.5)/vec2(width,width*.5));}
-float edge(vec3 c){return c.g;}
+float edge(vec3 c){return dot(c,vec3(.2126,.7152,.0722));}
 `
 const samplingCases: Record<number, string> = {
   ...Object.fromEntries(
@@ -164,7 +183,7 @@ const samplingCases: Record<number, string> = {
  vec3 m=sampleWing(p,32.),r=sampleWing(p+vec2(1./32.,0.),32.),l=sampleWing(p-vec2(1./32.,0.),32.);
  vec3 t=sampleWing(p+vec2(0.,1./16.),32.),u=sampleWing(p-vec2(0.,1./16.),32.);
  float dx=abs(edge(l)-edge(r)),dy=abs(edge(t)-edge(u));
- col=uv.x<.5?m:mix(m,dx<dy?(l+r)*.5:(t+u)*.5,B*step(A,max(dx,dy)));`,
+ col=uv.x<.5?m:mix(m,dx<dy?(l+r)*.5:(t+u)*.5,.75*B*step(A,max(dx,dy)));`,
   262: `vec2 p=vec2(fract(uv.x*2.),uv.y);vec3 m=sampleWing(p,45.);
  float l=0.,r=0.;
  for(float i=1.;i<=10.;i++){
@@ -177,7 +196,7 @@ const samplingCases: Record<number, string> = {
   263: `vec2 p=vec2(fract(uv.x*2.),uv.y);vec3 m=sampleWing(p,34.);
  for(int i=0;i<12;i++){if(float(i)>=a)break;
  vec2 j=fract(vec2(float(i)*.618,float(i)*.373)+.5)-.5;
- col+=sampleWing(p+j/vec2(34.,17.),34.)/a;}
+ col+=wing((floor(p*vec2(34.,17.))+.5+j)/vec2(34.,17.))/a;}
  col=uv.x<.5?m:mix(m,col,B);`,
   264: `vec2 p=vec2(fract(uv.x*2.),uv.y);
  for(int i=0;i<12;i++){if(float(i)>=b)break;
@@ -240,19 +259,55 @@ export function screen({ root, id, a, b }: Study) {
  ${road ? 'source=vec2(' + ([226, 231].includes(id) ? '.15+.7*A' : '.64') + ',.718);' : ''}
  vec3 col=vec3(0.);
  ${shaders[id] ?? samplingCases[id]}
- ${[256, 260, 261, 262, 263, 264].includes(id) ? 'if(abs(uv.x-.5)<.002)col=vec3(1.);' : ''}
+ ${[237, 256, 260, 261, 262, 263, 264, 265, 266, 267].includes(id) ? 'if(abs(uv.x-.5)<.002)col=vec3(1.);' : ''}
  gl_FragColor=vec4(clamp(col,0.,1.),1.);
  }`,
   })
   root.add(new Mesh(new PlaneGeometry(6.6, 3.3), mat))
   if (id === 256) return 'Ordered alpha  /  Weighted accumulation'
   if (id === 280) return 'Crossfade  /  Motion interpolation'
-  if (id >= 260 && id <= 264) return 'One sample  /  Reconstructed edge'
-  if (id >= 265 && id <= 267) return 'Input study · ' + a + ' source columns · Simulated reconstruction'
+  if (id === 260) return 'Center test / Coverage samples per pixel × ' + a
+  if (id === 261) return 'Unfiltered / Contrast above ' + a + '% eligible for blending'
+  if (id === 262) return 'Stair steps / Search radius ' + a + ' px'
+  if (id === 263) return 'Single frame / Phases × ' + a + ' at ' + b + '% weight'
+  if (id === 264) return 'Source grid / Jitter phases × ' + b
+  if (id === 265) return 'Current / History shifted by ' + (0.0022 * a * b).toFixed(1) + ' source pixels'
+  if (id === 266) return 'Old exhaust retained / ' + b + '% rejection in plume cores'
+  if (id === 267) return 'Gold sample / Gold + cyan · ' + (b * 0.0065).toFixed(2) + ' px horizontal offset'
   if (id === 234) return (a ** 3).toLocaleString('en-US') + ' RGB table entries'
   if (id === 271) return 'Finest resident level · ' + (7 - a)
-  if (id === 259) return a + ' taps along the ground projection'
-  if (id === 255) return 'Gold · car displacement     Cyan · camera-induced motion'
-  if (id === 237) return 'Illustrative display curve · No ACES transform'
-  return road ? 'Sunset circuit · Layered image study' : 'Forced mip level · ' + a
+  if (id === 259) return 'Samples along the ground projection × ' + a
+  if (id === 255)
+    return (
+      'Car ' + (0.36 * a - 0.27 * b).toFixed(1) + '% · Background ' + (-0.27 * b).toFixed(1) + '% of width'
+    )
+  if (id === 237) return 'Middle patch before exposure · Untreated 0.500 / Linear 0.214'
+  if (id === 221 || id === 222)
+    return (
+      (id === 221 ? 'Whole frame' : 'Car only') +
+      ' · Travel across ' +
+      (((id === 221 ? 0.26 : 0.51) * a * b) / 100).toFixed(1) +
+      '% of frame during exposure'
+    )
+  if (id === 223) return 'Shake envelope · ' + (a * Math.exp(-0.028 * b)).toFixed(1) + '% of full strength'
+  if (id === 224)
+    return (
+      'Camera lag · ' +
+      ((0.2 * a * (1 - Math.exp(-b / Math.max(0.1, a)))) / 0.75).toFixed(1) +
+      '% of frame width'
+    )
+  if (id === 225) return 'Horizontal field of view · ' + (a + 0.18 * b).toFixed(1) + '°'
+  if (id === 226) return 'Seven ghost images along the sun–center axis'
+  if (id === 231) return 'Dust stays on the lens · Light moves with the sun'
+  if (id === 238) return 'Toe → dark bumper · Shoulder → bright sky'
+  if (id === 239)
+    return 'Whole frame · ' + Math.round(100 * (1 - Math.exp(-0.04 * b))) + '% of exposure change applied'
+  if (id === 240) return 'Nine local samples · ' + (0.5 + 0.2 * b).toFixed(1) + '% of frame height apart'
+  if (id === 243) return a + ' rays · ' + (360 / a).toFixed(1) + '° apart'
+  if (id === 245) return 'Chroma ×' + (1 + 0.03 * a).toFixed(2) + ' before compression'
+  if (id === 257)
+    return 'Residual history error · ' + (0.28 * a * (1 - b * 0.01)).toFixed(1) + '% of frame width'
+  if (id === 258) return '5 × 5 samples · Similar colors carry more weight'
+  if (id === 279) return 'Full detail inside cyan lines · ' + a + '× coarser spacing outside'
+  return 'Forced mip level · ' + a
 }

@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero the upper mesh edges coincide. At full displacement the gold vertices and connecting triangles move above and below the dashed line, visibly changing the silhouette.",
-      "version": 1,
-      "fingerprint": "f19194e77a3bac08379c373ddfad47c4a6567cb4f222a81bbbaacaa22aa210d3",
+      "reason": "Gold vertices coincide with the dashed baseline at zero. At full height both the top of the triangle strip and the outer profile rise and fall with the marked vertices.",
+      "version": 2,
+      "fingerprint": "367501cd0bae73031f4100ba47ad1052b6a7b6868856d44571e7f34d2ebbc448",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The height control flattened and then displaced the right mesh with Home and End at phone and desktop sizes. Reset brought back the smaller peaks. The left mesh stayed flat.",
+      "reason": "Relief height changes vertex positions without changing the triangle count. The profile remains visible when tilt reaches its upper limit.",
       "version": 1,
-      "fingerprint": "455a68fcb9bb0884fd0e0b63901185eb56127cf97b813d06688c2cea55f43b50",
+      "fingerprint": "af6600c7f7e9f1e1c247daf97d7694a1665446779d124e2284254bc466e58d46",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "The mountain profile breaks the upper edge at several scales while the underside remains level at 320 px.",
       "version": 1,
       "fingerprint": "514f71e11b3345228e6e6a497f0643c39f59971932f85dbf630a61b932ef0b75",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Unlike the flat shading studies, the bright central patch rises above the ring in the 89 degree view. At zero height the subdivided brass mesh is flat despite the white source.",
+      "version": 2,
+      "fingerprint": "fdb0bd6d6407be4a2d1658394a2b703121220571b01086719d13bbd82995a966",
       "reviewed": "2026-12-27"
     }
   }

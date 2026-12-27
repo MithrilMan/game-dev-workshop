@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The geometric arrow remains vertical above a fixed origin while its counterpart points through the middle of the visible fan.",
-      "version": 1,
-      "fingerprint": "f3fb7967a26ad790e56af36d854b34d72c09d8a0da81d398daab71b5a21f3ee3",
+      "reason": "Both arrows start vertical when the wall is out of range. Bringing it near removes the rightmost directions, so only the average of open directions tilts left.",
+      "version": 2,
+      "fingerprint": "561e6967fad89f22da40dd06e759c5a87aaee68881f6f19bc45edd9daa1b9aae",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Bringing the blocker closer removes sampled directions from one side. The normalized sum of the remaining directions progressively leans away.",
+      "reason": "The displayed gap falls from 76 to 8 px as proximity increases. Losing right-hand directions pulls the average left while the geometric normal stays upright on the same flat floor.",
       "version": 1,
-      "fingerprint": "84dc34a0f354c51a08b0e63971cbb96befb14a9930b684fa04fc23928451ab7e",
+      "fingerprint": "de8fd9ddd623611283f1ffa8223e061cbbbde272a9b525cabc4130ab1feaba6b",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Moving the blocker changes which rays are rejected. The normalized sum of surviving directions leans away from the obstruction while the white normal stays vertical.",
-      "version": 1,
-      "fingerprint": "88d5e6711a81dd6f020211958438401733c39b021f344acbdd35a94cd4bfa23e",
+      "reason": "With an 86 cm radius, moving the blocker between −75 and +75 cm reversed the 15° bend. Centering the blocker returned the arrow to vertical even with 22 blocked rays. The normalized direction summarizes the openings, independently of their count.",
+      "version": 2,
+      "fingerprint": "03b76a565f7184b5b7289ce12864c02549fee8c5acd505d3a7c19c455d8d03c0",
       "reviewed": "2026-12-27"
     }
   }

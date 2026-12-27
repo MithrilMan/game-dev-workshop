@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "A narrow bright contour emerges on the lamp-facing side of the head and shoulder. At zero strength both silhouettes remain dark.",
-      "version": 1,
-      "fingerprint": "08b8f3b5e1e858e7d605fac532572fb613e4566a79379483643c9700120137c7",
+      "reason": "At zero strength the silhouettes match. The arrow from the upper-right light identifies the side that gains the cyan rim while the face remains dark.",
+      "version": 2,
+      "fingerprint": "1da4cb09e135373571f3961751a49d6dfd3d0eef1167a0a05dd8566d0bf1363d",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Rim strength brings out the shoulder and head on only one side. The silhouette exercise distinguishes this edge cue from a universal outline and tests a brighter background.",
+      "reason": "At minimum the cyan edge disappears entirely. Raising the light traces one side of the head and shoulder while the unlit front stays dark, a one-sided silhouette cue.",
       "version": 1,
-      "fingerprint": "27dd503fc6b5d17adb7017a461da73c2a8c0b3b202b140dcda2775d5b5a176fa",
+      "fingerprint": "9634f02af736872dc8d5c3a932890b3a7d67b799465c502cb471fcb6c60674e2",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "The isolated band stayed camera-dependent after resizing. Changing rim strength modified the image without adding an actual backlight.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "Raising Cutoff left a narrow cyan contour on the dark sample. Strength changed the visible brightness without altering the mask. Under orbit the stone patches moved independently of the circular rim. This is a graphic cue without a backlight.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

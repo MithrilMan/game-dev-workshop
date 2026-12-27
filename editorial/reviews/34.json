@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "A fixed incoming ray and vertical reference make the change in peak direction easy to follow. The entire outgoing lobe stays above the plane at both extremes.",
-      "version": 1,
-      "fingerprint": "cf6314c6ed7cdef5a0bc927b2646e65978b8f6cfc0c182b8f98ba391717fd0f5",
+      "reason": "The eye sweeps from −80° to +80° under one fixed gold incident direction. The white intercept on the semicircle holds at 0.38, while the glossy response approaches its peak at +45°.",
+      "version": 2,
+      "fingerprint": "2eaf8b189cd68c9ed5648bda5cf973570ea2a65e508309ba5cdca59b3f385514",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Sweeping the lobe past a chosen viewing direction changes the response read along that direction. The text identifies this as a graph and bounds the free rotation by real material constraints.",
+      "reason": "The eye and measured intercept move together on both lobes. Near the mirror direction the glossy value reads 0.98 at reset, then falls to 0.16 at the positive limit. The diffuse response remains constant.",
       "version": 1,
-      "fingerprint": "4dafe8a91a67d6c63d9fda1eb6ac82270d6694482693e69206358277bacce3e9",
+      "fingerprint": "55e03de82194aea46dad41be636b4f0503982b63203841ebc7375816555c0240",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The reflected lobe swings across the vertical normal when the incident ray switches sides. Increasing roughness widens and lowers its peak.",
-      "version": 1,
-      "fingerprint": "aae2a203356acdacd7531248fd15442fcce3df5a1749314db9e7bbd3e714e2da",
+      "reason": "The gold ray and turquoise peak swap sides across the normal at ±62°. Roughening broadens the lobe and lowers its peak along the same mirror direction. The polar plot compresses a specular cosine power model.",
+      "version": 2,
+      "fingerprint": "37e51c2f130249033180e678299cc1d07aa38c4a936ad2f15270575330c4ceb7",
       "reviewed": "2026-12-27"
     }
   }

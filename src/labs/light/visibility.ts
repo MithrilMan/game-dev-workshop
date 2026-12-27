@@ -15,6 +15,7 @@ import {
   type Point,
   arrow,
   arc,
+  guide,
 } from './kit'
 
 const ground = -1.21
@@ -70,8 +71,9 @@ function slice({ root, a, b }: Study) {
       [0.23 * x, ground + 0.23 * y, 0.18],
       [x * radius, ground + y * radius, 0.18],
       0.014,
-      blocked ? rose : w > 0 ? mint : slate,
+      w === 0 ? slate : blocked ? rose : mint,
     )
+    if (w > 0 && blocked) ball(root, [x * radius, ground + y * radius, 0.18], 0.03, rose, false)
   }
   arrow(root, p, [Math.sin(b * rad) * 2.59, ground + Math.cos(b * rad) * 2.59, 0.23], paper)
   ball(root, p, 0.083, paper, false)
@@ -90,8 +92,9 @@ function hemisphere({ id, a, b, root }: Study) {
   ball(root, obs.clone().add(o).toArray(), r, slate)
   let open = 0
   for (let i = 0; i < count; i++) {
-    const phi = i * 2.399963,
-      f = (i + 0.5) / count
+    // Pair opposite azimuths so a clear hemisphere has exactly zero lateral bend.
+    const phi = ambient ? i * 2.399963 : Math.floor(i / 2) * 2.399963 + (i % 2) * Math.PI,
+      f = ambient ? (i + 0.5) / count : (2 * Math.floor(i / 2) + 1) / count
     const y = ambient ? Math.sqrt(f) : f,
       d = Math.sqrt(1 - y * y)
     const v = new T.Vector3(d * Math.sin(phi), y, d * Math.cos(phi))
@@ -111,9 +114,17 @@ function hemisphere({ id, a, b, root }: Study) {
     bar(root, o.toArray(), [0, ground + 2.55, 0], 0.017, paper)
     const bent = sum.normalize()
     arrow(root, o.toArray(), bent.clone().multiplyScalar(2.53).add(o).toArray(), sunGold)
-    return 'Bent ' + Math.round(Math.acos(bent.y) / rad) + '° from vertical · ' + open + ' clear directions'
+    return (
+      'Bent ' +
+      Math.round(Math.acos(Math.min(1, bent.y)) / rad) +
+      '° from vertical · ' +
+      open +
+      ' / ' +
+      count +
+      ' clear rays'
+    )
   }
-  return count - open + ' hits / ' + count + ' rays · ' + pct(1 - open / count) + ' occlusion'
+  return 'Blocked rays ' + (count - open) + ' / ' + count + ' · ' + pct(1 - open / count) + ' occlusion'
 }
 
 function overhang({ root, a, b }: Study) {
@@ -130,10 +141,17 @@ function overhang({ root, a, b }: Study) {
     const r = Math.min(max, d)
     const color = max > d ? rose : mint
     if (max > d) close++
-    const shell = shape(root, new T.SphereGeometry(r, 12, 8), x, y, 0, color, false)
-    shell.material.wireframe = true
-    shell.material.transparent = true
-    shell.material.opacity = 0.26
+    for (const axis of ['x', 'y'] as const) {
+      const shell = arc(root, [x, y, 0], r, color, 0.008)
+      shell.rotation[axis] = 1.16
+      shell.material.transparent = true
+      shell.material.opacity = 0.48
+    }
+    if (max > d) {
+      const request = arc(root, [x, y, -0.02], max, paper)
+      request.material.transparent = true
+      request.material.opacity = 0.43
+    }
     arc(root, [x, y, 0], r, color)
     ball(root, [x, y, 0], 0.043, paper, false)
   }
@@ -190,6 +208,7 @@ function cast(s: Study) {
     }
     rgb=mix(vec3(.016,.023,.052),vec3(.62,.44,.28),count/num);
     rgb*=1.-.08*grid(receiver*3.,.03);
+    if(!isDisk)rgb=mix(rgb,foam,ridge(length(receiver)-.12,.025));
   }
   `,
     'uniform float num,offset,widthOfLight,height;uniform bool isDisk;',
@@ -214,7 +233,14 @@ function cast(s: Study) {
         const len = Math.min(2, (3.08 - Math.sign(d) * x) / Math.max(0.00001, Math.abs(d)))
         bar(root, [x, top, 0.15], [x + len * d, top - len, 0.15], 0.011, side === sign ? mint : sunGold)
       }
-    return 'Geometric penumbra width ' + ((height * sourceWidth) / (2 - height)).toFixed(2) + ' m'
+    const spread = (height * sourceWidth) / (2 - height)
+    const core = Math.max(0, (1.92 - height * sourceWidth) / (2 - height))
+    return (
+      'Edge spread ' +
+      spread.toFixed(2) +
+      ' m · ' +
+      (core > 0 ? 'fully dark core ' + core.toFixed(2) + ' m' : 'no fully dark core')
+    )
   }
   ball(root, [0, floorY + height, 0.16], 0.39, slate)
   let seen = 0
@@ -229,7 +255,7 @@ function cast(s: Study) {
     bar(root, [0, floorY, 0.17], [reach * sin, floorY + reach * cos, 0.17], 0.014, disc >= 0 ? rose : mint)
   }
   ball(root, [0, floorY, 0.19], 0.06, paper, false)
-  return seen + ' / ' + a + ' samples visible at the center'
+  return 'Visible at the ring ' + seen + ' / ' + a + ' · ' + pct(seen / a)
 }
 
 function march({ root, a, b }: Study) {
@@ -243,14 +269,13 @@ function march({ root, a, b }: Study) {
   ball(root, [0, y0 + h, 0], 0.5, slate)
   ball(root, start, 0.067, paper, false)
   ball(root, end, 0.095, sunGold, false)
-  bar(root, start, end, 0.016, 0x4a698d)
   let distance = 0,
     i = 0
   for (; i < 48 && distance < max; i++) {
     const x = start[0] + dx * distance,
       y = y0 + dy * distance
     const d = Math.hypot(x, y - y0 - h) - 0.5
-    ball(root, [x, y, 0.06], 0.043, d < 0.005 ? rose : sunGold, false)
+    ball(root, [x, y, 0.06], d < 0.005 ? 0.079 : 0.043, d < 0.005 ? rose : sunGold, false)
     if (d < 0.005) break
     // Keep the drawn portion of a clearance circle inside the viewport.
     const segments: Point[][] = []
@@ -272,6 +297,13 @@ function march({ root, a, b }: Study) {
       }
     distance += d
   }
+  const stop = Math.min(max, distance)
+  bar(root, start, [start[0] + dx * stop, y0 + dy * stop, 0], 0.015, distance >= max ? mint : rose)
+  if (distance < max)
+    for (let t = distance + 0.1; t < max; t += 0.2) {
+      const u = Math.min(max, t + 0.1)
+      bar(root, [start[0] + dx * t, y0 + dy * t, 0], [start[0] + dx * u, y0 + dy * u, 0], 0.012, slate)
+    }
   return (
     (distance >= max ? 'Lamp reached' : i === 48 ? 'Step budget exhausted' : 'Blocked') + ' · ' + i + ' steps'
   )
@@ -285,17 +317,20 @@ function capsule(s: Study) {
     `
    if(p.y<-.76){
     vec2 q=vec2(p.x,(p.y+1.13)*2.35);
-    float shadow=0.;
+    // Use one torso footprint and distributed samples down the arms and legs.
+    float shadow=.34*exp(-sq(length(q)/.61));
     for(int i=-1;i<=1;i+=2){
      float signX=float(i);
+     float angle=radians(b);
      for(int j=0;j<14;j++){
       float t=float(j)/13.;
-      float r=.19+.36*t;
+      float r=.17+.36*t;
       float d=distance(q,vec2(signX*mix(a*.01,.19,t),0.));
-      shadow+=.072*exp(-sq(d/r));
+      shadow+=.102*exp(-sq(d/r))/(1.+1.8*t);
+      float arm=signX*(.43+.75*t*cos(angle));
+      float height=1.64+.75*t*sin(angle);
+      shadow+=.12*exp(-sq(distance(q,vec2(arm,.03))/(.12+.205*height)))/sq(height);
      }
-     float hand=signX*(.43+.75*sin(radians(b)+.48));
-     shadow+=.24*exp(-sq(distance(q,vec2(hand,.07))/.49));
     }
     rgb=vec3(.14,.28,.36)*(1.-min(.94,shadow));
    }
@@ -309,12 +344,10 @@ function capsule(s: Study) {
   for (const sign of [-1, 1]) {
     const foot: Point = [sign * x, -1.08, 0.24]
     limb([sign * 0.19, -0.17, 0.23], foot, 0.133, slate)
-    limb(
-      [sign * 0.43, 0.56, 0.27],
-      [sign * (0.43 + 0.75 * Math.sin(theta + 0.48)), 0.56 - 0.75 * Math.cos(theta + 0.48), 0.27],
-      0.11,
-      mint,
-    )
+    const wrist = sign * (0.43 + 0.75 * Math.cos(theta)),
+      level = 0.56 + 0.75 * Math.sin(theta)
+    limb([sign * 0.43, 0.56, 0.27], [wrist, level, 0.27], 0.11, mint)
+    guide(root, [wrist, level, 0.12], [wrist, -1.11, 0.12], mint)
   }
   limb([0, -0.12, 0.24], [0, 0.54, 0.24], 0.31, 0xb27550)
   ball(root, [0, 1.07, 0.27], 0.29, sunGold)
@@ -343,9 +376,11 @@ export function visibility(s: Study) {
     channel=min(channel,abs(abs(q.x)-1.89+.19*cos(q.y*5.)));
     float w=a*.006;
     float pit=1.-smoothstep(w,w+.036,channel);
-    float slope=(-dFdx(pit)+dFdy(pit))*1.6;
+    float slope=clamp((-dFdx(pit)+dFdy(pit))*1.6,-.52,.62);
     vec3 plate=vec3(.43,.21,.076)*(.56+.48*noise(p*16.)+.58*st.y);
-    rgb=plate*(1.-.84*pit+slope)+foam*pit*b*.011*noise(p*58.);
+    float flecks=cloud(q*28.);
+    float deposited=pit*smoothstep(.03,.72,flecks)*b*.01;
+    rgb=mix(plate*(1.-.84*pit+slope),foam*(.61+.28*flecks),deposited);
     rgb+=gold*ridge(r-.23,.036);
   `,
       )

@@ -87,20 +87,28 @@ export const motion: Plates = {
     (p) => p.toFixed(2) + ' s',
   ),
   153: pic(
-    'Candidate trajectories',
-    'Closest continuation',
-    'The highlighted clip bends toward the intended future positions marked in amber.',
+    'Five recorded paths',
+    'Selected clip',
+    'Steer the gold targets between recorded paths. The cyan clip switches when a different path comes closer. Only the desired path moves continuously. This example holds pose matching constant.',
     (b, p) => {
-      const aim = Math.round(p * 4)
+      const curve = (turn: number, t: number) => [49 + 158 * t, 70 + turn * t * t]
+      const desired = 100 * p - 50
+      const choice = Math.round(4 * p)
       return (
-        actor(32, 101, 0.94) +
-        loop(5, (i) =>
-          path('M49 73Q117 73 207 ' + (19 + 25 * i), b && i === aim ? C : D, b && i === aim ? 4 : 2),
-        ) +
-        loop(4, (i) => dot(115 + 31 * i, 73 + ((i + 2) / 5) ** 2 * (25 * aim - 54), 3, O))
+        actor(30, 99, 0.94) +
+        loop(5, (i) => {
+          const chosen = b && i === choice
+          return plot(31, (j) => curve(i * 25 - 50, j / 30), chosen ? C : S, chosen ? 4 : 1.6)
+        }) +
+        loop(4, (i) => {
+          const [x, y] = curve(desired, (i + 2) / 5)
+          return dot(x, y, 4.4, B) + dot(x, y, 3, O)
+        }) +
+        text(68, 130, b ? 'Clip ' + (choice + 1) : 'Desired path', b ? C : O, 11)
       )
     },
     'Desired turn',
+    (p) => (p === 0.5 ? 'Straight' : Math.abs(Math.round(p * 200 - 100)) + '% ' + (p < 0.5 ? 'up' : 'down')),
   ),
   156: pic(
     'Unadjusted stride',
@@ -133,7 +141,7 @@ export const motion: Plates = {
   160: pic(
     'Pinned fabric',
     'Gravity and wind',
-    'Two anchors remain fixed. Unsupported cloth sags and the lower rows drift with the wind.',
+    'Even at zero wind, gravity pulls the middle below the gold pins. Turn up the wind and the free hem drifts farthest. This prescribed bend illustrates the constraints without solving fabric dynamics.',
     (b, p) => {
       const pos = (x: number, y: number) => [
         53 + 16 * x + (b ? y * y * p : 0),
@@ -149,18 +157,17 @@ export const motion: Plates = {
     'Wind',
   ),
   161: pic(
-    'Guide curves',
-    'Generated strands',
-    'Interpolated hairs follow the three main curves. Increasing variation breaks up the locks.',
-    (b, p) =>
-      loop(b ? 46 : 3, (i) => {
-        const x = b ? i / 45 : i / 2
-        return path(
-          'M' + (56 + 118 * x) + ' 24q-31 50 ' + (32 * x + (b ? p * 30 * noise(i) : 0)) + ' 89',
-          i % 3 ? V : O,
-          b ? 1.2 : 3,
-        )
-      }),
+    'Three guide curves',
+    'Strands between guides',
+    'Follow the three gold curves in both views. The fine strands interpolate between them. Raise frizz to spread individual tips without moving roots or guides.',
+    (b, p) => {
+      const strand = (t: number, k: number, c: string, width: number) =>
+        path('M' + (52 + 119 * t) + ' 24q-31 50 ' + (32 * t + k) + ' 89', c, width)
+      return (
+        (b ? loop(47, (i) => strand((i + 1) / 48, p * 42 * (noise(i) - 0.5), V, 1.3)) : '') +
+        loop(3, (i) => strand(i / 2, 0, O, 2.7) + dot(52 + (119 * i) / 2, 24, 3, O))
+      )
+    },
     'Frizz',
   ),
   162: pic(
@@ -199,26 +206,40 @@ export const motion: Plates = {
     (p) => String(2 + Math.round(10 * p)),
   ),
   163: pic(
-    'Wind-up',
-    'Release',
-    'The arm draws behind the shoulder before swinging forward. Scrub the release to check the silhouette.',
-    (b, p) =>
-      dot(108, 47, 13, V) +
-      rect(108, 43, 13, 6, B) +
-      rect(96, 61, 25, 32, V, 7) +
-      path('M101 68L83 84 92 95M104 88L87 117M115 88L132 117', V, 9) +
-      group(115, 70, line(0, 0, 59, 0, O, 8) + dot(59, 0, 7, C), 1, b ? 193 + 164 * p : 193),
+    'Pull back',
+    'Swing through',
+    'The cyan fist first moves behind the shoulder, opposite the throw. Scrub the release to follow its arc forward. This change of direction makes the coming throw easier to predict.',
+    (b, p) => {
+      const start = 193,
+        end = 357
+      const pos = (a: number) => [115 + 52 * cos((a * pi) / 180), 71 + 52 * sin((a * pi) / 180)]
+      const sweep = b ? start + (end - start) * p : start
+      return (
+        dot(108, 47, 13, V) +
+        rect(108, 43, 13, 6, B) +
+        rect(96, 61, 25, 32, V, 7) +
+        path('M101 68L83 84 92 95M104 88L87 117M115 88L132 117', V, 9) +
+        loop(15, (i) => {
+          const [x, y] = pos(b ? start + (i * (end - start)) / 14 : 105 + (i * (start - 105)) / 14)
+          return dot(x, y, 1.8, b ? S : W)
+        }) +
+        (b ? arrow(148, 22, 171, 44, C) : arrow(72, 113, 54, 79, C)) +
+        group(115, 71, line(0, 0, 52, 0, O, 8) + dot(52, 0, 7, C), 1, sweep) +
+        dot(115, 71, 3, W)
+      )
+    },
     'Release phase',
   ),
   164: pic(
     'Warning begins',
     'Approaching impact',
-    'The inner fill grows until it matches the fixed damage radius. A character outside remains safe.',
+    'Watch the warning fill up. The rim marks where damage will land and the growing pink area tells you when. At impact the fill reaches the rim. The cyan character remains clear.',
     (b, p) =>
       oval(98, 86, 68, 32, R, 2) +
       (b ? alpha(0.4, oval(98, 86, 68 * p, 32 * p, P)) : '') +
       actor(188, 89, 0.94, C),
-    'Countdown',
+    'Warning elapsed',
+    (p) => (p === 1 ? 'Impact' : Math.round(100 * p) + '%'),
   ),
   165: pic(
     'Approach',
@@ -291,9 +312,9 @@ export const motion: Plates = {
   167: pic(
     'Sparse samples',
     'Ribbon strip',
-    'The sampled sword tip and base define two arcs. More samples follow the slash more closely.',
+    'Each cyan bar records the blade at one instant. The trail joins consecutive tips and bases. Increase the sample count to round out the corners without changing the start or end pose.',
     (b, p) => {
-      const n = b ? 2 + Math.floor(p * 18) : 2
+      const n = b ? 2 + Math.round(p * 18) : 2
       return (
         loop(n + 1, (i) => {
           const a = 0.06 + (i * 1.55) / n,
@@ -306,27 +327,45 @@ export const motion: Plates = {
       )
     },
     'Samples',
-    (p) => String(3 + Math.floor(p * 18)),
+    (p) => String(3 + Math.round(p * 18)),
   ),
   168: pic(
-    'Flat sprites',
-    'Mesh fragments',
-    'The same spawn points carry shaded, rotating solids instead of flat quads.',
-    (b) =>
-      loop(15, (i) =>
-        group(
-          29 + noise(i) * 177,
-          20 + noise(i + 12) * 91,
-          b ? rock(0, 0) : rect(-9, -9, 18, 18, V),
-          0.5 + noise(i + 7) * 0.4,
-          noise(i) * 180,
-        ),
-      ),
+    'Camera-facing sprites',
+    'Spinning mesh fragments',
+    'Watch the gold faces turn out of sight. Mesh fragments expose new triangles and change silhouette as they spin. The flat sprites keep facing the camera at the same spawn points.',
+    (b, p) =>
+      grid(4, 3, (i, j, k) => {
+        const x = 38 + 55 * i + 10 * (noise(k) - 0.5),
+          y = 30 + 40 * j + 7 * (noise(k + 77) - 0.5)
+        const yaw = (noise(k) - 0.5) * pi * 0.44 + p * pi
+        const radius = 12 + 4 * noise(k + 13)
+        const fragment = loop(4, (n) => {
+          const a = yaw + (n * pi) / 2
+          // Front-facing sides of a spinning square bipyramid in orthographic view.
+          const u = radius * sin(a),
+            v = radius * sin(a + pi / 2)
+          if (v <= u) return ''
+          const shade = cos(a + pi / 4 + 0.6)
+          return (
+            solid('M' + u + ' 0L0 -18 ' + v + ' 0Z', n === 3 ? O : color(0.57 + 0.3 * shade)) +
+            solid('M' + u + ' 0L0 18 ' + v + ' 0Z', color(0.23 + 0.21 * shade))
+          )
+        })
+        return group(
+          x,
+          y,
+          b ? fragment : rect(-radius, -radius, 2 * radius, 2 * radius, V),
+          0.96,
+          30 * noise(k + 12) - 15,
+        )
+      }),
+    'Mesh rotation',
+    (p) => Math.round(p * 180) + '°',
   ),
   169: pic(
     'Animation atlas',
     'Selected frame',
-    'Age picks one cell from the sprite sheet. The ring expands and thins as the central spark shrinks.',
+    'Follow the highlighted cell from left to right across each row. The particle plays these eight drawings in sequence. Its ring expands and thins while the spark shrinks.',
     (b, p) => {
       const n = Math.min(7, Math.floor(p * 8)),
         frame = (f: number) =>
@@ -338,18 +377,19 @@ export const motion: Plates = {
         : grid(4, 2, (x, y, i) => group(49 + 47 * x, 47 + y * 47, frame(i)))
     },
     'Particle age',
+    (p) => 'Frame ' + (1 + Math.min(7, Math.floor(8 * p))) + ' / 8',
   ),
   171: pic(
     'Two bright objects',
     'Bloom selection',
-    'Only the masked crystal gets a halo. The lamp on the right keeps its original sharp edge.',
+    'Raise the bloom strength. A mask sends only the crystal into the blur, so its cyan halo grows brighter. The white lamp stays sharp despite its brightness.',
     (b, p) => (b ? soft(10, alpha(p, dot(68, 70, 38, C))) : '') + gem(68, 70, 1.7, C) + dot(175, 70, 18, W),
     'Halo strength',
   ),
   173: pic(
     'Particle state',
     'CPU update',
-    'Each tick advances position and age in the same readable per-particle records.',
+    'Advance the clock by one second. The three records show the same age but different distances because the CPU adds each particle’s own speed times elapsed time to its position.',
     (b, p) =>
       loop(3, (i) => {
         const x = 33 + (b ? p * (i + 1) * 42 : 0),
@@ -362,6 +402,7 @@ export const motion: Plates = {
         )
       }),
     'Elapsed time',
+    (p) => p.toFixed(2) + ' s',
   ),
   174: pic(
     'Incoming velocity',
@@ -396,7 +437,7 @@ export const motion: Plates = {
   175: pic(
     'One sample',
     'Vector field',
-    'Sample the center row. The same particle would feel different accelerations along that row even though the field never changes.',
+    'Slide along the center row. The gold arrow isolates the acceleration at one cell in the field. Its direction changes with the sample position even though the surrounding field stays fixed.',
     (b, p) =>
       grid(10, 5, (i, j) => {
         const x = 25 + i * 21,
@@ -413,7 +454,7 @@ export const motion: Plates = {
   176: pic(
     'Scalar potential',
     'Curl field',
-    'Shift this regular test pattern. The flow follows contours around each bright peak and turns the opposite way around each dark hollow.',
+    'Shift the scalar field. Flow runs across the slope, circling light peaks and dark hollows in opposite directions. A regular test pattern makes the curl easier to follow than random noise.',
     (b, p) =>
       grid(14, 7, (i, j) => {
         const x = 20 + i * 15,
@@ -457,9 +498,9 @@ export const motion: Plates = {
     'Fine detail',
   ),
   178: pic(
-    'Seed distances',
+    'Distance to the white ring',
     'Nearest cells',
-    'Each point takes the color of its closest seed. Moving the amber seed shifts the local borders.',
+    'Move the amber seed toward the white ring. The shortest line picks its color. Where two distances tie, the cell boundary crosses the ring. This grid samples the cells at pixel centers.',
     (b, p) => {
       const pts = [
         [30 + 58 * p, 38],
@@ -470,6 +511,11 @@ export const motion: Plates = {
         [168, 117],
       ]
       const colors = [O, C, P, V, G, S]
+      const distance = (x: number, y: number) => pts.map(([u, v]) => Math.hypot(u - x, v - y))
+      const qx = 16 + (17.5 * 208) / 42,
+        qy = 14 + (4.5 * 112) / 22
+      const distances = distance(qx, qy)
+      const nearest = distances.indexOf(Math.min(...distances))
       return (
         (b
           ? tiles(
@@ -478,12 +524,18 @@ export const motion: Plates = {
               (x, y) => {
                 const u = 16 + ((x + 0.5) * 208) / 42,
                   v = 14 + ((y + 0.5) * 112) / 22,
-                  ds = pts.map(([a, d]) => Math.hypot(u - a, v - d))
+                  ds = distance(u, v)
                 return colors[ds.indexOf(Math.min(...ds))]
               },
               0,
             )
-          : '') + pts.map(([x, y], i) => dot(x, y, 5, b ? B : colors[i])).join('')
+          : pts
+              .map(([x, y], i) => line(qx, qy, x, y, i === nearest ? colors[i] : D, i === nearest ? 3 : 1.6))
+              .join('')) +
+        pts.map(([x, y], i) => dot(x, y, 5, b ? B : colors[i])).join('') +
+        dot(qx, qy, 7, B, 3.8) +
+        dot(qx, qy, 7, W, 2) +
+        dot(qx, qy, 3, colors[nearest])
       )
     },
     'Seed position',
@@ -491,7 +543,7 @@ export const motion: Plates = {
   179: pic(
     'White noise',
     'Minimum spacing',
-    'Increase the minimum gap between samples. Both panels keep 88 points, but rejecting close neighbors breaks up clusters.',
+    'Look for pairs that nearly touch. Rejecting close neighbors spreads the same 88 points more evenly without forming rows. Minimum spacing illustrates one property of blue noise.',
     (b, p) => dots(b ? p * 11 : 0),
     'Minimum gap',
     (p) => (11 * p).toFixed(1) + ' units',
@@ -521,7 +573,7 @@ export const motion: Plates = {
   182: pic(
     'Hard floor cut',
     'Depth-based fade',
-    'Reduce opacity where the dust sprite meets the floor to hide the intersection.',
+    'Widen the fade and watch the dust just above the floor disappear first. In a shader the depth gap sets opacity. This side view uses height above the floor to stand in for that gap.',
     (b, p) =>
       line(16, 93, 224, 93, S, 3) +
       loop(69, (i) =>
@@ -596,15 +648,15 @@ export const motion: Plates = {
   185: pic(
     'Undisturbed grid',
     'Expanding front',
-    'Only the annulus around the shock front pushes samples outward. Everything behind it settles back.',
+    'Watch the gold ring pass through the grid. The dots near the front shift outward and turn gold, then return to their old positions. The center settles before the outer rows move.',
     (b, p) =>
       grid(19, 11, (i, j) => {
         const x = i * 12 - 108,
           y = j * 11 - 55,
           d = Math.hypot(x, y),
-          k = b ? 1 + 0.36 * Math.exp(-((d - 67 * p) ** 2) / 39) : 1
-        return dot(120 + x * k, 70 + y * k, 2, k > 1.12 ? O : V)
-      }) + (b ? dot(120, 70, 67 * p, O, 1) : ''),
+          k = b ? 1 + 0.18 * Math.exp(-((d - 56 * p) ** 2) / 39) : 1
+        return dot(120 + x * k, 70 + y * k, 2, k > 1.05 ? O : V)
+      }) + (b ? dot(120, 70, 56 * p, O, 1.7) : ''),
     'Wave time',
   ),
   186: pic(
@@ -640,44 +692,72 @@ export const motion: Plates = {
   ),
   187: pic(
     'Emissive specks',
-    'Local particle lights',
-    'A few bright embers also light the nearby wall. The other specks remain emissive only.',
-    (b, p) =>
-      rect(16, 20, 208, 100, D) +
-      loop(19, (i) => {
-        const x = 27 + noise(i) * 186,
-          y = 30 + noise(i + 77) * 80
-        return (b && i < 4 ? alpha(p, soft(11, dot(x, y, 19, O))) : '') + star(x, y, i < 4 ? 0.75 : 0.29, W)
-      }),
+    'Light reaching the wall',
+    'Raise light power and follow the four large embers. Only their nearby bricks brighten. The specks themselves stay white. This model samples light once per brick to separate illumination from a screen halo.',
+    (b, p) => {
+      const embers = Array.from({ length: 19 }, (_, i) => [27 + noise(i) * 186, 30 + noise(i + 77) * 80])
+      return (
+        grid(13, 9, (i, j) => {
+          const x = 22 + 16 * i,
+            y = 22 + 12 * j
+          const power = b
+            ? p *
+              embers
+                .slice(0, 4)
+                .reduce((sum, [u, v]) => sum + Math.max(0, 1 - Math.hypot(x - u, y - v) / 44) ** 2, 0)
+            : 0
+          const amount = 1 - Math.exp(-2.3 * power)
+          return rect(
+            x - 7.5,
+            y - 5.5,
+            15,
+            11,
+            'rgb(' + [48 + 196 * amount, 51 + 89 * amount, 76 - 35 * amount].join(',') + ')',
+            1,
+          )
+        }) +
+        embers
+          .map(([x, y], i) => star(x, y, i < 4 ? 0.73 : 0.3, B) + star(x, y, i < 4 ? 0.56 : 0.19, W))
+          .join('')
+      )
+    },
     'Light power',
   ),
   188: pic(
-    'Density field',
-    'Advected smoke',
-    'A rotating velocity field carries a concentration of smoke around the center without changing the source.',
-    (b, p) =>
-      loop(130, (i) => {
-        const a = noise(i) * 6.28,
-          r = noise(i + 4) * 20,
-          x = 38 + r * cos(a),
-          y = r * sin(a)
-        return group(120, 70, alpha(0.34, dot(x, y, 5, C)), 1, b ? p * (x * 4 + y) : 0)
-      }) + dot(120, 70, 4, O),
+    'Smoke at rest',
+    'Smoke carried by a vortex',
+    'The arrows trace a clockwise current. The outer smoke travels around the gold center faster than the inner smoke, stretching the cloud. This example moves smoke through a prescribed flow.',
+    (b, p) => {
+      const flow = loop(8, (i) => group(120, 70, arrow(-13, -49, 13, -49, S, 2), 1, i * 45))
+      return (
+        flow +
+        loop(130, (i) => {
+          const a = noise(i) * 2 * pi,
+            r = noise(i + 4) * 18
+          const x = 38 + r * cos(a),
+            y = r * sin(a)
+          return group(120, 70, alpha(0.34, dot(x, y, 5, C)), 1, b ? p * (Math.hypot(x, y) * 4.5 - 30) : 0)
+        }) +
+        dot(120, 70, 4, O)
+      )
+    },
     'Advection time',
   ),
   189: pic(
     'Density slices',
     'Volume lookup',
-    'Each layer stores a different cross-section. The highlighted index selects the depth to sample.',
+    'Step through the violet layers from bottom to top. The cyan cross-section widens toward the middle and narrows again. These discrete samples show how depth selects a layer in a 3D texture.',
     (b, p) => {
       const n = Math.round(5 * p)
       const slice = (i: number) =>
-        solid('M-55 0L0 -24 55 0 0 24Z', i === n ? V : D) + oval(0, 0, 14 + 15 * sin(i * 0.6), 9, C)
+        solid('M-55 0L0 -24 55 0 0 24Z', i === n ? V : D) +
+        oval(0, 0, 14 + 15 * sin((i * pi) / 5), 6 + 6 * sin((i * pi) / 5), C)
       return b
         ? group(120, 70, slice(n), 1.75)
         : loop(6, (i) => group(82 + 14 * i, 95 - i * 11, alpha(i === n ? 1 : 0.32, slice(i))))
     },
-    'Slice index',
+    'Slice',
+    (p) => Math.round(p * 5) + 1 + ' / 6',
   ),
 }
 function perlin(x: number) {

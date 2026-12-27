@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The flat silhouette contrasts with a stack of lobes. Increasing self-shadow darkens the lower lobes while preserving bright caps near the sun.",
-      "version": 1,
-      "fingerprint": "b81555cb4d2cbecc3a10e62c6519a09232e3b28e23383817d714af82942081c1",
+      "reason": "Light arrows above the cloud establish the direction of travel. Under the same silhouette, longer paths through the thick center darken the underside more than the thin edges.",
+      "version": 2,
+      "fingerprint": "d6c34df0045aacc88cec37a6f15062dd945c80c9af3131b51cc8195f7c4dafca",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Self-shadow makes lower cloud lobes darker. The two sight lines in the lesson distinguish the illustrated shading cue from density sampling and repeated scattering.",
+      "reason": "Self-shadow can be turned off to recover the bright cloud section. Restoring it shows greater attenuation beneath the longest columns of droplets.",
       "version": 1,
-      "fingerprint": "a08a2c803ebf3ae579bbf30b90c565bf9fd1f7c0de19e43144f0772cd361ba0d",
+      "fingerprint": "fd8e116eab2c579061021ced79af61e1661faef73dad05dd3f42f919bfef00e5",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Erosion breaks up the continuous cloud bank and opens gaps between wisps. Maximum self-shadow darkens the lower lobes while the upper rim stays bright.",
-      "version": 1,
-      "fingerprint": "f9daeb2caae950249e492e0a6fd6f260cfaa5e62702d220a827f983e9442a8ce",
+      "reason": "At low erosion the bank stays continuous. At full erosion it separates into wisps. Removing self-shadow brightens the undersides without changing those gaps. Three probes toward the sun approximate shadow per occupied step and omit multiple scattering.",
+      "version": 2,
+      "fingerprint": "6747dfe3fc927f51a93711cb055fda46211a2011c30458e2a747b3d41f3d8b64",
       "reviewed": "2026-12-27"
     }
   }

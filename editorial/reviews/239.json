@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The initial interiors agree. The adapted view reveals the crate and raises the wall brightness at the cost of part of the tree detail in the bright window.",
-      "version": 1,
-      "fingerprint": "0cd5c1fff7955aac5d71760a3b199eb53298a9ffb36a9374a8a0c59076f26a4e",
+      "reason": "The room and window share the same gain. As the crate emerges from shadow, the outdoor tree disappears into white, making the global exposure tradeoff visible.",
+      "version": 2,
+      "fingerprint": "9bdc69b054e4b0ba9afdefa66557f7dfa3bd824f348fed970f06eb4bf5b87597",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Adaptation time reveals the interior while losing window detail. The lesson distinguishes this progress toward an exposure setting from choosing the target through metering.",
+      "reason": "Scrubbing adaptation time from entry to the adjusted view trades outdoor contrast for indoor visibility. The same gain applies throughout the scene.",
       "version": 1,
-      "fingerprint": "906158286349ff21fd9bad4c965693779570b60b229f782361f62f2421c4b364",
+      "fingerprint": "bd8cea6ab158872d3d6adc767eff985163913c8b7542503c7575b3798eb2a288",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Moving under cover first hides road detail. Advancing adaptation lifts the tunnel interior at the cost of clipping the exit.",
-      "version": 1,
-      "fingerprint": "4966a120454f996eb287b2fac1c9ab6fadcec3a27dd351d7c36f782cdbb89490",
+      "reason": "Covering the scene leaves a small bright exit. Advancing adaptation lifts the dark road and washes out the exit together. A single scale follows the fixed metering grid.",
+      "version": 2,
+      "fingerprint": "9f3bbb8a4b54c65ce012ba3e8815303b20fe328c0d7f981285dcaeed0e16cba2",
       "reviewed": "2026-12-27"
     }
   }

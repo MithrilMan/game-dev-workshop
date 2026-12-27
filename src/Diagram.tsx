@@ -1,9 +1,15 @@
 import { useSettings } from './settings'
 import { RotateCcw } from 'lucide-react'
 import { plates, drawing } from './illustrations'
+import { PbrDiagram } from './illustrations/PbrDiagram'
 export { illustrated } from './illustrations'
 
 export function Diagram({ id }: { id: number }) {
+  if (id === 33) return <PbrDiagram />
+  return <PairedDiagram id={id} />
+}
+
+function PairedDiagram({ id }: { id: number }) {
   const plate = plates[id]
   const {
     values: [value],
@@ -16,15 +22,16 @@ export function Diagram({ id }: { id: number }) {
   return (
     <figure className="diagram" data-setting={plate.control ? share : undefined} aria-label={plate.caption}>
       <Shade />
+      <figcaption>{plate.caption}</figcaption>
       <section>
         {plate.labels.map((label, i) => (
           <div key={i}>
+            {label}
             <svg
               viewBox="0 0 240 140"
               aria-hidden="true"
               dangerouslySetInnerHTML={{ __html: drawing(id, !!i, value) }}
             />
-            {label}
           </div>
         ))}
       </section>
@@ -49,10 +56,6 @@ export function Diagram({ id }: { id: number }) {
           </button>
         </div>
       )}
-      <figcaption>
-        <b>Illustration · </b>
-        {plate.caption}
-      </figcaption>
     </figure>
   )
 }

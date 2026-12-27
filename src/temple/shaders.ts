@@ -1,3 +1,4 @@
+import { comparisonShaders } from './comparisons'
 import { surfaceShaders } from './surfaces'
 import { opticsShaders } from './optics'
 import { spatialShaders, spatialFunctions } from './spatial'
@@ -56,6 +57,7 @@ void main(){
 }
 `
 export const effects: Record<string, string> = {
+  ...comparisonShaders,
   ...spatialShaders,
   ...surfaceShaders,
   ...opticsShaders,
@@ -85,11 +87,13 @@ export const effects: Record<string, string> = {
  `,
   shadow: /* glsl */ `
  before=texture2D(reference,v).rgb;
- signal=vec3(1.-max(0.,brightness(before-color))/max(.0001,brightness(before)));
+ float direct=brightness(before-texture2D(indirect,v).rgb);
+ float blocked=clamp(brightness(before-color)/max(.001,direct),0.,1.);
+ signal=vec3(direct>.001 ? blocked : 0.);
  `,
   mist: /* glsl */ `
  float dy=(mat3(world)*pos).y*p.z;
- float avg=abs(dy)<.001?1.:(1.-exp(-dy))/dy;
+ float avg=abs(dy)<.001?1.:(1.-exp(min(60.,-dy)))/dy;
  float optical=p.x*exp((p.y-world[3].y)*p.z)*length(pos)*avg;
  signal=vec3(exp(-optical));
  color=mix(vec3(.4,.62,.75),color,signal);
@@ -107,6 +111,7 @@ export const effects: Record<string, string> = {
 export function composite(effect: string) {
   return (
     shared +
+    (effect === 'shadow' ? lightDepth : '') +
     /* glsl */ `
  void main(){
   vec3 pos=locate(v);
@@ -114,6 +119,7 @@ export function composite(effect: string) {
   vec3 color=texture2D(lit,v).rgb,before=color,signal=vec3(0.);
   if(mode==3) color=vec3(min(z/profile,1.));
   else if(mode==4) color=normalAt(v,pos)*.5+.5;
+  ${effect === 'shadow' ? 'else if(mode==6) color=lightDepth();' : ''}
   else if(mode!=5){
    ${effects[effect]}
    if(mode==1 && v.x<divider) color=before;
@@ -125,3 +131,22 @@ export function composite(effect: string) {
  }`
   )
 }
+
+// PCF textures expose comparison results. Bisect at each texel center so the
+// teaching view reads the actual sun map without re-rendering a second scene.
+const lightDepth = /* glsl */ `
+uniform highp sampler2DShadow sunMap;
+vec3 lightDepth(){
+ vec2 uv=(v-.5)*vec2(max(1.,pixel.y/pixel.x),max(1.,pixel.x/pixel.y))+.5;
+ if(any(lessThan(uv,vec2(0.)))||any(greaterThanEqual(uv,vec2(1.))))return vec3(.005,.01,.025);
+ vec2 size=vec2(textureSize(sunMap,0));
+ uv=(floor(uv*size)+.5)/size;
+ float z=0.;
+ float stepSize=.5;
+ for(int i=0;i<12;i++){
+   if(texture(sunMap,vec3(uv,z+stepSize))>.5)z+=stepSize;
+   stepSize*=.5;
+ }
+ return vec3(1.-smoothstep(.2,.72,z));
+}
+`

@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Two arrows branch from one parameter. The dry roof and road gain distinct bright streaks together at maximum rain.",
-      "version": 1,
-      "fingerprint": "d74c7100a5f4cfa6efb79d54398443e05d874d429f7f1c932cb4bbb898551431",
+      "reason": "One rain value branches to roof and road. Their highlights grow by different amounts from the same dry starting point, showing material-specific responses to a shared parameter.",
+      "version": 2,
+      "fingerprint": "b72c11dd0e7b37ef8a469179efe8a98247846ea1910dbe5ca80d21d7a758e08b",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Rain drives highlights on two materials together. Reducing the value reverses both immediately, setting up the explanation of stored wetness and local shelter masks.",
+      "reason": "Increasing a single rain parameter drives unequal highlight widths on roof and road. Returning to dry removes both responses together.",
       "version": 1,
-      "fingerprint": "d4e13f95e94f0a4e6f676edfc859d5797e8ae4df4fafbe1bec21fec34a7f8f00",
+      "fingerprint": "d9bb88e4cb545b7a11f5f4762eee6e15bbe51e2a048eaf940ae75512feae08f9",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Several beacon cores brighten together with the shared scalar. Changing the companion parameter alters the surfaces across the same group.",
-      "version": 1,
-      "fingerprint": "0bb9208f41712c41a41db27e5689f2ecb77108a40dfe0df508e18596d8816657",
+      "reason": "The differently painted towers converge toward the same frost tint. Glow changes all five tips independently of frost. The controls stand in for shared parameters across several materials.",
+      "version": 2,
+      "fingerprint": "3b496a31be5d044a81eb01ad87d277c6c019a9e39c3bbf4f854df4afd4173825",
       "reviewed": "2026-12-27"
     }
   }

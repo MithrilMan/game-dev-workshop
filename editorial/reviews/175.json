@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The isolated amber arrow matches the highlighted position and direction in the full field, from first to last column.",
-      "version": 1,
-      "fingerprint": "bcdc186ecf887a05dae322dd1382a142d3fea4d4a27b660295114cea18655d63",
+      "reason": "The isolated arrow matches the direction of the selected gold cell across the center row. The neighboring cyan directions stay fixed when the probe changes column.",
+      "version": 2,
+      "fingerprint": "e4b51f82714296b14b3346e3e6f12d946cc7d2a40d0549925a64da5b05cd47fb",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving along the center row changes the sampled acceleration without editing the field. The arrow shows the local influence rather than an integrated trajectory.",
+      "reason": "Changing the sample column selects a new local direction without editing the field. The isolated acceleration arrow makes clear that the control samples a cell rather than moving a particle.",
       "version": 1,
-      "fingerprint": "1e431163926e5b80c9c87208f08789dc633ac276968d959a0926a43040d19624",
+      "fingerprint": "f16d923ddea9becb7c15b1c66ac6650031e2219b6f20c2de8dec6a9d8279f513",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Swirl reversal flips the gold paths above or below the vortex. Increasing column count fills in the cyan vector samples while preserving six tracers.",
-      "version": 1,
-      "fingerprint": "9b5c7bd6c0cb0a18eba7d25ecf2363bfe1c54ae6b082e5017e1867dd34224e29",
+      "reason": "At zero swirl all six paths are straight on both coarse and fine grids. Reversing swirl bends the paths from below the center to above it. Changing from 4 to 19 columns alters the interpolated routes. The grid prescribes velocity directly.",
+      "version": 2,
+      "fingerprint": "01a70870ffc91de700fadee4ae0b1f2c338c410f6d6d000810667ed792bf246a",
       "reviewed": "2026-12-27"
     }
   }

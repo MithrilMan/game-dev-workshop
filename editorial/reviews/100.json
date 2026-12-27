@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The active label and orange face in the net match the top-down ray at the left, right and lower sides inspected. The top and bottom faces remain visible outside the sweep.",
-      "version": 1,
-      "fingerprint": "a53f3602be94453a20cdd8ba2ffdec786ca8881ca47ee501a5b6cd08b30079c2",
+      "reason": "The top-down ray starts at the negative X wall and ends at negative Z. The highlighted square and dot in the unfolded cube move with it, leaving the two vertical faces unused.",
+      "version": 2,
+      "fingerprint": "d40cdfbbe144694600260160651004e4505dee55bfa53c6b4324abf16c5cf850",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Sweeping 270 degrees along the horizon changes both face and lookup position. A horizontal slice keeps the angular lookup separate from camera translation.",
+      "reason": "Sweeping the horizontal angle moves the lookup across side faces of the unfolded cube. The caption explains why the top and bottom cannot be reached with this control.",
       "version": 1,
-      "fingerprint": "af608354d4224d4bb2dd456492955ed4d6c7d79269fc4d6507986370eaa281e5",
+      "fingerprint": "227b0e10257b632865ed1d2f8753fadf6d015897dc0bf555d85790ba8389d718",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Sweeping elevation selects opposite cube faces. The adjacent square shows local coordinates of the same direction hit, without seam filtering.",
-      "version": 1,
-      "fingerprint": "ccd3ad620ee018dcd3dca4d397f8ad73344c95566cfd49d7ccc822b78afcb112",
+      "reason": "At zero elevation, crossing 45° azimuth moved the lookup from the edge of +Z onto +X. Elevation extremes selected opposite Y faces. The square plots the remaining coordinates at the cube hit, before texture orientation or filtering.",
+      "version": 2,
+      "fingerprint": "7d29aecd3a29527094a0b377ea2508d2e72eeeea9a2d7bebe7e6d018c7112168",
       "reviewed": "2026-12-27"
     }
   }

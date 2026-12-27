@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The direct ray stops at the roof in both panels. Increasing the sky contribution brightens the exposed floor and the outer rim of the shaded sphere without moving the sun.",
-      "version": 1,
-      "fingerprint": "f2dfc042b7cfd2d4e2c08809ed62b20f5025a7415ab7054f27a0bf3efb7ac8be",
+      "reason": "The sun ray stays intercepted by the same roof. At high sky intensity the exposed strip and sky-facing side of the sheltered sphere turn cyan, with separate incoming arrows from the open side.",
+      "version": 2,
+      "fingerprint": "f72e584af2399a7e6a205b302b48f9146b7e961d432254cb8d2f84d3fd98e2e7",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Touch and Home/End at mobile width removed and restored the blue sky rays and floor patch. Reset returned to the intermediate fill level.",
+      "reason": "As sky intensity returns from zero, the open floor and one side of the sheltered sphere brighten. The short sun arrow remains stopped at the roof, isolating sky fill.",
       "version": 1,
-      "fingerprint": "c03053e2505ea6717998dd0708118cab8122146002694d2ad68ba01d17096091",
+      "fingerprint": "e430ca0626a238625e29f8d813255aae16da65538c012096421ae9ff2b8c0f8b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Sky fill and sun power both affected the offline temple after the resize. The direct-only pass clarifies why the shaded areas still have light in Scene.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "With sun and sky both at zero the stone went black, leaving emission and background visible. Raising only Sky fill lit the upward-facing paving blue. The hemisphere has no shelter test or hidden room light.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

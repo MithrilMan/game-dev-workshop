@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Reversing layer order changes the two standard overlaps at high opacity. The equal-weight pair keeps matching mixed centers.",
-      "version": 1,
-      "fingerprint": "813d08802f5fe8767bc3eba9973155a191a77dc237d8939175230fd37c3b8301",
+      "reason": "At partial opacity, reversing the layer order changes the conventional overlap color. The equal-weight example produces matching centers for both orders with unchanged outlines.",
+      "version": 2,
+      "fingerprint": "7997a73e579ed77c6310b74df45341bdb3aa8a4ade97cfd5b64b49c1fb751abd",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Both stacks vanish at zero. At full opacity the last color hides the first in the reference while the equal-weight result retains both contributions.",
+      "reason": "Partial opacity exposes different back-to-front results. At high opacity the equal-weight version still mixes the colors, making its loss of front-layer priority apparent.",
       "version": 1,
-      "fingerprint": "f5649a0dcb71e52ab8a6f6acbc3618cf1e6f79f3f5a8bf76310487a110bc9b87",
+      "fingerprint": "8af8377a01baedb5f2454c5392e755c3fe9ab61a21061740127537461f54c093",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "When both panes are opaque the ordered side favors the last pane. The weighted overlap still includes amber and cyan.",
-      "version": 1,
-      "fingerprint": "993b6b2035272de61c0c36d7a6cb20cd73e5716326fd303e3c18d02d11f3ffe1",
+      "reason": "The checker shows through both circles. At high cyan opacity ordered compositing hides the underlying overlap while weighted accumulation retains amber. Removing either layer eliminates the ordering conflict.",
+      "version": 2,
+      "fingerprint": "5ec8f85fbf7adc06b3a4a647be30051a7784824934f6b796ce947d57cc1add1d",
       "reviewed": "2026-12-27"
     }
   }

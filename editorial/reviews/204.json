@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The three separated gems retain their colors in both views. The gold border changes independently of the cyan material.",
-      "version": 1,
-      "fingerprint": "ff6b7829757c5178a20003303925b403d508e352adf5ac207d8dd227b68e2b2c",
+      "reason": "A contour fits every gem in the reference. The filtered pass retains a single gold contour on the selected silhouette, leaving the other gem colors untouched.",
+      "version": 2,
+      "fingerprint": "bdbcedb28ca1b714ac12471ae09b2202ebbb8565659dd31bfb4c225b76183154",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Choosing a different gem moves the one eligible outline. The all-edges reference still marks all three, even when both outside gems share the same color.",
+      "reason": "Moving between gems switches the contour in discrete steps. The other panel continues outlining every object so a change of selection is easy to isolate.",
       "version": 1,
-      "fingerprint": "beec7274cbaf47aec4d58016914b90448f4a77f28d065915d5db496a8a18c144",
+      "fingerprint": "eee68abd342c4701fa6265d5bd0df9ad68e299690ce26db1d5a50453c7666e9a",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "The adjustable outline remained localized to the selected object. Orbit changed its isolated footprint, and the guided example kept responding after switching layouts.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "Expanding the ring from 1 to 14 pixels bridges the gaps between the pennants while the surrounding masonry stays unmarked. Zero intensity erases the line without erasing the selected depth. Orbit moves the contours on the cloth.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Fine alternating stitches emerge over pink and purple bands as thread weight increases. Their spacing stays much smaller than the unchanged band width.",
-      "version": 1,
-      "fingerprint": "18fbd0e4804b0aec5bedf28c99cd93ed8debd6f8c25c64264f2d256eadc1ed1f",
+      "reason": "The five broad bands align across both panels at all settings. The small woven checks strengthen inside the same bands, preserving the large pattern.",
+      "version": 2,
+      "fingerprint": "3c26dd996d449ae43117c136d48fc8ae42191e5f9701057d2b84f59f4b06f801",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Thread weight increases the visibility of the weave without changing its repeat count. The lesson separates this layer strength from physical thread size and filtering at a distance.",
+      "reason": "Thread weight zero removes the checks entirely. The high-contrast weave reappears across several bands without moving any of the vertical boundaries.",
       "version": 1,
-      "fingerprint": "3c4b795c683af77b8b0a4367b04fc1fa9e7af121ea4fd78587e582b866d72544",
+      "fingerprint": "8cb08165e844a668ac66d3f57542ce982e1791d0a064ced71c4c810c5b09e93d",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Removing contrast hides the crossed threads. More repeats shrink the thread pattern without moving the large dyed diamonds.",
-      "version": 1,
-      "fingerprint": "bc4aa7b3750c0fce5bfaabeb2b833bcf7ca0b6942993074aa3af596056534552",
+      "reason": "At zero contrast the fine weave disappears. Four to 40 repeats change the crossing size while the large red diamond and gold lines stay put. This modulates surface color without modeling actual fibers.",
+      "version": 2,
+      "fingerprint": "dd01cb1e1972241f67a1447ff8f0192219216e5c06037465426ec48354db0302",
       "reviewed": "2026-12-27"
     }
   }

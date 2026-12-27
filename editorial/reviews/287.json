@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Boot prints have matching heels and toes in the offscreen mask and on the grass. Light mask values become dark compressed patches.",
-      "version": 1,
-      "fingerprint": "27f82953240f93058425186d19d8578396e6fef534ac70258439ca8bad6046c5",
+      "reason": "Heel and toe marks align between the stored mask and the grass. Earlier prints remain as the ninth stamp arrives, making persistence across updates visible.",
+      "version": 2,
+      "fingerprint": "1c79103a843ec6bf5a6d3d043e484b5607f4e6f7d203c075c8a6134066fcb5f4",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Both surfaces start empty and finish with nine matching marks. Reset restored a seven-print trail in each view.",
+      "reason": "Stepping forward appends heel and toe stamps to the existing pattern. Earlier marks remain visible in both mask and grass, demonstrating retained texture writes.",
       "version": 1,
-      "fingerprint": "ef62445b3725afba14391e4e76c6ccaad8746b11646935fab71f91e5abd9fb86",
+      "fingerprint": "fc1bb0eaf6fa818411c387a14cdb512ff591c6dc5b5684bc624f75f657e17e4b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "The isolated source grid loaded after re-entry. Target size and reconstruction filtering changed the rendered image while the temple kept its framing.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "At 0.2 scale the phone view rendered into a 65 by 46 target. The central magnifier exposed individual blade texels. Bilinear filtering softened the displayed steps without changing the source texels in Isolate.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

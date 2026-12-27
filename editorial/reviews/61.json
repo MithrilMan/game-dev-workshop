@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Each kit part occupies one bay. Moving the door between the outer slots swaps it with a panel without breaking the joints under the upper windows.",
-      "version": 1,
-      "fingerprint": "9c33929c5d2d559c4bc8035165cf3a22f6b13034580992dbdb8bfa9fad7a31f9",
+      "reason": "The amber pointer and door move together from the first bay to the fourth. All panel seams continue to meet the upper row, which makes the shared module width visible.",
+      "version": 2,
+      "fingerprint": "316a8d817845d4f50eff94efad3302c5c9705e0c6a13f95c6632592df6b5daad",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Home placed the entrance in slot 1 and End in slot 4. Reset returned it to slot 3 on both viewport widths. The pointer and readout followed the doorway.",
+      "reason": "Stepping through entrance slots swaps a whole lower panel each time. The four allowed positions illustrate a grid constraint without implying arbitrary placement.",
       "version": 1,
-      "fingerprint": "649ff7e567d3de878e6b90e6107acbd8090796175133e5c341bedad46d98ea49",
+      "fingerprint": "94077c535d11858ae4952f05c8bd27d3a4bba3ef0648a83a3bde30d23d1ed049",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "The facade grows from three to seven bays with end towers retained. Moving the door slot relocates the arch and stairs without breaking the top ledge.",
-      "version": 1,
-      "fingerprint": "86c58c6d56204db0f6d8f43a799f54472bff3a3cefb86e2e9428e60defe653f5",
+      "reason": "Three to seven bays keep both towers attached. The entrance snaps to either end, and positions 1 and 2 share the first bay on a three bay wall. The kit models a straight span with fixed sockets.",
+      "version": 2,
+      "fingerprint": "14eb53b272749388ae98a34613f7aaafb5ae0a095c75127c93b16d3b85588a9c",
       "reviewed": "2026-12-27"
     }
   }

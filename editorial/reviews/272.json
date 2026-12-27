@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The plain district gains roofs and windows on the nearest three buildings at half detail and all five at maximum. The building footprints stay aligned.",
-      "version": 1,
-      "fingerprint": "94cfbbfe08deaa475bc9b2ed8636ef1d4cba74b4cc5f911a56dd47cd97bfdbb6",
+      "reason": "The five plain building proxies acquire individual roofs as geometry arrives. Changes to the skyline distinguish this update from improved surface detail.",
+      "version": 2,
+      "fingerprint": "f686a22cd6c81a7f3ec045e50d4011e507c7f921d05079678059f1a295c7b5ee",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Resident detail adds roofs and windows to the nearer buildings first. The route and travel-time example explains how actual data arrival can lag behind a requested level of detail.",
+      "reason": "The resident-detail control replaces buildings in sequence. An unfilled slot still shows its proxy, making the transition easy to follow along the street.",
       "version": 1,
-      "fingerprint": "0daae215c5db4f205b6c5107aab9049b12438e0bf4619b241ccc2dfca3f0500f",
+      "fingerprint": "051eff96e259439a18bde2cc194a066ca2fd80b838128742369a64bdd7c32f45",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Raising the resident budget replaces scaffold segments with station panels. Turning the station reveals the boundaries of the arrived sections.",
-      "version": 1,
-      "fingerprint": "d3636e5a9f8a6c097bc2421c4665ad82e11f9c7a03a20529dd3a95facd74186a",
+      "reason": "The first delivery fills only one tower outline. Further arrivals replace the remaining cages while a turn reveals their depth. This shows availability states with no live network request.",
+      "version": 2,
+      "fingerprint": "72d5c0d3bacb250c5e6acf0df89b77c3bca39d0753a33a6a80afc4f18e59c4f2",
       "reviewed": "2026-12-27"
     }
   }

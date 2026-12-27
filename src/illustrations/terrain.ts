@@ -27,7 +27,6 @@ import {
   solid,
   sphere,
   wall,
-  tiles,
   floor,
   V,
   C,
@@ -42,12 +41,12 @@ import {
   type Plates,
 } from './ink'
 const grass = (x: number, y: number, d: number, c = G) =>
-  group(x, y, solid('M-3 0Q-1 -22 ' + d + ' -51Q6 -21 3 0Z', c))
+  group(x, y, solid('M-3 0Q-3 -22 ' + d + ' ' + -Math.sqrt(54 ** 2 - d ** 2) + 'Q4 -21 3 0Z', c))
 const terrain = (f: (i: number) => number, c = G) =>
   plot(52, (i) => (i === 0 ? [20, 126] : i === 51 ? [220, 126] : [16 + i * 4, f(i)]), c, 2, '#274751')
 const bank = (w: number) =>
   solid('M0 140V76Q120 28 240 76V140', '#20617b') +
-  loop(60, (i) => dot(i * 4, 76 - 48 * (i / 60) * (1 - i / 60), w * (0.2 + 0.8 * noise(i)), W))
+  loop(60, (i) => dot(i * 4, 76 - 96 * (i / 60) * (1 - i / 60), w * (0.2 + 0.8 * noise(i)), W))
 const waves = (t: number, a = 8) =>
   loop(6, (i) =>
     plot(91, (j) => [12 + j * 2.4, 28 + i * 16 + sin(j * 0.21 + t + i * 0.8) * a], i % 2 ? C : '#439dc2', 2),
@@ -94,24 +93,37 @@ export const terrainPlates: Plates = {
     (p) => 'Slot ' + (1 + Math.round(3 * p)),
   ),
   62: pic(
-    'Painted vertices',
-    'Interpolated weight',
-    'The green influence spreads from one painted corner across the triangle.',
-    (b, p) =>
-      loop(51, (i) =>
-        line(
-          120 - 1.6 * i,
-          19 + 1.9 * i,
-          120 + 1.6 * i,
-          19 + 1.9 * i,
-          b ? hue(267 - 126 * (1 - i / 50) * p) : D,
-          2.4,
-        ),
-      ) +
-      dot(120, 19, 6, hue(267 - 126 * p)) +
-      dot(40, 114, 6, hue(267)) +
-      dot(200, 114, 6, hue(267)),
-    'Paint weight',
+    'Weight at each vertex',
+    'Weight across the face',
+    'Paint the top corner green. The white ring marks a point halfway down the triangle. Its green weight is half the value at the top because the two bottom vertices stay at zero.',
+    (b, p) => {
+      const tint = (weight: number) =>
+        'rgb(' + [172 - 109 * weight, 141 + 99 * weight, 255 - 135 * weight].join(',') + ')'
+      return (
+        loop(51, (i) =>
+          line(
+            120 - 1.6 * i,
+            22 + 1.84 * i,
+            120 + 1.6 * i,
+            22 + 1.84 * i,
+            b ? tint((1 - i / 50) * p) : D,
+            2.4,
+          ),
+        ) +
+        dot(120, 22, 6, tint(p)) +
+        dot(40, 114, 6, V) +
+        dot(200, 114, 6, V) +
+        text(120, 12, Math.round(p * 100) + '%', W, 11) +
+        text(40, 133, '0%', W, 11) +
+        text(200, 133, '0%', W, 11) +
+        (b
+          ? dot(120, 68, 6, W, 2) +
+            line(126, 68, 173, 68, W, 1.5) +
+            text(196, 72, (p * 50).toFixed(1) + '%', W, 12)
+          : '')
+      )
+    },
+    'Top weight',
   ),
   63: pic(
     'Moves with the block',
@@ -149,7 +161,7 @@ export const terrainPlates: Plates = {
   64: pic(
     'Uniform stamps',
     'Jittered stamps',
-    'Each cell shifts, scales and rotates its patch independently to break repetition.',
+    'Each green patch is a copy of one texture stamp. Increase jitter and follow the turquoise spot. It turns with each stamp as random offsets and scales break up the rows.',
     (b, p) =>
       grid(6, 3, (x, y, i) =>
         group(
@@ -163,38 +175,50 @@ export const terrainPlates: Plates = {
     'Jitter',
   ),
   65: pic(
-    'Candidate points',
-    'Path exclusion',
-    'Only stones outside the protected strip survive. Widen it to clear a route.',
-    (b, p) =>
-      path('M12 109L228 31', D, 10 + p * 38) +
-      loop(95, (i) => {
-        const x = 18 + noise(i) * 204,
-          y = 16 + noise(i + 99) * 108
-        return b && Math.abs(y - 113 + x * 0.36) < 12 + p * 19 ? '' : poly(x, y, 2 + noise(i + 25) * 4, 5, S)
-      }),
+    'Candidate stones',
+    'Protected path',
+    'Widen the path. Amber stones touch the strip, so the placement rule drops them. All other stones stay where they were. The rule tests the radius of each stone as well as its center.',
+    (b, p) => {
+      const width = 10 + p * 38
+      return (
+        path('M0 113L240 29', D, width) +
+        line(0, 113, 240, 29, S, 1) +
+        loop(95, (i) => {
+          const x = 18 + noise(i) * 204,
+            y = 16 + noise(i + 99) * 108
+          const radius = 2 + noise(i + 25) * 4
+          const blocked = Math.abs(y - 113 + x * 0.35) / Math.hypot(1, 0.35) < width / 2 + radius
+          return b && blocked ? '' : poly(x, y, radius, 5, blocked ? O : C)
+        })
+      )
+    },
     'Path width',
+    (p) => (10 + p * 38).toFixed(1) + ' units',
   ),
   66: pic(
-    'Pinned roots',
-    'Wind gust',
-    'Blade tips travel together while the base stays attached to the soil.',
+    'Roots at rest',
+    'Wind across the row',
+    'Raise wind strength. Adjacent tips bend together while the gold root markers stay put. The varying bend along the row shows a single moment in a gust.',
     (b, p) =>
       floor +
-      loop(14, (i) => grass(23 + i * 14, 115, b ? 38 * p * (0.8 + 0.4 * sin(i * 0.5)) : 0, i % 3 ? G : C)),
-    'Wind',
+      (b ? arrow(30, 34, 30 + 150 * p, 34, C, 2.4) : '') +
+      loop(14, (i) => {
+        const x = 22 + i * 13
+        return grass(x, 115, b ? 34 * p * (0.8 + 0.4 * sin(i * 0.5)) : 0, i % 3 ? G : C) + dot(x, 115, 2.2, O)
+      }),
+    'Wind strength',
   ),
   67: pic(
     'Undisturbed grass',
     'Local bending',
-    'Only plants within reach of the moving character bend away.',
+    'Move the walker. Grass bends away from the contact area, then returns upright as the walker passes. Distant blades stay still even at the ends of the path.',
     (b, p) => {
       const x = 47 + p * 146
       return (
         floor +
         loop(16, (i) => {
           const dx = 21 + i * 13 - x
-          return grass(x + dx, 115, b ? Math.sign(dx) * Math.max(0, 49 - Math.abs(dx)) : 0)
+          return grass(x + dx, 115, b ? Math.tanh(dx / 6) * Math.max(0, 46 - Math.abs(dx)) : 0)
         }) +
         actor(x, 115, 1.3)
       )
@@ -203,26 +227,46 @@ export const terrainPlates: Plates = {
   ),
   68: pic(
     'Weights in RGB',
-    'Grass, dirt and stone',
-    'Red selects dirt, green selects grass and blue selects stone. The boundaries blend adjacent materials.',
-    (b) =>
-      tiles(
-        24,
-        13,
-        (x, y) => {
-          const a = Math.max(0, Math.min(1, (x + sin(y) * 2 - 7) / 3)),
-            d = Math.max(0, Math.min(1, (x - 15 + cos(y) * 2) / 3))
-          return (
-            'rgb(' +
-            (b
-              ? [172 - 89 * a + 42 * d, 108 + 73 * a - 54 * d, 60 + 27 * a + 62 * d]
-              : [255 * (1 - a), 255 * (a - d), 255 * d]
-            ).join(',') +
-            ')'
+    'Dirt, grass and stone',
+    'Slide the white box across the map. Red controls dirt, green controls grass and blue controls stone. Stop at column 6 to mix 60% dirt with 40% grass. The weights always add up to 100%.',
+    (b, p) => {
+      const probe = Math.round(18 * p)
+      const weights = (x: number, y: number) => {
+        const shift = 1.5 * sin(y - 3)
+        const dirt = Math.round(100 * Math.max(0, Math.min(1, (8 - x + shift) / 5)))
+        const stone = Math.round(100 * Math.max(0, Math.min(1, (x - 10 + shift) / 5)))
+        return [dirt, 100 - dirt - stone, stone]
+      }
+      const cells = grid(19, 7, (i, j) => {
+        const [r, g, s] = weights(i, j)
+        const values = b
+          ? [172 * r + 83 * g + 125 * s, 108 * r + 181 * g + 127 * s, 60 * r + 87 * g + 149 * s]
+          : [255 * r, 255 * g, 255 * s]
+        return rect(
+          15.5 + i * 11,
+          14 + j * 12,
+          11,
+          12,
+          'rgb(' + values.map((v) => v / 100).join(',') + ')',
+          0,
+        )
+      })
+      const marker = 'M' + (15.5 + probe * 11) + ' 50h11v12h-11Z'
+      const names = b ? ['Dirt', 'Grass', 'Stone'] : ['Red', 'Green', 'Blue']
+      return (
+        cells +
+        path(marker, B, 5) +
+        path(marker, W, 2.4) +
+        weights(probe, 3)
+          .map(
+            (w, i) =>
+              text(43 + i * 77, 115, names[i], W, 11) + text(43 + i * 77, 131, w + '%', w ? O : S, 12),
           )
-        },
-        0,
-      ),
+          .join('')
+      )
+    },
+    'Sample column',
+    (p) => String(Math.round(p * 18) + 1),
   ),
   69: pic(
     'Slope relative to level',
@@ -292,7 +336,7 @@ export const terrainPlates: Plates = {
   71: pic(
     'Restart per tile',
     'Sample across joins',
-    'Read each strip and the graph above it together. In local space, the pattern restarts at each divider. World coordinates preserve the value on both sides of the join.',
+    'Look at each tile seam. The gold dot ends one strip and the white ring starts the next. Local coordinates restart the pattern. With world coordinates the marks coincide even when the frequency changes.',
     (b, p) => {
       const sample = (j: number) =>
         0.5 + 0.32 * sin(j * (1 + 2 * p) * 0.045) + 0.13 * sin(j * (1 + 2 * p) * 0.105)
@@ -315,20 +359,34 @@ export const terrainPlates: Plates = {
     (p) => (1 + 2 * p).toFixed(1) + '×',
   ),
   72: pic(
-    'Repeated tile',
-    'Stochastic sampling',
-    'Vary the offsets and rotations of the repeated stone cluster. Watch the rows break up while the three stones remain recognizable.',
-    (b, p) =>
-      grid(6, 3, (x, y, i) =>
-        group(
-          x * 35 + 33 + (b ? p * (noise(37 + i) - 0.5) * 12 : 0),
-          y * 35 + 35 + (b ? p * (noise(88 + i) - 0.5) * 12 : 0),
-          oval(-5, 0, 8, 5, S) + oval(7, -7, 4, 3, W) + dot(6, 8, 3, V),
-          1,
-          b ? 360 * noise(i) * p : 0,
-        ),
-      ),
-    'Patch variation',
+    'One repeating tile',
+    'Blended texture samples',
+    'Follow a bright vein across the stone. Each tile samples the same pattern at a different offset. Increase variation to break the repeated rows. The offsets overlap and blend near tile boundaries.',
+    (b, p) => {
+      // Four bilinear weights blend the same wrapped stone texture with independent offsets.
+      const shades = Array.from({ length: 10 }, () => '')
+      grid(48, 24, (x, y) => {
+        const u = (x + 0.5) / 12,
+          v = (y + 0.5) / 12
+        const baseX = Math.floor(u),
+          baseY = Math.floor(v)
+        let value = 0
+        for (let i = baseX; i <= baseX + 1; i++)
+          for (let j = baseY; j <= baseY + 1; j++) {
+            const cell = i + 7 * j,
+              strength = b ? p : 0
+            const a = 2 * pi * (u + strength * noise(cell)),
+              d = 2 * pi * (v + strength * noise(cell + 44))
+            const vein = Math.cos(a + 1.6 * sin(d) + 0.8 * cos(2 * a + d))
+            const sample = 0.14 + 0.25 * (0.5 + 0.5 * cos(a + d)) + 0.61 * ((1 + vein) / 2) ** 5
+            value += sample * (1 - Math.abs(i - u)) * (1 - Math.abs(j - v))
+          }
+        shades[Math.round(value * 9)] += 'M' + (12 + x * 4.5) + ' ' + (16 + y * 4.5) + 'h4.6v4.6h-4.6Z'
+        return ''
+      })
+      return shades.map((d, i) => (d ? solid(d, hue(190 + 4 * (9 - i), 16 + 8 * i)) : '')).join('')
+    },
+    'Offset variation',
   ),
   73: pic(
     'Repeated grass clump',
@@ -363,7 +421,7 @@ export const terrainPlates: Plates = {
   75: pic(
     'Virtual pages',
     'Resident tiles',
-    'Shift the requested pages. The same four cache slots now hold different virtual addresses. This sketch assumes every request has finished loading.',
+    'Match each highlighted page number to a cache slot. Changing the request replaces the four resident pages without expanding the cache. This view skips loading delays.',
     (b, p) => {
       const column = Math.round(5 * p)
       const pages = [0, 1, 3, 2].map((offset, i) => i * 6 + ((column + offset) % 6))
@@ -379,10 +437,11 @@ export const terrainPlates: Plates = {
             4,
             (x, y, i) =>
               rect(30 + x * 30, 14 + y * 28, 28, 26, pages.includes(i) ? V : D) +
-              text(44 + x * 30, 31 + y * 28, i),
+              text(44 + x * 30, 31 + y * 28, i, pages.includes(i) ? B : W),
           )
     },
     'Page selection',
+    (p) => 'Set ' + (1 + Math.round(5 * p)),
   ),
   76: pic(
     'Before impact',
@@ -418,7 +477,7 @@ export const terrainPlates: Plates = {
   77: pic(
     'Control points',
     'Road along spline',
-    'The ribbon turns with the path. Short dashes follow the tangent instead of a fixed world axis.',
+    'Bend the path through the gold points. Each short center stripe turns with the local road direction. The wide ribbon shows where a road mesh would sit along the curve.',
     (b, p) => {
       const y = (i: number) => 70 + 39 * p * sin(i * 0.08)
       return (
@@ -433,7 +492,7 @@ export const terrainPlates: Plates = {
   78: pic(
     'Placement rules',
     'Generated clearing',
-    'The seed changes where the trees grow. Their roots stay clear of the winding route.',
+    'Green dots mark sites accepted by a rule that keeps roots clear of the road. Change the seed and return to it. The same trees reappear while the road and goal stay fixed.',
     (b, p) =>
       winding(0) +
       loop(49, (i) => {
@@ -447,15 +506,29 @@ export const terrainPlates: Plates = {
       }) +
       gem(215, 86, 0.57, O),
     'Seed',
+    (p) => String(Math.round(20 * p)),
   ),
   79: pic(
-    'Shared tree mesh',
-    'Instance transforms',
-    'One tree appears at many scales and positions with individual tints.',
-    (b) =>
-      b
-        ? loop(21, (i) => tree(21 + noise(i) * 190, 60 + i * 3, 0.5 + 0.62 * noise(i + 6), i % 2 ? G : C))
-        : tree(120, 125, 2.5),
+    'One stored tree mesh',
+    'Placed instances',
+    'Add trees and compare their three tiers of branches. Each instance has its own position, size and tint. The number of placed trees increases while the same mesh supplies all their shapes.',
+    (b, p) => {
+      if (!b) return tree(120, 119, 2.35) + text(120, 135, '1 mesh', W, 11)
+      const count = 1 + Math.round(14 * p)
+      return (
+        loop(count, (i) => {
+          const slot = (i * 7) % 15
+          return tree(
+            32 + (slot % 5) * 44,
+            47 + Math.floor(slot / 5) * 35,
+            0.46 + 0.38 * noise(i + 6),
+            i % 2 ? G : C,
+          )
+        }) + text(120, 135, count + (count === 1 ? ' instance' : ' instances'), W, 11)
+      )
+    },
+    'Tree count',
+    (p) => String(1 + Math.round(14 * p)),
   ),
   80: pic(
     'Branch geometry from above',
@@ -505,7 +578,7 @@ export const terrainPlates: Plates = {
   81: pic(
     'Four branch origins',
     'Rotate around each origin',
-    'The dashed positions show the rest pose. Rotate the branches. Their tips sweep arcs while the gold sockets stay pinned to the trunk.',
+    'The gold sockets represent pivots stored for the shader. Turn the branches away from their dashed rest positions. Each white tip sweeps an arc around its own socket.',
     (b, p) => {
       const angle = b ? 38 * p : 0
       return (
@@ -549,18 +622,38 @@ export const terrainPlates: Plates = {
     (p) => Math.round(38 * p) + '°',
   ),
   82: pic(
-    'Frames × vertices',
-    'Decoded vertex motion',
-    'The highlighted texture row stores one frame. Each column gives the offset of one vertex.',
+    'One row per frame',
+    'One column per vertex',
+    'Scrub the frames. A bright texel lifts its vertex farther above the baseline. Follow column 5 in gold. Its marker rises and falls as the shader reads different rows of this height texture.',
     (b, p) => {
-      const f = Math.floor(p * 7)
-      return b
-        ? loop(9, (i) =>
-            gem(24 + 24 * i, 103 - 69 * Math.abs(sin(f * 0.47 + i * 0.3)), 0.49, hue(i * 25 + f * 10)),
-          )
-        : tiles(9, 8, (x, y) => hue(x * 25 + y * 10, y === f ? 67 : 26))
+      const row = Math.min(7, Math.floor(p * 8))
+      const weight = (x: number, y: number) => 0.5 + 0.5 * sin((y * pi) / 4 + x * 0.64)
+      const left = (x: number) => 24 + x * 21
+      const shade = (x: number, y: number) => color(0.12 + 0.86 * weight(x, y))
+      if (!b)
+        return (
+          grid(9, 8, (x, y) => rect(left(x), 14 + 14 * y, 20, 13, shade(x, y), 1)) +
+          rect(left(4) + 8, 6, 4, 6, O) +
+          path('M22 ' + (13 + 14 * row) + 'h192v15h-192Z', C, 2) +
+          dot(left(4) + 10, 20.5 + 14 * row, 5, O, 2) +
+          text(118, 138, '5', O, 11)
+        )
+      const height = (i: number) => 111 - 88 * weight(i, row)
+      return (
+        line(20, 111, 218, 111, S, 1) +
+        plot(9, (i) => [left(i) + 10, height(i)], C, 2) +
+        loop(
+          9,
+          (i) =>
+            line(left(i) + 10, 111, left(i) + 10, height(i), i === 4 ? O : S, 1.5) +
+            dot(left(i) + 10, height(i), 6, i === 4 ? O : C) +
+            dot(left(i) + 10, height(i), 4, shade(i, row)),
+        ) +
+        text(118, 134, '5', O, 11)
+      )
     },
     'Frame',
+    (p) => Math.min(7, Math.floor(p * 8)) + 1 + ' / 8',
   ),
   84: pic(
     'Dry paving',
@@ -634,25 +727,29 @@ export const terrainPlates: Plates = {
   86: pic(
     'Input coordinates',
     'Warped coordinates',
-    'The sampling grid bends before the texture is read. More displacement stretches the cells.',
-    (b, p) =>
-      loop(
-        11,
-        (i) =>
-          plot(33, (j) => [20 + 20 * i + (b ? 13 * p * sin(i * 0.7 + j * 0.26) : 0), 20 + j * 3], C, 1.5) +
-          plot(
-            33,
-            (j) => [20 + j * 6.25, 20 + i * 9.6 + (b ? 14 * p * sin(j * 0.26 + i * 0.73) : 0)],
-            V,
-            1.5,
-          ),
-      ),
+    'Follow the gold intersections as displacement grows. The two grid directions share the same offset at each crossing. Sampling a texture at those shifted coordinates stretches some patches and compresses others.',
+    (b, p) => {
+      const point = (u: number, v: number) => {
+        const k = b ? p : 0
+        return [
+          27 + 18.6 * u + k * 13 * sin(0.55 * u + 0.9 * v),
+          24 + 9.2 * v + k * 10 * cos(0.76 * u - 0.57 * v),
+        ]
+      }
+      return (
+        loop(11, (i) => plot(51, (j) => point(i, j / 5), C, 1.6) + plot(51, (j) => point(j / 5, i), V, 1.6)) +
+        loop(5, (i) => {
+          const [x, y] = point(1 + 2 * i, 5)
+          return dot(x, y, 3.8, O)
+        })
+      )
+    },
     'Displacement',
   ),
   87: pic(
     'Circular threshold',
     'Noisy threshold',
-    'The irregularity is confined to the boundary. The inner area stays solid.',
+    'Increase the noise amplitude. Each direction gets a different cutoff radius, cutting notches and adding spikes along the edge without punching holes in the center.',
     (b, p) =>
       plot(
         121,
@@ -693,9 +790,9 @@ export const terrainPlates: Plates = {
     'Rain coverage',
   ),
   89: pic(
-    'Projection volume',
+    'Projector footprint',
     'Paint on receiver',
-    'Slide the projector over the wall. The painted mark crosses the mortar joints while the brick positions stay fixed.',
+    'The red square bounds the projected image. Slide it and follow the white bar across the bricks. It paints different parts of the existing wall without changing its shape.',
     (b, p) => {
       const x = 72 + 96 * p
       return (
@@ -710,7 +807,7 @@ export const terrainPlates: Plates = {
   90: pic(
     'Facing the surface',
     'Tilt the ray',
-    'The vertical line is the surface normal. Measure the incoming angle from it. At grazing angles a much larger fraction reflects above the surface. The percentages use a Fresnel approximation for water and assume no absorption.',
+    'Measure the angle from the vertical normal. At zero the reflected ray retraces the incoming ray. Tilt toward grazing and more light bounces back. These shares approximate the air to water interface without absorption.',
     (b, p) => {
       const degrees = b ? Math.round(p * 85) : 0,
         theta = (degrees * pi) / 180
@@ -722,7 +819,7 @@ export const terrainPlates: Plates = {
         rect(12, 75, 216, 51, '#174559') +
         line(12, 75, 228, 75, C, 1.5) +
         line(120, 8, 120, 125, S, 1) +
-        arrow(120 - x, 75 - y, 120, 75, O, 2) +
+        arrow(120 - x, 75 - y, 120, 75, W, 2.4) +
         arrow(120, 75, 120 + x, 75 - y, O, 1 + 5 * reflect) +
         arrow(120, 75, 120 + 37 * Math.tan(Math.asin(sin(theta) / 1.33)), 112, C, 1 + 4 * (1 - reflect)) +
         text(44, 23, degrees + '° in', W, 11) +
@@ -776,14 +873,14 @@ export const terrainPlates: Plates = {
   93: pic(
     'Red and green channels',
     'Decoded flow',
-    'Raise the flow speed from still water. Red encodes the horizontal component and green the vertical. Longer arrows indicate faster flow.',
+    'At rest both channels sit at their midpoint. Red above halfway pushes right, green above halfway pushes down. Raise the speed and find the yellow corner where both pushes combine.',
     (b, p) =>
       grid(10, 5, (i, j) => {
         const x = i - 4.5,
           y = j - 2
         return b
           ? dot(120 + x * 21, 70 + y * 22, 1.3, C) +
-              arrow(120 + x * 21, 70 + y * 22, 120 + x * 21 - y * 5 * p, 70 + y * 22 + x * 2.7 * p, C, 1.5)
+              arrow(120 + x * 21, 70 + y * 22, 120 + x * 21 - y * 5.8 * p, 70 + y * 22 + x * 2.6 * p, C, 1.5)
           : rect(
               17 + i * 21,
               16 + j * 22,
@@ -795,13 +892,28 @@ export const terrainPlates: Plates = {
     'Flow speed',
   ),
   94: pic(
-    'Level surface',
-    'Ripple normals',
-    'Small lighting directions rock back and forth while every sample stays on the same flat waterline.',
-    (b, p) =>
-      line(16, 87, 224, 87, C) +
-      loop(17, (i) => arrow(24 + 12 * i, 86, 24 + 12 * i + (b ? 18 * sin(i * 0.78 + p * 6) : 0), 53, W, 1.5)),
+    'Flat shading normals',
+    'Traveling ripple',
+    'Slide the wave across the water. White arrows show the normals used for shading. The band below shows which patches face the gold light. The waterline stays flat. The changing light comes from the tilt alone.',
+    (b, p) => {
+      const tilt = (i: number) => (b ? 0.55 * sin(i * 0.58 - p * 1.5 * pi) : 0)
+      return (
+        arrow(37, 13, 64, 33, O, 2.4) +
+        text(91, 23, 'Light', O, 11) +
+        line(16, 87, 224, 87, C) +
+        loop(13, (i) => {
+          const angle = tilt(i),
+            x = 24 + 16 * i
+          return (
+            arrow(x, 86, x + 31 * sin(angle), 86 - 31 * cos(angle), W, 1.7) +
+            rect(x - 8, 96, 16.3, 17, hue(191, 12 + 72 * Math.max(0, cos(angle + 0.93))), 0)
+          )
+        }) +
+        text(120, 131, 'Light on each patch', C, 11)
+      )
+    },
     'Wave phase',
+    (p) => Math.round(p * 270) + '°',
   ),
   95: pic(
     'Same medium',
@@ -826,7 +938,7 @@ export const terrainPlates: Plates = {
         text(59, 110, Math.round((angle * 180) / pi) + '° out', C, 10)
       )
     },
-    'Index contrast',
+    'Lower medium index',
     (p) => 'n ' + (1 + p * 1.2).toFixed(2),
   ),
   96: pic(
@@ -841,7 +953,7 @@ export const terrainPlates: Plates = {
         line(15, 54, 225, 54, C) +
         oval(120, 42, 44, 4, '#466463') +
         tree(120, 42, 0.66) +
-        alpha(0.7, group(120, 66, tree(0, 0, 0.66), 1, 180)) +
+        (visible > 0 ? alpha(0.7, group(120, 66, tree(0, 0, 0.66), 1, 180)) : '') +
         rect(80, 66 + visible, 80, 33, '#21495e', 0) +
         alpha(0.67, rect(15, 0, 210, top, B, 0) + rect(15, top + 88, 210, 140 - top - 88, B, 0)) +
         path('M25 ' + top + 'h190v88h-190Z', W, 1.5)
@@ -878,7 +990,7 @@ export const terrainPlates: Plates = {
   98: pic(
     'Capture time',
     'After the move',
-    'The object moves but its cached reflection keeps the original position until a new capture.',
+    'Slide the cube. Its reflection stays where it was when the scene was captured. A cached view can lag behind a moving object until the next capture.',
     (b, p) =>
       line(15, 77, 225, 77, S) +
       box(b ? 74 + 108 * p : 74, 51, 1.06, O) +
@@ -888,9 +1000,9 @@ export const terrainPlates: Plates = {
   99: pic(
     'Probe volumes',
     'Blended reflection',
-    'Follow the white marker across the two probe volumes. The sphere blends room colors only where the boxes overlap.',
+    'Follow the white marker across the two probe volumes. The sphere blends room colors only in the overlap. At the middle both probes contribute equally.',
     (b, p) => {
-      const x = 50 + 140 * p
+      const x = 70 + 100 * p
       const weight = Math.max(0, Math.min(1, (x - 90) / 60))
       const mix =
         'rgb(' + (255 - 169 * weight) + ', ' + (190 + 32 * weight) + ', ' + (102 + 114 * weight) + ')'
@@ -900,11 +1012,18 @@ export const terrainPlates: Plates = {
         gem(39, 44, 0.64, O) +
         gem(199, 44, 0.64, C) +
         (b
-          ? sphere(x, 86, 29, mix)
+          ? sphere(x, 86, 29, mix) +
+            text(
+              120,
+              135,
+              Math.round(100 * (1 - weight)) + '% warm · ' + Math.round(100 * weight) + '% cool',
+              W,
+              11,
+            )
           : path('M20 24H150V111H20Z', O, 2) +
             path('M90 30H220V117H90Z', C, 2) +
             alpha(0.16, rect(90, 30, 60, 81, W, 0)) +
-            line(50, 86, 190, 86, W, 1) +
+            line(70, 86, 170, 86, W, 1) +
             dot(x, 86, 6, W))
       )
     },
@@ -963,14 +1082,35 @@ export const terrainPlates: Plates = {
     'Jump height',
   ),
   102: pic(
-    'Mirror direction',
-    'Rough reflection',
-    'Rays travel away from the floor into the scene. Roughness spreads their hit points.',
-    (b, p) =>
-      floor +
-      arrow(34, 24, 109, 114, W) +
-      loop(11, (i) => arrow(109, 114, 175 + (i - 5) * (b ? p * 9 : 0), 32, C, 1)) +
-      line(126, 28, 223, 28, O, 6),
+    'One mirror ray',
+    'Several roughness samples',
+    'Follow the white camera ray to the floor. A smooth reflection samples just the gold panel. Raise roughness until some rays hit turquoise panels too. Their colors mix in the reflected pixel.',
+    (b, p) => {
+      const spread = b ? p : 0
+      let warm = 0
+      const rays = loop(11, (i) => {
+        const hit = 160 + (i - 5) * spread * 10
+        const c = Math.abs(hit - 160) <= 18 ? O : C
+        if (c === O) warm++
+        return arrow(93, 104, hit, 30, c, 1.6) + dot(hit, 24, 2.7, W)
+      })
+      return (
+        rect(101, 14, 118, 12, C, 1) +
+        rect(142, 14, 36, 12, O, 1) +
+        line(12, 104, 227, 104, S, 2) +
+        arrow(26, 30, 93, 104, W, 2) +
+        text(32, 19, 'Camera', W, 11) +
+        rays +
+        rect(
+          82,
+          100,
+          22,
+          9,
+          'rgb(' + [86 + (169 * warm) / 11, 222 - (32 * warm) / 11, 216 - (114 * warm) / 11].join(',') + ')',
+        ) +
+        text(120, 128, spread ? warm + ' of 11 hit gold' : 'Gold only', W, 11)
+      )
+    },
     'Roughness',
   ),
   103: pic(
@@ -1028,20 +1168,20 @@ export const terrainPlates: Plates = {
   105: pic(
     'Parallel light',
     'Focused caustics',
-    'Steepen the waves and follow each bundle of rays. In this idealized lens model the light concentrates in smaller patches on the bottom.',
+    'The first view ignores refraction. In the second, each crest acts like a lens. Steepen the waves and follow the rays to the bed. The same light now lands in smaller, brighter patches.',
     (b, p) =>
       loop(18, (i) => {
         const x = 18 + i * 12,
           y = 36 + 7 * p * cos((i * pi) / 3 + pi / 6),
           target = 48 + 72 * Math.floor(i / 6)
-        return line(x, 11, x, y, O, 1) + line(x, y, b ? x + p * (target - x) : x, 110, O, 1)
+        return line(x, 11, x, y, O, 1) + line(x, y, b ? x + p * (target - x) : x, 116, O, 1)
       }) +
       plot(80, (i) => [18 + 2.65 * i, 36 + 7 * p * cos((i * 2.65 * pi) / 36 + pi / 6)], C) +
       floor +
       (b
         ? alpha(
             p * p,
-            loop(3, (i) => glow(48 + i * 72, 110, 20)),
+            loop(3, (i) => glow(48 + i * 72, 116, 20)),
           )
         : ''),
     'Wave steepness',
@@ -1063,17 +1203,17 @@ export const terrainPlates: Plates = {
   107: pic(
     'Hard shoreline',
     'Wet transition',
-    'A narrow strip follows the waterline while the sand farther inland stays dry.',
+    'Increase the wet band. Sand darkens most at the white waterline, then gradually returns to dry sand farther inland. The coastline itself stays fixed.',
     (b, p) =>
       rect(0, 0, 240, 140, '#d99b59') +
-      (b ? path('M0 76Q120 28 240 76', '#825943', 6 + 45 * p) : '') +
-      bank(b ? 4 : 0),
+      (b && p ? loop(12, (i) => alpha(0.12, path('M0 76Q120 28 240 76', '#734733', 5 * (i + 1) * p))) : '') +
+      bank(4),
     'Wet sand',
   ),
   108: pic(
     'Vertical motion',
     'Gerstner displacement',
-    'Horizontal displacement pushes samples toward each crest. Watch the dot spacing tighten.',
+    'Compare the spacing of the gold markers. Horizontal motion packs them into each crest and spreads them across the troughs. The same markers keep their original heights in both views.',
     (b, p) => {
       const point = (i: number) => [15 + i * 2.5 + (b ? p * 12 * cos(i * 0.18) : 0), 74 - 27 * sin(i * 0.18)]
       return (
@@ -1112,19 +1252,20 @@ export const terrainPlates: Plates = {
     'Short waves',
   ),
   110: pic(
-    'Impact',
-    'Propagating rings',
-    'The disturbance spreads away from the impact point and loses amplitude over time.',
+    'Impact point',
+    'Traveling rings',
+    'Scrub forward. Each ring leaves the same white point and expands across the water. Fainter strokes stand for smaller wave heights as the disturbance loses energy.',
     (b, p) =>
       rect(9, 9, 222, 122, '#153e51', 9) +
+      dot(120, 70, b ? 7 - 5 * p : 7, W) +
       (b
-        ? loop(5, (i) =>
-            alpha(
-              (1 - p * 0.65) * (1 - i * 0.14),
-              oval(120, 70, 6 + 93 * p - i * 6, 3 + 47 * p - i * 3, C, 2),
-            ),
-          )
-        : dot(120, 70, 7, W)),
-    'Time',
+        ? loop(5, (i) => {
+            const radius = 99 * p - i * 9
+            return radius > 0
+              ? alpha((1 - p * 0.55) * (1 - i * 0.1), oval(120, 70, radius, radius / 2, C, 2.4))
+              : ''
+          })
+        : ''),
+    'Time after impact',
   ),
 }

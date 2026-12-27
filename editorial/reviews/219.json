@@ -32,9 +32,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Aperture width and focus distance changed the rendered image after resizing. The isolated blur radius retains a dark focused band between the near and far regions.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "Picking a surface changed the focus distance. In Isolate the focused blade was dark between teal foreground stone and orange background. Zero aperture restored sharp edges. A wide aperture revealed sampling artifacts at large depth differences.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

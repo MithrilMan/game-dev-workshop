@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The frustum retains a fixed far boundary. Each colored band has six columns, with the largest world cells in the far band.",
-      "version": 1,
-      "fingerprint": "24e518f1089ed8eab452f566e3365e0a97693f09ae9204d7d1b6de660736f6c5",
+      "reason": "The same six cyan columns expand from 3.0 to 7.5 m per column. The far band stays at 16.7 m per column, so the change in near-map detail can be read against a fixed scale.",
+      "version": 2,
+      "fingerprint": "42647d6a693464e4a7268b32b2f89f0e0be26bb86fa304224b8e485b5d82defd",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Extending the near split spreads the same cyan columns over more ground and compresses the middle cells, keeping the final cascade unchanged.",
+      "reason": "Moving the nearest split from 18 to 45 m takes each of its six columns from 3 to 7.5 m. The distant scale holds at 16.7 m per column in this plan view.",
       "version": 1,
-      "fingerprint": "63983fa551d68946b793b1d7607fff3b8d231b240e393710281940690427a21f",
+      "fingerprint": "e76af0056f6dce9328f55ecb566d3977b8b977b35b9c269da3d1eb6a7ec6787f",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Moving the cyan split redistributes the near and middle depth cells. The far band stays in place. Map width changes the count in each slice.",
-      "version": 1,
-      "fingerprint": "15ac96477bd23d789732cef131685714919a46148ec17ab1025fd03dd9bf8d5a",
+      "reason": "With ten cells per map, moving the first split from 12 to 58 m enlarged near depth cells from 1.2 to 5.8 m and compressed the middle band. More columns refined all bands. The grids precede light-space fitting.",
+      "version": 2,
+      "fingerprint": "a6ffb494129ed9e19ca3a14027ea2274b16deb44d33543d49a7134808ce9b4dc",
       "reviewed": "2026-12-27"
     }
   }

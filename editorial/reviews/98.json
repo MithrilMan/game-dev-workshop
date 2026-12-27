@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The orange box and its dim inverted image align at capture time. As the box moves, the dim image remains under the original location.",
-      "version": 1,
-      "fingerprint": "0858daea6b80ec57916986a74960de635f98b32a0ff70636f6120fb69db6fe19",
+      "reason": "At capture the cube sits over its dim counterpart. Moving the live object to the right leaves an empty space above the cached image and no updated image below the cube.",
+      "version": 2,
+      "fingerprint": "dc08e735320eba7d86548dd92cb48c2c4ef71417c6ecb72b55c175b87776b4b3",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing object travel makes the stale reflection increasingly obvious. A frozen image illustrates the interval between captures.",
+      "reason": "At zero travel the cube and its cached counterpart line up. Moving away and back changes the mismatch without refreshing the stored capture.",
       "version": 1,
-      "fingerprint": "98c7c5cef94c0d52c8b267a7fcf8bbe433becb5dbd73c2b457394b43a0dd42c3",
+      "fingerprint": "fc444c7ea66adc1180aa2d7d07911b6d281b83fea07ceb5eff77dd79df021659",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Moving the beacon leaves the bright spot on the orb behind until the captured position changes. A frozen synthetic environment stands in for a saved capture.",
-      "version": 1,
-      "fingerprint": "b529b66cc45796819c0c286ccb1164c0d574ca6ca55c6c0d93ed7a77aa522a45",
+      "reason": "Moving the solid beacon left its amber reflection locked to the outlined capture. Moving the outline brought the reflected spot across the sphere, including when both positions matched. These are independent synthetic environment states.",
+      "version": 2,
+      "fingerprint": "a904358d52d5377b081d346abaff420d009fbbb178363261a17624c04122117e",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "With fine detail off the surface follows the dotted base profile. At full strength the additional octaves introduce small ridges across the same broad valley.",
-      "version": 1,
-      "fingerprint": "d194a1082c7bc5c4103f12bc82e688a23567615bc903d75cbeeb747e1f015dc2",
+      "reason": "With added octaves muted, the green ridge follows the white sampled profile. Increasing the fine component adds shorter ridges while the underlying broad valley remains visible.",
+      "version": 2,
+      "fingerprint": "10364f5dccd883eada2f5ce830544c138be997806f4c0a1607fbdd71ebc81a37",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The Fine detail slider added and removed the shorter wavelengths with taps at 320 px and Home/End at 1440 px. Reset restored the layered profile against the same reference.",
+      "reason": "At zero detail the trace returns to the broad profile. Scaling two shorter waves adds ridges against the dotted reference, demonstrating frequency layering in one dimension.",
       "version": 1,
-      "fingerprint": "afc7e866aa08d4f57059d065d63bdf4975ce94a0868fbeb5ebf405660af65f34",
+      "fingerprint": "33832f87d1e1f89d75205a2e0d3da2d79a91ad8480dd7690c52460d8ce6629ae",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "One octave matches the left terrain. Extra octaves subdivide the heights on the right, and greater persistence amplifies the fine ridges.",
-      "version": 1,
-      "fingerprint": "a37fb0bb4066a4b9fd9d3a8e84ea265cd3292157c6cf636478b51a4568b4b389",
+      "reason": "One octave matches the left ridge at either persistence endpoint. Six octaves add fine relief and high persistence amplifies it. The finest lattice spacing then falls below the mesh pitch, which limits the detail the right surface can show.",
+      "version": 2,
+      "fingerprint": "5e13bcc558481c2a046d74eaf5f2e11226024077e9fb1f6182576cc4423a711b",
       "reviewed": "2026-12-27"
     }
   }

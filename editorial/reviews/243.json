@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Six narrow spikes project beyond the point source while its circular veil remains visible for comparison.",
-      "version": 1,
-      "fingerprint": "579232675f0aa23a08f1ff6c9442462abf2a36f28e674a057767a454396d3d8e",
+      "reason": "Six tapered rays extend beyond the fixed circular glow. Their distinct directions make the star pattern easy to separate from the underlying diffuse halo.",
+      "version": 2,
+      "fingerprint": "01f74c6327f3b978a9ded2a018e95549f944b9b44ddc3c55063a8d004f7c2937",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing streak length preserves the halo and center. At zero the two views coincide, isolating the directional component of glare.",
+      "reason": "The streak-length control extends rays on six fixed axes. With the control at zero the round source remains, isolating the directional part of glare.",
       "version": 1,
-      "fingerprint": "28835329052326aea01433b8530c872416de941eb441a2994f0caec4b1d7c1fb",
+      "fingerprint": "334400a68cb8ae6e1846acb20fe1619bd423ed921501ad18ad0dfb08fc8bb6b1",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "The ray count changes the star pattern around the sun. Length extends the tips without spreading the center of the image.",
-      "version": 1,
-      "fingerprint": "6d87ca5bbfbc8349d1ba7351cfe933f59b75a1c3ef0b426ed2ac9dd66f911921",
+      "reason": "Two spokes form a straight streak through the sun. Twelve make a star. Length changes the reach without changing the count. The radial pattern omits wavelength-dependent diffraction.",
+      "version": 2,
+      "fingerprint": "8af89d4b4f984130c25f21d54da294c2c873c94e77c7aad24d08323419d9757c",
       "reviewed": "2026-12-27"
     }
   }

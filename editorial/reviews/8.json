@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The smooth ball and nested flat tones share a bright upper left region. Two, seven and eight tones were visible at the inspected settings.",
-      "version": 1,
-      "fingerprint": "e003fd8e042856c71bb4d85e46adae885df8ca4c90779dedc4642d4c4500814d",
+      "reason": "The same upper-left lighting pattern is sampled smoothly and in discrete tones. The two-tone boundary divides the ball clearly, and at eight tones the transitions form smaller steps.",
+      "version": 2,
+      "fingerprint": "dffcb8770723b96ccc2a9e6eeb57be1b4dbfd2ca19d01c3c96bb4433b179028f",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The tone count selects discrete bands. The learner can compare each new hard boundary to a continuous gradient while the light direction stays fixed.",
+      "reason": "The reader can count a single transition at two tones and several at eight. The smooth reference stays put while the discrete gradient changes resolution.",
       "version": 1,
-      "fingerprint": "59d8ebb8932700b376bdec0324f410b946f97434b270b22d0f58642a678be9d7",
+      "fingerprint": "77a639bc21d44489efef3b918e65512684036fed08261ef83aedc78dde95b3ef",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "All three cel controls changed the frame after resizing. The band count changes the planes of light while isolated base color retains the same model.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "The sphere changed from a single sharp divide at two bands to a stack of narrow transitions at nine. In Isolate it stayed a single orange color, ruling out painted stripes.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

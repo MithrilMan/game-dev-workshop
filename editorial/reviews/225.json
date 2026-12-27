@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both frame centers stay fixed while the character shrinks and the outer pair of trees enters the frame with the wider angle.",
-      "version": 1,
-      "fingerprint": "f571ca8614d9294e6683cc5e3868ae6a28a5e527f2d4a8c1f61c8391a03dda2d",
+      "reason": "At 50° horizontal field of view the compositions match. At 100° more peripheral trees fit and the central character occupies less of the frame.",
+      "version": 2,
+      "fingerprint": "d16314d1a6d93ad60551b12bcfc8a7acd7c37a019df6c0d543b12dab616e7bc9",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Field of view trades subject size against visible side scenery. The fence-post example explains the stationary viewpoint and the parallax expected from a physical camera pullback.",
+      "reason": "Widening the horizontal angle adds peripheral landmarks while reducing subject size. Returning to 50° matches the fixed view without moving the camera.",
       "version": 1,
-      "fingerprint": "3867c9af41c7ca301186c56421d6e40b3cbf40f8988570533293bf06ebb1d8f5",
+      "fingerprint": "c10cefc7994f450244890b6615a4830561f85f5b430469da78ce55baca3dadf4",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Faster travel widens the visible roadside as the field of view ramps up. The center of convergence stays put.",
-      "version": 1,
-      "fingerprint": "a16a77d0bb6b6af12fc89780d17ddb09895ec6349e4c9a648f845d6255fcb62d",
+      "reason": "A narrow angle crops the car and cuts off the lamp posts. More speed response brings peripheral road back into view. The center stays fixed because only the field of view changes.",
+      "version": 2,
+      "fingerprint": "7ada252b7a36e34911e366d38e8c5c64a1c749e03c19db1bcdcd7976794f0241",
       "reviewed": "2026-12-27"
     }
   }

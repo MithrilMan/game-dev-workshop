@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Sun shafts start in the openings between clouds and end behind the sloping terrain. The closed deck produces no shafts.",
-      "version": 1,
-      "fingerprint": "6d9446e0ff9aaf915b88a24dbaacdd079e3d6386d23db096e504fafa983b6c51",
+      "reason": "Three gaps in the cloud deck feed separate fans of light. The rays end behind the hill silhouettes, placing the openings and illuminated valley in depth.",
+      "version": 2,
+      "fingerprint": "bbc03a349142749b22c456624b28df66887d54438c18bed890571c6c95168493",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Opening the gaps widens the corresponding columns of sunlight. The sun and terrain stay fixed so the effect of sky visibility can be isolated.",
+      "reason": "Closing the cloud gaps removes the shafts. Widening them exposes more lit air along the same perspective directions, separating opening size from beam angle.",
       "version": 1,
-      "fingerprint": "dc08b1d93e7da2ecb8e2475e491dfbe52703809b233de00b09887ec62c7c6337",
+      "fingerprint": "d9c2508152ec4a88314d86855dfa4d8783d1de3b3ce60745b7c414627cd5ece3",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Wider canopy gaps broaden the bright columns and the floor bands. Moving the source reverses the slant of the fan through the same openings.",
-      "version": 1,
-      "fingerprint": "559c1f382194fb5669581b27fe8201381248a1f0ce9d5f0299a031a131e7bfc1",
+      "reason": "With 4% gaps little light reaches the lower scene. Widening them produces broad lit columns and floor stripes. Moving the emitter to the opposite side reverses the fan while the openings stay fixed. The nearby source deliberately exaggerates divergence.",
+      "version": 2,
+      "fingerprint": "019fd2c6c2515ef1d35d84bc274d11c18693f01b23757c51d636da24e937b3db",
       "reviewed": "2026-12-27"
     }
   }

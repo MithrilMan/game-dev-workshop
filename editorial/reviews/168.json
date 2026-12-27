@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Matching spawn positions show flat violet quads replaced by differently oriented fragments with distinct lit and shaded faces.",
-      "version": 1,
-      "fingerprint": "8bd506aaa6d5c3975021f1cff229a8d35f076ac6a2602e9515132ba65a631b7c",
+      "reason": "At zero rotation every fragment exposes a gold facet. At the default angle only some remain and at 180 degrees none do. The sprite faces and the marked spawn layout stay fixed.",
+      "version": 2,
+      "fingerprint": "80494c55c3788d7168fed91402dff1e50294649d247768e017164ed37c9fec25",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The compact group spreads into tumbling crystals. The camera reveals different faces and the caption identifies the prescribed trajectories.",
+      "reason": "Flight time changes positions and orientations of the same 65 solid shards. Rotation shows the spread along the third axis without restarting the burst.",
       "version": 1,
-      "fingerprint": "ac92a87cea8e29f1265ce3824e9a96fd49ec4fb646736055fb4b4b874c2aa73f",
+      "fingerprint": "11989a0527341d264e2fc7f5d480b6f0cca5072d98f805c11bbe82e8d2c95324",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "Epic’s Niagara Renderers describes mesh and sprite renderers separately. The scalability guide explains renderer choice and reuse of the same simulated particle data.",
       "version": 1,
       "fingerprint": "91c006e21be1ca12603d298c9fae74de00566dba27ebece1e4bc4a80376fe395",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "At launch the shards occupy a tight point. Scrubbing fans them out into visibly different tumbling facets. The back view reveals the depth of the burst. Trajectories are analytic.",
+      "version": 2,
+      "fingerprint": "bfe6606fba2ac0f4fd1712dc12ff1b09f9965f3532e70a5bb9f763a93cb408c3",
       "reviewed": "2026-12-27"
     }
   }

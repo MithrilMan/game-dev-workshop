@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The separated and assembled views retain the same yellow pods, canopy, wing and fuselage. The spacing control moves the pods out along the rails on a narrow screen.",
-      "version": 1,
-      "fingerprint": "b465a7e99cfb9a94c891b3c9b9fc862670ff06a0e0ce634529e49b8e58d0eee4",
+      "reason": "Both engine pods can be matched to the loose components. The second ship keeps the cockpit centered as the pods travel outward on their connecting rails.",
+      "version": 2,
+      "fingerprint": "54194a69a4540c36aa53293e0b7a18122f566c379e2da56841314f16687b4337",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The spacing slider moves the pods independently of the hull. The arrow-key extremes and reset leave the body aligned on a narrow screen.",
+      "reason": "Increasing center spacing from 62 to 158 px uncovers space beside the hull. The loose pieces remain visible for checking that the pods retain their shape.",
       "version": 1,
-      "fingerprint": "a70e535a543c333eaa1cbcef5275e28766bd1accd0b6c6f7961b699a13829903",
+      "fingerprint": "787809cd9bf78f50cc927ab282b9bbd5171864da92dfcaf23caae608fdc7c3d8",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,16 +39,16 @@
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At 375 and 1440 px, keyboard input still changed engine spacing, pair count and separation under reduced motion. Reset restored the diagram. Both the pod description and the ship study description remain available.",
+      "reason": "Under reduced motion at 320 and 1440 px the keyboard reached one to three engine pairs and the full exploded-view range. The six-pod readout and 158 px spacing label remained available.",
       "version": 1,
-      "fingerprint": "f6ccdc19ac46a0716fda87c53b1ae241dd3d68c0abc7f6cc00a1a5c2c6ae64cf",
+      "fingerprint": "80ce1188915160c40ba2a7d488e60946b5ada213721c045b64a4a6c1c77d754e",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "The pod count changes symmetrically from one to three pairs. Exploding the assembly separates the canopy and engine banks from the same central hull.",
-      "version": 1,
-      "fingerprint": "92b5faf88d2d7e544d85e72a06b16e4cacadd81c29b8abaf4aaf8ce886984154",
+      "reason": "One to three mirrored pairs give two to six pods around the same hull. The exploded view separates canopy, wings and pods and closing it returns them to their sockets. The kit tests assembly only.",
+      "version": 2,
+      "fingerprint": "b6168756cf8ced0a97d47b8d4f25d7ab06bde67976934689e7b09c4a50539632",
       "reviewed": "2026-12-27"
     }
   }

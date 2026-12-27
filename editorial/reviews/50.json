@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The entry stays fixed. Four paths travel below the surface and leave at nearby positions, with visibly wider separation at the larger radius. The surface reflection still leaves at entry.",
-      "version": 1,
-      "fingerprint": "0eafde645765ee0e3ec410fddc9160ef316190b30d4a7d8061a9b6f1a4d61e42",
+      "reason": "A single incoming ray meets one marked point. Longer pink paths leave the surface farther apart as the radius grows. The control image still returns the ray locally.",
+      "version": 2,
+      "fingerprint": "ff9d6f987b4ffce58a22f5c82b3f097d15b886f716baf1d3d6031dcfb26c4d27",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "At both widths the scatter radius went from 1.0× to 5.1× by keyboard. The exits spread while the reference reflection held still. Reset restored the intermediate distribution.",
+      "reason": "Increasing scatter radius spreads the four exit points and the soft surface patch together. The incoming ray stays attached to the white entry throughout this section view.",
       "version": 1,
-      "fingerprint": "6c1fb4188736773f96f55ef8bd1ebdb2cf3e8cb0b267189c6edeb1bbfee10cfa",
+      "fingerprint": "675916d8488a04425a6abd0fab262c84ae36cee7edee992222491d2906d95d7f",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Diffusion broadens the right red streak while the left streak remains narrow. Light position carries the bright core across both medallions together.",
-      "version": 1,
-      "fingerprint": "79b0b3d190f7a57ab8542aed96db81da1de68464ebfdcedaa683efd5de92bc9a",
+      "reason": "At zero diffusion both wax discs carry the same narrow stripe. Raising radius spreads the right red component while a small highlight stays sharp and follows either light position. The profiles approximate surface diffusion.",
+      "version": 2,
+      "fingerprint": "b3d031864a82d563cfcfbc82c5baa86d4d84efaba3ffed0ac71905e1d0a917f3",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The toe and shoulder markers follow a continuous sigmoid. The linear reference has a sharp corner and a flat white plateau.",
-      "version": 1,
-      "fingerprint": "83c153d6092bf9e866f61261fe613484f3a885102ec849ed438d554672b43c8b",
+      "reason": "The clipped reference flattens abruptly. Labels locate the toe and shoulder of the alternative curve, whose middle steepens as the ends roll off.",
+      "version": 2,
+      "fingerprint": "bc3f03f1a31819cc95c0ea5d55ddd1607c4a63f0548e19b08937614cc8b1654e",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Home and End changed midtone slope without moving the two endpoint levels. The steeper setting leaves more of the upper curve near white.",
+      "reason": "Curve slope changes midtone response between the compressed ends. Comparing it with the unchanged straight ramp makes the normalized sigmoid’s role visible.",
       "version": 1,
-      "fingerprint": "dc2c73b25907adf79d0c4692dbad86cf44d8922c5d24bcfc4ca8eef1fa259a09",
+      "fingerprint": "fae6cfebbf3c32d9a0bb0d4526c629c12328416be83ca6b1aebb67a78520f318",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The toe changes dark trim under the car while the shoulder alters highlights in the sky. Both leave the silhouette in place.",
-      "version": 1,
-      "fingerprint": "d99e550622e2d27a4096a27e6c5cbb7d6714b411541d8df7937f03a04077834d",
+      "reason": "A strong toe drives the dark bumper and asphalt toward black. Increasing roll-off instead retains separation in the bright sky. The two controls act on a simplified RGB curve.",
+      "version": 2,
+      "fingerprint": "592d6dc4a97ab223fd6456af2b9c7cd51d637c0b3113aa8c3986ab75dff1650c",
       "reviewed": "2026-12-27"
     }
   }

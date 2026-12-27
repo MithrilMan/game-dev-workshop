@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "A white reflection tracks the amber window from the top to the left of the stationary sphere. The reference stays fixed through the rotation.",
-      "version": 1,
-      "fingerprint": "552ab70ff3964dedb2b95b9004a67f9b07c5be05ce5674437e0f4a112177650f",
+      "reason": "Both parts of the gold window and the separate sky arc track their counterparts in the mirror ball through a 270 degree turn. The drawing explicitly omits mirror distortion.",
+      "version": 2,
+      "fingerprint": "403375ac2c56ea45c2dcf90e2f5dcf83b887f1da1ba426df82d3ade2f0babfc8",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Rotation carries a bright feature around a stationary sphere. The pillar test shows why a captured environment cannot on its own account for a new local occluder.",
+      "reason": "Rotating by 270° carries the window from the top of the ring to its left side and shifts its reflection accordingly. The direction sketch explicitly leaves out mirror distortion.",
       "version": 1,
-      "fingerprint": "65ea6ecff8ac24a959b1ec7dc5623c6d4ac44665f0c0b0909e08010f9e8ad4b7",
+      "fingerprint": "f0c69a4989c1e1f23c96cb6312aaf9c7ab65fa160f6f1a69fa1eb35c4f61fed5",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Environment intensity changed the room contribution to the fittings after re-entry. Compare and Isolate show the reference lighting independently of the temple geometry.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "At Environment 2 the room lights remained recognizable as bright rectangles in Isolate. At zero they disappeared but the gem kept glowing. The reflected space is a prefiltered studio, so the surrounding arch cannot block those lights.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

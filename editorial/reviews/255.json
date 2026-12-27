@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The displacement connects matching markers. The component guides and signed readout show the downward-positive screen convention.",
-      "version": 1,
-      "fingerprint": "cc54e54e18b1c619373a42ece6cc7c2645286e9f1bb82d92c6c9414aaf3b7500",
+      "reason": "The gold vector joins earlier and current crate locations. The final rightward rise reads +134 px horizontally and −37 px vertically in the specified screen convention.",
+      "version": 2,
+      "fingerprint": "498dca88603d48913a22f6aabc406e3b53d6d6fac48da6911393c005dc0923fa",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Home collapsed the vector to the starting marker. End moved the crate right 134 pixels and up 37 pixels in the illustrated coordinate system.",
+      "reason": "Increasing motion lengthens the arrow and updates its signed components. The upward component becomes negative in the declared positive-down convention.",
       "version": 1,
-      "fingerprint": "bf743f3c75925127fa5f5a475e3e63bf9c060822728b12901920d3ea5568610e",
+      "fingerprint": "dad2852fc5b49e7fabf97e6077999f28ec36f8d9d2526870077aceefad4c3466",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "A pan creates road arrows even when the car has little remaining screen displacement. Changing travel alters the car vector relative to the road.",
-      "version": 1,
-      "fingerprint": "465abf7342a0206cf55f8a3b0ff4efe982ca89be81cc6872f82fa89468ca1c8a",
+      "reason": "With no pan the cyan vectors shrink to dots. More pan moves the skyline left and can reverse the gold car vector even at positive travel. Both signals measure horizontal screen motion.",
+      "version": 2,
+      "fingerprint": "c40294d5c6d5bbf9be23acacdda7651a3fc0a5dbcb34889865b422449c2b14a9",
       "reviewed": "2026-12-27"
     }
   }

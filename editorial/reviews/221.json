@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The fixed viewfinder stays sharp as the windows spread left under a rightward pan. The diagram shows image travel from zero to 40 pixels at the assumed pan rate.",
-      "version": 1,
-      "fingerprint": "c492c9db8749d3d53ad437dca9fc5f272b254f585756502d654fe9d29ac1f916",
+      "reason": "The pan direction and leftward window trails agree. The reticle stays sharp through the 40 px example, separating camera motion from movement of a screen overlay.",
+      "version": 2,
+      "fingerprint": "a216a9cb0b7784009f12c8ac6a2883a63bceb1076bfa044958dc2b3dc45623fc",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "At 375 and 1440 pixels the shutter control takes the example from an instantaneous exposure to 40 ms. Escape keeps the chosen interval and the illustration reset restores its starting point.",
+      "reason": "A zero shutter interval restores sharp windows. Longer intervals spread the skyline left beneath a stable reticle using the stated 16 samples.",
       "version": 1,
-      "fingerprint": "8f71c29216774fcd35652e1a5e7dfa2dacca68402cc2878130f2df7cb38a82ee",
+      "fingerprint": "ee882ddb5fcbdc6615fb1ec37722572eec98fb640e77bdbe5591b05260bc80b7",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Both shutter and pan speed spread the skyline and car lights. At strong displacement the sixteen exposures resolve into separate taps.",
-      "version": 1,
-      "fingerprint": "56f8ecfcb9e954ebcd86136346493f4544182240a71ea463f6580dca1566fe66",
+      "reason": "Zero shutter or zero pan restores both the skyline and rear lamps. With both active the entire scene smears horizontally, with visible steps at the long end from the 16 image samples.",
+      "version": 2,
+      "fingerprint": "0988550744c94d00c50bffee0a8e37527854f6dc934808367ed2e742e0782cd3",
       "reviewed": "2026-12-27"
     }
   }

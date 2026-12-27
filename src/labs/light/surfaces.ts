@@ -1,7 +1,8 @@
 import type { Study } from '../../worlds/primitives'
-import { T, field, panel, bar, ball, mint, sunGold, paper, rad } from './kit'
+import { T, field, panel, bar, ball, arrow, mint, sunGold, paper, rad } from './kit'
 
-function flag({ a, b, root }: Study) {
+function flag(s: Study) {
+  const { a, b, root } = s
   const cols = 43,
     rows = 21
   const tex = field(cols * rows, 12, (i, f) => {
@@ -14,6 +15,31 @@ function flag({ a, b, root }: Study) {
       u * 0.66 * Math.sin(angle),
     ]
   })
+  // Inspect eight equally spaced vertices on the center strip in the same texture.
+  const table = panel(
+    s,
+    `
+    vec2 gridPos=vec2(st.x,1.-st.y)*vec2(8.,12.);
+    ivec2 cell=ivec2(floor(gridPos));
+    int vertex=10*43+cell.x*6;
+    float z=texelFetch(clip,ivec2(vertex,cell.y),0).z;
+    vec2 edge=abs(fract(gridPos)-.5);
+    vec3 fill=mix(ink,z<0.?vec3(.39,.17,.81):teal,abs(z)/.66);
+    rgb=mix(fill,ink,step(.462,max(edge.x,edge.y)));
+    if(cell.y==int(a)){
+      if(edge.y>.385)rgb=gold;
+      if(cell.x==6 && length(edge)<.31)rgb=foam;
+    }else rgb*=.52;
+    `,
+    'uniform sampler2D clip;',
+    { clip: { value: tex } },
+  )
+  table.scale.set(0.292, 0.875, 1)
+  table.position.x = -2.17
+  const pole = new T.Group()
+  pole.scale.setScalar(0.83)
+  pole.position.x = 0.94
+  root.add(pole)
   const flag = new T.Mesh(
     new T.PlaneGeometry(4.58, 2.1, cols - 1, rows - 1),
     new T.ShaderMaterial({
@@ -40,15 +66,17 @@ function flag({ a, b, root }: Study) {
     bool border=d.x>1.024||d.y>.44;
     vec3 base=border||diamond<.17||abs(diamond-.31)<.023?vec3(1.,.61,.12):mix(vec3(.48,.015,.045),vec3(.98,.06,.12),coord.y);
     gl_FragColor=vec4(base*(.24+.85*max(0.,dot(n,normalize(vec3(.75,.4,.5))))),1.);
+    float marker=length((coord-vec2(36./42.,.5))*vec2(2.2,1.));
+    if(marker<.064)gl_FragColor.rgb=marker<.044?vec3(1.):vec3(.012);
     #include <colorspace_fragment>
    }`,
     }),
   )
   flag.position.set(0.13, 0.25, 0)
-  root.add(flag)
-  bar(root, [-2.2, -1.55, 0], [-2.2, 1.42, 0], 0.053, sunGold, true)
-  ball(root, [-2.2, 1.43, 0], 0.11, sunGold)
-  return cols * rows + ' vertex lookups · row ' + (a + 1) + ' of 12'
+  pole.add(flag)
+  bar(pole, [-2.2, -1.55, 0], [-2.2, 1.42, 0], 0.053, sunGold, true)
+  ball(pole, [-2.2, 1.43, 0], 0.11, sunGold)
+  return 'Texture row ' + a + ' (0–11) · 8 of ' + cols * rows + ' vertex lookups shown'
 }
 
 function stencil({ a, b, root }: Study) {
@@ -82,7 +110,7 @@ function stencil({ a, b, root }: Study) {
       const dx = Math.max(0, Math.abs(x - a / 100) - w / 2)
       if (Math.hypot(dx, Math.max(0, Math.abs(brick.position.y) - 0.195)) < b / 200) count++
     }
-  return count + ' individual bricks inside the projection'
+  return count + (count === 1 ? ' brick intersects' : ' bricks intersect') + ' the projection'
 }
 
 const paving = /* glsl */ `
@@ -133,7 +161,7 @@ export function surfaces(s: Study) {
   `,
         paving,
       )
-      return 'Sediment fills relief below ' + a + '% of the height range'
+      return 'Blend midpoint ' + a + '% height · transition spans ' + (0.8 + b * 0.6).toFixed(1) + '%'
     case 86:
       panel(
         s,
@@ -147,7 +175,7 @@ export function surfaces(s: Study) {
     rgb+=foam*ridge(v,.014);
   `,
       )
-      return 'Displacement gain ' + (a * 0.018).toFixed(2) + ' · ' + b + ' field units'
+      return 'Lookup shift per axis up to ' + ((a * 0.9) / 6.4).toFixed(1) + '% of slab width'
     case 87:
       panel(
         s,
@@ -161,13 +189,13 @@ export function surfaces(s: Study) {
     rgb+=gold*(exp(-abs(d)*13.)*.55+ridge(d,.027))+.68*foam*ridge(d,.009);
   `,
       )
-      return 'Maximum radial offset ±' + (a * 0.44).toFixed(1) + '% of one unit'
+      return 'Radius changes by up to ' + ((a * 0.44) / 0.98).toFixed(1) + '%'
     case 88:
       panel(
         s,
         heights +
           `
-   float wet=smoothstep(z-.07,z+.07,a*.011-.08);
+   float wet=smoothstep(z-.07,z+.07,mix(-.07,1.13,a*.01));
    vec2 glass=p-vec2(b*.035+.21*noise(p*5.),0.);
    float softness=mix(.63,.033,wet);
    vec2 d=abs(glass)-vec2(.86,1.21);
@@ -177,7 +205,7 @@ export function surfaces(s: Study) {
   `,
         paving,
       )
-      return 'Wetness threshold ' + a + '% · moving reflected window'
+      return 'Rain level ' + a + '% · low spots fill first'
     case 89:
       return stencil(s)
     case 91:
@@ -200,14 +228,28 @@ export function surfaces(s: Study) {
    vec2 q=p-vec2(-.96,-.12),r=p-vec2(1.,.15);
    float d=max(.99-dot(q,q),.67-dot(r,r));
    float depth=d>0.?sqrt(d):-.8;
-   float sheet=.6+.002*b;
+   float sheet=.6+.01*b;
    float alpha=sat((sheet-depth)/(a*.01));
-   float spray=smoothstep(.18,.7,cloud(p*2.7)-.12*abs(p.y))*(1.-smoothstep(.4,1.4,abs(p.y-.006*b)));
-   rgb=mix(sea,vec3(.12,.19,.3)*(.24+.78*depth),step(0.,d));
+   float spray=smoothstep(.18,.7,cloud(p*2.7)-.12*abs(p.y))*(1.-smoothstep(.4,1.4,abs(p.y)));
+   vec2 local=dot(q,q)-.99<dot(r,r)-.67?q:r;
+   vec3 norm=normalize(vec3(local,depth));
+   float rock=.3+sat(dot(norm,normalize(vec3(-.4,.5,.82))));
+   rgb=mix(sea,vec3(.12,.19,.3)*rock*(.56+.86*cloud(p*14.)),step(0.,d));
    rgb=mix(rgb,foam,alpha*spray);
   `,
       )
-      return 'Full opacity after ' + a + ' cm of separation'
+      return (
+        'Full spray strength at ' +
+        a +
+        ' cm · ' +
+        (b >= 40
+          ? 'in front of both rocks'
+          : b >= 22
+            ? 'cuts the left rock only'
+            : b <= -60
+              ? 'behind both rocks'
+              : 'cuts both rocks')
+      )
     case 93: {
       const tex = field(128, 64, (x, y) => {
         const u = (x - 63.5) / 20,
@@ -218,14 +260,36 @@ export function surfaces(s: Study) {
       panel(
         s,
         `
-    vec2 flow=(texture2D(velocity,st).rg-.5)/.28;
+    // Interpolate the float map even on devices without float texture filtering.
+    vec2 texels=vec2(128.,64.);
+    vec2 cell=st*texels-.5;
+    vec2 f=fract(cell),uv=(floor(cell)+.5)/texels;
+    vec2 dx=vec2(1./texels.x,0.),dy=vec2(0.,1./texels.y);
+    vec2 lower=mix(texture2D(velocity,uv).rg,texture2D(velocity,uv+dx).rg,f.x);
+    vec2 upper=mix(texture2D(velocity,uv+dy).rg,texture2D(velocity,uv+dx+dy).rg,f.x);
+    vec2 flow=(mix(lower,upper,f.y)-.5)/.28;
     vec2 q=p-flow*a*.014;
-    float line=smoothstep(.84,.9,sin(q.y*13.));
+    float line=smoothstep(.86,.95,sin(q.y*13.));
     float dash=smoothstep(.22,.31,fract(q.x*.74));
-    rgb=mix(ink,sea,cloud(q*vec2(2.,11.)))+.17*teal*length(flow);
-    float head=rect(vec2((fract(q.x*.74)-.89)*.6+abs(fract(q.y*13./(2.*pi))-.25)*.21,fract(q.y*13./(2.*pi))-.25),vec2(.018,.19));
-    rgb=mix(rgb,foam,max(line*dash,head));
-    rgb+=gold*ridge(q.y,.024);
+    rgb=mix(ink,sea,cloud(q*vec2(2.,11.)));
+    rgb=mix(rgb,foam*.64,line*dash);
+    rgb+=gold*ridge(q.y,.036);
+    // Keep the vector overlay in the unwarped frame to show the lookup direction.
+    vec2 centers=vec2(8.,4.);
+    vec2 cellUV=(floor(st*centers)+.5)/centers;
+    vec2 dir=(texture2D(velocity,cellUV).rg-.5)/.28;
+    float speed=length(dir);
+    if(speed>.04){
+      dir/=speed;
+      vec2 local=(fract(st*centers)-.5)*.8;
+      float x=dot(local,dir),y=abs(dot(local,vec2(-dir.y,dir.x)));
+      float extent=.06+.155*speed;
+      float shaft=max(abs(x)-extent,y-.017);
+      float head=max(abs(x-extent+.056)-.056,y-.68*(extent-x));
+      float d=min(shaft,head);
+      rgb=mix(rgb,ink,1.-smoothstep(.017,.027,d));
+      rgb=mix(rgb,teal,1.-smoothstep(-.005,.005,d));
+    }
    `,
         'uniform sampler2D velocity;',
         { velocity: { value: tex } },
@@ -246,7 +310,13 @@ export function surfaces(s: Study) {
       const t = Math.asin(Math.sin(a * rad) / (b * 0.01)) / rad
       panel(
         s,
-        `rgb=mix(vec3(.005,.15,.23)*(.46+st.y+.12*cloud(p*4.)),ink,step(0.,p.y));rgb+=teal*ridge(p.y,.018);`,
+        `
+    rgb=mix(vec3(.005,.15,.23)*(.46+st.y+.12*cloud(p*4.)),ink,step(0.,p.y));
+    rgb+=teal*ridge(p.y,.018);
+    float angle=p.y>0.?radians(a):asin(sin(radians(a))/(b*.01));
+    vec2 q=p.y>0.?-p:p;
+    if(q.x>0. && q.x<=-q.y*tan(angle))rgb+=teal*ridge(length(q)-.66,.018);
+    `,
       )
       const ray = (n: number, v: number, z: number): [number, number, number] => [
         Math.sin(n * rad) * v,
@@ -254,21 +324,20 @@ export function surfaces(s: Study) {
         z,
       ]
       bar(s.root, [0, -1.45, 0.02], [0, 1.45, 0.02], 0.012, mint)
-      bar(s.root, ray(a, -1.51, 0.06), [0, 0, 0.06], 0.025, sunGold)
+      arrow(s.root, ray(a, -1.51, 0.06), [0, 0, 0.06], sunGold)
       for (let j = 0; j < 10; j++)
         bar(s.root, ray(a, j * 0.15, 0.04), ray(a, j * 0.15 + 0.083, 0.04), 0.013, paper)
-      bar(s.root, [0, 0, 0.08], ray(t, 1.51, 0.08), 0.025, sunGold)
-      ball(s.root, ray(t, 1.51, 0.08), 0.062, sunGold)
+      arrow(s.root, [0, 0, 0.08], ray(t, 1.51, 0.08), sunGold)
       return t.toFixed(1) + '° from the normal · n₂ = ' + (b / 100).toFixed(2)
     }
     case 96:
       panel(
         s,
         `
-   float crop=1.6-a*.0145;
+   float crop=1.6*(1.-a*.01);
    vec2 q=vec2(p.x,abs(p.y));
    if(p.y<0.)q+=vec2(.23,.18)*(cloud(vec2(p.x*4.,p.y*30.))-.5)*b*.012;
-   float source=step(q.y,crop);
+   float source=step(0.,q.y)*step(q.y,crop);
    float hull=rect(q-vec2(0.,.19),vec2(1.27,.14))*step(abs(q.x),1.+q.y);
    float sail=step(.37,q.y)*step(q.y,1.43)*step(.055,abs(q.x))*step(abs(q.x),1.43-q.y);
    vec3 boat=mix(vec3(.14,.37,.57)+.21*q.y,vec3(.44,.07,.027),hull);
@@ -278,7 +347,7 @@ export function surfaces(s: Study) {
    rgb+=gold*ridge(p.y-crop,.012);
   `,
       )
-      return 'Source image remaining above the waterline ' + Math.round((1 - (a * 0.0145) / 1.6) * 100) + '%'
+      return 'Source image remaining above the waterline ' + (100 - a) + '%'
     default:
       panel(
         s,

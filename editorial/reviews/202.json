@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The wall masks the actor in scene depth while the separate silhouette stays intact, including when the wall covers the head.",
-      "version": 1,
-      "fingerprint": "fcd5afd978c3b78803488bd441fa3e4974f90908d1330c5e775665fea44f4b62",
+      "reason": "At the ring the main sample switches from player at 6 m to wall at 3 m between 49% and 50%. The separate player pass still reads 6 m behind the obstruction.",
+      "version": 2,
+      "fingerprint": "327baf1bf2612cb0cc744a50eb04b9d4af5119de288798a5c22675214de63588",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Raising the wall reveals where a comparison can recover a hidden character. The wall is deliberately excluded from the custom pass.",
+      "reason": "Nudging height across the sampled ring changes the main reading at 50% while the player-only pass ignores the wall. The two distances expose the occlusion test.",
       "version": 1,
-      "fingerprint": "9b835813c6e762c35e081929c375ddf605a2a0e87d156825b6dec2f9e048b400",
+      "fingerprint": "42a2ca55b80300007e4b75c71dfdf0cf3db3d17b9c367d001f7f4db31be61aa6",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "The isolated selection depth stayed confined to the sword after resizing. Changing the outline controls in comparison did not turn the surrounding pillars into selected geometry.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "A 5.2 m slice reaches the sword in the private buffer while the ordinary pass loses parts of the blade behind the planter. At 1 m only foreground foliage turns gold. In Isolate hidden sections turn orange and the exposed grip stays blue.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

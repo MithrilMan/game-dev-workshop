@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "One floor hit sends a single mirror ray at zero roughness. At full roughness a fan reaches different points along the same bar.",
-      "version": 1,
-      "fingerprint": "4fde8bc6a326f1aa07b43da185034d479decdf3b888ecce535c8d94a3234357d",
+      "reason": "The single mirror sample returns gold. Spreading the samples changes the tally from five of eleven gold at the default to three of eleven at maximum, shifting the floor swatch toward turquoise.",
+      "version": 2,
+      "fingerprint": "f7510c92bc5039209c369c012f4c422b0a7372797962e7b3c9160af7838c7a3d",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Roughness separates the hit points from one floor pixel. The sign example connects that spread to noisy sampling and separates finding a hit from evaluating its color.",
+      "reason": "At half roughness seven of eleven rays still land on gold. The swatch changes in discrete steps as samples cross panel boundaries, exposing the small sample count.",
       "version": 1,
-      "fingerprint": "35147d1e29c5b9acccb7b9fc763b42dc0e46852bdfbb5aae9cf8e4c0ca52b1ac",
+      "fingerprint": "6a554cd175055b7451e9533a51b01802fb8e2cf8d63ecdd8c887880e2d52b223",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Rotating the lamp shifts its image in the orb. Higher roughness scatters the finite ray samples into a mottled streak. Secondary rays test a spherical emitter.",
-      "version": 1,
-      "fingerprint": "099238b02805969b04db86d20edcaf17196f36ca080934b79fb26e05580a9324",
+      "reason": "Turning the lamp moved its amber reflection across the orb. Raising roughness broadened the crisp emitter into a grainy patch. The shader tests 18 rays in a cone around the reflected direction against an analytic sphere.",
+      "version": 2,
+      "fingerprint": "1a2dbd587879203089c527ddb611469ca8edec27339bc510c1ab2aba4b5cb3d3",
       "reviewed": "2026-12-27"
     }
   }

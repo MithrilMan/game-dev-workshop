@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At rest the claw lines up with its reference. At 44° the elbow follows the dotted arc and the claw remains inside the frame. The angle between the two links stays fixed.",
-      "version": 1,
-      "fingerprint": "c2698cb546e2f079ba8be2619e80abac60dfd40013c35184e84eed339c24aafe",
+      "reason": "The cyan joint moves along the dots when the violet arm rises. The two links keep the same relative angle, so the claw inherits the shoulder rotation without opening the elbow.",
+      "version": 2,
+      "fingerprint": "d4b5e88fb2172e8100ac4988cfeb552186ad5857daa4927945d5b823a875b795",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Touch at 320 px and Home/End at 1440 px took the shoulder from 0° to 44°. Both links rotated together around the base. Reset restored the intermediate pose.",
+      "reason": "Shoulder rotation carries the second link along the elbow arc. The angle between parent and child survives the full sweep, making inheritance visible in a two-link chain.",
       "version": 1,
-      "fingerprint": "e58a6a6bc39fb5cc84201e366cbf90456206bf788198f9281735ebdfdb3c825b",
+      "fingerprint": "f4d86320a54e23b27a608687e9f59702e61a6f650cb395f5dd95eef226e26ab0",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The rest dots stay horizontal. The shoulder control carries both links across that guide, while the elbow control swings just the second link and the pincers.",
-      "version": 1,
-      "fingerprint": "92a5a4f143f1a8229c6afe32a4b9581b5d3637f66ea080b1e526432e5d9b93a2",
+      "reason": "With the same 32° elbow angle, the fixed and moving shoulders give different wrist headings. At zero shoulder they coincide. At +34° and +55° the right claw points almost straight up. These are inherited planar transforms.",
+      "version": 2,
+      "fingerprint": "e9bb3d81edef41e42308e807accea6ef0ece21c040d2d3e024d686a478a6a2e8",
       "reviewed": "2026-12-27"
     }
   }

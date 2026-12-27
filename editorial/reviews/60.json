@@ -32,9 +32,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Two levels create a broad hard step. More levels add intermediate bands. Dither strength introduces an ordered pattern only on the right gradient.",
-      "version": 1,
-      "fingerprint": "514d02115eb92255eb43cc842920e6cc99dcb5fb03051c8d70fb3f34817b9beb",
+      "reason": "At zero dither both skies have the same bands. At two levels the right sky mixes the two colors in a repeating pattern and ten levels narrow the steps. Ordered thresholds trade bands for visible texture.",
+      "version": 2,
+      "fingerprint": "78b7842b1a8c9ac9528d70d4ff86c730cc5ab2b69f7340d3bc94cea8328d6030",
       "reviewed": "2026-12-27"
     }
   }

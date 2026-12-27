@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The four colored rows show shading work for each pane. Full overlap leaves one row in the prepass example and all four in back-to-front order.",
-      "version": 1,
-      "fingerprint": "cc5d6905a6e22bbd63010f503918d476a4a1520eacb704519994f59b17c4272a",
+      "reason": "The four overlapping layers are paired with counts of shaded samples. Full overlap leaves 48 visible samples against 192 shaded back to front, isolating the work a prepass can save.",
+      "version": 2,
+      "fingerprint": "8ec571fa5b882bafcd1e4c1783440a21db5790f6ebb0d7119dd37390e288b959",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "With disjoint panes both paths counted 192 shaded fragments per row. End reduced the prepass case to 48 and kept the bounds in frame.",
+      "reason": "Aligning the four rows reduces the shaded count after depth testing. The caption separates that one-row saving from the additional cost of running the prepass.",
       "version": 1,
-      "fingerprint": "3a9d00508362fa2ab3cb35428a55b54e80e8c9bdbcb79744e9cce6f8a05e3a1e",
+      "fingerprint": "c91cae2161beb4aca4b73a7e34a9edeb2e67bdf55dada17d4dadcf6090a2ea68",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "The resized depth comparison and isolated scene depth still respond to clip changes. The wireframe example demonstrates visibility from a prior depth write without estimating its cost.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "The left side filled with lines behind the steps. Drawing solid depth first left the visible rings legible on the right. Isolate marked lost lines in amber. Negative offset also rejected front edges. This tests visibility rather than frame time.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Five curved strips correspond to five locks with tapered strand tips. More texture detail fills gaps within the same silhouette.",
-      "version": 1,
-      "fingerprint": "4cef3629ee371b56c753956fb2674bc91285e620078d36284835f9f6e6217a82",
+      "reason": "At two strands the paired curves expose the five card positions. At twelve strands per card the gaps fill in without adding strips to the control geometry.",
+      "version": 2,
+      "fingerprint": "1a20c45b3ba3dfdb63d265d57521d642e9427380af9532ee5e363cfda1f98f25",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Painting two to twelve strands per card changes apparent density while the five geometry strips remain fixed, separating texture detail from geometry cost.",
+      "reason": "Taking the strand count from two to twelve fills the gaps on each strip. The constant five-card geometry makes the extra detail attributable to painted strands.",
       "version": 1,
-      "fingerprint": "f963cd99b395b871d8023d7584d25a34eab713a7ccb308dd235bc77fe6c16113",
+      "fingerprint": "f564e0418fcfa63e5f266af7d1d09307ec2f44a609f7f49e27b3378c0560bff5",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Increasing texture strokes fills the gaps in the isolated strip. At a grazing turn the strip nearly disappears while the layered lock retains a visible silhouette.",
-      "version": 1,
-      "fingerprint": "c9aa0fb43462b3cbe3ec6ed2114f195d23519068cf89cf13fb230f74e55c979e",
+      "reason": "With three strokes the individual fibers and gaps are easy to see. Raising the count thickens the lock. At 88° even the dense single card nearly disappears, while differently oriented strips in the seven-card lock still show area.",
+      "version": 2,
+      "fingerprint": "da3f83a3efd6956c37f13e6a2cb293f090fca1694395eb899723e2ba822d097a",
       "reviewed": "2026-12-27"
     }
   }

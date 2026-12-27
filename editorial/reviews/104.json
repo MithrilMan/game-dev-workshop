@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The measuring card aligns with a bright continuous beam at zero density. At maximum density side arrows branch at particles and only 13% of the direct beam remains at the card.",
-      "version": 1,
-      "fingerprint": "71027e892632737b8d90d77d1b788c58b4542f3ad25b67e925ca3d4b06ede5a2",
+      "reason": "A beam without scatterers reaches the card at full strength. With eleven particles the beam loses brightness at successive side branches and the direct-light readout falls to 13%.",
+      "version": 2,
+      "fingerprint": "7f41b5d2de8eae8044af9d9970da47852eccc2076f422dab805f0a13169f819f",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Touch and keyboard endpoints on a 320 px viewport switched scattering sites from zero to eleven. Reset restored the intermediate direct spot. The plate explicitly omits light scattered back.",
+      "reason": "Adding particles creates more side branches and lowers the direct readout. The zero-particle endpoint restores the beam. The caption explicitly excludes light scattered back in.",
       "version": 1,
-      "fingerprint": "eeb7d814a619adc930405e237eac54f8239d6997b24754f9a5a2da4751b97283",
+      "fingerprint": "33716351db95ba969794316c82eaa07618fe3dd39ad159d625b907435ca89b54",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "A clear medium hides the torch beam. Higher silt density brightens the nearby cone but attenuates its far end as the torch rotates.",
-      "version": 1,
-      "fingerprint": "fd556c7648dd79ab93fc7b273f4491003d243df3c1f696ed0b8a33e35e7ab788",
+      "reason": "With zero silt the torch rotated without a visible shaft. Higher density brightened the near shaft and weakened the distant end, with the same background in place. The beam uses a single scattering estimate.",
+      "version": 2,
+      "fingerprint": "d207c1bdf9672b9dd02a0ad4a3f2f35b2fc4c59f0d58c33dfeb5e2980d630522",
       "reviewed": "2026-12-27"
     }
   }

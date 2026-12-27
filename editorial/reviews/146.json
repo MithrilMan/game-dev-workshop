@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The single central ray ends at the blocker. Two edge samples miss it completely, while 22 samples produce eight blocked paths and fourteen clear ones. The visible fraction reads 64%.",
-      "version": 1,
-      "fingerprint": "27e0ea85e7c37a3a981ca4c3437380ea51dd15d4a83cd2ba7fb1dd2d12c54a9a",
+      "reason": "A center ray hits the blocker while two endpoint rays miss it. With 22 rays the diagram distinguishes eight square hits from fourteen clear dots and reports 64% visibility.",
+      "version": 2,
+      "fingerprint": "1471d0b23a8f8f1e5671753110a03b4d4a6e6de617c396851ea10389a63d927e",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At 320 px touch and keyboard varied emitter sampling from 2 to 22 rays. The estimated visibility fell from 100% to 64% with unchanged geometry. Reset restored the intermediate sample count.",
+      "reason": "Two rays miss the blocker entirely. At 22 rays only 14 reach the panel, giving 64% visibility. The fixed center ray explains why this sampling result is an estimate.",
       "version": 1,
-      "fingerprint": "9d8abc0168d90532a94207669c0beeafbc59d009ae7e08093c845e969564928a",
+      "fingerprint": "38e194d6ee487a20d1ba63e76642f2b90c90e893955aa05eb5272c572b0cb5b7",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "One blocked ray produces an abrupt footprint. Increasing the number of samples introduces partial visibility around it. Moving the source changes the visible fraction.",
-      "version": 1,
-      "fingerprint": "6bbce0501ba33a74ca34825c7d4987c773a35b16f0ba57508bd7a57e1d241818",
+      "reason": "One centered source sample was blocked at the floor ring. Moving the source to either extreme cleared that ray. At 36 samples the steps softened and 28 rays reached either offset source. The floor displays visibility from a line emitter.",
+      "version": 2,
+      "fingerprint": "a39758dcabd78903a0a5a57be9a1345f13aa8ba8e329fd5be043daa9b87ddf66",
       "reviewed": "2026-12-27"
     }
   }

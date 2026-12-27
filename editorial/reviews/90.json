@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At normal incidence the two air paths coincide. At 85 degrees the reflected path skims the surface and carries 64%, with the remaining 36% entering the water in this Fresnel approximation.",
-      "version": 1,
-      "fingerprint": "1c3c48e1165f24085012739c481371f1f80d725324f3d181a7f762b3516f39cd",
+      "reason": "The reflected path overlaps the incident path at zero incidence. Near grazing the gold return widens and rises from 2% to 64% while the transmitted fraction drops to 36%.",
+      "version": 2,
+      "fingerprint": "d67dba2c81dcb4510aea4501095098bb697943d3392c5567c156a77b2fdf4c17",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Checked both 320 px touch targets, keyboard endpoints and reset. The angle readout moves from 0 to 85 degrees as the reflected share rises from 2% to 64%.",
+      "reason": "The angular control runs from normal incidence to 85 degrees. The rising reflected share is paired with a falling transmitted share under the stated lossless water approximation.",
       "version": 1,
-      "fingerprint": "4a1e9723f3a7d9742647b668638d2d90eb393c9d0fbad210a20ad1684bd7d0f9",
+      "fingerprint": "d67e6159b2c570a2418146dee51041c835a0176e7e0870d26676d3aa4c5f4a4d",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "The isolated grazing signal moves with the camera after re-entry. Cutoff and exponent adjust this stylized angular response independently of the temple material.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "On the curved sample, the isolated head-on fraction measured about 2% at index 1.33 and 4% at 1.50 after linearizing the display. The outer ring stayed more reflective even when zero sky brightness made it darker. Compare uses a constant head-on weight on the left.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

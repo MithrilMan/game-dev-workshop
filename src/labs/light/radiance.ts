@@ -45,8 +45,9 @@ function probes({ root, a, b, id }: Study) {
       const p: Point = [sign * b * 0.005, 1.17, 0.06],
         c = sign < 0 ? 0x2887fa : sunGold
       ball(root, p, 0.17, c, false)
-      bar(root, p, [x, 0.4, 0.06], 0.014, c)
-      const size = (sign < 0 ? 1 - t : t) * 5.3
+      const weight = sign < 0 ? 1 - t : t
+      if (weight > 0) bar(root, p, [x, 0.4, 0.06], 0.007 + 0.028 * weight, c)
+      const size = weight * 5.3
       if (size > 0)
         shape(root, new T.BoxGeometry(size, 0.118, 0.058), (2.65 - size / 2) * sign, -1.23, 0.09, c, false)
     }
@@ -55,7 +56,8 @@ function probes({ root, a, b, id }: Study) {
   const detail = new T.Group()
   root.add(detail)
   detail.rotation.set(0.32, -0.46, 0)
-  const r = b * 0.01
+  detail.scale.setScalar(0.9)
+  const radius = b * 0.0062 // display units per cm
   const sample = new T.SphereGeometry(0.052, 8, 6)
   const fine = new T.InstancedMesh(sample, new T.MeshBasicMaterial({ color: mint }), a ** 3)
   const far = new T.InstancedMesh(sample, new T.MeshBasicMaterial({ color: 0x7284b0 }), 9 * 4 * 4)
@@ -67,7 +69,7 @@ function probes({ root, a, b, id }: Study) {
         const k = x * 0.66,
           h = (y - 1.5) * 0.64,
           l = (z - 1.5) * 0.64
-        if (Math.max(Math.abs(k), Math.abs(h), Math.abs(l)) < r * 0.62) continue
+        if (Math.max(Math.abs(k), Math.abs(h), Math.abs(l)) < radius) continue
         far.setMatrixAt(count++, matrix.makeTranslation(k, h, l))
       }
   far.count = count
@@ -75,7 +77,7 @@ function probes({ root, a, b, id }: Study) {
   for (let x = 0; x < a; x++)
     for (let y = 0; y < a; y++)
       for (let z = 0; z < a; z++) {
-        const scale = (1.24 * r) / (a - 1)
+        const scale = (2 * radius) / (a - 1)
         fine.setMatrixAt(
           count++,
           matrix
@@ -85,7 +87,16 @@ function probes({ root, a, b, id }: Study) {
       }
   detail.add(fine, far)
   shape(detail, new T.OctahedronGeometry(0.63), 0, 0, 0, sunGold).scale.set(0.54, 1.6, 0.6)
-  return a + '³ = ' + a ** 3 + ' fine probes · ' + far.count + ' coarse samples'
+  return (
+    a +
+    '³ = ' +
+    a ** 3 +
+    ' local probes · ' +
+    ((2 * b) / (a - 1)).toFixed(1) +
+    ' cm apart · ' +
+    far.count +
+    ' outer probes'
+  )
 }
 
 function linking({ root, a, b }: Study) {
@@ -95,7 +106,6 @@ function linking({ root, a, b }: Study) {
     const color = new T.Color(0.085, 0.085, 0.115)
     if (a & enabled) color.add(new T.Color(1, 0.35, 0.035))
     if (b & enabled) color.add(new T.Color(0.045, 0.5, 0.98))
-    shape(root, new T.TorusGeometry(0.44, 0.07, 12, 44), x, -0.5, 0.25, slate).rotation.x = 1.12
     const mat = new T.MeshStandardMaterial({
       color: color.getHex(),
       emissive: color.getHex(),
@@ -159,12 +169,6 @@ export function lights(s: Study) {
         s,
         room +
           `
-   vec3 tint[5];
-   tint[0]=vec3(1.,.72,.17);
-   tint[1]=vec3(1.,.6,.21);
-   tint[2]=vec3(.86,.43,.48);
-   tint[3]=vec3(.51,.42,.73);
-   tint[4]=vec3(.28,.65,.7);
    vec2 point[5];
    point[0]=vec2(-2.44,.68);
    point[1]=vec2(-1.44,-.68);
@@ -176,12 +180,23 @@ export function lights(s: Study) {
     if(i>int(a))break;
     float d=distance(p,point[i]);
     float region=i%2==0?1.-floorPixel:floorPixel;
-    rgb+=power*tint[i]*region*(exp(-.91*d*d)+.56*ridge(d,.11));
+    rgb+=power*gold*region*exp(-1.6*d*d);
+    if(power>.001)rgb+=foam*ridge(d-.11,.023);
+    if(i>0 && power>.001){
+     vec2 v=point[i]-point[i-1];
+     vec2 unit=normalize(v);
+     vec2 q=p-point[i-1];
+     float t=dot(q,unit),across=abs(dot(q,vec2(-unit.y,unit.x)));
+     float line=step(.16,t)*step(t,length(v)-.16)*step(across,.016);
+     float head=length(v)*.6-t;
+     float tip=step(0.,head)*step(head,.21)*step(across,.55*head);
+     rgb=mix(rgb,ink,max(line,tip));
+    }
     power*=b*.009;
    }
   `,
       )
-      return 'Energy retained after ' + a + ' hops · ' + pct((b * 0.009) ** a)
+      return 'Energy retained after ' + a + (a === 1 ? ' hop · ' : ' hops · ') + pct((b * 0.009) ** a)
     case 120:
       return crate(s)
     case 121:
@@ -189,10 +204,10 @@ export function lights(s: Study) {
         s,
         `
    vec2 texels=floor(st*vec2(a,floor(a*.5)))+0.5;
-   vec2 uv=texels/vec2(a,floor(a*.5))-.5;
+   vec2 uv=(texels/vec2(a,floor(a*.5))-.5)*vec2(2.,1.);
    float t=radians(b);
-   vec2 g=mat2(cos(t),sin(t),-sin(t),cos(t))*uv;
-   float window=rect(g,vec2(.31,.36))*(1.-rect(g,vec2(.023,.38)))*(1.-rect(g,vec2(.33,.02)));
+   vec2 g=mat2(cos(t),-sin(t),sin(t),cos(t))*uv;
+   float window=rect(g,vec2(.42,.265))*(1.-rect(g,vec2(.022,.29)))*(1.-rect(g,vec2(.44,.022)));
    vec3 wall=vec3(.39,.27,.15)*(.86+.14*noise(p*63.));
    rgb=wall*mix(vec3(.12,.21,.38),vec3(2.4,2.5,2.),window);
    rgb*=1.-.22*grid(st*vec2(a,floor(a*.5)),.035);
@@ -207,14 +222,28 @@ export function lights(s: Study) {
         s,
         `
    vec2 q=vec2(mod(p.x,3.2)-1.6,p.y);
-   vec3 env=vec3(.21,.39,.61)*(.58+st.y*.54)+vec3(1.)*rect(q+vec2(.58,.0),vec2(.36,.8));
-   float lamp=rect(q-vec2(.55,.0),vec2(.36,.8));
-   env=mix(env,vec3(b,b*.73,b*.28),lamp);
+   // The two views share a night skyline, a white sign and a variable lamp.
+   float water=step(q.y,-.68);
+   q.x+=water*(cloud(q*vec2(4.,65.))-.5)*.51;
+   q.y=abs(q.y+.68)-.68;
+   vec3 env=mix(vec3(.39,.55,.88),ink,sat((q.y+.68)*.48));
+   float h=hash(vec2(floor(q.x*4.),19.))-.25;
+   if(q.y<h)env=.14*sea+.13*gold*grid(q*vec2(8.,7.),.16);
+   if(abs(q.x)<1.17 && q.y<.98){
+     env=vec3(.034,.051,.097);
+     vec2 window=vec2(abs(q.x)-.55,q.y-.28);
+     float pane=rect(window,vec2(.37,.54))*step(.035,abs(window.y-.18));
+     vec3 source=q.x<0.?vec3(1.):vec3(b,b*.73,b*.28);
+     env=mix(env,source,pane);
+   }
+   env*=1.-water*.77;
    rgb=(p.x<0.?min(env,vec3(1.)):env)*exp2(a);
    rgb+=gold*ridge(p.x,.012);
   `,
       )
-      return 'Lamp before display clamp · left ' + (2 ** a).toFixed(2) + ' · right ' + (b * 2 ** a).toFixed(2)
+      return (
+        'Lamp red before display clamp · left ' + (2 ** a).toFixed(2) + ' · right ' + (b * 2 ** a).toFixed(2)
+      )
     case 126:
       panel(
         s,
@@ -224,7 +253,7 @@ export function lights(s: Study) {
    vec3 n=vec3(q,sqrt(max(.0,1.22-r*r)))/1.1045;
    vec3 reflected=reflect(vec3(0.,0.,-1.),n);
    float dz=max(.00001,reflected.z);
-   vec2 hit=q+reflected.xy*(1.55-n.z)/dz;
+   vec2 hit=q+reflected.xy*(1.55-n.z*1.1045)/dz;
    float light=rect(hit-vec2(.0,1.18),vec2(a,b)*.005)*step(0.,reflected.z);
    float fixture=rect(vec2(p.x,p.y-1.2),vec2(a*.005,b*.0018));
    rgb=mix(ink+gold*fixture,sky(reflected)*.4+light*gold*1.6,step(r,1.1045));
@@ -253,46 +282,63 @@ export function lights(s: Study) {
    float theta=atan(q.x,1.2-q.y)-angle;
    float lobe=p.x<0.?pow(max(.0,cos(theta)),b):pow(max(.0,cos(theta-.46)),b)+pow(max(.0,cos(theta+.46)),b);
    float d=max(.56,length(vec2(q.x,q.y-1.2)));
-   rgb+=gold*lobe*.78/(d*d)*step(q.y,1.2);
+   rgb+=gold*lobe*.78/(d*d)*step(-.93,q.y);
    if(p.y<-.93){
     float t=atan(q.x,2.13)-angle;
     float light=p.x<0.?pow(max(0.,cos(t)),b):pow(max(0.,cos(t-.46)),b)+pow(max(0.,cos(t+.46)),b);
     rgb+=vec3(.07,.1,.17)+gold*light/(1.+sq(q.x/2.13));
    }
-   rgb+=foam*rect(vec2(q.x,q.y-1.23),vec2(.24,.065));
+   vec2 fixture=mat2(cos(angle),-sin(angle),sin(angle),cos(angle))*vec2(q.x,q.y-1.2);
+   rgb+=foam*rect(fixture,vec2(.24,.065));
    rgb+=teal*ridge(p.x,.008);
   `,
       )
       return 'Single peak on left · lobes ±26° on right'
     case 129:
       return linking(s)
-    case 130:
+    case 130: {
+      const crop = -3.2 + a * 0.032
+      const target = new T.Vector2(0.25, -0.5)
+      const taps = Array.from({ length: 32 }, (_, i) => -2.6 + (i + 0.5) / 16)
+      const visible = taps.filter((x) => x > crop)
+      const inReach = visible.filter((x) => Math.hypot(x - target.x, 0.57 - target.y) < b * 0.01)
       panel(
         s,
         room +
           `
-    float crop=-3.2+a*.039;
-    float source=rect(p-vec2(-1.6,.77),vec2(1.,.54));
-    rgb+=teal*source;
-    float sum=0.;
-    for(int i=0;i<32;i++){
-     float x=-2.6+(float(i)+.5)/16.;
-     float d=length(vec2(x-p.x,.57-p.y));
-     if(x>crop&&d<b*.01)sum+=1./(1.+d*d);
+    vec2 screen=p-vec2(-1.6,.77);
+    float casing=rect(screen,vec2(1.075,.615))+rect(screen+vec2(0.,.65),vec2(.13,.1));
+    rgb=mix(rgb,ink,casing);
+    rgb+=teal*rect(screen,vec2(1.,.54));
+    if(floorPixel>0.){
+      float sum=0.;
+      for(int i=0;i<32;i++){
+        float x=taps[i];
+        float d=length(vec2(x-p.x,.57-p.y));
+        if(x>crop&&d<b*.01)sum+=1./(1.+d*d);
+      }
+      rgb+=teal*sum/19.;
+      rgb=mix(rgb,foam,ridge(distance(p,target)-.12,.021));
+    }else if(abs(screen.x)<1. && abs(p.y-.57)<.054){
+      int i=int(floor((screen.x+1.)*16.));
+      vec2 tap=vec2(taps[i],.57);
+      float activeTap=distance(tap,target)<b*.01?1.:0.;
+      rgb=ink+foam*activeTap*rect(p-tap,vec2(.021,.036));
     }
-    rgb+=teal*floorPixel*sum/19.;
     rgb=mix(ink,rgb,step(crop,p.x))+gold*ridge(p.x-crop,.012);
   `,
+        'uniform float crop,taps[32]; uniform vec2 target;',
+        { crop: { value: crop }, taps: { value: taps }, target: { value: target } },
       )
-      return Math.round(Math.max(0, Math.min(1, (2.6 - a * 0.039) / 2)) * 100) + '% of source on screen'
+      return 'Monitor samples in view ' + visible.length + ' / 32 · reaching the ring ' + inReach.length
+    }
     case 131:
       panel(
         s,
         `
-   vec2 uv=vec2(p.x,abs(p.y));
-   rgb+=gold*rect(uv-vec2(0.,.77),vec2(b*.005,.51))*step(0.,p.y);
+   if(p.y>=0.)rgb+=.05*brick(p)+sunlit(p);
    if(p.y<0.){
-    float sum=0.;
+    vec3 sum=vec3(0.);
     for(int i=0;i<32;i++){
      if(i>=int(a))break;
      vec2 seed=gl_FragCoord.xy+float(i)*vec2(91.,11.);
@@ -300,13 +346,25 @@ export function lights(s: Study) {
      vec3 ray=vec3(sqrt(d)*cos(phi),sqrt(1.-d),sqrt(d)*sin(phi));
      if(ray.z>=-.00001)continue;
      vec2 hit=vec2(p.x,0.)+ray.xy*p.y/ray.z;
-     sum+=rect(hit-vec2(0.,.77),vec2(b*.005,.51));
+     sum+=sunlit(hit);
     }
-    rgb+=gold*sum*4./a;
+    rgb+=sum*3./a;
    }
   `,
+        `
+  vec3 brick(vec2 q){
+   q.x+=.33*mod(floor(q.y*4.),2.);
+   return vec3(1.,.26,.072)*(.76+.23*noise(q*28.))*(1.-.69*grid(q*vec2(1.5,4.),.05));
+  }
+  vec3 sunlit(vec2 q){
+   vec2 w=q-vec2(0.,.77);
+   w.x-=w.y*.34;
+   float sunlight=rect(w,vec2(b*.005,.54))*step(.038,abs(w.y-.17));
+   return sunlight*brick(q);
+  }
+  `,
       )
-      return a + ' cosine-weighted rays per floor pixel'
+      return a + (a === 1 ? ' ray' : ' rays') + ' per floor pixel · one bounce from sunlit brick'
     default:
       return pathTracer(s)
   }
@@ -360,5 +418,5 @@ function pathTracer(s: Study) {
    rgb=result/a;
  `,
   )
-  return s.a + ' paths · up to ' + s.b + ' intersections each'
+  return s.a + (s.a === 1 ? ' path' : ' paths') + ' per pixel · hit limit ' + s.b
 }

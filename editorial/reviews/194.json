@@ -18,9 +18,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The same cyan hinge anchors a complete panel and a jagged replacement. The open part of the second silhouette is easy to identify.",
-      "version": 1,
-      "fingerprint": "a222a96a42b8b602dc79046a07e5ec81657d645294f3f1c25b66cc69f7294741",
+      "reason": "At 49% the intact door still matches the reference. At the 50% marker the edge becomes jagged in one step and the cyan hinge stays put.",
+      "version": 2,
+      "fingerprint": "d495d2cd38db410e64bac651193d4ea6a851f4026a33b277e61b32c471767e96",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,9 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The three discrete gate states open a breach while preserving the perimeter. The collision limitation is stated explicitly.",
+      "reason": "Damage switches among 24, 23 and 18 visible blocks. The reverse angle shows the breach reaches through the wall.",
       "version": 1,
-      "fingerprint": "4a1e408be280a1e8a10aad0078e44fefebd66914864cc88f58d5aa1fa8e29457",
+      "fingerprint": "23aeaf8e1ad2fc561d638073b5e3c08f500a2d32071334aac582093fd69c0ee2",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The three states move from a full wall to a single missing block to a full-height breach. Turning the wall shows an actual opening. The states swap authored geometry rather than solving a break.",
+      "version": 2,
+      "fingerprint": "d5dbb7f4270648d3851461483264409f7f14db31c1fcd07c48a31339abcfe57c",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The closed shutter leaves both surfaces dim. Opening it reveals a floor footprint and an orange second segment reaching the shaded card, separate from the direct path.",
-      "version": 1,
-      "fingerprint": "241b3a518206aa98332fd5683f45ecbe6e106f18108f2a6e1ac3cf5f3dc12f29",
+      "reason": "With the shutter closed both the floor patch and the reflected path vanish. Opening it reveals a white incoming arrow and an orange second leg to the shaded card. Intensities are identified as illustrative.",
+      "version": 2,
+      "fingerprint": "aa0463a89475e71a9fc31b4652c9cde73fe360f7b00d897d9514a3b4d703e1a5",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At 320 px touch and keyboard fully closed and reopened the shutter. Both path segments disappeared together and reset restored the partial opening. Brightness is illustrative.",
+      "reason": "Closing the shutter removes the floor patch and the orange arrow to the shaded card together. Reopening it restores the indirect route with explicitly illustrative brightness.",
       "version": 1,
-      "fingerprint": "eeb55e710ca7ecbca9e3b31a5154b7a34d72374f2b2ed58055da9f91a9bf9c07",
+      "fingerprint": "c92df88814b3a94cec4abab71066d73938791126126dad2e063c1a1cda895027",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The moving aperture widens the direct pool on the floor. Reducing the return gain removes the wall glow without shuttering the opening. This estimates one bounce.",
-      "version": 1,
-      "fingerprint": "6c7059e21721f55994e3207c45c284a26642ed8339b0532bc4b4af13a7b975cf",
+      "reason": "Closing the shutter removed both the sunlit floor strip and the wall glow. With the shutter open, zero bounce strength removed only the wall glow. This immediate analytic return omits lighting cache updates.",
+      "version": 2,
+      "fingerprint": "19e138a15c3db0439db056b8f5da2278c8cf80347dda321fbbee7ac822216ab1",
       "reviewed": "2026-12-27"
     }
   }

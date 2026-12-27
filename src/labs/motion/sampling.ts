@@ -11,6 +11,7 @@ import {
   v,
   mesh,
   sphere,
+  ring,
   stick,
   cuboid,
   line,
@@ -108,7 +109,7 @@ function curl({ root, a, b }: Study) {
   g.setAttribute('color', new T.Float32BufferAttribute(colors, 3))
   root.add(new T.LineSegments(g, new T.LineBasicMaterial({ vertexColors: true })))
   batch(root, heads, 0.017, snow)
-  return '460 tracers · ' + b + ' midpoint steps · colors indicate initial horizontal direction'
+  return '460 tracers · ' + b + ' steps · starts left in amber, right in cyan'
 }
 function terrain({ root, a, b }: Study) {
   for (const sign of [-1, 1]) {
@@ -140,7 +141,9 @@ function terrain({ root, a, b }: Study) {
     )
     terrain.rotation.set(-0.86, 0.11, -0.16)
   }
-  return 'One octave → ' + a + ' · shortest wavelength ' + (1 / (1.27 * 2 ** (a - 1))).toFixed(3) + ' units'
+  return (
+    'One octave → ' + a + ' · finest lattice spacing ' + (1 / (1.27 * 2 ** (a - 1))).toFixed(3) + ' units'
+  )
 }
 function voronoi({ root, a, b }: Study) {
   const sites = range(12).map(
@@ -182,40 +185,52 @@ function voronoi({ root, a, b }: Study) {
   return '12 sites · F₂ − F₁ near zero along each shared edge'
 }
 function points({ root, a, b }: Study) {
+  const gaps: string[] = []
   for (const side of [-1, 1]) {
     const samples: T.Vector2[] = []
+    let gap = Infinity
+    let closest: T.Vector2[] = []
     for (let i = 0; i < a; i++) {
       let best = -1,
-        point = new T.Vector2()
+        point = new T.Vector2(),
+        neighbor = point
       for (let j = 0; j < (side < 0 ? 1 : b); j++) {
         const seed = 13.37 * i + 27.1 * j
         const x = rand(seed + 0.223),
           y = rand(seed + 1.03)
         let nearest = 2
+        let nearestPoint = point
         for (const s of samples) {
           const u = Math.abs(x - s.x),
             w = Math.abs(y - s.y)
-          nearest = min(nearest, min(u, 1 - u) ** 2 + min(w, 1 - w) ** 2)
+          const distance = min(u, 1 - u) ** 2 + min(w, 1 - w) ** 2
+          if (distance < nearest) {
+            nearest = distance
+            nearestPoint = s
+          }
           if (nearest <= best) break
         }
         if (nearest > best) {
           best = nearest
           point = new T.Vector2(x, y)
+          neighbor = nearestPoint
         }
+      }
+      if (i && best < gap) {
+        gap = best
+        closest = [point, neighbor]
       }
       samples.push(point)
     }
+    gaps.push((100 * Math.sqrt(gap)).toFixed(2) + '%')
     const pos = v(side * 1.54)
     cuboid(root, v(pos.x, 0, -0.14), 2.85, 2.85, 0.13, side < 0 ? ocean : violet)
     plane(root, v(pos.x, 0, -0.054), 2.78, 2.78, glow(ink))
-    batch(
-      root,
-      samples.map((p) => v(pos.x + p.x * 2.7 - 1.35, p.y * 2.7 - 1.35)),
-      0.039,
-      side < 0 ? amber : aqua,
-    )
+    const marker = (p: T.Vector2) => v(pos.x + p.x * 2.7 - 1.35, p.y * 2.7 - 1.35)
+    for (const p of closest) ring(root, marker(p).setZ(0.06), 0.074, 0.012, glow(snow))
+    batch(root, samples.map(marker), 0.039, side < 0 ? amber : aqua)
   }
-  return a + ' samples on each tile · random → best of ' + b
+  return 'Closest pair · ' + gaps.join(' → ') + ' of tile width'
 }
 function volume({ root, a, b }: Study) {
   const n = 32,
@@ -263,7 +278,7 @@ function volume({ root, a, b }: Study) {
         stick(box, pt(-1), pt(1), 0.012, glow(snow))
       }
   gpu(box, shader, u, edge, edge, v(0, 0, edge * ((a + 0.5) / 32 - 0.5)))
-  return 'Layer ' + (a + 1) + ' of 32 · 32,768 voxels'
+  return 'Slice index ' + a + ' · 32 layers · 32,768 voxels'
 }
 export function sampling(s: Study) {
   switch (s.id) {

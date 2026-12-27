@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The RGB bars quantify the outgoing direct beam. The blue bar falls much faster than the red one and the far endpoint warms.",
-      "version": 1,
-      "fingerprint": "c440bb514f56ad4100e4defd86db190631e4c149f2a43a4851d6f44d1644c93b",
+      "reason": "Blue light leaves the beam along side arrows. The remaining blue fraction drops to 9% on the longest illustrated path while red stays near 89%, explaining the warmer transmitted light.",
+      "version": 2,
+      "fingerprint": "0e4d21fd4b7c90518bd0ae9c97eb833b442e9d61db40de15310e439d1ba2b63a",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The short beam starts white. Extending the air path adds sideways blue arrows. Reset left the blue channel near sixteen percent.",
+      "reason": "Extra path length reduces each surviving channel by a different amount. The readouts let the reader compare relative losses and are explicitly illustrative.",
       "version": 1,
-      "fingerprint": "53189efe7574ef874931ce897873b7def9369fda73e40eece641d551fc83027b",
+      "fingerprint": "78c5d7f4620fa700e0d60297267100ce2a3b2eb44eeccfa90416a2ee51177819",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Extending the path darkens the blue and green bands faster than red, warming the direct-light disk. More gray extinction dims the recombined disk further.",
-      "version": 1,
-      "fingerprint": "3bdd38f3c8944fc4a150ca408be96f90ebaff174ef614a2a784d531d111df02f",
+      "reason": "At 5 km and zero aerosols the recombined disk is nearly white. By 380 km blue transmission rounds to zero while red retains 11%. Gray aerosol extinction dims the disk further. The bands trace direct light only and exclude light scattered back into view.",
+      "version": 2,
+      "fingerprint": "ce70455cfbea621c65377d5de4b10b05926c94310704eb713465e18966a69427",
       "reviewed": "2026-12-27"
     }
   }

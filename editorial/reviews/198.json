@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The cyan sight line reaches the other actor in open space. It stops at a red contact on the near face of the wall in the second view.",
-      "version": 1,
-      "fingerprint": "88b8cbb3997b0a6fb90c0d50a2eaa628f2108637d92d850a393782ace8b75387",
+      "reason": "Both eyes stay fixed. The line reaches the target at 66% wall height, then terminates at the near wall face with a blocked label at 67%. This tests one sightline.",
+      "version": 2,
+      "fingerprint": "c27c58adf1c32565686c7e029dc0c4a072da09315ec81acdfea9f5de8f0d8238",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The bright area expands up to the vertical wall while the terrain behind it remains hidden. The caption identifies the grid ray test.",
+      "reason": "Raising the wall changes the ray endpoint from the target to the near face. In the grid study the patrol status changes as sight range reaches an unobstructed target.",
       "version": 1,
-      "fingerprint": "ecb1a498518c31add20034b8bdbea7aad678b6577933b2232e70ce70d3b38fec",
+      "fingerprint": "44e46c8de7396c5019bb29903cbd82b3714c829c32a60e3ff1b564923d64e24d",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "In the resized view the scout endpoints revealed different portions of the courtyard. Eye height and sight radius changed the visibility wedges. The height field omits overhangs.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "At 0.6 m the segment meets the striped pedestal at a cross. Raising the eye to 3.2 m removes that obstruction and connects the diamond with a continuous line. Moving the scout to either side also clears the original path at low height.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

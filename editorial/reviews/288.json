@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The original cluster remains intact at low impact. Above the threshold the pieces separate, tip outward and approach the floor while retaining visible individual boundaries.",
-      "version": 1,
-      "fingerprint": "b5d8d79cc18bec5e1ea9618ab12ff2b238a56b6484177c989461f41f3eaa1fed",
+      "reason": "At 30% impact the wall remains a locked grid. At 31% the pieces begin to separate and turn, exposing the release threshold without implying a full contact simulation.",
+      "version": 2,
+      "fingerprint": "bc579f4d2d7bbb6e959755c06b4009afb2e348e36d31d1436df9b7c4b5d235ec",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Impact strength leaves the cluster intact at low values before the pieces separate. The text identifies the single-threshold illustration and explains how support changes and further collisions complicate a real collapse.",
+      "reason": "Moving from 30% to 31% releases the cluster. Further increases spread the fragments in a posed breakup whose caption explicitly excludes simulated contacts.",
       "version": 1,
-      "fingerprint": "02625e254dee317a5519202ad51c150af73b72035eae9b37df5b09c48c261047",
+      "fingerprint": "28e4bacdaeeba5664f2b82ebf8165c3c430dc928b6000e1003b899a367a288b2",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Moving past impact separates central fragments while the border holds. A stronger impulse carries the released pieces farther.",
-      "version": 1,
-      "fingerprint": "1aa66695b2038e31939dd71102e79ee8711528897bf4a7a47f7a7c1db2f9dad6",
+      "reason": "At the opening impulse 31 gold blocks release and 24 stay in place. Frame zero shows the selected region before motion. At maximum impulse all 55 release along prescribed paths without collision response.",
+      "version": 2,
+      "fingerprint": "c966db95b8e50f065ff0540e74819d17001bcb371f4721c837c645f3b6d6da07",
       "reviewed": "2026-12-27"
     }
   }

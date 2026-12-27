@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The amber antenna and vector sit over a fixed sample grid and a cyan target. The adjoining network diagram separates history and current evidence.",
-      "version": 1,
-      "fingerprint": "083f00614c3f49b3a92d0d2be02b6d28214a0b418a9fd456bbb49481888746c4",
+      "reason": "The amber history antenna meets the current cyan one at 6.5 px of motion and overshoots it at 9 px. The adjacent network block identifies where those inputs would be used.",
+      "version": 2,
+      "fingerprint": "f6a9e8ba3140013917ac79caad7e043552a5cf3a791e478b92e2cb87b255576e",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Adjusting the motion estimate can under-shoot, align or overshoot the antenna. The exercise concerns input alignment and makes no prediction of network output.",
+      "reason": "The estimate can undershoot, align at 6.5 px, then overshoot the antenna. The alignment readout tests motion input quality before network inference.",
       "version": 1,
-      "fingerprint": "7288c5187a65b221f408824f76850575c9ba704d01abf9500363006460dc51ca",
+      "fingerprint": "3bb97c4e42f9f3fb1f56480c7453f67a6fe47105cd2aac819254e87bd882fa5f",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Increasing motion error separates the bumper from its history even at high source width. This illustrates misregistration without running a vendor network.",
-      "version": 1,
-      "fingerprint": "14c465ced941bfd8ccf486443d8336d08ff24aacfe86a55b4af36e0e96a0a4ec",
+      "reason": "Zero motion error aligns the two bumpers. Increasing it separates a second bumper on the right even at high source width. This is a DLSS input failure case without inference.",
+      "version": 2,
+      "fingerprint": "7133b1dbc23b6883dbada250e08584917724d5c150f3ac0d2d6bf03da28859a5",
       "reviewed": "2026-12-27"
     }
   }

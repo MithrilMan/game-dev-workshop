@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Only the view with lens dirt shows bright rings near the source. The cluster by the left light fades when the source reaches the right.",
-      "version": 1,
-      "fingerprint": "066f720a5b454771a5ad1f27e110de33a25cd51c33ff9b220b4b2fc727a71470",
+      "reason": "Glare moves over matching views of a clean and dirty lens. Fixed rings light up near the glare, distinguishing a lens artifact from marks attached to scenery.",
+      "version": 2,
+      "fingerprint": "a78c326923da3beab69183374c79c4f44ffe45ad605e80f1a48c866291684758",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Following Glare position reveals a fixed spot pattern that fades with distance from the source. The chapter contrasts this glare-dependent mask with opaque mud that can hide the track in overcast light.",
+      "reason": "Sweeping glare over one spot brightens and then hides the ring at a fixed lens coordinate. The clean view isolates the moving light.",
       "version": 1,
-      "fingerprint": "762320909a93f150f4ef00deb38b10d9ed2e91950559640063047cfb5960d40a",
+      "fingerprint": "747e7589ae2e252d2ef825f0699288adb13b5940138878ab434c6ab85f93beb8",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The specks light up in different places as the sun moves but stay registered to the screen. The dirt control changes their visibility.",
-      "version": 1,
-      "fingerprint": "356b060348abc28b3a858827c75077af35e8af80a329e08b29824b146f4a67bc",
+      "reason": "The bright dust region follows the sun but the small marks stay fixed in screen space. At zero residue the sky is clean. This models dirt illuminated on the lens.",
+      "version": 2,
+      "fingerprint": "9bdafb3a13f823683fb4f35147550692a6019cd1ba1127c68f559b5c9832c990",
       "reviewed": "2026-12-27"
     }
   }

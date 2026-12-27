@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "A shaded sphere sits beside a disc with oblique strokes crowded toward the same shadow side. Its outline remains fixed as strokes accumulate.",
-      "version": 1,
-      "fingerprint": "d17d196e815a120263458cd13eeb89b305caf8717d0aa21da6972f78f10a06e9",
+      "reason": "Seven ink lines leave a mostly pale disc. At 37 lines the lower right reads as a dense shadow, matching the dark side of the smoothly shaded reference.",
+      "version": 2,
+      "fingerprint": "7cdde5a94438565f7d41e665da16e7227881c982fb5c4c7687f862bc1b8cbb72",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Hatch density changes perceived darkness by crowding ink lines. This static treatment illustrates tone without modeling stroke stability in motion.",
+      "reason": "The count moves from seven to 37 strokes across a fixed disc. The lower right darkens by denser marks alone, a still example of tone through hatching.",
       "version": 1,
-      "fingerprint": "99e5cba1a19522e9e29b866e4d757ef3ae99a1cafa0caf9fe8989f697c842cbd",
+      "fingerprint": "889934218d1263bdaa678c8207a91168e241ba1029bb97bd788752b825d35ad5",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "The resized comparison still places stepped lighting beside continuous lighting. The isolated unlit colors remain available for separating the two contributions.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "Two tones cut a graphic boundary across the curved sphere and foliage. Moving the divider revealed a continuous gradient from the same normals and light. This is a palette treatment, distinct from the separate hatching illustration.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

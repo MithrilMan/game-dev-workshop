@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The same eighteen bricks form two groups of nine, each connected to its own branch below one shared parent.",
-      "version": 1,
-      "fingerprint": "594dc00cb0172869b1f1cf1439ceecce1c93a94b09876c690f19e63a0a4617cc",
+      "reason": "Both walls contain 18 bricks. The gold root links two nine-brick children at rest. Once released, each colored half travels with its own node and preserves its brick spacing.",
+      "version": 2,
+      "fingerprint": "a3a92dfa9d4a68a80ce6cfcb177519853cc9a72d1bf2d932add44f8ad9f201ba",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The middle step separates the four colored parents before the last step releases individual pieces.",
+      "reason": "Break stage switches from one wall through four groups to separate blocks. Rotating the intermediate state keeps the child pieces together.",
       "version": 1,
-      "fingerprint": "8ea7900509481046a3be12434c9d68dd3af024599aac541386f5b8fdf832d032",
+      "fingerprint": "1cdbc4e9da376bdcc9e1a605fdb64c16ff0298f9e0df833eac6809cb5eaa5c51",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "The middle stage preserves the carved arches within one piece. The transition from assembly to cluster to fragments remains clear at 320 px.",
       "version": 1,
       "fingerprint": "2d2455be98007c9d861ecc1f7591572539187c494810e0ac797ab227ea1dbbf6",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The middle state splits the wall into four color groups. The final state separates 24 pieces while preserving those colors. This is a staged hierarchy, independent of impact dynamics.",
+      "version": 2,
+      "fingerprint": "61cf8cb762788ce5fb7df0dc3f1aa198c81b1ebdd1fe79488786171c267a2ac9",
       "reviewed": "2026-12-27"
     }
   }

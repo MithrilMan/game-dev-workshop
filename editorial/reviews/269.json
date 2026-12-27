@@ -32,9 +32,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "The resized residual still outlined the cloth and pillar edges on neutral gray. Strength and clamping altered the comparison offline.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "At six pixels and high gain the correction showed opposed stripes along the blade and colored fringes on the guard. The split view showed exaggerated edges. Zero clamp flattened the isolated correction to gray even at maximum gain.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

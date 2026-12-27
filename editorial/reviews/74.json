@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The bare box acquires a chain of weld beads along one panel and then the other. Both runs follow the projected edges and meet at the corner.",
-      "version": 1,
-      "fingerprint": "0834d4aab62806055f2dfe4c16eff0253278a254bb7da484413e6a189598be81",
+      "reason": "The weld begins on one face, turns at the central vertical edge, and extends along the other face. Its spacing and the underlying box stay fixed.",
+      "version": 2,
+      "fingerprint": "337763647a7655394560d91da49cdd2a5b2342cb1c8ae470d3441d1f6d499b62",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Extending the weld reveals how a fitted strip can carry regular detail around a sharp change of direction. It assumes the supporting shape already fits.",
+      "reason": "Scrubbing weld length through the corner carries the regularly spaced marks onto the next face. The strip stays attached to the two planes throughout.",
       "version": 1,
-      "fingerprint": "c8709fda27bd3c8d2fa70c0433ade3d93289a5602e36a90c84eb11305ad0a334",
+      "fingerprint": "39972d6b03505fb94a256d330177597a7a07f15f372a2effc778c8857eeb5071",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Changing arc length takes the hazard strip from a narrow patch to a broad wrap. Moving its height slides it between the two barrel rims.",
-      "version": 1,
-      "fingerprint": "0dfe04e3dc271c2dbfccb0bca9bc76124cf0dd9a55f2835884610d517828c492",
+      "reason": "The hazard strip moves independently between the metal rims. Increasing its arc from 15° to 160° stretches the stripes around the same drum while rivets stay fixed. A separate opaque mesh illustrates wrapping only.",
+      "version": 2,
+      "fingerprint": "4e1560ebc11570e134701f4fef1f324fe30e83372abf90eac800f6075103cbdd",
       "reviewed": "2026-12-27"
     }
   }

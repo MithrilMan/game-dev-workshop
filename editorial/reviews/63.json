@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The gold stripe rides between the bolts on the left block. On the right it remains aligned with the stationary pointer at both ends of the travel, exposing the coordinate difference.",
-      "version": 1,
-      "fingerprint": "764e3c2f363732ff1b5ca458ad2914c0a4103a794d4b221f1d48c5e848181ccf",
+      "reason": "At the left and right limits the gold band trades ends of the world-mapped block under the fixed pointer. The object-mapped band stays halfway between its bolts.",
+      "version": 2,
+      "fingerprint": "e6498a94783633d3fa6b5d4b357bde10ab68540b6c2f8e4c91bf66ab91dbcaf8",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The keyboard moved both blocks across the same grid at 320 and 1240 px. I could follow the world stripe from the right edge to the left edge of the moving block, then reset it.",
+      "reason": "Scrubbing block position changes the distance from the stripe to the bolts only for the world projection. The pointer gives a fixed landmark as stripes leave the block.",
       "version": 1,
-      "fingerprint": "b0ad98ae52a17988f77d17eabc04e7e2123cbf317ceb75b4a62ba582bab52d02",
+      "fingerprint": "7bfb711c410325c2da9b57e379a534d0541c41591185fda4b0062d6bc1502aa5",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Sliding both upper blocks moves the left stripes with their block. The right stripes align across the gap. Higher stripe counts make the registration easier to inspect.",
-      "version": 1,
-      "fingerprint": "b284164674df9be579bf42e37f81a22ff7bbc8c5469b92576b1ac5eb943bfb71",
+      "reason": "Sliding the upper blocks carries the local stripes across the seam on the left. On the right they remain continuous with the wall at both shifts. Stripe count changes both frequencies. The projection uses two world axes.",
+      "version": 2,
+      "fingerprint": "29cfe29e39fd551261fbe870aeb4570f9822e515886dbb2f1fd5b35559ff9bd3",
       "reviewed": "2026-12-27"
     }
   }

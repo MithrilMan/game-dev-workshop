@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Three high inputs collapse to 100 percent in the clamped view. The display values remain distinguishable on the compressed side.",
-      "version": 1,
-      "fingerprint": "6a999d30e38d167721f09615a82a0d00d7be68ed6077d373d9cfccd304e84317",
+      "reason": "The 1×, 2× and 4× input patches all clip to white in the reference. Compression gives each a distinct labeled output, revealing highlight detail the clamp discards.",
+      "version": 2,
+      "fingerprint": "b9c86bdb2e591f436ff3aff29b8f5bc487b0c4a4d5270a9112eba71e538961a3",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing compression moved the four-times-white swatch from about 95 to 77 percent. The five input labels and the clamped reference remained fixed.",
+      "reason": "The compression control varies the output of a simple curve on identical input columns. A formerly clipped highlight becomes distinguishable at the expense of overall brightness.",
       "version": 1,
-      "fingerprint": "dad3af38f4196403eeb5050dc917fd64d0ebc84c62a447da2e31d8513f6e832a",
+      "fingerprint": "0300e586c912eb2ac535f98a0841c7a7abdbf2ee50b4a188d1fec310e2f9ecfd",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "The split still contrasts hard clipping and compressed highlights after re-entry. Isolate showed which channels clipped and exposure changed their extent.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "At +2 EV the left steps lost detail to white while the right retained edges at white point six. With compression at zero both sides clipped. Isolate still showed the same over-range input because it precedes the curve.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

@@ -1,0 +1,144 @@
+.diagram > figcaption:first-of-type {
+  border-top: 0;
+  padding: 14px 16px 3px;
+}
+.reading .diagram section div {
+  justify-content: flex-end;
+  color: var(--ink);
+}
+.reading .diagram section svg {
+  flex: none;
+}
+.reading .diagram .control output {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.pbrSplit {
+  font:
+    14px/1.53 Inter,
+    sans-serif;
+  color: var(--body);
+}
+.pbrSplit + figcaption:first-of-type {
+  border-top: 1px solid var(--line);
+  padding: 13px 16px;
+}
+.pbrSplit strong,
+.pbrSplit b {
+  color: var(--ink);
+  font-weight: 650;
+}
+.pbrLead,
+.pbrRow,
+.pbrControls,
+.pbrSplit details {
+  padding: 13px 16px;
+}
+.pbrLead strong {
+  display: block;
+  font:
+    650 20px/1.25 Space,
+    sans-serif;
+  margin-bottom: 5px;
+}
+.pbrLead span::before {
+  content: '';
+  display: inline-block;
+  width: 0.83em;
+  height: 0.83em;
+  border-radius: 3px;
+  background: #ed9454;
+  margin-right: 4px;
+}
+.pbrColumns {
+  display: grid;
+  grid-template-columns: 30% 5% 30% 5% 30%;
+  align-items: center;
+  text-align: center;
+}
+.pbrColumns small {
+  display: block;
+  color: var(--muted);
+  font-weight: 500;
+}
+.pbrColumns i {
+  width: auto;
+  height: auto;
+  background: none;
+  color: var(--accent);
+  font:
+    500 21px Space,
+    sans-serif;
+}
+.pbrColumns canvas {
+  width: min(91%, 136px);
+  height: auto;
+  margin: 8px auto 12px;
+  filter: drop-shadow(0 6px 4px #090a112b);
+}
+.pbrLead + div > .pbrColumns {
+  padding-inline: 16px;
+}
+.pbrSplit details summary::after {
+  content: ' +';
+}
+.pbrSplit details[open] summary::after {
+  content: ' −';
+}
+.pbrRow {
+  border-top: 1px solid var(--line);
+  background: linear-gradient(var(--tile), var(--panel));
+  margin-top: 10px;
+}
+.pbrLabel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.pbrLabel span,
+.pbrControls output {
+  font-size: 13px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.pbrControls {
+  display: grid;
+  background: var(--tile);
+  gap: 5px;
+}
+.pbrControls input {
+  display: block;
+  width: 100%;
+  margin: 0;
+  height: 30px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+.pbrControls output {
+  float: right;
+  color: var(--accent);
+}
+.pbrControls button {
+  gap: 6px;
+  justify-self: end;
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: var(--dim);
+  color: var(--accent);
+}
+.pbrSplit summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-weight: 600;
+}
+@container (min-width: 660px) {
+  .pbrColumns canvas {
+    max-width: min(18vh, 185px);
+  }
+  .pbrControls {
+    grid-template-columns: 1fr 1fr auto;
+    gap: 22px;
+    align-items: center;
+  }
+}

@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Starting from a few triangles, the second patch gains a fine regular lattice while all three corners match the original boundary.",
-      "version": 1,
-      "fingerprint": "2ddbc4e3c5c80a10a8f9ad10d4dc6eff604deacef2a344f0f3a26926d1f4f64d",
+      "reason": "The cyan rows and violet diagonal cuts fit the original triangular outline. At eight edge segments the 64 small faces explain why the cost grows faster than the edge count.",
+      "version": 2,
+      "fingerprint": "68b8def36113e26dcc9282f5b99eccbd5772d42fe8614b13fc05836e83af418f",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The coarse grid misses the thin rays. The dense grid reveals the sun and the CPU subdivision limit is stated.",
+      "reason": "The source remains fixed as grid divisions change the result from 18 to 9,800 triangles. View tilt reveals the ridges left between coarse samples.",
       "version": 1,
-      "fingerprint": "6bb21ca824c8504dcbde1a8fdb1cab23e42f41d6003179453a537ca1c5ae7548",
+      "fingerprint": "7d31cdfe37e64dac4cc886bb8781a730b6f0f8b59304d77b3308b197d74adea9",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "The coarse base and tightly subdivided peak remain distinct at phone width. The wireframe illustrates where added vertices can describe the profile.",
       "version": 1,
       "fingerprint": "b8c3492080a7b0d8ba268d707cc288344ba12761521ec1a1e0b03c92244739ba",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Three divisions miss almost the entire stamped motif. At 70 divisions the wire grid follows the fine rays. The side view reveals actual vertex heights on a CPU-built grid.",
+      "version": 2,
+      "fingerprint": "85b85e6ba4e6eb04d115f4d4df18faefd8bf649e2ecf17154dd661da5c9e08a4",
       "reviewed": "2026-12-27"
     }
   }

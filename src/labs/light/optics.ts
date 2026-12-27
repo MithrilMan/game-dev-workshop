@@ -1,5 +1,21 @@
 import type { Study } from '../../worlds/primitives'
-import { T, panel, shape, bar, ball, mint, sunGold, paper, rose, slate, rad, pct, type Point } from './kit'
+import {
+  T,
+  panel,
+  shape,
+  bar,
+  ball,
+  arrow,
+  guide,
+  mint,
+  sunGold,
+  paper,
+  rose,
+  slate,
+  rad,
+  pct,
+  type Point,
+} from './kit'
 import { ocean } from './ocean'
 const mirrorBall = /* glsl */ `
 vec3 room(vec3 d,float side){
@@ -48,9 +64,9 @@ function cube({ root, a, b }: Study) {
       m.add(grid)
     }
   const tip = hit.toArray() as Point
-  bar(group, [0, 0, 0], tip, 0.025, paper)
+  arrow(group, [0, 0, 0], tip, paper)
   ball(group, [0, 0, 0], 0.07, paper, false)
-  ball(group, tip, 0.11, wire[index], false)
+  ball(group, tip, 0.08, wire[index], false)
   // Show the local coordinates next to the 3D cube.
   group.position.x = -1.24
   const uv = hit.toArray().filter((_, i) => i !== index)
@@ -95,7 +111,12 @@ function glider({ root, a, b }: Study) {
       shape(plane, new T.BoxGeometry(0.4, 0.13, 0.51), 0.18 * side, 0.064, 0.46, slate)
       bar(plane, [side * 0.67, 0.13, -0.04], [side * 0.67, 0.13, 0.37], 0.109, paper, true)
       ball(plane, [side * 0.67, 0.13, 0.37], 0.082, slate)
-      ball(plane, [side * 1.29, 0.237, -0.16], 0.055, paper, false)
+      const tip: Point = [side * 1.29, 0.237, -0.16]
+      ball(plane, tip, 0.055, paper, false)
+      if (sign > 0) {
+        const { x, y } = plane.localToWorld(new T.Vector3(...tip))
+        guide(root, [x, -y, -0.6], [x, y, -0.6], side < 0 ? rose : sunGold)
+      }
     }
     shape(plane, new T.BoxGeometry(0.1, 0.45, 0.39), 0, 0.22, -0.31, rose)
     plane.traverse((item) => {
@@ -131,8 +152,9 @@ function lens(s: Study) {
     bar(root, p, [trace(x), floor, 0], 0.007, sunGold)
   }
   const offset = floor - 0.11
+  const mean = counts.reduce((sum, n) => sum + n, 0) / bins
   for (let i = 0; i < bins; i++) {
-    const power = counts[i] / (2200 / bins)
+    const power = counts[i] / mean
     const tile = shape(
       root,
       new T.BoxGeometry(6 / bins, 1.48 + offset, 0.12),
@@ -144,7 +166,7 @@ function lens(s: Study) {
     )
     tile.material.color.setRGB(0.018 + 0.28 * power, 0.11 + 0.27 * power, 0.22 + 0.18 * power)
   }
-  return 'Peak intensity ' + ((Math.max(...counts) * bins) / 2200).toFixed(1) + '× the mean'
+  return 'Peak intensity ' + (Math.max(...counts) / mean).toFixed(1) + '× the mean'
 }
 
 export function optics(s: Study) {
@@ -157,10 +179,12 @@ export function optics(s: Study) {
    vec3 norm=orbNormal(p,1.18),r=reflect(vec3(0.,0.,-1.),norm);
    float beacon=rect(p-vec2(a*.01,1.32),vec2(.28,.11));
    rgb=ink+.11*sky(vec3(p*.32,.4))+gold*beacon;
-   vec2 source=vec2(b*.0035,.61);
-   vec3 chrome=sky(r)*.75+gold*2.*exp(-35.*dot(r.xy-source,r.xy-source))*step(.0,r.z);
+   vec3 source=normalize(vec3(b*.01,1.32,1.65));
+   vec3 chrome=sky(r)*.34+gold*2.*pow(sat(dot(r,source)),52.);
    rgb=mix(rgb,chrome,step(length(p),1.18));
-   rgb+=gold*ridge(p.y+.0-1.32,.006)*.29;
+   rgb+=gold*ridge(p.y-1.32,.009)*.29;
+   vec2 recorded=abs(p-vec2(b*.01,1.32))-vec2(.34,.15);
+   rgb+=foam*ridge(max(recorded.x,recorded.y),.016);
   `,
         mirrorBall,
       )
@@ -191,12 +215,14 @@ export function optics(s: Study) {
         `
    vec3 n=orbNormal(p,1.26),r=reflect(vec3(0.,0.,-1.),n);
    vec3 lamp=4.*normalize(vec3(sin(radians(b)),.38,cos(radians(b))));
+   vec3 tangent=normalize(cross(r,abs(r.y)<.99?vec3(0.,1.,0.):vec3(1.,0.,0.)));
+   vec3 bitangent=cross(r,tangent);
    vec3 sum=vec3(0.);
    float start=hash(floor(gl_FragCoord.xy))*.61;
    for(int i=0;i<18;i++){
     float theta=2.39996*float(i)+start*9.;
     float spread=sqrt((float(i)+start)/18.)*a*.009;
-    vec3 ray=normalize(r+vec3(cos(theta),sin(theta),0.)*spread);
+    vec3 ray=normalize(r+(cos(theta)*tangent+sin(theta)*bitangent)*spread);
     float hit=sphere(n*1.26,ray,lamp,1.);
     sum+=hit>0.?gold*2.7:sky(ray)*.73;
    }
@@ -205,7 +231,7 @@ export function optics(s: Study) {
   `,
         mirrorBall,
       )
-      return '18 secondary rays · spread ' + (a * 0.009).toFixed(2)
+      return '18 secondary rays · spread up to ' + Math.round(Math.atan(a * 0.009) / rad) + '°'
     case 103:
       panel(
         s,
@@ -242,7 +268,7 @@ export function optics(s: Study) {
         `
    float t=radians(b);
    float wave=.5+.3*sin(7.*p.y+1.6*sin(p.x*2.5+t)-t)+.2*cos(3.2*p.x-4.*p.y+t);
-   float foamMask=smoothstep(a*.0097-.04,a*.0097+.055,wave-.15*cloud(p*22.));
+   float foamMask=smoothstep(a*.01-.04,a*.01+.04,wave-.15*cloud(p*22.));
    rgb=mix(ink,vec3(.02,.53,.59),wave);
    rgb=mix(rgb,foam,foamMask);
   `,

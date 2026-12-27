@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "All four branches start in the rest pose. At 38° the white tips follow separate arcs around the fixed trunk sockets. The dashed rest positions expose each rotation.",
-      "version": 1,
-      "fingerprint": "053f4039e58e74929fc81a5f282e19cba5d3684082afbb8a535610bc7ddd73af",
+      "reason": "All four amber pivots remain attached to the trunk as the tips move away from the dashed rest lines. Separate tip arcs distinguish local branch rotations from a rotation of the entire tree.",
+      "version": 2,
+      "fingerprint": "6b0da9b781d5a6b2aed4366ad58917b2fa343b25faa5dc16417b950452edf3e7",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Home aligned the branches with their rest positions and End swept the tips through 38° without translating the sockets. Reset returned to an intermediate angle on the 320 and 1240 px layouts.",
+      "reason": "At zero rotation the branches lie on their rest lines. Going to 38 degrees separates each tip from its guide along a distinct arc, using a fixed socket per branch.",
       "version": 1,
-      "fingerprint": "d8e05b742640eff8c881c901d03f4c2362926244a09cf34fb225856e87f8ddb4",
+      "fingerprint": "35f1fb6a02f66ab86b765b80d9dd8285982717f20066de8daa710aeb1b2dd1bd",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The branch phase changes the relative slopes of the leaf fans. Removing sway levels the branches while the six gold sockets remain anchored to the trunk.",
-      "version": 1,
-      "fingerprint": "9f0ae5d7bde5d79c96de4197fc0928e775ff12fcc410452fda11461cc37eb45a",
+      "reason": "At zero sway the six branches extend nearly horizontally. Full sway and a phase sweep rotate leaf fans around stationary gold sockets, with the normals turning too. Pivots come from vertex attributes without a parent hierarchy.",
+      "version": 2,
+      "fingerprint": "fe63816950dacef65c0e39357d4de557fcd4c5cc8d40d453d09ce6632455ac00",
       "reviewed": "2026-12-27"
     }
   }

@@ -36,6 +36,8 @@ function patch(x: number, y: number) {
 
 export function meadow(root: T.Group, id: number, a: number, b: number) {
   const g = nest(root, 0, id === 73 ? -0.26 : -0.43)
+  // Leave room for the influence ring and the tips at full deflection.
+  g.scale.setScalar(id === 67 ? 0.88 : 0.9)
   g.rotation.x = id === 73 ? 0.78 : id === 67 ? 0.68 : 0.43
   const zSpan = id === 73 ? 3.47 : 2.41
   box(g, 0x263957, 0, -0.157, 0, 5.74, 0.34, zSpan + 0.17, 0.089)
@@ -53,7 +55,7 @@ export function meadow(root: T.Group, id: number, a: number, b: number) {
     const d = Math.hypot(x - walker, z)
     const contact = Math.max(0, 1 - d / reach)
     const influence = id === 67 ? smooth(contact) : 0
-    if (influence > 0.05) bent++
+    if (influence > 0) bent++
     const dx =
       id === 66
         ? 0.83 * b * 0.01 * sin(x * 1.17 + z * 1.6 + a * turn)
@@ -91,9 +93,14 @@ export function meadow(root: T.Group, id: number, a: number, b: number) {
     orb(hero, gold, 0, 1.24, 0, 0.39)
     box(hero, ink, 0, 1.25, 0.285, 0.62, 0.2, 0.26, 0.055)
     for (const s of [-1, 1]) orb(hero, flat(milk), 0.11 * s, 1.29, 0.418, 0.045)
-    shape(hero, new T.RingGeometry(reach - 0.012, reach + 0.012, 64), flat(gold), 0, 1.31, 0).rotation.x =
-      PI / 2
-    return bent + ' stalks deflected above 5%'
+    const boundary = flat(gold)
+    boundary.depthTest = false
+    boundary.depthWrite = false
+    const ring = shape(g, new T.RingGeometry(reach - 0.018, reach + 0.018, 64), boundary, walker, 0.06, 0)
+    ring.rotation.x = PI / 2
+    ring.renderOrder = 1
+    hero.renderOrder = 2
+    return bent + ' roots inside the gold circle'
   }
   if (id === 66) {
     for (let j = 0; j < 7; j++) {
@@ -101,12 +108,12 @@ export function meadow(root: T.Group, id: number, a: number, b: number) {
       const w = sin(1.17 * x + a * turn) * b * 0.01
       if (Math.abs(w) < 0.08) continue
       const to = x + 0.43 * w
-      rod(g, flat(gold), 0.015, [x, 1.62, 0], [to, 1.62, 0])
-      disc(g, flat(gold), to, 1.62, 0.02, 0.078, 3).rotation.z = w > 0 ? 0 : PI
+      rod(g, flat(gold), 0.018, [x, 1.98, 0], [to, 1.98, 0])
+      disc(g, flat(gold), to, 1.98, 0.02, 0.078, 3).rotation.z = w > 0 ? 0 : PI
     }
     return 'Gold arrows · Wind at the center row'
   }
-  return '580 fixed blades · Varying tint'
+  return '580 fixed blades · ' + a + '% color variation'
 }
 
 function pine(g: T.Group, x: number, z: number, s: number) {
@@ -118,7 +125,8 @@ function pine(g: T.Group, x: number, z: number, s: number) {
   return t
 }
 export function forest(root: T.Group, seed: number, gap: number) {
-  const g = nest(root, 0, -0.26)
+  const g = nest(root, 0, -0.27)
+  g.scale.setScalar(0.94)
   g.rotation.x = 0.91
   box(g, 0x2d8469, 0, -0.151, 0, 5.78, 0.31, 3.04, 0.082)
   const path = (x: number) => 0.63 * sin(x * 1.65)
@@ -128,15 +136,36 @@ export function forest(root: T.Group, seed: number, gap: number) {
     path(-2.8 + (5.6 * i) / 59),
   ])
   line(g, flat(0xffcd86), 0.114, trail)
+  const buffer = 0.17 + gap * 0.81
+  const segments = trail.slice(1).map(([x, , z], index) => {
+    const [sx, , sz] = trail[index]
+    return new T.Line3(new T.Vector3(sx, 0, sz), new T.Vector3(x, 0, z))
+  })
+  const closest = new T.Vector3()
+  const rejected: number[] = []
   let placed = 0
   for (let j = 0; j < 121; j++) {
     const i = seed * 323 + j
     const x = (random(i) - 0.5) * 5.31,
       z = (random(i + 125) - 0.5) * 2.8
-    if (Math.abs(z - path(x)) < 0.17 + gap * 0.81) continue
+    const candidate = new T.Vector3(x, 0, z)
+    if (
+      segments.some(
+        (segment) =>
+          segment.closestPointToPoint(candidate, true, closest).distanceToSquared(candidate) <
+          buffer * buffer,
+      )
+    ) {
+      for (const sign of [-1, 1])
+        rejected.push(x - 0.044, 0.135, z + sign * 0.044, x + 0.044, 0.135, z - sign * 0.044)
+      continue
+    }
     pine(g, x, z, 0.19 + random(i + 212) * 0.57)
     placed++
   }
+  const marks = new T.BufferGeometry()
+  marks.setAttribute('position', new T.Float32BufferAttribute(rejected, 3))
+  g.add(new T.LineSegments(marks, new T.LineBasicMaterial({ color: 0x7f2239 })))
   for (const s of [-1, 1]) {
     const gate = nest(g, 2.7 * s, 0, path(2.7 * s))
     shape(gate, new T.OctahedronGeometry(0.15), flat(gold), 0, 0.41, 0)
@@ -145,25 +174,38 @@ export function forest(root: T.Group, seed: number, gap: number) {
   return placed + ' pines · ' + (121 - placed) + ' rejected positions'
 }
 export function impostor(root: T.Group, angle: number, amount: number) {
+  const ornaments = Array.from({ length: 4 }, (_, i) => {
+    const t = PI * i * 0.5 + 0.74
+    return { x: 0.37 * sin(t), y: 0.89 + 0.12 * i, z: 0.37 * cos(t) }
+  })
   const card = canvas(
     (ctx) => {
+      // Draw the same dimensions and visible ornaments from a fixed front view.
+      ctx.setTransform(224, 0, 0, -224, 160, 512)
       ctx.fillStyle = '#885239'
-      ctx.fillRect(112, 358, 32, 144)
+      ctx.fillRect(-0.15, 0, 0.3, 0.71)
       for (let i = 0; i < 3; i++) {
-        const y = 390 - 94 * i
-        const width = 124 - 19 * i
+        const y = (0.185 + 0.29 * i) * 1.37
+        const width = (0.48 - 0.075 * i) * 1.37
         for (const s of [-1, 1]) {
           ctx.beginPath()
-          ctx.moveTo(128, y)
-          ctx.lineTo(128 + s * width, y)
-          ctx.lineTo(128, y - 198)
+          ctx.moveTo(0, y)
+          ctx.lineTo(s * width, y)
+          ctx.lineTo(0, y + 0.75 * 1.37)
           ctx.closePath()
           ctx.fillStyle = s < 0 ? ['#0b5b67', '#068675', '#20a772'][i] : ['#0e4547', '#005354', '#078469'][i]
           ctx.fill()
         }
       }
+      for (const { x, y, z } of ornaments) {
+        if (z < 0) continue
+        ctx.fillStyle = '#ffc15d'
+        ctx.beginPath()
+        ctx.arc(x, y, 0.089, 0, 2 * PI)
+        ctx.fill()
+      }
     },
-    256,
+    320,
     512,
   )
   for (const s of [-1, 1]) {
@@ -173,19 +215,18 @@ export function impostor(root: T.Group, angle: number, amount: number) {
     tube(slot, 0x314969, 0, -0.08, 0, 0.93, 1.05, 0.19, 32)
     if (s < 0) {
       pine(spin, 0, 0, 1.37)
-      for (let i = 0; i < 4; i++) {
-        const t = PI * i * 0.5 + 0.74
-        orb(spin, gold, 0.48 * sin(t), 1 + i * 0.11, 0.48 * cos(t), 0.089)
-      }
+      for (const { x, y, z } of ornaments) orb(spin, gold, x, y, z, 0.089)
     } else {
-      surface(spin, material(card, 0.45), 0, 1.16, 0, 1.27, 2.41).rotation.y = -angle * amount * turn
+      surface(spin, material(card, 0.45), 0, 256 / 224, 0, 320 / 224, 512 / 224).rotation.y =
+        -angle * amount * turn
     }
     rod(spin, flat(coral), 0.041, [0, -0.075, 0], [0, -0.075, 1.21])
   }
   return 'Faceted mesh · ' + Math.round(Math.abs(angle) * (1 - amount)) + '° card error'
 }
 export function pivots(root: T.Group, phase: number, strength: number) {
-  const tree = nest(root)
+  const tree = nest(root, 0, 0.05)
+  tree.scale.setScalar(0.91)
   tube(tree, 0x93553e, 0, -0.07, 0, 0.125, 0.246, 2.62, 12)
   const shader = new T.ShaderMaterial({
     uniforms: { phase: { value: phase * turn }, strength: { value: strength } },
@@ -197,8 +238,10 @@ export function pivots(root: T.Group, phase: number, strength: number) {
     void main(){
       float t=sin(phase+angleSeed)*strength*.29;
       vec3 p=position-pivot;
-      p.xy=mat2(cos(t),sin(t),-sin(t),cos(t))*p.xy;
-      shade=.28+.64*max(0.,dot(normal,normalize(vec3(-.2,.7,1.))));
+      mat2 spin=mat2(cos(t),sin(t),-sin(t),cos(t));
+      p.xy=spin*p.xy;
+      vec3 n=vec3(spin*normal.xy,normal.z);
+      shade=.28+.64*max(0.,dot(n,normalize(vec3(-.2,.7,1.))));
       gl_Position=projectionMatrix*modelViewMatrix*vec4(p+pivot,1.);
     }`,
     fragmentShader: `

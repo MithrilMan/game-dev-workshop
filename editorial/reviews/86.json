@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Horizontal and vertical coordinates form a regular grid at zero displacement. Increasing displacement curves both sets of lines and varies the widths of cells.",
-      "version": 1,
-      "fingerprint": "3eb090c65159c2f7f58cbe6d1e724f73eb556cd59dd8049e3b0aa58f4d3172eb",
+      "reason": "The five gold points lie along one straight row at zero. At higher displacement they follow the bent row while remaining on the corresponding cyan columns. Both directions use the same coordinate transform.",
+      "version": 2,
+      "fingerprint": "6afc7e3bdd1eac41ec64f104eb01a9490563fb4f1233f8acf8d3561418bf8675",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Displacement changes local grid spacing along a row. The chapter contrasts a constant offset with spatially varying lookups and explains how strong warping can fold the pattern.",
+      "reason": "Going from zero displacement to full warp distorts the intervals between gold crossings. The shared grid makes the control a demonstration of sampling coordinates.",
       "version": 1,
-      "fingerprint": "4b1d2138f58c571ac2f8156f9f16ea10cfb2a9eef72608de918f70c8d387dee1",
+      "fingerprint": "ba5de8c3c4fff2383b998cc25e7116ae1494b2d107094f26b32317052e27978f",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Zero warp restores parallel veins, while high field scale breaks the same curves into tight folds. Only lookup coordinates move.",
-      "version": 1,
-      "fingerprint": "02c5ca0bbbe7aeb74cb327ed2e33a0dfa926b656ded2e1b313ca8d927827e4d8",
+      "reason": "With warp at zero the pale vein stayed straight at both field scales. At nonzero warp, increasing scale replaced broad bends with tight curls inside the same slab. Two noise channels offset the lookup coordinates.",
+      "version": 2,
+      "fingerprint": "f8a4752ef5b07cd1f4e4a723c51cd322304e6e20e63e9a94b1f5539b3eedf935",
       "reviewed": "2026-12-27"
     }
   }

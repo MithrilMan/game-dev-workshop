@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The plain shell and the assembled panel share a silhouette. The angled inset, separated screws, clear hinge line and diagonal vents each mark a different functional part of the casing.",
-      "version": 1,
-      "fingerprint": "c542fe3b459d52afafbcf1d47d64d079a4d12e6f467053915119332c2b891672",
+      "reason": "The same casing gains a continuous panel seam, four screw heads, two hinges and separate vents. Their placement makes the opening and fastening points readable.",
+      "version": 2,
+      "fingerprint": "66f9eefd2dec3c34df3b31f0759049e97c5b8a1a2b1a7b9e2f628c7980fd809e",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The closed lid meets the box, then clears the rim around the gold hinge. The orbit reveals the back of the lid.",
+      "reason": "Closing removes the gap. Reopening past vertical exposes the underside and turning the assembly reveals the stationary rear pivot.",
       "version": 1,
-      "fingerprint": "6793a0e46c61d9c840a42e463a510f6853d6953d8fbdd3786211641e4166df47",
+      "fingerprint": "2a6d49cd5057d853fcf07d6c5e1781a67272d78dfb2c55ce4ffd39fe0a21076a",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "Blender's Boolean operations distinguish a recessed cut from a union. The Bevel modifier explains width and profile on the resulting edges. The moving elbow is a clearance example.",
       "version": 1,
       "fingerprint": "9ccbf64ff757a248b82ba735f5e8eb3fc0a759a9bbb54c128667fea73f6bdf99",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Opening to 115 degrees reveals the inside of the lid. From behind, both gold hinges stay seated while the lid rotates. This is a fixed pivot with no collision test.",
+      "version": 2,
+      "fingerprint": "42090841f0bd82b904d966df270e571869e95f0360e98e130b35ecc754c2d25b",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both high suns begin over the same blue gradient. Lowering the sun warms the sky near the ridge while a blue band survives overhead.",
-      "version": 1,
-      "fingerprint": "ae890186ce61e27a2e655e849e9480b8a2b8f0da899295a5f86cad224dcafe63",
+      "reason": "With a high sun the sky matches the blue reference. Lowering it warms the horizon first while blue remains higher up, showing a qualitative change in sky color.",
+      "version": 2,
+      "fingerprint": "e5e19d7933884d19692789121b6829a4d531e288488431a4dc744fc0eb2f16cb",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Sunset progress lowers the sun and warms the horizon before the upper sky. The lesson treats the color bands as an observation guide and separately explains the atmospheric path and scene lighting.",
+      "reason": "Sunset progress ties the falling disk to a warmer horizon. The caption identifies the sky as an illustration of the longer atmospheric path.",
       "version": 1,
-      "fingerprint": "2f7ec99987c37db98e99fa3b4aa698244c170ee23dc2ebfbca0152de91e08cc7",
+      "fingerprint": "eb187ba8bc5db4b936b3c312a5e8080288da797bdefbd3bc415147f78305979b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Low elevation gives a narrow warm horizon and high elevation raises the disk into blue sky. Additional aerosols broaden the pale region around the sun.",
-      "version": 1,
-      "fingerprint": "7c1059e7fb12cfd1944dc856a9749d51efa0deab004af47d527a4119639068c2",
+      "reason": "At the horizon the sky above the ridge is orange. Raising the sun to 52° restores a broad blue sky. Additional aerosols brighten the halo around the sun. The angular map stretches the high disk and the integration includes only single scattering.",
+      "version": 2,
+      "fingerprint": "4c2e4436e9cdf4e19c97afe44cc8b211014c708d265e3984c151d78ab267b2f7",
       "reviewed": "2026-12-27"
     }
   }

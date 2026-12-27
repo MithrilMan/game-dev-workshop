@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The seven gold marks begin in the same column. At full advection the centre mark has moved much farther downstream than the two along the banks. Dots retain the starting column.",
-      "version": 1,
-      "fingerprint": "cacec10a2750cc1e141030fe85066c94fdb889ba3fdd1822227791480bec85c7",
+      "reason": "On the dotted start column all seven marks initially align. The middle mark travels farthest and those by the rocks barely move, tracing the velocity variation across the channel.",
+      "version": 2,
+      "fingerprint": "966a0c8a1546836c05d830e403b75ae8c36d99bee8b1539f1c6380594eca0b9c",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving Advection time between its limits by touch and keyboard bent the marked column downstream. Reset returned the marks to an intermediate bend.",
+      "reason": "Increasing travel time pulls the initial straight row into a bow. The seven markers share a start time, so the center's lead reflects the illustrated current profile.",
       "version": 1,
-      "fingerprint": "2c9fa7588ea2dfc00ad1c7af72dd77fc06a09187ac3dd5b2022b372d1a2cae78",
+      "fingerprint": "75faefa5365a4b7fd7aea72b276f48790b3062f066cc6c80228601e100b3f954",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Phase shifts the curved bands through the eddy. At zero strength both views agree, while stronger flow exposes the difference between single and blended offsets.",
-      "version": 1,
-      "fingerprint": "2d91a46e733400b2d2e3ddb038873272f5408c134720c53e13d2180827e404e3",
+      "reason": "At strong flow the single lookup jumps from a bent streak at 100% to a straight one at 0%. The right panel shows the same second-cycle streak across that reset. At 50% both panels agree, and at zero strength neither lookup moves the pattern.",
+      "version": 2,
+      "fingerprint": "e4dcdb19ea102625fe9097cbf31f4d112e623dd886ae6827176945bd78524f66",
       "reviewed": "2026-12-27"
     }
   }

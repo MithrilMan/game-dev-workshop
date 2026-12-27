@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The three labeled grayscale masks and matching packed grid retain their cell positions. Only the left half of roughness and its corresponding packed colors vary.",
-      "version": 1,
-      "fingerprint": "e493ed59194891773c4c12d583f01b27a6e302aef9d67536972df752b734e38a",
+      "reason": "The middle grayscale tile changes only on its left. The packed image there moves from red to yellow in its lower interior and from magenta to white above, consistent with adding green alone.",
+      "version": 2,
+      "fingerprint": "b31628f0ecd162b6762c703e7f9654ca02f03aae0534cb107ac55d40088f6449",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving roughness from black to white changes only the green channel of the affected texels. The fixed masks make the channel convention explicit.",
+      "reason": "Changing just the left part of the roughness tile moves the corresponding packed samples between zero and full green. The other half stays fixed as a reference.",
       "version": 1,
-      "fingerprint": "bc923739d073ac8316f6e60b6045a21a8a5b02de11911c47ac8ff9bfdfc5a88b",
+      "fingerprint": "0e0c5f8811841bbe54fd5df482aa648a32c352df1ddf04801b53d9d34a97b14b",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Channel selection changes the extracted grayscale image from a ring to a diagonal band or dots. Increasing coverage broadens the selected band and changes its green contribution to the packed image.",
-      "version": 1,
-      "fingerprint": "66ba13f56ccc70b6d12fcef0606a12bb97b7c219c7aa96ce9c146fca6d43b411",
+      "reason": "Switching channels keeps the packed image fixed while revealing a dark ring, diagonal stripe or nine dots. Feature size grows them together. These scalar masks illustrate a chosen channel order without compression.",
+      "version": 2,
+      "fingerprint": "278fec37fecf31a69d3a937334b1f5050973819c76864582ac1ca0a5d83cc90f",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "A first large clearance circle touches the obstacle corner. Smaller circles fit below the block and the step count remains visible beside the lamp.",
-      "version": 1,
-      "fingerprint": "587266138b4ee7ad3b39c150ca0ed7af9c9104d1f4b071322c6385d18f13900b",
+      "reason": "The low blocker stops the trace in a single step. A narrow opening needs ten advances in the intermediate view, while a wider gap reaches the lamp in four. The lamp lies beyond the block in all three cases.",
+      "version": 2,
+      "fingerprint": "8d96d4961f94302735fd6b10131065628a5d555567bf2d746e823fb712864a26",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Widening the gap lowers the trace cost from fifteen steps to four along the same unobstructed ray. The last step stops at the lamp.",
+      "reason": "The first 4 px opening lets a single trace reach the lamp in 18 steps. At 28 px it needs four. The blocked state ends at the obstacle instead of counting a clear path.",
       "version": 1,
-      "fingerprint": "879a93a6ba07d7e2ad888a9c54d5f705c97d74e842134308a789088e280f47d8",
+      "fingerprint": "216ec9d02effffc9aaa2a5f59decdbd8ed825894dbb83a8ab19b7c3087a94ac5",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "The amber circles contract along a grazing path. Changing the sphere height or ray slope changes the number of distance steps and whether the lamp is reached.",
-      "version": 1,
-      "fingerprint": "8a8e015b78b18593a5315b2d38c5b8e3d8fd5812b0f6397e2bfb36ed4971c259",
+      "reason": "Lowering the sphere onto the ray shortened the clearance steps and left a dashed remainder after the hit. Changing slope let the trace reach the lamp again. Each circle uses the analytic sphere distance with a finite step budget.",
+      "version": 2,
+      "fingerprint": "57f77560b4647a62e8984a361a729d48c499622e6cdddfaa1ce30c6fd239d73b",
       "reviewed": "2026-12-27"
     }
   }

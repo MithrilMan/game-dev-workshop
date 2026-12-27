@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Bright and dark regions in the regular potential correspond to counter-rotating cells in the vector plot.",
-      "version": 1,
-      "fingerprint": "7c62c7e5e63660c8e906fc9c40b96e317f57d516f890c9a4780f6eb9841676d7",
+      "reason": "The brightest and darkest potential regions exchange positions as phase changes. Arrows trace opposite circulation around the two kinds of extrema in the stated regular test field.",
+      "version": 2,
+      "fingerprint": "234d8abc56c45e06ca3b07b546cc58b4ade6c3775cc04d67ed5f4b36ead9a72e",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing phase shifts the peaks and their circulations together. Following a cell illustrates a rotated gradient before adding irregular noise.",
+      "reason": "Advancing potential phase swaps peaks and hollows and reverses the surrounding circulation. The caption identifies the regular test field used to expose this relation.",
       "version": 1,
-      "fingerprint": "9337b882f9b974939755929f57d699a2957aaaae8df9280f61235c603cef19bd",
+      "fingerprint": "51f515b15254388251b81a24441b69ee0073fe5b568de91b16f10833737eaeae",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Higher noise scale splits the large arcs into tighter eddies. Extending trace time turns the isolated short marks into curled paths around the seeded potential.",
-      "version": 1,
-      "fingerprint": "53d81908af04421983939b447d0aa37514596fa4aa85eb6d8e54227b036aff17",
+      "reason": "At five steps the white heads have short tails. Extending to 52 exposes circulating paths. A higher noise scale splits the broad turns into small eddies. Colors encode the initial horizontal direction of the rotated-gradient field, not two fluids.",
+      "version": 2,
+      "fingerprint": "8ae3c2f3c92e92ccb7dc8ad65c77b0134981732c5e01f84170d334674577230d",
       "reviewed": "2026-12-27"
     }
   }

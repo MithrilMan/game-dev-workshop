@@ -24,15 +24,46 @@ const brick =
   vec2 d=(.5-abs(fract(q)-.5))*vec2(2.,1.);
   return smoothstep(.056,.16,min(d.x,d.y))*(.97+.03*field(uv*23.));
  }
- vec3 paint(vec2 uv){
-  float stepSize=1./b;
-  float travel=0.;
-  float ray=tan(radians(a))*.071*side;
-  for(int i=0;i<48;i++){
-   if(float(i)>=b||travel>=1.-relief(uv))break;
-   uv.x-=ray*stepSize;
-   travel+=stepSize;
+ float intersectRelief(vec2 uv, float ray){
+  float travel=1.-relief(uv);
+  if(side>.5) {
+   float previousGap=travel;
+   for(int i=1;i<=48;i++){
+    if(float(i)>b)break;
+    float depth=float(i)/b;
+    float gap=1.-relief(uv-vec2(ray*depth,0.))-depth;
+    if(gap<=0.) {
+     // Interpolate the first crossing between the two adjacent depth samples.
+     travel=depth+gap/(b*max(previousGap-gap,.000001));
+     break;
+    }
+    previousGap=gap;
+   }
   }
+  return travel;
+ }
+ vec3 paint(vec2 uv){
+  float ray=tan(radians(a))*.038*side;
+  const vec2 probe=vec2(.5,.25);
+  const vec3 gold=vec3(1.,.71,.122);
+  if(uv.y<.23){
+   // Magnify the middle third of a row and mark the first visible surface.
+   float profile=relief(probe+vec2((uv.x-.5)/3.,0.));
+   vec3 color=uv.y<.04+.14*profile ? vec3(.34,.094,.035):vec3(.011,.026,.057);
+   if(abs(uv.y-.04-.14*profile)<.007)color=vec3(.99,.52,.245);
+   float depth=intersectRelief(probe, ray);
+   vec2 start=vec2(.5,.18);
+   vec2 path=vec2(-3.*ray*depth,-.14*depth);
+   vec2 p=uv-start;
+   if(length(p-path)<.021)return gold;
+   if(length(p-path*clamp(dot(p,path)/dot(path,path),0.,1.))<.007)return vec3(1.);
+   return color;
+  }
+  uv.y-=.23;
+  vec2 marker=abs(uv-probe);
+  if(abs(length(marker)-.034)<.007 || (marker.y<.006 && marker.x>.052 && marker.x<.167))return gold;
+  float travel=intersectRelief(uv, ray);
+  uv.x-=ray*travel;
   float h=relief(uv);
   vec2 n=vec2(h-relief(uv+vec2(.002,0)),h-relief(uv+vec2(0,.002)));
   vec3 clay=mix(vec3(.39,.092,.03),vec3(.86,.43,.128),hash(floor(brick(uv))));
@@ -69,11 +100,11 @@ const masks = `
  vec3 paint(vec2 uv){
   vec2 p=uv-.5;
   float r=length(p);
-  vec3 size=mix(vec3(.55),vec3(b*.01),vec3(equal(vec3(a),vec3(1.,2.,3.))));
+  float size=b*.01;
   vec3 packedMasks=vec3(
-   smoothstep(.001,.08,abs(r-.31)-size.x*.132),
-   step(abs(p.x+p.y+.07),.01+.39*size.y),
-   1.-step(.27*size.z+.032,length(fract(uv*3.)-.5))
+   smoothstep(.001,.08,abs(r-.31)-size*.132),
+   step(abs(p.x+p.y+.07),.01+.39*size),
+   1.-step(.27*size+.032,length(fract(uv*3.)-.5))
   );
   float mask=a==1.?packedMasks.x:(a==2.?packedMasks.y:packedMasks.z);
   return side==0.?packedMasks:vec3(mask);
@@ -191,7 +222,7 @@ const dither = `
 const aligned = `
  vec3 paint(vec2 uv){
   vec2 pt=mix(localPos.xy,worldPos.xy,side);
-  float h=abs(fract((pt.x+pt.y*.48)*b*.26)-.5);
+  float h=abs(fract((pt.x+pt.y*.48)*b/2.89)-.5);
   float band=smoothstep(.17,.18,h);
   return mix(vec3(.026,.121,.211),vec3(.92,.56,.11),band)*(.47+.53*max(0.,n.z));
  }`

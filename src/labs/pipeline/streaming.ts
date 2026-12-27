@@ -50,21 +50,34 @@ export function geometry({ root, id, a, b }: Study) {
   }
   if (id === 274) {
     const far = a >= b
-    if (far) block(root, 4.52, 1.44, 0.78, 0, -0.09, 0, 0x596f99)
-    else for (let i = 0; i < 8; i++) tower(root, (i - 3.5) * 0.57, -0.8, 0, 1.05 + random(i) * 0.78, steel)
+    if (far) {
+      // Preserve the silhouette with a single extruded footprint, omitting windows and trim.
+      const outline = new T.Shape()
+      outline.moveTo(-2.28, -0.8)
+      for (let i = 0; i < 8; i++) {
+        const y = 0.25 + random(i) * 0.78
+        outline.lineTo(-2.28 + i * 0.57, y)
+        outline.lineTo(-2.28 + (i + 1) * 0.57, y)
+      }
+      outline.lineTo(2.28, -0.8)
+      outline.closePath()
+      const proxy = new T.ExtrudeGeometry(outline, { depth: 0.51, bevelEnabled: false })
+      proxy.translate(0, 0, -0.255)
+      root.add(new T.Mesh(proxy, new T.MeshStandardMaterial({ color: steel })))
+    } else for (let i = 0; i < 8; i++) tower(root, (i - 3.5) * 0.57, -0.8, 0, 1.05 + random(i) * 0.78, steel)
     root.scale.setScalar(1.05 / (1 + 0.044 * a))
     root.rotation.set(0.35, 0.34, 0)
-    return far ? '1 block proxy · 12 triangles' : '8 detailed towers · Separate roofs and windows'
+    return far
+      ? '1 skyline proxy · Roof trim and windows omitted'
+      : '8 detailed towers · Separate roofs and windows'
   }
   if (id === 275) {
     const dir = (a * Math.PI) / 180,
       half = (b * Math.PI) / 360
-    const aim = (x: number) => v(Math.sin(x) * 3.02, Math.cos(x) * 3.02 - 1.42, 0.09)
+    const aim = (x: number) => v(Math.sin(x) * 4.15, Math.cos(x) * 4.15 - 1.42, 0.09)
     const start = v(0, -1.42, 0.09)
-    const ends = Array.from({ length: 31 }, (_, i) => aim(dir - half + (2 * half * i) / 30))
-    line(root, [start, ends[0]], gold)
-    line(root, ends, gold)
-    line(root, [start, ends[30]], gold)
+    line(root, [start, aim(dir - half)], gold)
+    line(root, [start, aim(dir + half)], gold)
     ball(root, start, 0.1, gold)
     let kept = 0
     for (let j = 0; j < 3; j++)
@@ -139,8 +152,8 @@ export function geometry({ root, id, a, b }: Study) {
         verts.setXYZ(
           j,
           u - 2.75,
-          v0 + 0.29 * Math.sin(u * 2.7) + 0.19 * random(37 * i + j),
-          0.21 * Math.sin(u * 2) + 0.32 * random(67 * i + j),
+          v0 + 0.29 * Math.sin(u * 2.7) + 0.13 * Math.sin(17 * u + 8 * v0),
+          0.21 * Math.sin(u * 2) + 0.24 * Math.cos(12 * u - 5 * v0),
         )
       }
       geo.computeVertexNormals()
@@ -155,7 +168,7 @@ export function geometry({ root, id, a, b }: Study) {
       root.add(plane)
     }
     ball(root, v(b * 0.055 - 2.75, -1.24, 0.15), 0.095, gold)
-    return a + ' detailed patches · ' + (98 * a + 2 * (12 - a)) + ' triangles'
+    return 'Detailed patches ' + a + ' / 12 · ' + (98 * a + 2 * (12 - a)) + ' triangles'
   }
   if (id === 282 || id === 285) {
     root.rotation.set(0.45, 0.1, -0.09)
@@ -188,7 +201,12 @@ export function geometry({ root, id, a, b }: Study) {
       }
     }
     ball(root, v(focus, 0, 0.13), 0.089, gold)
-    return a + ' / 16 ' + (shadow ? 'shadow pages' : 'ground tiles') + ' resident'
+    return (
+      a +
+      (shadow
+        ? ' / 16 shadow pages · Gold lit, navy occluded'
+        : ' / 16 terrain pages · Tire marks need resident tiles')
+    )
   }
   if (id === 283) {
     root.rotation.set(0.24, -0.31, 0)
@@ -222,13 +240,13 @@ export function geometry({ root, id, a, b }: Study) {
             -1 + u * (3.85 + random(j + 14) * 2.05) - 4.5 * u * u,
             Math.sin(phase) * u,
           )
-        if (fast) line(root, [pos(t - 0.05), pos(t)], 0xb596ff, 0.013)
+        if (fast) line(root, [pos(Math.max(0, t - 0.05)), pos(t)], 0xb596ff, 0.013)
         ball(root, pos(t), fast ? 0.03 : 0.039, fast ? 0xc1acff : gold)
         total++
       }
       block(root, 0.24, 0.14, 0.34, x, -1.13, 0, steel)
     }
-    return a + ' bursts · ' + total + ' initial particles'
+    return 'Bursts × ' + a + ' · ' + total + ' initial particles'
   }
   if (id === 286) {
     for (let i = -2; i <= 2; i++) {
@@ -248,6 +266,7 @@ export function geometry({ root, id, a, b }: Study) {
     return '2 shared parameters · 5 beacons'
   }
   root.rotation.set(0.18, -0.16, 0)
+  root.scale.setScalar(0.79)
   let freed = 0
   for (let y = -2; y <= 2; y++)
     for (let x = -5; x <= 5; x++) {
@@ -267,5 +286,5 @@ export function geometry({ root, id, a, b }: Study) {
         mesh.rotation.set(t * energy, t * random(index) * 4, t * energy * 0.57)
       }
     }
-  return freed + ' released bonds · ' + (55 - freed) + ' intact blocks'
+  return freed + ' released blocks · ' + (55 - freed) + ' intact blocks'
 }

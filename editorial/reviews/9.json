@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The shadow and large highlight cross both faces while white points stay attached to the cartoon eyes at every inspected angle.",
-      "version": 1,
-      "fingerprint": "c46cd09369046050b6b90f063bf1771156829247b036e7a8610642103ee8193a",
+      "reason": "Turning the light moves the large patch and shadow across the face. The two white dots remain attached to the cartoon eyes across the rotation.",
+      "version": 2,
+      "fingerprint": "edb493a569cd7821e48b0afe6803a2764d45d12102c17d6624a6e8fc0ec9cd79",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Turning the light separates an animated graphic lighting cue from a deliberately fixed eye glint. The illustration demonstrates art direction on one face.",
+      "reason": "Across the 125° light sweep both faces change shading. The fixed eye sparkles on the cartoon make it possible to spot a deliberate exception to the lighting cue.",
       "version": 1,
-      "fingerprint": "2a23363d9bec2bb3958ecbc33664a81ad028d8623e4761a0d3f4b04cee9160cb",
+      "fingerprint": "292d8226c1c86b59f6a73340883bf90c6436ecf1d8f74fa5207c1bd877b3b862",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "The cel example responds to light angle after returning into view. The isolated material shows that the bands come from quantized lighting, independent of outline treatment.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "Swinging Light angle across the scene reversed the slant of the painted bands on the orange sphere. Its unlit disk stayed uniform. This toon example keeps a diffuse response and deliberately drops glints and cast shadows.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

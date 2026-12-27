@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Short traces stop before the wall. At full length amber rays terminate at the wall face while the remaining rays reach open space.",
-      "version": 1,
-      "fingerprint": "24f4c7decc94cda7854bd43b08332cc24f714e77514b6cbb7d370b8b714097cb",
+      "reason": "All eighteen short traces end clear. The longest setting puts seven square endpoints on the wall while the other traces retain their cyan open endpoints.",
+      "version": 2,
+      "fingerprint": "251a70c019472e8c4295d24a495444771f3558b5b9d30895ff9617319873eacf",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Ray length changes whether the fixed fan reaches the wall. The four-ray example shows why individual hits matter more with sparse samples than in a converged estimate.",
+      "reason": "At 17 px all eighteen rays end in open space. At 96 px seven terminate at the wall. Fixed ray directions isolate the significance of the range limit.",
       "version": 1,
-      "fingerprint": "e7cd65b643495e3ded8f337eeb3b1d2d87e2ebea70a123adcbb17a0c8d932225",
+      "fingerprint": "f144c33ac479b559e932017bac8f3c16e8b9fe7ba22e063cee25a59a722d5c8c",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Short traces miss the stone. Longer traces produce red hits and increasing sample count refines the blocked fraction. These are 3D ray-sphere tests.",
-      "version": 1,
-      "fingerprint": "d98af9a67e6c5f3c7e31568a3ae6fbd054adc916127c4b15bfc5582317d39f3c",
+      "reason": "At 96 rays the first hit appeared between 87 and 88 cm of reach. Longer traces reached more of the sphere. Changing the ray count altered the finite estimate without moving the blocker. The CPU tests analytic 3D sphere intersections.",
+      "version": 2,
+      "fingerprint": "a96633ac84796460b6dd4824b1978424685909acf1c72b753aee46c152dbaf81",
       "reviewed": "2026-12-27"
     }
   }

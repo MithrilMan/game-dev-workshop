@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Empty space gains gold flecks of several sizes across the trees, crate and sky. The background landmarks stay fixed at both limits.",
-      "version": 1,
-      "fingerprint": "bf1df849709489a97250c2a2563a249bf2e465c9adbb0d63ec078b60b35fe389",
+      "reason": "Individual pollen specks of several sizes accumulate in front of the same crate and pines. The underlying scene keeps its contrast between specks.",
+      "version": 2,
+      "fingerprint": "eb552a0ff8be7e97470bc11463f860c5dcb3b61f1940cdfa62c92fb5d6a73eff",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Particle count fills the quiet gaps in front of the trees. The collectible example makes density a readability decision and separates the static size cue from motion parallax.",
+      "reason": "Particle count goes from a clear scene to distinct specks at several scales. The still background exposes the depth cue from apparent size alone.",
       "version": 1,
-      "fingerprint": "92098e4f7e9cd90fabd4cdbb6445c39aa224f1ed960e2e67516c289b13cc7adc",
+      "fingerprint": "e61d759b3b2f6dd6d8fdc52fa41a2bfdc169f065a5cc3df54bcea4df9a5df0f4",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The high count fills gaps across the clearing. Camera travel shifts the larger nearby motes farther than the smaller ones against the stationary treetops.",
-      "version": 1,
-      "fingerprint": "5fb4e02705a866fc6f2fb4e05dfe39338d068e4a3a3dd26a2dd35cb75d3a4b9b",
+      "reason": "Both marked motes return to their starting line at zero travel. Moving to either side gives the nearer mote a trail four times as long. Raising the count from 20 to 460 adds specks without changing those guides. Only particles receive the simulated parallax.",
+      "version": 2,
+      "fingerprint": "9b4dd4575e0a52234ebf3ea5a2e573a0edfe4b692776d1ff9554491e77dff368",
       "reviewed": "2026-12-27"
     }
   }

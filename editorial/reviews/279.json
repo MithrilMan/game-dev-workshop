@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The display footprint stays fixed as groups of four small cells give way to a single coarse cell at each margin.",
-      "version": 1,
-      "fingerprint": "3b2f15d33498feff20a8db1b88b073dbc7630f5473a20042ab1174ff58e30891",
+      "reason": "The same 200 pixels are served by 80 evaluations when the central full-rate strip is narrow and 200 when it spans the output. Larger peripheral blocks explain the saving.",
+      "version": 2,
+      "fingerprint": "707c8868a648da81fa885f700102c8c88e93a934ae44560478b0403a206d2e19",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Widening the full-rate center replaces shared regions with finer shading units. Full width matches the uniform reference without implying a measured invocation count.",
+      "reason": "Widening the center replaces each gray evaluation with four cyan evaluations. The display remains 200 pixels across all rate allocations.",
       "version": 1,
-      "fingerprint": "8286b649255fb23c9e3856a50a08dd495e0c35aa3ed0e613274d8bf9d3e61e22",
+      "fingerprint": "099a507252341c2756f2abe307941fb7772c1028cefd360cfb08f14edb393e77",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Moving the high-rate band shifts sharp shading across the stationary car. Coarser rates enlarge the blocks outside it.",
-      "version": 1,
-      "fingerprint": "5d6ee57854ce42cf2062263ba0de633556ddd2652352adb3000d81011576dbbe",
+      "reason": "Increasing the peripheral rate makes large blocks outside the cyan boundaries. Moving the band restores fine road markings under it. The image is resampled without hardware shading-rate control.",
+      "version": 2,
+      "fingerprint": "71d1fcf7b23fa1cde1135f10bbd79a16c50a36a8895af3e0a7cacf937c66a504",
       "reviewed": "2026-12-27"
     }
   }

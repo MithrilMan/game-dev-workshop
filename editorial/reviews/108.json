@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The initial samples overlay the reference profile. Full steepness bunches the markers into narrow crests and widens the troughs.",
-      "version": 1,
-      "fingerprint": "a2ef8094e81bb0b0e81086a47265d27a68d3bc8e85b1ba2692fd8d2e017f07ea",
+      "reason": "At full displacement several gold dots crowd the narrow wave peaks. The dots spread along the wider troughs while retaining their vertical coordinates relative to the reference.",
+      "version": 2,
+      "fingerprint": "de62958842eaa89c81cb39a6ae6647b169937e94515ea6500af70c2e2a18b13e",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The phase control changes the marked point and the steepness control visibly compresses the grid near crests.",
+      "reason": "Changing steepness changes the marker offset at the starting phase. The phase control returns to the same position after one turn, as expected for the periodic path.",
       "version": 1,
-      "fingerprint": "cebeee7b359218abfe96ec11dd39402babaffc4474e268024cdc472f1eb1a3f0",
+      "fingerprint": "6e1c8e24cebf98142ab41ff06aaf042311b5825f99dda2aa75627b1472bd2069",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "GPU Gems chapter 1, Gerstner Waves, relates horizontal displacement to sharp peaks and broad troughs. Catlike Coding develops vertex motion, wave direction and combined waves.",
       "version": 1,
       "fingerprint": "a84e1e2a0baf915eb4cc00fcb2871597820da83841e26a87fd1a70dad05e7e83",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Steepness shifts the marker sideways from 0 to 0.16 at fixed height. Advancing phase changes both coordinates. The two phase endpoints coincide after a full cycle. The marker follows a parametric wave, not a floating rigid body.",
+      "version": 2,
+      "fingerprint": "9e3b7a67da843c3b64c56e5c2d7c325a9f840e436c1430255a82f4c068784800",
       "reviewed": "2026-12-27"
     }
   }

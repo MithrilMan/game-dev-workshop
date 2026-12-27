@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "A vertical probe terminates at the adjustable tread. The corrected sole touches the stair while the unadjusted foot passes below it.",
-      "version": 1,
-      "fingerprint": "2f0e7d7e45f21f427809c62bd7bb0f9e7457eb09ce39cf2f0551911c376478e8",
+      "reason": "Both feet begin on level ground. Raising the step puts the uncorrected pink sole below its top, while the cyan sole reaches the level located by the gold probe.",
+      "version": 2,
+      "fingerprint": "fc63cf495bef4273d973f14416763b185ece0e30cef90a74a799ba6b3c3b5a03",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Raising the step leaves the hip fixed and solves the knee from two fixed bone lengths. The ankle stays above the tread across the reachable range.",
+      "reason": "The step rises from 0 to 45 cm beneath one foot. The probe follows its surface and the corrected leg folds, while the reference sole increasingly intersects the step.",
       "version": 1,
-      "fingerprint": "8ba3685d3dcca3248b5fac0d83b54703df74dd5de45941d6cc1e32e06ff61413",
+      "fingerprint": "d7acca57ca5a8e3ff23c741cb960afd6c0dd91b7b3ceff5a495b514d2c4a2f72",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "The higher contact lifts the right sole and bends the knee. At opposite slope settings the foot follows the surface and its cyan normal tilts with the tread.",
-      "version": 1,
-      "fingerprint": "e7619e9efd822d3a791e61dbd8252cd56aad01f318def85a1352fdb7dbf2a285",
+      "reason": "Raising the tread by 62 cm folds the right knee. Switching between −24° and +24° rotates the sole with the contact plane, and the cyan normal stays perpendicular. At zero height and slope both feet align. The stance is fixed.",
+      "version": 2,
+      "fingerprint": "043758e560e2e0ef8f2c30393c888d937aa34e6d2cc4172962e1a7649a4df235",
       "reviewed": "2026-12-27"
     }
   }

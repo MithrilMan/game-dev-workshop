@@ -247,7 +247,7 @@ const courses: Course[] = [
       step(
         198,
         'First decide whether one observer can see a point. Sight range alone cannot tell you what lies behind an obstacle.',
-        'Move the scout beside the pedestal and raise Eye height. Inspect the visibility wedge behind it.',
+        'Follow the line from the scout to the diamond. Raise Eye height until the red cross disappears, then lower it and move the target sideways.',
         'A taller observer clears some blockers. The height model still cannot describe every opening under an overhang.',
       ),
       step(
@@ -260,7 +260,7 @@ const courses: Course[] = [
         197,
         'Current sight and remembered terrain have different lifetimes. A map can retain a room after the last scout leaves it.',
         'Choose Isolate and sweep Scout position away from the entrance. Open the full lesson’s Effect lab to compare explored terrain with current sight.',
-        'The temple mask shows only current visibility. The map exercise keeps a dim record of previously seen tiles. That memory should not keep live enemies visible.',
+        'The temple remembers one earlier survey in gray. The map exercise remembers each tile you visit. That memory should not keep live enemies visible.',
       ),
       step(
         200,

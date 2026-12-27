@@ -72,7 +72,7 @@ function crystals({ root, id, a }: Study) {
         t * (random(k + 1) - 0.5) * 2.1,
       )
       o.rotation.set(i + t * 6, i + t * 12, h * 3 + 9 * t)
-      o.scale.setScalar(0.45 + h * 0.86)
+      o.scale.setScalar(0.68 + h * 0.94)
       o.scale.y *= 1.83
     } else {
       o.position.set(
@@ -87,7 +87,7 @@ function crystals({ root, id, a }: Study) {
     cluster.setColorAt(i, new Color(0x8c4ced).lerp(new Color(0x5ffaf0), random(k + 7)))
   }
   root.add(cluster)
-  return count + ' crystals · one instanced draw'
+  return id === 168 ? '65 solid shards · ' + a + '% of flight' : count + ' crystals · one instanced draw'
 }
 export function ruins(ctx: Study) {
   const { root, id, a } = ctx

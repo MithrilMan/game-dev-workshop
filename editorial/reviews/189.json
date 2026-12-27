@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The selected layer moves from the bottom to the top of the volume. Its isolated cross section broadens through the middle and narrows again at the far end.",
-      "version": 1,
-      "fingerprint": "fd862c7aff03ff35c4f416d665eeb3582ba3afaaf2a0ce354de9da4036a9c67b",
+      "reason": "The selected violet plane moves from bottom to top. Its cyan area expands at intermediate slices before returning to a smaller cap, matching the enlarged cross-section.",
+      "version": 2,
+      "fingerprint": "90f711a01665668aa793ae57ba2f627fdad6c4bb6744771ac638608a0dfd2da8",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Slice index selects a single cross section from the stack. The sphere example explains how adjacent samples describe depth and why interpolation cannot recreate unstored cavities.",
+      "reason": "The six slice stops move a single plane through the stack. The large preview grows then contracts, showing discrete depth selection instead of a uniform change in object size.",
       "version": 1,
-      "fingerprint": "ddccf43761069959726623c827c04ab252adbc516e1b7dfd87eb098f280e227f",
+      "fingerprint": "6f0205ae2ab2e89acec0d68bb333a44e8fbc0141484eb3ffb72b544c3866f8b0",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The selected plane crosses the cube from back to front and its enlarged section changes lobes. Raising the threshold shrinks the bright interior and shifts the contour.",
-      "version": 1,
-      "fingerprint": "7eafe340fb02ee05489c2115349a1498965b37efd532f7ed8d78857d5f438a5a",
+      "reason": "Moving from slice index 0 to 31 shifts the faint lobe to the opposite side on both the in-box plane and the enlargement. At the middle slice a gold contour encloses both lobes, then disappears at high threshold. This samples one layer of a 3D texture.",
+      "version": 2,
+      "fingerprint": "4b79a9cc97cef58884d8e8f6b647da439012e33c00823c4e75b32346694462bf",
       "reviewed": "2026-12-27"
     }
   }

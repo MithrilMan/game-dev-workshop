@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Across the three views, constant helmets and floor line let the widening rectangular mass and tapering scout carry the difference in roles.",
-      "version": 1,
-      "fingerprint": "c23b093fd971fb68b025f82cba81538c418493bc3c12c033805bc6c6f5610a62",
+      "reason": "With matching violet uniforms and the same helmet height, the broadened block and the narrow triangular torso still suggest different roles. At zero their bodies look alike.",
+      "version": 2,
+      "fingerprint": "e4ff1ce6551fb3a3f169fa2040ba138c71f2bafc1d3e4ad7cff017be94ad2933",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Shape contrast starts with two nearly matching bodies and exaggerates width, angles and stance together. The exercise tests a visual reading of roles, independent of movement statistics.",
+      "reason": "The contrast slider lets the reader judge apparent speed as one torso tapers and the other broadens. Both characters remain still at the same height throughout the comparison.",
       "version": 1,
-      "fingerprint": "3b0bb81bfb161696d087f5a2dab4591df9654827e86e4043dc5edd2dc59e0fee",
+      "fingerprint": "e12c12449f983f56c0051a969d359a9403d3c94f576bcebf3ee095afc41c827f",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "At zero contrast the two chest shapes match. Greater contrast broadens the guard and pinches the scout while head size changes both helmets together.",
-      "version": 1,
-      "fingerprint": "bc9425ecf3f2d3c338866061bb0e0e211a11b953f3c3abe4e0a4332aa4feee6e",
+      "reason": "At zero contrast the explorers share the same shoulder span, crest and paint. Full contrast broadens the guard and narrows the scout while head size scales both helmets together. Their roles are a design interpretation.",
+      "version": 2,
+      "fingerprint": "4cd392bec395a3d2a8c55c9edfedd862d77c2e0875ab9837b2183925700a2af8",
       "reviewed": "2026-12-27"
     }
   }

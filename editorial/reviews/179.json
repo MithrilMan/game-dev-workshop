@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The independent dots match at zero gap. Large clusters disperse at greater spacing without imposing rows or columns.",
-      "version": 1,
-      "fingerprint": "ae3d594c04bd196430fe94142994578a6d08354a30ba6e77e1d4ad7335447c56",
+      "reason": "At zero spacing the clusters coincide across views. With the largest gap, close pairs are removed without aligning the points to rows. The point count stayed at 88 for all 101 input values.",
+      "version": 2,
+      "fingerprint": "6ceb1b46f7a5d3c292805b823afbd2670b18b10ee2ef865a18aea9b3dbefcc80",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The exclusion distance changes which candidate points survive. Both views keep 88 points at all 101 settings, isolating spacing from density without claiming spectral proof.",
+      "reason": "Increasing the minimum separation removes near-touching pairs without changing the population. The caption limits the example to spacing, one property of blue noise.",
       "version": 1,
-      "fingerprint": "f9ac46ae118439c6e2065784348ccec16cd36d2ff8a1cd17eb5464177766ba61",
+      "fingerprint": "f903c7a00f2f3a8f2ccd520367d87d12836154739cb26ed3fbaaab54470ecddb",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Both tiles gain samples together. With one candidate the positions coincide across tiles, while more candidates reduce clustering in the right tile.",
-      "version": 1,
-      "fingerprint": "2325ff943317c693798335214fc55775d5e07ee6ac010237f926d41fbc685c68",
+      "reason": "One candidate reproduces the random tile exactly. At 24 samples, trying 42 candidates changes the circled closest distance from 2.74% to 15.74% of tile width, including wraparound. Increasing density reduces spacing. The display does not measure a spectrum.",
+      "version": 2,
+      "fingerprint": "324f3804ab7e23c01ab0261987c357a59c6c7d8ceb93b5479645031f7dd172bf",
       "reviewed": "2026-12-27"
     }
   }

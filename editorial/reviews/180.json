@@ -32,9 +32,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Both the moving band and the isolated displacement changed after re-entry. Opposite shifts appear as different colors on the ring across the temple.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "At a radius of 0.28 the two bands marked opposite lookup directions across the steps and pillared opening. Setting displacement from 30 px to zero restored straight edges. The shader offsets scene samples while leaving the mesh unchanged.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

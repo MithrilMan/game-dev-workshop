@@ -65,8 +65,8 @@ export const lessons: Record<number, Lesson> = {
   237: lab(
     exposure,
     pct('Display shoulder', 86),
-    'Raise exposure until sky colors clip, then compress the upper range. Notice what the sun loses when a display has no more headroom.',
-    'This display exercise blends a hard clamp and a simple RGB shoulder. It illustrates one output problem in ACES. It omits color-space transforms, gamut compression and the official output transform.',
+    'Compare the middle gray patches under the car. The left treats sRGB codes as light. The right decodes first. Set the shoulder to zero, then raise exposure until each patch clips.',
+    'This isolates one decision in an ACES workflow. A known sRGB texture needs decoding before linear operations. Both panels apply the same exposure, illustrative shoulder and sRGB encoding. The example stays in sRGB primaries and omits the ACES gamut and output transforms.',
   ),
   238: lab(
     pct('Shadow toe', 50),
@@ -108,7 +108,7 @@ export const lessons: Record<number, Lesson> = {
     count('Light passes', 1, 6, 4),
     pct('Lamp offset', 50),
     'Move the lights over the sphere on the right. The stored normals on the left do not follow the lights.',
-    'The left view encodes view normals. A separate shader reconstructs normals for the matching analytic sphere and adds the lights. This illustrates deferred data reuse without allocating a full G-buffer.',
+    'The left shows a normal buffer computed from an analytic hemisphere. The right reads the same texture to light each pixel. This illustrates deferred data reuse without allocating a full G-buffer.',
   ),
   248: lab(
     count('Depth slices', 1, 8, 4),
@@ -123,9 +123,9 @@ export const lessons: Record<number, Lesson> = {
     'A geometric ray query intersects actual spheres and room planes. Each reflection begins just off the preceding hit to avoid immediately hitting the same surface.',
   ),
   251: lab(
-    pct('Ray slope', 41),
+    pct('Ray slope', 60),
     count('Step count', 3, 35, 16),
-    'Look for the sample that crosses the blue depth profile. Can the ray step completely over the narrow ridge?',
+    'Find the coral sample that crosses the blue depth profile. Can the ray step completely over the narrow ridge?',
     'An edge-on view of a sampled screen depth strip. A crossing counts only within a small thickness. There is no information beyond the viewport.',
   ),
   254: lab(
@@ -137,7 +137,7 @@ export const lessons: Record<number, Lesson> = {
   255: lab(
     speed,
     pct('Camera pan', 24),
-    'Compare the long arrow over the moving car with the arrows over the road. Pan until the car displacement nearly cancels.',
+    'Compare the gold car vector with the cyan skyline vectors. Pan until the car displacement nearly cancels.',
     'Arrow tails mark previous sample positions and heads mark current positions. Only horizontal translation is modeled.',
   ),
   256: lab(
@@ -197,19 +197,19 @@ export const lessons: Record<number, Lesson> = {
   265: lab(
     grid,
     pct('Motion-vector error', 21),
-    'Look for two bumpers as motion error grows. A sharper input can still disagree with its history.',
+    'Use the current car on the left as a reference. Look for two bumpers on the right as motion error grows. A sharper input can still disagree with its history.',
     'This DLSS input study resamples a low-resolution current frame and a deliberately misregistered history. It runs no NVIDIA model and predicts no vendor output.',
   ),
   266: lab(
     grid,
     pct('Reactive mask', 77),
-    'Follow the bright exhaust. Increase the mask to reject old emission while keeping the rear body stable.',
+    'The left keeps the previous exhaust. Watch the cyan trail on the right. Increase the mask to reject old emission while keeping the rear body stable.',
     'This temporal FSR input model illustrates how a reactive region reduces history trust for changing particles. It does not execute AMD code.',
   ),
   267: lab(
     grid,
     pct('Jitter offset', 71),
-    'Inspect the tail lights and lane markings with coincident samples, then offset the second sample within its cell.',
+    'This crop magnifies the tail lights. The strip below magnifies five sample cells. Move the cyan sample away from gold and check the extra detail in the right image.',
     'This XeSS input study combines two low-resolution samples to show how distinct subpixel locations can supply extra information. The illustration uses no Intel neural network.',
   ),
   270: lab(
@@ -239,7 +239,7 @@ export const lessons: Record<number, Lesson> = {
   274: lab(
     distance,
     count('Merge threshold', 2, 19, 8),
-    'Follow the beacon towers as a distant block replaces the separate structures. Windows and roof details disappear together.',
+    'Follow the beacon towers as a single stepped skyline replaces the separate structures. Windows and roof details disappear together.',
     'The cluster proxy combines the entire block into one mesh instead of simplifying each tower separately.',
   ),
   275: lab(
@@ -281,8 +281,8 @@ export const lessons: Record<number, Lesson> = {
   282: lab(
     count('Page budget', 1, 16, 10),
     pct('Receiver position', 64),
-    'Move the receiver over the light grid. The closest requested shadow tiles gain fine depth samples first.',
-    'This virtual shadow map exercise visualizes demand and a finite physical pool. It is not the Unreal page allocator.',
+    'Move the receiver over the light grid. The nearest pages reveal the stepped boundary between lit gold and dark navy. Slate tiles have no data.',
+    'Each resident page samples a fixed, curved shadow edge. Moving the receiver changes which pages fit in a finite pool. This models demand without rendering depth from a light or running the Unreal allocator.',
   ),
   283: lab(
     pct('Card coverage', 60),

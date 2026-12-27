@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The initial smoke blob matches the reference. The advected patch stretches into a curved streak around the fixed amber center.",
-      "version": 1,
-      "fingerprint": "f40d1bb0881cd75afad800a27dbb3748eb4d1e1f8214baa8ba948482c8bb4402",
+      "reason": "The smoke begins to the right of the gold center, travels clockwise along the arrows and stretches into a curved patch. The outside edge leads the inside in this prescribed flow.",
+      "version": 2,
+      "fingerprint": "251dea623f17a644d9bbd03d6be5955dfd38270ab78cf9dbb50f3fa1873ed627",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Advancing the smoke stretches a compact patch around the center. The chapter explicitly separates advection by a prescribed flow from solving for velocity and pressure.",
+      "reason": "Increasing advection time shears the smoke along a fixed clockwise field. The caption specifies that the current is prescribed, so the slider illustrates transport alone.",
       "version": 1,
-      "fingerprint": "3d7c8714d9e46b875b3f5bf86cf1c474f69b61f792c87232249d9170e5dd1fda",
+      "fingerprint": "bee04d0b47337233a3981f2dde8a1d88e6e7a3603187e779580205fc521bba66",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The two compact dye spots stretch into opposing plumes as simulation advances. At zero pressure iterations the streams remain much more compact than in the projected solve.",
-      "version": 1,
-      "fingerprint": "69f3d5412844dca3fe0066aeb13be2dfcff876ad21f1cebe7d3ae03cbd30aed6",
+      "reason": "The two dye spots spread into opposing plumes as the simulation advances. At step 56, increasing pressure iterations from 0 to 20 changes their shape and reduces RMS divergence from 0.1390 to 0.0500. The bounded 2D solver retains residual divergence.",
+      "version": 2,
+      "fingerprint": "8e8b308b3fe33a93bbe2133fb55e7c07d293df68a19dd881f6c4c3a9df4ee888",
       "reviewed": "2026-12-27"
     }
   }

@@ -138,7 +138,7 @@ function matching({ a, b, root }: Study) {
   tag(root, desired.at(-1)!.add(v(0, 0, 0.15)), snow)
   sphere(root, v(0, -1.23, 0.33), 0.16, amber)
   const foot = candidate.indexOf(winner) % 2 === 0 ? 'left' : 'right'
-  return 'Selected clip · ' + winner.turn + '° · ' + foot + ' foot leads'
+  return 'Selected clip · ' + winner.turn + '° · ' + foot + ' foot leads · cost ' + winner.cost.toFixed(2)
 }
 const skyTint = 0x789fd3
 function plant({ root, id, a, b }: Study) {
@@ -231,11 +231,11 @@ function warp({ root, a, b }: Study) {
     0.016,
     snow,
   )
-  arrow(hip, v(0, 0.3, 0.04), v(0, 1.73, 0.04), amber, 0.031)
+  arrow(hip, v(0, 0.3, 0.04), v(0, 1.85, 0.04), amber, 0.031)
   cuboid(spine, v(), 1.14, 0.4, 0.32, ocean)
   sphere(spine, v(0, 0, 0.28), 0.3, snow)
   cuboid(spine, v(0, 0.21, 0.53), 0.38, 0.09, 0.16, aqua)
-  arrow(spine, v(0, 0.36, 0.33), v(0, 1.68, 0.33), aqua, 0.036)
+  arrow(spine, v(0, 0.36, 0.33), v(0, 1.49, 0.33), aqua, 0.036)
   return 'Aim drifts ' + Math.round(abs(a) * (1 - b * 0.01)) + '° from the straight guide'
 }
 function gait({ root, a, b }: Study) {
@@ -266,7 +266,7 @@ function gait({ root, a, b }: Study) {
     }
     cuboid(g, v(0, -1.48), 1.68, 0.035, 0.15, glow(i === 0 ? aqua : ocean))
   }
-  return 'Walk · ' + a + '% run · run'
+  return 'Walk → blend (' + a + '% run) → run · phase ' + b + '%'
 }
 function swing({ root, a, b }: Study) {
   const x = (t: number) => -2.23 + 2.65 * (1 - cos(min(1, t / 0.45) * PI)) * 0.5
@@ -282,6 +282,12 @@ function swing({ root, a, b }: Study) {
   cuboid(root, v(0, 1.11), 5.87, 0.08, 0.19, ocean)
   cuboid(root, v(clip, 1.05), 0.59, 0.23, 0.49, amber)
   ring(root, v(clip, 0.86), 0.14, 0.037, snow)
+  batch(
+    root,
+    range(26).map((i) => v(clip, 0.72 - i * 0.061, -0.28)),
+    0.021,
+    snow,
+  )
   const p = v(px, -0.53)
   stick(root, v(clip, 0.86), p, 0.031, glow(aqua))
   batch(

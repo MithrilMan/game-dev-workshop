@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The displacement plot has a moving time marker. Its decaying oscillations distinguish impact shake from steady camera drift even near a crossing.",
-      "version": 1,
-      "fingerprint": "b466d2b70666dbea6706a5b2cb922276277d9b49694e6867174c57a58927cee3",
+      "reason": "The white crosshair stays centered while the target moves. A cursor on the damped oscillation connects the initial offset and near-rest view to the same event.",
+      "version": 2,
+      "fingerprint": "5b9a26ba533c07fda488eb82c20ebf40f7fec494675f9560888d983cd0788646",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At impact the amber target sits to the right of the crosshair. After one second the reticle is centered and the trace reaches zero.",
+      "reason": "The time cursor lets the reader catch a zero crossing before the shake ends. At one second the horizontal disturbance settles back on the crosshair.",
       "version": 1,
-      "fingerprint": "94eb0d3ae74a5170e3d1a5ccc9f48fd20747f611685ca69c8c1306d577d84e5c",
+      "fingerprint": "8e6850c1e718f71047d435c5ad28e627ce019394cc7f58d6a8cfcc49d1376bc9",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The strongest impulse tilts the skyline relative to the frame. Scrubbing to the end removes the offset as well as the roll.",
-      "version": 1,
-      "fingerprint": "4f41611ed8e16843abc4204a8502cc7a18938b2fa69ac838a99358ddfdd23099",
+      "reason": "The lamp posts lean after the impact and straighten as the envelope decays. Zero force holds them upright. The model translates and rolls a cropped image, without moving a physical rig.",
+      "version": 2,
+      "fingerprint": "36de6f6812c62bfa4aecc5a15b935975639749dc8af2ad44576887e6d733f518",
       "reviewed": "2026-12-27"
     }
   }

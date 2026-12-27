@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The two silhouettes shrink together. Radial faces are countable and their labels distinguish geometry reduction from a simple change in projection.",
-      "version": 1,
-      "fingerprint": "2ca2a3adf72cff9556d7b3d2c6fe9436c941f1cace31c78bfd5e2d9240b0b33d",
+      "reason": "Both objects shrink with projected size. The reference keeps 24 sides while the alternative switches to 12 and then 6, revealing how distance can hide a coarser contour.",
+      "version": 2,
+      "fingerprint": "8858a9ae18a0f21a976344b8cea33eafc6a8dfd16f29cdf1f088c3225c529e71",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Both meshes started with 24 faces. At maximum distance the right outline became a six-triangle hexagon while the reference retained its divisions.",
+      "reason": "Increasing distance continuously shrinks both objects. The count changes abruptly at LOD 1 and LOD 2 only on the simplified side.",
       "version": 1,
-      "fingerprint": "71a08fa01dff81a9afed07a8230390166f8b945c248c78c7f0cdef53f4a286f6",
+      "fingerprint": "39afe6b7be8a23d352e096a33f7ec9fb955fbd201c15580f49410562ee8b56b2",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The probe gets more angular with distance. Moving the threshold switches silhouette density at the same projected position.",
-      "version": 1,
-      "fingerprint": "12db4624d0e0bb350e9b7931719d10eb055611596ef63ff78e9dc7d75a6cdbe1",
+      "reason": "Distance shrinks the two copies and crossing the threshold switches the cage from 2,208 to 24 triangles. Moving the threshold can restore detail at the same distance. The switch is discrete.",
+      "version": 2,
+      "fingerprint": "be63f05ea6bc6dbbfe230572b2236341bf67251d48c5358bfd7b337b459d5a97",
       "reviewed": "2026-12-27"
     }
   }

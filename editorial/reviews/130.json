@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The full-scene reference keeps its violet strip and floor tint. At the narrow crop the strip remains visible outside the cyan frame but contributes no color to the screen-only result.",
-      "version": 1,
-      "fingerprint": "8fccc171e986ec94af0c66e35e5d71c613670d6cdda9e5b118e9261b33f26edf",
+      "reason": "As the frame crosses the violet strip, the intermediate crop weakens the floor tint. At zero visible strip the tint disappears from the screen-only result while the reference keeps it.",
+      "version": 2,
+      "fingerprint": "2ff0c7798fc2944d6674db18ddabb50c0c3e2cdbf269d7a2b915f810c9d0cfab",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The 320 px crop control went from 100% to 0% source visibility with touch and keys. The floor lost its tint as the source left the frame. Reset restored the starting crop.",
+      "reason": "The control reports the crop in pixels separately from the visible fraction of the violet wall. A 53.2 px crop excludes the source and removes the floor tint only in the screen estimate.",
       "version": 1,
-      "fingerprint": "0e5296e43a69f9588703903ae0d8891f8af146357876ebbe8c27ad0c93e0d2d8",
+      "fingerprint": "3b2e67169011dced0248098d62d29bf3e6e98e67b3b1024f6bf27a9c90196464",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "The turquoise bounce disappears when its source leaves the cropped view. Smaller sample reach also removes distant contributions. This uses a strip estimator without history.",
-      "version": 1,
-      "fingerprint": "1719d3dd5e41c92a06637235369fdacc9345f3eac7c43bf6fbc3e4250aec37fa",
+      "reason": "At the default crop, 25 of 32 monitor samples remained visible. Changing reach moved the count at the desk ring from zero to 25. Cropping away the monitor removed the spill with the ring still in view. No depth or frame history is reconstructed.",
+      "version": 2,
+      "fingerprint": "98cf00ccb2872e521348a0881bab64f5b95a19161e1bb1920fc45961bbe16ebe",
       "reviewed": "2026-12-27"
     }
   }

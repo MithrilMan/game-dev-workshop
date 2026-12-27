@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The white center mark stays within one floor tile as the projected bands shift. The center goes from bright to dim inside a fixed cone while the reference footprint remains uniform.",
-      "version": 1,
-      "fingerprint": "80ce112d8a241279032f1f4ee8c3748981e808bc3bcc9d78dec232f1d8d66c31",
+      "reason": "The white probe stays at the center of the same cone. Its indicated multiplier falls from 100% to 16% as a dim band arrives, while the unfiltered reference stays fully lit.",
+      "version": 2,
+      "fingerprint": "ff983fa5df9a02e3667a9d144808040b23575ff6fa922890676bd79d3d57b34d",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "At phone width both taps and Home/End shifted the band pattern without moving the cone or the floor joints. Reset restored the offset between the two extremes.",
+      "reason": "Advancing the stripe phase changes the central mark from full intensity to about 16%. The fixed footprint and clear light path isolate projected modulation.",
       "version": 1,
-      "fingerprint": "1969183ae3c600567bbc070bc67d1b6504fa8eb8c36dfa0e68768fb4cb5b4813",
+      "fingerprint": "d17243ab47d2a712ab9ce329792e06c18d6dcef2b616b82e113c03b0a4ed6039",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Offset slides the slats across the tiles while spacing changes the bar count. The spotlight boundary remains fixed.",
-      "version": 1,
-      "fingerprint": "59fe32300bd324b6f46f03804b699eb81cbe0fab8be71fd8c7e732f74317d00e",
+      "reason": "Offset translated the slats across the same tiles while the spotlight boundary held still. Increasing spacing reduced the number of bright bars inside it. A periodic mask modulates the light without tracing physical blinds.",
+      "version": 2,
+      "fingerprint": "5eb4c9a05884b60f39fc15eaa000fdf297237a0e00baee45c8d28dfbc8f1ee29",
       "reviewed": "2026-12-27"
     }
   }

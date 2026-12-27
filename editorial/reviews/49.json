@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Originally straight bands spread around a central knot as the warp increases. Farther away their spacing remains close to the unwarped grain.",
-      "version": 1,
-      "fingerprint": "ddfc77b430c8b321807988e404c8e05d1cabf24185517d2d003de27e26617e03",
+      "reason": "At zero the timber bands are straight. A stronger coordinate offset bows the inner lines around a knot while the outer ends remain close to the ordered pattern.",
+      "version": 2,
+      "fingerprint": "5fbdf0fc715882d40d9e091cbce4891414270b27d53025f220fe580e4e143573",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Knot strength bends neighboring bands around a shared center. Following one band shows why editing the input coordinates does more than adding color noise after pattern generation.",
+      "reason": "At zero knot strength all grain lines run horizontally. Increasing the warp separates neighboring lines locally, leaving a stable reference along the outer edges.",
       "version": 1,
-      "fingerprint": "6c584f440764e44ca034735714f13125078b9ae8ef69574ab5233ee0c7c9b2ef",
+      "fingerprint": "1040a386e16a3df7b9d9cc299efd7842ea0369862af5e00cff3fd50676d41ed8",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Increasing distortion splits the straight bands around a dark knot. More growth bands tighten their spacing across the whole plank.",
-      "version": 1,
-      "fingerprint": "e423dc182c975192f48625002ba8ff1237c331b5848a6138a85b697fc3978023",
+      "reason": "With distortion off, nearly straight grain crosses the board. Full distortion bends it around a fixed knot. Raising growth bands from 3 to 22 tightens the spacing across the plank. A coordinate warp supplies the grain.",
+      "version": 2,
+      "fingerprint": "99639ab64345d469aea63ebbfd8a8090c534d23d859f4ed39dc702d448a9d3cb",
       "reviewed": "2026-12-27"
     }
   }

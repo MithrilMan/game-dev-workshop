@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "A white marker on the short ray identifies the nearer hit. The candidate view preserves the farther box intersection when the sphere blocks it.",
-      "version": 1,
-      "fingerprint": "d77c39121ba18c4f47424351af80df990b4e5c70fac6749c7d6b6ae9003a2f1f",
+      "reason": "The box is the sole hit at either end of the sweep. As the sphere crosses the ray the diagram counts two candidate objects and ends the visible ray on the nearer sphere.",
+      "version": 2,
+      "fingerprint": "1adf38677dcbd5b6c36bd05e63cd9c8bd2ea2bc5eeec2531fa30b442e347bfb1",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Both ends missed the sphere and hit the box at 7.85 m. Reset placed the sphere across the ray and the hit moved to about 3.29 m.",
+      "reason": "Moving the sphere through the middle of the sweep shortens the hit distance. At either extreme the ray reaches the same box, demonstrating nearest opaque selection.",
       "version": 1,
-      "fingerprint": "f56aea864ca53451b2ff85ba7b56085ade2db58d98e7eb98d39055912f946432",
+      "fingerprint": "e94639e3f6535c5b0e95c96ff03d8c9a09c028ac4dfc05ac54810f185290267f",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Mirror orientation steers the outgoing gold segment. The path limit removes later reflections without erasing the incoming ray.",
-      "version": 1,
-      "fingerprint": "6d1145e3f206d705c77bf1f6c3ceef69f1eca8ea38a4d6c6b91ab15b951e8988",
+      "reason": "Zero extra bounces stops the gold path at its first hit. More bounces continue from successive cyan normals and rotating the ray changes the route. The intersections are planar.",
+      "version": 2,
+      "fingerprint": "7228b2f76b40d55d6786ce39bcc88167a9bc427ee2bb4adf0e99b5d3b389251c",
       "reviewed": "2026-12-27"
     }
   }

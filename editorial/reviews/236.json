@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both panels share the 1× white reference and the same four peak levels. The bar heights convey the range on an ordinary display.",
-      "version": 1,
-      "fingerprint": "caab780044f3a798055aba2a7528d9470d220f5b4abea4f83a34ffe11e14abb6",
+      "reason": "The white reference separates unchanged dim bars from the 1.5× to 4× highlights. More headroom separates the gold bar heights without relying on an HDR display.",
+      "version": 2,
+      "fingerprint": "2118a8781c5fa75641fd0cf8bb3d5a2a8afba864bf8ce4898a388254d0b9e1f8",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "At Home the peaks all stop at reference white. At End the 1.5×, 2×, 3× and 4× bars separate without changing the darker bars.",
+      "reason": "Raising headroom releases successively brighter bars from the ceiling while lower values remain fixed. Relative heights communicate the effect on an ordinary display.",
       "version": 1,
-      "fingerprint": "8d000aef1cedcfe5b08253bf50f7c1ab10044c12754cf76a3a5d140697667914",
+      "fingerprint": "bd346747650036fdea3bd257b69e9d22458f6f26a26576ba15cc99dafd7a8eb5",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "The isolated signal still distinguished clipped channels after the viewport change. The comparison illustrates scene values above white without requiring an HDR panel.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "The renderer reported an HDR target. At zero exposure the gem already exceeded the channel limit. At +1 the mapped side retained gradations in paving that turned white on the clamped side. This tests internal range, not HDR display output.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

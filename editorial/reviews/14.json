@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero the dark hull is hidden. At full extrusion the dark border surrounds the same turquoise hexagon without outlining its internal gem.",
-      "version": 1,
-      "fingerprint": "06071e8492566726cc119beca647d4f0f74a3ecb3654dd19064f9a7eaacf5c35",
+      "reason": "At zero expansion the front hexagon hides the shell. Expanding it reveals a perimeter band while the interior diamond retains clean, unoutlined edges.",
+      "version": 2,
+      "fingerprint": "bc69a2417e57232fd825f82bec4a1e46b37129bbff6340d1b4d72c3364592de6",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Extrusion reveals just the extra shell coverage beyond the outer edge. The flat example is bounded by the discussion of split normals, concavities and painted seams.",
+      "reason": "A zero expansion hides the entire shell. At 29% the rim is broad, yet the gem has no extra edge. This planar overlap isolates exterior coverage.",
       "version": 1,
-      "fingerprint": "e5ff7625259075ccd2f5f4a8680c9d38920100caddb0f78e83ad43c72f0fcee6",
+      "fingerprint": "ee9c83ccea674346d1d0b8a22a88dac9777c9842adc92480c3667516b1d0eaca",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Offset thickens a dark shell around the head and ear pieces. Turning the model changes which outlines overlap without tracing the yellow eyes.",
-      "version": 1,
-      "fingerprint": "a06d41cf29f2c45af1203f63debccba7021ae6f122f5aa02b303612cfb9c0634",
+      "reason": "The dark shell disappears at zero offset and thickens around the head and side pods at 18 mm. Turning the model changes the visible outline while the eye lights get no ink border. Only expanded back faces draw the stroke.",
+      "version": 2,
+      "fingerprint": "77e3880ef46f9fa9a9c3ff6190f3e525dbc96ce546f9f55e100e9307cb6a8ffd",
       "reviewed": "2026-12-27"
     }
   }

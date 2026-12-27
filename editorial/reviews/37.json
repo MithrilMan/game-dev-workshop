@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The compact glint spreads and loses its bright center as roughness rises. The reference glint and the round silhouette stay fixed.",
-      "version": 1,
-      "fingerprint": "c38b9dff375e4cf76161a7ccc9ab7148eda64545330e4ad70e192fc679f2f348",
+      "reason": "The fixed white point and soft patch start alike. The right patch gets wider and dimmer against the same ball, distinguishing spread from a change of object size.",
+      "version": 2,
+      "fingerprint": "5700a38dbadbbf310c7621d58356884ba89ec85f343c68eff44bee7797093b75",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The broadest setting removes the resolved reflections from both head and base on the right, isolating roughness from the light direction.",
+      "reason": "At the smooth end both heads mirror the room. Raising roughness softens the right neck and base even when rotating the light. The left stays polished.",
       "version": 1,
-      "fingerprint": "9527b62c6db6e6c43f893d97f6e5017c582435752c84d531979c6288cda18160",
+      "fingerprint": "de8738521bba8d296263e2458a6b44bc17cc57f8760abfaccd6c316c121db7df",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "The adjusted metal surface retained its roughness control after resizing. The room-only reflection makes the spreading highlight distinct from scene lighting.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "At low Roughness the copper sphere resolves rectangular studio lights. Increasing it to one spreads them into a soft orange gradient in the room-only lighting view. The sphere makes the change easier to read than the narrow bevels.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

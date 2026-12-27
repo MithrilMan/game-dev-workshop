@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At contact the limiting rays meet at the same floor position. Raising the card separates those positions, framing the partial shadow beside the dark center. The panel width stays constant.",
-      "version": 1,
-      "fingerprint": "8ed913a23a346965385149b58405b04736540d8ab87c097690fc32421cb42bbe",
+      "reason": "At contact the cyan and gold rays share a landing point. Raising the card separates those intersections and produces a widening gradient under the same emitter.",
+      "version": 2,
+      "fingerprint": "20bbf9a51dd369f3b4909e6c7993d144b6cdc155f6335f34c6b3918ffc3f8876",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "On the mobile layout taps and Home/End changed the separation from contact to the widest penumbra. Reset restored the intermediate ramp and ray spacing.",
+      "reason": "With zero gap the rays meet on the floor. At 46 px they delimit a wide transition. The fixed panel separates the effect of caster height from emitter width.",
       "version": 1,
-      "fingerprint": "15f642c8ac5abf984d9bf028494201f37544386de0ad00fa69cb93b638a1da71",
+      "fingerprint": "b5c66ec4d05729e292fd10ddb7c8a81427e6b7c324246170235fd16310b0fd07",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Lowering the disk sharpens its projected edge. Increasing the source width creates a wider transition at a fixed gap. The mask averages a finite set of emitter samples.",
-      "version": 1,
-      "fingerprint": "80a16dda2515c0e3c1abdc9cbeb8ff24cdf28a912ad5e6078ae26db3b9eb8b9e",
+      "reason": "At contact both emitter widths produced the same hard disk shadow. Raising the disk separated the edge rays, and a wide source eventually eliminated the dark core. The lower view averages 64 disk samples without shadow-map filtering.",
+      "version": 2,
+      "fingerprint": "bbd695a12f1806db0e52120e7ee89dbdc670ceb390588e55aac455aeaef1b9c8",
       "reviewed": "2026-12-27"
     }
   }

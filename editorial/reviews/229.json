@@ -32,9 +32,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "The resized comparison and elliptical transmission image distinguish moving the vignette boundary from changing the width of its transition.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "Zero darkening gave a fully white transmission mask. At full darkening and a fixed 0.2 clear radius, raising feather from 0.35 to 0.75 expanded the gray transition into the dark corners without dimming the clear center.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

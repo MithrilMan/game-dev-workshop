@@ -102,7 +102,8 @@ export function subdivision(root: T.Group, steps: number, support: number) {
     } else {
       const lines = new T.BufferGeometry()
       lines.setAttribute('position', new T.Float32BufferAttribute(edges, 3))
-      g.add(new T.LineSegments(lines, new T.LineBasicMaterial({ color: ink })))
+      const opacity = steps <= 2 ? 1 : steps === 3 ? 0.58 : 0.28
+      g.add(new T.LineSegments(lines, new T.LineBasicMaterial({ color: ink, transparent: true, opacity })))
     }
   }
   box(root, flat(0x466583), 0, 0, -1.8, 0.019, 2.7, 0.025)

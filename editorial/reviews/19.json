@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The left targets become identical in hue at the end of the range. On the right a dark ring and light cross survive that change.",
-      "version": 1,
-      "fingerprint": "0ebe2c7f507de55da08f22c13676c3917497787cb04336386ae84ea23d612774",
+      "reason": "At maximum similarity both unmarked circles are orange. A ring and a cross still separate the second pair. The caption identifies the exercise as a redundancy check.",
+      "version": 2,
+      "fingerprint": "22876a3afbf3b254c56e3eb21136cd2b313512a21bed2c0fc4f124456b517b8b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Hue similarity removes color separation to test redundant symbols and brightness. The control explicitly avoids predicting the perception of any specific viewer.",
+      "reason": "As separation falls from 140° to 0°, the plain targets become identical. Symbol shape and lightness still work in the other pair. The caption rules out a vision simulation.",
       "version": 1,
-      "fingerprint": "60bd073f749550c16f3165cd3cc98c1eb4fe737f9406c4ef220669608a6c74f4",
+      "fingerprint": "b2ae1e7010efb23382258b4650cca372bd1b569f9ffa61966fca794ab6467c73",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "At full overlap the upper row loses its color distinction. Increasing symbol size makes the lower crosses and rings distinguishable under the same colors.",
-      "version": 1,
-      "fingerprint": "365929be8a6f9a0c29d43a16b62c145d733459abd4990ac5313b6e2449c82258",
+      "reason": "At full overlap all six upper tiles match. Crosses and rings keep the lower row readable until their size reaches zero. The test removes a color distinction without simulating a vision condition.",
+      "version": 2,
+      "fingerprint": "5a1c36c3ffc24ab5dd507ab164609b099c8d876adda66eefbdc1adea1425fec4",
       "reviewed": "2026-12-27"
     }
   }

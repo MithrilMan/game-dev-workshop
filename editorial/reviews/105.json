@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Parallel arrivals separate into three converging bundles under wave crests. At maximum steepness each group ends in one bright patch.",
-      "version": 1,
-      "fingerprint": "452a5bf624322ab3100d34b313389375ca920474f860317c334a0886634b8262",
+      "reason": "The straight control rays stay parallel as the surface changes. In the idealized lens view three groups of six rays converge at three bright spots on the bed.",
+      "version": 2,
+      "fingerprint": "65176bb4e57e9bf8cc2b72e9eaaec675995dc13a20def6cc444ab07f7f7987fc",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Steepening the surface concentrates a fixed number of rays into narrower regions. The idealized lens model illustrates concentration without solving refraction.",
+      "reason": "Steepness brings the bent rays closer on the bed while the parallel comparison stays spread out. The crest-as-lens explanation accounts for the idealized spots.",
       "version": 1,
-      "fingerprint": "f8c2a1b85c812bfcbb68924c80813cab6874046a170a4a04026158d1f7547cdd",
+      "fingerprint": "84bf9641acb1c007fb7ffef105adafbd8b448a0a88d3e669aa55959582a65370",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "The flat surface distributes landing rays evenly. Increased curvature and depth move crossing bundles onto bright floor bands. The histogram uses 2,200 rays through one slice.",
-      "version": 1,
-      "fingerprint": "fa262c1d94dea50297914d0656e96e5fa085b578af8ff44ebf9a60abd9b35f66",
+      "reason": "Flat water produced parallel rays and a peak of 1.0 times the floor mean. At fixed curvature, deepening the pool brought the bright bands under converging bundles. The floor histogram counts arrivals in one refracted slice.",
+      "version": 2,
+      "fingerprint": "d8dae02dc4b9fefa36b5c5961a8c5d251fc0e25bcc25829c034445df49506ec1",
       "reviewed": "2026-12-27"
     }
   }

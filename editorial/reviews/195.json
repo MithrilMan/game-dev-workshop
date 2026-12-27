@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both strips coincide at zero offset. At full offset the vertex dots crest above the unchanged flat band and vertical guides show each displacement.",
-      "version": 1,
-      "fingerprint": "1d132056863cd583184e4e39aef2b4fcb317a5f7b1b5769f2bf4af5d6cda831b",
+      "reason": "Dots identify individual vertices on the original straight strip. Vertical guides connect those same points to the displaced surface and leave the flat collision reference visible.",
+      "version": 2,
+      "fingerprint": "9bc4a6593128a89230223adb5d2801dfc28f06e15c4965979184bfbbeab26f2a",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Vertex offset raises the same set of points relative to the old bounds. The fence-post example explains why this cannot add mesh samples or automatically move collision geometry.",
+      "reason": "Returning vertex offset to zero collapses the guide lines. Raising it separates only the rendered vertices from the flat surface used for comparison.",
       "version": 1,
-      "fingerprint": "f8243546590aa641100f74ac18b1d0d09f3e7da99372f1e983475640a981e4f8",
+      "fingerprint": "76c2a3856addbaeafc64e637f27c42cee3c23ad9bb4a96007b32e8aa51831bde",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Changing phase reverses the sweep across the reed tips. At zero displacement the leading tips meet their red rest dots, and stronger wind leaves the roots fixed.",
-      "version": 1,
-      "fingerprint": "a14d0ac49f21ccdda52743f0b179f667f5548f61160b99e18e07bc8ed70d60c5",
+      "reason": "At zero tip motion the front row meets its red rest markers at both wind phases. Full motion shifts the tips across the markers while roots stay on the ledge. The vertex shader changes rendered world positions and leaves CPU geometry untouched.",
+      "version": 2,
+      "fingerprint": "6af3f2e95c9734f317cf45f72c93cd73c76d1c293989a7610936a39249099960",
       "reviewed": "2026-12-27"
     }
   }

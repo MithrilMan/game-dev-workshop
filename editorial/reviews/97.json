@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The gold normals stay attached to the original wave. The cyan tips match at zero detail and visibly diverge at full detail while the white bases and silhouette stay put.",
-      "version": 1,
-      "fingerprint": "668fff045ee9ea346488edcf922cc52b22f1058af3761491d3cc7451f0bcbfaf",
+      "reason": "Increasing detail swings individual cyan arrows away from gold references at the same white anchors. The underlying broad wave never changes height or outline.",
+      "version": 2,
+      "fingerprint": "5b74d199fa46cc483870ddfc7733e4e9dcb0fd9856c8f64a8e5b1a2e65fbac5c",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Verified both touch and Home/End at phone width. The detail control changes local direction on the same broad curve and reset brings the arrows back to partial tilt.",
+      "reason": "Increasing detail progressively reveals the difference between paired arrows. Their shared origins trace the same broad contour, isolating a shading change.",
       "version": 1,
-      "fingerprint": "f72c73a58b85adc98a9682a22e96e6b8ad948cca1089412f94f3f92e2e75e416",
+      "fingerprint": "34a2a1cd9a71a0a8f1753f435d4fdf525f7ed1e92b3cda691da2a287683c4298",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Removing the detail slope reveals the broad underlying highlight. Increasing frequency packs more glints into the same flat surface.",
-      "version": 1,
-      "fingerprint": "f90c59ce91e297a983f120eceafdd15eedcc82dde82611bf94a33022c55b519e",
+      "reason": "At zero fine slope both frequencies left the same broad highlight bands. Adding detail broke them into glints whose spacing tightened with frequency, inside the fixed rim. The model combines procedural slopes before normalization.",
+      "version": 2,
+      "fingerprint": "5e34057bf7b977174942186a19bfac838b95e350ef329dd545a1f1edf91ecfe9",
       "reviewed": "2026-12-27"
     }
   }

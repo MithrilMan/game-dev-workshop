@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At low variation the fine strands follow the three broad guides. Increasing frizz separates the tips without moving their roots.",
-      "version": 1,
-      "fingerprint": "2ac2db4be820abca0774bda6f2ccc937c6e9bda3720e1820cb856051d5cbe852",
+      "reason": "Three gold guide curves remain visible among the generated strands. Frizz spreads the lower tips while maintaining the roots and all three guide shapes.",
+      "version": 2,
+      "fingerprint": "56ed22dc7add00e0ae103301caa6d5f4e36e8cf698683969f5772b29b7101f4e",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Frizz alters the fine tips around a consistent guide shape. The chapter separates this variation in the groom from the filtering needed to display dense strands.",
+      "reason": "Frizz opens gaps between the lower strands while the gold guides retain their shape. The fixed roots isolate the variation applied to interpolated hairs.",
       "version": 1,
-      "fingerprint": "e89b0dd12570b47212975b75fcd7661ca004590ed6613bc42bb12331b77e24ff",
+      "fingerprint": "9d32fb803a38b74e60bdf857a8861f6b9a95588486595a6671c899d51ebb3ce4",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Comb sweeps all three gold guides and their fibers together. Higher frizz spreads the cyan tips out around the same guide shapes.",
-      "version": 1,
-      "fingerprint": "6d83e07e95e44bfa25902f9f481ff196794f9eb9db52feee0b619cb092bfbb58",
+      "reason": "Reversing the comb swings the three gold guide tips and the strands together. With the comb centered, increasing frizz breaks the smooth outline while the guide nodes stay fixed. These interpolated curves do not model hair scattering.",
+      "version": 2,
+      "fingerprint": "30ebf3b79035b7851dbdf45f74261159d2ea1e1ebe3c35f14c81d3db438bf9b9",
       "reviewed": "2026-12-27"
     }
   }

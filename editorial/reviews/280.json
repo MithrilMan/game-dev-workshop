@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Two violet endpoints frame an amber estimated pose. Its position follows the marker on the horizontal time arrow.",
-      "version": 1,
-      "fingerprint": "75814dfac2cb3e5fdf82bb25ad6a1eca3a84cf7a3a91bbc3e4bde195334cdcc1",
+      "reason": "Two violet positions anchor the interval. The amber reconstruction sits between them and moves to either endpoint, illustrating an intermediate view without another simulation update.",
+      "version": 2,
+      "fingerprint": "271a4d12d3ee90a3903fb38a53de41cc3b9f92d80a81a9f06cbbc1cc8ab86ce7",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Scrubbing between the rendered times moves the estimated pose under a constant-speed assumption. The two endpoint states stay fixed.",
+      "reason": "The time control positions the estimate between two unchanged poses. The stated constant-motion assumption explains why this interpolation adds no input sample.",
       "version": 1,
-      "fingerprint": "5fd5d5e5d5f0407fc1cecae38cbd380ee486e3c6f341a94d1fd44eb19002a76e",
+      "fingerprint": "3d011de15dba4793bafc944ad564ba5ab61610582ca292927e148ad28b97d55c",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Two ghost positions in the blend separate as travel increases. The motion-guided side places one car at the selected intermediate time.",
-      "version": 1,
-      "fingerprint": "49a45c1f67c71482d83412f4d24791b8ff8f547b05ae90a06f485655955af1fa",
+      "reason": "Midway through a long move the crossfade shows two cars while the right image keeps one. The two agree at the endpoints. Known layer motion replaces optical-flow estimation.",
+      "version": 2,
+      "fingerprint": "47a4de9a4a29ac6bb163d506fdc5afa8e862a76ffffe19012ed5f24fc092e3bd",
       "reviewed": "2026-12-27"
     }
   }

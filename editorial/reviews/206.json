@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Low mist starts beneath the trunks. At the top of the range the trees and crate sit under a veil that fades near the highest branches.",
-      "version": 1,
-      "fingerprint": "3bce1db874ed3f8966213e917c79da80117f023aa48e58163129b5745ae607ba",
+      "reason": "The low band first covers the feet of the trunks, then reaches toward the crowns while the upper sky remains clear. Height is visible against the fixed scenery.",
+      "version": 2,
+      "fingerprint": "5238e42abf9c07fdf853cbf2ae58532357dcf4ff1ebe3b43c28259e74f747479",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Raising Fog height takes the viewer from clear trunks to a veil near the treetops. The bridge example explains why actual visibility depends on the ray through that layer and on elevation.",
+      "reason": "Moving the soft band up a tree exposes the difference between mist at the trunk and clear air above. The caption identifies the simplified height profile.",
       "version": 1,
-      "fingerprint": "27694da770a82add04d09c959719d1090d067e2da3e119b6367e76c278680d3b",
+      "fingerprint": "c5bf8d03006a4f746ede934092b62c10245ea5e5054e92cf82b794431e4ccf5a",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Layer height altered the resized view, with low stone and the upper banner at different depths in the fog. The isolated transmission responds to camera changes.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "Raising the layer buried the lower paving before the arch disappeared. At the lowest layer the stone steps regained contrast. Isolate showed darker paths near the floor. No volumetric shadows are computed.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

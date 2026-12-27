@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Rounded segments follow a widening stance in both poses. The soft footprint separates into two patches below the feet.",
-      "version": 1,
-      "fingerprint": "efce38c35eaefb40e107ac9dcc0c23b8caa78dd0859d412357ebe2b18d11cb33",
+      "reason": "The feet stay on the ground as the capsule legs spread. A single merged patch becomes two separate shadows below them. The caption identifies the simplified footprint model.",
+      "version": 2,
+      "fingerprint": "2249cc551d84bea22b8abb26299896abffa56d88702aa7a8190e1c4381849be7",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The stance control moves the proxies and their approximate grounding together. The dark patches overlap at narrow spacing and separate without tracing clothing.",
+      "reason": "Raising foot spacing from 16 to 68 px separates the dark patches beneath the feet. The movement follows the leg proxies and the caption limits it to approximate grounding.",
       "version": 1,
-      "fingerprint": "b077cbe55061ea51bcae7f853a3a9bcba33dd1d5f760cb4bcaacc0ca17feefde",
+      "fingerprint": "980932182a5b1e565a4c9b448f553fea012f0b6e04b90f725c5ce2f31d1616d2",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "The grounding patches separate with the feet. Swinging arm capsules also moves their softer projected contribution. Clothing geometry is excluded.",
-      "version": 1,
-      "fingerprint": "9aec2421b4ff28a077ab87c99dc315396bd49391efc9748fdfcae8b6e1fa106e",
+      "reason": "Spreading the feet separated the contact patches. Raising the arms weakened the shadow under the wrist guides while foot positions stayed fixed. The grounding mask samples limb segments and uses a wider torso footprint, omitting the head.",
+      "version": 2,
+      "fingerprint": "42a661db8b539c79a472d2a080fe540263edad40cc317c4f8c26efe5e7e74ca6",
       "reviewed": "2026-12-27"
     }
   }

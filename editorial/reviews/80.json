@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At both ends of the camera orbit the green card is perpendicular to the viewing ray. The original crown does not rotate. The overhead view isolates orientation from image selection.",
-      "version": 1,
-      "fingerprint": "f2eca98ceab1c7535e6135fabf2d5eeef2e2363c51afc0758104c820509a5212",
+      "reason": "The camera crosses the bottom arc. The green card rotates with it and stays perpendicular to the gold sightline, unlike the stationary overhead branch pattern.",
+      "version": 2,
+      "fingerprint": "63d1abfe6700373e6e7ce9c0b9cfcd8549da5b698b50885e11c92f261606239f",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The camera moved from −56° to 56° with Home and End, rotating the card to face it while the crown stayed fixed. Reset returned to the intermediate view on both screen sizes.",
+      "reason": "Orbiting through the signed angles rotates the edge of the card with respect to the stationary crown. The overhead view makes the right angle to the sightline testable.",
       "version": 1,
-      "fingerprint": "042fbb681510144374f2f8ab867c85508f5c3e0f73d1a0047406572793a34707",
+      "fingerprint": "16acb433155f684ee5a12eb60274d8e2c186d99c8283d7b29985ce428ebf7a9c",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Turning the pair changes the visible ornaments on the solid tree. Reducing card alignment exposes a thin profile on the cutout. At full alignment its front stays visible.",
-      "version": 1,
-      "fingerprint": "c152c4e66ad59f85827487b983bb90e803858574297e0c6ebaa37b1020e310c2",
+      "reason": "The front views share two visible ornaments. Turning the mesh reveals other ornaments while the aligned card keeps the original pair. At 65° removing alignment narrows the card. Only one painted view is available.",
+      "version": 2,
+      "fingerprint": "4b06ee401a6a8b1e93bf50045dd6cbd85e8f4872cc2644e0eb65360a40fcc4fd",
       "reviewed": "2026-12-27"
     }
   }

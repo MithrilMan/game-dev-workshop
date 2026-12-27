@@ -1,6 +1,8 @@
 import { paths } from '../src/learning'
-import { lessons } from '../src/labs/registry'
-import { findExperiment, experiment } from '../src/temple/experiments'
+import assert from 'node:assert/strict'
+import { primaryStudy } from '../src/labs/studies'
+import { findExperiment, experiment, initial, parse, fragment } from '../src/temple/experiments'
+import { guidance } from '../src/temple/guidance'
 import { scenes } from '../src/worlds/lessons'
 import { coverage } from '../src/coverage'
 import { mkdirSync, writeFileSync } from 'node:fs'
@@ -29,7 +31,7 @@ export function exportCatalog(origin: string) {
         materialLab: !!surfaces[t.id],
         sceneLab: !!scenes[t.id],
         engineLab: !!findExperiment(t.id),
-        study: !!lessons[t.id],
+        study: !!primaryStudy(t.id),
         art: !!t.study,
         video: !!video[t.id],
       },
@@ -42,11 +44,23 @@ export function exportCatalog(origin: string) {
       v = video[t.id]
     const key = findExperiment(t.id)
     const lab = key && experiment(key)
+    const setup = key && initial(key, t.id)
+    if (setup && lab) {
+      // Native range inputs round off-step values. A saved lesson must reopen
+      // at exactly the same setting as the controls and the public catalog.
+      assert.deepEqual(parse(fragment(setup)), setup, 'Invalid studio preset for ' + t.title)
+      lab.axes.forEach(([, min, max, step], i) => {
+        assert.ok(setup.knobs[i] >= min && setup.knobs[i] <= max && step > 0, t.title)
+      })
+    }
+    const study = primaryStudy(t.id)
+    assert.notEqual(!!study, !!key, 'Missing primary example for ' + t.title)
+    for (const [, min, max, initial] of study?.controls ?? [])
+      assert.ok(min < max && min <= initial && initial <= max, t.title)
     const entry = {
-      study: lessons[t.id] && {
-        ...lessons[t.id],
-        linkKey: 'model',
-        controls: lessons[t.id].controls.map(([name, min, max, initial, unit]) => ({
+      study: study && {
+        ...study,
+        controls: study.controls.map(([name, min, max, initial, unit]) => ({
           name,
           min,
           max,
@@ -55,27 +69,33 @@ export function exportCatalog(origin: string) {
         })),
       },
       liveExample: origin + t.path + '#playground',
-      engineLab: lab && {
-        url: site + '/studio/#' + key,
-        title: lab.title,
-        method: lab.method,
-        exercise: lab.tryIt,
-        signal: lab.signal,
-        parameters: lab.axes.map(([name, min, max, step, initial, unit]) => ({
-          name,
-          min,
-          max,
-          step,
-          initial,
-          unit,
-        })),
-      },
+      engineLab: setup &&
+        lab && {
+          url: site + '/studio/#' + key + '?topic=' + t.id,
+          title: lab.title,
+          method: lab.method,
+          exercise: guidance[t.id]?.tryIt ?? lab.tryIt,
+          view: setup.view,
+          signal: lab.signal,
+          parameters: lab.axes.map(([name, min, max, step, , unit], i) => ({
+            name,
+            min,
+            max,
+            step,
+            initial: setup.knobs[i],
+            unit,
+          })),
+        },
       ...summary(t),
       explanation: t.guide,
       sections: t.chapters,
       example: t.use,
       limitation: t.limit,
-      diagram: p && { compare: p.labels, observation: p.caption, adjust: p.control },
+      diagram: p && {
+        compare: p.labels,
+        observation: p.caption,
+        adjust: p.control,
+      },
       lab: d && {
         observation: d.hint,
         method: d.method,
@@ -101,9 +121,17 @@ export function exportCatalog(origin: string) {
         linkKey: 'scene',
       },
       conceptArt: t.study
-        ? { caption: t.study, image: site + '/studies/' + t.id + '.webp', credit: 'OpenAI ImageGen' }
+        ? {
+            caption: t.study,
+            image: site + '/studies/' + t.id + '.webp',
+            credit: 'OpenAI ImageGen',
+          }
         : undefined,
-      video: v && { title: v[1], author: v[2], url: 'https://www.youtube.com/watch?v=' + v[0] },
+      video: v && {
+        title: v[1],
+        author: v[2],
+        url: 'https://www.youtube.com/watch?v=' + v[0],
+      },
       related: t.related.map((id) => ({
         id,
         title: entries[id - 1].title,
@@ -116,7 +144,11 @@ export function exportCatalog(origin: string) {
   }
   writeFileSync(
     'dist/api/catalog.json',
-    JSON.stringify({ version: 1, language: 'en', entries: entries.map(summary) }),
+    JSON.stringify({
+      version: 1,
+      language: 'en',
+      entries: entries.map(summary),
+    }),
   )
   writeFileSync(
     'dist/api/paths.json',

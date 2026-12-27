@@ -90,7 +90,7 @@ export function ocean({ root, a, b }: Study) {
     ),
   )
   mesh.rotation.set(-1.07, -0.13, 0.04)
-  mesh.scale.set(1, 0.88, 0.68)
+  mesh.scale.set(0.96, 0.76, 0.56)
   root.add(mesh)
   return '4,096 frequency bins · short-wave energy ' + pct(a / 100)
 }

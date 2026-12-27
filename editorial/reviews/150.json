@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero the white seam cuts across the cyan outer fold. At full correction it reaches that outline without moving either joint or changing the angle between the bones.",
-      "version": 1,
-      "fingerprint": "6cf1d04ac8bdcdc7e2782e403ee0b8a156ac2bbbddae19af015976af88b3ecb9",
+      "reason": "The white contour starts inside the cyan target. At maximum correction the two contours coincide while the elbow and wrist remain at their original coordinates.",
+      "version": 2,
+      "fingerprint": "287c503a055057b361c91cde21b3c30e4e309488611c5f775ebc951e72ebba75",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The Correction range changed the sleeve silhouette independently of the skeleton. Touch and keyboard reached both limits, and reset brought the seam back between the outlines.",
+      "reason": "With correction off, the bent sleeve caves in. Increasing the weight restores its outline at a constant pose, isolating the shape adjustment from the bend itself.",
       "version": 1,
-      "fingerprint": "c3f6d1a19d2461317a67bc6fac30c93ea3c51ab0760714ea4621f53d0d18fac6",
+      "fingerprint": "4aec3437d793bd5241bbd7aac55bfd4f4dc0bb8040c5096ed1a848c564e4d1ca",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "A shallow bend leaves both profiles almost identical. Near the upper bend limit the corrected sleeve gains width as the offset increases, with the same end fittings.",
-      "version": 1,
-      "fingerprint": "09dc393b526c447f908f4358e1bfe6cf85681ca4b792d98fd5952eef7377768b",
+      "reason": "At 108° the white gauges show 59% of rest width on both sleeves without correction. Full correction restores the right gauge to 100% without shifting its wrist. At zero bend both gauges match. The offset only targets the section.",
+      "version": 2,
+      "fingerprint": "3106fdc899497fb64e14a993a6662f50d33940028484a3944ce0b4b3d1d9f97d",
       "reviewed": "2026-12-27"
     }
   }

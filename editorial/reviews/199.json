@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At minimum separation the colored disks coincide. At maximum separation two distinct centers reveal additional area with a narrow shared lens.",
-      "version": 1,
-      "fingerprint": "59db0dfd9f8bb7771017e31476e83db6448543d737cb8eefad7b4ce750301fdd",
+      "reason": "Coincident scout disks reveal one disk of terrain, the thin overlapping lens gives just under two, and separated scouts give twice the area. The common fill counts the overlap once.",
+      "version": 2,
+      "fingerprint": "796c1560e0272fcf8f5d49731c6aa03c30cdb04bace967750c14adb0b46f6901",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Adding the observer changed 364 visible cells to 729 while remembered coverage stayed at 955. The second lit area appeared beyond the wall.",
+      "reason": "Separating the scouts grows the union until the circles stop overlapping. Removing an observer in the grid view reduces visible cells while the explored total remains.",
       "version": 1,
-      "fingerprint": "f3d0b97e0119c8ad065de6b4482d8b81c461d1ae364cb86ef119fd3d29e84c34",
+      "fingerprint": "b004007c75943d5faa3c68c020517bb3e5152d18394656d3907c97177228f62c",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Crossing the wall changes the orange-only and white shared cells. Zero range removes the second scout contribution while the original cyan field remains.",
-      "version": 1,
-      "fingerprint": "ce7b3c5928abad0bb9f9fa3365d0991a4e4c8090f661e5f99b96edd2f765b2df",
+      "reason": "At 158 cm range, crossing from −1 to +1 cm changes overlap from 69 white cells to one because the wall separates the scouts. At exactly zero the wall blocks the amber scout. With range zero only the cyan mask remains. There is no exploration memory.",
+      "version": 2,
+      "fingerprint": "6cf9259d4d3fe3ce42eab089563da7d2bcec0d437f29ed9e42b506772b69d6de",
       "reviewed": "2026-12-27"
     }
   }

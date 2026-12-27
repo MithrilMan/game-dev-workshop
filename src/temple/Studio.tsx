@@ -1,3 +1,4 @@
+import { guidance } from './guidance'
 import { Divider } from './Divider'
 import { settingsHash } from '../settings'
 import { useState, useRef, useEffect } from 'react'
@@ -36,11 +37,13 @@ export function StudioLink({ id }: { id?: number }) {
   const key = id && findExperiment(id)
   if (id && !key) return null
   return (
-    <a className="studioLink" href={studioPath + (key ? '#' + key : '')}>
+    <a className="studioLink" href={studioPath + (key ? '#' + key + '?topic=' + id : '')}>
       <Box />
       <span>
         <strong>3D studio</strong>{' '}
-        {key ? experiment(key).question : 'Explore The Sunken Temple and browse every technique'}
+        {key && id
+          ? (guidance[id]?.question ?? experiment(key).question)
+          : 'Explore The Sunken Temple and browse every technique'}
       </span>
       <ArrowUpRight />
     </a>
@@ -48,26 +51,34 @@ export function StudioLink({ id }: { id?: number }) {
 }
 
 function format(key: Key, i: number, n: number) {
+  if (key === 'fresnel' && i === 0)
+    return n.toFixed(2) + ' · F₀ ' + (100 * ((n - 1) / (n + 1)) ** 2).toFixed(1) + '%'
   if (key === 'resolution' && i === 1) return n ? 'On' : 'Off'
   if (key === 'shadow' && i === 1) return 2 ** n + ' × ' + 2 ** n
   return n + experiment(key).axes[i][5]
+}
+const comparisons: Partial<Record<Key, string>> = {
+  metal: 'Original / Adjusted',
+  resolution: 'Full / Scaled',
+  cel: 'Smooth / Stepped',
+  sunlight: 'Sky / Sky + sun',
+  exposure: 'Clipped / Mapped',
+  depth: 'Linear / Perspective',
+  bokeh: 'Points / Aperture',
+  penumbra: 'Point / Disk',
+  prepass: 'Lines / Depth first',
+  fresnel: 'Fixed / Fresnel',
+  customDepth: 'Scene depth / Selected depth',
+  emissive: 'No emission / Emission',
 }
 function describe({ key, view }: Setup) {
   switch (view) {
     case 'Scene':
       return key === 'depth' ? 'Perspective depth' : experiment(key).title
     case 'Compare':
-      return key === 'metal'
-        ? 'Original / Adjusted'
-        : key === 'resolution'
-          ? 'Full / Scaled'
-          : key === 'cel'
-            ? 'Lit / Cel'
-            : key === 'exposure'
-              ? 'Clipped / Mapped'
-              : key === 'depth'
-                ? 'Linear / Perspective'
-                : 'Off / On'
+      return comparisons[key] ?? 'Off / On'
+    case 'Light map':
+      return 'Sun depth · bright is near'
     case 'Isolate':
       return experiment(key).signal
     case 'Depth':
@@ -78,14 +89,32 @@ function describe({ key, view }: Setup) {
       return 'Mesh topology'
   }
 }
-export function Studio({ notify, embedded }: { notify: (s: string) => void; embedded?: Key }) {
-  const [setup, set] = useState(() => initial(embedded ?? 'focus'))
+export function Studio({
+  notify,
+  embedded,
+  topic,
+}: {
+  topic?: number
+  notify: (s: string) => void
+  embedded?: Key
+}) {
+  const [setup, set] = useState(() => initial(embedded ?? 'focus', topic))
   const [playing, play] = useState(false)
   const [large, expand] = useState(false)
   const { key, knobs, view, split } = setup
   const info = experiment(key)
+  const guide = setup.topic ? guidance[setup.topic] : undefined
+  const hint =
+    view === 'Light map'
+      ? 'Turn Sun azimuth or lower Map level. Each square stores a surface seen by the sun. The camera and filter do not change this map. Switch to Scene to see where those samples land.'
+      : (guide?.tryIt ?? info.tryIt)
   const { canvas, engine, stats, failed } = useEngine(setup, playing)
-  const pointer = useRef<{ x: number; y: number; pose: number[]; drag: boolean } | null>(null)
+  const pointer = useRef<{
+    x: number
+    y: number
+    pose: number[]
+    drag: boolean
+  } | null>(null)
   const [link, setLink] = useState('')
   const expandButton = useRef<HTMLButtonElement>(null)
   const viewport = useRef<HTMLDivElement>(null)
@@ -93,7 +122,7 @@ export function Studio({ notify, embedded }: { notify: (s: string) => void; embe
     function sync() {
       if (embedded) {
         const hash = new URLSearchParams(location.hash.slice(1)).get('temple')
-        if (hash?.startsWith('#' + embedded + '?')) set(parse(hash))
+        if (hash?.startsWith('#' + embedded + '?')) set({ ...parse(hash), topic })
       } else set(parse(location.hash))
       setLink('')
     }
@@ -108,7 +137,7 @@ export function Studio({ notify, embedded }: { notify: (s: string) => void; embe
       window.removeEventListener('hashchange', sync)
       window.removeEventListener('keydown', escape)
     }
-  }, [embedded])
+  }, [embedded, topic])
   useEffect(() => {
     if (!large) return
     const before = document.body.style.overflow
@@ -151,7 +180,7 @@ export function Studio({ notify, embedded }: { notify: (s: string) => void; embe
       setLink(target)
     }
   }
-  const debug = views.indexOf(view) >= 3
+  const debug = ['Depth', 'Normals', 'Wireframe'].includes(view)
   return (
     <div
       className={embedded ? 'studio inlineStudio' : 'studio'}
@@ -175,9 +204,10 @@ export function Studio({ notify, embedded }: { notify: (s: string) => void; embe
         <div className="toolrow">
           <button
             onClick={() => {
-              set(initial(key))
+              set(initial(key, setup.topic))
               setLink('')
-              if (!embedded) history.replaceState(null, '', '#' + key)
+              if (!embedded)
+                history.replaceState(null, '', setup.topic ? fragment(initial(key, setup.topic)) : '#' + key)
             }}
           >
             <RotateCcw /> Reset
@@ -256,11 +286,18 @@ export function Studio({ notify, embedded }: { notify: (s: string) => void; embe
           }}
         >
           <div className="displays" role="group" aria-label="Render view">
-            {views.map((v) => (
-              <button key={v} disabled={failed} aria-pressed={view === v} onClick={() => change({ view: v })}>
-                {v}
-              </button>
-            ))}
+            {views
+              .filter((v) => v !== 'Light map' || key === 'shadow')
+              .map((v) => (
+                <button
+                  key={v}
+                  disabled={failed}
+                  aria-pressed={view === v}
+                  onClick={() => change({ view: v })}
+                >
+                  {v}
+                </button>
+              ))}
             <button
               ref={expandButton}
               aria-label={large ? 'Exit expanded view' : 'Expand view'}
@@ -269,16 +306,21 @@ export function Studio({ notify, embedded }: { notify: (s: string) => void; embe
               {large ? <Minimize2 /> : <Maximize2 />}
             </button>
           </div>
-          <div className="stage">
+          <div className={view === 'Light map' ? 'stage lightMap' : 'stage'}>
             <canvas
-              tabIndex={failed ? -1 : 0}
+              tabIndex={failed || view === 'Light map' ? -1 : 0}
               ref={canvas}
               aria-label="Temple viewport. Arrow keys orbit, plus and minus zoom. W and S raise and lower the target."
               aria-describedby="hint"
               onPointerDown={(e) => {
-                if (!e.isPrimary || e.button !== 0) return
+                if (view === 'Light map' || !e.isPrimary || e.button !== 0) return
                 e.currentTarget.setPointerCapture(e.pointerId)
-                pointer.current = { x: e.clientX, y: e.clientY, pose: setup.camera, drag: false }
+                pointer.current = {
+                  x: e.clientX,
+                  y: e.clientY,
+                  pose: setup.camera,
+                  drag: false,
+                }
               }}
               onPointerMove={(e) => {
                 const start = pointer.current
@@ -336,17 +378,20 @@ export function Studio({ notify, embedded }: { notify: (s: string) => void; embe
                     ? ' · ' + Math.round(stats.w * knobs[0]) + ' × ' + Math.round(stats.h * knobs[0])
                     : ''}
                 </span>
+                {key === 'depth' && !debug && <span className="centerTarget" aria-hidden="true" />}
                 {view === 'Compare' && (
                   <Divider value={split} move={(n) => change({ split: n })} labels={describe(setup)} />
                 )}
-                <div className="zoom">
-                  <button aria-label="Zoom out" onClick={() => move(0, 0, 0.6)}>
-                    <Minus />
-                  </button>
-                  <button aria-label="Zoom in" onClick={() => move(0, 0, -0.6)}>
-                    <Plus />
-                  </button>
-                </div>
+                {view !== 'Light map' && (
+                  <div className={key === 'sight' || key === 'lineOfSight' ? 'zoom elevated' : 'zoom'}>
+                    <button aria-label="Zoom out" onClick={() => move(0, 0, 0.6)}>
+                      <Minus />
+                    </button>
+                    <button aria-label="Zoom in" onClick={() => move(0, 0, -0.6)}>
+                      <Plus />
+                    </button>
+                  </div>
+                )}
                 {key === 'sparks' && (
                   <button className="timeline" onClick={() => play(!playing)}>
                     {playing ? <Pause /> : <Play />}
@@ -357,26 +402,38 @@ export function Studio({ notify, embedded }: { notify: (s: string) => void; embe
             )}
             {(!stats || failed) && (
               <div
-                className="poster"
+                className={failed ? 'poster still' : 'poster'}
                 role="status"
-                style={{ backgroundImage: 'url(' + base + '/art/far-1000.webp)' }}
+                style={{
+                  backgroundImage: failed
+                    ? 'url(' + base + '/studies/' + (setup.topic ?? info.terms[0]) + '.webp)'
+                    : 'url(' + base + '/art/far-1000.webp)',
+                }}
               >
-                <span>
-                  {failed
-                    ? 'Still preview · Live rendering unavailable. Check WebGL 2 and reload, or use the linked lesson below.'
-                    : 'Loading temple geometry…'}
-                </span>
+                <span>{failed ? 'Illustration · Live view unavailable' : 'Loading temple geometry…'}</span>
               </div>
             )}
           </div>
           <div className="telemetry">
             <span>
               <Move3d />{' '}
-              {view === 'Compare' ? 'Drag the line to compare · Drag elsewhere to orbit' : 'Drag to orbit'}{' '}
-              {key === 'focus' && !debug ? '· Tap to focus' : ''}
+              {failed
+                ? 'Check WebGL 2 or continue with the illustrated lesson.'
+                : view === 'Light map'
+                  ? 'Light viewpoint · use Sun azimuth'
+                  : view === 'Compare'
+                    ? 'Drag the line to compare · Drag elsewhere to orbit'
+                    : 'Drag to orbit'}{' '}
+              {!failed && key === 'focus' && !debug ? '· Tap to focus' : ''}
             </span>
+            {key === 'depth' && !failed && stats?.center && !debug && (
+              <code className="depthReadout">
+                Center ray · {stats.center.toFixed(2)} m · projected depth{' '}
+                {((knobs[2] / (knobs[2] - knobs[0])) * (1 - knobs[0] / stats.center)).toFixed(4)}
+              </code>
+            )}
             {stats && !failed && (
-              <code>
+              <code className={['sparks', 'exposure'].includes(key) ? 'signalStats' : undefined}>
                 {key === 'sparks'
                   ? stats.live + ' sparks'
                   : stats.triangles.toLocaleString('en-US') + ' triangles'}{' '}
@@ -389,7 +446,7 @@ export function Studio({ notify, embedded }: { notify: (s: string) => void; embe
           <div className="eyebrow">
             {info.group} / {info.title}
           </div>
-          <h2>{info.question}</h2>
+          <h2>{guide?.question ?? info.question}</h2>
           {debug && (
             <button className="returnToScene" onClick={() => change({ view: 'Scene' })}>
               Return to the effect →
@@ -403,6 +460,7 @@ export function Studio({ notify, embedded }: { notify: (s: string) => void; embe
                 </span>
                 <input
                   type="range"
+                  disabled={view === 'Light map' && i === 2}
                   aria-label={label}
                   aria-valuetext={format(key, i, knobs[i])}
                   min={min}
@@ -414,7 +472,7 @@ export function Studio({ notify, embedded }: { notify: (s: string) => void; embe
               </label>
             ))}
           </fieldset>
-          <p id="hint">{info.tryIt}</p>
+          <p id="hint">{hint}</p>
         </div>
       </div>
       {embedded ? (

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The uniform triangular reference contrasts with finer subdivision on the near side and coarser patches on the far side.",
-      "version": 1,
-      "fingerprint": "74a3bcbdf0f8245acc9f575e4fa87c840dfd2bb8a6a4671480463be248c098be",
+      "reason": "Against uniform subdivision, the nearby cyan region refines before the farther purple one. The local contrast illustrates a detail budget applied to parts of a mesh.",
+      "version": 2,
+      "fingerprint": "626a1331057e83ef45c6535ff196c765005da08864826cfe8df67bf5e8a614d0",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing projected detail demand refines near regions first. The discrete subdivisions illustrate scale selection rather than engine cluster counts.",
+      "reason": "Increasing demand refines the near side first and then the distant side. The caption limits the demonstration to local detail choice and excludes streaming and culling.",
       "version": 1,
-      "fingerprint": "cd1b9246b603c84011fedf0712838481a04d8e5e4c74d112f5f555b393a13b31",
+      "fingerprint": "3af8acbd97bef265d8f9e6e3cdb4e40e3e7ccf23e4e9c9aff8419a883cf60617",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "The fine triangles follow the priority point across the cliff while unrelated patches remain coarse. The budget limits the refined area.",
-      "version": 1,
-      "fingerprint": "bc4113732610b6507c3fe44afb8c1ecc89b3dfcd9f86bfecb785f6ffd46f1d4f",
+      "reason": "The gold focus selects fine teal patches. Reducing the budget to zero leaves coarse facets and full budget covers the cliff. Both densities sample the same surface function. This omits streaming and seam repair.",
+      "version": 2,
+      "fingerprint": "bbfb4e08e1e5c6fdbe1253220fa4330f460ed4da520b6816294782e722c1a1d2",
       "reviewed": "2026-12-27"
     }
   }

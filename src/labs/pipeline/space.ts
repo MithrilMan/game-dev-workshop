@@ -56,16 +56,37 @@ export function inspect({ root, id, a, b }: Study) {
       root.add(light)
       ball(root, light.position, 0.076, color)
     }
-    return '7 columns × ' + a + ' lights · ' + 7 * a + ' candidate pairs'
+    return '7 columns × ' + a + (a === 1 ? ' light · ' : ' lights · ') + 7 * a + ' candidate pairs'
   }
   if (id === 247) {
+    // Encode the visible hemisphere once for both the inspection and lighting passes.
+    const size = 256
+    const pixels = new Uint8Array(size * size * 4)
+    for (let j = 0; j < size; j++)
+      for (let i = 0; i < size; i++) {
+        const x = (2 * i + 1) / size - 1,
+          y = (2 * j + 1) / size - 1
+        const z2 = 1 - x * x - y * y
+        if (z2 >= 0)
+          pixels.set([127.5 * (1 + x), 127.5 * (1 + y), 127.5 * (1 + Math.sqrt(z2)), 255], 4 * (i + j * size))
+      }
+    const buffer = new T.DataTexture(pixels, size, size)
+    buffer.needsUpdate = true
     for (const sign of [-1, 1]) {
       const shader = new T.ShaderMaterial({
-        uniforms: { lights: { value: a }, shift: { value: b * 0.04 - 2 }, raw: { value: sign < 0 } },
+        uniforms: {
+          normals: { value: buffer },
+          lights: { value: a },
+          shift: { value: b * 0.04 - 2 },
+          raw: { value: sign < 0 },
+        },
         vertexShader:
-          'varying vec3 n;void main(){n=normalMatrix*normal;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
-        fragmentShader: `varying vec3 n;uniform float lights,shift;uniform bool raw;
-     void main(){vec3 normal=normalize(n),color=vec3(.03,.07,.15);
+          'varying vec2 p;void main(){p=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+        fragmentShader: `varying vec2 p;uniform sampler2D normals;uniform float lights,shift;uniform bool raw;
+     void main(){
+     vec4 stored=texture2D(normals,p);
+     if(stored.a<.5)discard;
+     vec3 normal=normalize(stored.rgb*2.-1.),color=vec3(.03,.07,.15);
      for(int i=0;i<6;i++){
       if(float(i)>=lights)break;
       float w=float(i)*2.399+shift;
@@ -75,11 +96,11 @@ export function inspect({ root, id, a, b }: Study) {
      }
      gl_FragColor=vec4(raw?normal*.5+.5:color,1.);}`,
       })
-      const sphere = new T.Mesh(new T.SphereGeometry(1.11, 64, 32), shader)
+      const sphere = new T.Mesh(new T.PlaneGeometry(2.22, 2.22), shader)
       sphere.position.x = sign * 1.55
       root.add(sphere)
     }
-    return 'View normals  /  ' + a + ' accumulated lights'
+    return 'Normal buffer / Accumulated lights × ' + a
   }
   if (id === 248) {
     let active = 0
@@ -157,7 +178,7 @@ export function inspect({ root, id, a, b }: Study) {
       ray.origin.copy(hit).addScaledVector(ray.direction, 0.001)
       hits++
     }
-    return hits + ' intersections · Gold path / Cyan normals'
+    return 'Intersections ' + hits + ' · Gold path / Cyan normals'
   }
   if (id === 251) {
     let hit = 0
@@ -173,7 +194,7 @@ export function inspect({ root, id, a, b }: Study) {
       const y = -1.47 + (k > 23 && k < 28 ? 2.08 : k > 42 && k < 52 ? 1.18 : 0.57) + 0.1 * Math.cos(k * 0.83)
       const crossed = pt.y < y && pt.y > y - 0.36
       if (!hit && crossed) hit = i
-      ball(root, pt, 0.052, hit === i && hit ? coral : hit ? steel : cyan)
+      ball(root, pt, hit === i && hit ? 0.105 : 0.052, hit === i && hit ? coral : hit ? steel : cyan)
     }
     return hit ? 'First accepted hit · step ' + hit : 'No sample inside the surface band'
   }

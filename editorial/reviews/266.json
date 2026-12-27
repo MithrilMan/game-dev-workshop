@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The spatial chain has no history block. The temporal chain shows the reactive input and an amber versus cyan contribution strip.",
-      "version": 1,
-      "fingerprint": "368ea339a6c846ec649303971a81b500ae33f2e36ac780894b37aba8d8b7c567",
+      "reason": "The single-frame branch has no path for previous data. On the temporal side the amber share of the blend shrinks as the cyan current sample gains influence.",
+      "version": 2,
+      "fingerprint": "be4a71fcdd93b40bb6c99af06d8b07abc116e4bcaa63697f4ff2228444feefee",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing the reactive mask reduces the illustrated history share until only current samples remain. The unchanged spatial path gives a direct comparison.",
+      "reason": "A stronger reactive mask trades retained history for current color. The unchanged spatial path and illustrative blend weights clarify which method can use that control.",
       "version": 1,
-      "fingerprint": "97f10d22f6ab6b4aa0cbfb6b0fdd212413207a36e19e4623f9a33ff5b6024bbd",
+      "fingerprint": "e981b97ad1f6f5890784f8feb4afd996f6dc5a1998118adbb20d280efb737552",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Rejecting history at the bright exhaust removes its old trail while the body retains detail. The model isolates the reactive mask.",
-      "version": 1,
-      "fingerprint": "4b81251e3834170c81feb5fb41db108e1589aa7996dd621bbafa57d1fc894c47",
+      "reason": "The left pane retains the old blue plume. Rejection removes it on the right and strengthens the current exhaust without moving the bumper. The mask is procedural and no FSR library runs.",
+      "version": 2,
+      "fingerprint": "a6f9705e180bc5217c96eaaaf45bee6fbcea919992205c850be7a4ddcd74eeb0",
       "reviewed": "2026-12-27"
     }
   }

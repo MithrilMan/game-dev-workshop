@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero speed the ball is a single disk. At high speed a horizontal trail appears only behind it while the tree edges remain sharp.",
-      "version": 1,
-      "fingerprint": "cd36f9d4897d87a82e82d6483b408d98927eded159d23c822a533931e6d9fa18",
+      "reason": "Only the moving ball spreads into a directional streak against fixed trees. At maximum speed its contribution extends over 102 px and dims over that distance.",
+      "version": 2,
+      "fingerprint": "a0c6c1182d08c2e90cf21b6c1287a8552cc4d8e2cbd4a89ebb0ca1d120a041c0",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Object speed lengthens the ball trail without blurring the trees. The wheel example identifies why the straight streak is only a local approximation for rotation.",
+      "reason": "Changing speed varies travel per exposure. The ball grows fainter along a longer path while stationary features stay aligned in the 18-sample blend.",
       "version": 1,
-      "fingerprint": "806442dc86e2875a67c8230da81e92d42f3aa1484424c3541f8a9c566cfe3ccb",
+      "fingerprint": "fe502371f66fede5d97afbb9392d3a89ac5c6779e3d96446f824248dccc4880a",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Car positions spread over intact lane markings. Cutting the shutter interval restores one silhouette even with substantial travel.",
-      "version": 1,
-      "fingerprint": "3bf6a8af50ed88cc32c56cfe144be993a3c7543e61dd4f53637bd0c647272b3f",
+      "reason": "The road markings remain sharp while the rear lamps stretch as travel or shutter increases. Either zero freezes the car. Only the car layer moves during the sampled interval.",
+      "version": 2,
+      "fingerprint": "4bd5ac21b29e30227ea9b3fde714c0ea551297c5442f1f9152a8a16a6dcc1a77",
       "reviewed": "2026-12-27"
     }
   }

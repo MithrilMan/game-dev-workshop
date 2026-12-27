@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "White arcs cover broad crests at low threshold and contract to short marks around the same peaks at the high end.",
-      "version": 1,
-      "fingerprint": "7cae41457060680e47a430e86ad20c9d8067741122e8704ba8e0ca83e237c5d3",
+      "reason": "White streaks shrink from broad arcs to short marks near the tops of the same crests. The wave shapes remain stationary while the cutoff changes.",
+      "version": 2,
+      "fingerprint": "d53364306d1d61ebba346854bc4edf2d1cb89fc5596f80ff555cde31201f7aa1",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing Threshold contracts the white arcs toward the wave tips. The chapter explains where this height test misses a breaking crest in a larger trough.",
+      "reason": "A higher cutoff leaves only short white marks near the tops of the waves. Holding the crest shapes fixed isolates the threshold operation.",
       "version": 1,
-      "fingerprint": "3f0c6f64fdfc2621ebcc65fe76df45f4183107444561379e97da2a92283fa986",
+      "fingerprint": "8ed870cabe11b8179a0d5a9b99f1e8542ac2d6e217962fdd7e31651462770513",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Raising the crest threshold contracts the foam into isolated patches. Phase moves those patches with the crests. Height alone cannot identify breaking water.",
-      "version": 1,
-      "fingerprint": "313fe26a0a06fc9d008bff09e7d7f98ced927248e706b27d44feca222e227bae",
+      "reason": "Raising the threshold removed foam from the lower blue regions and finally the crest tips. Changing phase shifted the remaining white patches with the high points. The mask uses wave height and noise as a breaking proxy.",
+      "version": 2,
+      "fingerprint": "bb4a913286c0515f75b7cc950f2cf7013fb5eeca7deba713838decb07148ae83",
       "reviewed": "2026-12-27"
     }
   }

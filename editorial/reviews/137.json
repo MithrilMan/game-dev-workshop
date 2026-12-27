@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The same roof spans a row of clearance samples and a second row of upward visibility probes. The wall still limits the first circle.",
-      "version": 1,
-      "fingerprint": "828825e84cffc079a5d6fe752e09e2e72ceb632c0d84f8f2097846c3c79f14f4",
+      "reason": "The nearest surface changes from the floor to the advancing roof. At the default extension the gap falls to 28 against the sample radius of 35. The sample overlaps the roof while its center ray still clears it.",
+      "version": 2,
+      "fingerprint": "008c96a03bc466af4a9f0d720dde153bec094df1302a2b76d6f0586fe989c6b6",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Extending the overhang reduces local clearance before the corresponding vertical path closes. These probes illustrate the distance signal used by wider cone tests.",
+      "reason": "At the reset position the 35 px sample overlaps the roof while its vertical center line still clears the edge. Extending farther closes that line too. The caption describes the extra samples a full estimate needs.",
       "version": 1,
-      "fingerprint": "1e1a4dea52ebd3c7c258e99e8eee00083eff3e6e430b05f4b4e4b68ec57fc841",
+      "fingerprint": "4dbac4b923c374789bf09a04027c38f669b14ea5be847e27003f0c18dd981f6d",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Extending the overhang reduces safe radii near its underside. Larger requested probes turn red where the clearance to the nearest slab or wall is insufficient.",
-      "version": 1,
-      "fingerprint": "096ad3cbfb9849edb76746fd2fb07433a8e5110719f04b34b76f8f4f349dbb3f",
+      "reason": "Extending the slab restricted the probes underneath it. Enlarging their requested radius exposed a gap between the pale request rings and the smaller red shells. This tests local box clearance without a full occlusion integral.",
+      "version": 2,
+      "fingerprint": "da4b53f82fdfff8c7394cb633449dc5a28a8cc1d0666ca611fdd04c3f583ffee",
       "reviewed": "2026-12-27"
     }
   }

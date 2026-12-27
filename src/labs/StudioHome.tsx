@@ -63,7 +63,7 @@ export function StudioHome({ notify }: { notify: (s: string) => void }) {
           <a href={term(id).path}>
             Read the lesson <ArrowUpRight />
           </a>
-          {key ? <Studio embedded={key} notify={notify} /> : <Bench id={id} />}
+          {key ? <Studio topic={id} embedded={key} notify={notify} /> : <Bench id={id} />}
         </div>
       )}
     </>

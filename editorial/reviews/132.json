@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The highlighted camera route reaches a floor point, a wall point and then the light. Fainter paths vary their wall contacts while passing through the same floor point. The caption separates path geometry from radiance.",
-      "version": 1,
-      "fingerprint": "093b63b02ff44e90d804792d164e8df9852855ec6047d2c7077f0addc5b76588",
+      "reason": "Camera, floor, wall and lamp labels match the highlighted path in order. Additional routes share the floor pixel and vary the wall hit. The caption limits the example to geometry.",
+      "version": 2,
+      "fingerprint": "4843a76f77adacaafefc1b6a4306babcd0fe636a895fa9a191b1f0b1afb969d7",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "On the 320 px plate the path count moved from 2 to 14 by touch and keyboard. The additional routes appeared behind the highlighted path and reset restored the intermediate bundle.",
+      "reason": "Adding paths fills in alternative wall contacts between the same floor point and lamp. The colored path remains traceable and the caption limits the example to successful paths without radiance integration.",
       "version": 1,
-      "fingerprint": "04051ce815079f07f024a799969a69401da6703090302d9b2651d0fa23e0f30e",
+      "fingerprint": "0914d42911f9a16fbf244ad31d7d231f5ce0bb3f4b619a754b9e2528970633c7",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At one hit only the emissive ceiling is visible. Deeper paths reveal the box and sphere. More paths reduce the grain at fixed depth. Samples restart after each adjustment.",
-      "version": 1,
-      "fingerprint": "c05c7f861537e866555b1fb9e571d49ca26ebfcaa491a8754f16b8427fe323ea",
+      "reason": "One allowed hit showed only the ceiling. At two hits the walls and floor appeared, and later hits filled the underside of the sphere. Increasing paths reduced grain at fixed depth. The GPU tracer follows diffuse paths in an open box.",
+      "version": 2,
+      "fingerprint": "902c7753d44df790b997a1915f16821bd1b10621a6fcf57b748bca2429440fc5",
       "reviewed": "2026-12-27"
     }
   }

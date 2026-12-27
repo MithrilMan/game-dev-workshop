@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The same arrangement of soft disks becomes triangles at the low end and many-sided polygons at the high end. The larger teal and amber patches make the count legible.",
-      "version": 1,
-      "fingerprint": "1e8ad27ebaef8d42fbba6fdf8209e90a11e2e3ccbe41056111c9566a7f1ca3b2",
+      "reason": "The aperture and three defocused lamps share the same blade count. Five and seven blades produce matching pentagons and heptagons alongside the circular reference.",
+      "version": 2,
+      "fingerprint": "c09fe7790f6617ea60835ce45fc2af3419bb3de24ed4afd29d03a7f6b15d21fe",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Stepping Blade count through the range reveals discrete changes from triangles to nearly round polygons. The caption asks readers to count corners and the chapter separates straight blades from brightness and lens-edge clipping.",
+      "reason": "Blade count advances an integer at a time. Counting the edges of one lamp against the opening works from the triangle to the nearly circular nine-sided aperture.",
       "version": 1,
-      "fingerprint": "232c5b89fc9b3221383007dc440f59c2b29cab2072f12d074de267efa2544ec2",
+      "fingerprint": "af189d7b8206f9acdfe8d3f8bd398093a149a8f3e514a81250749b15a2956f15",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "The aperture control still changed the spread of defocused highlights after resizing. The isolated radius image shows where the single-layer gather can cross an edge.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "Moving focus from 4 to 12 meters exchanged blue and amber footprints. At constant aperture three blades made triangles and twelve made nearly round disks. Closing the aperture returned both rows to points. The test lights are placed in camera space.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

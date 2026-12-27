@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The upright tree, horizontal mirror and inverted tree provide a fixed reference for the widening gap between figure and reflection.",
-      "version": 1,
-      "fingerprint": "da81adabe341ef93b15c1ada94ff5a57696d64b7222d4906e8211ded46b6308e",
+      "reason": "The reflected actor moves down as the visible actor rises. The two trees keep touching the fixed blue plane, isolating the equal and opposite displacement of the jumper.",
+      "version": 2,
+      "fingerprint": "2aaccb2d02588a306bd0431b02e6af195cd1dcf66c0c9ae2ba315ada6f71a38c",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Raising the figure sends its reflected image down by the same amount. The side view illustrates a planar mirror and excludes waves.",
+      "reason": "Jump height controls the gap on both sides of the plane. The reflected feet move away below by the same amount, consistent with the ideal flat mirror in the caption.",
       "version": 1,
-      "fingerprint": "d2bf4f74a7105835dfc3feef469103dea5019eee0cd53c95821569241b4a5b15",
+      "fingerprint": "10e9d62f0c3dacfaed2e5b5501a90d810cdebbc846bc027e36caa861deb03e54",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "The glider’s twin descends as the glider rises. Opposite bank angles keep their wingtips equidistant from the mirror. This uses a reflected mesh copy.",
-      "version": 1,
-      "fingerprint": "c4b4034726bd0242a7ff343880873af5b6636d80150b40792b2c9781ea2ff1c7",
+      "reason": "Banking from −25° to +25° exchanged the wingtip nearest the mirror. Both dashed guides stayed bisected as altitude changed. The glider uses a mirrored transform, without a second camera render.",
+      "version": 2,
+      "fingerprint": "cda3f0eaf1b31d62813fcaa8d1d0fe00626dff6fc5bbaf4f1b3444d0ba29cf0b",
       "reviewed": "2026-12-27"
     }
   }

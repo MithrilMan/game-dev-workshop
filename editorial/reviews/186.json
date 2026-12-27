@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Each dark interval on the texture aligns with a wider gap in the floor lighting. The unrestricted beam provides a fixed reference.",
-      "version": 1,
-      "fingerprint": "41e687da89d5825260af9dfb781f7b825bdb8f722930b1853072d0261f1ad5d7",
+      "reason": "One dark bar projects one wide gap onto the floor. Increasing to nine bars resolves nine corresponding gaps while the unobstructed beam spans the original floor width.",
+      "version": 2,
+      "fingerprint": "e1cb00bf2fc9a497f75b8487074c359951c39bc2fce0088a75556e14e18fc00d",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing the number of bars subdivides the same lit footprint into finer projected bands. Their width doubles between mask and floor in this geometry.",
+      "reason": "The bar count selects one to nine interruptions in the projected light. Each floor gap is broader than its source bar, matching the widening beam.",
       "version": 1,
-      "fingerprint": "b11376c1a556a6ae7b30cf92ee3b6de614b17b38f32a245d0c0230d4550911d5",
+      "fingerprint": "38027deb735ebc59cf142b5e77c9c360cfa169982f5e8e761765ecd06ee52ad5",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "The projected grate and its corner swatch acquire more stripes together. Rotating the cookie changes the slope of the bands on both the back wall and protruding piers.",
-      "version": 1,
-      "fingerprint": "69f907adcef6b078879355becb37a94afd6f4120301815ac9723b1ebf1bc4a6c",
+      "reason": "With the unturned mask, increasing frequency divides the same footprint into narrower light bands. Opposite mask turns reverse their slope across the projecting buttresses. The preview rotates with the spotlight texture. No grate casts shadows.",
+      "version": 2,
+      "fingerprint": "ca92db0b508a8984012e981a9c65eef894bd7b5c828ef3b8af67bc28bf041c56",
       "reviewed": "2026-12-27"
     }
   }

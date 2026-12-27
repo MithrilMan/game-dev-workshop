@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Stones visible across the candidate strip disappear from the protected path. Widening the strip removes additional points while retaining the outer clusters.",
-      "version": 1,
-      "fingerprint": "8773bba7b9b8a11d1e3a3a86d4c4642a8ae7faddf5104aec7851546f86945034",
+      "reason": "The narrow path already rejects stones along its center. Widening the strip marks more candidate stones in amber. The turquoise stones left after exclusion stay registered to the source positions.",
+      "version": 2,
+      "fingerprint": "97cb74271d05a28e2b48dae5ca08df0f38269477f9de646e163804fda9cb21fb",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The summit remains bare at a low altitude limit. Higher settings populate slopes while keeping earlier trees in place.",
+      "reason": "Tree line filters a fixed pool of 270 candidates. Rotating the island exposes sites behind the ridge without resampling the distribution.",
       "version": 1,
-      "fingerprint": "6e94c7cd3b32c5f14382cffb88c7908c89bf7e60aa2f5ceb9dd151970231ec0f",
+      "fingerprint": "831036f4abfafea0654c9dad23c2acf54e32ac944bfeb97dd787e5324daf4669",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "Epic's PCG overview defines point density, seed and bounds. Foliage Mode documents actual placement controls and batching. Path protection is a placement rule applied to those candidates.",
       "version": 1,
       "fingerprint": "19efb69b334d4f4611679bf6c9fe71dff2e68c674743509557472fb066ed0e1a",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "At the lowest tree line the hills are empty. Raising it admits trees up the slopes but still leaves steep terrain bare. The reverse side confirms that the sites belong to the same island.",
+      "version": 2,
+      "fingerprint": "a1809c17d8788ffc10ffdce7c3c20e13c6cfb99ac0c8601ffddcb3a596a70ec1",
       "reviewed": "2026-12-27"
     }
   }

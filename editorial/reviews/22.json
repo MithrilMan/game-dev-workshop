@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At the lowest side count the reduced mesh is a diamond. As sides are added it approaches the reference circle while the individual facets remain visible.",
-      "version": 1,
-      "fingerprint": "701492bd0808b1df5bdf53ffb9bf692c92493f8bca66da1210429609ec825238",
+      "reason": "The four-sided mesh leaves large gaps against the cyan circle. Increasing the side count to twenty closes most of each gap without changing the guide or the reference mesh.",
+      "version": 2,
+      "fingerprint": "f7bffc923c3c89c45bde53899f9ea39d50ebd5258aec6507157656eff813d28d",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Three sides form a triangular collar at minimum. More sides create a sequence of flat highlights around the rim.",
+      "reason": "Sides runs from 3 to 24 and changes the count from 78 to 624 per coupling. View angle changes the visible facets independently.",
       "version": 1,
-      "fingerprint": "dff2100511d9619d0e8993f413762dff466ab325ecf715042f1ef1931db7b10a",
+      "fingerprint": "14a0c43b1b432605ca6182f5582d4e8aace1ed66c3d4ea43361a8e6f1d73e596",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "Blender's Mesh Structure covers faces and custom normals on low-poly assets. Remeshing discusses deformable topology and Render Baking explains which surface detail can move to a texture.",
       "version": 1,
       "fingerprint": "9b618e4892be50d407f89db7662e817bd648dd7b5b960e71f703b2a95b8d52d4",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The three-sided fitting has triangular lips and broad, flat highlights. At 24 sides the cage follows a much rounder outline. Turning it shows that the facets are part of the mesh.",
+      "version": 2,
+      "fingerprint": "07d87504f8f1db2665a1db4e07218ef41c08e73b381c66984af2c54d8bce9fea",
       "reviewed": "2026-12-27"
     }
   }

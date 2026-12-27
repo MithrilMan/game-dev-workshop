@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The staircase hides samples inside the steps. Additional amber rows sit above each tread against a coarse cyan reference lattice.",
-      "version": 1,
-      "fingerprint": "fca1f2c7834905819b4f97e299771d719f092bd3b01ffe9334fcd5cc256877d8",
+      "reason": "At zero added samples the two lattices coincide. The new gold rows then step upward with the geometry, leaving the sample spacing above the open part of the room unchanged.",
+      "version": 2,
+      "fingerprint": "26991b3f20bb950b1d59b526b9e11eaa8734434724eb62789de3adcd20f41f2e",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing the local sample count from zero to 75 shows where a volume can spend detail without refining the distant air. This is one slice.",
+      "reason": "The first 15 extra samples sit just above the treads. At 75 they reach farther above each step while the open-air grid stays coarse. The caption identifies the vertical slice.",
       "version": 1,
-      "fingerprint": "8263e74c2d6bfa8c0804c591f6a638ceef1dec5b2a174a28de7a6b099ead4833",
+      "fingerprint": "90900b9f471a4a8dbb21be35d3e24f03de3026f349afd7a37fc151995ff55b45",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "The local sample count grows cubically around the stone. Its refinement region changes with radius while separate outer samples stay coarse.",
-      "version": 1,
-      "fingerprint": "e18cc2ff77616caa02d2fe2ad5e08b574f33653a4bc72db5d931be8a1c146dae",
+      "reason": "Increasing grid width from two to nine samples changed the local count from 8 to 729. Widening the five-sample grid changed spacing from 22.5 to 82.5 cm while retaining 125 positions. The lattice shows allocation only.",
+      "version": 2,
+      "fingerprint": "776314c892c9118b6912eea3a534888ad78b270be033b1a179c62b1531033d21",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "An on-screen objective has matching positions in both views. Once it crosses the frame the gold arrow follows the sight line to the safe edge and points onward.",
-      "version": 1,
-      "fingerprint": "97d5c05738a28601c6953438c0f9fe7b055a64b11f935a3f19f4927a5accee35",
+      "reason": "The gold diamond initially lies inside both cyan viewports. An arrow takes over at the inset guide and keeps pointing toward the diamond as it passes outside the frame.",
+      "version": 2,
+      "fingerprint": "b2868d0003810aefe943e74309335ff02ebe04b1962055f510af4372c5594a74",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Following the marker off screen shows precisely when a position cue becomes a turn cue. The chapter distinguishes that bearing from a navigable route or reliable projection behind the camera.",
+      "reason": "With the objective 42 px to the right, both panels show a gem. At 119 px the unclamped gem leaves the frame while its marker still indicates a projected bearing.",
       "version": 1,
-      "fingerprint": "9e371ca21859f84dd0cb811d24f8b2f9c5a0cf8036b80c2e681426d6343a30e6",
+      "fingerprint": "e6e9455d203d977666341ca88925cf2afe310e1bfb11c9b5d72e993f081ced12",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Changing bearing carries the edge arrow from left to right. Elevation sends it toward the lower and upper margins while the line stays anchored to the reticle.",
-      "version": 1,
-      "fingerprint": "251d001da8b113f02ef7884c0e0f774f6787cdd9cce3486f40ecf512e4bab6a2",
+      "reason": "At level elevation the projected diamond switches to an edge arrow between 50° and 51°. At ±135° the arrow keeps the correct side behind the viewer. Elevation clamps it to the upper or lower margin of a fixed safe rectangle.",
+      "version": 2,
+      "fingerprint": "4a2813ad76e24e5dca6d036caae99311670187e477c71ed731239e3f99899ebd",
       "reviewed": "2026-12-27"
     }
   }

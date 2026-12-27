@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The center changes from green to gold and the rim from warm to cool while the adjacent shell retains its purple tint. Both ends show a distinct radial gradient.",
-      "version": 1,
-      "fingerprint": "16ec0267a4fc07ddfcca801784b2ac96b4e21ccd38ba41fec8003ebd20db768a",
+      "reason": "The eye travels from the surface normal toward grazing. Only the coated strip changes hue and the caption distinguishes this illustrative palette from a spectral prediction.",
+      "version": 2,
+      "fingerprint": "b9fb04396773de6c41df821565e9a2291449ab3478c8443373968f5ec837930d",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Small color shifts around the rim distinguish the coated sphere from a neutral glint. They are easiest to see on the dark head.",
+      "reason": "Film strength now produces a visible color difference against bare lacquer. Rotating the shared room moves the glints over the colored band without changing thickness.",
       "version": 1,
-      "fingerprint": "9fab34d472065db98ad3e18ca93ac71f63afadcd9a83993469e57929a6e95b36",
+      "fingerprint": "b7785ae120eccacbf07aa02a09d52c874b6f142544456adf6011837536055562",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "Khronos relates viewing and illumination angles to wavelength-dependent interference. Blender's Thin Film inputs illustrate one implementation. The moving hue bands are expressly artistic.",
       "version": 1,
       "fingerprint": "3d7602142d8a76e4bf6af1b5253261d37e2ae5f794014bc24913290090f3c649",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The uncoated pair matches at zero. The right pawn develops a lavender rim and a pink body at full film response, visible even with the key behind it. The film stays at 390 nm.",
+      "version": 2,
+      "fingerprint": "2dc67fb2edb77c57c2d8d648de023db874d0de9af666c912a95912f78ed5dee3",
       "reviewed": "2026-12-27"
     }
   }

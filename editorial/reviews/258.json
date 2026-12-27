@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both noisy grids match at zero. At half and full suppression the disk becomes clearer without a luminous fringe. The caption identifies the simplified noise fade.",
-      "version": 1,
-      "fingerprint": "85ac57d1ce3cb6bdc0b29671233f4ea24db59f9e242a0e43cf39362cf0c44df7",
+      "reason": "The reference and filtered views share a noise pattern at radius zero. A wider neighborhood reduces variation inside the disk and preserves its rim using the known boundary.",
+      "version": 2,
+      "fingerprint": "d9aa78c77f3f9ef1627513a3450b1e0d60b6cb0482ea9cffb2b7b799ce6d59ff",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Noise suppression reduces variation while preserving the disk edge. The caption discloses the simulated fade and the reflected grille example explains why an actual filter may lose detail.",
+      "reason": "Filter radius zero recovers the noisy input. Widening the neighborhood reduces noise without crossing the circle, a benefit the caption attributes to a known boundary.",
       "version": 1,
-      "fingerprint": "97dcc44ad0a18b9c74b1653b8e0e3b0b8d1a017ae1024a0ebb973321a53ea201",
+      "fingerprint": "421b3c6c5c0df569a644b32e18fd1d2d1a0b61275f8eea6edc914cbe9ec19d61",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Filtering reduces speckles in the sky but can erase grille detail at the largest footprint. Source noise changes the amount to remove.",
-      "version": 1,
-      "fingerprint": "f691fe236d5b12cec74b0484fd4e2f360888f6a6659b34dec2ed9c143d92179f",
+      "reason": "Zero noise restores a clean sunset. With noise present the zero-radius filter leaves grain on the road and larger radii suppress it while also softening detail. This is one spatial neighborhood.",
+      "version": 2,
+      "fingerprint": "ad10a9620c9db3d4708d6a7d5937b7f32d71ba6096c5abb6c0dcdff92107559e",
       "reviewed": "2026-12-27"
     }
   }

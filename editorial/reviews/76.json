@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The two wheels touch level ground at zero. At maximum depth the right wheel meets the crater floor below a ghost of the old wheel position, separating updated contact from the stale level.",
-      "version": 1,
-      "fingerprint": "21a0c0cf6b25f33e9765d9f33363129e49bc7ff8bbbda7361f5b05cbffef6722",
+      "reason": "The old level is visible across the depression. The active wheel descends until its amber contact point reaches the new profile while the ghost wheel stays at the old height.",
+      "version": 2,
+      "fingerprint": "26c14b0ac50d4804c63a78a53c6f716fb76d081ed336cf8194358ea878e2a146",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Home flattened the ground and End lowered the contact marker and wheel into the crater. The old level stayed visible as a dashed line. Reset restored partial deformation at both viewport widths.",
+      "reason": "Rutting now changes both the surface profile and the shading in the depressions. View rotation exposes the crossing at the crest without changing wheel spacing.",
       "version": 1,
-      "fingerprint": "f4a26b812108e77374aead86346e039e07544e75186ecab964b05d4f35c34aa5",
+      "fingerprint": "c9c8975c1f7ca88c81dc94c0a1fbeafb5c92474f0336e1f3b5b7108f2c20fb9a",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "Unity's TerrainData.SetHeights covers writing a sample region and the cost of updating terrain detail. Epic's world position offset and render target references contrast image-driven vertex motion with changing terrain data.",
       "version": 1,
       "fingerprint": "c27c96a933455a274f24218c23b1ccd2bcf6e5ba56f263f6c1d2651bb59a9322",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The flat ochre road at zero develops two dark grooves at high rutting. Their spacing follows the winding route in both views. The troughs are prescribed displacements.",
+      "version": 2,
+      "fingerprint": "62634088dec68ba2ae9e46e382232745153be25486354a6a09e177bda2817c43",
       "reviewed": "2026-12-27"
     }
   }

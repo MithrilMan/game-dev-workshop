@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The blended foot bracket matches the short walk bracket at zero and the long run bracket at full weight. The source figures stay side by side for comparison.",
-      "version": 1,
-      "fingerprint": "20d4a7dfeb309886cfc0f95b82971d96247b4aa738044ee3acbeac5754e651cf",
+      "reason": "The moving bracket starts as short as the walk stance and ends as wide as the run stance. The intermediate pose changes both stride and forward lean at one gait phase.",
+      "version": 2,
+      "fingerprint": "47716635d4c25afbb6055a936398f0eef8759531feb711f0357a930f4e7e4afa",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Run weight changed the spacing of the feet at the same gait phase. Phone taps and desktop Home/End selected each source width and reset restored the intermediate stride.",
+      "reason": "The run-weight endpoints reproduce the two source stride widths. The half-weight bracket provides a measurable intermediate prediction at the same gait phase.",
       "version": 1,
-      "fingerprint": "0e70ad357188cdd5c9ba729c3c34e232b28cb878324d78ed041530cf5fe3c22a",
+      "fingerprint": "4e2ac2f51da24a18c1debb53c780086b2d253922e1761ef9e94cfa5adf1da013",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The middle pose takes the shorter or longer stride of its neighbors as run weight changes. Phase moves the arms and legs of all three figures together.",
-      "version": 1,
-      "fingerprint": "11af0a9b6b15a74eb02e9bb4917140571e7a08846e47333dddb4e0786c84a839",
+      "reason": "At the same phase, the center stride matches the walk at 0% and the run at 100%. Moving from quarter-stride poses to mid-cycle changes knee lift and arm swing together. The analytic cycles share phase and do not lock the feet.",
+      "version": 2,
+      "fingerprint": "ae9621d39a2ef99a78f46e61f231fe9de61df3a8186191bd46ad441629f7fa74",
       "reviewed": "2026-12-27"
     }
   }

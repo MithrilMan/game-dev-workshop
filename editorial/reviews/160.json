@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "With no wind the unsupported mesh sags. At full wind the lower rows drift sideways while both amber attachment points remain pinned.",
-      "version": 1,
-      "fingerprint": "ec4a410153395fb1d27c08138ffe1a6ecbdb895e0b57291e925b5dbd98e4010b",
+      "reason": "Even with wind at zero, the cloth sags below the two gold anchors. Increasing wind displaces the bottom farther than the top. The caption identifies the prescribed deformation.",
+      "version": 2,
+      "fingerprint": "925d3cd37b6e943ee316f334a7081b4616cec0bec283ff2f25f996cf2a47a4cc",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Wind moves the free rows more than the pinned edge. The text identifies the mesh as a prescribed deformation and explains the separate job of a cloth solver.",
+      "reason": "The pinned cloth still sags with wind off. Raising wind moves the free edge farther than the constrained edge, with the prescribed bend explicitly distinguished from a dynamics solve.",
       "version": 1,
-      "fingerprint": "8f5d50bb323f3215b1e62072a1e27978fd628ba28b51c3e8d7b6bbef9cfd4b53",
+      "fingerprint": "f2d7197148f46b2a676e02c23d01fcb6d49986b668a53412ee09144a98b13a45",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The free hem blows to opposite sides of the fixed pins. Additional constraint passes reduce the central sag and visible mesh stretch.",
-      "version": 1,
-      "fingerprint": "6738d5febcf2fa17ce61636ec1788ab6cee77d83c50693bdf3a67b1e9473fda9",
+      "reason": "Reversing wind swaps the side to which the free hem drifts while three top pins stay on the bar. Even with no wind, raising constraint passes from 1 to 12 reduces peak length error from 84.9% to 10.2%. No self-collision is modeled.",
+      "version": 2,
+      "fingerprint": "96f739613487870eb5e3eae6cb9db4c6e2d1f709661bb46a7d596ea45ddbfd70",
       "reviewed": "2026-12-27"
     }
   }

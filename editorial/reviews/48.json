@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "A jagged paint edge separates two base surfaces. Golden specks extend across that edge at higher settings while the underlying pattern stays fixed.",
-      "version": 1,
-      "fingerprint": "0f153ff50ff70636f63666ed1d6097129d07f9cc0fdef9760ae07fa15557aca1",
+      "reason": "New amber deposits cross the seam between the purple paint and exposed gray surface. The outline of the chip never moves as the top mask fills.",
+      "version": 2,
+      "fingerprint": "98a7de2a95a0e6cb5ffe4e76df9589f66efde9294c65d8aba41034228c82311f",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Dust coverage adds the upper layer to both exposed metal and paint. The sketch isolates mask order using color alone.",
+      "reason": "Reducing coverage removes the dust and reveals the precise underlying chip again. Increasing it places gold grains across both exposed regions without repainting the original mask.",
       "version": 1,
-      "fingerprint": "0911b465c8579eb8bf0bace32daf1169b064410df6f08747f81f93e8377e1731",
+      "fingerprint": "935962f57b70f289418c11f1795a0df93b5a96eede7cbec695aef11d96caa64c",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Paint loss reveals a steel-colored substrate beneath the teal and gold. Increasing dust covers both sides of that boundary with the same granular layer.",
-      "version": 1,
-      "fingerprint": "61145cdbf945df83ecdd69b2c496bfae2cb0ef3bb495771d0036701d75db0ae5",
+      "reason": "Removing paint reveals steel beneath the teal finish and gold stripe. Full dust masks both layers, while zero dust leaves the chip boundary clear. These ordered masks blend colors only.",
+      "version": 2,
+      "fingerprint": "29886688b58051e2709ad9e9987af1426fe5c481229264315ed33d7bbb5eb3f0",
       "reviewed": "2026-12-27"
     }
   }

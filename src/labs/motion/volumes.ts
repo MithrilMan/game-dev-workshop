@@ -54,15 +54,18 @@ const cone = /* glsl */ `
  }
  void main(){
   vec2 p=(st-.5)*vec2(6.6,3.3);
-  float floorH=-.91;
-  float end=p.y<floorH?-1.5+(-p.y+floorH)*4.:1.55;
-  vec3 wall=p.y>=floorH?masonry(p)*.45:floorTiles(p,-p.y-.34);
-  if(p.y<floorH)wall+=lamp*illuminate(vec3(p.x,floorH,end));
+  // Oblique projection. The back edge of the floor lies at the rear wall.
+  const float floorH=-1.28;
+  const float slope=.37/1.55;
+  float end=min(1.55,(p.y-floorH)/slope);
+  vec3 wall=end>=1.55?masonry(p)*.45:floorTiles(p,-p.y-.34);
+  if(end<1.55)wall+=lamp*illuminate(vec3(p.x,floorH,end));
   float ds=(1.55+end)/28.;
   float trans=1.,light=0.;
   for(int i=0;i<28;i++){
    vec3 q=vec3(p,-1.55+(float(i)+.5)*ds);
-   float e=exp(-a*ds);
+   q.y-=q.z*slope;
+   float e=exp(-a*ds*sqrt(1.+slope*slope));
    light+=trans*illuminate(q)*(1.-e);
    trans*=e;
   }
@@ -76,7 +79,7 @@ const grid = /* glsl */ `
   vec2 p=(st-.5)*vec2(6.6,3.3);
   vec3 c=masonry(p)*.48;
   if(p.y<-.91)c=floorTiles(p,-p.y-.34)*.53;
-  vec2 xy=(floor(p*a/3.3)+.5)*3.3/a;
+  vec2 xy=(floor(st*vec2(2.,1.)*a)+.5)*3.3/a-vec2(3.3,1.65);
   float trans=1.;
   vec3 sum=vec3(0.);
   for(int i=0;i<24;i++){
@@ -112,7 +115,7 @@ const canopy = /* glsl */ `
  void main(){
   vec2 p=(st-.5)*vec2(6.6,3.3);
   float lower=-1.05;
-  float z=p.y>lower?1.4:-1.4+(lower-p.y)*4.66;
+  float z=min(1.4,1.4-(lower-p.y)*(2.8/.6));
   vec3 c=vec3(.027,.109,.13)+.03*valueNoise(p*6.);
   if(p.y<lower)c=floorTiles(p,-p.y-.4)+.76*lamp*testRay(vec3(p.x,lower,z));
   float ds=(z+1.4)/24.;
@@ -137,7 +140,12 @@ export function volumeLight({ root, id, a, b }: Study) {
   const second = id === 208 ? b * deg : id === 218 ? b * 0.027 : b * 0.01
   gpu(root, noise + common + shader, { a: { value: first }, b: { value: second } })
   if (id === 207) return 'Sphere diameter · ' + (b * 0.02).toFixed(2) + ' m'
-  if (id === 208) return '28 samples per path · ' + b + '° from vertical'
+  if (id === 208)
+    return (
+      '28 samples · ' +
+      Math.round(100 * Math.exp(-a * 0.01 * Math.hypot(3.1, 0.74))) +
+      '% of back wall light transmitted'
+    )
   if (id === 213) return 2 * a + ' × ' + a + ' × 24 fog cells'
   return '24 visibility tests per ray · gap setting ' + a + '%'
 }

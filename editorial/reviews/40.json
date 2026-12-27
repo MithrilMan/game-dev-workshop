@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The rise, peak and fall use the same height profile. The arrows point left, straight up and right respectively, illustrating the slope calculation separately from the flat base.",
-      "version": 1,
-      "fingerprint": "6ad65f1b024302ffdc58da3a273bcd77057a8e9c8cb34cfec19f48fb82dfd607",
+      "reason": "At zero height all three arrows point up. As the sampled bump grows, the two side arrows lean apart and the peak normal stays vertical. The caption identifies the bars as height data.",
+      "version": 2,
+      "fingerprint": "c13aa559e4bbc3243e0a34729c87dd2cc95c7c7887062ef0cdad5438d2dbb7aa",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At zero the tile is blank. The relief at full strength visibly shades the slopes around each petal and leaves the center flat.",
+      "reason": "Bump scale restores or removes the slope highlights. Tilting the result leaves the grayscale input in place, making it possible to trace each edge back to its source.",
       "version": 1,
-      "fingerprint": "b575d85520a398619f0227aa7b1b5693a119ed75c7a4c96bcf66d1280ff5cb12",
+      "fingerprint": "24707cf4f44d711088b1b0c19ab5ecce915139ae705d7232e71e738203f3177d",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "At phone width the dimple pattern reads through local light changes while the outside curve stays unbroken.",
       "version": 1,
       "fingerprint": "8ad6f9b32fe6a1feeed79d4dcef44274edcf312fec53e05fe1effa87b27032e7",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The white rays on black supply heights. Strength brings out the boundaries rather than the flat center. At grazing incidence the brass plane still has a straight edge.",
+      "version": 2,
+      "fingerprint": "748698f2e9e756406682954d2bade8414b90b2a4523ebce22d8a77bd408962d1",
       "reviewed": "2026-12-27"
     }
   }

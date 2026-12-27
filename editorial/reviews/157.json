@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The parallel arrows are individually visible at 0°. At 85° the cyan footprints and travel arrow turn almost sideways while the gold aim remains vertical.",
-      "version": 1,
-      "fingerprint": "ea9ce932f3e0cedfae0efb047e3c517c55bfb1fcb3f06b44b40b926939cc640f",
+      "reason": "The aim and travel arrows start parallel. At 85 degrees the cyan footprints turn with travel while the gold aim and shoulder bar keep their original orientation.",
+      "version": 2,
+      "fingerprint": "07a3f85dc2854b251cd23bf64883f3b3a356355e01845ba2c1b215f111f19758",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The Travel angle range turned the footprints independently from aim at both touch and keyboard limits. Reset restored a 65° travel direction.",
+      "reason": "At zero degrees travel and aim agree. Turning travel almost sideways changes the foot direction independently of the upper body, a visible split in this overhead pose.",
       "version": 1,
-      "fingerprint": "038ad1fc3c25f716f6cc96f898f15d53bdb4fdc1105b3692b32a9e2784ef08f7",
+      "fingerprint": "c29745ba2f2b4211597ec83be5849a28ca1ba7f5149b3771e7f91e929ecc5423",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The amber travel arrow and footprints rotate to opposite sides of the dotted guide. Full counterturn brings the cyan aim back onto that guide.",
-      "version": 1,
-      "fingerprint": "ed84bf63169883f45d511b092c586a561db8099b5865b1841bd23dbb9fed1a78",
+      "reason": "The amber footprints turn to either side. At 60° travel the two headings coincide without compensation, separate by 30° at half counterturn, and the cyan aim returns to the straight guide at full counterturn. This isolates orientation in one pose.",
+      "version": 2,
+      "fingerprint": "c6e4acefe36b780c818eb18a54ded9ff2f3b8470eab45b97ef6deeebf37aaa51",
       "reviewed": "2026-12-27"
     }
   }

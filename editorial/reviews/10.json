@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The grayscale fan keeps the same light input as the ramp changes. At an 80% cutoff, violet covers the darker facets while the gold group still occupies the brightest part of the fan.",
-      "version": 1,
-      "fingerprint": "c68fb860d56a27c0f27f3a1aab2f672a8574ae033e79d2d6fb69125a4a17f801",
+      "reason": "The marker moves from the start to four fifths of the ramp. The darkest facets switch to violet while the brightest facets stay gold and their grayscale inputs stay fixed.",
+      "version": 2,
+      "fingerprint": "7167062817a921cd71b59e9a059185891c10f0d0ebd57929c37a521ab761dd27",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Keyboard endpoints moved the lookup marker from 0% to 80% at both viewport widths. I could track pink facets turning violet against the unchanged grayscale reference and reset the marker.",
+      "reason": "The 0–80% threshold moves the first color boundary only. Comparing corresponding facets shows which inputs cross that boundary while the gold range stays anchored.",
       "version": 1,
-      "fingerprint": "7e6f6825a0227a83758640bdbaf0b6b15471b983a15956425630eeffd976bd0c",
+      "fingerprint": "9e9ff65cd77bcda2adddbec48de728ad21850853d2eb58c2fd522ccb8f65b9a8",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Changing the ramp threshold affected the visible result after the mobile layout. Compare and the base-color view keep this discrete ramp example interpretable.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "Raising Threshold shift expanded the dark brown region over most of the sphere. Compare exposed smooth and stepped versions of the same ramp. Changing the number of steps kept the unlit color unchanged.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

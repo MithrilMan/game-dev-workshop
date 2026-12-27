@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Intact blue paint gives way to a bounded copper patch before the metal fills the sphere. The bright reflected stripe stays inside the exposed area.",
-      "version": 1,
-      "fingerprint": "52ff598d2f99807885e2a81e01c783f805d4d59adb68cd011d0b0cb77bae3003",
+      "reason": "The moving cyan line registers the white mask with a gold reflection at the same coordinate. At either extreme the entire sheet is one material. The common base color removes the previous blue paint confound.",
+      "version": 2,
+      "fingerprint": "0343a66c7166f260ac088af51618a0408eb0ef8b38b6e55bcd324b03148ddcb5",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The adjustable piece changes from painted cream to a gold-colored reflection. The reference stays fixed and intermediate values are identified as mixtures.",
+      "reason": "On the secondary pair, metalness changes only the right piece from pale diffuse paint to gold reflection. Turning the lamp moves the glints over both pieces.",
       "version": 1,
-      "fingerprint": "6faa20e33378ea32a80af98f79e691a1846a0e6e6613aacb44ad29cd86c29e70",
+      "fingerprint": "2760cba74ec9712865dab41252aef76de3592c266a97c686dbf30c511b9d8a88",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Changing metalness affected the blade and fittings while the temple provided a stable reference. The resized room-only pass remained responsive to orbit.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "Setting Metalness to zero left a pale orange body under bright white squares. At one the dark room shapes returned around those squares and the guard darkened. The reference material and light stayed fixed during the change.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

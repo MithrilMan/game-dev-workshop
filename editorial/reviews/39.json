@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both normal strips start uniform. Increasing strength changes the encoded direction, arrows and alternating bright and dark regions together while the gold baseline stays straight.",
-      "version": 1,
-      "fingerprint": "42267df2f6e30016e205a48f7f344231acbba061858cb04b0761efc602bf263b",
+      "reason": "The gold line stays straight. As the encoded normals diverge from the flat purple strip, arrows pointing into the incoming light line up with the lighter cyan segments above them.",
+      "version": 2,
+      "fingerprint": "7feec373ef25110d869b625e523591968e89b231d8e53aa6a59361283f6d480c",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At 320 and 1240 px, keyboard adjustments took the diagram from upright arrows to opposing tilts. The brightness strip followed the tilts under fixed light and the reset button restored the intermediate strength.",
+      "reason": "Normal scale controls the embossed appearance of the right tile alone. Tilt now reaches a grazing view while the RGB source remains face on.",
       "version": 1,
-      "fingerprint": "50e2661d2862b8537b3d178b084dca8920a3aa971fb94504bff02f6201626c7b",
+      "fingerprint": "750b341f648cb59814d6379a9d99e9ca053c6c70be1bb2e52f313e5fadec5ddf",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "The matching plaque border and continuous animal pose tie the two halves together at 320 px. The colored panel is presented as illustrative data.",
       "version": 1,
       "fingerprint": "254e0fcba4326386d998e09019d98e87803b3f8947a8e75fbcb15c86f8274695",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The purple direction map remains legible at 89 degrees while the lit star collapses to a straight line. Setting normal scale to zero removes its shading on the same two triangles.",
+      "version": 2,
+      "fingerprint": "12b9eab5df778ffe4a0df0044752f874a36689dc91df589d760122d18aa26b32",
       "reviewed": "2026-12-27"
     }
   }

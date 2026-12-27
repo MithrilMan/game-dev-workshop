@@ -87,7 +87,7 @@ function vertexPaint(root: T.Group, n: number, radius: number) {
   mesh.position.z = 0.012
   g.add(mesh)
   shape(g, new T.RingGeometry(r - 0.016, r + 0.016, 72), flat(gold), 0.32, -0.14, 0.056)
-  return touched + ' painted vertices of ' + p.count
+  return 'Painted vertices · ' + touched + ' of ' + p.count
 }
 
 function stamp(root: T.Group, jitter: number, n: number) {
@@ -100,6 +100,19 @@ function stamp(root: T.Group, jitter: number, n: number) {
         ctx.fillRect(random(i) * 1024, random(i + 1) * 512, 3, 3)
       }
       const size = 512 / n
+      ctx.strokeStyle = '#b7e5ff94'
+      ctx.lineWidth = 2.5
+      ctx.setLineDash([5, 6])
+      ctx.beginPath()
+      for (let x = 1; x < n * 2; x++) {
+        ctx.moveTo(x * size, 0)
+        ctx.lineTo(x * size, 512)
+      }
+      for (let y = 1; y < n; y++) {
+        ctx.moveTo(0, y * size)
+        ctx.lineTo(1024, y * size)
+      }
+      ctx.stroke()
       for (let y = -1; y <= n; y++)
         for (let x = -1; x <= 2 * n; x++) {
           const j = (y + 1) * 22 + x + 2
@@ -231,7 +244,7 @@ function pages(root: T.Group, column: number, count: number) {
     box(front, flat(gold), center + sign * unit, 0, 0.05, 0.068, unit * 2.08, 0.04)
     box(front, flat(gold), center, sign * unit, 0.05, unit * 2.08, 0.068, 0.04)
   }
-  return 'Resident IDs ·' + requested + ' · ' + (4 - count) + ' fallback'
+  return 'Resident IDs ·' + requested + ' · Missing ' + (4 - count)
 }
 function road(root: T.Group, bend: number, width: number) {
   const g = nest(root)

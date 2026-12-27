@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The rays appear only at high intensity and diverge from the same sun. The dark spaces between the gold streaks distinguish them from a uniform haze.",
-      "version": 1,
-      "fingerprint": "72d5ec123e55a739ca34d3386addd9652f86f1f157e17c976edbaf039230178d",
+      "reason": "Five narrow openings line up with bright radial streaks. Dark separations remain between them as the streaks strengthen, showing the dependence on visible light in the image.",
+      "version": 2,
+      "fingerprint": "b62f811e84898f2706d2328747b08cf437da77c1ca27a5c7d3232a21877e6ed8",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing Shaft intensity brings out radial streaks through the trees. The path back to the sun illustrates screen-space sampling and the shield example explains false contributions.",
+      "reason": "Reducing intensity removes the radial trails without closing the slits. Increasing it brightens only their extensions, consistent with the stated image filter.",
       "version": 1,
-      "fingerprint": "321b5bfa5f198638c957ac934611137cf6c2c9358a4fe7119c3c85343c7e754c",
+      "fingerprint": "464b4c011e5f80cdf83a18a6882c2319e26b0e72861f0398b46f3d00ca92bc0b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The light source crosses the line of treetops. At zero gain the trees retain sharp silhouettes, while stronger gain stretches streaks from the gaps toward the foreground.",
-      "version": 1,
-      "fingerprint": "a98b7d65ef76ccc71366aaa19135675a92451ca476c93f855740398c7d63bdb2",
+      "reason": "At zero gain the treetop silhouettes stay sharp in front of the sun. At high gain the streaks fan out from whichever side holds the sun and smear across foreground trees. This comes from radial sampling of the screen mask without world depth.",
+      "version": 2,
+      "fingerprint": "45306db740e3cad1ce2ea695d71f4fcba21021d450a0d5f011e2e8ae3faf4b72",
       "reviewed": "2026-12-27"
     }
   }

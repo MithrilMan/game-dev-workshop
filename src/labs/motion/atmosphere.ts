@@ -104,19 +104,33 @@ function phase({ root, a, b }: Study) {
     root,
     geo,
     v(),
-    new T.MeshStandardMaterial({ color: aqua, transparent: true, opacity: 0.46, side: T.DoubleSide }),
+    new T.MeshStandardMaterial({
+      color: aqua,
+      transparent: true,
+      opacity: 0.46,
+      depthWrite: false,
+      side: T.DoubleSide,
+    }),
   )
   mesh(
     root,
     geo,
     v(),
-    new T.MeshBasicMaterial({ color: aqua, wireframe: true, opacity: 0.13, transparent: true }),
+    new T.MeshBasicMaterial({
+      color: aqua,
+      wireframe: true,
+      opacity: 0.13,
+      transparent: true,
+      depthWrite: false,
+    }),
   )
-  ring(root, v(0, 0, -1.23), 1.08, 0.012, glow(ocean))
-  arrow(root, v(-2.97, 0, 0.13), v(-1.32, 0, 0.13), snow, 0.044)
-  arrow(root, v(0, 0, 1.13), polar(b * deg, 1.36, 1.13), gold, 0.03)
-  sphere(root, v(0, 0, 1.15), 0.065, glow(snow))
-  sphere(root, polar(b * deg, (1.08 * value(cos(b * deg))) / peak, 1.16), 0.046, glow(gold))
+  ring(root, v(), 1.08, 0.012, glow(ocean))
+  arrow(root, v(-2.97), v(-1.32), snow, 0.044)
+  arrow(root, v(), polar(b * deg, 1.36), gold, 0.03)
+  sphere(root, v(), 0.065, glow(snow))
+  const measured = polar(b * deg, (1.08 * value(cos(b * deg))) / peak, 0.05)
+  ring(root, measured, 0.088, 0.022, glow(snow))
+  ring(root, measured, 0.114, 0.013, glow(ocean))
   return 'Observer at ' + b + '° · ' + value(cos(b * deg)).toFixed(2) + '× isotropic intensity'
 }
 export function atmosphere(s: Study) {

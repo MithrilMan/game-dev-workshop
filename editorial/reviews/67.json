@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "As the walker moves from left to right the bent blades change sides with the character. The opposite end of the meadow stays upright.",
-      "version": 1,
-      "fingerprint": "4beb285467c2243bfd73d6fd0e6bab2994760356cf4a97a0213360c903981113",
+      "reason": "The fan of blades points away from the character at either end of the walk. Upright grass on the distant side distinguishes contact from a field-wide gust.",
+      "version": 2,
+      "fingerprint": "839c59c5991b911d37a924581ab21f4ec39d65edebdc1e04d5fae87bec815e17",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving the walker past a stalk reverses its lean and releases it outside the influence region. The immediate recovery demonstrates why a persistent trail needs stored state.",
+      "reason": "Moving the walker from side to side releases the grass behind it and deflects the next clump. Distant blades isolate the local contact response.",
       "version": 1,
-      "fingerprint": "bc7b1aeef699c81600a349dee8aae972842ed9d064bcb50896500b6176796aa2",
+      "fingerprint": "c9cb47cd53764320ebb1f818d996f29d948363d340e07c5c4dcc088a13bd0d9e",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The disturbance follows the walker from the left edge to the right. Increasing reach bends a broader swath of nearby reeds while distant tips stay upright.",
-      "version": 1,
-      "fingerprint": "ce5b4186e914bc8e7a3baa3bc989ab8acae23bfdad6df7723cb0dea6ed149129",
+      "reason": "At the initial walker location, increasing reach moves the root count from 13 to 297. The depression follows the walker to either edge without bending the far reeds. The distance response stores no recovery state.",
+      "version": 2,
+      "fingerprint": "ca217f12430f69ecc0e145edf16431298661d825a4339805875375f848ac0ecd",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The bright stripe stays sharp at both ends while its scuffed middle becomes wider and dimmer. At minimum roughness the stripe is continuous.",
-      "version": 1,
-      "fingerprint": "778482b1f1ab292ca12261d85d8c7cdce23e7002db37835956fe78896ed262fc",
+      "reason": "Scuffing widens and softens only the middle portion of the white strip. Sharp segments remain on both sides, so the shape of the source cannot explain the local blur.",
+      "version": 2,
+      "fingerprint": "83ecbd32983d9825748318640dc79cf94434f931252ce8875f6949a2f9d4a9d4",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Scuff roughness broadens the illustrated reflection locally. This visual approximation isolates highlight spread without changing the panel color.",
+      "reason": "Raising scuff roughness spreads and dims the white reflection only inside one band. Its untouched ends preserve the reference width at every setting.",
       "version": 1,
-      "fingerprint": "efdac5e0c93ff4a0d04f1f088411e5f08b003814e5728bb82668a606715247e8",
+      "fingerprint": "93aba9514adfae8bbfe8fc0829bef35e135637e74b7e2491868415a98f4f6cb4",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Local scratches spread the moving strip highlight. Reducing scuff roughness restores a clean narrow reflection while the underlying paint remains fixed.",
-      "version": 1,
-      "fingerprint": "3f7ea4dc49b6d2e1ed21bcf43049f57f2d4b5180b358a53ef809a2af8cdffeea",
+      "reason": "A clean strip crossed the panel at zero scuff roughness. At higher roughness the same strip spread along individual scratches. Sweeping the strip left and right left those masks fixed. The highlight is analytic.",
+      "version": 2,
+      "fingerprint": "9a7f136df82b7b1374449d167837ec2b8ab910ea59ac8387f0cd5cfe23b4b39c",
       "reviewed": "2026-12-27"
     }
   }

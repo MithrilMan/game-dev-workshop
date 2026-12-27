@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "One fixed ray misses the bright wall strip. The sampled fan finds one hit out of two at minimum and four out of fourteen at maximum, keeping the estimate visibly dependent on sampling.",
-      "version": 1,
-      "fingerprint": "d8e554364e05d17f4cb8b14c9473ca967a046b84cc62bfee57c992bd0d5be7b0",
+      "reason": "The single sample reaches a dark region. The larger fan finds one bright hit among two rays, then four among fourteen. The counts show how strongly this estimate depends on sample locations.",
+      "version": 2,
+      "fingerprint": "8eda204942e3e2ff6838a1281a152b57d060df719f0908b5e1d83d16f5082169",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Taps and Home/End at mobile width varied the wall sample count from 2 to 14. Reset restored the intermediate fan while the receiver stayed still.",
+      "reason": "Two samples give one bright hit and fourteen give four. The changing ratio explains why finding more bright points need not increase the estimate for this one receiver.",
       "version": 1,
-      "fingerprint": "7da8602891c6955fe113cbdc820067cfb06a4c0b7bf8c4d208fc277067c65571",
+      "fingerprint": "681e943569c3805fdc8310e8c0b28cb37b5e3202f9b9c2ddf04d24b20b2be244",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Increasing cosine-weighted rays reduces speckle in the lit floor. A smaller source gives fewer hits at the same budget. The integral covers one diffuse bounce.",
-      "version": 1,
-      "fingerprint": "6591d2ea274e78c13b381b0ed321fb66e3a8a7ebe9cc3b6f012c5e2c10a44a86",
+      "reason": "Narrowing the sunlit strip left far fewer colored samples on the floor. Increasing rays from 1 to 32 smoothed the same brick-colored spill. The floor queries reflected radiance from the lit wall for one diffuse bounce, without denoising.",
+      "version": 2,
+      "fingerprint": "17224054c45b391c99fcdccfd496ccc14644d8d8321fe5e7e56919636c22e8d1",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Unchanged triangle edges remain visible under newly grouped color regions. Adjacent clusters are distinguishable across their shared boundaries.",
-      "version": 1,
-      "fingerprint": "4e3bdbef65fa19baca2612c4bae4436709e59827baeab1fd965beec59fead191",
+      "reason": "The same 64 triangles remain visible across the comparison. Increasing the group size joins adjacent triangles into larger colored patches while preserving their original edges.",
+      "version": 2,
+      "fingerprint": "e1f0f407266c5992908063a9320f989da4cf809d7ee8c6a8acee9064a7904952",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Larger meshlets combine neighboring triangles without reducing the triangle count. The shrinking number of patches shows the loss of independent rejection choices.",
+      "reason": "Larger meshlets join triangles into fewer colored units. Counting the unchanged triangles reveals why fewer groups also mean coarser rejection decisions.",
       "version": 1,
-      "fingerprint": "b7d782c882f232d9bfd43e8b24db835c1a1d1e72fd963a1e57719c78affa2c30",
+      "fingerprint": "699fff4cdb55a4e48782be51963de66f2441c8fe88111a593ff68dbe9a66157f",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Moving the cut plane leaves part of the last accepted group beyond it. Larger clusters increase the amount of retained geometry.",
-      "version": 1,
-      "fingerprint": "370217004bd69f61187a76c4405cded56ec19f2ffdaeee24741b4cad85f4927d",
+      "reason": "The default grouping retains two triangles past the red cut. Short clusters reduce the excess and sliding the cut to the ends keeps none or all 60. The decision is per group.",
+      "version": 2,
+      "fingerprint": "f6743126c5dcc94c51ef45ae46004d7ba712aa86a5b29316f7c96c5f32c24927",
       "reviewed": "2026-12-27"
     }
   }

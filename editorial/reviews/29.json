@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The camera baseline opens the angle between the two gold rays. Their intersection stays pinned to the same cube corner inside both view cones.",
-      "version": 1,
-      "fingerprint": "c7d93d5459a83f5d1a03aa10df84d0c3c039a6e3e2ca987d74eaa9f79e7ecd35",
+      "reason": "Wider camera spacing increases the angle between the two gold rays. Their intersection remains the same cube corner inside both blue fields of view.",
+      "version": 2,
+      "fingerprint": "983f48db997161261b493aba6acf3bf0a201118c35ac6514783b62aa2f9d8a60",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing the baseline opens the angle of intersection while both cameras keep the same feature. The chapter explains why actual capture may lose that match at a large separation.",
+      "reason": "Moving the cameras 44 to 194 px apart changes the crossing angle at the same marked corner. This construction assumes that both views can still match that feature.",
       "version": 1,
-      "fingerprint": "dc26079b474dcfab8d4e6106cc3a2fec33444b573a15f1073d03a87a847ca07a",
+      "fingerprint": "79d3c8b59fab53c861d4880aba6ac411fc7c0ddbdd2d704167b5266b4f3e0bee",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Camera spacing opens the ray intersection angle. Perturbing one bearing moves the reconstructed point above or below the fixed gold feature and can put it out of frame.",
-      "version": 1,
-      "fingerprint": "cd00486415679640690c45653b83fae02f9a36cb717a7a4355076bec50885cc1",
+      "reason": "At zero bearing error the ring encloses the same gold point across baselines. At 3° the narrow pair misses by 25 cm versus 14 cm at default spacing. Large errors trigger a visible zoom change. This triangulates one match with known cameras.",
+      "version": 2,
+      "fingerprint": "d08c457f14536426f650502887a41727d195bf5a540741eb6852bea5dbbab659",
       "reviewed": "2026-12-27"
     }
   }

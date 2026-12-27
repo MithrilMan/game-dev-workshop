@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The numbered crowns remain identifiable even after burial. At the default mud level the high crown alone breaks the surface, while the uniform mix tints both.",
-      "version": 1,
-      "fingerprint": "b0c26a6325aad6d3b392c3c42e73c0e0270e79667c538ee274ad5424af6ef4f2",
+      "reason": "At the default sediment level stone 1 is covered while 2 still protrudes. At maximum both are buried. Only the uniform blend tints both crowns regardless of their height.",
+      "version": 2,
+      "fingerprint": "7335f032f50b0dc900d90ea71bb7ead524c4600242eb9ea7cfd18442923dd723",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "On a 320 px viewport the mud threshold went from both crowns exposed to both buried with keys and taps. Reset exposed only stone 2.",
+      "reason": "The mud control passes two different burial thresholds. Comparing both numbered stones against uniform tint shows why a single mix fraction cannot model their different heights.",
       "version": 1,
-      "fingerprint": "76711bfe12fb5bf05c354f207300598100f1f2f359d39932019362deb4514910",
+      "fingerprint": "37252884aa6ee689327efa1b3c42717207f464466357d107bac1a209904f3487",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The first sediment appears in recessed seams. Raising the level buries the high rock. A broad transition softens the masking on a fixed plane.",
-      "version": 1,
-      "fingerprint": "348d22ff29e5d9707900765c16fd8eb24a2baec9540e9a0e64b42e6874e723ce",
+      "reason": "The amber layer filled the low seams before the raised basalt. At a fixed sediment level, widening the transition tinted neighboring stones without moving their outlines. The relief comes from a procedural height field on a plane.",
+      "version": 2,
+      "fingerprint": "20f01a41872d9ad24eb5f76b4242d274f470ef136dbbbf4ff43f953f14885118",
       "reviewed": "2026-12-27"
     }
   }

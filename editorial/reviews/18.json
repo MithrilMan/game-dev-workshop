@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Matching gray figures provide a baseline. The triangle and diamond remain legible as the colored shoulder patches shrink to zero.",
-      "version": 1,
-      "fingerprint": "532cecf4a75debd4180371ec526ae16cfede6ccbe2918a0785d7ffb3d604f575",
+      "reason": "At zero band width the triangle and diamond still distinguish squads against matching gray uniforms. The shoulder color expands without replacing either badge.",
+      "version": 2,
+      "fingerprint": "dbc2fcbcffba9c8824e8fc37c1ea96bbf21c262ad49d6d2240cd2b47854436e0",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Team color coverage varies the size of one cue while the insignia stay fixed. It tests how an additional shape can preserve identity at this scale.",
+      "reason": "Reducing band width from 48 px to zero removes the shoulder cue while preserving the two insignia. The comparison tests how much identity survives on the same small figures.",
       "version": 1,
-      "fingerprint": "51b1c1cf3c49ee66dd93b02411498e13ed48196910db64cd4cb5366c73744864",
+      "fingerprint": "8cb6f685b3eb86deb033dccc20aaff8bc786da66331703065db2ce856572dfaa",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Reducing panel coverage removes the colored shoulder patches but preserves the crests. Changing squad hue recolors the outer pair and leaves the center rival coral.",
-      "version": 1,
-      "fingerprint": "bdd19700b7216c8d2a1d13563be99d95a7b12a70a23aa429e89ac3a77f2ae357",
+      "reason": "With paint removed, the center triangle still differs from the outer diamonds. At full paint only the outer shoulders track the hue slider. Near red they compete with the fixed rival color. This is a static identification exercise.",
+      "version": 2,
+      "fingerprint": "65bdca04731fcc29eb5bc45d5c67384be6482f9391700b3f93159298201440e2",
       "reviewed": "2026-12-27"
     }
   }

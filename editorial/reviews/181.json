@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The cyan column corresponds to a single cyan spoke crossing seven concentric rings. The first and last spokes are neighbors.",
-      "version": 1,
-      "fingerprint": "e7f633c93b719cce498616c1feb1695db546f29dab10c0974877034208f6a17e",
+      "reason": "The highlighted grid column maps to one spoke through seven rings. Column 14 sits just counterclockwise from column 1, showing angular wraparound at the grid seam.",
+      "version": 2,
+      "fingerprint": "9df8ec7d1f92d9d0fbfb2ee885535ca433c30d8b31770f088099669575fac594",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Stepping across fourteen columns converts each index to an angular readout. The final spoke returns beside the starting direction, revealing the wrap seam.",
+      "reason": "The readout pairs each column with an angle. Moving from the final stop back to the first highlights adjacent spokes, revealing the wrap in a fourteen-column grid.",
       "version": 1,
-      "fingerprint": "5a49e014d4be963542750fedaf0210e6011131a9c5b1c1192d681bbd247add0e",
+      "fingerprint": "f2b396802084e86faca085a7081d9ed08d7baa89760d8859b234fbf3a3405a22",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Additional flat bands become additional radial spokes. Reversing twist reverses their slant and the direction of the curl around the dark center.",
-      "version": 1,
-      "fingerprint": "237e2e182c32453a4994f13be92db3a849df7071918ef536697f0863849b6d6b",
+      "reason": "At zero twist, three straight bands on the left map to three radial spokes on the right. Raising the count packs 28 spokes around the same rings. Reversing twist reverses the spiral while the gold rings keep their radii. The core is masked.",
+      "version": 2,
+      "fingerprint": "cb3b9d6539c3b595ae0d400583c03cfc3fca4f980c4a507b1c90f0068e0ea513",
       "reviewed": "2026-12-27"
     }
   }

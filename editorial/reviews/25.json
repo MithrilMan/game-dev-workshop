@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The cyan supports move from the middle toward the sides of the control cage. Corresponding rounded corners tighten while orange cage points stay put.",
-      "version": 1,
-      "fingerprint": "0ece19d32eb44b1256197b70c493607c729e4e21a9b1325d66d6d5cd41a1e2d2",
+      "reason": "Bringing the cyan support lines closer to the gold corners tightens the rounded contour at all four corners. The caption identifies this as a cross-section sketch.",
+      "version": 2,
+      "fingerprint": "33a6e6117ab0fdecd61fe12da77e06afded9e12ea4ec997a31a095709c0855b3",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving the support edges localizes rounding near the corners. The chapter explains why refining the same cage further is a different operation.",
+      "reason": "Increasing support reduces the displayed gap from 43 to 9 px. The outline approaches the corner dots in this cross-section, which the caption identifies as a sketch of subdivision.",
       "version": 1,
-      "fingerprint": "7c6b578ab34f74489e6c1f93d516938e51f1abef609643b52be9bce6488d984d",
+      "fingerprint": "50fd7e9aad5e9cebb2dd77398ce5f760f5d0f2f345d997f0dd845694ff200958",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Repeated refinement rounds the block and multiplies its quad edges. Tightening support rings in the left cage keeps the corresponding right shoulders flatter.",
-      "version": 1,
-      "fingerprint": "eccea780d9245401bdab32d973894446099b2134d6bde9ab2870b0b6ccdaab51",
+      "reason": "The 14 control quads match the unrefined body. Four passes yield 3584 quads and a rounded silhouette. Closing the support rings toward the ends sharpens the shoulders at fixed refinement. Finite passes approximate the limit.",
+      "version": 2,
+      "fingerprint": "4b1e3f23c71e675c9d5bd955f7b704d70255af2e712d10c4b2a174da62d79b11",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The sparks remain in fixed reference positions while the compact smoke patch expands into a tall plume. The two emitter contributions remain distinct.",
-      "version": 1,
-      "fingerprint": "35b87da4d15ccf4e11d3c6c0e7bb11ea2d4e0bf51af16b4a42ba7badcf6ed172",
+      "reason": "The paired views separate short-lived sparks from a slower plume. At 90% system age the burst has ended while smoke remains, revealing two emitter lifetimes.",
+      "version": 2,
+      "fingerprint": "9699aa8e2a0fbb8b00c818bfbdd142ba43439422e8e20f691a44a420c9660d02",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Smoke age changes the plume independently of the spark pattern. The lesson distinguishes this emitter-specific adjustment from stopping creation, freezing updates or disabling a renderer.",
+      "reason": "Scrubbing beyond the burst lifetime leaves smoke visible in the second view. The synchronized gold particles isolate the longer lifetime of the added emitter.",
       "version": 1,
-      "fingerprint": "51a82cd495c62730a98f212a277f7d1f0bf37af4530d66421bf2a8f776f7e94d",
+      "fingerprint": "66d64b1ff5528d71b5e9dc5385feec6516e25d27f1d9c2adc95bf7097ad476a5",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Changing the burst count adds launch sites. Scrubbing time separates gold and violet paths as the particles fall.",
-      "version": 1,
-      "fingerprint": "7e37e608f3f51bcfee184b428b642299dd7296f24fc95d59db988cf69c833b1e",
+      "reason": "One burst produces 33 particles and seven produce 231. Scrubbing separates fast violet paths from shorter gold sparks. The fixed update illustrates module roles without a Niagara runtime.",
+      "version": 2,
+      "fingerprint": "b4ab1f480b2ae4c771c3caded5dbcb8e159ef3abcdc47f080b002fcbb5b536f2",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The single center sample and four simultaneous tests use the same diagonal. Each panel includes a count and a resolved color patch.",
-      "version": 1,
-      "fingerprint": "656bd948f6b5331579b6cfa91d54568e50ad91c3a11db220f246392d4ce31020",
+      "reason": "The single center sample gives a binary result. Four simultaneous tests resolve intermediate values, including one lit dot and a quarter-strength swatch at the default.",
+      "version": 2,
+      "fingerprint": "8f671fd4e786c7e3b040db0a839c70d0d904a114a7276badeb4d4f599f41c23a",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The center test changed from full coverage to none. The four-test patch went from three hits to one, with intermediate color retained.",
+      "reason": "Sliding the diagonal past individual dots produces quarter steps in the four-sample result. The center-only result instead changes once, within the same frame.",
       "version": 1,
-      "fingerprint": "31cfe4e7b3ab698733f776e24e599b7f19ad598feb0b85d3f8e8a38ad83e4309",
+      "fingerprint": "37066f77b35c8c4af638c8bbd147ee8f8bdb07a72fd6cfaf5b1a9c99032739f0",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The sloping edge gains intermediate coverage values on the sampled side. Changing the angle moves the stair steps on both sides.",
-      "version": 1,
-      "fingerprint": "99d4bfad3b0df2e7e8d4c6dd5af686a540a075a7581096f1803d0674ca029607",
+      "reason": "With one sample both staircases match. Extra sample points add intermediate coverage only on the right. Tilting the edge moves the partial cells on the fixed grid.",
+      "version": 2,
+      "fingerprint": "0305119dfb1590040d59d5a4852440c311c1a2448ffe5011770c8b3ecb06cb10",
       "reviewed": "2026-12-27"
     }
   }

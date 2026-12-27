@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Four shrinking copies follow the base checkerboard down to a single texel. Averaging equal areas produces a uniform coarse level.",
-      "version": 1,
-      "fingerprint": "093d77e6c4edcb7ef37dd1609c21cfb32712477200b178119ac0110c503bde99",
+      "reason": "The smaller levels preserve large squares until averaging combines unlike texels. With 16 checks across, even the first reduction turns uniformly gray.",
+      "version": 2,
+      "fingerprint": "cd27401a39ef4d5bd0dbb9df74f2fb988fef381f39cb510495f366c6177d511e",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Raising texture frequency moves the first uniform average toward larger mip levels. The level values come from the same underlying sixteen by sixteen texels.",
+      "reason": "Changing the check frequency shifts the first uniform gray level up the chain. Aligned reductions make the averaging of neighboring light and dark texels visible.",
       "version": 1,
-      "fingerprint": "6f62ef079249eda7c22d6ecf4df4fa0d4073e558a25a62cd67e6bdb19168efa3",
+      "fingerprint": "027696e692194665a6046c197d96014f70a61e4b5f2a2965a188fe780d81b03f",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "The coarse level removes distant tile shimmer patterns but also softens the near grid. Changing the view changes the compression at the horizon.",
-      "version": 1,
-      "fingerprint": "c98431b7f76949f83f1e6527d8c811a155d3eb2c86749f2b60cec1e987079f21",
+      "reason": "The high forced mip blurs foreground tiles as well as the horizon. Increasing tilt compresses distant squares independently. This deliberately bypasses automatic level selection.",
+      "version": 2,
+      "fingerprint": "a4d02caab2a4829a0e8f11c208e80c36b82388f82711d9fa08e0ac2dbe71e67e",
       "reviewed": "2026-12-27"
     }
   }

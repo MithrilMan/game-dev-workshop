@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The open and closed positions move the two gold eyelid handles down to narrow slits. All three mouth controls keep the same smile in the right panel.",
-      "version": 1,
-      "fingerprint": "1b8678d181377bb00f991684b26e010429b0ab979198f02a758d858bf3ecac2e",
+      "reason": "The gold eye controls descend from open eyes to slits. The smile on the blinking face persists with all three mouth controls unmoved, isolating two independent rig controls.",
+      "version": 2,
+      "fingerprint": "8a88a25b6b0d0e1e565648050075917092f52e7e58c1731234be4b0ef3cf2a2b",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "I closed and reopened the eyes with the mobile slider and desktop Home/End keys. Only the blink changed. Reset restored the partly closed eyes.",
+      "reason": "The blink slider closes and reopens the eyes without shifting any smile handles. Independent gold control groups make the limited facial rig readable.",
       "version": 1,
-      "fingerprint": "8ceea170eb0782c707fd95a4c52566707fce917415844ed3c5e5edc86b88d893",
+      "fingerprint": "38813076ce48e52806d4e373b707f7a69631ee732746ffe416fecd8d1fe707bd",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The right jaw drops with its chin plate. Lip curl then lifts the mouth corners independently, leaving the left neutral mask unchanged.",
-      "version": 1,
-      "fingerprint": "bb685aef42d10c75ff7bff9276f28eb2fe965c499878f600e6b81bec38eb5011",
+      "reason": "With the jaw closed, lip curl raises the mouth corners. With curl removed, opening the jaw separates the lips and lowers the chin while the eyes and left mask stay put. This tests linked controls on a simple facial rig.",
+      "version": 2,
+      "fingerprint": "866f64919c648b92fbc19d7f724fd0a5ff5d3371ff3e47c1b5396cf61bdcf8e0",
       "reviewed": "2026-12-27"
     }
   }

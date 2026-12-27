@@ -35,7 +35,14 @@ export function useEngine(setup: Setup, playing: boolean) {
       try {
         const info = engine.current.draw(options, time)
         setStats((prev) =>
-          prev && prev.w === info.w && prev.h === info.h && prev.live === info.live ? prev : info,
+          prev &&
+          prev.w === info.w &&
+          prev.h === info.h &&
+          prev.live === info.live &&
+          prev.center === info.center &&
+          prev.triangles === info.triangles
+            ? prev
+            : info,
         )
         if (animate) request()
       } catch (error) {

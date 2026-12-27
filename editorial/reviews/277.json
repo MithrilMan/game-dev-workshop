@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Five independent arrows become five branches from one mesh. The five destinations preserve their individual sizes and colors.",
-      "version": 1,
-      "fingerprint": "1f4d211bc1215ca0ec717a4ab7670c461f154590a1dbf64fd7656bfa4f00544b",
+      "reason": "At five copies, separate gold submission paths contrast with a single branching path. The destination copies keep the same size and tint variations in both views.",
+      "version": 2,
+      "fingerprint": "0c71a1f48ad0c6197c0c9c62b86f672285426cc092ef927329f6f1936c2c20a2",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The minimum shows just two edge columns. Increasing the count fills the plinth while the readout identifies the shared crystal batch.",
+      "reason": "The number of crystals increases in steps of six while the draw count stays at one for the repeated mesh. Rotation reveals the rows hidden in the rear view.",
       "version": 1,
-      "fingerprint": "13cda6ef41780cb38dc64496cadaceb980c8a4a52b97fdaf61d27d5eaa416ac2",
+      "fingerprint": "2b015eaae1e1093134c75d5cd46e1c542e7c498bf9d4a2bbaa063cc21c1d6c00",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "Repeated pedestal silhouettes and different scarf colors separate shared geometry from per-instance appearance. Checked at 320 px on the ImageGen study.",
       "version": 1,
       "fingerprint": "1e655981006b4ec8dbdee066b87f314ece6ad29b3678e88aac8033a1c07ee6d1",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Changing columns takes the crystal field from 12 to 84 instances. Turning it lines up the six rows. Only the crystals share the reported instanced draw, excluding the plinth.",
+      "version": 2,
+      "fingerprint": "cba0196466cc572e1becb79771205f8b0a71b51f790f1baa15cd803e2c45db3e",
       "reviewed": "2026-12-27"
     }
   }

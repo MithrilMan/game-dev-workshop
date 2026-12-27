@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero tilt the card spans the beam. At 85 degrees only the central sample reaches it and the cosine readout shows 9% direct light. The normal turns with the card.",
-      "version": 1,
-      "fingerprint": "9157551a5881f221df31c0344d1476a797a52f909faddbd0eb5bcf21ce2a583a",
+      "reason": "At 85 degrees the card catches only the center ray and the readout falls to 9%. The visible normal turns with the card. The caption separates cosine illumination from the discrete ray count.",
+      "version": 2,
+      "fingerprint": "7403ae8c4345efd9f91d102f5251ed93311f400774417692b61c2957cad8a2f6",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The 320 px slider reached 0 and 85 degrees with taps and keyboard. Reset returned to a tilted card catching only part of the parallel beam. The continuous cosine is distinguished from the ray count.",
+      "reason": "In the lantern study zero direct light removes the floor contrast while the fill remains. Raising it restores the cast shape, which rotates with the sun.",
       "version": 1,
-      "fingerprint": "26ee2abd507ece5a59c1adcc8bf2486bf57cbee0771cca0e52d8a577edc03e47",
+      "fingerprint": "7b2335c22938848f20081c745b087c9bfc3bb0f1cadce9476097c95c59cd497b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "At zero sun power the isolated direct contribution was black while the scene retained fill. Restoring the sun and changing its azimuth worked after a mobile-to-desktop resize.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "At zero Sun power, Isolate went black even at full Sky fill. Restoring the sun and sweeping azimuth moved the lit patches and cast shadows across the steps. This measures a directional source, with no distance falloff.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

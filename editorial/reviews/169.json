@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The highlighted tile advances from the first to the last atlas cell. The enlarged selection matches the thinning ring and shrinking spark at each end.",
-      "version": 1,
-      "fingerprint": "cd234dd68b9859af1257f5b2bd82ec3636664f7ff14540c903878481e71d147c",
+      "reason": "The first highlighted atlas cell contains the large spark. The active cell advances to a wide thin ring with a small spark, matching the enlarged particle image and frame number.",
+      "version": 2,
+      "fingerprint": "77892dee45f9370cd27d0e7af8289157b79149308f8ac2863b4e2fcaa0acfef6",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Particle age steps across the atlas and into its second row while the preview stays fixed. The text explains lifetime scaling, cell padding and the limits of blending flat frames.",
+      "reason": "Particle age selects discrete cells, including the jump to the next row. The displayed frame index and enlarged ring let readers associate the particle with one atlas drawing.",
       "version": 1,
-      "fingerprint": "107f8f3a20144ca3b3d6f0c65cdbc669dfae76e687114797146143a0170ba873",
+      "fingerprint": "b9ce19d3ffc1577af95644c760b444394e4b79a31bad06c1b6f70db0b950297c",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The atlas outline and enlarged sprite advance from a bright ignition to scattered smoke dots. A later first cell moves the preview toward the last frames at the same age.",
-      "version": 1,
-      "fingerprint": "ba034ea248431fa379f10985d8e321204e399ae8dc7791380407b0825db5e1ac",
+      "reason": "With no skipped cells, aging the burst moves the gold selection from cell 1 to 12. Skipping ten cells leaves only the last two. At 49% age cell 11 is selected and at 50% the magnified sprite switches to cell 12 without blending.",
+      "version": 2,
+      "fingerprint": "517a6017fa68f7f66b5a58072630ce49ec02b8bd05742624e88b07edca5729d6",
       "reviewed": "2026-12-27"
     }
   }

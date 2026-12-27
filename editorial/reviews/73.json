@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The zero setting shows matching rows of repeated grass. At full strength straw-colored patches span several clumps while their size, shape and spacing remain unchanged.",
-      "version": 1,
-      "fingerprint": "1bfacc19d23892e9fe9352d944d42c4da41701bfa1be94f0c15fab9335b72780",
+      "reason": "Repeated green tufts gain broad straw-colored bands that cross several cells. The repeated three-leaf silhouette remains intact, exposing what tint variation cannot fix.",
+      "version": 2,
+      "fingerprint": "047b1ffd6debf53766937545d22dbbf84cb9fcbfd3dfa9e456386af525d10ab6",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The 0% and 100% keyboard settings revealed how a broad tint pattern can cross tile boundaries while the individual grass blades keep repeating. Reset worked at phone and desktop widths.",
+      "reason": "Variation broadens the color contrast over several tufts. The same small shapes remain easy to count at full strength, exposing the limit of color variation.",
       "version": 1,
-      "fingerprint": "4cab9b0f40d6b903ad8651f26cf4ca6761800545313265bd4d493ba3b19d5112",
+      "fingerprint": "8fe10916c6d5883d7eef841f33f7505416076fcc70f82a5e549878a85b08531a",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Increasing tint variation adds warm straw patches to a uniform green meadow. The scale control changes the size of the color patches without redistributing the blades.",
-      "version": 1,
-      "fingerprint": "c7230459974d6c472f24053e87561e9061e86f3f44f44070b603a6345db9a9f3",
+      "reason": "Zero tint leaves a green plot. Full tint reveals straw patches whose scale shrinks as frequency rises. The same 580 blades keep their positions and silhouettes. Only vertex color changes.",
+      "version": 2,
+      "fingerprint": "9db2e9ba30c2489ec547592c52255277a2d8557b6f62f5f04b74ad0ad41a7f26",
       "reviewed": "2026-12-27"
     }
   }

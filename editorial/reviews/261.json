@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "An enlarged staircase acquires intermediate edge colors. A nearby cyan accent shows a separate cost of the same kind of smoothing.",
-      "version": 1,
-      "fingerprint": "f3ebd72e217688b3d8334731e47a62cf5f71778598c9afb517472ddf41971146",
+      "reason": "The hard staircase and the colored accent provide two edge types. Softening the steps also weakens fine contrast, exposing a visible cost of the simplified image filter.",
+      "version": 2,
+      "fingerprint": "ac70517be5fa65ff66da2a72d85c9a91459485673e0b9c7eb323d4fb5009759a",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing blending softens the steps and the thin stroke together. The exaggerated stroke makes loss of intentional detail visible without claiming an FXAA implementation.",
+      "reason": "Increasing the blend softens both staircase and thin accent. The caption flags the exaggerated loss of fine detail in this edge-filter example.",
       "version": 1,
-      "fingerprint": "cef2550f3bcff5af484060456391d2aec22c650396feb4a7241d94b5ded7443c",
+      "fingerprint": "693bf52936fe34e10b7f7d605d899b1ae1b546b3ab80adcf1de28ef4f98c55ba",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Higher contrast thresholds leave more of the stripe untouched. The post-filter visibly smooths accepted edges after shading.",
-      "version": 1,
-      "fingerprint": "987fb7756fda3c112ce011e28b29db19024b05c74de09f0c4a728e36f10af46e",
+      "reason": "The right stripe softens around stair corners at a low luma threshold. Maximum threshold or zero blend leaves the same steps as the left. The filter uses only immediate neighbors.",
+      "version": 2,
+      "fingerprint": "03c5bb63b38be15e85291dae0182e14720c6b51aa778bbe8bd1755d06bb04abd",
       "reviewed": "2026-12-27"
     }
   }

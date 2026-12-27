@@ -47,42 +47,63 @@ const ruins = (offset = 0) =>
   group(offset, 0, hill(68, D) + tree(65, 118, 1.8, G) + tree(185, 110, 1.2, G) + box(120, 98, 1.1))
 const fog = (y: number, c = C) => soft(11, oval(120, y, 137, 33, c))
 const cone = solid('M108 22L42 117H198L132 22Z', '#ffcb614c')
-const sky = (b: boolean) =>
-  rect(0, 0, 240, 140, b ? '#754d80' : '#4878ae', 0) + lamp(169, b ? 84 : 34, 16, O) + hill(100, D)
 const marks = (offset = 0) => loop(7, (i) => tree(26 + i * 32 - offset, 110, 0.8, i % 2 ? S : V))
 const windowScene = (gain: number, light: number) =>
   rect(12, 13, 216, 114, color(0.14 * gain)) +
   rect(83, 22, 74, 74, color(light)) +
-  tree(116, 91, 1.4, color(light * 0.56)) +
+  solid(
+    'M113 91V79H95L105 61H99L109 45H105L116 27L127 45H123L133 61H127L137 79H119V91Z',
+    color(light * 0.41),
+  ) +
   box(47, 97, 0.88, color(0.27 * gain))
-const crack =
-  path('M74 22L124 55 162 16M124 55L97 82 114 119M97 82L58 75M124 55L183 80', B, 3) +
-  path('M103 41L139 40 146 64 113 66Z', B, 2)
+const precutPieces = [
+  ['M55 22H115L108 65 55 84Z', -1, -1],
+  ['M115 22H183V49L108 65Z', 1, -1],
+  ['M55 84L108 65 130 118H55Z', -1, 1],
+  ['M108 65L183 49V118H130Z', 1, 1],
+] as const
 const blades = (p: number) => 3 + Math.round(6 * p)
 export const camera: Plates = {
   190: pic(
     'Intact stone',
-    'Prepared fracture lines',
-    'The fracture network is authored before impact. Follow the seams that meet at the marked impact point.',
-    (b) => rect(58, 18, 125, 102, S, 4) + (b ? crack + dot(124, 55, 7, O, 2) : ''),
+    'Four pre-cut pieces',
+    'Close the gaps to see four pieces fit one outline. The seams are prepared before the hit. Moving the pieces apart reveals the existing cuts.',
+    (b, p) =>
+      b
+        ? precutPieces
+            .map(([d, x, y], i) => group(x * 15 * p, y * 12 * p, path(d, B, 1.3, [S, V, C, S][i])))
+            .join('')
+        : rect(55, 22, 128, 96, S, 0),
+    'Piece separation',
   ),
   191: pic(
-    'Individual pieces',
-    'Cluster hierarchy',
-    'Bricks become two groups under one parent. Breaking the parent can release entire blocks.',
-    (b) =>
-      grid(6, 3, (i, j) => rect(25 + i * 32, 71 + j * 18, 30, 16, b ? (i < 3 ? V : C) : S)) +
-      (b
-        ? path('M120 16V35H70V63M120 35H167V63', W, 1.5) +
-          dot(120, 16, 6, O) +
-          dot(70, 43, 6, V) +
-          dot(167, 43, 6, C)
-        : ''),
+    '18 bricks',
+    'One parent, two clusters',
+    'Pull the two branches apart. Each set of nine bricks still moves as one piece after the gold parent connection breaks.',
+    (b, p) => {
+      const shift = b ? 13 * p : 0
+      return (
+        grid(6, 3, (i, j) =>
+          rect(25 + i * 32 + (i < 3 ? -shift : shift), 71 + j * 18, 30, 16, b ? (i < 3 ? V : C) : S),
+        ) +
+        (b
+          ? loop(2, (i) => {
+              const x = i ? 167 + shift : 70 - shift
+              return (
+                (p === 0 ? line(120, 16, x, 43, W, 1.6) : '') +
+                line(x, 43, x, 64, W, 1.6) +
+                dot(x, 43, 6, i ? C : V)
+              )
+            }) + (p === 0 ? dot(120, 16, 6, O) : text(120, 19, 'Parent released', O))
+          : '')
+      )
+    },
+    'Cluster separation',
   ),
   192: pic(
     'Before impact',
     'Rigid rotation',
-    'An off-center hit moves the box and changes its orientation while preserving its shape.',
+    'Follow the dark corner dot. An impulse above the center makes the block turn clockwise as it travels. The arc is illustrative and the side lengths stay fixed.',
     (b, p) =>
       floor +
       group(
@@ -92,20 +113,20 @@ export const camera: Plates = {
         1,
         b ? 90 * p : 0,
       ) +
-      arrow(18, 65, 58, 65, O, 4),
+      (b && p ? dot(95, 84, 3, S) : arrow(18, 65, 62, 65, O, 4)),
     'Time after impact',
   ),
   193: pic(
     'Large fragments',
-    'Fine debris',
-    'Large chunks follow short arcs. A wider fan of small fragments extends the impact visually.',
+    'Same chunks plus fine debris',
+    'Follow the same five purple chunks in both views. Adding small gold chips makes the burst spread farther from the impact without changing the large pieces.',
     (b, p) =>
       floor +
       loop(b ? 49 : 5, (i) => {
         const t = p
         return poly(
           118 + t * (noise(i) - 0.5) * (i < 5 ? 116 : 202),
-          107 - t * (1 - t) * 346 * noise(i + 9),
+          (i < 5 ? 107 : 112) - t * (1 - t) * 346 * noise(i + 9),
           i < 5 ? 9 : 2 + noise(i) * 2,
           5,
           i < 5 ? V : O,
@@ -116,20 +137,28 @@ export const camera: Plates = {
   ),
   194: pic(
     'Closed door',
-    'Broken replacement',
-    'Both models share the highlighted hinge. The broken mesh changes the opening and collision shape.',
-    (b) =>
+    'Damage state',
+    'Cross the white 50% damage mark to replace the entire door in one step. Watch the cyan hinge stay put. Collision would need a separate update.',
+    (b, p) =>
       floor +
       rect(65, 18, 11, 101, S) +
-      (b
+      (b && p >= 0.5
         ? solid('M76 22H165V41L127 57 142 83 92 64 115 115H76Z', V)
         : rect(76, 22, 89, 93, V) + dot(154, 75, 5, O)) +
-      dot(72, 113, 5, C),
+      dot(72, 113, 5, C) +
+      (b
+        ? rect(65, 125, 100, 6, D) +
+          rect(65, 125, 100 * p, 6, p < 0.5 ? C : O) +
+          line(115, 121, 115, 135, W, 2) +
+          text(186, 132, '50%', W, 10)
+        : ''),
+    'Damage',
+    (p) => Math.round(p * 100) + '% · ' + (p < 0.5 ? 'intact' : 'swapped'),
   ),
   195: pic(
     'Original bounds',
     'Vertex shader offset',
-    'The line of rendered vertices rises above the original bounds. Physics can stay on the flat surface.',
+    'The cyan vertices move before projection. Purple lines measure their offsets from the original mesh. Its flat collision surface can stay behind.',
     (b, p) =>
       rect(19, 81, 202, 15, D) +
       line(20, 88, 220, 88, S, 1) +
@@ -143,47 +172,78 @@ export const camera: Plates = {
   196: pic(
     'Blast point',
     'Persistent ground mark',
-    'The dark radial stain remains after the blast fades, but the ground profile below stays flat.',
-    (b) =>
+    'Move the impact along the paving. A decal leaves a dark scar in the same spot after the flash fades. The straight ground profile stays level.',
+    (b, p) =>
       oval(120, 72, 103, 43, S) +
-      (b
-        ? oval(120, 71, 41, 20, D) +
-          loop(16, (i) => group(120, 71, line(6, 0, 28 + noise(i) * 20, 0, B, 2), 1, i * 22.5))
-        : glow(120, 70, 43, O)) +
+      group(
+        (p - 0.5) * 95,
+        0,
+        b
+          ? oval(120, 71, 41, 20, D) +
+              group(
+                120,
+                71,
+                '<g transform="scale(1 .52)">' +
+                  loop(16, (i) => group(0, 0, line(6, 0, 28 + noise(i) * 20, 0, B, 2), 1, i * 22.5)) +
+                  '</g>',
+              )
+          : glow(120, 70, 43, O),
+      ) +
       floor,
+    'Impact position',
   ),
   198: pic(
-    'Unobstructed ray',
-    'First hit blocks sight',
-    'The wall intercepts the eye-to-target segment. The far segment is excluded from visibility.',
-    (b) =>
-      actor(38, 111, 1.23, C) +
-      actor(201, 111, 1.23, O) +
-      (b
-        ? rect(112, 29, 17, 89, S) + line(43, 49, 112, 49, C) + dot(112, 49, 6, P)
-        : arrow(43, 49, 189, 49, C)),
+    'Open sight line',
+    'Wall height test',
+    'Raise the wall until it crosses the eye-level ray. The pink dot marks the first hit. A single ray ignores any part of the target still visible above or below it.',
+    (b, p) => {
+      const height = b ? 100 * p : 0,
+        blocked = height >= 67
+      return (
+        actor(38, 111, 1.23, C) +
+        actor(201, 111, 1.23, O) +
+        (height ? rect(112, 116 - height, 17, height, S) : '') +
+        (blocked ? line(43, 49, 112, 49, C) + dot(112, 49, 5, P) : arrow(43, 49, 189, 49, C)) +
+        text(120, 132, blocked ? 'Blocked' : 'Visible', blocked ? P : C)
+      )
+    },
+    'Wall height',
   ),
   199: pic(
     'Solo vision',
-    'Union with ally',
-    'The second circle reveals additional terrain. The overlap belongs to both observers and is counted once.',
-    (b, p) =>
-      alpha(0.35, dot(79, 70, 56, C)) +
-      dot(79, 70, 7, C) +
-      (b ? alpha(0.38, dot(79 + p * 98, 70, 56, V)) + dot(79 + p * 98, 70, 7, V) : ''),
+    'Shared team vision',
+    'Move the second scout away. Shared ground counts once, so the team gains only the part of the second circle outside the first. The area assumes no obstacles.',
+    (b, p) => {
+      const separation = b ? 108 * p : 0,
+        radius = 48,
+        x = 65 + separation
+      const t = separation / (2 * radius)
+      const overlap = t >= 1 ? 0 : (2 * (Math.acos(t) - t * Math.sqrt(1 - t * t))) / pi
+      return (
+        dot(65, 59, radius, '#30606a') +
+        (b ? dot(x, 59, radius, '#30606a') : '') +
+        dot(65, 59, radius, C, 1.5) +
+        dot(65, 59, 5, C) +
+        (b ? dot(x, 59, radius, V, 1.5) + dot(x, 59, 7, V, 2) : '') +
+        text(120, 129, (2 - overlap).toFixed(2) + '× solo area', W)
+      )
+    },
     'Ally distance',
   ),
   200: pic(
     'Wall in the way',
     'Faded obstruction',
-    'Reducing opacity only on the intervening wall keeps the character readable without altering the background.',
-    (b, p) => ruins() + actor(120, 114, 1.55, O) + alpha(b ? 1 - p : 1, wall(71, 15, 99, 107, S)),
+    'Fade the bricks over the player. Their opacity falls until the amber silhouette is clear, while both trees keep their original contrast.',
+    (b, p) =>
+      ruins() +
+      actor(120, 114, 1.55, O) +
+      alpha(b ? 1 - p : 1, rect(71, 15, 99, 107, D) + wall(71, 15, 99, 107, S)),
     'Fade',
   ),
   201: pic(
     'Solid screen',
     'Dithered coverage',
-    'A changing fraction of the foreground fragments is discarded. Every surviving fragment is still opaque.',
+    'Raise the discard threshold to cut more holes in the purple screen. The figure shows through the holes. Every surviving square remains fully opaque.',
     (b, p) =>
       actor(120, 122, 1.7, O) +
       '<g shape-rendering="crispEdges">' +
@@ -192,16 +252,27 @@ export const camera: Plates = {
     'Discard fraction',
   ),
   202: pic(
-    'Scene depth',
-    'Custom depth',
-    'Raise the wall until it hides the figure in scene depth. Only the figure writes to this custom pass, so its silhouette remains complete.',
-    (b, p) => actor(120, 116, 1.5, S) + (b ? '' : rect(36, 117 - p * 101, 162, p * 101, W)),
+    'Main depth at the ring',
+    'Selected object depth',
+    'Raise the white wall past the pink ring. The main buffer stores the nearer wall. Only the figure writes to the custom pass, so a shader can compare the two distances there to detect a hidden player.',
+    (b, p) => {
+      const h = Math.round(101 * p)
+      const blocked = !b && 117 - h <= 67
+      return (
+        actor(120, 116, 1.5, S) +
+        (b ? '' : rect(36, 117 - h, 162, h, W, 0)) +
+        dot(120, 67, 9, B, 3) +
+        dot(120, 67, 9, P, 1.6) +
+        dot(120, 67, 1.6, B) +
+        text(120, 132, blocked ? 'Wall · 3 m' : 'Player · 6 m', W, 12)
+      )
+    },
     'Wall height',
   ),
   203: pic(
     'Stencil ID 1',
     'Pixels that pass',
-    'Slide the arch across a stationary landscape. The second scene appears only at pixels carrying stencil value 1.',
+    'Slide the arch over the landscape. The first pass writes 1 inside it and leaves 0 elsewhere. The next pass draws the trees and sun only where the test finds 1.',
     (b, p) => {
       const x = 56 + 128 * p
       const opening = 'M' + (x - 39) + ' 125V60a39 39 0 0 1 78 0V125Z'
@@ -216,7 +287,10 @@ export const camera: Plates = {
             '" fill-rule="evenodd" d="M0 0H240V140H0Z' +
             opening +
             '"/>'
-          : rect(0, 0, 240, 140, D) + solid(opening, V) + text(x, 84, '1', B, 24)) + path(opening, V, 3)
+          : rect(0, 0, 240, 140, D) +
+            solid(opening, V) +
+            text(x, 84, '1', B, 24) +
+            text(x > 120 ? 40 : 200, 84, '0', W, 20)) + path(opening, V, 3)
       )
     },
     'Portal position',
@@ -230,8 +304,7 @@ export const camera: Plates = {
         group(
           48 + i * 72,
           70,
-          (b && i !== Math.round(2 * p) ? '' : poly(0, 0, 33, 4, O)) +
-            poly(0, 0, 28, 4, B) +
+          (b && i !== Math.round(2 * p) ? '' : path('M0 -27L17 -4L0 28L-17 -4Z', O, 3)) +
             gem(0, 0, 1.18, i === 1 ? C : S),
         ),
       ),
@@ -271,21 +344,21 @@ export const camera: Plates = {
   206: pic(
     'No fog',
     'Low fog bank',
-    'Raising the fog line covers the bases of trees before their crowns.',
-    (b, p) => ruins() + (b ? alpha(0.59, soft(12, rect(0, 129 - 91 * p, 240, 119, C))) : ''),
+    'Lift the fog bank from the valley floor. Trunks disappear into the mist before crowns at the same distance. Here a soft band approximates the height profile.',
+    (b, p) => ruins() + (b ? alpha(0.59, soft(12, rect(-30, 150 - 110 * p, 300, 146, C))) : ''),
     'Fog height',
   ),
   207: pic(
     'Empty clearing',
     'Local mist',
-    'Mist gathers around the crate. As the bank widens it reaches the trees, leaving the sky clear.',
+    'Expand the mist from the crate toward the trunks. The treetops stay clear because this volume has a limited height as well as a radius.',
     (b, p) => ruins() + (b ? alpha(0.67, soft(11, oval(120, 89, p * 88, 34, W))) : ''),
     'Volume radius',
   ),
   208: pic(
     'Clear air',
     'Scattering toward the eye',
-    'Keep the ground illumination fixed. In hazy air, some light changes direction before reaching the floor. Follow the cyan path from the marked point to the observer.',
+    'Watch the cyan path. Airborne particles redirect light toward the eye, making the cone visible from the side. The floor stays fixed here to isolate scattering.',
     (b, p) => {
       const amount = b ? p : 0
       return (
@@ -307,35 +380,43 @@ export const camera: Plates = {
     'Scattering',
   ),
   209: pic(
-    'Sky gaps',
-    'Radial streaks',
-    'Streaks follow lines from the sun through the gaps between branches.',
+    'Bright openings',
+    'Screen-space shafts',
+    'Trace each gold streak back through a slit to the sun. A radial image filter spreads visible brightness along these lines. A blocked region between slits stays dark.',
     (b, p) =>
       lamp(120, 14) +
       (b
         ? alpha(
             p,
-            loop(5, (i) => solid('M120 14L' + (i * 55 + 2) + ' 133h16Z', '#ffdb8166')),
+            loop(5, (i) => {
+              const x = 120 + (i - 2) * 47
+              return solid('M120 14L' + (x - 10) + ' 136h20Z', '#ffdb81aa')
+            }),
           )
         : '') +
-      loop(6, (i) => tree(20 + i * 40, 108, 1 + (i % 2) * 0.25, S)),
+      rect(0, 50, 240, 9, S, 0) +
+      loop(5, (i) => rect(120 + (i - 2) * 16 - 4, 50, 8, 9, O, 0)) +
+      text(38, 33, 'Screen', W, 10),
     'Shaft intensity',
   ),
   210: pic(
     'Sunlit hillside',
     'Projected shadow',
-    'Move the cloud and follow its offset shadow on the ground below.',
+    'Move the cloud across the hill. It blocks direct sunlight, so the soft shadow travels with it. The gold guide follows the sunlight direction to the shadow center.',
     (b, p) =>
       hill(93, G) +
       tree(54, 121, 1.08) +
       clouds(43 + 113 * p, 42, 1) +
-      (b ? alpha(0.52, soft(4, oval(69 + 113 * p, 121, 43, 7, D))) : ''),
+      (b
+        ? line(47 + 113 * p, 54, 69 + 113 * p, 121, O, 1.8) +
+          alpha(0.52, soft(4, oval(69 + 113 * p, 121, 43, 7, D)))
+        : ''),
     'Cloud position',
   ),
   211: pic(
     'Still air',
     'Pollen volume',
-    'Particles of different apparent sizes make the air between camera and trees visible.',
+    'Add pollen and compare the specks against the still trees. Different apparent sizes suggest depth without covering the view in uniform haze.',
     (b, p) =>
       ruins() +
       (b
@@ -344,23 +425,32 @@ export const camera: Plates = {
           )
         : ''),
     'Particle count',
+    (p) => String(Math.floor(85 * p)),
   ),
   212: pic(
     'High sun',
-    'Near the horizon',
-    'As the sun drops, the light travels through more atmosphere. The horizon warms before the zenith.',
-    (b, p) =>
-      loop(31, (i) =>
-        rect(0, i * 4, 240, 4.2, hue(b ? 212 + 184 * Math.min(1, (p * i) / 18) : 212, 36 + i * 1.35), 0),
-      ) +
-      lamp(163, 22 + (b ? 72 * p : 0), 14, W) +
-      hill(109, D),
+    'Sun descending',
+    'Lower the sun. A longer path through air scatters more blue out of the direct beam. This illustrative sky warms near the horizon first.',
+    (b, p) => {
+      const t = b ? p : 0
+      return (
+        loop(40, (i) => {
+          const h = i / 39,
+            warm = t * t * h
+          const channels = [28 + 134 * h + 105 * warm, 80 + 129 * h - 60 * warm, 167 + 88 * h - 150 * warm]
+          return rect(0, 3 * i, 240, 4, 'rgb(' + channels.map(Math.round).join(',') + ')', 0)
+        }) +
+        lamp(163, 22 + 72 * t, 14, W) +
+        alpha(t, dot(163, 22 + 72 * t, 14, '#ffd993')) +
+        hill(109, D)
+      )
+    },
     'Sunset progress',
   ),
   213: pic(
-    'Uniform density',
+    'Fog without shadows',
     'Fog with shadows',
-    'A solid blocker removes part of the scattered light inside the fog itself.',
+    'Follow the cone past the gray bar. The bar blocks direct light, so the fog in its shadow scatters less light toward you even at the same density.',
     (b, p) =>
       alpha(0.5, fog(74, S)) +
       cone +
@@ -393,18 +483,36 @@ export const camera: Plates = {
     (p) => Math.round(100 * Math.exp(-10 * 0.26 * p)) + '% at the top',
   ),
   215: pic(
-    'Cloud outline',
-    'Lit density layers',
-    'The bright upper layers face the sun. Denser portions shade the cloud below.',
-    (b, p) =>
-      sky(false) +
-      clouds(119, 78, 1.85, b ? S : W) +
-      (b
-        ? loop(29, (i) => {
-            const y = noise(i) * 26
-            return dot(65 + noise(90 + i) * 108, 52 + y, 9 + noise(i + 29) * 14, color(0.98 - (y * p) / 52))
-          })
-        : ''),
+    'Cloud silhouette',
+    'Light through the cloud',
+    'Follow a column down from the sun. More droplets above a point leave less light for it. In this vertical slice the thick center darkens more than the thin edges.',
+    (b, p) => {
+      const columns = loop(40, (i) => {
+        const x = 21 + i * 5
+        const top =
+          81 -
+          Math.max(
+            ...[
+              [70, 62, 41],
+              [124, 67, 47],
+              [174, 46, 26],
+            ].map(([u, w, h]) => h * Math.sqrt(Math.max(0, 1 - ((x - u) / w) ** 2))),
+          )
+        return loop(21, (j) => {
+          const y = 30 + j * 3
+          return y < top || y > 93 - (x - 120) ** 2 / 710
+            ? ''
+            : rect(x - 2.5, y, 5.9, 3.9, color(b ? 0.31 + 0.69 * Math.exp((-(y - top) * p) / 32) : 1), 0)
+        })
+      })
+      return (
+        rect(0, 0, 240, 140, '#4878ae') +
+        hill(119, D) +
+        lamp(122, 13, 8, O) +
+        columns +
+        (b ? loop(3, (i) => arrow(70 + i * 53, 23, 70 + i * 53, [39, 33, 52][i], O, 1.8)) : '')
+      )
+    },
     'Self-shadow',
   ),
   216: pic(
@@ -435,9 +543,9 @@ export const camera: Plates = {
   217: pic(
     'Isotropic',
     'Forward scattering',
-    'Longer rays indicate a stronger response. The lobe concentrates in the original direction of travel.',
+    'The gold arrow points along the incoming beam. Longer cyan spokes indicate more scattering in that direction. Raise directionality to favor light continuing forward.',
     (b, p) =>
-      arrow(15, 70, 98, 70, O) +
+      arrow(9, 70, 51, 70, O, 3) +
       loop(28, (i) => {
         const a = (i * pi) / 14,
           r = b ? 49 + p * (84 * Math.pow((1 + cos(a)) / 2, 1 + p * 7) - 38) : 49
@@ -449,20 +557,20 @@ export const camera: Plates = {
   218: pic(
     'Cloud cover',
     'Crepuscular rays',
-    'Opening gaps in the cloud deck lets several columns of sunlight cross the valley.',
+    'Widen the three openings. More sunlit air becomes visible between the shadows. Perspective makes these nearly parallel shafts appear to fan out.',
     (b, p) =>
       lamp(120, 21) +
       (b && p > 0
         ? loop(3, (i) =>
             solid(
               'M' +
-                (63 + 53 * i) +
+                (66.5 + 53 * i - 5.85 * p) +
                 ' 42l' +
                 (i * 35 - 35) +
                 ' 98h' +
                 32 * p +
                 'L' +
-                (63 + 53 * i + 9 * p) +
+                (66.5 + 53 * i + 5.85 * p) +
                 ' 42Z',
               '#ffdf9a77',
             ),
@@ -473,22 +581,21 @@ export const camera: Plates = {
     'Gap width',
   ),
   220: pic(
-    'Round aperture',
-    'Polygonal bokeh',
-    'Bright points out of focus inherit the shape of the aperture. Count the corners as you change the blade count.',
-    (b, p) =>
-      loop(12, (i) =>
-        alpha(
-          0.55,
-          poly(
-            24 + noise(i) * 192,
-            23 + noise(i + 55) * 96,
-            8 + 14 * noise(i + 12),
-            b ? blades(p) : 36,
-            [O, C, V][i % 3],
-          ),
-        ),
-      ),
+    'Circular aperture',
+    'Straight aperture blades',
+    'Compare the opening with the bright spots. Each out-of-focus lamp takes the outline of that opening. Count its corners as you add blades. The blur approaches a disk.',
+    (b, p) => {
+      const sides = b ? blades(p) : 48
+      return (
+        dot(49, 60, 37, S) +
+        dot(49, 60, 34, D) +
+        poly(49, 60, 26, sides, W) +
+        text(49, 119, 'Aperture', W, 11) +
+        arrow(93, 60, 113, 60, C) +
+        alpha(0.75, poly(146, 41, 20, sides, C) + poly(193, 66, 29, sides, O) + poly(141, 84, 15, sides, V)) +
+        text(175, 119, 'Blurred lamps', W, 11)
+      )
+    },
     'Blade count',
     (p) => String(blades(p)),
   ),
@@ -532,14 +639,21 @@ export const camera: Plates = {
     (p) => Math.round(p * 40) + ' ms',
   ),
   222: pic(
-    'Frozen object',
-    'Object motion',
-    'The trees stay sharp. Only the fast ball accumulates a trail.',
-    (b, p) =>
-      marks() +
-      (b ? loop(18, (i) => alpha(0.13, dot(165 - i * 6 * p, 59, 14, O))) : '') +
-      dot(165, 59, 14, O),
+    'Instant exposure',
+    'Moving object only',
+    'Increase the speed at a fixed exposure. The gold ball contributes to more positions, leaving less light at each. The same trees appear in all 18 samples and stay sharp.',
+    (b, p) => {
+      const travel = b ? 102 * p : 0
+      const frame = (x: number) => rect(0, 0, 240, 75, '#191d33', 0) + dot(x, 59, 14, O)
+      return (
+        (travel ? loop(18, (i) => alpha(1 / (i + 1), frame(165 - (i * travel) / 17))) : frame(165)) +
+        marks() +
+        (travel > 8 ? arrow(165 - travel, 27, 165, 27, O) : '') +
+        text(120, 130, Math.round(travel) + ' px during exposure', W)
+      )
+    },
     'Object speed',
+    (p) => Math.round(102 * p) + ' px / exposure',
   ),
   223: pic(
     'Fixed crosshair',
@@ -572,7 +686,7 @@ export const camera: Plates = {
     'Gradual follow',
     'The amber target jumps to its new position. The cyan view center closes a fraction of the remaining gap each moment. Compare how far it travels in the first and last quarter.',
     (b, p) => {
-      const center = (t: number) => (b ? 189 - 145 * Math.exp(-4 * t) : 189)
+      const center = (t: number) => (b ? 189 - 145 * Math.exp(-3.2 * t) : 189)
       const x = center(p)
       return (
         line(44, 55, 189, 55, D, 2) +
@@ -591,25 +705,33 @@ export const camera: Plates = {
     (p) => p.toFixed(2) + ' s',
   ),
   225: pic(
-    'Narrow view',
-    'Wider view',
-    'At fixed camera position, a wider angle fits more trees and makes the same character appear smaller.',
-    (b, p) => group(120, 70, group(-120, -70, marks() + actor(120, 115, 1.33, O)), b ? 1.38 - p * 0.7 : 1.55),
+    'Fixed 50° horizontal view',
+    'Adjustable horizontal view',
+    'Keep the camera in place. As the angle widens, more trees fit along the edges and the middle character shrinks. The frame stays the same size.',
+    (b, p) => {
+      const angle = b ? 50 + 50 * p : 50
+      const scale = (1.5 * Math.tan((25 * pi) / 180)) / Math.tan((angle * pi) / 360)
+      const row = loop(15, (i) => tree(-104 + i * 32, 110, 0.8, i % 2 ? S : V))
+      return group(120, 70, group(-120, -70, row + actor(120, 111, 1.33, O)), scale)
+    },
     'Field of view',
+    (p) => Math.round(50 + 50 * p) + '°',
   ),
   226: pic(
     'Bright source',
     'Lens ghosts',
-    'Move the light. The ghost images follow the axis through the center of the lens.',
+    'Move the source across the sky. Internal reflections can produce faint ghost images along the guide through the center of the frame. Watch the far ghost move in the opposite direction.',
     (b, p) => {
       const x = 38 + 143 * p
       return (
         lamp(x, 28, 14) +
         (b
-          ? loop(5, (i) =>
+          ? line(x, 28, 240 - x, 112, S, 1) +
+            dot(120, 70, 3, W) +
+            loop(5, (i) =>
               alpha(
                 0.32,
-                poly(120 + (120 - x) * (i - 1) * 0.37, 70 + 14 * (i - 1), 6 + i * 4, 7, i % 2 ? C : V),
+                poly(120 + ((120 - x) * (i - 1)) / 3, 70 + 14 * (i - 1), 6 + i * 4, 7, i % 2 ? C : V),
               ),
             )
           : '')
@@ -620,10 +742,10 @@ export const camera: Plates = {
   227: pic(
     'Straight grid',
     'Barrel projection',
-    'Grid lines bow away from the center. Strong distortion compresses the corners.',
+    'Increase barrel distortion. The center lines stay straight while the outer grid lines bow. Compare the spacing of corner cells with the middle cells.',
     (b, p) => {
       const pt = (x: number, y: number) => {
-        const k = b ? 1 - 0.19 * p * (x * x + y * y) : 1
+        const k = b ? 1 / (1 + 0.25 * p * (x * x + y * y)) : 1
         return [120 + x * 101 * k, 70 + y * 59 * k]
       }
       return loop(
@@ -638,7 +760,7 @@ export const camera: Plates = {
   231: pic(
     'Clean glass',
     'Illuminated dust',
-    'Spots become visible near the intense source. Move it away and the same patches fade.',
+    'Follow one dust ring. As glare moves past it, scattered light reveals the dirt and then fades. The ring stays in the same place on the lens.',
     (b, p) => {
       const x = 39 + p * 160
       return (
@@ -646,10 +768,8 @@ export const camera: Plates = {
         (b
           ? loop(70, (i) => {
               const u = noise(i) * 215 + 15
-              return alpha(
-                0.57 - Math.abs(x - u) / 115,
-                dot(u, 12 + noise(i + 7) * 111, 2 + noise(i + 3) * 5, O, 1),
-              )
+              const y = 12 + noise(i + 7) * 111
+              return alpha(0.72 - Math.hypot(x - u, 63 - y) / 99, dot(u, y, 2 + noise(i + 3) * 5, O, 1))
             })
           : '')
       )
@@ -678,9 +798,11 @@ export const camera: Plates = {
   234: pic(
     'Input color grid',
     'Table lookup',
-    'Each cell on the right is the output for the corresponding input. One table grades the whole palette.',
+    'Watch the outlined cell while raising the grade. A lookup table supplies a replacement color for each input. This palette shows a few example mappings from a larger set.',
     (b, p) =>
-      tiles(12, 6, (x, y) => hue(x * 30 + (b ? 52 * p * sin(x / 2) : 0), 25 + y * 10 + (b ? 7 * p : 0)), 2),
+      tiles(12, 6, (x, y) => hue(x * 30 + (b ? 52 * p * sin(x / 2) : 0), 25 + y * 10 + (b ? 7 * p : 0)), 2) +
+      path('M67 50H86V70H67Z', B, 4) +
+      path('M67 50H86V70H67Z', W, 2),
     'Grade amount',
   ),
   236: pic(
@@ -710,7 +832,7 @@ export const camera: Plates = {
   237: pic(
     'Encoded values',
     'Common scene value',
-    'Change the brightness of one patch. Its log and linear readings differ, then agree after decoding. This toy curve illustrates the input step of ACES.',
+    'Set a midtone. The same patch has different log and linear readings. Input transforms bring them to one working value. This toy curve illustrates only the input stage of ACES.',
     (b, p) => {
       const log = Math.log10(1 + 9 * p)
       const linear = b ? (10 ** log - 1) / 9 : log
@@ -755,48 +877,69 @@ export const camera: Plates = {
   239: pic(
     'Just entered',
     'Adapted to darkness',
-    'The whole room brightens as the eye adapts. The bright window can lose detail.',
-    (b, p) => windowScene(b ? 1 + 2.2 * (1 - Math.exp(-4 * p)) : 1, b ? 1 + 1.3 * p : 1),
+    'Step into a dark room. The camera gradually increases gain across the whole image. Watch the crate emerge and the bright tree wash out against the window.',
+    (b, p) => {
+      const gain = b ? 1 + 2.2 * (1 - Math.exp(-4 * p)) : 1
+      return windowScene(gain, gain)
+    },
     'Adaptation time',
+    (p) => p.toFixed(2) + ' s',
   ),
   240: pic(
     'Global exposure',
     'Local exposure',
-    'The room brightens independently of the view through the window.',
+    'Raise the gain only inside the room. The box emerges while the tree keeps its original contrast. Here a fixed region stands in for a local brightness estimate.',
     (b, p) => windowScene(b ? 1 + 2 * p : 1, 1),
     'Interior gain',
+    (p) => (1 + 2 * p).toFixed(2) + '×',
   ),
   242: pic(
     'Emissive rune',
     'Soft bloom',
-    'A blurred copy spreads beyond the bright strokes, leaving the original rune sharp.',
+    'Increase the blur radius. The bright rune feeds a soft glow into nearby dark pixels while its thin, sharp center stroke stays in place.',
     (b, p) => {
-      const rune = path('M120 21L154 68 120 117 86 68Z M120 36V95', C, 5)
-      return (b ? soft(4 + 10 * p, rune + rune + rune) + soft(4, rune) : '') + rune
+      const rune = (w: number) => path('M120 21L154 68 120 117 86 68Z M120 36V95', C, w)
+      return (
+        (b && p ? alpha(Math.min(1, 5 * p), soft(3 + 12 * p, rune(11)) + soft(4, rune(5))) : '') + rune(5)
+      )
     },
     'Spread',
   ),
   243: pic(
     'Point light',
     'Star glare',
-    'Lengthen six directional streaks around the point light. Compare their narrow tips with the unchanged circular glow.',
+    'Increase glare. Light from a single source spreads along six streaks. Their directions stay fixed as they extend beyond the circular glow.',
     (b, p) =>
       glow(120, 70, 38) +
       (b
-        ? loop(6, (i) => group(120, 70, line(0, 0, 51 * p * (i % 3 === 0 ? 2 : 1), 0, O, 2), 1, i * 60))
+        ? loop(6, (i) =>
+            group(120, 70, solid('M0 -1.6L' + 51 * p * (i % 3 === 0 ? 2 : 1) + ' 0L0 1.6Z', O), 1, i * 60),
+          )
         : ''),
     'Streak length',
   ),
   245: pic(
-    'Outside gamut',
-    'Compressed gamut',
-    'Pull the samples toward neutral until they fit inside the triangle. This chromaticity sketch omits luminance and uses a uniform inward scale.',
-    (b, p) =>
-      path('M30 118L111 17 194 118Z', W, 1.5, D) +
-      loop(7, (i) => {
-        const k = 1 - (b ? p * 0.68 : 0)
-        return dot(112 + 95 * k * cos(i * 0.9), 81 + 53 * k * sin(i * 0.9), 6, hue(i * 51))
-      }),
-    'Gamut compression',
+    'Outside the display gamut',
+    'Mapped toward white',
+    'The triangle marks colors the display can reproduce. Pull the dots toward white until all their centers fit. This sketch uses uniform compression and omits luminance.',
+    (b, p) => {
+      const k = 1 - (b ? p * 0.68 : 0)
+      let inside = 0
+      const samples = loop(7, (i) => {
+        const x = 112 + 95 * k * cos(i * 0.9),
+          y = 68 + 49 * k * sin(i * 0.9)
+        const height = (y - 8) / 95
+        const fits = height <= 1 && x >= 112 - 82 * height && x <= 112 + 82 * height
+        if (fits) inside++
+        return dot(x, y, 5.5, hue(i * 51)) + (fits ? '' : dot(x, y, 7.5, W, 1.3))
+      })
+      return (
+        path('M30 103L112 8 194 103Z', W, 1.5, D) +
+        dot(112, 68, 3.5, W) +
+        samples +
+        text(120, 134, inside + ' of 7 in gamut', W, 11)
+      )
+    },
+    'Compression',
   ),
 }

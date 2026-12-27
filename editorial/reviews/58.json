@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The cyan bolt remains visible with glow at zero. The halo builds around its edges without repainting the masonry, distinguishing emission from illumination.",
-      "version": 1,
-      "fingerprint": "1fe7acc46e17ffe0616de0e5c92c9b6cce617b0b9355985b083853e09d835967",
+      "reason": "At minimum the two bolt shapes match. Emission brightens only the cyan symbol, keeping surrounding brick values unchanged and separating emission from bloom or an indirect bounce.",
+      "version": 2,
+      "fingerprint": "384a1defcd0e1d6f28157a98496aec7015fa06243b12d6c9ab38daa7037d7a17",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Emission fills in the shadow side of the right piece. The caption explicitly excludes light transport to other surfaces.",
+      "reason": "Rotating the lamp behind the control piece leaves the emissive pawn bright cyan. At zero emission the two return to matching dark lacquer. No indirect illumination is added.",
       "version": 1,
-      "fingerprint": "c9b392aa97c2c5bb14088c5dbac64401f37315956db2ee19e7cb1d57dd5c73a6",
+      "fingerprint": "d67446d711e212dccc7e14c591fc03a2c31dbf749a5ab23c8001d577852d41bd",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "The bright contribution stayed visible against the dark isolate view. The resized bloom controls changed the halo, without simulating bounced illumination.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "With all scene lights off and Halo at zero, only the cyan gem surfaces remained. Halo spread the image without illuminating the guard. Zero emission removed both. Isolate distinguished 0.4× from 2× even when the displayed gem looked saturated.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

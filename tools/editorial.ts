@@ -1,3 +1,4 @@
+import { primaryStudy } from '../src/labs/studies'
 import { lessons, domain } from '../src/labs/registry'
 import { scenes } from '../src/worlds/lessons'
 import { createHash } from 'node:crypto'
@@ -30,11 +31,17 @@ const workshop = sha([
   ),
   createHash('sha256').update(readFileSync('public/art/temple.glb')).digest('hex'),
 ])
-const benchCode = scriptDigest('labs/OrbitBench.tsx', 'labs/lessons.css')
+const benchCode = scriptDigest('labs/OrbitBench.tsx', 'labs/studies.ts', 'labs/lessons.css')
 const studyRenderer = scriptDigest('labs/runtime.ts', 'worlds/primitives.ts')
 const implementations = new Map<string, string>()
 function modelDigest(id: number) {
-  const group = domain(id)!
+  const group = domain(id)
+  if (!group)
+    return [
+      primaryStudy(id),
+      benchCode,
+      scenes[id] ? [worldCode, scriptDigest('worlds/' + modules[scenes[id].theme] + '.ts')] : materialCode,
+    ]
   if (!implementations.has(group)) {
     const dir = 'labs/' + group + '/'
     implementations.set(
@@ -53,6 +60,8 @@ function modelDigest(id: number) {
 }
 const settings = scriptDigest('settings.ts')
 const plateCode = scriptDigest('Diagram.tsx')
+const plateStyle = scriptDigest('illustrations/diagram.css')
+const pbrCode = scriptDigest('illustrations/PbrDiagram.tsx', 'illustrations/reflectance.ts')
 const labCode = scriptDigest('Lab.tsx', 'filters.ts', 'simulation.ts')
 const materialCode = scriptDigest('studio.ts', 'MaterialLab.tsx')
 const worldCode = scriptDigest('worlds/stage.ts', 'worlds/primitives.ts', 'MaterialLab.tsx')
@@ -139,6 +148,7 @@ function report(t: Term) {
   const image = facts.art ? sha(readFileSync('public/studies/' + id + '.webp')) : null
   const diagram = p
     ? sha([
+        ...(id === 33 ? [pbrCode] : []),
         p.labels,
         p.caption,
         p.control,
@@ -149,7 +159,7 @@ function report(t: Term) {
   const inputs: Record<string, unknown> = {
     prose: [t.title, t.aliases, t.intro, t.guide, t.chapters, t.use, t.limit, t.related],
     references: [readings(t), video[id]],
-    drawing: p ? [plateCode, diagram] : null,
+    drawing: p ? [plateCode, plateStyle, diagram] : null,
     model: facts.study ? modelDigest(id) : null,
     workshop: facts.engineLab ? workshop : null,
     presentation: [articleCode, benchCode],

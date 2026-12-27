@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The irregular red, green and blue fields register with dirt, grass and stone in the second grid. Intermediate cells visibly mix the neighboring materials.",
-      "version": 1,
-      "fingerprint": "1b057208aef5c58ff8f80a0654c325cc229eb928e8a2c827151a0674599c8a2d",
+      "reason": "The white probe connects one RGB texel to one ground cell. At the initial sample, 20% green and 80% blue give the same percentages for grass and stone. The endpoints isolate dirt and stone.",
+      "version": 2,
+      "fingerprint": "5ccf9e85854baa6abf967b4b97c447253fb73a81f17e46753f5f9ae6585bd6fa",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Soil replaces grass along the winding band as width increases. The terrain silhouette stays fixed.",
+      "reason": "Trail width spreads soil from a winding centerline. The reverse angle reveals the painted far slope without lowering any vertices.",
       "version": 1,
-      "fingerprint": "ea6ae562c97cf41f6d4f02839aae4b376fc9b417189eca90226a973147db30a8",
+      "fingerprint": "d2b5473bb27757f48f5164e56b02ba85a71dc82ec974597f5f544e6acc169fac",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "The meandering path and corner boulders occupy corresponding regions across both halves, with color-coded weights readable at 320 px.",
       "version": 1,
       "fingerprint": "18cafc48495cc6bc5234b6256558b293e5e693f07e90f91e10285d1758e1cb31",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "At zero width the orange trail disappears. Widening it paints a continuous soil band over the same hill silhouette. The reported weight measures the blend across grid samples.",
+      "version": 2,
+      "fingerprint": "71ccd1917c75afa8d074904ff4460bb3f775dfb15b12d22bb0507e5be3d66e4b",
       "reviewed": "2026-12-27"
     }
   }

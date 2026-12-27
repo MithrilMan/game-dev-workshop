@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "A narrow curved white reflection appears above the broad highlight as coat strength rises. The underlying red finish and positions of the flakes stay fixed.",
-      "version": 1,
-      "fingerprint": "6567ed4eaddbd6936c6c17dc75d373f3bbe6d8649f39d78d1fd601f0651d392d",
+      "reason": "The paint flakes and diffuse glint stay visible as a separate narrow white arc appears at the upper edge. The omitted attenuation is identified.",
+      "version": 2,
+      "fingerprint": "ec77805bc84124363c9c1b004c6e679062d168eb9980639b0149f91a91585659",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The adjustable blue piece gains a small sharp second highlight over the broad base reflection.",
+      "reason": "At minimum both pieces are matte blue. The clear-coat slider adds a sharper reflected layer to the right alone, visible from both lighting extremes.",
       "version": 1,
-      "fingerprint": "93eb60e2d696f3a27ceb621b8073af0cd14eea8193cfb5b007a029f9a1211802",
+      "fingerprint": "29db3a748c31323d8322246b691fac434a2f58e2dcb23b447fbce3243d01f477",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "Filament documents clearCoat, clearCoatRoughness and clearCoatNormal separately. Blender's Coat section places these controls above the base layers, supporting the second reflection.",
       "version": 1,
       "fingerprint": "175f88b251415ec9a008f935ed083a692815ae86e736402f65c723dc003200d7",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The bare blue piece has a broad highlight. At full coat the right piece also picks up small sharp white reflections. Turning the light behind them emphasizes the added rim.",
+      "version": 2,
+      "fingerprint": "49df61f95a11aa0df6c78ba7815c11e353bb42ae56c5b06a4022de92bf26c30e",
       "reviewed": "2026-12-27"
     }
   }

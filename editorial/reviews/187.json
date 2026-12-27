@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The wall starts uniformly dark behind the specks. At full power only the four larger particles contribute amber patches to the wall.",
-      "version": 1,
-      "fingerprint": "17173937f116bc8523c01ca40cca4f8ed191ecd14e4890d859898fe9097ad992",
+      "reason": "At zero power the same white stars appear on dark bricks. Increasing power brightens individual bricks around the four large stars while distant bricks retain their original shade.",
+      "version": 2,
+      "fingerprint": "ac518c18ed46fc2f254b8090733715f9411531b6b74fb1a163ce1ac9295b181f",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Light power reveals local wall illumination around selected embers. The wall-only test distinguishes a few attached lights from the larger population of visible sparks.",
+      "reason": "The half-power mobile view shows warm bricks beneath the four major embers. Home removes that light without dimming the sparks, exposing the stated per-brick lighting approximation.",
       "version": 1,
-      "fingerprint": "776648e5d9761931b6492134e7c6c3d2b7464474268ee8faf9f38d7c0d7e1398",
+      "fingerprint": "c778fb1dba8b96e8c473a2ebb8c0b2bca3fb6a24779ad3c81eeec405560be3bd",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Age carries the three large embers upward and diminishes their illumination. At zero lamp power the wall pools vanish while the particles remain visible.",
-      "version": 1,
-      "fingerprint": "c88d0f44ccd7957dfe01d931be1ec7bc2f527da952b77db64441a52ab4621e29",
+      "reason": "With power at zero, three large sparks remain bright but the masonry loses the pools of warm light. At full power, aging the sparks lifts the pools and reduces lamp power from 100% to 17%. The other 43 sparks carry no lights.",
+      "version": 2,
+      "fingerprint": "5578ce37a3b1b68c588e83e29ee10fe5a4b738b85b499c79a35d2ebe86b7c831",
       "reviewed": "2026-12-27"
     }
   }

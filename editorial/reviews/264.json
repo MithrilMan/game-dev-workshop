@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Different input grids sample a diagonal at the same orientation as the fine reference. A coarser grid gives visibly longer steps.",
-      "version": 1,
-      "fingerprint": "a81017f64f50a1978b499ea9b8ee401a9171cb7b43a709ca43a69b2897470a4c",
+      "reason": "The source remains a 16 by 8 staircase. Four distinct offsets progressively replace duplicated coarse values on the finer grid, illustrating the extra information available in a static scene.",
+      "version": 2,
+      "fingerprint": "8cd0d018917e511b04d083f67143d3d20bd49f34aacb983cc53518bd670a3948",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Reducing current samples while keeping the target fixed shows how much information reconstruction must supply. The target is explicitly an ideal reference.",
+      "reason": "Adding the second and third offsets fills distinct positions before all four are present. The example explicitly limits this reconstruction to aligned static frames.",
       "version": 1,
-      "fingerprint": "b5705f2d47520ae5a211d2e2e16c995c2692808c03b824caffb124caa18322ae",
+      "fingerprint": "73148eda064246a02fa35621f66659a239a2a242926ed8684d963db705d6af15",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "More jitter phases recover edge detail on a fixed output grid. Raising the source width reduces the visible reconstruction burden.",
-      "version": 1,
-      "fingerprint": "e8d6cd2fe1b159e83103c3290b56800f47561add71610bf756cf68f8894bd713",
+      "reason": "The left grid becomes chunky at 24 source columns. Additional phases fill a smoother thin stripe on the right at that same width. Only the stationary reconstruction problem is modeled.",
+      "version": 2,
+      "fingerprint": "16ced44f83287629028dd8a4b987cef0f9ba53dd58814a81f04dd95b8f421c3c",
       "reviewed": "2026-12-27"
     }
   }

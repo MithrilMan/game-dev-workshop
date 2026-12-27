@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The opening narrows across an unchanged triangle grid on one side and concentric, connected loops on the other. The outer loop stays in place.",
-      "version": 1,
-      "fingerprint": "eb44539cb1afbee7a20eaae1f25d7151b57ccb994ca8b82723ef0bab4dc0f756",
+      "reason": "The cyan lid narrows to a 2 px slit across an unchanged triangle grid in the first view. The second view compresses the inner loops and leaves the outer contour still.",
+      "version": 2,
+      "fingerprint": "a453581483cb213d9de81acf6ea049b65f60b0f746d20f84dab09492af2324c3",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Closing the eye compresses the inner loops around the lid while holding surrounding points still. This is a planar topology exercise before rigging.",
+      "reason": "The eyelid gap falls from 40 to 2 px. The inner rings compress and the perimeter stays put, demonstrating a local deformation on a flat mesh layout.",
       "version": 1,
-      "fingerprint": "5f37209aa4b53da5a732b06cf653c262fd8a4c7650ec928c8583f2abc075af7a",
+      "fingerprint": "07ce694a62cfa1474c0bb027d6ce7aa340fb5745e42b7ed7ba02c7a37800bbda",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Six radial edges give the right lid angular corners. More edges round the loops. Closing the eye narrows those loops while the left grid continues across the iris.",
-      "version": 1,
-      "fingerprint": "f043c6e22b2923014272245ba6be6358e1b08d070ca66c3e953e89b7e07687eb",
+      "reason": "As the lid narrows, turquoise loops slide over a stationary iris while the gold triangulation still crosses the opening. Six radial edges make corners obvious and 32 smooth the rim. This isolates topology without a face rig.",
+      "version": 2,
+      "fingerprint": "71e52c011a5d7e0e854834a4e687c0593708d7a6c64bb9fec85241950b02bee0",
       "reviewed": "2026-12-27"
     }
   }

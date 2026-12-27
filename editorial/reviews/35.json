@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "A diagonal shadow darkens the photograph while the corresponding mortar and brick colors in the base map stay fixed.",
-      "version": 1,
-      "fingerprint": "614d09f3ac94c05b14dbeb8d6a6afbf326a030b94edca6a9b4ef5f935a8b53fd",
+      "reason": "The diagonal shadow darkens the photographed corner while the corresponding purple brick in the base map keeps the same value. At zero shadow both walls match.",
+      "version": 2,
+      "fingerprint": "424484a2a31ace08020ed3e6d17b2c14c15b8d939ef5f829acf9e69e447a090c",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Shadow strength moves the two versions from identical to visibly different. Holding the second texture constant isolates light that would otherwise be recorded as color.",
+      "reason": "Home removes the shadow and End covers the same upper-left bricks. Comparing a single brick at both endpoints exposes why a baked shadow does not belong in albedo.",
       "version": 1,
-      "fingerprint": "c6bc8965857b94da656f1d3827fa19cc980f2335139dc92b2ed9b3733c007f89",
+      "fingerprint": "0947252febf8a33e4cbf65ca5f6072e7f6dfcf4a95a74886eb20f9514af44bf0",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "After the viewport change the unlit color pass still separated the authored colors from the adjustable light bands. The comparison and directional control responded.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "In Isolate the stone strips retained their different base colors and the sphere became a flat orange disk. Changing light angle altered the shaded image while leaving these unlit values intact. The pass reads vertex colors.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

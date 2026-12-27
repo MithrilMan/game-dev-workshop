@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The fixed 45 degree incident ray gives a common reference. Matching media have one floor mark. At n = 2.20 the solid ray exits at 19 degrees from the normal and the dotted continuation lands farther right.",
-      "version": 1,
-      "fingerprint": "7729a13fbe4f1453d67150f301df2d9915f377a2328bf9409ed91668204bb557",
+      "reason": "The turquoise ray coincides with the dotted extension for equal indices. At index 2.20 it travels closer to the vertical and reaches the floor left of the original mark.",
+      "version": 2,
+      "fingerprint": "d9a7f9c60ad2f631c4a55f81b3993ac6635839282284dfe96cf50984d373fac1",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "At 320 px both touch and keyboard moved the transmitted floor mark inward as the index rose, leaving the original target in place. Reset restored the intermediate bend.",
+      "reason": "Starting at equal indices provides an undeviated path. Raising only the lower index separates the floor hits and reduces the angle to the normal across the flat interface.",
       "version": 1,
-      "fingerprint": "721aa1fa7d70d14093e25b63778894519eafc68316452e37d42968e5cb599911",
+      "fingerprint": "4fb58386e5eb36e6339e53675beeba545bcc4ae0b58e6949340858d56744e9c2",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "With equal indices the gold ray tracks its dashed continuation. Increasing the lower index bends it toward the vertical by Snell’s law.",
-      "version": 1,
-      "fingerprint": "ead74c694e5e0c2a20d93b70248fe70e672e682c0f6a2204fb12d4ab71b6de1c",
+      "reason": "With equal indices the transmitted ray followed the dashed continuation even at 75°. At 54° incidence, increasing the lower index from 1 to 2.35 reduced the lower arc to 20.1°. Snell’s law supplies direction only.",
+      "version": 2,
+      "fingerprint": "53e53cef57896663c54c66b970e33f63e5c9b2491becb69923e0fd0efbfc1e5a",
       "reviewed": "2026-12-27"
     }
   }

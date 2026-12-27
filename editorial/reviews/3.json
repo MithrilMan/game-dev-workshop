@@ -32,9 +32,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The ridges disappear into one gray when separation falls to zero. Brightening the winding path restores a distinct route to the tower without moving it.",
-      "version": 1,
-      "fingerprint": "b2e858521cc1eab1c911059f004d9ff63fd248ee616abda7064604a63a470eb3",
+      "reason": "Zero separation sets all three planes to gray 128. The path can still stand out or nearly disappear against the foreground. At full separation the ridge and tower return without moving. Values are assigned.",
+      "version": 2,
+      "fingerprint": "5637709ef72aec99ffd49e4c125a27911d5a0396654861e80b922ef918777f5b",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The fist starts behind the shoulder, passes overhead and ends in front. The moving arm and planted stance remain distinct throughout the release.",
-      "version": 1,
-      "fingerprint": "2632ae91e6bdf7fa98d667221810e5e0ef403411074c245958f8d1a2b71d9225",
+      "reason": "The dotted pullback arc points behind the shoulder before the second arc passes over the head. The fist then extends forward with the same planted stance.",
+      "version": 2,
+      "fingerprint": "01f8a361c725de2dcbb5954037830c756c938164338c85a488e369e19f9b3517",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Release phase lets the reader predict a swing from the wind-up and check its actual direction. The input example separates pose readability from the duration of a playable attack.",
+      "reason": "The release scrub starts with the fist pulled back and ends fully forward. The earlier, oppositely directed preparation remains visible for comparing the two phases.",
       "version": 1,
-      "fingerprint": "5895e56e5d73a4011ea354deee5268579b9f7f2d41cc0e462b4bec2b6cd496ca",
+      "fingerprint": "9a5e03abc5956d469b4da02594291c6c07021425cd9fab36776c18e7a66531a8",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The throw progresses from a held ball to the distant crosshair. Wider wind-up draws the hand farther back along the cyan arc before release.",
-      "version": 1,
-      "fingerprint": "904d751d85a3494825886b06e24b662bb98e9009661726617f7df0b5a90aa271",
+      "reason": "At frame 8, increasing wind-up draws the gold ball away from its target. Frames 12, 13 and 14 show the forward hand, release and first airborne pose. The endpoint stays fixed because the flight is keyed independently of the wind-up.",
+      "version": 2,
+      "fingerprint": "557d21ef749b65c966e9ebac0acde2d8247b8bde5d1a8b43da14a977d5fccdc7",
       "reviewed": "2026-12-27"
     }
   }

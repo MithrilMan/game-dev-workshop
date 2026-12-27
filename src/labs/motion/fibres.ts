@@ -96,6 +96,7 @@ function cloth({ root, a, b }: Study) {
   return '3 pinned points · peak stretch error ' + (100 * error).toFixed(1) + '%'
 }
 function hair({ root, a, b }: Study) {
+  root.scale.setScalar(0.92)
   const guide = (x: number, t: number) =>
     v(
       x * (1.02 + 0.46 * t) + 0.014 * a * t * t + 0.31 * sin(t * 5 + x) * t,

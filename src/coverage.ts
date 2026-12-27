@@ -1,4 +1,4 @@
-import { lessons } from './labs/registry'
+import { compactStudy, primaryStudy } from './labs/studies'
 import { findExperiment } from './temple/experiments'
 import { scenes } from './worlds/lessons'
 import { readings, video, type Term } from './catalog'
@@ -17,9 +17,9 @@ export function coverage(t: Term) {
     materialLab: !!surfaces[id],
     engineLab: !!findExperiment(id),
     sceneLab: !!scenes[id],
-    three: !!(surfaces[id] || scenes[id] || lessons[id]),
-    study: !!lessons[id],
-    embedded: !!(findExperiment(id) || surfaces[id] || scenes[id] || lessons[id]),
+    three: !!(compactStudy(id)),
+    study: !!primaryStudy(id),
+    embedded: !!(findExperiment(id) || compactStudy(id)),
     art: !!t.study,
     video: !!video[id],
     interactive: !!(p?.control || demos[id] || surfaces[id] || scenes[id]),

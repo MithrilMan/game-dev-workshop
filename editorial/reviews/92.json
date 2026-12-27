@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The fixed 10 cm column makes it possible to read the depth fade without guessing the slope. A hard edge retains all the water color while the 40 cm fade leaves 25% there.",
-      "version": 1,
-      "fingerprint": "9ba41fd835d298c27b73e86b1fbb3cd84b855a0e508ffa021e25e2b1c948e412",
+      "reason": "A fixed bracket identifies the 10 cm sample. The zero-distance bypass keeps full water color, while at 40 cm the marker reads one quarter and the shoreline visibly fades.",
+      "version": 2,
+      "fingerprint": "351f1da009d3ee6072dd04a395f3abde9d3d82cc7f2db7b01593041373528166",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Taps and Home/End on the mobile range switched from no fade to a 40 cm ramp. The gradient spread toward deeper water and reset returned to the intermediate ramp.",
+      "reason": "Half travel means a 20 cm fade distance, twice the marked depth gap. The predicted half contribution contrasts with the explicitly disabled fade at zero and quarter contribution at End.",
       "version": 1,
-      "fingerprint": "fd00b04d186e70c2fcc3bc1aa01381b1513f75cfbde6f32c37e27f2d0c17a0f9",
+      "fingerprint": "62007863ab4680f05d8a78b9bf3b9e26a076909a5fecd85b42bdce1fbde812c2",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Changing the sheet position moves the spray across two analytic rock depths. A wider fade softens the intersection without moving the rocks.",
-      "version": 1,
-      "fingerprint": "1451bb085c0312a80c9dad79a3ed6b7da313303990788f177c60ad98d3edd21a",
+      "reason": "At a 1 cm fade the spray cut sharply around the stones. Increasing fade softened contact without moving the pattern. Changing offset alone put the sheet behind or in front of both rocks. The shader uses the nearest opaque depth along parallel rays.",
+      "version": 2,
+      "fingerprint": "e05790752e874da94d0614b599a92c71b4ff520bbfee8af7a9528cb327ec9b23",
       "reviewed": "2026-12-27"
     }
   }

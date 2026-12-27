@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The tower roof is visible above the fog at strong falloff. The horizontal bars share its altitude scale and the lowest bar stays full.",
-      "version": 1,
-      "fingerprint": "8fe03fb14dfe3fbd695bfad2b7393c2df9f9b07d444cbdd38221c9beec939a72",
+      "reason": "The ten density bars line up with elevations on the tower. The base remains full as the upper bars decay to a small fraction of it, making the vertical falloff measurable.",
+      "version": 2,
+      "fingerprint": "871716f4fe8014c008eab5b960ec39a05e815c2d1bfec93043411e9594d8a2ba",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Home produced uniform density. End reduced the top bar to about seven percent of its starting width. The high windows emerged first.",
+      "reason": "The falloff control changes the ratio between successive height bars. The fixed bottom bar shows why increasing falloff clears the tower top first.",
       "version": 1,
-      "fingerprint": "5ff6980fda75934648b8cba2d69c813f1881d34f786c467088b8eb1f2c3c3a67",
+      "fingerprint": "7436f75c58f56cc70247dc35a2bc858f5d304cd8bcc1d2208ac8d34f32854840",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "The offline falloff control changed the vertical distribution of the mist. The transmission pass still varied between high and low sight lines after re-entry.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "At zero falloff the uniform haze almost hid the upper arch. Raising falloff to two per meter cleared the upper foliage but retained a dense floor layer. The profile uses one exponential along each ray.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

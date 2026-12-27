@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The ring on the shaded sphere corresponds to the same relative position in the albedo, normal and roughness views.",
-      "version": 1,
-      "fingerprint": "e12643eef06888fea9bd943702810e418c89e241e82e19d02b2376e25efabc2a",
+      "reason": "The ring locates one point across the object and its stored attributes. The encoded normal varies across the curved face while the albedo and roughness samples stay uniform.",
+      "version": 2,
+      "fingerprint": "d2eccba35c6caa31db6260144b47d3119ff59c2c97c49cc7af9d25eb8132c4e1",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving across the sphere changes the normal under the marker while base color and roughness remain fixed, distinguishing orientation from material values.",
+      "reason": "Sweeping across the sphere links the same sample in each record. Only the normal changes with curvature on this uniform material.",
       "version": 1,
-      "fingerprint": "c12c9b443e98273c227a7d860fac4b545d4c2e4e07d5b3f50169a1e8b7fcfe84",
+      "fingerprint": "e0d50e619b1b8164129d8e273e37d39cc95b14d8f8defaa0f95e33cdfcd7faa8",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "The same gear teeth line up across base color, normal, depth and lit output. Rotation changes the projected channels together.",
-      "version": 1,
-      "fingerprint": "34e1cb3c587e11f89461f6fef92d0433f5a7eb638e60cf7806011a3759f0b5a8",
+      "reason": "The same gear switches from flat paint through colored normals to shading. Turning it changes the orientation colors while the teeth remain aligned. The views use separate overrides, not a simultaneous buffer capture.",
+      "version": 2,
+      "fingerprint": "ec2e56f95b02d11c0784a693a68d9f6239eca25c3d8902596fc1235bfc8b05fa",
       "reviewed": "2026-12-27"
     }
   }

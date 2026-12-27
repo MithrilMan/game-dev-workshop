@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Fifteen paths share one origin. As the pillar moves closer, up to seven stop at square markers while circular markers remain visible on clear paths. Counts and symbols are legible at phone width.",
-      "version": 1,
-      "fingerprint": "bb20440ecb1dad61ec01dff8e1cd320a39e75577a03cc31b03c064115929cf39",
+      "reason": "The floor strip darkens as orange squares replace open endpoints. At full proximity seven rays hit the pillar and the eight clear paths give 53% open under the equal-weight slice model.",
+      "version": 2,
+      "fingerprint": "209e6dc049f480576ea03460382b7c82e59f9cf8b1aa5bac35a8576af720b702",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Home and End change the slice from zero to seven hits in the enlarged view. Reset restores the default. The separate effect comparison, radius and strength also respond at 375 and 1440 pixels.",
+      "reason": "The count of open paths falls as the pillar approaches. Increasing AO strength deepens contact around the pedestal on the enabled side of the image comparison. The ray sketch is a slice with equal weights.",
       "version": 1,
-      "fingerprint": "1847646b9d3f8f13a48eeed8ce479ef48b95a937363cfbf31b4d8b171d162c66",
+      "fingerprint": "d4b20af56104e3a103f18e9d2e1a4b5ccf82bfb11d49c8dde461a4bd00d31dc9",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,16 +39,16 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "At 375 and 1440 px the comparison divider and both sets of occlusion controls reached the keyboard endpoints. The enlarged logo did not obstruct them. Spoken comparison order remains untested.",
+      "reason": "At 320 and 1440 px the divider and three occlusion ranges reached both limits. Pillar proximity remained independently operable and the diagram reported seven hits. Spoken order remains untested.",
       "version": 1,
-      "fingerprint": "b77b7c693af39ff9e4bb853a525e43824b4c13386b22587ef11e0743c1fcbff8",
+      "fingerprint": "916fba8229b0ab34900c772ba6011adc3f2af2168e5e8bcad747419d853d8a99",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
-      "reason": "Replayed a batched canvas exit and re-entry in the learning step. The larger frame responded to radius changes and the isolated mask picked out the widened plinth seams.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "At fixed view the stone rings and the seam where the pedestal meets the paving darkened as strength rose. At zero the isolated mask went white. The pass applies screen-space visibility to the combined image, including direct light.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

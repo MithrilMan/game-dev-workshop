@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero heat the two sets of rails match. At full heat the strongest displacement sits over the glowing grille and fades at the supports and outer rails.",
-      "version": 1,
-      "fingerprint": "f7bf219faa445c8a17a697eabeaa909d3e7d462aa00cf0d91b17fbb9364389ff",
+      "reason": "A cool grille leaves straight rails. Raising heat bends the middle rails most over the source, preserving the ends at their supports and the straight outline of the outer rails.",
+      "version": 2,
+      "fingerprint": "9a85c10dc7fde855b5849a875e6fecf518798ff3106bb173e2b69ae7920b13ef",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Touch at 320 px and Home/End at 1440 px varied the sideways distortion above the grille. Reset restored the intermediate plume with the supports still aligned.",
+      "reason": "Turning up heat increases the sideways displacement above the grille. Unchanged supports bound the affected area and expose a local background sampling effect.",
       "version": 1,
-      "fingerprint": "c4339dff499b1fd9e8c9b8b8547c1627be1c28cd5a13fd85a0ae37b1437ab4fb",
+      "fingerprint": "7fe84dd55001ffe669fe08e31bb9c9fd78a2530c480747e17bbdaff93194266e",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At zero shimmer the rails remain straight. Stronger offsets bend the central section, and phase changes the bends while the outer supports and burner stay fixed.",
-      "version": 1,
-      "fingerprint": "8941978db2dc492b203ce69ddb951d2753483303505f0fe2ae72b25d717c9856",
+      "reason": "Changing rising phase at zero shimmer leaves the rails straight. At full shimmer the same phase change moves the bends above the burner, while the outer rails and burner stay sharp. Only the generated backdrop is refracted.",
+      "version": 2,
+      "fingerprint": "632313c29129832e35974409493d06318949b1fe0e7c4a1a3a481dc96b933713",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Arrows and lit silhouettes agree for selected receivers. The two actors keep matching distances from the same lamp.",
-      "version": 1,
-      "fingerprint": "08a52ca5770eaf6a44ca12cbe9c9cbbe2c4ac988695434be4dc579dcaf65d34c",
+      "reason": "The intermediate selections illuminate just one actor with a corresponding arrow. None removes both paths and Both restores the reference, with the lamp and actors in fixed positions.",
+      "version": 2,
+      "fingerprint": "9e7ce6c79cf12a8da590200bf63a4fbd11c3d54c4c8ae3e84e73226f3fd22813",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The receiver set can include either actor, both or neither. Changing membership isolates light linking from physical distance and shadow casting.",
+      "reason": "The four receiver settings switch the arrows and lit figures together. The centered lamp never moves, so selecting one side demonstrates an inclusion rule independently of distance.",
       "version": 1,
-      "fingerprint": "37c09a010abc66081dc781e00ed354ff3a83d90c6116884982063088ee3deaf0",
+      "fingerprint": "d724c40bc9933687a3a61a53a9e65d63de814e1be2eac2b6d2a894340e524af8",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Each receiver mask routes a different lamp to one, both or neither actor. The colored lines and surface responses change together without any motion of the lamps.",
-      "version": 1,
-      "fingerprint": "bcef2acb88575c1da507c79992804329ea191d99ea8e778ec6647cf6dfd5af67",
+      "reason": "With both selectors at zero neither actor received a link. Selecting the same actor mixed warm and cool contributions there alone. Swapping the two masks swapped the tints on fixed geometry. This tests receiver membership only.",
+      "version": 2,
+      "fingerprint": "a861051d6576b2496ec38696035cb9f9c791a56aed5a1690b9cee720015d8a92",
       "reviewed": "2026-12-27"
     }
   }

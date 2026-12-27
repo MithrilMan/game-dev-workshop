@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The two gear blanks have equal hub and outer radii. Twelve rim vertices form a polygon, while four samples per tooth let the denser source alternate between root and tip.",
-      "version": 1,
-      "fingerprint": "b69f0c85ab58b66f9174cd739407d5c5aa07b8c20e3d535e551d11c6b90dc716",
+      "reason": "The common hub and outer radius make the silhouette comparison legible. The gold vertices show why twelve samples leave a polygon while forty-eight describe twelve teeth.",
+      "version": 2,
+      "fingerprint": "8dbdf8b671b9dca975a960cfed59a78d183de72571501eab63f6e85598c690a0",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Six cuts leave a faceted rim. At 96 the cage grows dense while the curve changes little. Rotation keeps both profiles visible.",
+      "reason": "Radial cuts change both copies together. Turning them exposes the back of the rim without altering the triangle count. Both ends of the angle range face the same direction.",
       "version": 1,
-      "fingerprint": "ebeec3c467270d60d7a9014def09af4feb970dca2bac696332fc943ac2ce6271",
+      "fingerprint": "29c7d78a6eb55ef048741429b7ef259f61b01e9384f2e0e7e67b12df212a3c4b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "Blender's Subdivision Surface and Render Baking sections connect the detailed source to a lighter target. Selected to Active explicitly describes projection between the low and high meshes.",
       "version": 1,
       "fingerprint": "f9ba94e5f63f0dafd4f7eea0cce5d93c63b2a3d314a685b01dfd1ce096edb29c",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "At six cuts the collar is hexagonal. At 96 its wire copy is dense even where the brass rim looks smooth. The count rises from 156 to 2,496 triangles for one revolved piece, not an entire prop.",
+      "version": 2,
+      "fingerprint": "f7c57f2e1fa095c138c4332bb4e7917a1136b04c015311927e7537bfb530e95c",
       "reviewed": "2026-12-27"
     }
   }

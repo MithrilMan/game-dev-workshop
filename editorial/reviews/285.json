@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "A green patch and arrow identify the cached terrain input. The color appears at the rock base while the top stays recognizable.",
-      "version": 1,
-      "fingerprint": "6d3fec4176bdfabc3cfb63dc5eb795847ea17a559bbf4e8b4798b59ab5115ca2",
+      "reason": "The terrain swatch and transfer arrow identify the cached color source. Its green band spreads up the foot of the same rock while the silhouette remains fixed.",
+      "version": 2,
+      "fingerprint": "d6930c38dd00f114d0cf45c012a2b23d4129d043817d74fe0bcaadbc4887ff41",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Raising the blend height carries the sampled green farther up the fixed rock. The visual transition changes without moving either mesh.",
+      "reason": "The height control changes how far the cached terrain color reaches up the rock. The stable profile isolates surface blending from changes to the mesh.",
       "version": 1,
-      "fingerprint": "ae6569b59d0ab4e9e08cb7de9daa444ac66fda3bc9fe700e2888de7f652bda4d",
+      "fingerprint": "e6086c6c9f71cc427fcfcab9d119f712a4b01c148cc854e3c1d6af6cea35d174",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "The tire marks follow the moving stamp only within the resident tiles. Increasing residency exposes more of the curve.",
-      "version": 1,
-      "fingerprint": "d178c4b2eea6e7c40126803ed3738d1ae12758f73600cd4960c51462d0120a25",
+      "reason": "With no resident pages the ground has no stamp. Loading pages reveals two rows of tire marks around the movable track. The procedural mask represents residency without feedback latency.",
+      "version": 2,
+      "fingerprint": "b27205547d4806395ea1853af3105d88c892884fa6945677aafc1ba9d22576ce",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero the joined towers conceal the entire beacon. At maximum the lit diamond and the hill beneath it are framed within open sky.",
-      "version": 1,
-      "fingerprint": "c5e09e013f94f891a46dea7ec0113601034712d4c0b83997574a4529157b6c85",
+      "reason": "The towers touch at zero gap and hide the diamond completely. Separating them reveals the same beacon in a widening frame of sky.",
+      "version": 2,
+      "fingerprint": "86ff8c89d944096ff9c86971d0165ec46147ca3096d9e47ff8db2e26a49c68df",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Closing the gap lets the reader find the point where a distant beacon merges with a tower. The riding example explains why visible width alone says little about collision clearance.",
+      "reason": "Moving back from 80 px to zero lets the viewer find where the tower edges swallow the beacon. The gap measures space in the image only.",
       "version": 1,
-      "fingerprint": "e8a4479e2ad0f1104b45756e9296f0550832075efe2b59a01ddf48f39c47bd90",
+      "fingerprint": "5f336218caa9f091294a21b1f6bbfee8dfcdbcaba5ba876384e49126ecddbc92",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The towers conceal the diamond at minimum gap. Opening the gap reveals it and lateral shift can still put a near wall in front of it.",
-      "version": 1,
-      "fingerprint": "14d5af5465cdbaa2401dbf94fda8dfaa924a905fe4e5f894a9713587dfa3aadb",
+      "reason": "The towers close completely at zero. At a 166 cm opening the beacon goes from clear to partly obscured to hidden as the viewer shifts. Near and distant layers slide by different amounts to model parallax.",
+      "version": 2,
+      "fingerprint": "f7951233ed132aa363972c5564e5236af82fbe642028343a18c628c7709ceda4",
       "reviewed": "2026-12-27"
     }
   }

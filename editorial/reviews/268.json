@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Identical display bounds frame both disks. The reduced grid and the pixel percentage show how two-dimensional resolution changes affect sample count.",
-      "version": 1,
-      "fingerprint": "bd43a40c5b9b579823e806569924f7fcd830936de33b7c97963239ce778ed517",
+      "reason": "The target occupies the same output area on both grids. At 50% per axis, 22 by 11 pixels replace 44 by 22, matching the indicated quarter of the original count.",
+      "version": 2,
+      "fingerprint": "70ee3421296f7515ebba57dd4090601a03dc98edce9709bb504275e890aa5c1e",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The internal grid ranged from 10 × 5 to 44 × 22. Reset restored 82 percent per axis and roughly 67 percent of the native pixel count.",
+      "reason": "At half scale the displayed dimensions halve on each axis and the pixel count drops to 25%. The caption cautions that total frame time includes other work.",
       "version": 1,
-      "fingerprint": "b2e0eacc5c27ba2099053930ddec8ab68f4260ee46d00fbbe3ce2dbf58e11816",
+      "fingerprint": "6bee9f0458197da88f96e17210936487ad302a3cf458dbdc24e0912a5dcdef6f",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "Scale and filter changes affected the resized comparison. The isolated grid identifies the source resolution. This manually selected scale is not a timing controller.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "At 0.5 scale the 324 by 230 view used 162 by 115 source pixels. The thin blue blade softened and the source squares grew in the magnified view. The slider demonstrates the resolution change manually, without a timing controller.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

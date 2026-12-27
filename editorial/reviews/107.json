@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The dark strip widens inland along the curved coast while the foam line and remaining dry sand keep their positions.",
-      "version": 1,
-      "fingerprint": "5dcdca185f442ee609c30acd830b95dc2d0d1d15cbfb6718e5b9d886b5d8e331",
+      "reason": "White flecks trace the same curved shore in both panels. The dark sand band widens only inland and grades back into the original dry color without shifting the coastline.",
+      "version": 2,
+      "fingerprint": "c16512ff18eda548f6ec8141730bfc42a33b684b999e02e3ee503b9ec40a9dfb",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Wet sand changes the width of the damp band independently of the waterline. The slope and retreat examples distinguish a chosen width from a history of actual wetting.",
+      "reason": "Changing the wet band extends the dark gradient landward. The fixed waterline makes this a surface blend and provides a stable origin for comparing widths.",
       "version": 1,
-      "fingerprint": "57370ba2d5e0b7cba6238dc72838609f80805d670c0d25e7934b613625ab05cd",
+      "fingerprint": "37ad7032bfabb71ef8a6d39d3ae8e9a2f2fb1325e26fcfebf51049f4390e6f0e",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Tide moves the sand boundary. Increasing wet width spreads a darker strip uphill without shifting the waterline. The strip stores no drying history.",
-      "version": 1,
-      "fingerprint": "9d3fb612b73838e05c87691aafd1a5c1881726541bf6a76c4292606639d9d866",
+      "reason": "Tide moved the irregular foam edge across the beach. At either tide extreme, widening the wet band darkened more sand without relocating that edge. The instantaneous height blend cannot leave a drying trail.",
+      "version": 2,
+      "fingerprint": "96ffc094fdfa04811a2ef0bad974db7d548789f10ab6f7ae1ed0de89eec60d68",
       "reviewed": "2026-12-27"
     }
   }

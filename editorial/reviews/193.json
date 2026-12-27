@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both views begin at the same impact. Halfway along the flight the purple fragments coincide between panels. Gold chips spread beyond them and settle on the same baseline.",
-      "version": 1,
-      "fingerprint": "6f7ff242ab1f4e574cf8c45b5a6f79d827a6bf5ed946074b8c53c968ea54a148",
+      "reason": "Five large fragments are visible in both views. The added fine chips spread beyond them before settling, showing how secondary debris changes the apparent extent of the impact.",
+      "version": 2,
+      "fingerprint": "662b97445d27ce5c2c518f4fe6828494e7c2c382cfab65503e2a514c57988590",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Scrubbing Flight time reveals the wider reach of chips alongside heavy pieces. The lesson identifies their different launches as an artistic decision and separates that from gravitational acceleration.",
+      "reason": "Scrubbing the same flight on both sides keeps the five main trajectories synchronized. The secondary particles change the apparent reach without redirecting the chunks.",
       "version": 1,
-      "fingerprint": "365bd75609c04a90e8b2760a504e8e4b86bfbb2f0d77ece6160b3077094e9301",
+      "fingerprint": "ee8fc66d56a0694e9db265cbff53166795f73b3b7c156b43ab960193b39c98c8",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The fragments expand from one pile and the fine chips expire before the end. Wider launch spread sends the surviving pieces farther out along the floor.",
-      "version": 1,
-      "fingerprint": "5e5bcc4ce18dd9ce11dfdc9c7a94427a4cec9041258ad862e63b386e56bf57ce",
+      "reason": "The pile starts with 95 pieces. Widening the launch cone spreads the fine chips across the scene, while at 1600 ms all 17 surviving chunks have settled. The chips expire separately. Gravity is shared and the fragments do not collide with each other.",
+      "version": 2,
+      "fingerprint": "ac2a45fc0e38ea89f1cd96cf5a7af982c5929b97e0503525cce8e5b126355886",
       "reviewed": "2026-12-27"
     }
   }

@@ -22,9 +22,7 @@ import {
   tree,
   lamp,
   solid,
-  sphere,
   wall,
-  floor,
   V,
   C,
   G,
@@ -41,13 +39,47 @@ const sample = (r: number, c = V) =>
   dot(120, 70, 53, c) +
   dot(120, 70, 53, 'url(#shade)') +
   alpha(0.9 - 0.55 * r, soft(0.9 + r * 8, oval(108, 57, 4 + 22 * r, 3 + 16 * r, W)))
-const metal = (k: number, reflection = '#ffd290') =>
-  sphere(120, 70, 53, '#b77147', 0.1 + 0.35 * 0.96) +
-  alpha(
-    k,
-    solid('M67 70Q115 48 173 70Q169 123 120 123Q74 120 67 70', '#673421') +
-      path('M74 63Q116 41 166 63', reflection, 11),
+function lightPaths(metal: boolean, p: number) {
+  const dx = (p - 0.5) * 170
+  const offset = Math.abs(dx) < 8 ? (dx < 0 ? -4 : 4) : 0
+  return (
+    rect(12, 72, 216, 58, metal ? '#6d4029' : '#914c2a', 5) +
+    line(12, 72, 228, 72, O, 2) +
+    arrow(120 + dx + offset, 12, 120 + offset, 72, W, 2.5) +
+    arrow(120 - offset, 72, 120 - dx - offset, 12, metal ? O : W, 3.2) +
+    (metal
+      ? text(120, 110, 'No diffuse return', W, 13)
+      : loop(4, (i) => {
+          const x = 35 + i * 55
+          return (
+            path('M120 72L' + (92 + i * 18) + ' ' + (94 + 10 * (i % 2)) + 'L' + x + ' 72', O, 1.8) +
+            arrow(x, 72, x + (i - 1.5) * 12, 42, O, 2)
+          )
+        })) +
+    dot(120, 72, 4, W)
   )
+}
+
+// A slice through two illustrative BRDFs. Radius is response, not distance in space.
+function lobes(glossy: boolean, p: number) {
+  const angle = (2 * p - 1) * 80
+  const response = (a: number) => (glossy ? 0.1 + 0.9 * Math.max(0, cos(((a - 45) * pi) / 180)) ** 14 : 0.38)
+  const point = (a: number, r: number) => [120 + r * sin((a * pi) / 180), 110 - r * cos((a * pi) / 180)]
+  const [x, y] = point(angle, 100)
+  const [hitX, hitY] = point(angle, 90 * response(angle))
+  return (
+    line(12, 110, 228, 110, S, 1.5) +
+    line(120, 110, 120, 9, S, 1) +
+    plot(181, (i) => point(i - 90, 90 * response(i - 90)), V, 2, '#ac8dff40') +
+    arrow(52, 42, 120, 110, O, 2.4) +
+    line(120, 110, x, y, C, 1.2) +
+    line(120, 110, hitX, hitY, C, 4) +
+    dot(hitX, hitY, 4, W) +
+    oval(x, y, 8, 5, C) +
+    dot(x, y, 3, B) +
+    text(120, 133, 'Relative response  ' + response(angle).toFixed(2), W, 12)
+  )
+}
 const relief = (h: number) => plot(81, (i) => [20 + i * 2.5, 83 - h * cos((i * pi) / 10)], V, 3)
 const encodedNormal = (slope: number) => {
   const scale = 127.5 / Math.hypot(slope, 1)
@@ -63,33 +95,19 @@ const bricks = (k: number) =>
   )
 export const materials: Plates = {
   33: pic(
-    'Warm environment',
-    'Cool environment',
-    'The same chalk and copper receive different light. Copper carries the color of its surroundings in a sharper reflection.',
-    (b) =>
-      rect(5, 8, 230, 124, b ? '#253356' : '#613741', 9) +
-      sphere(64, 72, 44, W, 0.95) +
-      group(61, 14, metal(0.98, b ? '#a1f2ff' : '#ffb053'), 0.83) +
-      alpha(0.4, soft(6, path('M27 48Q62 5 97 48M131 48Q159 7 197 48', b ? C : O, 18))),
+    'Orange paint',
+    'Bare metal',
+    'Move the key light and follow the bright patch. Raise roughness to spread the reflection. The diffuse color stays in the paint while the metal tints the reflection.',
+    lightPaths,
+    'Key light angle and roughness',
   ),
   34: pic(
-    'Incoming direction',
-    'Outgoing distribution',
-    'For one incoming direction the lobe shows how much light returns toward each viewing direction.',
-    (b, p) =>
-      floor +
-      arrow(35, 34, 112, 113, O) +
-      line(112, 114, 112, 19, S, 1) +
-      (b
-        ? group(
-            112,
-            113,
-            solid('M0 0C-65 -69 12 -128 29 -65Q29 -38 0 0', '#af8cff66') + arrow(0, 0, 0, -94, V),
-            1,
-            15 + 42 * p,
-          )
-        : dot(112, 113, 4, W)),
-    'Lobe angle',
+    'Diffuse · constant response',
+    'Glossy · strongest at +45°',
+    'Move the cyan eye. The gold beam stays fixed. Read the thick cyan segment from the surface to the white dot on each violet curve. A longer segment means a stronger response in that direction. These are relative values for two idealized materials.',
+    lobes,
+    'View from normal',
+    (p) => Math.round((2 * p - 1) * 80) + '°',
   ),
   35: pic(
     'Photographed wall',
@@ -99,36 +117,55 @@ export const materials: Plates = {
     'Shadow strength',
   ),
   36: pic(
-    'Painted insulator',
-    'Exposed copper',
-    'As paint wears off, the copper patch returns a tinted environment reflection.',
-    (b, p) =>
-      sample(0.57, '#4681a5') +
-      (b && p
-        ? `<g style="clip-path:circle(53px at 50% 50%)"><g style="clip-path:circle(${66 * p}px at 60% 45%)">${metal(1)}</g></g>`
-        : ''),
-    'Exposed metal',
+    'Metalness mask · white is metal',
+    'Shading · one base color',
+    'Expose the metal from the left. The white mask selects a tinted reflection and removes the orange body color. The paint keeps a white reflection. The slider changes the area of bare metal, not the metalness of each pixel.',
+    (shaded, p) => {
+      const offset = 200 * p
+      const patch = (metal: boolean) =>
+        rect(20, 22, 200, 96, shaded ? (metal ? '#48281d' : '#d9793f') : metal ? W : '#070810', 0) +
+        (shaded
+          ? soft(2, path('M20 74Q120 12 220 74', metal ? '#ffac57' : W, 14)) +
+            alpha(metal ? 0.68 : 0.14, rect(20, 94, 200, 24, '#1c1425', 0))
+          : '')
+      const edge = 20 + offset
+      const clip = shaded ? 'bare-surface' : 'bare-mask'
+      return (
+        (shaded
+          ? `<clipPath id="painted-surface">${rect(20, 22, 200, 96, W, 0)}</clipPath><g clip-path="url(#painted-surface)">${patch(false)}</g>`
+          : patch(false)) +
+        (p > 0
+          ? `<clipPath id="${clip}">${rect(20, 22, offset, 96, W, 0)}</clipPath><g clip-path="url(#${clip})">${patch(true)}</g>`
+          : '') +
+        line(edge, 17, edge, 123, C, 2) +
+        dot(edge, 13, 3, C)
+      )
+    },
+    'Bare area',
   ),
   37: pic(
     'Polished',
     'Rough surface',
-    'The same point of light spreads over a larger patch. Its peak becomes less distinct.',
+    'Watch the white spot on the same purple surface. With more roughness, tiny tilted facets spread the reflection across a wider patch with a dimmer center.',
     (b, p) => sample(b ? p : 0),
     'Roughness',
   ),
   38: pic(
-    'Point source',
+    'Compact source',
     'Strip reflection',
-    'The highlight stretches with the source while the object stays round.',
+    'Lengthen the white lamp above the sphere. Its shape reappears in the highlight even though the surface and its roughness stay fixed.',
     (b, p) =>
+      group(39, 26, rect(-5, -(b ? 6 + 17 * p : 6), 10, b ? 12 + 34 * p : 12, W, 3), 1, 34) +
       dot(120, 70, 53, D) +
       dot(120, 70, 53, 'url(#shade)') +
-      group(103, 46, soft(1.7, rect(-5, b ? -7 - p * 23 : -6, 10, b ? 14 + p * 46 : 12, W, 5)), 1, 34),
+      arrow(51, 37, 93, 56, O, 1.7) +
+      group(103, 46, soft(1.7, rect(-5, b ? -6 - p * 17 : -6, 10, b ? 12 + p * 34 : 12, W, 5)), 1, 34),
     'Source length',
+    (p) => (1 + (p * 34) / 12).toFixed(2) + '×',
   ),
   39: pic(
     'Flat normal · even light',
-    'Mapped normal · changing light',
+    'Tilted normals · same light',
     'Cyan arrows are shading normals. The purple strip stores their direction and the blue strip shows the resulting light. The gold surface never moves.',
     (b, p) => {
       const count = 21,
@@ -154,9 +191,9 @@ export const materials: Plates = {
   40: pic(
     'Height samples',
     'Slope changes direction',
-    'Gold dots mark rising, level and falling areas. Compare the three arrows on the right. A rising slope tilts the normal left. The base mesh stays flat.',
-    (b) => {
-      const y = (i: number) => 98 - 62 * Math.exp(-((i - 6) ** 2) / 9)
+    'The bars are texture heights, not displaced vertices. Raise the bump. The cyan normals tilt away from the rising and falling slopes while the normal at the peak stays vertical.',
+    (b, p) => {
+      const y = (i: number) => 98 - 62 * p * Math.exp(-((i - 6) ** 2) / 9)
       const x = (i: number) => 24 + i * 16
       return (
         loop(13, (i) =>
@@ -176,6 +213,7 @@ export const materials: Plates = {
         })
       )
     },
+    'Bump height',
   ),
   41: pic(
     'Flat mesh',
@@ -235,7 +273,7 @@ export const materials: Plates = {
   43: pic(
     'Coarse triangle',
     'Subdivided patch',
-    'Each additional division adds smaller triangles inside the same boundary.',
+    'Count the segments along one edge. Doubling that count makes four times as many triangles inside the same outline. The mesh stays flat until something moves the new vertices.',
     (b, p) => {
       const n = b ? 2 + Math.floor(p * 9) : 1
       return loop(n + 1, (i) => {
@@ -248,12 +286,12 @@ export const materials: Plates = {
       })
     },
     'Subdivisions',
-    (p) => String(2 + Math.floor(p * 9)),
+    (p) => 2 + Math.floor(p * 9) + ' per edge · ' + (2 + Math.floor(p * 9)) ** 2 + ' faces',
   ),
   44: pic(
     'Broad pattern',
     'Fine woven layer',
-    'The large bands stay fixed as a finer thread pattern repeats on top.',
+    'Follow a pink band across both panels. The extra weave repeats at a much smaller scale. Increasing its weight adds contrast without changing the size of the bands.',
     (b, p) =>
       loop(5, (i) => rect(21 + 40 * i, 16, 40, 108, i % 2 ? P : V, 0)) +
       (b
@@ -267,7 +305,7 @@ export const materials: Plates = {
   45: pic(
     'One projection',
     'Three projections',
-    'Increase the stripe count. A top projection alone stretches down one side and leaves the other blank. Separate side projections keep the spacing.',
+    'A top projection smears stripes down one wall and gives the other one solid color. The cyan and gold projections use the side axes. On sloped faces the shader blends projections by normal direction.',
     (b, p) => {
       const count = 3 + Math.round(7 * p)
       return (
@@ -284,6 +322,7 @@ export const materials: Plates = {
       )
     },
     'Stripe density',
+    (p) => 3 + Math.round(7 * p) + ' stripes',
   ),
   46: pic(
     'Three grayscale masks',
@@ -361,7 +400,7 @@ export const materials: Plates = {
   49: pic(
     'Regular bands',
     'Wood grain',
-    'Warping coordinates bends straight bands around a knot in the timber.',
+    'Follow the dark lines through the center. A formula offsets each line near the knot. Increase the offset to bend the grain while the edges barely move.',
     (b, p) =>
       loop(21, (i) =>
         plot(
@@ -445,7 +484,7 @@ export const materials: Plates = {
   52: pic(
     'Clear pane',
     'Frosted pane',
-    'The light still comes through. Scattering obscures the shapes behind the pane.',
+    'Raise the frost until the trunks disappear. Light from the sun still reaches you, but scattering mixes neighboring directions. Blur approximates that loss of detail here.',
     (b, p) =>
       soft(b ? 9 * p : 0, tree(90, 122, 2.3) + tree(145, 122, 1.6) + lamp(163, 38)) +
       rect(28, 9, 184, 122, '#8de1ff25', 7),
@@ -454,12 +493,12 @@ export const materials: Plates = {
   53: pic(
     'Isotropic',
     'Brushed metal',
-    'The highlight stretches across the brush direction on the same circular plate.',
+    'The source stays round. Increase the difference in roughness across and along the vertical grooves. The reflection spreads sideways, even though the lamp has not changed shape.',
     (b, p) =>
       dot(120, 70, 53, S) +
       dot(120, 70, 53, 'url(#shade)') +
       alpha(
-        0.34,
+        b ? p * 0.45 : 0,
         loop(15, (i) => line(85 + i * 5, 39, 85 + i * 5, 101, D, 0.8)),
       ) +
       soft(4, oval(120, 65, b ? 12 + 34 * p : 12, b ? 12 - 7 * p : 12, W)),
@@ -468,7 +507,7 @@ export const materials: Plates = {
   54: pic(
     'Flake layer',
     'Clear top coat',
-    'A narrow white reflection sits above the broad colored response of the paint.',
+    'Follow the white streak as you strengthen the top layer. The clear coat adds its own sharp reflection above the broad glint and colored flakes. This sketch omits attenuation in the coat.',
     (b, p) =>
       sample(0.88, '#9b2948') +
       loop(43, (i) => dot(120 + noise(i) * 66 - 33, 37 + noise(i + 69) * 66, 0.75, P)) +
@@ -476,14 +515,26 @@ export const materials: Plates = {
     'Coat strength',
   ),
   55: pic(
-    'Fixed tint',
-    'Angle-dependent tint',
-    'A curved shell shows different colors at its center and rim. Shift the viewing angle to move the bands.',
-    (b, p) =>
-      loop(51, (i) => dot(120, 70, 52 - i, b ? hue(i * 3.4 + 230 * p) : V)) +
-      dot(120, 70, 52, 'url(#shade)') +
-      oval(100, 50, 12, 6, W),
+    'Pigment · fixed hue',
+    'Thin coating · shifting hue',
+    'Move the eye toward the surface. The optical path through a thin coating depends on angle, so different wavelengths reinforce each other. The color strip illustrates the shift without predicting a spectrum.',
+    (b, p) => {
+      const angle = (p * 75 * pi) / 180,
+        x = 110 + 93 * sin(angle),
+        y = 106 - 93 * cos(angle)
+      const tint = b ? hue(288 - 215 * (1 - cos(angle))) : V
+      return (
+        line(110, 106, 110, 8, S, 1) +
+        rect(15, 107, 210, 21, tint, 4) +
+        line(110, 106, x, y, tint, 3) +
+        dot(110, 106, 4, W) +
+        oval(x, y, 12, 8, W) +
+        dot(x, y, 5, tint) +
+        dot(x, y, 2, B)
+      )
+    },
     'Viewing angle',
+    (p) => Math.round(p * 75) + '°',
   ),
   56: pic(
     'Plain folds',
@@ -529,19 +580,19 @@ export const materials: Plates = {
     (p) => ((9 + 30 * p) / 9).toFixed(1) + '×',
   ),
   58: pic(
-    'Unlit sign',
+    'Painted sign in shadow',
     'Self-emission',
-    'The sign remains bright in shadow. Surrounding bricks keep their shading.',
+    'Turn up emission. The symbol brightens without a lamp. The wall stays dark because this example adds light only at the sign and omits indirect illumination and bloom.',
     (b, p) =>
       wall(30, 14, 180, 112, D) +
       rect(70, 38, 100, 64, B, 6) +
       group(
         120,
         70,
-        path('M8 -24L-16 4H0L-8 24 16 -4H0Z', b ? C : S, 3) +
-          (b ? alpha(p, soft(5, path('M8 -24L-16 4H0L-8 24 16 -4H0Z', C, 9))) : ''),
+        path('M8 -24L-16 4H0L-8 24 16 -4H0Z', '#454d6d', 3, '#222740') +
+          (b ? alpha(p, path('M8 -24L-16 4H0L-8 24 16 -4H0Z', W, 3, C)) : ''),
       ),
-    'Glow',
+    'Emission',
   ),
   59: pic(
     'Soft alpha mask',

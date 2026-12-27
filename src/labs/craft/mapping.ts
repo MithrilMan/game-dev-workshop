@@ -91,7 +91,7 @@ export function mapping({ root, id, a, b }: Study) {
       tile.geometry = geo
     }
     return id === 44
-      ? b + ' threads per motif height'
+      ? b + ' weave repeats per cloth height'
       : id === 48
         ? 'Steel → enamel → dust'
         : b + ' bands · ' + a + '% distortion'
@@ -114,13 +114,18 @@ export function mapping({ root, id, a, b }: Study) {
   }
   switch (id) {
     case 42:
-      return 'Flat UVs · Up to ' + b + ' depth tests'
+      return 'Straight lookup · Ray with ' + b + ' depth layers'
     case 46:
       return 'Packed RGB · ' + ['Red / occlusion', 'Green / roughness', 'Blue / metalness'][a - 1]
     case 50:
       return 'Local illumination · Diffused illumination'
     case 51:
-      return 'Bare source · ' + Math.round(a * Math.exp(-0.008 * b)) + '% green throughput'
+      return (
+        'Light through glass · ' +
+        [0.12, 0.008, 0.047]
+          .map((rate, i) => 'RGB'[i] + ' ' + Math.round(a * Math.exp(-rate * b)) + '%')
+          .join(' / ')
+      )
     case 52:
       return 'Clear · Scattered'
     case 59:

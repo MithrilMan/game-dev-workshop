@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The purple tile moves from the left pair of overlapping volumes to the right pair. Only the local circles remain bright in the filtered view.",
-      "version": 1,
-      "fingerprint": "fd5b18d777a734a9f74a350425115fbdad9c8454c3f8969a3d19c640e7ee8bc5",
+      "reason": "The highlighted cell progresses from near to far through the same five ranges. Its numbered candidates change from 1 to 3 and 4, then 5, with excluded circles dimmed.",
+      "version": 2,
+      "fingerprint": "9860e8ebe4dc95fcfde634a70e5b2b50a2634762c8cf9c91782a9b11a27bbba3",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving Cluster position changes which light circles are retained in the local list. The chapter names the diagram as a flat slice and separates conservative overlap from shadow visibility in depth.",
+      "reason": "Moving through eight depth slices changes the local light list only where ranges cross the cell. The side view allows each included lamp to be checked by eye.",
       "version": 1,
-      "fingerprint": "ed9691d964eee8ed2be7b32e49f012aa2d5c00fb51e17063b96f642edf7c2f06",
+      "fingerprint": "b17aa34e4b385004209a44cd3cddd40840cbab701329f9284843aa6828473848",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Increasing the radius lights more cells. Adding depth slices changes the shape of the affected volume in the frustum.",
-      "version": 1,
-      "fingerprint": "3ede3e8c6f114c17c61cbb595ee3f76363284254d3ec8095bf1e2d53793c1f8e",
+      "reason": "At the default slice count increasing reach includes 3 to 24 cells. Subdivision changes the extent of the teal candidates around the same gold circle. This is a planar cluster slice.",
+      "version": 2,
+      "fingerprint": "a0f43e4e262993ffe9846651f86ea5006a58148ac956de681a2d7bc52809d8f1",
       "reviewed": "2026-12-27"
     }
   }

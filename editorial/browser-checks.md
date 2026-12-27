@@ -2,6 +2,22 @@
 
 This record describes local Chrome reviews of the English catalog. Use the individual records in `reviews/` to decide which entries still need editorial work.
 
+## Focused interactive studies
+
+- The 234 primary studies comprise 46 craft models, 50 lighting and surface models, 56 motion and effects models, 50 pipeline models, the fern coverage experiment, 25 scene studies and six material pairs. Eight additional compact exercises accompany temple lessons. They are excluded from the primary study total.
+- Reviewers inspected rendered defaults and control extremes. Additional states covered periodic motion, threshold crossings and coupled controls. See individual `study` decisions for the visual distinction and scope. The 39 scene and material interactions were checked separately, including the eight supplementary examples.
+- In Chrome with reduced motion, the 320 CSS pixel article sweep used keyboard endpoints, enlargement and Escape where available, then reopened the adjusted study at 1440 CSS pixels in the offline studio and reset it. The fern uses a shift slider and three sample buttons. A separate offline run disabled WebGL to check the illustrated alternative or simulated coverage. These are browser checks, not a physical-device or screen-reader assessment.
+- The API exposes each primary study with its existing URL parameter name (`model`, `scene` or `surface`). Saved settings were checked against the actual controls.
+
+## Temple review · 289-entry catalog
+
+- The 55 temple lessons now use 32 experiments. Bokeh, Soft Shadows, Depth Prepass, Emissive Materials, Fresnel, Custom Depth and Line of Sight each have a separate experiment. The remaining lessons can share a renderer while starting from different questions and settings.
+- The article checks used a 320 CSS pixel viewport, reduced motion, keyboard endpoints, pointer and keyboard divider input, camera movement, expansion and reset. The desktop checks reopened saved setups in the studio offline and checked the isolated and diagnostic views. A separate run disabled WebGL and checked that the illustrated lesson remained available.
+- The initial soft-shadow radius disagreed with the native slider step. It was corrected to 0.96 m and retested. The build now checks that saving and reopening a lesson preserves the initial values. The evidence in each engine record describes a visible result and the limits of the example.
+- These are browser observations. They do not establish device performance, screen reader behavior or the results of a usability study.
+
+## Earlier catalog checks
+
 - All 288 entries opened at 320 CSS pixels with reduced motion. The browser exposed the lesson headings, the keyboard reached the source list and no page overflowed horizontally.
 - Before inline integration, all 254 then-adjustable diagrams responded to Home, End and reset at 320 and 1440 CSS pixels. The image review covered 272 paired diagrams and 288 concept paintings. All 39 article-level Three.js studies responded at both widths. The 28 scene studies also passed a desktop check of both parameters, reset and restoring shared settings.
 - The 25 temple experiments cover 55 entries. At 320 and 1280 CSS pixels the three controls in each experiment produced distinct frames at their endpoints. We inspected both the camera output and the isolated signals. The display exponent in the depth lesson and the X-ray margin were adjusted and checked again. Extra checks covered focusing on a surface, changing the camera with the keyboard, restoring a shared setup, switching debug views, pausing particles, expansion and Escape, and the fallback with no WebGL.

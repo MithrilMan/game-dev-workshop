@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both panels share the same open and blocked angles. The second fan shortens visible directions toward grazing angles.",
-      "version": 1,
-      "fingerprint": "1a18397a2579c18bf29fb3ffc0354d94ccf85e779077204c6326cdeca1df8e2d",
+      "reason": "Moving the wall away drops its horizon from 76 to 29 degrees and increases the weighted sky estimate from 53% to 88%. Shorter cyan spokes show the cosine term in the overhead slice.",
+      "version": 2,
+      "fingerprint": "e29627f50b043c636d5f0c297e7862cb8e4ee69a941e32a1e2624cebdd5d4646",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving the wall uncovers directions with different weights. The paired fans separate visibility from the cosine term in one slice of the hemisphere.",
+      "reason": "Moving the wall from 12 to 88 px away increases weighted sky visibility from 53% to 88%. Shorter grazing spokes explain the weighting within the overhead slice.",
       "version": 1,
-      "fingerprint": "92c321c3c95139bdec6c59d73f91578448be9d2422e291a9b5d65d6790a53bd5",
+      "fingerprint": "419ebec88e6a03332ba849055f8a29f0f2d55bfe51bb4e2f8c7048fc42e58bc0",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Tilting the normal lengthens differently weighted samples. Moving the blocker changes the blocked sector and visible cosine integral in a single slice.",
-      "version": 1,
-      "fingerprint": "77ee6e4cc908fd3b79bb6ddf3c60dc0198eab06a2ca43da8ca78161803ef6e74",
+      "reason": "Moving the blocker away narrowed the dotted sector. At fixed offset, tilting the normal away and toward the blocker changed visible weight from 100% to 39%. Spoke lengths encode cosine weighting in one slice.",
+      "version": 2,
+      "fingerprint": "2b1f9d11e5a171c41767db48f601631eeb2e6f02f4b7d962e54b86148ec3c7ad",
       "reviewed": "2026-12-27"
     }
   }

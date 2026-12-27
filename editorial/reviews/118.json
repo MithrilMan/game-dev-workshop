@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Two routes reach one floor patch. The wall outline remains visible when its violet reflectance falls to zero.",
-      "version": 1,
-      "fingerprint": "829ab14aeb1e25f47071deadd2ec215ae27f3205dbb20683fb4455ec687ca6e3",
+      "reason": "A dark wall interrupts the violet return path while the direct patch remains amber. At high reflectance the same floor point receives the colored leg from the wall.",
+      "version": 2,
+      "fingerprint": "ee17580c149849fcc8e5a93d9cb9423200a962d61b2409eee991341df955fa48",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Darkening the wall removes the reflected path and violet pool, leaving direct illumination unchanged. The drawing isolates a single bounce.",
+      "reason": "Taking wall reflectance to zero removes the violet return and leaves the direct floor spot lit. The two routes isolate the contribution of one reflecting surface.",
       "version": 1,
-      "fingerprint": "5eb5d53e3fc10e3776f7c7a8bb0e40e4aa48983f621a81222a7db47891c9a0df",
+      "fingerprint": "1b5a795373f7b3912ced4e916efa1ab5945749b09de5286681a141c68d6c8089",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Moving the lamp toward the coral wall increases red spill onto the floor. Lowering reflectance leaves direct light but removes the returned tint.",
-      "version": 1,
-      "fingerprint": "f84ca94309a82c5cf9505779dc9701a88b936956b5c62ec4556e0e109b63bbc8",
+      "reason": "Bringing the lamp near the coral wall increased red spill onto the floor. Zero wall reflectance removed that spill while the white patch under the lamp remained. An analytic falloff represents one indirect contribution.",
+      "version": 2,
+      "fingerprint": "25dc22d0dc1cff804a76d26717d9c511b3035bcd1b270f7aba08a84bd76e295a",
       "reviewed": "2026-12-27"
     }
   }

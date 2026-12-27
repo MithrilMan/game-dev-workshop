@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The three doorways have equal contrast at zero. At maximum the side doors recede into the masonry as a lit floor path and a diamond draw the eye toward the same central opening.",
-      "version": 1,
-      "fingerprint": "1668960c0690a10ff4d136eca16fb29ca8b5b84437e12e3bed21144758325ab2",
+      "reason": "The three violet arches begin with equal contrast. The gold path leads to the center gem as the outer portals fade into the masonry.",
+      "version": 2,
+      "fingerprint": "d2ec6598f3a04995cdd86a9e0471722868cbb613e2c0d9de02a2907abd0cb1a0",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Emphasis responded to Home and End on the 320 and 1240 px layouts. The route and competing portals changed together without moving any entrance. Reset restored the original balance.",
+      "reason": "Home gives all three entrances equal weight. End emphasizes the route by lighting the central path and dimming the alternatives. This tests those cues together.",
       "version": 1,
-      "fingerprint": "d8f5d4c7a48d3bb0a49ef91e9e9aa4160b13d7a0100332f48ed536d04d6e9043",
+      "fingerprint": "167a115eb21c0ba72d07b0aa127d310ccbe02c572fb60a87af0d9cf4333a9ad1",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "After resizing offline, the vignette comparison again darkened the periphery around a clear sword. The isolated transmission pattern has a bright center with dark corners.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "At a fixed view the corner foliage competed with the sword at zero darkening. At 0.9 the central blade and guard remained bright inside the isolated clear area. This demonstrates weighting by light, not a measurement of attention.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

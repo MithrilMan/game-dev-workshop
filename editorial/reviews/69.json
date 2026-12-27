@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At 3° the nearly level foot of the hill receives snow. At 58° the steeper flanks qualify too. The accepted cyan segments correspond to snow in the second view.",
-      "version": 1,
-      "fingerprint": "9cd40a763650854052f8998c822eddcb4414b13cfaae220de1e35e4eca0e5321",
+      "reason": "At the smallest angle the horizontal foothills pass, while the sides remain amber. Raising the threshold expands the white snow to match the accepted turquoise segments.",
+      "version": 2,
+      "fingerprint": "37444ac702e989faf8cde46c52f8c133c28862d57220f7c08d57b63e37d41ab7",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Home and End changed the cutoff guide from 3° to 58° and expanded the snow coverage on both layouts. Reset restored the 45° threshold, leaving the steepest slopes exposed.",
+      "reason": "Steepness controls the snow blend independently of camera angle. Turning reveals a dark steep face against a white valley at the default limit.",
       "version": 1,
-      "fingerprint": "899e1e7129f7b258bf12e53631b7e7cda575d90a1fc451b0cf89e3d90e35f9d4",
+      "fingerprint": "8a18c644508bba94c4b1ad5e9b9e904fa98dc4d4893a4bfbbcf034dd0eb12bd6",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "Epic's Stylized Rendering Landscape shows the angle check against the world Z axis and the bias that sharpens its mask. Landscape Materials supplies the subsequent layer blending step.",
       "version": 1,
       "fingerprint": "8978bd6620fe5ded64b0b892d16c36306310484783484cf20ede0333d60e9473",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Increasing the slope limit spreads white from flat ground to the steep hill faces. The high ridges can remain dark while lower flat ground is white. This is a normal test.",
+      "version": 2,
+      "fingerprint": "28edd10811f863f977540983fef397337bfac0b8084e7ab929a048eed51ae156",
       "reviewed": "2026-12-27"
     }
   }

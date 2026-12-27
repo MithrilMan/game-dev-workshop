@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero discard the screen is completely solid. Halfway through, opaque squares interrupt the silhouette. At full discard the figure is unobstructed.",
-      "version": 1,
-      "fingerprint": "dbcd9b25e69245f7e5637a51f75f7208ec39aac2a342a98a384606e01f463ae1",
+      "reason": "At intermediate coverage the player shows through holes in an otherwise solid grid. The intact screen and fully cleared view bracket the binary pixel pattern.",
+      "version": 2,
+      "fingerprint": "df9067c5fe3f369e079e4b30cb6589d864e24a22a2a42767495820e39c74b463",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "A half-discard screen exposes the figure through individual holes. The solid cells and fully discarded endpoint make it clear that temporal smoothing would be a separate step.",
+      "reason": "At partial discard, looking at a single square reveals the threshold decision. Increasing the fraction removes whole squares until the figure is unobstructed.",
       "version": 1,
-      "fingerprint": "542c0f0c0e3fe4fcec38a09f544a9206b45c3512c4f53975731e0b5f2130420c",
+      "fingerprint": "7ccc3c2a40aef33e7a499907ddaad546c02cb14a8f46ae7b0eeda913623afcee",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Coverage moves the barrier from fully absent to fully opaque. Larger cells expose a clear alternating discard pattern across the two orange shields.",
-      "version": 1,
-      "fingerprint": "3a7f915f21d2389896824f59e1272b67058fec540e2c1e798b79a431d72a2847",
+      "reason": "Large cells reveal the ordered pattern. The surviving count changes from 0 to 1 between 3% and 4% coverage, and from 15 to 16 between 96% and 97%. Smaller cells visually merge the shields and barrier while surviving fragments stay opaque.",
+      "version": 2,
+      "fingerprint": "abc2f33ebb729c42e918ded748af751fe398f4ab75111af6734b5dc1b6fac46b",
       "reviewed": "2026-12-27"
     }
   }

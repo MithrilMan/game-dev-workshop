@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Distinct cyan dots and hollow amber markers stay identifiable even when the two sampling grids coincide over the angled fence.",
-      "version": 1,
-      "fingerprint": "3532ad8c1832d7a3a6707330dc227d4717b855e482fc1339870b639d1fefcaf9",
+      "reason": "Empty rings and offset samples sit over the same thin slats. The green marks reveal seven new hits at the default and five at the far offset before reconstruction.",
+      "version": 2,
+      "fingerprint": "03ba0b0703c3988895e9d13b80be9323902842f93e6b50898b85ebf38ca27006",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing the offset shifts just one frame of samples across fixed slats. A subpixel movement can change which slats are sampled before reconstruction.",
+      "reason": "Increasing jitter can both gain and lose slat hits. The count peaks above its endpoint value, demonstrating sample placement before reconstruction.",
       "version": 1,
-      "fingerprint": "a804ff25c545d541cc75366f4b73a666e21bdce9cc9b003c96c278c009fbc248",
+      "fingerprint": "7ca303743d25ac176df2408779372dc2bed36d3c9f169a13eec868c4c8cf799a",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Offsetting the second sample separates features at the tail lights and road markings. Coincident samples provide little extra information at low input width.",
-      "version": 1,
-      "fingerprint": "9f8640a3319132fdc4add2aa53acb6ef4a51adc023c2531361c3f93532d8b7f4",
+      "reason": "At zero offset the cyan dot covers the center of the gold dot and both crops match. A separated second sample changes the light strip on the right. The cell diagram illustrates XeSS inputs only.",
+      "version": 2,
+      "fingerprint": "6c72e94274326aa035c1ae54c7adf9e74c55852246ece62796bf6ba111484b08",
       "reviewed": "2026-12-27"
     }
   }

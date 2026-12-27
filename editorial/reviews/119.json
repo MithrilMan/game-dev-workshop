@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The route clears the partition on its way to the ceiling, then reaches the hidden side and the floor in order.",
-      "version": 1,
-      "fingerprint": "dc8f79ae4dab80ac78e67e484f9096300da66a0a95c8bf300d627b1704ee430f",
+      "reason": "The first added segment reaches the ceiling and the second reaches the shadowed side of the partition. Only the third bounce deposits a violet patch on the far floor.",
+      "version": 2,
+      "fingerprint": "67e56f1d211268abae5aaf3d6f154ed63b87de157aa40c67f1f87d793a0e79f3",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The count adds up to three bounces after the first hit. The final segment picks up violet from the divider, illustrating one path through the scene.",
+      "reason": "The count adds one segment at a time after the first wall hit. Only the third bounce carries violet to the far floor, allowing a single route to be traced in order.",
       "version": 1,
-      "fingerprint": "fb8edb7d23faa2bb4bb77cf4d17e951b9afb5567a6a70f25900432a9941d3676",
+      "fingerprint": "93a80db6a7643e02ae3f7eb738e642af20a136685577e04e082b2a3edf92e914",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Increasing the hop count progressively adds patches on alternating surfaces. Low reflectance suppresses the later patches. This uses fixed transfer factors.",
-      "version": 1,
-      "fingerprint": "913126c1e3a110d20b00403702229b27013263d97d3fdad813e6a72872ec9500",
+      "reason": "Advancing the bounce limit added a marked patch and an arrow at each hop. At 74% reflectance the second retained 44% of the starting energy. Zero reflectance left the direct patch alone. The transfer factor is illustrative.",
+      "version": 2,
+      "fingerprint": "7e9ce5e41b2b388c3eedd907e54e84e1d266dc684fa85cacd46e6f97b1226a9a",
       "reviewed": "2026-12-27"
     }
   }

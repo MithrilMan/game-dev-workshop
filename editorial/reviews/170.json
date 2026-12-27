@@ -32,9 +32,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The cutoff moves the right crystal from a solid mesh to an empty pedestal. A wider rim colors more of the surviving surface while the left noise field stays fixed.",
-      "version": 1,
-      "fingerprint": "069f1aa5974173cb2d5b1615ded69b3a5baa2a6f45846922e0523a903c2545bf",
+      "reason": "The grayscale field stays intact while the right crystal goes from solid to absent as cutoff rises. At mid-cutoff, increasing rim width turns more surviving surface gold without filling the holes. The fragment test operates in object space.",
+      "version": 2,
+      "fingerprint": "ea71444e94e8ee7fe9f26dc32f2ad7baae34ee209989bfdd2e287dab8cbc6f82",
       "reviewed": "2026-12-27"
     }
   }

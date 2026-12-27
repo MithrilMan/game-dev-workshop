@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both grids are rectilinear at minimum distortion. At maximum the central axes remain straight while outer lines curve and corner cells compress.",
-      "version": 1,
-      "fingerprint": "71dc1d116a01056bb43e734da5d5a423a7cad2496710f92db24fb1bd8e299c8f",
+      "reason": "The unchanged square grid provides a straight reference. Increasing barrel distortion bends the outer lines while both central axes remain straight and the corners stay ordered.",
+      "version": 2,
+      "fingerprint": "16bbceb58f8e8b1666bf8d483bcc575d812a5ae7e0c8d508e24875844a843879",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Lens distortion keeps lines through the optical center straight while bending the outer grid. The tracking-dot example explains the implications for cropping and overlay placement.",
+      "reason": "Increasing the distortion preserves the middle cross. Comparing an outer corner with its undistorted counterpart reveals stronger radial compression away from the center.",
       "version": 1,
-      "fingerprint": "bda356b01f51f3aa4d80708a2125062c532022e1388bc4daa368edce768fe355",
+      "fingerprint": "c4e26352342373a49cbd5aefc6668472968daacd0c75f86654def1bae875b7e9",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "The resized lens comparison retained the radial deformation of outer pillars. The displacement signal shows a central neutral point and stronger shifts at the screen edges.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "With zero fringe the grid bowed in opposite directions at the two curvature limits, matching the side pillars. At positive curvature a black border exposed missing samples. Raising overscan to 1.65 cropped that border and part of the grid.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Zero transmission stops the beams at the front of both slabs. At 100% the right slab passes all three beams and the meter is full, illustrating one pass through the material.",
-      "version": 1,
-      "fingerprint": "5d1792e97910857f3975a13eb97f66cc675c49ef8edcd9ebbd540eaa752c631f",
+      "reason": "All beams end at the first face in the reference. On the right the entering rays retain their brightness while the outgoing segments and transmission meter rise together.",
+      "version": 2,
+      "fingerprint": "cdb3afb24e1098767855182e718034c79338bfe585b1647e744f06c5dae8fb3b",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The 320 and 1240 px controls drove the outgoing beams and meter through 0%, 100% and the 76% reset value. Incoming beams remained unchanged throughout.",
+      "reason": "The percentage meter and emerging rays reach zero together and recover together. The source and opaque comparison never change, isolating the transmitted fraction.",
       "version": 1,
-      "fingerprint": "7a734cafe0a544cb51bf77fd12fb7349c2789e91c6ef4001e5d398410a491690",
+      "fingerprint": "5584405283807a35d88c8d1a9024a13189be4f9dfb58d172161e3534ed5fb9a3",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Zero transmission blacks out the covered target. Increasing slab thickness suppresses the red more strongly than the green while the uncovered pattern stays fixed.",
-      "version": 1,
-      "fingerprint": "bca2e21551ec21680cc88b27217b32ffdd7f7c2a36c3bc76837e765d7784bcb4",
+      "reason": "At the default transmission, increasing thickness from 1 to 35 mm drops red throughput from 67% to 1% and green from 75% to 57%. At zero transmission only the filtered panel goes black. The slab omits refraction.",
+      "version": 2,
+      "fingerprint": "08420d844882bc1778a997039e7077e5f2653c9ecb6d36c657a10b135fc6d26f",
       "reviewed": "2026-12-27"
     }
   }

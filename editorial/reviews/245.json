@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The colored samples start beyond the target triangle. At maximum compression all centers move inside while preserving angular separation.",
-      "version": 1,
-      "fingerprint": "95785060254e847fe06d99a2344c8b652c675889317ee8a9c8180fd17474357e",
+      "reason": "Seven ringed samples begin outside the triangle. Moving toward white puts three inside at 35% compression and all seven inside at 91%, with the rings and count in agreement.",
+      "version": 2,
+      "fingerprint": "bc5d9904cd951927c31570a11283382e78f37f0c1422dadc5b1852c03d233cfb",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Pulling the dots inward makes the trade between fitting the target and losing saturation visible. This uniform compression leaves luminance out of the model.",
+      "reason": "Increasing compression brings successive points inside the triangle until the counter reads seven. The caption confines the exercise to uniform compression without luminance.",
       "version": 1,
-      "fingerprint": "6eaf44b41dab0021eaabd173c9c2cd5438c1b57137ff5c21e48b471f8aba09c5",
+      "fingerprint": "6432e50baab702aa65f522ff1872a810069ffd99b5ec595b329548ba6992324c",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Bright saturated paint flattens under clipping. Compression brings gradients back at the expense of saturation.",
-      "version": 1,
-      "fingerprint": "a99956b5ca9b9d5c3e224f561338ac221c5d947c2ac8c6dc01a7dc7b3c0ba820",
+      "reason": "Under strong chroma boost the uncompressed sky clips to flat pink and yellow. Compression restores a gradation around the sun. This fits RGB components around a luminance axis.",
+      "version": 2,
+      "fingerprint": "9ab408d14893f1413846797d66a5435b7afd77ab4e1cff5fc9a073c038f36e96",
       "reviewed": "2026-12-27"
     }
   }

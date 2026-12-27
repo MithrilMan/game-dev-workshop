@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The arm alone stops short of the target. At maximum shift the hand reaches the gold ring, while the two knees adjust over unchanged foot anchors.",
-      "version": 1,
-      "fingerprint": "7ea23b04089ea12cfc7ebd23b6a03aa706b6a7fda7926d5869c13c798ab763ab",
+      "reason": "The initial pink reach deficit closes when the torso leans and pelvis shifts. Both knees move, yet the cyan feet keep their ground positions under the fixed hand target.",
+      "version": 2,
+      "fingerprint": "c8d39742bebd2161bdde36a4a29c3386a2345aa6ec85e25544b43712caaa7e76",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Tapping both ends at 320 px and pressing Home/End at 1440 px closed the pink reach gap by moving the hips and shoulder. Reset reopened a small gap.",
+      "reason": "Increasing body shift trades the pink shortfall for a hip and knee adjustment. The stationary soles let the reader judge the coordinated reach in this pose sketch.",
       "version": 1,
-      "fingerprint": "38e8f714b92ec696ffa804fb0ab62b924bf45d3faa20eab509b07b71521d1bdc",
+      "fingerprint": "c798c88796f4c1385a0dd6c995f6163f12457378a4cf7136605c6bcced89c148",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Longer reach pulls the hand away from the torso. Unlocking the hips bends both knees and reduces the gap while the feet remain on their two ledges.",
-      "version": 1,
-      "fingerprint": "3c02d4cfabde8cc9b5e7edb9c4be11e2023868d4841d1ec8fbd91b387d7095ad",
+      "reason": "With reach at 235 cm, freeing the hips moves the pelvis 46 cm and reduces the hand gap from 96 to 50 cm. Both feet remain fixed. A 100 cm reach needs no shift. This planar search cannot resolve every target.",
+      "version": 2,
+      "fingerprint": "aa2205613dc5e16d736156bb84829246de01a826b19534e409e509b0e2814f8c",
       "reviewed": "2026-12-27"
     }
   }

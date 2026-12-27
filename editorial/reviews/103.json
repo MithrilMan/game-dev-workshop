@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The half-scale ticks make red transmission directly comparable to green and blue. The one-meter reference stays at 50%, 70% and 90% while the five-meter case falls to 3%, 17% and 59%.",
-      "version": 1,
-      "fingerprint": "d598f0e759c1a416858420aa311ebd111a5fad17e23edf95a4d90efdb8be3fb3",
+      "reason": "The one-meter reference and the variable glass are identical at minimum. After five meters red is down to 3% whereas blue still transmits 59%, exposing unequal exponential attenuation.",
+      "version": 2,
+      "fingerprint": "cb159ed0770087d2ac9003fb079b6f06426c5ef4190fd9b43b4d2ff1fc998aa1",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Touch and keyboard took the mobile path length from 1 to 5 m. The red bar nearly vanished while blue remained above half. Reset restored the shorter path.",
+      "reason": "Path length changes the glass transmission in meters. The supplied per-meter fractions let readers predict the stronger loss of red and compare against a fixed one-meter path.",
       "version": 1,
-      "fingerprint": "3d5a2ea25b20796961a8526263885909a98269f45b7d9fedd414015bdf5fae7f",
+      "fingerprint": "4f83c8f799044feab2dae37834d51f57ec8fa8a6f13bc5e8a12cd2d2fbe01857",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Extending the wedge suppresses red before blue. Changing red absorption alters the red channel while leaving the others intact. Only transmission is modeled.",
-      "version": 1,
-      "fingerprint": "7481289400350aaddfbdc98f1e610bad9368b606598682ea65330b2b28155cd9",
+      "reason": "Zero path length restored all stripes. At the default length the far blue channel stayed at 77% while reducing red absorption restored red from 2% to 100%. The wedge isolates exponential transmission without added light.",
+      "version": 2,
+      "fingerprint": "1887d5d3a25b65861069241711a9df47486f9a64bc2245ef57c32463061c8341",
       "reviewed": "2026-12-27"
     }
   }

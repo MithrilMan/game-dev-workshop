@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The requested pages are patterned exactly where the receiver highlights the virtual grid. This matches at both the clipped left edge and the right edge.",
-      "version": 1,
-      "fingerprint": "2f46c3364a84e223116d94c742f4377c32d8a59e7a7bde4a82041f5f9b8f5c44",
+      "reason": "The footprint highlights intersected pages in a 50-page grid. It touches six at either end and nine at the default, making the illustrated allocation depend on page boundaries.",
+      "version": 2,
+      "fingerprint": "06096225fc015eb88df83dd6d165a8218079cd8c40da44ff6987c9a798067c65",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving Receiver position transfers the highlighted requests by whole pages. The chapter explicitly sets aside multiple scales and distinguishes new requests from invalidating cached data.",
+      "reason": "Sliding the same footprint across page boundaries makes the page count rise and fall. The example explicitly excludes reuse and additional filter requests.",
       "version": 1,
-      "fingerprint": "6d5b755ec0d779fa461d7bef27ffaf8bbf77030b0fa2e9c0ec81948c1c3503e8",
+      "fingerprint": "3bb1d908c4fde3cb5a4e75644f226eef335b86030eb01bdfca5328a3951db5b6",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Moving the receiver shifts requested cells on the light grid. Additional pages fill in fine depth along the boundary.",
-      "version": 1,
-      "fingerprint": "8b68eb72d1adcb0ccf303e23f25d89d71b143db247f9be91059863e6d25a6fce",
+      "reason": "The receiver moves across a fixed stepped boundary. Increasing budget fills slate pages with lit gold and dark occluded samples. The display models page demand with a prescribed edge, not measured light depths.",
+      "version": 2,
+      "fingerprint": "bb6463ca1c0cbc6479a17e1ab3ace7cf55e9fd980423aae28fc441b7af6e8bdd",
       "reviewed": "2026-12-27"
     }
   }

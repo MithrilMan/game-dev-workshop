@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "All three corners match the uniform purple fill at zero. The changing top vertex drives a gradient toward the two unchanged purple base vertices.",
-      "version": 1,
-      "fingerprint": "e76d6d762f72285d2e728c65d0687b1a291fbaa812f5e5260aa2b225a788807e",
+      "reason": "With both lower vertices at zero, the ring halfway down reads 38% for a 76% top vertex and 50% for a fully painted top. The vertex view and interpolated face distinguish the stored and derived values.",
+      "version": 2,
+      "fingerprint": "06df59bce06d41bae4367741acabdb2e4db0e7b056939c53c36289fd3f710b02",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The top vertex drives the gradient while the base stays fixed. The worked midpoint prediction explains the displayed hues as weights and shows why additional vertices matter.",
+      "reason": "At 50% top weight the phone view shows 25.0% at the ring. Home and End take that sample from zero to half strength, isolating interpolation on a single triangle.",
       "version": 1,
-      "fingerprint": "ee6e9567a60ebd2b807cf750d64b097f994b1609ea5184ce12ed792a903fa031",
+      "fingerprint": "e48930b28eb054d672ce2646263e338cd7fab1c4d2183acc98fb9ea33f3ea0a9",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Coarse divisions stretch the green patch across large triangles. Subdivision makes its boundary more circular. A broader brush affects more white vertex locations.",
-      "version": 1,
-      "fingerprint": "58c438ac754a308c50add41efff3726ef9c0892dc54786b8cf41a7611530b200",
+      "reason": "At minimum radius the gold circle misses all nine vertices of a 2 division grid and hits three on the dense grid. A larger brush paints more samples. The straight triangle edges expose vertex interpolation.",
+      "version": 2,
+      "fingerprint": "6864764472e432c5fcf7ed33cd833a95705c22b2298c0d8787312a6ef73635ea",
       "reviewed": "2026-12-27"
     }
   }

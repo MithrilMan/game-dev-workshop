@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The endpoint probe weights swap between 100/0 and 0/100. The sphere moves to the active sample and changes from warm to cool while the two probe positions stay fixed.",
-      "version": 1,
-      "fingerprint": "57fd65220bca59daaa7fe4fc3b07def6786b62d845a4bc33715b1ab66a256e38",
+      "reason": "At either endpoint the zero-weight probe loses its connecting line. The warm and cool bar, probe percentages and moving sphere agree on the transition, with a stated one-dimensional simplification.",
+      "version": 2,
+      "fingerprint": "a812580c1af98b475a2aa1f2c41a327c0295fe0ced0453dce769a4ee5f7f51c2",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Touch and Home/End moved the object to both probe centers on the phone layout. Reset restored a mixed color and two nonzero weights in the one-dimensional blend.",
+      "reason": "Moving from one probe to the other reverses the two percentage weights. Reset restores a 24/76 mix on the bar and sphere. The blend explicitly ignores walls.",
       "version": 1,
-      "fingerprint": "750d0b38df38e5cc57508b5ca9ee3a0d5af4de48b50aed45c6841bdc06944252",
+      "fingerprint": "51957a1a2d27af07fec79b2128bacfde982ea42bddfa085c29a07b43b2b8d160",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The figure changes tint between blue and gold probes. Narrow spacing shortens the transition and the bar tracks the two weights. Each sample stores one color.",
-      "version": 1,
-      "fingerprint": "01b0384c3e649b0f1304e2c32fff0cbc8acf423d01cfb6baafdb5987699fddbb",
+      "reason": "With probes 60 cm apart, the centered figure mixed both colors equally. At ±30 cm the unused link disappeared. Wider spacing stretched that transition over a longer walk. Each probe stores a single tint.",
+      "version": 2,
+      "fingerprint": "ca190d234d6dc611bcb73d72e2c7aeb2af02711a61f5fd027f668ae8ed27e24d",
       "reviewed": "2026-12-27"
     }
   }

@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The numbered arch matches the aperture onto the trees and sun. The background around the opening stays closed.",
-      "version": 1,
-      "fingerprint": "28969663a31294a47d50459d73c104a845f5fc86d96ca4ea45f2a73cd1e550a9",
+      "reason": "The 1 inside the arch and 0 outside identify the stencil test. Matching portions of the stationary landscape become visible only inside the moving opening.",
+      "version": 2,
+      "fingerprint": "740f83382122cc83ad24eeaa5fa76f2a46ba368639a35b8a8cec7b639c0e8eb0",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving the arch reveals a different part of a stationary landscape. The mask changes which samples pass, without moving the scenery.",
+      "reason": "Sliding the mask past a tree lets the reader predict its disappearance from the 1 and 0 regions. The control demonstrates a binary stencil pass.",
       "version": 1,
-      "fingerprint": "735a679bbeaebf82ca9174ceff353e9c0125c660ff040716c79413c7719dcd5b",
+      "fingerprint": "1f410047df24af57af9ba2418484296068d665d75a3928d82aa689d661e5c66b",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "Moving the stencil door reveals different fixed towers. Enlarging its width uncovers the sun beside the peaks, while the rest of the landscape remains masked.",
-      "version": 1,
-      "fingerprint": "ebd2c70ef7394e720e0a64c8e017146fd35742ff3d551a98d237f73d288fa212",
+      "reason": "A narrow opening at either position reveals only a slice of the fixed skyline. Widening it exposes neighboring spires and the sun without moving the scenery. The arch writes stencil value 1 and the landscape tests equality. There is no second camera.",
+      "version": 2,
+      "fingerprint": "bf3dcea1d42d01ca85c4e19798dcd69d7121565b69127fb4bb8a7c893b5e5b87",
       "reviewed": "2026-12-27"
     }
   }

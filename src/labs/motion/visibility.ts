@@ -69,7 +69,9 @@ function shared({ root, a, b }: Study) {
     ring(board, p.clone().add(v(0, 0, 0.37)), 0.116, 0.034, glow(color))
     sphere(board, p.clone().add(v(0, 0, 0.37)), 0.042, glow(snow))
   }
-  return combined + ' cells visible · ' + overlap + ' shared by both scouts'
+  return (
+    combined + ' cells visible · ' + overlap + ' shared' + (a === 0 && b > 0 ? ' · wall blocks scout' : '')
+  )
 }
 function fade({ root, a, b }: Study) {
   cuboid(root, v(0, -0.94), 6.57, 0.14, 2.1, 0x274458)
@@ -80,10 +82,14 @@ function fade({ root, a, b }: Study) {
   }
   const player = pawn(root, v(a * 0.01, -0.08), amber)
   ring(player, v(0, 0.79, 0.11), 0.154, 0.032, glow(gold))
+  // Keep the game camera fixed while the reader orbits the scene.
+  const sight = group(root, v(a * 0.01, -0.08))
+  ring(sight, v(0, 0, 1.65), 0.094, 0.017, glow(gold))
+  for (let i = 0; i < 9; i++) sphere(sight, v(0, 0, 0.37 + i * 0.16), 0.023, glow(gold))
   let blocked = false
   for (const x of [-1.76, 0, 1.76]) {
     const pier = group(root, v(x, 0, 1))
-    const dim = Math.abs(x - a * 0.01) < 0.49
+    const dim = Math.abs(Math.round(x * 100) - a) <= 49
     if (dim) blocked = true
     function stone(fill: number) {
       return new T.MeshStandardMaterial({
@@ -99,7 +105,7 @@ function fade({ root, a, b }: Study) {
     for (const y of [-0.77, 1.15]) cuboid(pier, v(0, y), 1.16, 0.19, 0.56, stone(0xa6adba))
   }
   return blocked
-    ? 'Center ray blocked · pier opacity ' + (100 - b) + '%'
+    ? 'Sight blocked · opacity per face ' + (100 - b) + '%'
     : 'Center ray clear · all piers opaque'
 }
 function dither({ root, a, b }: Study) {

@@ -1,7 +1,9 @@
+import { comparisons } from './comparisons'
+import { guidance } from './guidance'
 import { surfacePasses } from './surfaces'
 import { optics } from './optics'
 import { spatial } from './spatial'
-export const views = ['Scene', 'Compare', 'Isolate', 'Depth', 'Normals', 'Wireframe'] as const
+export const views = ['Scene', 'Compare', 'Isolate', 'Depth', 'Normals', 'Wireframe', 'Light map'] as const
 export type View = (typeof views)[number]
 export type Knob = readonly [
   label: string,
@@ -26,7 +28,7 @@ export const experiments = {
   focus: {
     title: 'Depth of field',
     group: 'Camera',
-    terms: [219, 220],
+    terms: [219],
     signal: 'Blur radius',
     question: 'Can you make the arch sharp and the sword disappear into blur?',
     tryIt:
@@ -59,19 +61,19 @@ export const experiments = {
   shadow: {
     title: 'Shadow mapping',
     group: 'Light',
-    terms: [140, 142, 114],
-    signal: 'Shadow attenuation',
+    terms: [140, 142],
+    signal: 'Blocked sunlight',
     question: 'Why do the edges of a shadow climb like stairs?',
     tryIt:
-      'Lower map resolution, then rotate the sun. Follow the stair steps across the paving. Increase the filter radius and watch the thin shadow of the sword.',
+      'Lower map resolution, then rotate the sun. Follow the stair steps on the pedestal. In Isolate, widen the filter and watch the white shadow boundaries soften.',
     method:
-      'Three.js draws depth from the sun, then performs percentage-closer filtering on the light-space depth tests. Isolate divides shadowed luminance by the same scene rendered without sun shadows. This measures the visible effect of the shadow, not the original light depth. The fixed radius does not simulate contact hardening.',
+      'Three.js draws depth from the sun, then averages five filtered depth comparisons. Light map estimates the stored depth at each texel center with twelve successive comparisons. Bright means near the light. Isolate estimates the blocked fraction of direct light using renders with and without shadows and a third with no sun. White means fully blocked. Unlit faces are black. The fixed radius does not model contact hardening.',
     axes: [
-      ['Sun azimuth', -125, 125, 1, -57, '°'],
+      ['Sun azimuth', -125, 125, 1, 42, '°'],
       ['Map level', 6, 11, 1, 9, ''],
       ['Filter radius', 0, 8, 0.1, 1.1, ' texels'],
     ],
-    camera: [-21, 26, 8.2, 1.2],
+    camera: [-8, 51, 3.8, 0.65],
   },
   mist: {
     title: 'Height fog',
@@ -110,19 +112,20 @@ export const experiments = {
   depth: {
     title: 'Depth buffer',
     group: 'Camera',
-    terms: [253, 252],
+    terms: [253],
     signal: 'Stored depth',
     question: 'Where did all the detail go in the depth image?',
     tryIt:
-      'At exponent one, compare the raw depth on the right with linear distance on the left. Push the near plane forward and watch how much of the available range the floor occupies.',
+      'Watch the center ring. Increase Near plane and compare the center distance in meters with its projected value. The distance stays put until clipping removes that surface. Display exponent only changes contrast.',
     method:
-      'The same depth attachment used for surface visibility is sampled in a full-screen pass. Perspective stores depth nonlinearly. The linear view converts it back to axial meters and divides by 18 meters. Change the exponent to stretch contrast in both displays. Isolate always shows the stored value. Scene uses the lit pass to write depth. Switch to Wireframe to see a depth-only prepass hide the triangles behind the nearest surfaces.',
+      'The same depth attachment used for surface visibility is sampled in a full-screen pass. Perspective stores depth nonlinearly. The linear view converts it back to axial meters and divides by 18 meters. Change the exponent to stretch contrast in both displays. Isolate always shows the stored value. The center readout projects a CPU ray hit with the same near and far planes, so it is an estimate before depth quantization. Scene uses the lit pass to write depth. Switch to Wireframe to see a depth-only prepass hide the triangles behind the nearest surfaces.',
     axes: [
       ['Near plane', 0.1, 6, 0.1, 1.5, ' m'],
       ['Display exponent', 0.5, 6, 0.1, 1, ''],
       ['Far plane', 18, 100, 1, 64, ' m'],
     ],
   },
+  ...comparisons,
   ...spatial,
   ...surfacePasses,
   ...optics,
@@ -131,22 +134,38 @@ export type Key = keyof typeof experiments
 export const keys = Object.keys(experiments) as Key[]
 export const experiment = (k: Key): Experiment => experiments[k]
 export const findExperiment = (id: number) => keys.find((k) => experiment(k).terms.includes(id))
-export type Setup = { key: Key; view: View; split: number; knobs: number[]; camera: number[] }
-export function initial(key: Key): Setup {
+export type Setup = {
+  key: Key
+  topic?: number
+  view: View
+  split: number
+  knobs: number[]
+  camera: number[]
+}
+export function initial(key: Key, id?: number): Setup {
   const lab = experiment(key)
+  const topic = id && lab.terms.includes(id) ? id : undefined
+  const guide = topic ? guidance[topic] : undefined
   return {
     key,
+    topic,
     view:
-      key === 'occlusion' ||
-      key === 'depth' ||
-      key === 'exposure' ||
-      key === 'resolution' ||
-      key === 'metal' ||
-      key === 'cel'
+      guide?.view ??
+      ([
+        'occlusion',
+        'depth',
+        'prepass',
+        'exposure',
+        'resolution',
+        'metal',
+        'cel',
+        'fresnel',
+        'customDepth',
+      ].includes(key)
         ? 'Compare'
-        : 'Scene',
+        : 'Scene'),
     split: 45,
-    knobs: lab.axes.map((x) => x[4]),
+    knobs: lab.axes.map((x, i) => guide?.knobs?.[i] ?? x[4]),
     camera: [...(lab.camera ?? [14, 10, 7.3, 1.85])],
   }
 }
@@ -160,9 +179,10 @@ export const clamp = (n: number, min: number, max: number) => Math.min(max, Math
 export function parse(hash: string) {
   const [first, rest] = hash.slice(1).split('?')
   const key = keys.find((k) => k === first) ?? 'focus'
-  const values = initial(key)
   const parsed = new URLSearchParams(rest)
-  values.view = views.find((v) => v === parsed.get('view')) ?? values.view
+  const values = initial(key, Number(parsed.get('topic')))
+  values.view =
+    views.find((v) => (v !== 'Light map' || key === 'shadow') && v === parsed.get('view')) ?? values.view
   function read(name: string, ranges: number[][], original: number[]) {
     const raw = parsed.get(name)?.split(',')
     if (!raw || raw.length !== ranges.length) return original
@@ -196,6 +216,7 @@ export function fragment(v: Setup) {
       split: String(v.split),
       set: v.knobs.join(','),
       camera: v.camera.map((x) => +x.toFixed(2)).join(','),
+      ...(v.topic ? { topic: String(v.topic) } : {}),
     })
   )
 }

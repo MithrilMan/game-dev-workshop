@@ -27,11 +27,12 @@ const trail = (x: number, z: number) => Math.abs(z - 0.46 * Math.sin(2.1 * x) - 
 const crater = (x: number, z: number, a: number) => Math.hypot(x - 0.34, z - 0.23) / (0.16 + a * 0.008)
 export function island({ id, root, a }: Study) {
   const n = id === 70 ? a : 96
+  const rut = (d: number) => (a / 100) * Math.exp(-(((d - 0.12) / 0.054) ** 2))
   const value = (x: number, z: number) => {
     const d = trail(x, z),
       r = crater(x, z, a)
     let h = hill(x, z)
-    if (id === 76) h -= a * 0.0023 * Math.exp(-(((d - 0.12) / 0.054) ** 2))
+    if (id === 76) h -= 0.28 * rut(d)
     if (id === 196) h += 0.16 * Math.exp(-(((r - 1) / 0.18) ** 2)) - 0.49 * clamp(1 - r * r)
     return h - 0.64
   }
@@ -40,6 +41,7 @@ export function island({ id, root, a }: Study) {
   const p = ground.attributes.position
   for (let i = 0; i < p.count; i++) p.setY(i, value(p.getX(i), p.getZ(i)))
   ground.computeVertexNormals()
+  let coverage = 0
   const colors = []
   for (let i = 0; i < p.count; i++) {
     const h = p.getY(i) + 0.64,
@@ -56,9 +58,14 @@ export function island({ id, root, a }: Study) {
             ? clamp((h + 0.26 * ny - a * 0.017) * 13)
             : clamp((h - 0.98) * 9)
       grass.lerp(new Color(0xe4f6ff), snow)
+      coverage += snow
     }
-    if (id === 68 || id === 76)
-      grass.lerp(new Color(0xc1804d), clamp(((id === 68 ? a * 0.007 : 0.21) - trail(x, z)) * 13))
+    if (id === 68 || id === 76) {
+      const soil = clamp(((id === 68 ? a * 0.007 : 0.23) - trail(x, z)) * 13)
+      grass.lerp(new Color(0xc1804d), soil)
+      coverage += soil
+      if (id === 76) grass.lerp(new Color(0x261834), rut(trail(x, z)))
+    }
     if (id === 196) grass.lerp(new Color(0x3c2a43), clamp((1.32 - crater(x, z, a)) * 3))
     colors.push(...grass.toArray())
   }
@@ -101,17 +108,17 @@ export function island({ id, root, a }: Study) {
     }
     trunks.count = crowns.count = count
     root.add(trunks, crowns)
+    if (id === 79) return count + ' trees · 2 batches (trunks and crowns)'
     return count + ' trees from ' + limit + ' candidate sites'
   }
-  return id === 76
-    ? 'Two ruts · fixed wheel spacing'
-    : id === 196
-      ? 'Raised lip · depressed center'
-      : id === 68
-        ? 'Soil weight increases along the trail'
-        : id === 69
-          ? 'Snow below ' + a + '° slope'
-          : 'Retreating snow line'
+  if (id === 76) return 'Rut depth ' + (a * 0.0028).toFixed(3) + ' · Fixed wheel spacing'
+  if (id === 196) return 'Rim radius ' + (0.16 + a * 0.008).toFixed(2) + ' · Center lowered by 0.49 units'
+  return (
+    (id === 68 ? 'Soil' : 'Snow') +
+    ' · ' +
+    Math.round((100 * coverage) / p.count) +
+    '% mean blend weight across the grid'
+  )
 }
 export function waves({ id, root, a, b }: Study) {
   const sample = (x: number, z: number) => {

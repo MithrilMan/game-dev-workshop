@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Distinct log and linear readings enter two marked conversions and agree numerically on the right. The caption identifies an illustrative curve.",
-      "version": 1,
-      "fingerprint": "61449534a39e411b0433f9e9def8d569a5780c79ddf85c908cb5b5fb90600214",
+      "reason": "At the default, the linear and log inputs have different numbers but converge to 0.76 after decoding. The endpoints also agree. This isolates an encoding step within a color pipeline.",
+      "version": 2,
+      "fingerprint": "53b64f08f78c2c6d0f7ba577e6c72a1b8c5b92cdca601a7b55ddbe8f2f2c30e1",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing the patch value shows that log and linear numbers can disagree inside the range even when the end points match. Converting both restores a common value.",
+      "reason": "Selecting a midtone exposes different encoded readings that decode to one value. The caption bounds the toy transformation to the ACES input stage.",
       "version": 1,
-      "fingerprint": "9f00f2edd4f52a977c51830af5e6e197af7648bba12d9d403829b0673eda83d6",
+      "fingerprint": "1471a11acb3890f23f7af60f7c4e6eaae3358b179741ee294731839f3c291ae9",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "High exposure loses color near the sun. The fitted curve brings variation back into the upper range. This is a display approximation.",
-      "version": 1,
-      "fingerprint": "40924dbc551f3ef5d337e6a471fd8c2ecdb3a094aa35a330e0a600803f012a91",
+      "reason": "The central gray chip starts at code 0.5 in both halves. Decoding gives 0.214 on the right so it clips later as exposure rises. The shared shoulder isolates input handling and is not an ACES output transform.",
+      "version": 2,
+      "fingerprint": "92af59e33d6f050b48858664e48abb3925f8736da77b1ad4befb9d9954bf6bcd",
       "reviewed": "2026-12-27"
     }
   }

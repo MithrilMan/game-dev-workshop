@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The crate is clear at minimum radius. The local bank grows over the crate and reaches the tree trunks while the upper sky remains clear.",
-      "version": 1,
-      "fingerprint": "f1bd2f2eed911706340a04e531d2344f1ef573a7a0e0637f946989ca9b353688",
+      "reason": "A bounded bank grows around the central crate toward the adjacent trunks. The perimeter and clear sky allow the viewer to locate the local volume.",
+      "version": 2,
+      "fingerprint": "18d4a4f5de65766b5742faf149d0a9c7557043d5dcd150428ab4f84f547d0744",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Volume radius moves the edge of the local bank from the crate to the trees. The fence experiment distinguishes this flat overlap from fog located in front of or behind a real object.",
+      "reason": "Expanding the radius extends fog sideways to nearby trunks. The treetops stay outside the illustrated volume even at the largest radius.",
       "version": 1,
-      "fingerprint": "ce63010546103701a841c91c83c2a4ad5e438a9c5239db71def74bda52dd5768",
+      "fingerprint": "05cea879655e05fba21259ec5ea4658b4417d9ca8425380739628573d31dda20",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Moving the bank shifts the cool veil along the arcade. A larger radius covers more piers while the nearer faces remain darker than the distant background.",
-      "version": 1,
-      "fingerprint": "d489cd56f9d988a4e2a85bf7154b4407ea90ff6038bd01fad5ba080d26c9e63a",
+      "reason": "A 35 cm bank moves as a small isolated patch between the piers. At 220 cm the far stone turns blue while the closest surfaces interrupt the haze. Sliding the center across the arcade changes which columns are covered. Density is uniform within a sphere.",
+      "version": 2,
+      "fingerprint": "f3addd2ea53aa93bd71c882418b78ae0953ea45aa32e8a953e5099f2bb27ae7b",
       "reviewed": "2026-12-27"
     }
   }

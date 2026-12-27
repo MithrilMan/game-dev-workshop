@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Minimum directionality now matches the uniform radial pattern. At maximum most ray length lies along the incident direction with a small backward response.",
-      "version": 1,
-      "fingerprint": "26282f142b628cd070d9cf0d45839eff3aa5997366eb8740a50f866f763fcbe3",
+      "reason": "The incident arrow supplies the forward direction. Equal outgoing spokes become longer ahead and weaker behind, a readable comparison of angular scattering patterns.",
+      "version": 2,
+      "fingerprint": "9987637aee8cfab103cede25298f5ad54815bacb660d49c7b0e79fe274300ffe",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Directionality redistributes spoke length from an even circle into a forward lobe. The text defines relative scattering strength and rules out reading the spokes as physical distances.",
+      "reason": "Raising directionality shifts the strongest spoke toward the incoming beam’s heading. Resetting to zero restores equal spokes in this angular sketch.",
       "version": 1,
-      "fingerprint": "b22048500035c10c3e8a43e15ac026442de8fe72d932c5545d8eb73c03e55268",
+      "fingerprint": "ace35f21573e2f7892d57b00ac914b9f378393ba3a92a826031761000b9e68b9",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Negative and positive anisotropy place the turquoise lobe on opposite sides of the origin. Changing viewing angle sweeps the gold observer from forward to backward.",
-      "version": 1,
-      "fingerprint": "398f48b74d11cffe9a9c49bbe88b1db4752c31b855f0ee890366300b50e2fcbe",
+      "reason": "Zero anisotropy gives a sphere and 1× isotropic intensity at 90°. At +78% the lobe points forward and the readout drops from 36.78× at 0° to 0.07× at 180°. Negative anisotropy reverses the preference. The plotted radius is peak-normalized.",
+      "version": 2,
+      "fingerprint": "5a91efb97a16a5a9218c7b5a7d079787ffd5eb9e892804e4a67f8d7ba2b6dcc6",
       "reviewed": "2026-12-27"
     }
   }

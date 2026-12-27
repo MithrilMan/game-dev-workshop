@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The dotted sightline and the bright beam both meet the gold target at the bottom and top of the rail. The muzzle turns around a stationary white pin.",
-      "version": 1,
-      "fingerprint": "920f384a81795d7607312b5a2b6986f3917abaa3bfc1db14a136ad5fcc33058e",
+      "reason": "Both the dotted sightline and the beam aim at the ring across its full vertical travel. The bright core starts at the rotated muzzle and ends at the target, with no slide at the pin.",
+      "version": 2,
+      "fingerprint": "498d0e32fcf13728104b4dd08e1c29a1239e2b499d9bdeb3498de65232b010e2",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Target height changed the slope from downward to upward at the phone and keyboard limits. Reset returned the beam to the same intermediate point on the rail.",
+      "reason": "Moving the target up the rail changes beam angle and muzzle direction together. The pin stays fixed and the core reaches the ring center across the sweep.",
       "version": 1,
-      "fingerprint": "0ce5221d66b021fa645e06c656bbafa7efc75fa4e327e10f2230caa02b530480",
+      "fingerprint": "899e165f4374db05dfa0f621560e2a66bce9472ea640fa27560068fdd2ec3e74",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Changing receiver height tilts the connected beam. Removing jitter produces a straight core, while maximum jitter bends the interior without freeing either socket.",
-      "version": 1,
-      "fingerprint": "8557bbfa435a7e021aee0fcc0105afa5ace696f5b4189a8d95dd7c5779a917c1",
+      "reason": "The arc stays attached when the right socket moves from low to high. With the high target and zero jitter both lengths are 4.95 m. Full jitter takes the sampled path to 8.23 m while the direct gap stays fixed. This is a frozen path.",
+      "version": 2,
+      "fingerprint": "3875e1568b310db9b799878395b9e48cfc35433d79831eed9f254abcdc64d6b0",
       "reviewed": "2026-12-27"
     }
   }

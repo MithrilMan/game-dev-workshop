@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The first rings cluster around the impact center. The largest rings are dimmer and still centered on the same origin.",
-      "version": 1,
-      "fingerprint": "c0ff4aa9b8ff1b41895cc45d3d5d3431d880c0c045771621055f9d4e205d0cd0",
+      "reason": "Both views start at the same white impact point. The rings appear progressively, expand concentrically and fade. No inner ring appears before its radius becomes positive.",
+      "version": 2,
+      "fingerprint": "431b9ebf82114837b3a19ae09ce4a43620f0e57c3c9fe961d85ffff5c7a557cd",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Elapsed time moves two distinct rings past their overlap. Source spacing changes the point where they meet.",
+      "reason": "Scrubbing time carries the wave fronts across the grid. Moving the sources changes the overlap and the center reading from near zero to 0.26 at the tested time.",
       "version": 1,
-      "fingerprint": "c8f55ebfaef2af208eb25c8e774194a5dd4573b2794a766bec31ab6a13cdef4c",
+      "fingerprint": "53fa24ea51c0f0f2035129ce9f2ece5701536a37325c887ac4b63b2c7f1af725",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -35,6 +35,13 @@
       "reason": "Epic’s fluid surface tutorial explicitly uses projectile or player impacts and render targets for height changes. GPU Gems supplies the distinction between geometric and fine normal-map waves.",
       "version": 1,
       "fingerprint": "be18656a179b74cf7b8bf4d5bd634dbf7a41bd5aae3b143905e1e0f08281ffe4",
+      "reviewed": "2026-12-27"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "Two compact rings spread and overlap before reaching the boundary. Changing source spacing changes center height even at fixed time. The surface adds two radial pulses without walls or reflection.",
+      "version": 2,
+      "fingerprint": "eee0869b625841162f306381da48cbb8bb4713ecc5e23f067f975d50e22bbe99",
       "reviewed": "2026-12-27"
     }
   }

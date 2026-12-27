@@ -11,16 +11,16 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both bright shapes start sharp. Full halo strength adds glow around the crystal alone and leaves the white disc edge unchanged.",
-      "version": 1,
-      "fingerprint": "c9cb8d804bd4583b4b6d04abb093bca5e6167279ed6c170c123433657307acad",
+      "reason": "The two objects start sharp. Strengthening the blur grows a cyan halo only around the crystal even though the untouched white lamp is bright.",
+      "version": 2,
+      "fingerprint": "0f1316c9b8b266c8736295effd7cfdc01c4e50ed9f9bb6c3c0485957b78fe31b",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Halo strength affects the selected crystal and spares the bright lamp. The occluding pillar example explains the need for depth information when filtering the selected layer.",
+      "reason": "With halo strength at zero both sources are sharp. Increasing it softens only the masked crystal, using the still-bright lamp to rule out brightness alone.",
       "version": 1,
-      "fingerprint": "5a31ca6f98abb43ddd28f04caa4b43d68290ba0e010a8c0fc2f953de1cf7b4cd",
+      "fingerprint": "145226286af04adf3f3da5748c56e8a3b0d9655a14bc27847d897cf9d99bd44e",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "engine": {
       "status": "verified",
-      "reason": "The selected bright pass retained the sword while excluding the rest of the temple. The controls and isolated orbit updated after the phone layout.",
-      "version": 1,
-      "fingerprint": "b2c73f38e323c72626bd234e61e9c4d92e681ca15992337ac73880bc5d7a066c",
+      "reason": "At zero threshold Isolate retained the sword and red pennant but omitted the bright stone and sky. At two, only intense details survived. Widening the blur put a halo outside the selection without adding background objects as sources.",
+      "version": 2,
+      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
     }
   }

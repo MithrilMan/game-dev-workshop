@@ -11,9 +11,9 @@
     },
     "diagram": {
       "status": "verified",
-      "reason": "The marked span follows the two corners of a sampled stair step as the slope changes. Intermediate shades vary along the run.",
-      "version": 1,
-      "fingerprint": "d3f74e6aed05c2164a2282128eb29feb62f08f24ae11247f423c998ecbdb3be0",
+      "reason": "Two corners bracket the measured run of the staircase. As it grows from two to six pixels, the softened pixels on the companion edge follow the new pattern.",
+      "version": 2,
+      "fingerprint": "d55329ccb33e6379bc88eaa7350941f0d4ab5e3bceb7db52b94c04ef418ce97f",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,16 +32,16 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Extending a horizontal run changes both the apparent slope and the distribution of edge weights. The sketch illustrates coverage rather than executing the SMAA search.",
+      "reason": "Changing run length moves the highlighted corners and redistributes the edge blend. The caption identifies the weights as examples of partial coverage.",
       "version": 1,
-      "fingerprint": "aec4704f708ebf030230f72a634ca028c6bcb6732570ccd1bda6f8043735482e",
+      "fingerprint": "99adcd3d74f2bf473807d20e4cf1739f07c646a8db416f9d7b2e1a0a6eaabd83",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
-      "reason": "The longer search redistributes coverage along more of the wing steps. Reducing coverage weight exposes the original steps.",
-      "version": 1,
-      "fingerprint": "e2bc0f09bd0f1237e7040c5c540e1b1b4d6f1ce30737f3c85a0e9263ff76a645",
+      "reason": "Longer searches extend the ramp around the ends of the sloping steps. At zero coverage weight the right returns to the hard reference. This horizontal run search omits the diagonal lookup tables.",
+      "version": 2,
+      "fingerprint": "98b6247f74f28dca27d400cb5e43fe68259d7a4c08f9b900705e282c4954ff0f",
       "reviewed": "2026-12-27"
     }
   }

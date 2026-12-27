@@ -1,15 +1,32 @@
 import type { Experiment } from './experiments'
 export const optics = {
+  emissive: {
+    title: 'Emissive materials',
+    group: 'Light',
+    terms: [58],
+    signal: 'Gem emission ÷ 6',
+    question: 'Can the gem shine with every light switched off?',
+    tryIt:
+      'Set Scene lights to zero. The guard goes black while the gem stays bright. Raise Halo to spread that light across the image, then turn Emission off. Isolate shows the source before the blur.',
+    method:
+      'Render twice with the same lighting, first without emission on the left of Compare. The difference in linear color feeds the optional halo. Isolate divides that difference by six to show the full intensity range. No light bounces onto the guard. An 8-bit target can clip the difference.',
+    axes: [
+      ['Emission', 0, 2, 0.02, 0.4, '×'],
+      ['Scene lights', 0, 1, 0.01, 0.2, '×'],
+      ['Halo', 0, 6, 0.1, 0, '×'],
+    ],
+    camera: [-12, 9, 3.8, 2.4],
+  },
   bloom: {
     title: 'Bloom',
     group: 'Light',
-    terms: [242, 58],
+    terms: [242],
     signal: 'Bright pass',
     question: 'Why does a tiny gem seem to light the air?',
     tryIt:
-      'Watch the turquoise gem. Raise the threshold until the stone stops glowing but the gem still spills past its edges. Isolate shows which pixels feed the glow.',
+      'Start at Threshold zero. In Isolate, raise it until the stone goes black but the turquoise gem remains. Return to Scene and vary Spread. At zero Gain the gem stays bright without a halo.',
     method:
-      'Extract bright linear values and gather a weighted disk of 48 samples, then add the blurred energy before tone mapping. This compact kernel is cheaper to explain than a full pyramid. It can show discrete taps at large radii and never illuminates other surfaces.',
+      'Keep the excess above the threshold in each linear color channel. Average 48 samples over a weighted disk and add the glow before tone mapping. Large radii can reveal individual samples. An 8-bit target loses highlights above one, so lower the threshold if Isolate looks black.',
     axes: [
       ['Threshold', 0, 4, 0.02, 1.12, ''],
       ['Spread', 1, 32, 1, 16, ' px'],
@@ -21,12 +38,12 @@ export const optics = {
     title: 'Selective bloom',
     group: 'Light',
     terms: [171],
-    signal: 'Masked emission',
+    signal: 'Selected highlights',
     question: 'How do you make a sword glow without washing out the sky?',
     tryIt:
-      'Compare with Bloom. Only the sword assembly can supply light, even with the threshold at zero. Inspect the mask while orbiting behind the pillar.',
+      'Set Threshold to zero in Isolate. The red pennant and the sword appear, while the bright stone stays black. Return to Scene and widen the halo. Follow its spill across the background.',
     method:
-      'Compare the collectible’s private depth with scene depth to reject hidden fragments. Only visible selected highlights feed the disk blur. The halo itself can extend over nearby foreground surfaces.',
+      'Compare the selected objects’ depth with scene depth to reject hidden fragments. Only visible selected highlights feed the disk blur. The halo itself can extend over nearby foreground surfaces. A bright reflection on the sword qualifies even if the material emits no light.',
     axes: [
       ['Threshold', 0, 2, 0.02, 0.72, ''],
       ['Spread', 1, 32, 1, 17, ' px'],
@@ -38,12 +55,12 @@ export const optics = {
     title: 'Tone mapping',
     group: 'Color',
     terms: [232, 235, 236],
-    signal: 'Clipped channels',
+    signal: 'Clipping before mapping',
     question: 'Can you bring back detail in the brightest stone?',
     tryIt:
-      'Raise exposure by one stop to double the signal. Compare hard clipping on the left with a white-point Reinhard curve on the right. Isolate flags channels above one before the curve.',
+      'Raise Exposure by one stop to double the signal. Look at the steps where the left side turns white. Lower Compression until the right side loses the same detail. In Isolate, color marks channels at or above one before mapping. White means all three.',
     method:
-      'Multiply linear RGB by two raised to the exposure offset. The modified Reinhard curve compresses each channel toward the chosen white point. Adjust the blend to return to a hard clamp. A per-channel curve can shift hue, and an LDR render target has already discarded bright detail.',
+      'The two sides share a fixed exposure offset in stops. The modified Reinhard curve maps the chosen white point to one in each channel. This can shift hue. A floating-point target retains highlight values above one for the curve, even on an ordinary display. An 8-bit input has already lost that detail.',
     axes: [
       ['Exposure', -4, 4, 0.1, 1.5, ' EV'],
       ['White point', 1, 10, 0.1, 5, ''],
@@ -54,12 +71,12 @@ export const optics = {
     title: 'Color grading',
     group: 'Color',
     terms: [233, 244, 241],
-    signal: 'Color change × 3',
+    signal: 'Amount of change',
     question: 'Can the same sunlight read as a cold morning?',
     tryIt:
-      'Cool the pale masonry, then pull saturation to zero. Contrast still changes which shadows read as one mass. Isolate amplifies the absolute difference from the original.',
+      'Set Warmth to zero with Saturation and Contrast at one. Isolate goes black. Move Warmth and watch which surfaces change most. In Scene, lower Saturation to zero. Can you still find the red pennant by brightness alone?',
     method:
-      'A red–blue channel gain approximates a white balance adjustment. A luminance mix changes saturation and a power curve pivots contrast about middle gray. This is a linear RGB exercise, without chromatic adaptation or a calibrated display transform.',
+      'A red–blue gain approximates white balance. A luminance mix changes saturation and a power curve pivots contrast around middle gray. Isolate brightens where any channel changed after tone mapping, regardless of direction. This exercise has no camera calibration or chromatic adaptation.',
     axes: [
       ['Warmth', -1, 1, 0.01, -0.65, ''],
       ['Saturation', 0, 2, 0.01, 0.68, '×'],
@@ -70,12 +87,12 @@ export const optics = {
     title: 'Lens distortion',
     group: 'Camera',
     terms: [227, 228],
-    signal: 'UV displacement',
+    signal: 'Lens test grid',
     question: 'Why do straight pillars bow and split into colors?',
     tryIt:
-      'Set fringe to zero and vary curvature. Then remove curvature and increase fringe. The center stays registered as red and blue slide apart at the edges.',
+      'Open Isolate. Set Fringe to zero and bend the white grid with Curvature. Then set Curvature to zero and raise Fringe. White lines split into colors near the corners. Return to Scene and find the same split on the pillars.',
     method:
-      'A radial polynomial remaps screen coordinates. Red and blue sample at different radii to approximate lateral chromatic aberration. The green channel follows the main distortion. Overscan crops the edges. No new scene data exists beyond the frame.',
+      'A radial remap samples red and blue at slightly different distances from the center. The grid uses the same coordinates as the temple. Black borders mark missing image data. Increasing Overscan crops them away at the cost of field of view. This is a stylized lens model.',
     axes: [
       ['Curvature', -0.55, 0.55, 0.01, -0.36, ''],
       ['Fringe', 0, 0.08, 0.001, 0.025, ''],
@@ -86,12 +103,12 @@ export const optics = {
     title: 'Film grain',
     group: 'Camera',
     terms: [230],
-    signal: 'Grain field',
+    signal: 'Noise around gray',
     question: 'Does the texture belong to the stone or to the camera?',
     tryIt:
-      'Enlarge the grain and orbit. Its pattern stays on the screen. Scrub the sample index to see a new realization without changing a single vertex.',
+      'Enlarge the grain and orbit. Its pattern stays on the screen. In Isolate, switch Sample index to change the speckles. Set Amount to zero to leave a uniform gray field.',
     method:
-      'A deterministic hash supplies one monochrome offset per screen cell. Apply it in proportion to the square root of brightness. Real film depends on exposure, stock and development. This single frozen sample has no temporal filtering.',
+      'A hash supplies a repeatable monochrome offset per screen cell. Isolate shows the pattern at the chosen strength on a gray background. Scene scales the offset by the square root of brightness. This frozen sample omits the chemistry and time variation of real film grain.',
     axes: [
       ['Grain size', 1, 8, 1, 2, ' px'],
       ['Amount', 0, 0.6, 0.01, 0.28, ''],
@@ -105,7 +122,7 @@ export const optics = {
     signal: 'Edge transmission',
     question: 'Can edge darkening pull your attention away from the foliage?',
     tryIt:
-      'Close the clear center around the sword and soften the transition. Compare the corners and the center. In Isolate white means unchanged light.',
+      'Set Darkening to zero and compare the leafy corners with the sword. Restore it and narrow the clear center. In Isolate, white passes all light and black passes none. Vary Feather to widen just the transition.',
     method:
       'Compute radial distance in normalized screen coordinates, then multiply scene radiance by a smooth falloff. The mask follows the frame aspect ratio. It is an artistic vignette independent of the camera aperture.',
     axes: [
@@ -121,9 +138,9 @@ export const optics = {
     signal: 'Displacement band',
     question: 'How can a ring bend the stone without moving it?',
     tryIt:
-      'Scrub the radius like a timeline. Watch the columns compress on one side of the wave and stretch on the other. The isolated band is the signed offset, with opposite directions in orange and cyan.',
+      'Scrub Wave radius past the columns. In Isolate the inner cyan band samples toward the center and the outer orange band samples away. Black means no offset. Set Displacement to zero and both bands vanish.',
     method:
-      'Sample the scene color at coordinates displaced along the radial direction. A derivative-of-Gaussian pulse confines the distortion to an expanding ring. This screen-space wave ignores walls and never pushes the geometry.',
+      'The ring radius and width are fractions of frame height. A derivative-of-Gaussian pulse shifts the texture lookup along the radius. A lookup farther out brings that detail inward on screen. The wave ignores walls and never pushes the geometry.',
     axes: [
       ['Wave radius', 0, 1, 0.01, 0.34, ''],
       ['Band width', 0.01, 0.18, 0.005, 0.05, ''],
@@ -137,34 +154,44 @@ export const optics = {
     signal: 'High frequency residual',
     question: 'When does a crisp edge acquire a halo?',
     tryIt:
-      'Increase radius, then raise gain. Watch the border of the red cloth. Limit the correction to keep light and dark fringes from overwhelming the original edge.',
+      'Increase Radius and watch the bright and dark stripes along the blade. Raise Gain to exaggerate them. In Isolate, a flat gray field at zero Clamp means every correction has been suppressed.',
     method:
-      'An unsharp mask subtracts a four-neighbor blur from the center pixel and adds a scaled, bounded residual to linear color. Mid-gray in Isolate means zero correction. Sharpening amplifies existing differences and cannot recover missing texture.',
+      'An unsharp mask subtracts a four-neighbor blur from the center pixel. Each channel gets its own bounded correction, so high gains can invent colored fringes. In Isolate, brighter than gray adds light and darker takes it away. Missing texture stays missing.',
     axes: [
       ['Radius', 1, 6, 1, 2, ' px'],
-      ['Gain', 0, 5, 0.05, 1.7, '×'],
-      ['Clamp', 0, 1, 0.01, 0.42, ''],
+      ['Gain', 0, 5, 0.05, 0.95, '×'],
+      ['Clamp', 0, 1, 0.01, 0.2, ''],
     ],
+    camera: [-12, 8, 3.8, 1.8],
   },
 } satisfies Record<string, Experiment>
-function glow(select: boolean) {
-  const extract = (uv: string) =>
-    `max(texture2D(lit,${uv}).rgb-vec3(p.x),vec3(0.))${select ? '*selected(' + uv + ')*step(texture2D(objectDepth,' + uv + ').r,texture2D(depthMap,' + uv + ').r+.000001)' : ''}`
-  return /* glsl */ `
-  signal=displayRGB(${extract('v')});
-  vec3 sum=vec3(0.); float weight=0.;
-  for(int i=0;i<48;i++){
-   vec2 tap=disk(i,48.);
-   float w=exp(-3.*dot(tap,tap));
-   vec2 uv=v+tap*pixel*p.y;
-   sum+=w*${extract('uv')};weight+=w;
+function glow(source: 'emissive' | 'bloom' | 'selective') {
+  const emission = source === 'emissive'
+  function extract(uv: string) {
+    const threshold = emission ? `texture2D(reference,${uv}).rgb` : 'vec3(p.x)'
+    const value = `max(texture2D(lit,${uv}).rgb-${threshold},vec3(0.))`
+    if (source !== 'selective') return value
+    return `${value}*selected(${uv})*step(texture2D(objectDepth,${uv}).r,texture2D(depthMap,${uv}).r+.000001)`
   }
-  color+=p.z*sum/weight;
+  return /* glsl */ `
+  ${emission ? 'before=texture2D(reference,v).rgb;' : ''}
+  ${emission ? 'signal=max(color-before,vec3(0.))/6.;' : `signal=displayRGB(${extract('v')});`}
+  if(p.z>0. && mode!=2){
+    vec3 sum=vec3(0.); float weight=0.;
+    for(int i=0;i<48;i++){
+      vec2 tap=disk(i,48.);
+      float w=exp(-3.*dot(tap,tap));
+      vec2 uv=v+tap*pixel*${emission ? '18.' : 'p.y'};
+      sum+=w*${extract('uv')};weight+=w;
+    }
+    color+=p.z*sum/weight;
+  }
  `
 }
 export const opticsShaders: Record<keyof typeof optics, string> = {
-  bloom: glow(false),
-  selective: glow(true),
+  emissive: glow('emissive'),
+  bloom: glow('bloom'),
+  selective: glow('selective'),
   exposure: /* glsl */ `
  before=color*exp2(p.x);
  signal=step(vec3(1.),before);
@@ -174,21 +201,26 @@ export const opticsShaders: Record<keyof typeof optics, string> = {
  color*=vec3(1.+.65*p.x,1.,1.-.65*p.x);
  color=mix(vec3(brightness(color)),color,p.y);
  color=.18*pow(max(color/.18,vec3(0.)),vec3(p.z));
- signal=abs(displayRGB(before)-displayRGB(color))*3.;
+ signal=vec3(length(displayRGB(before)-displayRGB(color)));
  `,
   lens: /* glsl */ `
  vec2 r=v-.5;
- float r2=dot(r,r)*2.;
- vec2 center=.5+r*(1.+p.x*r2)/p.z;
- vec2 shift=r*r2*p.y;
- color=vec3(texture2D(lit,center+shift).r,texture2D(lit,center).g,texture2D(lit,center-shift).b);
- signal=vec3(abs(center-v)*6.,length(shift)*28.);
+ vec3 bend=vec3(p.x+p.y,p.x,p.x-p.y)*dot(r,r)*2.;
+ // Use a reciprocal on the negative side to avoid folding the outer image back on itself.
+ vec3 scale=(1.+max(bend,vec3(0.)))/(1.-min(bend,vec3(0.)))/p.z;
+ vec3 x=.5+r.x*scale,y=.5+r.y*scale;
+ float inside=step(max(abs(r.x),abs(r.y))*scale.r,.5);
+ color=inside*vec3(texture2D(lit,vec2(x.r,y.r)).r,texture2D(lit,vec2(x.g,y.g)).g,texture2D(lit,vec2(x.b,y.b)).b);
+ vec3 gx=(x-.5)*8.*pixel.y/pixel.x, gy=(y-.5)*8.;
+ vec3 lineX=abs(fract(gx+.5)-.5)/max(fwidth(gx),vec3(.00001));
+ vec3 lineY=abs(fract(gy+.5)-.5)/max(fwidth(gy),vec3(.00001));
+ signal=inside*(.012+.988*(1.-smoothstep(vec3(.55),vec3(1.6),min(lineX,lineY))));
  `,
   grain: /* glsl */ `
  vec3 seed=fract(vec3(floor(gl_FragCoord.xy/p.x),p.z)*vec3(.1031,.103,.0973));
  seed+=dot(seed,seed.yzx+33.33);
  float noise=fract((seed.x+seed.y)*seed.z)-.5;
- signal=vec3(noise+.5);
+ signal=vec3(.18+p.y*noise);
  color+=p.y*noise*sqrt(max(.0,brightness(color)));
  `,
   vignette: /* glsl */ `
@@ -199,7 +231,7 @@ export const opticsShaders: Record<keyof typeof optics, string> = {
  vec2 r=(v-.5)/pixel;
  float d=(length(r)*pixel.y-p.x)/p.y;
  float shift=2.33*d*exp(-d*d);
- signal=abs(shift)*(d<0.?vec3(.02,.81,.74):vec3(1.,.23,.035));
+ signal=abs(shift)*p.z/45.*(d<0.?vec3(.02,.81,.74):vec3(1.,.23,.035));
  color=texture2D(lit,v+pixel*p.z*shift*r/max(1.,length(r))).rgb;
  `,
   sharpen: /* glsl */ `

@@ -12,6 +12,8 @@ Roughness answers a separate question. A polished steel handle and a sandblasted
 
 ## Read the studio like an experiment
 
-Open the 3D lab. The two pieces share the same shape, gold color and lighting. Start with roughness near its minimum, then rotate the light. Look for the rectangular reflections in the heads. Raise roughness and repeat the motion. Compare the width of those shapes before deciding which piece looks brighter.
+In the temple, keep the camera still and watch the gold guard on the sword. Lower Metalness while leaving Roughness alone. Does it look more like yellow paint? Now restore Metalness and raise Roughness. The reflection spreads over the guard without turning it into paint.
+
+Try Isolate. This view removes the direct and hemisphere lights so you can inspect the contribution of the room, including indirect diffuse light. Turn Environment down to zero. The guard goes dark, while the cyan gem still emits light of its own. The Specular column in the breakdown above shows a different separation. It picks out just the surface reflection under direct lights.
 
 A studio reflection is part of the evidence. A smooth metallic object under a nearly black environment may appear black even with a correct material. Give it something bright to reflect before changing its base color. A stylized game can use the same principle with hand-painted colors and exaggerated lighting.
