@@ -16,9 +16,9 @@ npm start
 
 Open [the workshop](http://127.0.0.1:4173/) or [browse the index](http://127.0.0.1:4173/browse/). On Windows, double-click `Start.cmd` to install, build if needed and open the site. Use `npm run verify` with Chrome for the browser checks.
 
-Agents can start at [llms.txt](http://127.0.0.1:4173/llms.txt) and the [JSON catalog](http://127.0.0.1:4173/api/catalog.json) on the local server. See [maintenance and deployment](docs/maintaining.md) for the data format, offline behavior and manual Pages workflow.
+Agents can start at [llms.txt](http://127.0.0.1:4173/llms.txt) and the [JSON catalog](http://127.0.0.1:4173/api/catalog.json) on the local server. See [maintenance and deployment](docs/maintaining.md) for the data format, offline behavior and opt-in Pages workflow.
 
-Use `npm run editorial` to inspect coverage and outstanding reviews in `.work/editorial/index.html`. See the [editorial workflow](docs/maintaining.md#editorial-inventory) for review criteria and evidence.
+Use `npm run editorial` to inspect coverage and outstanding reviews in `editorial/index.html`. See the [editorial workflow](docs/maintaining.md#editorial-inventory) for review criteria and evidence.
 
 ## Contribute
 

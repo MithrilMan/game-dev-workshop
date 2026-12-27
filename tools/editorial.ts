@@ -8,7 +8,7 @@ import { demos } from '../src/demos'
 import { surfaces } from '../src/surfaces'
 import rubric from '../editorial/rubric.json'
 
-const out = '.work/editorial'
+const out = 'editorial'
 const directory = 'editorial/reviews'
 const read = (path: string) => readFileSync(path, 'utf8').replaceAll('\r\n', '\n')
 const sha = (v: unknown) => createHash('sha256').update(JSON.stringify(v)).digest('hex')
@@ -38,18 +38,32 @@ const criteria: Criteria = rubric.criteria
 const states = ['verified', 'needs-work', 'deferred']
 const filename = (id: number) => directory + '/' + id + '.json'
 const [mode, key, aspect, judgment, reason] = process.argv.slice(2)
+const pending = new Map<number, Map<string, Pick<Decision, 'status' | 'reason'>>>()
+const writes = new Map<string, RecordFile>()
 if (mode) {
-  assert.equal(
-    mode,
-    'record',
-    'Usage: npm run editorial -- record <id> <criterion> <verified|needs-work|deferred> "<evidence or next step>"',
-  )
   assert.ok(
-    entries.some((t) => t.id === Number(key)) &&
-      Object.hasOwn(criteria, aspect) &&
-      states.includes(judgment) &&
-      reason?.trim(),
+    mode === 'record' || mode === 'import',
+    'Use record <id> <criterion> <status> <reason> or import <file.json>',
   )
+  const batch: unknown = mode === 'record' ? [[Number(key), aspect, judgment, reason]] : JSON.parse(read(key))
+  assert.ok(Array.isArray(batch) && batch.length)
+  for (const tuple of batch) {
+    assert.ok(Array.isArray(tuple) && tuple.length === 4)
+    const [id, field, status, note] = tuple
+    assert.ok(
+      entries.some((t) => t.id === id) &&
+        typeof field === 'string' &&
+        Object.hasOwn(criteria, field) &&
+        states.includes(status) &&
+        typeof note === 'string' &&
+        note.trim(),
+      'Invalid decision for ' + id,
+    )
+    const fields = pending.get(id) ?? new Map()
+    assert.ok(!fields.has(field), 'Duplicate decision ' + id + ' ' + field)
+    fields.set(field, { status, reason: note.trim() })
+    pending.set(id, fields)
+  }
 }
 mkdirSync(directory, { recursive: true })
 mkdirSync(out, { recursive: true })
@@ -110,11 +124,11 @@ function report(t: Term) {
       )
     const applies = !rule.requires || !!facts[rule.requires as keyof typeof facts]
     const fingerprint = sha([field, rule, watch])
-    if (mode && id === +key && field === aspect) {
+    const update = pending.get(id)?.get(field)
+    if (update) {
       assert.ok(applies && !migrate, 'Migrate the file or check that the format is present')
       stored.reviews[field] = {
-        status: judgment as Decision['status'],
-        reason,
+        ...update,
         version: rule.version,
         fingerprint,
         reviewed: new Date().toISOString().slice(0, 10),
@@ -144,7 +158,7 @@ function report(t: Term) {
     return { field, status, decision: d }
   })
   const retired = Object.keys(stored.reviews).filter((k) => !Object.hasOwn(criteria, k))
-  if (mode && id === +key) writeFileSync(file, JSON.stringify(stored, null, 2) + '\n')
+  if (pending.has(id)) writes.set(file, stored)
   const backlog = review
     .filter((r) => !['absent', 'verified'].includes(r.status))
     .map((r) => r.field + '/' + r.status)
@@ -167,11 +181,16 @@ function report(t: Term) {
 }
 function generateReport() {
   const rows = entries.map(report)
-  const data = { rubric, rows }
-  writeFileSync(out + '/coverage.json', JSON.stringify(data, null, 2) + '\n')
-  const html = read('tools/editorial.html').replace('/*REPORT*/', () =>
-    JSON.stringify(data).replaceAll('<', '\\u003c'),
-  )
+  for (const [file, record] of writes) writeFileSync(file, JSON.stringify(record, null, 2) + '\n')
+  // Keep each entry on its own line so unrelated editorial changes merge cleanly.
+  const data =
+    '{"rubric":' +
+    JSON.stringify(rubric) +
+    ',"rows":[\n' +
+    rows.map((row) => JSON.stringify(row)).join(',\n') +
+    '\n]}\n'
+  writeFileSync(out + '/coverage.json', data)
+  const html = read('tools/editorial.html').replace('__WORKSHOP_INVENTORY__', () => data.replaceAll('<', '\\u003c'))
   writeFileSync(out + '/index.html', html)
   console.log(
     'Editorial inventory for ' +
@@ -184,6 +203,6 @@ function generateReport() {
       rows.filter((t) => t.backlog.length === 0).length +
       ' with no open checks',
   )
-  console.log('Open .work/editorial/index.html or read .work/editorial/coverage.json')
+  console.log('Open editorial/index.html or read editorial/coverage.json')
 }
 generateReport()

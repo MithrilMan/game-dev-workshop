@@ -12,10 +12,10 @@ This repository is a public, English-language visual wiki for people learning ga
 
 ## Editorial inventory
 
-- Before picking an entry, run `npm run editorial`. Read `.work/editorial/coverage.json` or open `.work/editorial/index.html`. Use stable IDs, inspect the backlog and read the actual entry, sources and existing review evidence.
+- Before picking an entry, run `npm run editorial`. Read `editorial/coverage.json` or open `editorial/index.html`. Use stable IDs, inspect the backlog and read the actual entry, sources and existing review evidence.
 - Keep the concise summary useful for search. Develop a concrete lesson in `content/chapters/<slug>.md`. Give the reader an observation to make, a prediction or comparison, the reason it happens and the boundary of the model. Follow the subject as far as it warrants. Avoid quotas and repeated outlines.
 - Presence, word counts and source counts are inventory only. Apply each relevant criterion in `editorial/rubric.json` independently. Only attest to what you actually checked. Read the references and test the controls before judging them. Leave unchecked aspects unreviewed.
-- Record each decision with `npm run editorial -- record <id> <criterion> <verified|needs-work|deferred> "<evidence or next step>"`. Commit only public-safe evidence in `editorial/reviews/<id>.json` alongside the change when a commit is authorized. Never hand-edit fingerprints, mass-approve, or publish the local reports.
+- Record each decision with `npm run editorial -- record <id> <criterion> <verified|needs-work|deferred> "<evidence or next step>"`. Commit only public-safe evidence in `editorial/reviews/<id>.json` alongside the change when a commit is authorized. Regenerate and include both tracked inventory files with each change. Never hand-edit fingerprints or mass-approve. Keep all evidence safe for public Git history.
 - Regenerate the report after editing. Revisit stale evidence, and follow the migration rules in [maintenance](docs/maintaining.md#editorial-inventory) when criteria or data change. Keep the README coverage current.
 
 ## Contributions and moderation
