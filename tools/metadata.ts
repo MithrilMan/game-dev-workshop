@@ -159,6 +159,10 @@ export function exportCatalog(origin: string) {
 - Coverage reports available formats and counts. Use the repository review workflow to assess quality.
 - Distinguish a teaching diagram, an artistic interpretation and an engine implementation.
 
+## Reuse
+- [Credits and license scope](${site}/credits.txt) cover the material served here, including JSON.
+- [MIT](${site}/MIT.txt) applies to original code. [CC BY 4.0](${site}/CC-BY-4.0.txt) applies to original educational content where rights are held. Cite the creators and source, link the license and indicate changes. Branding is excluded.
+
 ## Contribute
 - [Guide](${repo}/blob/main/CONTRIBUTING.md)
 - [Search open and closed issues](${repo}/issues?q=is%3Aissue)

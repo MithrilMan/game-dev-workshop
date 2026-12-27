@@ -124,6 +124,7 @@ if (base)
       list.map((url) => '<url><loc>' + url + '</loc></url>').join('') +
       '</urlset>',
   )
+copyFileSync('LICENSE', 'dist/MIT.txt')
 copyFileSync('node_modules/three/LICENSE', 'dist/three-LICENSE.txt')
 for (const family of ['inter', 'space-grotesk'])
   copyFileSync('node_modules/@fontsource-variable/' + family + '/LICENSE', 'dist/' + family + '-LICENSE.txt')

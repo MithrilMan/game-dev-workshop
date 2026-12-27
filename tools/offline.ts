@@ -11,6 +11,8 @@ export async function publishWorker(prefix: string, ids: number[]) {
     '/mithril.webp',
     '/api/paths.json',
     '/credits.txt',
+    '/MIT.txt',
+    '/CC-BY-4.0.txt',
     '/three-LICENSE.txt',
     '/llms.txt',
     '/api/catalog.json',

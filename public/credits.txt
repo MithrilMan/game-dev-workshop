@@ -1,4 +1,45 @@
 Game Dev Workshop
+https://mithrilman.github.io/game-dev-workshop/
+
+Copyright (c) 2026 MithrilMan and Game Dev Workshop contributors
+
+Code — MIT
+
+The MIT License covers the workshop's original software, including the
+site code, shaders, interactive examples, drawing code and build scripts.
+Keep the copyright and permission notice in copies or substantial portions.
+See MIT.txt in the site distribution or LICENSE in the repository.
+
+Educational material — Creative Commons Attribution 4.0 International
+
+CC BY 4.0 covers original lessons, exercises, editorial notes, catalog
+content, diagrams, illustrations, 3D models and renders, including the
+educational material delivered in HTML and JSON. This grant applies only
+to rights the contributors hold. It does not create rights over facts,
+public-domain material or elements that are not protected by copyright.
+
+You may copy, adapt and redistribute this material, including commercially.
+Credit the creators, link to the source and license, indicate changes and
+retain supplied notices as required by the license. Credit other named
+contributors where applicable. Do not imply endorsement.
+See CC-BY-4.0.txt or https://creativecommons.org/licenses/by/4.0/
+
+Example credit for an adapted diagram
+
+Adapted from “Ambient Occlusion” by MithrilMan and Game Dev Workshop
+contributors. Colors changed. Licensed under CC BY 4.0.
+https://mithrilman.github.io/game-dev-workshop/terms/ambient-occlusion/
+https://creativecommons.org/licenses/by/4.0/
+
+Brand and third-party materials
+
+Neither grant licenses the Game Dev Workshop or MithrilMan names as
+branding, the controller logo (mithril.webp) or the compact mark (mark.svg).
+You can name the project to give credit. Use your own identity for a fork
+and make clear who maintains it. No trademark rights are granted.
+Third-party material remains subject to its own terms.
+
+Provenance
 
 The editorial catalog is based on the author's independent study index.
 The procedural ruins in tools/ruins.py and their Blender Cycles renders,

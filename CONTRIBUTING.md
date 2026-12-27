@@ -13,6 +13,8 @@ Public reports must not contain credentials, personal data, private URLs or prop
 
 ## Pull requests
 
+By submitting a contribution, you agree to share your original code under [MIT](LICENSE) and your original educational content and artwork under [CC BY 4.0](public/CC-BY-4.0.txt). See the [license scope and exclusions](public/credits.txt). Identify third-party material, its source, its license and any required attribution. Only submit material you have the right to contribute.
+
 See [the editing guide](docs/maintaining.md) for the entry format and local checks. Keep one teaching change per pull request. Describe the visual difference a reader should see and which reference supports it. Explain whether a demo is a rendering, a simulation or a simplified diagram. Supply evidence of rights for any new assets. Include small, sanitized screenshots when they clarify the change.
 
 ## For agents
