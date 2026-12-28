@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "1887d5d3a25b65861069241711a9df47486f9a64bc2245ef57c32463061c8341",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "With sand bands held constant, the channel turns dark blue faster than the shallow sand. Removing attenuation dramatically brightens the bed. The shader estimates thickness before bending the ray.",
+      "version": 1,
+      "fingerprint": "29da09ac359584c8a8f0253a724ccff1d8aad6e4f7c26cb5c638e85cf287a55b",
+      "reviewed": "2026-12-28"
     }
   }
 }

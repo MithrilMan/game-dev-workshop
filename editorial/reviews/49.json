@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "99639ab64345d469aea63ebbfd8a8090c534d23d859f4ed39dc702d448a9d3cb",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "Wavy bands appear across beach and submerged sand. The plain reference and removal show flatter color. Procedural marks leave the mesh unchanged.",
+      "version": 1,
+      "fingerprint": "29da09ac359584c8a8f0253a724ccff1d8aad6e4f7c26cb5c638e85cf287a55b",
+      "reviewed": "2026-12-28"
     }
   }
 }

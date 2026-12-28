@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "9db2e9ba30c2489ec547592c52255277a2d8557b6f62f5f04b74ad0ad41a7f26",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "Broad yellow patches cross the ground and rocks in stage two and the base comparison. Removing them restores flatter green banks. Tint changes without changing the plants.",
+      "version": 1,
+      "fingerprint": "fa4e03c090f09134f75f27ccb95a4af8b37e7630b2aeb49a01bd3ca79afc7e0b",
+      "reviewed": "2026-12-28"
     }
   }
 }

@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "4e938f55e82339380f5593d3e8615e61a0b61a5613034a3bd9031d8b94fe3c08",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "With grass present, the tips fan sideways above fixed roots. Removal straightens the same blades. Scrubbing varies a shared bend phase rather than simulating stem physics.",
+      "version": 1,
+      "fingerprint": "fa4e03c090f09134f75f27ccb95a4af8b37e7630b2aeb49a01bd3ca79afc7e0b",
+      "reviewed": "2026-12-28"
     }
   }
 }

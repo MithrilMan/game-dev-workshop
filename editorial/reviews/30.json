@@ -39,10 +39,10 @@
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Under reduced motion at 320 and 1440 px the keyboard reached one to three engine pairs and the full exploded-view range. The six-pod readout and 158 px spacing label remained available.",
+      "reason": "Repeated the keyboard check at 320 and 1440 pixels under reduced motion. Engine pairs reached one and three, separation and spacing reached both ends. The readouts identify six pods, two wings and one canopy plus 158 px of spacing.",
       "version": 1,
-      "fingerprint": "80ce1188915160c40ba2a7d488e60946b5ada213721c045b64a4a6c1c77d754e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3cbbecfa29331e630ba7441c12a97a13f8d3fbeb09081fcf17d46f49753e1b73",
+      "reviewed": "2026-12-28"
     },
     "study": {
       "status": "verified",

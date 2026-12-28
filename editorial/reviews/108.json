@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "9e3b7a67da843c3b64c56e5c2d7c325a9f840e436c1430255a82f4c068784800",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "The base waterline rises along the islands. With the surface flattened on removal the broken water edge straightens. Three directional waves displace a grid without surf physics.",
+      "version": 1,
+      "fingerprint": "29da09ac359584c8a8f0253a724ccff1d8aad6e4f7c26cb5c638e85cf287a55b",
+      "reviewed": "2026-12-28"
     }
   }
 }

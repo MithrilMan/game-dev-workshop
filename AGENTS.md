@@ -46,6 +46,8 @@ This repository is a public, English-language visual wiki for people learning ga
 - Check the real embedded demo and its studio link. Test the divider by pointer and keyboard, camera movement, reset, resize, both themes, reduced motion, narrow screens and an offline reload of saved settings. Disable WebGL separately to inspect the fallback. Record the path actually observed, including unsupported sample counts or hardware limits. If no GPU path ran, leave that part open.
 - Keep study, engine, interaction, accessibility and diagram judgments independent. Each lesson that shares a pass must teach its own claim. Record which control, scene detail and signal supported that claim or what prevented verification. Reopen stale evidence after a renderer or educational change. Do not copy evidence across criteria.
 
+- For Scene Evolution, inspect the isolated pair at the same camera and instant, removal from the full stack and the matching recorded stage. State which support layers stay enabled and where the model stops. Verify a saved mix offline and check the copied brief against the result. Regenerate affected frames as described in [maintenance](docs/maintaining.md#scene-evolution) and record the `evolution` decision separately from the article example.
+
 ## Contributions and moderation
 
 - Read CONTRIBUTING.md before filing or reviewing an issue. Search the catalog, aliases and open and closed issues. Add evidence to an existing report when appropriate. Keep each new proposal about one subject.

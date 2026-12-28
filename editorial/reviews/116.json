@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "With grass present the mushroom edges and arch rim pick up fine highlights. The full view loses these edge accents on removal. This is a grazing-angle light without cast shadows.",
+      "version": 1,
+      "fingerprint": "fa4e03c090f09134f75f27ccb95a4af8b37e7630b2aeb49a01bd3ca79afc7e0b",
+      "reviewed": "2026-12-28"
     }
   }
 }

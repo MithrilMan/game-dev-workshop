@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "a1809c17d8788ffc10ffdce7c3c20e13c6cfb99ac0c8601ffddcb3a596a70ec1",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "Grass fans appear on both sides of the stepping stones. The unscattered base and the removal keep the mushrooms and route. The seeded path exclusion cannot prevent all plant overlap.",
+      "version": 1,
+      "fingerprint": "fa4e03c090f09134f75f27ccb95a4af8b37e7630b2aeb49a01bd3ca79afc7e0b",
+      "reviewed": "2026-12-28"
     }
   }
 }

@@ -6,6 +6,17 @@ import { serve } from './serve.mjs'
 
 const { entries, groups, base } = JSON.parse(readFileSync('src/generated.json', 'utf8'))
 const { paths } = JSON.parse(readFileSync('dist/api/paths.json', 'utf8'))
+const { scenes } = JSON.parse(readFileSync('dist/api/scenes.json', 'utf8'))
+const byLayer = new Map()
+for (const scene of scenes) {
+  const { stages } = JSON.parse(readFileSync('dist/api/' + scene.slug + '.json', 'utf8'))
+  assert.equal(stages.length, scene.count)
+  for (const stage of stages) {
+    assert.ok(!byLayer.has(stage.id) && stage.compare.startsWith(scene.url + '#mix='))
+    byLayer.set(stage.id, stage)
+  }
+}
+assert.equal(byLayer.size, 60)
 const guided = ['/learn/']
 for (const course of paths) {
   const image = new URL(course.image, 'https://localhost').pathname
@@ -36,6 +47,8 @@ for (const { path } of [
   { path: '/demo/' },
   { path: '/saved/' },
   { path: '/studio/' },
+  { path: '/evolution/' },
+  ...scenes.map((s) => ({ path: '/evolution/' + s.slug + '/' })),
   { path: '/agents/' },
   ...guided.map((path) => ({ path })),
 ]) {
@@ -60,6 +73,22 @@ for (const { path } of [
       const target = entries[related.id - 1]
       assert.equal(related.title, target.title)
       assert.ok(related.json.endsWith(base + '/api' + target.path.slice(base.length, -1) + '.json'), path)
+    }
+    const layer = byLayer.get(data.id)
+    assert.equal(data.coverage.evolution, !!layer, path)
+    assert.equal(data.sceneEvolution, layer?.compare, path)
+    if (layer) {
+      assert.equal(layer.lesson, data.url, path)
+      assert.ok(layer.json.endsWith(base + '/api' + path.slice(0, -1) + '.json'), path)
+      assert.ok(
+        html.includes(
+          'href="' +
+            new URL(layer.compare, 'https://localhost').pathname +
+            new URL(layer.compare, 'https://localhost').hash +
+            '"',
+        ),
+        path,
+      )
     }
     if (data.video) videoCount++
     if (data.coverage.engineLab) {
@@ -320,6 +349,21 @@ try {
     await checkReader(context, origin, entries)
   }
   await context.setOffline(true)
+  await go('/evolution/')
+  const cards = p.locator('.evCards a')
+  assert.equal(await cards.count(), scenes.length - 1)
+  assert.ok(await cards.evaluateAll((links) => links.every((a) => a.scrollWidth <= a.clientWidth + 1)))
+  for (const scene of scenes) {
+    const first = [...byLayer.values()].find((s) => s.compare.startsWith(scene.url + '#mix='))
+    await go('/evolution/' + scene.slug + '/' + new URL(first.compare, origin).hash)
+    await p.waitForFunction(() => document.querySelector('.voyage button:enabled, .evViewer .evHint'))
+    assert.equal(await p.locator('.evLesson h2').innerText(), first.title)
+    const sequence = p.getByRole('slider', { name: 'Build sequence' })
+    await sequence.press('Home')
+    assert.equal(await sequence.inputValue(), '0')
+    await sequence.press('End')
+    assert.equal(await sequence.inputValue(), String(scene.count))
+  }
   await go('/studio/#distance')
   await p.locator('.monitorLabel').waitFor()
   await p.waitForFunction(() => document.querySelector('.experiments select')?.value === 'distance')
@@ -335,10 +379,7 @@ try {
   const narrowWidth = await viewport.evaluate((canvas) => canvas.width)
   await p.setViewportSize({ width: 1366, height: 830 })
   await viewport.scrollIntoViewIfNeeded()
-  await p.waitForFunction(
-    (width) => document.querySelector('#playground canvas')?.width > width,
-    narrowWidth,
-  )
+  await p.waitForFunction((width) => document.querySelector('#playground canvas')?.width > width, narrowWidth)
   const scout = p.locator('#playground fieldset input').first()
   await scout.press('Home')
   const west = await viewport.screenshot()

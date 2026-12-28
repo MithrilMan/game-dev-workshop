@@ -1,3 +1,4 @@
+import { isolatedScene } from './evolution/sequence'
 import { compactStudy, primaryStudy } from './labs/studies'
 import { findExperiment } from './temple/experiments'
 import { scenes } from './worlds/lessons'
@@ -15,6 +16,7 @@ export function coverage(t: Term) {
     slider: !!p?.control,
     lab: !!demos[id],
     materialLab: !!surfaces[id],
+    evolution: !!isolatedScene(id),
     engineLab: !!findExperiment(id),
     sceneLab: !!scenes[id],
     three: !!(compactStudy(id)),

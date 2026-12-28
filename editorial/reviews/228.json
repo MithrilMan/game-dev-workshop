@@ -36,6 +36,13 @@
       "version": 2,
       "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "Colored fringes are easiest to see on the nearest signs. Removing them restores channel alignment even with curvature enabled. The effect offsets only red and blue.",
+      "version": 1,
+      "fingerprint": "5959620a4820c2a55cc00aff19c298ee31ce4331a37a04e13f1c80060ba771ea",
+      "reviewed": "2026-12-28"
     }
   }
 }

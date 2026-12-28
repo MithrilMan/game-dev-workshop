@@ -32,10 +32,10 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "At both widths Home and End reached both scout positions, sight radii and eye heights. The separate lab allowed both observer counts. Spoken state changes remain untested.",
+      "reason": "Scout position, radius, eye height, sight range and observer count were keyboard adjustable at both sizes. Nonvisual feedback for the changing visible area remains unchecked.",
       "version": 1,
-      "fingerprint": "faebd09ec5b1cac60c21ed8ea1fc465a224da291103ebd02a28db8d71ea760f8",
-      "reviewed": "2026-12-27"
+      "fingerprint": "58076b39702acef1db33de544ae66ec9ee1c05acc132eeb63665d4c665bc0de9",
+      "reviewed": "2026-12-28"
     },
     "engine": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "With faction colors fixed, the left scout reveals a circle and the right guards disappear. Removing fog restores the board. The field only represents current sight.",
+      "version": 1,
+      "fingerprint": "887e6b1a388b5b27aa741888032157c74418cd61b1629d2a1dfe64ceca436ba6",
+      "reviewed": "2026-12-28"
     }
   }
 }

@@ -39,10 +39,10 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Both widths exposed the divider, metalness, roughness, environment and the two diagram ranges to keyboard input. After the dialog closed, focus returned to Enlarge at both widths. Spoken navigation was not tested.",
+      "reason": "Both widths retained keyboard access to the divider, metalness, roughness, environment and light angle. Escape from the enlarged diagram restored focus. Spoken interpretation of the comparison remains unchecked.",
       "version": 1,
-      "fingerprint": "f17573f98f66dfed85598a1af222d8b477c3721b7a12e1304f47a382a69e0a08",
-      "reviewed": "2026-12-27"
+      "fingerprint": "adbb28e59e54a53b2b38db55cb550ba92a90c4d6425de46244e25f2e39ce0f73",
+      "reviewed": "2026-12-28"
     },
     "engine": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 2,
       "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "At fixed albedo, metalness and roughness the highlight on the relic gains a bright core and stone response changes. Removing the GGX terms restores a power lobe. The surrounding light is still stylized.",
+      "version": 1,
+      "fingerprint": "e4031d6b07654c4686b8e642a2a3fd4c6cceebba22729766b7c0d9bbfba9e47c",
+      "reviewed": "2026-12-28"
     }
   }
 }

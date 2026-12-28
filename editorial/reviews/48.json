@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "29886688b58051e2709ad9e9987af1426fe5c481229264315ed33d7bbb5eb3f0",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "Worn yellow lines appear on the bare pavement and fade out on removal under wet reflections. The layer blends paint color only.",
+      "version": 1,
+      "fingerprint": "5959620a4820c2a55cc00aff19c298ee31ce4331a37a04e13f1c80060ba771ea",
+      "reviewed": "2026-12-28"
     }
   }
 }

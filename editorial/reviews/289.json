@@ -46,10 +46,10 @@
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At 320 and 1440 px the fern responded to Leaf shift under reduced motion. The readout reached alpha 0.94 at 4×. The separate Filtered alpha control reached 100% and the diagram reported three of four samples.",
+      "reason": "Repeated keyboard limits at 320 and 1440 pixels with reduced motion. Leaf shift and filtered alpha spanned zero to 100. The GPU readout identified a gold pixel at alpha 0.94 with 4× MSAA. The diagram separately reported three samples kept out of four.",
       "version": 1,
-      "fingerprint": "63e1a85b865262eddf8f496b5558c24fb3cdcb22afb3b73a130e55f31a3f518b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ddf4ea138d99be25776f69bf58daec730a34687082f4a0738c168fdaa3936a82",
+      "reviewed": "2026-12-28"
     }
   }
 }

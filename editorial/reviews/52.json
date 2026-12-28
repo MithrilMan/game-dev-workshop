@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "ffdca468182c2d750554e28f308494c10e0571da1c83fb0d3711981b2dd5b350",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "With the scatter held constant, the dark blade faces turn luminous yellow green. Removal darkens the understory. This is a thin leaf backlight term without thickness.",
+      "version": 1,
+      "fingerprint": "fa4e03c090f09134f75f27ccb95a4af8b37e7630b2aeb49a01bd3ca79afc7e0b",
+      "reviewed": "2026-12-28"
     }
   }
 }

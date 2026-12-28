@@ -1,0 +1,753 @@
+.evFeature {
+  display: grid;
+  grid-template-columns: 1.02fr 1fr;
+  gap: 0;
+  margin: 42px auto 0;
+  background: #181627;
+  color: #fff;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 20px;
+  position: relative;
+  border: 1px solid var(--line);
+}
+.evFeature img {
+  height: 100%;
+  object-fit: cover;
+  min-height: 0;
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 59%;
+  mask-image: linear-gradient(to right, #000 64%, transparent);
+}
+.evFeature > div {
+  grid-column: 2;
+  padding: 44px 9% 44px 5%;
+  position: relative;
+}
+.evFeature strong {
+  display: block;
+  font: 700 clamp(32px, 3.8vw, 60px)/1.1 Space;
+  letter-spacing: -0.05em;
+  color: white;
+  margin-top: 12px;
+}
+.evFeature p,
+.evGallery .evFeature p {
+  font-size: clamp(15px, 1.3vw, 19px);
+  color: #dad7eb;
+  max-width: 43ch;
+  margin: 12px 0 24px;
+}
+.evStart,
+.evOver {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #d4beff;
+  font-weight: 650;
+}
+.evFeature:hover .evStart {
+  color: white;
+}
+.evOver {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+.evFeature .evOver {
+  color: #ffb982;
+}
+.evolution {
+  max-width: 1510px;
+  margin: 0 auto;
+  padding: 32px 4vw 0;
+}
+.evolution h1,
+.evolution h2,
+.evolution p {
+  margin: 0;
+}
+.evolution h1 {
+  font: 700 clamp(36px, 3.6vw, 57px)/1.1 Space;
+  letter-spacing: -0.055em;
+  margin-top: 6px;
+}
+.evolution h2 {
+  font: 650 21px/1.2 Space;
+  letter-spacing: -0.035em;
+}
+.evolution .evOver {
+  color: var(--accent);
+}
+.evHeading,
+.evActions,
+.evControls,
+.evControls > div,
+.voyage,
+.evSteps,
+.evTimeline > div,
+.evLayerHead,
+.evLessonTop,
+.evBrief h2,
+.evRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.evHeading,
+.evControls,
+.evTimeline > div,
+.evLayerHead,
+.evLessonTop {
+  justify-content: space-between;
+}
+.evHeading {
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.evGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(298px, 24vw, 355px);
+  gap: 20px;
+  align-items: start;
+}
+.evMain {
+  min-width: 0;
+}
+.evolution button,
+.evolution select,
+.evLessonTop a {
+  font-size: 13px;
+  font-weight: 600;
+  gap: 7px;
+  line-height: 1.2;
+  min-height: 36px;
+  border-radius: 8px;
+  padding: 0 12px;
+}
+.evolution button:disabled,
+.evolution select:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.evActions button,
+.evControls button,
+.voyage select,
+.voyage button,
+.evSteps button {
+  background: var(--tile);
+  border: 1px solid var(--line);
+  color: var(--body);
+}
+.evolution button:not(:disabled):hover,
+.evLessonTop a:hover {
+  color: var(--ink);
+  background: var(--hover);
+}
+.evolution button.evPrimary {
+  color: #1b102d;
+  background: #c5afff;
+  border-color: #c5afff;
+}
+.evolution button.evPrimary:not(:disabled):hover {
+  color: #100e18;
+  background: #d9caff;
+}
+.evControls {
+  margin-bottom: 12px;
+}
+.evControls > div {
+  background: var(--panel);
+  border-radius: 11px;
+  padding: 3px;
+  gap: 2px;
+  border: 1px solid var(--line);
+}
+.evControls > div button {
+  border: 0;
+  background: transparent;
+  padding-inline: 16px;
+}
+.evControls button[aria-pressed='true'] {
+  color: var(--accent);
+  background: var(--dim);
+}
+.evViewer,
+.evLayers,
+.evLesson,
+.evBrief {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: 16px;
+  overflow: hidden;
+}
+.harborGlass {
+  position: relative;
+  aspect-ratio: 16/9;
+  container-type: inline-size;
+  isolation: isolate;
+  background: #181627;
+}
+.harborGlass canvas,
+.harborGlass img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+.harborGlass .splitRail {
+  position: absolute;
+  inset-block: 0;
+  width: 0;
+  z-index: 3;
+}
+.harborGlass .splitInput {
+  position: absolute;
+  top: 0;
+  width: 50px;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+  touch-action: none;
+  z-index: 1;
+}
+.harborGlass > span {
+  position: absolute;
+  background: #110d23cd;
+  color: white;
+  border: 1px solid #ffffff38;
+  border-radius: 6px;
+  font-size: 12px;
+  line-height: 1.4;
+  padding: 5px 10px;
+  pointer-events: none;
+  font-weight: 600;
+}
+.tagLeft {
+  top: 14px;
+  left: 14px;
+}
+.tagRight {
+  top: 14px;
+  right: 14px;
+}
+.stillNote {
+  bottom: 8px;
+  left: 8px;
+}
+.voyage {
+  padding: 10px 13px;
+  gap: 14px;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+.voyage > span {
+  min-width: 4ch;
+}
+.voyage select {
+  font-family: inherit;
+  color: var(--body);
+  padding: 0 7px;
+  cursor: pointer;
+}
+.voyage button:first-child,
+.evSteps button {
+  width: 36px;
+  padding: 0;
+  flex-shrink: 0;
+}
+.voyage button:first-child {
+  color: var(--accent);
+  background: var(--dim);
+}
+.evolution input[type='range']:not(.splitInput) {
+  appearance: auto;
+  flex: 1;
+  cursor: pointer;
+  accent-color: var(--accent);
+  height: 22px;
+  margin: 0;
+  background: transparent;
+}
+.evTimeline {
+  margin-top: 20px;
+  padding: 0 4px;
+  font-size: 13px;
+  font-weight: 650;
+}
+.evTimeline > div > span + span,
+.evLayerHead span {
+  color: var(--accent);
+  font-size: 13px;
+}
+.evSteps {
+  margin-top: 7px;
+  gap: 14px;
+}
+.evEnds {
+  padding: 0 47px;
+}
+.evEnds button {
+  color: var(--muted);
+  padding: 0 3px;
+  min-height: 26px;
+  font-size: 12px;
+}
+.evTiming {
+  display: grid;
+  gap: 3px;
+  padding: 10px 14px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+.evTiming small,
+.evHint,
+.evBrief p,
+.evLayers p {
+  color: var(--muted);
+}
+.evViewer .evHint {
+  padding: 12px;
+}
+.evLayers,
+.evBrief,
+.evLesson {
+  padding: 20px;
+}
+.evLayers p,
+.evBrief p {
+  font-size: 13px;
+  line-height: 1.55;
+  margin-top: 8px;
+}
+.evList {
+  margin: 14px -9px -8px;
+}
+.evRow {
+  gap: 0;
+  border-radius: 8px;
+  color: var(--body);
+}
+.evRow.picked {
+  background: var(--dim);
+  color: var(--accent);
+}
+.evRow label,
+.evIndex {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 39px;
+  height: clamp(37px, 3.12vw, 46px);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.evRow input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+.evRow label span {
+  width: 17px;
+  height: 17px;
+  border-radius: 5px;
+  border: 1px solid var(--muted);
+  display: grid;
+  place-content: center;
+}
+.evRow input:checked + span {
+  background: var(--accent);
+  border-color: transparent;
+  color: var(--bg);
+}
+.evRow label svg {
+  width: 14px;
+  height: 14px;
+  stroke-width: 3;
+}
+.evRow input:not(:checked) + span svg {
+  visibility: hidden;
+}
+.evRow input:focus-visible + span {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.evRow button {
+  flex: 1;
+  justify-content: space-between;
+  text-align: left;
+  padding: 0 6px 0 0;
+  font-size: 14px;
+  align-self: stretch;
+}
+.evIndex {
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+  cursor: default;
+}
+.evLessonTop a,
+.evInline {
+  color: var(--accent);
+}
+.evLesson h2 {
+  font-size: 26px;
+  margin: 7px 0;
+}
+.evLesson p {
+  max-width: 85ch;
+  line-height: 1.6;
+}
+.evLesson .evHint,
+.evLesson small {
+  display: block;
+  font-size: 14px;
+  margin-top: 8px;
+  color: var(--muted);
+}
+.evLesson .evInline {
+  margin-top: 8px;
+  padding-left: 0;
+}
+.evBrief h2 svg {
+  color: var(--accent);
+}
+.evBrief summary {
+  margin-top: 15px;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--accent);
+}
+.evBrief pre,
+.evManual textarea {
+  font: 13px/1.55 Inter;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 300px;
+  overflow: auto;
+  background: var(--bg);
+  color: var(--body);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px;
+  width: 100%;
+}
+.evManual textarea {
+  height: 170px;
+}
+.evTimeline .evAuto {
+  padding: 0 6px;
+  color: var(--ink);
+  font-size: 13px;
+  flex-shrink: 0;
+}
+.evAuto svg {
+  color: var(--accent);
+  width: 15px;
+}
+.evTimeline > div > span:last-child {
+  color: var(--accent);
+  text-align: right;
+  font-size: 12px;
+}
+.evViewer {
+  background: var(--panel);
+}
+@media (max-width: 1000px) and (min-height: 640px) and (orientation: portrait) {
+  .evMain {
+    display: contents;
+  }
+  .evGrid .evLesson {
+    grid-row: 4;
+  }
+  .evViewer {
+    position: sticky;
+    top: var(--bar);
+    z-index: 4;
+  }
+  .evGrid :is(.evRow, .evLesson, .evTimeline, .evBrief) {
+    scroll-margin-top: calc(53vw + 75px);
+  }
+  .evGrid .evControls {
+    margin-bottom: 0;
+  }
+  .evGrid .evTimeline {
+    margin-top: 0;
+  }
+}
+@media (max-width: 1000px) {
+  .evGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .evList {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 7px;
+  }
+  .evHeading {
+    margin-bottom: 18px;
+  }
+  .evLesson {
+    grid-row: 2;
+  }
+  .evolution {
+    padding-top: 22px;
+  }
+  .evFeature > div {
+    padding-block: 26px;
+  }
+}
+@media (max-width: 680px) {
+  .evFeature {
+    display: block;
+    margin-top: 26px;
+  }
+  .evFeature img {
+    position: static;
+    width: 100%;
+    display: block;
+    mask-image: linear-gradient(#000 77%, transparent);
+  }
+  .evFeature > div {
+    padding: 0 20px 24px;
+  }
+  .evFeature p {
+    margin-bottom: 15px;
+  }
+  .evolution {
+    padding-inline: 3.5vw;
+  }
+  .evActions {
+    gap: 5px;
+  }
+  .evActions button,
+  .evControls button,
+  .evControls > div button,
+  .voyage button,
+  .voyage select {
+    font-size: 12px;
+    padding: 0 8px;
+    gap: 5px;
+  }
+  .evActions svg,
+  .evControls svg {
+    width: 16px;
+  }
+  .evTiming,
+  .evLayers,
+  .evLesson,
+  .evBrief {
+    padding: 14px;
+  }
+  .evRow button {
+    font-size: 12px;
+    overflow-wrap: anywhere;
+    min-height: 43px;
+  }
+  .evRow label,
+  .evIndex {
+    width: 32px;
+  }
+  .evRow button svg,
+  .measure span {
+    display: none;
+  }
+  .evLessonTop a,
+  .evLessonTop .evOver {
+    font-size: 11px;
+    padding: 0;
+    letter-spacing: 0.03em;
+  }
+  .evLesson h2 {
+    font-size: 22px;
+  }
+  .evLesson p,
+  .evLesson .evHint {
+    font-size: 13px;
+  }
+  .evTimeline {
+    margin-top: 12px;
+  }
+  .voyage {
+    gap: 7px;
+    padding: 7px;
+  }
+  .voyage select {
+    max-width: 100px;
+    padding: 0 3px;
+  }
+  .harborGlass > span {
+    font-size: 10px;
+    padding: 4px 6px;
+  }
+  .tagLeft {
+    top: 6px;
+    left: 6px;
+  }
+  .tagRight {
+    top: 6px;
+    right: 6px;
+  }
+  .harborGlass .splitKnob {
+    width: 33px;
+    height: 33px;
+  }
+  .evSteps {
+    gap: 7px;
+  }
+  .evEnds {
+    padding-inline: 38px;
+  }
+}
+@media (max-width: 380px) {
+  .evActions svg,
+  .evControls svg {
+    display: none;
+  }
+  .evActions button {
+    padding-inline: 9px;
+  }
+  .evList {
+    grid-template-columns: 1fr;
+  }
+}
+
+.prose a.evRelated {
+  display: flex;
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 14px;
+  color: var(--accent);
+  background: var(--panel);
+  margin-block: 14px;
+}
+
+.evGallery > p {
+  max-width: 65ch;
+  color: var(--muted);
+  margin: 14px 0 0;
+  line-height: 1.55;
+}
+.evGallery .evFeature {
+  margin-top: 24px;
+}
+.evCards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+.evCards a {
+  display: block;
+  background: var(--panel);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  color: inherit;
+}
+.evCards a:hover,
+.evCards a:focus-visible {
+  border-color: var(--accent);
+}
+.evCards a > div {
+  padding: 18px;
+}
+.evCards img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.evCards h2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font: 700 clamp(21px, 2.1vw, 30px)/1.15 Space;
+  letter-spacing: -0.04em;
+  margin: 10px 0;
+}
+.evCards h2 svg {
+  color: var(--accent);
+  width: 20px;
+  flex-shrink: 0;
+}
+.evCards p {
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 0;
+  color: var(--muted);
+}
+.evSwitch {
+  display: flex;
+  overflow-x: auto;
+  gap: 6px;
+  margin: -8px 0 18px;
+  padding: 4px 2px;
+  scrollbar-width: thin;
+}
+.evSwitch a {
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  padding: 8px 10px;
+  color: var(--muted);
+  border-radius: 8px;
+}
+.evSwitch a:hover,
+.evSwitch [aria-current] {
+  background: var(--panel);
+  color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+@media (max-width: 1050px) {
+  .evCards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 650px) {
+  .evCards {
+    grid-template-columns: 1fr;
+  }
+  .evSwitch {
+    margin-top: -6px;
+    margin-bottom: 10px;
+  }
+}
+
+.evPicker {
+  display: none;
+}
+@media (max-width: 1110px) {
+  .evSwitch {
+    display: none;
+  }
+  .evPicker {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+    margin: 0 0 15px;
+  }
+  .evPicker select {
+    min-width: 0;
+    max-width: 100%;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--ink);
+    background: var(--panel);
+    padding: 0 9px;
+    flex: 1;
+  }
+}

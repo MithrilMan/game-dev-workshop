@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "c57bb7f7e40d73ec9dbdfd4e7491860a7a5f67eb3ebf385ba857411fae7cb693",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "The team-colored reference gains a pulsing circle beneath the forward guard. Removal leaves the sight boundary intact. A warning radius previews the area without applying damage.",
+      "version": 1,
+      "fingerprint": "887e6b1a388b5b27aa741888032157c74418cd61b1629d2a1dfe64ceca436ba6",
+      "reviewed": "2026-12-28"
     }
   }
 }

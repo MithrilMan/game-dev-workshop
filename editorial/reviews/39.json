@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "12b9eab5df778ffe4a0df0044752f874a36689dc91df589d760122d18aa26b32",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "Stone shafts and steps acquire small directional flecks in the base comparison. Their outlines do not move. Removing this synthetic local normal map smooths the columns.",
+      "version": 1,
+      "fingerprint": "e4031d6b07654c4686b8e642a2a3fd4c6cceebba22729766b7c0d9bbfba9e47c",
+      "reviewed": "2026-12-28"
     }
   }
 }

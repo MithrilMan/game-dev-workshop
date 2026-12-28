@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "d9b79a1f2917c2c6931d0dd924f344a01aa9044cd064c078503617ccebf5ddc3",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "The road darkens in patches between fixed lane markings. Removal lightens the street while the sign reflections stay enabled. A time-varying mask approximates wetness.",
+      "version": 1,
+      "fingerprint": "5959620a4820c2a55cc00aff19c298ee31ce4331a37a04e13f1c80060ba771ea",
+      "reviewed": "2026-12-28"
     }
   }
 }

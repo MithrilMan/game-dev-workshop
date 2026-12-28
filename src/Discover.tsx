@@ -1,3 +1,4 @@
+import { EvolutionFeature } from './evolution/Evolution'
 import { PathCards } from './Learn'
 import { useState, type CSSProperties } from 'react'
 import { ArrowRight, ArrowUpRight, Compass, Scan, Search, Sparkles, Plus, Layers3 } from 'lucide-react'
@@ -107,6 +108,7 @@ export function Discover() {
     <>
       <Observatory />
       <div className="shelves">
+        <EvolutionFeature />
         <PathCards home />
         <div className="exploreMore">
           <section>

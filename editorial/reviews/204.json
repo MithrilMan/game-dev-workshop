@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "Cyan borders trace visible allied equipment against the ground. Removing them keeps the team colors and hidden fragment overlay. A fixed number of neighbor samples expands the mask.",
+      "version": 1,
+      "fingerprint": "887e6b1a388b5b27aa741888032157c74418cd61b1629d2a1dfe64ceca436ba6",
+      "reviewed": "2026-12-28"
     }
   }
 }

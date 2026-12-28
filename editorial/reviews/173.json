@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "e639f44a16486252b650f271383a47652212e9c74ca1eeaa676e16bdc005bb04",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "The isolated view adds falling slanted streaks in front of the arcade. Removing drops clears the street without drying the surface. CPU trajectories repeat without splashes.",
+      "version": 1,
+      "fingerprint": "5959620a4820c2a55cc00aff19c298ee31ce4331a37a04e13f1c80060ba771ea",
+      "reviewed": "2026-12-28"
     }
   }
 }

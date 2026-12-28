@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "96ffc094fdfa04811a2ef0bad974db7d548789f10ab6f7ae1ed0de89eec60d68",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "With waves and absorption enabled, a broken pale fringe traces the islands. Removing it exposes a harder border. Water depth controls foam coverage without breaking wave simulation.",
+      "version": 1,
+      "fingerprint": "29da09ac359584c8a8f0253a724ccff1d8aad6e4f7c26cb5c638e85cf287a55b",
+      "reviewed": "2026-12-28"
     }
   }
 }

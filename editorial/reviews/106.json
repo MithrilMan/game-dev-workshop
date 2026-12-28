@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "bb4a913286c0515f75b7cc950f2cf7013fb5eeca7deba713838decb07148ae83",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "The isolated base shows the two white wake trails behind the hull. They appear in stage 8 and disappear in the removal while the rippled mirror persists. A hull-relative mask has no fluid memory.",
+      "version": 1,
+      "fingerprint": "654d482b8eed6ff68077d534eb6f9730a0f38517740e344e67b7d2b252b96704",
+      "reviewed": "2026-12-28"
     }
   }
 }

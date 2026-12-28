@@ -8,6 +8,7 @@ A collaborative visual encyclopedia for game artists and developers. Look up a t
 
 ## Try it
 
+- [Scene Evolution](https://mithrilman.github.io/game-dev-workshop/evolution/) — build seven interactive scenes with 60 techniques. Compare a wet neon street, a tropical coast, a tactical skirmish and more. Copy your mix into an implementation brief or [browse the scene data](https://mithrilman.github.io/game-dev-workshop/api/scenes.json).
 - [Ambient occlusion](https://mithrilman.github.io/game-dev-workshop/terms/ambient-occlusion/#playground) — drag the divider across the pedestal and change the sampling radius.
 - [How does a game render a frame?](https://mithrilman.github.io/game-dev-workshop/learn/render-a-frame/) — follow a pixel from visibility tests to tone mapping.
 - [Build an implementation brief](https://mithrilman.github.io/game-dev-workshop/agents/) — give a coding agent a gameplay goal and engine constraints. Start with [llms.txt](https://mithrilman.github.io/game-dev-workshop/llms.txt) or the [JSON catalog](https://mithrilman.github.io/game-dev-workshop/api/catalog.json).

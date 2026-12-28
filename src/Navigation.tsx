@@ -1,3 +1,4 @@
+import { galleryPath } from './evolution/scenes'
 import { learningPath } from './learning'
 import { lessons } from './labs/registry'
 import { findExperiment } from './temple/experiments'
@@ -121,6 +122,10 @@ export function Sidebar({ current }: { current: Page }) {
       <a className="section" href={studioPath} aria-current={current.studio ? 'page' : undefined}>
         <Box />
         3D studio
+      </a>
+      <a className="section" href={galleryPath} aria-current={current.evolution ? 'page' : undefined}>
+        <Layers3 />
+        Scene evolution
       </a>
       <hr />
       <h2>Topics</h2>
@@ -262,7 +267,9 @@ export function Header({ current, count }: { current: Page; count: number }) {
   return (
     <header
       className={
-        current.landing || current.studio || current.agents || current.learning ? 'front' : undefined
+        current.landing || current.evolution || current.studio || current.agents || current.learning
+          ? 'front'
+          : undefined
       }
     >
       <a className="skip" href="#content">
@@ -275,7 +282,7 @@ export function Header({ current, count }: { current: Page; count: number }) {
         <img src={base + '/mithril.webp'} width="56" height="56" alt="" />
         <span>Game Dev Workshop</span>
       </a>
-      {(current.landing || current.studio || current.agents || current.learning) && (
+      {(current.landing || current.evolution || current.studio || current.agents || current.learning) && (
         <nav className="frontnav">
           <a href={indexPath}>Encyclopedia</a>
           <a href={learningPath} aria-current={current.learning ? 'page' : undefined}>

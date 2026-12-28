@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "d207c1bdf9672b9dd02a0ad4a3f2f35b2fc4c59f0d58c33dfeb5e2980d630522",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "With absorption present, the deep navy channel takes on a turquoise tint. Removing the source term leaves the center dark. A single uniform color approximates scattered light.",
+      "version": 1,
+      "fingerprint": "29da09ac359584c8a8f0253a724ccff1d8aad6e4f7c26cb5c638e85cf287a55b",
+      "reviewed": "2026-12-28"
     }
   }
 }

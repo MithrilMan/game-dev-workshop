@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "45306db740e3cad1ce2ea695d71f4fcba21021d450a0d5f011e2e8ae3faf4b72",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "Diagonal bands in the hazy reference intersect the opening in the arch. Removing the shafts leaves the green floor mist intact. A sampled canopy field approximates gaps.",
+      "version": 1,
+      "fingerprint": "fa4e03c090f09134f75f27ccb95a4af8b37e7630b2aeb49a01bd3ca79afc7e0b",
+      "reviewed": "2026-12-28"
     }
   }
 }

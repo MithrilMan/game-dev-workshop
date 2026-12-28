@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "a5775d269938c9ba543f0296695c8a07ff6fc74633355ac9a32d2ececed6697b",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "Against the fixed beam the orange strand arches above its core and narrows toward the jaws. Removing it leaves the white beam. Sample positions come from an analytic path over recent time.",
+      "version": 1,
+      "fingerprint": "dbef547b30ce2380ec254d5b654f026210f965c92c673e4552ab983673da79af",
+      "reviewed": "2026-12-28"
     }
   }
 }

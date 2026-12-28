@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "Soft elongated column shadows cross the tiled floor. Removal uncovers the lit tiles while contact shading remains. Only the floor receives the projected blocker masks.",
+      "version": 1,
+      "fingerprint": "e4031d6b07654c4686b8e642a2a3fd4c6cceebba22729766b7c0d9bbfba9e47c",
+      "reviewed": "2026-12-28"
     }
   }
 }

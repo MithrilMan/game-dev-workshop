@@ -1,3 +1,6 @@
+import { locationFor } from './evolution/scenes'
+import { isolatedScene } from './evolution/sequence'
+import { Evolution } from './evolution/Evolution'
 import { Learn } from './Learn'
 import { Offline } from './Offline'
 import { Agents } from './Agents'
@@ -82,7 +85,7 @@ export function App({ path }: { path: string }) {
       return () => clearTimeout(timeout)
     }
   }, [message])
-  const wide = current.landing || current.studio || current.agents || !!current.learning
+  const wide = current.evolution || current.landing || current.studio || current.agents || !!current.learning
   const item = current.item
   return (
     <>
@@ -95,6 +98,8 @@ export function App({ path }: { path: string }) {
       <main id="content" className={wide ? 'landing' : undefined}>
         {current.landing ? (
           <Discover />
+        ) : current.evolution ? (
+          <Evolution place={current.place} notify={setMessage} />
         ) : current.learning ? (
           <Learn page={current.learning} notify={setMessage} />
         ) : current.agents ? (
@@ -278,6 +283,11 @@ function Article({ current, item: t, saved, notify, toggle }: ArticleProps) {
             <h2>How it works</h2>
             <p>{t.guide}</p>
             <Illustration id={t.id} />
+            {isolatedScene(t.id) && (
+              <a className="evRelated" href={isolatedScene(t.id)}>
+                Compare {t.title} in {locationFor(t.id)?.title} ↗
+              </a>
+            )}
             {secondary && <MaterialLab id={t.id} />}
             {t.study && (
               <figure className="study">

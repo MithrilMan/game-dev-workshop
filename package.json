@@ -9,6 +9,7 @@
     "preview": "vite preview --host 127.0.0.1",
     "verify": "node tools/check.mjs",
     "verify:all": "node tools/check.mjs --all",
+    "capture:scenes": "node tools/catalog.mjs && node tools/capture-scenes.mjs",
     "prebuild": "node tools/catalog.mjs",
     "predev": "node tools/catalog.mjs",
     "editorial": "node tools/catalog.mjs && tsx tools/editorial.ts"

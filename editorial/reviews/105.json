@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "d8dae02dc4b9fefa36b5c5961a8c5d251fc0e25bcc25829c034445df49506ec1",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "A narrow moving web appears under water over a textured, refracted and attenuated bed. Removal keeps the waves but loses the web. The pattern approximates focusing without tracing light paths.",
+      "version": 1,
+      "fingerprint": "29da09ac359584c8a8f0253a724ccff1d8aad6e4f7c26cb5c638e85cf287a55b",
+      "reviewed": "2026-12-28"
     }
   }
 }

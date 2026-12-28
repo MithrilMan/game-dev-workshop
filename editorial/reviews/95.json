@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "53e53cef57896663c54c66b970e33f63e5c9b2491becb69923e0fd0efbfc1e5a",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "Above the patterned sand with waves enabled, the submerged part of the buoy and sand ridges bend while palm trunks stay fixed. Removing refraction restores direct lookups. The dry scene supplies only one depth layer.",
+      "version": 1,
+      "fingerprint": "29da09ac359584c8a8f0253a724ccff1d8aad6e4f7c26cb5c638e85cf287a55b",
+      "reviewed": "2026-12-28"
     }
   }
 }

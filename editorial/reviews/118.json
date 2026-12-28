@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "25dc22d0dc1cff804a76d26717d9c511b3035bcd1b270f7aba08a84bd76e295a",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "The lower half of the metal relic warms with albedo and local occlusion held fixed. Removal cools the underside. A height and orientation term imitates one floor bounce.",
+      "version": 1,
+      "fingerprint": "e4031d6b07654c4686b8e642a2a3fd4c6cceebba22729766b7c0d9bbfba9e47c",
+      "reviewed": "2026-12-28"
     }
   }
 }

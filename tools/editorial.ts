@@ -1,3 +1,4 @@
+import { gallery, locationFor } from '../src/evolution/scenes'
 import { primaryStudy } from '../src/labs/studies'
 import { lessons, domain } from '../src/labs/registry'
 import { scenes } from '../src/worlds/lessons'
@@ -31,6 +32,30 @@ const workshop = sha([
   ),
   createHash('sha256').update(readFileSync('public/art/temple.glb')).digest('hex'),
 ])
+const evolutionCode = new Map(
+  gallery.map((place) => {
+    const names = [
+      'comparison',
+      'geometry',
+      'shaders',
+      'sequence',
+      'load',
+      ...(place.key === 'harbor' ? ['renderer'] : ['stage']),
+      place.key,
+    ]
+    const sources = scriptDigest(
+      ...names.map((name) => 'evolution/' + name + '.ts'),
+      'evolution/Viewport.tsx',
+      'evolution/Evolution.tsx',
+      'evolution/evolution.css',
+      'temple/Divider.tsx',
+    )
+    const frames = Array.from({ length: place.layers.length + 1 }, (_, i) =>
+      sha(readFileSync('public' + place.frame(i).slice(base.length))),
+    )
+    return [place.key, sha([sources, place.layers, place.shots, place.selected, frames])]
+  }),
+)
 const benchCode = scriptDigest('labs/OrbitBench.tsx', 'labs/studies.ts', 'labs/lessons.css')
 const studyRenderer = scriptDigest('labs/runtime.ts', 'worlds/primitives.ts')
 const implementations = new Map<string, string>()
@@ -162,6 +187,7 @@ function report(t: Term) {
     drawing: p ? [plateCode, plateStyle, diagram] : null,
     model: facts.study ? modelDigest(id) : null,
     workshop: facts.engineLab ? workshop : null,
+    scene: facts.evolution ? evolutionCode.get(locationFor(id)!.key) : null,
     presentation: [articleCode, benchCode],
     art: [image, t.study],
     behavior: facts.interactive

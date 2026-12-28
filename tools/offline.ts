@@ -1,3 +1,4 @@
+import { gallery } from '../src/evolution/scenes'
 import { createHash } from 'node:crypto'
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import sharp from 'sharp'
@@ -10,6 +11,14 @@ export async function publishWorker(prefix: string, ids: number[]) {
     '/mark.svg',
     '/mithril.webp',
     '/api/paths.json',
+    '/api/scenes.json',
+    ...gallery.map((s) => '/api/' + s.slug + '.json'),
+    ...readdirSync('dist/scenes')
+      .sort()
+      .map((f) => '/scenes/' + f),
+    ...readdirSync('dist/harbor')
+      .sort()
+      .map((f) => '/harbor/' + f),
     '/credits.txt',
     '/MIT.txt',
     '/CC-BY-4.0.txt',

@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "719f8e8e201d69dbd1009545e2ae38411ffaa1a43cb21fe52154d431c3293808",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "Stage 7 breaks up the reflected windows. With sky, emission and mirror fixed the long reflections turn into strips. Removal restores mirror edges under the boat while foam remains. The water mesh stays flat.",
+      "version": 1,
+      "fingerprint": "654d482b8eed6ff68077d534eb6f9730a0f38517740e344e67b7d2b252b96704",
+      "reviewed": "2026-12-28"
     }
   }
 }

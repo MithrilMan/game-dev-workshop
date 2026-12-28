@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "9a7f136df82b7b1374449d167837ec2b8ab910ea59ac8387f0cd5cfe23b4b39c",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "With wetness and reflected signs present, the mirrored text breaks into short irregular streaks. Removing variation restores straight sign edges. A few jittered samples approximate spread.",
+      "version": 1,
+      "fingerprint": "5959620a4820c2a55cc00aff19c298ee31ce4331a37a04e13f1c80060ba771ea",
+      "reviewed": "2026-12-28"
     }
   }
 }

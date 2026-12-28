@@ -1,0 +1,183 @@
+export const vertex = /* glsl */ `
+varying vec3 world, n, tint;
+varying float emission;
+attribute vec3 paint;
+attribute float lamp;
+void main(){
+ world=(modelMatrix*vec4(position,1.)).xyz;
+ n=mat3(modelMatrix)*normal;
+ tint=paint;
+ emission=lamp;
+ gl_Position=projectionMatrix*viewMatrix*vec4(world,1.);
+}`
+
+// Colors throughout this small stylized renderer are authored in display space.
+const common = /* glsl */ `
+uniform int flags;
+uniform float time;
+uniform vec3 boat;
+varying vec3 world;
+bool enabled(int bit){return (flags & bit)!=0;}
+const vec3 sun=normalize(vec3(.108,.151,-1.));
+const vec3 haze=vec3(.99,.53,.45);
+float hash(vec2 p){
+ vec3 p3=fract(p.xyx*vec3(.1031,.1030,.0973));
+ p3+=dot(p3,p3.yzx+33.33);
+ return fract((p3.x+p3.y)*p3.z);
+}
+float noise(vec2 p){
+ vec2 i=floor(p),u=fract(p);
+ u=u*u*(3.-2.*u);
+ return mix(mix(hash(i),hash(i+vec2(1.,0.)),u.x),mix(hash(i+vec2(0.,1.)),hash(i+1.),u.x),u.y);
+}
+vec3 air(vec3 c){
+ if(!enabled(4))return c;
+ float distanceToEye=length(world-cameraPosition);
+ float f=1.-exp(-.017*max(0.,distanceToEye-7.));
+ return mix(c,mix(vec3(.58,.46,.70),haze,.48+world.y*.009),f);
+}
+vec3 skyColor(vec3 ray){
+ float h=max(0.,ray.y);
+ vec3 c=vec3(.51,.65,.76);
+ if(enabled(1)){
+ c=mix(vec3(1.,.75,.48),vec3(.94,.39,.45),smoothstep(.0,.21,h));
+ c=mix(c,vec3(.22,.19,.5),smoothstep(.13,.41,h));
+ vec2 q=ray.xy*vec2(4.,25.)+vec2(1.,.2);
+ float clouds=noise(q)+.45*noise(q*2.7)+.22*noise(q*5.2);
+ c=mix(c,vec3(1.,.72,.62),.56*smoothstep(.86,1.22,clouds)*smoothstep(.03,.24,h));
+ }
+ if(enabled(2)){
+ float d=distance(ray,sun);
+ c+=vec3(.36,.16,.08)*exp(-11.*d);
+ c=mix(c,vec3(1.,1.,.87),1.-smoothstep(.043,.045,d));
+ }
+ return c;
+}`
+
+export const landscape =
+  common +
+  /* glsl */ `
+varying vec3 n,tint;
+varying float emission;
+uniform bool mirror;
+void main(){
+ if(mirror && world.y<0.)discard;
+ vec3 N=normalize(n)*(gl_FrontFacing?1.:-1.);
+ vec3 c=tint*(.73+.14*N.y+.05*N.x);
+ if(enabled(1))c=tint*mix(vec3(.28,.22,.38),vec3(.73,.73,1.08),.5+.5*N.y)+vec3(.02,.035,.092);
+ if(enabled(2)){
+  vec3 light=normalize(vec3(.5,.4,-.79));
+  float direct=max(dot(N,light),0.);
+  c+=direct*(.46*tint+.25)*vec3(1.,.59,.23);
+  float rim=pow(1.-abs(dot(N,normalize(cameraPosition-world))),3.);
+  c+=vec3(.28,.115,.04)*rim*direct;
+ }
+ if(emission>.5)c=enabled(8)?tint*vec3(1.23,1.07,1.02):vec3(.24,.21,.23);
+ gl_FragColor=vec4(air(c),1.);
+}`
+export const sky =
+  common +
+  `
+void main(){
+ gl_FragColor=vec4(skyColor(normalize(world-cameraPosition)),1.);
+}`
+export const water =
+  common +
+  /* glsl */ `
+uniform sampler2D reflection;
+uniform vec2 size;
+void main(){
+ vec3 eye=normalize(cameraPosition-world);
+ vec2 p=world.xz;
+ vec2 waves=vec2(0.);
+ if(enabled(64)){
+  vec2 q=p*vec2(1.14,6.);
+  float t=time*14.;
+  waves=vec2(noise(q+vec2(t,-t)),noise(q*.46-vec2(t*.3,t)))-.5;
+  waves+=.45*(vec2(noise(q*2.1+t*.3),noise(q*2.86-t))-.5);
+ }
+ vec3 N=normalize(vec3(.26*waves.x,1.,.48*waves.y));
+ vec3 R=reflect(-eye,N);
+ vec3 c=enabled(1)?vec3(.036,.16,.265):vec3(.13,.35,.42);
+ vec3 ref=skyColor(R);
+ if(enabled(32)){
+   vec2 uv=gl_FragCoord.xy/size;
+   uv.y=1.-uv.y;
+   ref=texture2D(reflection,clamp(uv+waves*vec2(.036,.124),.001,.999)).rgb;
+ }
+ float f=enabled(16)?.075+.91*pow(1.-clamp(dot(N,eye),0.,1.),5.):.39;
+ c=mix(c,ref,f);
+ c+=vec3(.05,.16,.18)*max(0.,waves.y);
+ if(enabled(2))c+=vec3(1.,.55,.18)*pow(max(0.,dot(R,sun)),178.);
+ if(enabled(128)){
+  vec2 offset=p-boat.xz;
+  float behind=offset.y+.4;
+  float edge=abs(abs(offset.x)-.71-.29*behind+.07*sin(p.y*6.+time*32.));
+  float s=noise(p*vec2(7.,4.)+time*8.)+.42*noise(p*21.);
+  float foam=1.-smoothstep(.025,.25+.2*behind,edge);
+  foam+=.39*exp(-abs(offset.x))*smoothstep(1.5,2.,behind);
+  c=mix(c,vec3(.78,.97,1.),smoothstep(.55,1.22,foam*s+.36*foam)*smoothstep(0.,.9,behind)*(1.-smoothstep(2.,6.,behind)));
+ }
+ gl_FragColor=vec4(air(c),1.);
+}`
+
+export const sparksVertex = /* glsl */ `
+uniform float time;
+uniform vec2 size;
+varying float opacity;
+void main(){
+ vec3 p=position;
+ p.x+=.56*sin(17.*time+p.z);
+ p.y+=.46*cos(23.*time+p.x);
+ vec4 eye=modelViewMatrix*vec4(p,1.);
+ opacity=(.65+.35*sin(time*51.+p.x*24.))*smoothstep(2.,5.,-eye.z)*(1.-smoothstep(12.,32.,-eye.z));
+ gl_Position=projectionMatrix*eye;
+ gl_PointSize=clamp(size.y*.12/max(1.,-eye.z),2.,24.);
+}`
+export const sparksFragment = /* glsl */ `
+varying float opacity;
+void main(){
+ float r=distance(gl_PointCoord,vec2(.5));
+ gl_FragColor=vec4(1.,.75,.36,opacity*(1.-smoothstep(.02,.5,r)));
+}`
+
+export const screenVertex = `varying vec2 coord;
+void main(){coord=uv;gl_Position=vec4(position.xy,0.,1.);}`
+
+export const blur = /* glsl */ `
+varying vec2 coord;
+uniform vec2 delta;
+uniform sampler2D image;
+uniform bool extract;
+void main(){
+ vec3 c=vec3(0.);
+ float total=0.;
+ for(int i=-7;i<=7;i++){
+  float x=float(i),w=exp(-x*x*.071);
+  vec3 s=texture2D(image,coord+x*delta).rgb;
+  if(extract)s*=smoothstep(.84,1.,max(s.r,max(s.g,s.b)));
+  c+=s*w;
+  total+=w;
+ }
+ gl_FragColor=vec4(c/total,1.);
+}`
+export const finish = /* glsl */ `
+varying vec2 coord;
+uniform sampler2D image,halo;
+uniform int flags;
+void main(){
+ vec3 c=texture2D(image,coord).rgb;
+ if((flags & 512)!=0)c+=texture2D(halo,coord).rgb*.72;
+ if((flags & 1024)!=0){
+  float l=dot(c,vec3(.21,.72,.07));
+  c=mix(vec3(l),c,1.18);
+  c=(c-.45)*1.12+.45;
+  c+=mix(vec3(-.015,.028,.082),vec3(.065,.025,-.03),smoothstep(.16,.84,l));
+ }
+ if((flags & 2048)!=0)c*=1.-.52*smoothstep(.19,.74,length(coord-.5));
+ gl_FragColor=vec4(c,1.);
+}`
+export const compare = `varying vec2 coord;
+uniform sampler2D before,after;
+uniform float divider;
+void main(){gl_FragColor=coord.x<divider?texture2D(before,coord):texture2D(after,coord);}`

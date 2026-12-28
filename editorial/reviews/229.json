@@ -36,6 +36,13 @@
       "version": 2,
       "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "The corners darken in the last frame. With the sky and emission held steady, the isolated pair keeps the central cabin readable. Removing the mask lifts the lower corners. It is screen-relative and independent of world lighting.",
+      "version": 1,
+      "fingerprint": "654d482b8eed6ff68077d534eb6f9730a0f38517740e344e67b7d2b252b96704",
+      "reviewed": "2026-12-28"
     }
   }
 }

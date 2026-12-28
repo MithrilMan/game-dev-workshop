@@ -1,3 +1,5 @@
+import { isolatedScene } from '../src/evolution/sequence'
+import { gallery } from '../src/evolution/scenes'
 import { paths } from '../src/learning'
 import assert from 'node:assert/strict'
 import { primaryStudy } from '../src/labs/studies'
@@ -68,6 +70,7 @@ export function exportCatalog(origin: string) {
           unit,
         })),
       },
+      sceneEvolution: isolatedScene(t.id) ? origin + isolatedScene(t.id) : undefined,
       liveExample: origin + t.path + '#playground',
       engineLab: setup &&
         lab && {
@@ -150,6 +153,56 @@ export function exportCatalog(origin: string) {
       entries: entries.map(summary),
     }),
   )
+  assert.equal(
+    new Set(gallery.flatMap((s) => s.layers.map((l) => l.id))).size,
+    gallery.flatMap((s) => s.layers).length,
+  )
+  writeFileSync(
+    'dist/api/scenes.json',
+    JSON.stringify({
+      version: 1,
+      scenes: gallery.map(({ slug, title, path, summary, layers }) => ({
+        slug,
+        title,
+        summary,
+        url: origin + path,
+        json: site + '/api/' + slug + '.json',
+        count: layers.length,
+      })),
+    }),
+  )
+  for (const { title, path, slug, layers } of gallery) {
+    assert.equal(new Set(layers.map((l) => l.bit)).size, layers.length)
+    writeFileSync(
+      'dist/api/' + slug + '.json',
+      JSON.stringify(
+        {
+          version: 1,
+          title,
+          url: origin + path,
+          stages: layers.map(({ id, watch, method, task, bit, support }, index) => {
+            assert.equal(bit, 2 ** index)
+            assert.ok(support < bit)
+            const t = entries[id - 1]
+            assert.equal(t.id, id)
+            return {
+              id,
+              title: t.title,
+              watch,
+              method,
+              task,
+              compare: origin + isolatedScene(id),
+              referenceIds: layers.filter((l) => l.bit & support).map((l) => l.id),
+              lesson: origin + t.path,
+              json: origin + termJSON(t),
+            }
+          }),
+        },
+        null,
+        2,
+      ),
+    )
+  }
   writeFileSync(
     'dist/api/paths.json',
     JSON.stringify({
@@ -182,6 +235,8 @@ export function exportCatalog(origin: string) {
 - Work within the requested scope. For an implementation, verify a representative scene, edge cases and performance. Report what you measured and what remains untested.
 
 ## Read
+- [Scene Evolution](${site}/api/scenes.json) lists interactive scenes. Each stage links to an isolated comparison, its supporting layers, a lesson and the technical JSON.
+- [Lantern Harbor](${site}/api/lantern-harbor.json) connects a twelve-stage interactive scene to implementation goals, teaching limits and per-term JSON.
 - [Catalog](${site}/api/catalog.json) gives stable IDs, titles, aliases, topics, permalinks and JSON links.
 - [Learning paths](${site}/api/paths.json) connect techniques to practical questions, experiments and observable results. Use the stage json links for technical details.
 - [Browse](${site}/browse/) lists the human-readable entries.

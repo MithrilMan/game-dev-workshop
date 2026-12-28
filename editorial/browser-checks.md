@@ -2,6 +2,18 @@
 
 This record describes local Chrome reviews of the English catalog. Use the individual records in `reviews/` to decide which entries still need editorial work.
 
+## Scene Evolution · 2026-12-28
+
+- In Chrome on the project subpath, visited all seven players offline. Inspected cumulative frames, the isolated pair and a removal from the complete image for every stage. All 60 changed the rendered image in the three comparisons. Check the per-term evolution decision for the observed effect and limits.
+- Tested keyboard toggles, sequence playback, time, all three camera presets and timing. For each scene, copied a brief with the first technique removed, checked its omission and a retained lesson link, reopened the mix offline and followed the article back to its isolated comparison.
+- With WebGL disabled, decoded all 67 recorded stages offline. Checked the gallery and the route from the agent guide at 320 and 1440 CSS pixels. Switched scenes using the narrow selector and wide navigation. These were desktop browser checks with emulated viewports. No physical phone performance claims follow from the timings.
+
+## Lantern Harbor · 2026-12-28
+
+- On the project subpath, captured the cumulative sequence and compared each of the 12 isolated effects and 12 removals at the same chase pose. Checked pixel changes for each independent toggle. Checked the planar mirror at the waterline and the other camera views during the voyage. Followed Play sequence through its automatic stop at the full scene.
+- Used keyboard limits and pointer dragging on the divider. Changed voyage position, sampled the two views, copied the mix and checked that a removed effect was excluded from the brief. Reopened the shared comparison offline, visited Skylight and followed the return link into isolation.
+- Inspected desktop and phone layouts with reduced motion and both themes, down to 320 CSS pixels. At 390 pixels the scene remained in view while scrolling to Vignette. With WebGL disabled and the network disconnected, all 13 recorded stages decoded locally. These checks cover desktop Chrome including emulated narrow viewports.
+
 ## Focused interactive studies
 
 - The 234 primary studies comprise 46 craft models, 50 lighting and surface models, 56 motion and effects models, 50 pipeline models, the fern coverage experiment, 25 scene studies and six material pairs. Eight additional compact exercises accompany temple lessons. They are excluded from the primary study total.

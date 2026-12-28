@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "632313c29129832e35974409493d06318949b1fe0e7c4a1a3a481dc96b933713",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "The ridge and beam edges ripple just above the fixed beam. Removal steadies the distant silhouette while particles remain. The local screen lookup can include foreground pixels.",
+      "version": 1,
+      "fingerprint": "dbef547b30ce2380ec254d5b654f026210f965c92c673e4552ab983673da79af",
+      "reviewed": "2026-12-28"
     }
   }
 }

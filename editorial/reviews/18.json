@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "65bdca04731fcc29eb5bc45d5c67384be6482f9391700b3f93159298201440e2",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "The neutral pieces acquire cyan and red shields and crests. Removing the colors leaves unit positions unchanged. A part mask alone cannot guarantee accessible faction recognition.",
+      "version": 1,
+      "fingerprint": "887e6b1a388b5b27aa741888032157c74418cd61b1629d2a1dfe64ceca436ba6",
+      "reviewed": "2026-12-28"
     }
   }
 }

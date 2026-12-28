@@ -44,6 +44,12 @@
       "watch": ["workshop"],
       "question": "What feature proves the lesson in the live renderer? Check one variable at a time, reference, isolated signal, limits and failure cases. Test the lesson and studio, saved state, narrow screens and fallback. Record the observed behavior for this specific topic."
     },
+    "evolution": {
+      "version": 1,
+      "requires": "evolution",
+      "watch": ["scene"],
+      "question": "In the linked scene, what changes at a fixed camera and time? Check the isolated pair, removal from the full scene and the recorded stage. Identify support layers and the limit of the demonstration."
+    },
     "sources": {
       "version": 1,
       "watch": [

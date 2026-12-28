@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "eee0869b625841162f306381da48cbb8bb4713ecc5e23f067f975d50e22bbe99",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "Concentric fronts expand around the buoy against the attenuated channel. Removal preserves broad ocean waves and deletes only the local disturbance. Brightness changes without additional displacement.",
+      "version": 1,
+      "fingerprint": "29da09ac359584c8a8f0253a724ccff1d8aad6e4f7c26cb5c638e85cf287a55b",
+      "reviewed": "2026-12-28"
     }
   }
 }

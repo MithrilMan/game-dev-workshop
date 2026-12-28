@@ -1,3 +1,4 @@
+import { galleryPath, gallery } from './evolution/scenes'
 import { learningPath, learningPages, learnPage } from './learning'
 import { lessons } from './labs/registry'
 import { findExperiment } from './temple/experiments'
@@ -39,6 +40,8 @@ export const routes = [
   ...comparisons.map((c) => comparisonPath(c.slug)),
   indexPath,
   agentsPath,
+  galleryPath,
+  ...gallery.map((s) => s.path),
   studioPath,
   labsPath,
   savedPath,
@@ -51,45 +54,69 @@ export function page(path: string) {
   const group = item ? groups[item.group] : groups.find((g) => g.path === path)
   const saved = path === savedPath
   const lab = path === labsPath
+  const place = gallery.find((s) => s.path === path)
+  const evolution = !!place || path === galleryPath
   const studio = path === studioPath
   const agents = path === agentsPath
   const learning = learnPage(path)
-  const title = learning
-    ? learning.title
-    : agents
-      ? 'Agents'
-      : studio
-        ? '3D Studio · The Sunken Temple'
-        : landing
-          ? 'The visual game development encyclopedia'
-          : (comparison?.title ??
-            item?.title ??
-            group?.name ??
-            (saved
-              ? 'Bookmarks'
-              : lab
-                ? 'Interactive labs'
-                : path === indexPath
-                  ? 'All entries'
-                  : 'Page not found'))
-  const description = learning
-    ? learning.description
-    : agents
-      ? 'Give a coding agent your game design goal and constraints. Compare techniques, plan an engine-specific implementation and verify it in play.'
-      : studio
-        ? 'Explore the Sunken Temple in real time. Orbit a sword, focus the camera, filter shadows and inspect the depth buffer in this interactive Three.js workshop.'
-        : (comparison?.question ??
-          item?.intro ??
-          (lab
-            ? 'Explore game graphics with interactive comparisons and simulations.'
-            : 'A visual guide to game art and development. ' +
-              (group
-                ? group.ids
-                    .map((id) => term(id).title)
-                    .join(', ')
-                    .slice(0, 100) + '…'
-                : 'Explore ' + entries.length + ' illustrated terms, with examples and sources.')))
-  return { path, learning, agents, studio, landing, comparison, item, group, saved, lab, title, description }
+  const title = evolution
+    ? place
+      ? place.title + ' · Scene Evolution'
+      : 'Scene Evolution'
+    : learning
+      ? learning.title
+      : agents
+        ? 'Agents'
+        : studio
+          ? '3D Studio · The Sunken Temple'
+          : landing
+            ? 'The visual game development encyclopedia'
+            : (comparison?.title ??
+              item?.title ??
+              group?.name ??
+              (saved
+                ? 'Bookmarks'
+                : lab
+                  ? 'Interactive labs'
+                  : path === indexPath
+                    ? 'All entries'
+                    : 'Page not found'))
+  const description = evolution
+    ? (place?.summary ??
+      'Explore seven interactive scenes. Build the image layer by layer and isolate individual game rendering techniques.')
+    : learning
+      ? learning.description
+      : agents
+        ? 'Give a coding agent your game design goal and constraints. Compare techniques, plan an engine-specific implementation and verify it in play.'
+        : studio
+          ? 'Explore the Sunken Temple in real time. Orbit a sword, focus the camera, filter shadows and inspect the depth buffer in this interactive Three.js workshop.'
+          : (comparison?.question ??
+            item?.intro ??
+            (lab
+              ? 'Explore game graphics with interactive comparisons and simulations.'
+              : 'A visual guide to game art and development. ' +
+                (group
+                  ? group.ids
+                      .map((id) => term(id).title)
+                      .join(', ')
+                      .slice(0, 100) + '…'
+                  : 'Explore ' + entries.length + ' illustrated terms, with examples and sources.')))
+  return {
+    path,
+    place,
+    evolution,
+    learning,
+    agents,
+    studio,
+    landing,
+    comparison,
+    item,
+    group,
+    saved,
+    lab,
+    title,
+    description,
+  }
 }
 export type Page = ReturnType<typeof page>
 const normalize = (s: string) =>

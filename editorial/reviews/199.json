@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "6cf9259d4d3fe3ce42eab089563da7d2bcec0d437f29ed9e42b506772b69d6de",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "With sight and blockers fixed, a second patch opens around the right scout and reveals guards. Removal returns that ground to fog. This is a union without history or latency.",
+      "version": 1,
+      "fingerprint": "887e6b1a388b5b27aa741888032157c74418cd61b1629d2a1dfe64ceca436ba6",
+      "reviewed": "2026-12-28"
     }
   }
 }

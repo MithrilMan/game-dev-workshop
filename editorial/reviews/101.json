@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "cda3f0eaf1b31d62813fcaa8d1d0fe00626dff6fc5bbaf4f1b3444d0ba29cf0b",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "Stage 6 adds inverted piers. With skylight and emission fixed the waterline view clearly reflects the lighthouse and dock on one side. Removal leaves the sky and sun glint without reflected buildings. A reduced resolution mirror camera assumes a single plane.",
+      "version": 1,
+      "fingerprint": "654d482b8eed6ff68077d534eb6f9730a0f38517740e344e67b7d2b252b96704",
+      "reviewed": "2026-12-28"
     }
   }
 }

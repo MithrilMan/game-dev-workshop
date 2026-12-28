@@ -39,10 +39,10 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "At 320 and 1440 px the divider and three occlusion ranges reached both limits. Pillar proximity remained independently operable and the diagram reported seven hits. Spoken order remains untested.",
+      "reason": "Rechecked keyboard endpoints for the split, radius, strength, sample count and pillar position at 320 and 1440 pixels. The diagram reported seven hits. Spoken feedback remains unchecked.",
       "version": 1,
-      "fingerprint": "916fba8229b0ab34900c772ba6011adc3f2af2168e5e8bcad747419d853d8a99",
-      "reviewed": "2026-12-27"
+      "fingerprint": "eb5e819dde7d5fb958ebac51157228b212402a70a0f261847ba3bb65f77f5a50",
+      "reviewed": "2026-12-28"
     },
     "engine": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 2,
       "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "The base pair shows a dark seam around the bottom step and column feet. Removal lifts those seams under unchanged direct light. Known distances stand in for visibility samples.",
+      "version": 1,
+      "fingerprint": "e4031d6b07654c4686b8e642a2a3fd4c6cceebba22729766b7c0d9bbfba9e47c",
+      "reviewed": "2026-12-28"
     }
   }
 }

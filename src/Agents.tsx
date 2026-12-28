@@ -99,6 +99,13 @@ for source in lesson["furtherReading"]:
                 find candidates. Follow their <code>json</code> and <code>related</code> links. Check each{' '}
                 <code>limitation</code> against the game’s constraints.
               </p>
+              <p>
+                For a visual reference, open <a href={base + '/evolution/'}>Scene Evolution</a> or read the{' '}
+                <a href={base + '/api/scenes.json'}>scene index</a>. Follow a scene’s JSON link. Each stage
+                has a <code>compare</code> link you can show the player and a <code>method</code> explaining
+                the approximation. Check the supporting layers in <code>referenceIds</code> before adapting
+                it.
+              </p>
             </li>
             <li>
               <h3>Map the technique to the engine</h3>

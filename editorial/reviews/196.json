@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "00b0f58f68359d92fa93d316be1a32c709e5a3336b358936e7687ae2be100d52",
       "reviewed": "2026-12-27"
+    },
+    "evolution": {
+      "status": "verified",
+      "reason": "An irregular dark disk remains around the base of the crystal even as the beam moves. Removal exposes the tile seams again. A single procedural mark has no accumulated history.",
+      "version": 1,
+      "fingerprint": "dbef547b30ce2380ec254d5b654f026210f965c92c673e4552ab983673da79af",
+      "reviewed": "2026-12-28"
     }
   }
 }
