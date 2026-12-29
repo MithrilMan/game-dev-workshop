@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The market example separates occluder coverage from bounds of the hidden group. Thin windows and quick camera changes illustrate why conservative decisions matter.",
+      "reason": "The chapter distinguishes enlarging an opening from enlarging a wall. A stall bound and a windowed occluder show why conservative errors have opposite directions.",
       "version": 1,
-      "fingerprint": "d6dbfc5524fdec9c4111031344b871c4af55ff088ebfd7fceeb8dc6851292b61",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6d3fc490ecba3c53cd8232507547e537a14ee83cef276d9f918634ae13a3ba2e",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity’s Occlusion Culling documentation distinguishes hidden renderers inside the frustum from offscreen objects and explains its baked visibility approach. Epic’s draw-call guide gives the performance context.",
+      "reason": "Unity distinguishes frustum tests from excluding completely hidden renderers. LearnOpenGL explains the individual depth test and Epic describes costs of submitting geometry.",
       "version": 1,
-      "fingerprint": "2d15b5047dc89d4a3f8f2ad336a607f05042d47f600992d7d834f99f139e49b7",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a5b1d5f2ffb53cbcf6278dc5968b85b3e1de50e41dc89a4dc3e177d176b9ae8f",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,24 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At the initial eye position opening the wall changes one visible beacon to eleven. Moving the eye changes which rays reach the far side. Only one opaque barrier is considered.",
+      "reason": "At the initial eye, the smallest opening passes one beacon and the largest passes eleven. Moving the eye to opposite extremes exposes different sets of four through the fixed gap. The test assumes one opaque wall.",
       "version": 2,
-      "fingerprint": "4bd978fa109ec1d036a4b0650e7faa1ad735346bd99a9f111c82a8148612a92b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "396033f292248c564496999a3a7d651f9adc5f3f9fabae14b3489a9a36d6afaf",
+      "reviewed": "2026-12-29"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "The minimum slit kept a single beacon. Leaning changed which one. Opening the gate at that observer position kept nine. The checkpoint addresses partial overlap rather than center rejection.",
+      "version": 1,
+      "fingerprint": "e09c515a75ccb17fcf882edc071a1b104966ba82ff8cc8bd50ca2998f22bad7a",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With the eye centered, only the middle beacon clears a 5% opening. At 95% all eleven have a path through the same wall.",
+      "version": 1,
+      "fingerprint": "53e66b6077960ac759a8d4db625b7a0704a56ca058454c6dad3a8c09a1858bcc",
+      "reviewed": "2026-12-29"
     }
   }
 }

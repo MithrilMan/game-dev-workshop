@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The Emphasis control isolates contrast from area. A locked arch and a moving guard distinguish salience, urgency and affordance.",
+      "reason": "The locked door and lever call for different priorities as the task changes. Emphasis belongs to the drawing, while Arch light and Side lanterns compete over a fixed courtyard path in the study.",
       "version": 1,
-      "fingerprint": "4c951e3c0f8ed07bdca42963591d8e2c9bfb0c95f8394a754bcb46ca555ac14d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b8ebe3ab1733afa7495a6a476296c188192299f96464146a014dd5082cfb88e0",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Riot's hierarchy principle addresses which action should command attention. Valve's Value Gradient explains placement of contrast, and Xbox guideline 102 adds visibility checks against changing backgrounds.",
+      "reason": "Riot ties emphasis to gameplay importance, Valve uses value contrast to guide attention and Xbox guideline 102 addresses contrast against the background. The courtyard illustrates those choices without assigning a universal threshold.",
       "version": 1,
-      "fingerprint": "b1e036d8d551d10077262afd21de5563dfaa2fd926acc60ecc8daf65492a5330",
-      "reviewed": "2026-12-27"
+      "fingerprint": "75585a5a03076bf909decb008a051f73144a76036b86937903321828391fabb8",
+      "reviewed": "2026-12-29"
     },
     "engine": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Extinguishing the two competing doorways leaves one bright destination directly above the same walkway. No gaze measurement is implied.",
+      "version": 1,
+      "fingerprint": "62ea61a050a5cc2b679647cdc6754f3365a3a18d29f4942f023c7006437e65ae",
+      "reviewed": "2026-12-29"
     }
   }
 }

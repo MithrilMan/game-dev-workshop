@@ -6,9 +6,9 @@ The material supplies the bright lettering. A bloom pass can spread its image in
 
 ## Find the source of the brightness
 
-Adjust Glow on the lightning sign. Follow the edge of the symbol, then look a few bricks away. The halo spreads around the mark in the drawing while the wall retains its original pattern of light and dark. This is a diagram of a visible glow. A pool of light cast across an uneven wall would also respond to the orientation of each brick.
+Adjust Emission in the diagram. Follow the edge of the sign, then look at the wall. Only the symbol brightens. There is no bloom in this drawing. A pool of light cast across an uneven wall would also respond to the orientation of each brick.
 
-Open the material studio and increase Emission on the right. Rotate the light until the left piece presents its shadowed side. The right piece still contributes turquoise there. This experiment isolates the surface signal and omits the transport of that light to other objects.
+In the live temple, set Scene lights and Halo to zero. Raise Emission to find the cyan parts of the sword. Now increase Halo. Brightness spreads across neighboring pixels, even though no light travels from the gem to the guard in this experiment. Isolate shows the contribution before that spread.
 
 ## Give the cracks their own control
 

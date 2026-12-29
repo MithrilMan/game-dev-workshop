@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A 1024-pixel chain explains why filtered copies add roughly one third of the original storage. A tilted floor distinguishes level selection from directional filtering.",
+      "reason": "Forcing level five reveals why a floor needs local mip selection. The 1024-wide chain explains the additional texel count and grazing angles motivate directional filtering.",
       "version": 1,
-      "fingerprint": "e3ade00a92568a70d352e05204ce85882fc8788db953fcab56a5a5dc95d99903",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e85a1ceb99aa7b59b249afee66ddcfec44f663d20c909ec325a552271837ebb9",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL’s Mipmaps section describes successively smaller textures and filtering between levels. PBRT connects level selection to footprint dimensions. GPU Gems and Epic add cache and residency context.",
+      "reason": "LearnOpenGL describes successively smaller texture levels. PBRT selects filtered levels from texture differentials. Epic’s streamer gives the separate residency context.",
       "version": 1,
-      "fingerprint": "14898a11fadf0356d9d8c33f6a7affeb406364fca3ec508fe2fbb9cc3565f344",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a3b773188e7320d15c87bb4f27cd97fd2a5c69f29613244c5da97f9218bd6424",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The high forced mip blurs foreground tiles as well as the horizon. Increasing tilt compresses distant squares independently. This deliberately bypasses automatic level selection.",
+      "reason": "With level zero the near tiles retain their outlines and the far grid aliases. Level six loses even the near triangles. Tilt changes the density of distant rows independently. A single forced mip bypasses local selection.",
       "version": 2,
-      "fingerprint": "a4d02caab2a4829a0e8f11c208e80c36b82388f82711d9fa08e0ac2dbe71e67e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "fae129c3e649259e2d911964da0dc1df2840d7ffcf8fea2fd44b8858d82fc921",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With tilt held at 82%, level five softens the distant rows and erases the nearest triangles as well. The same mip is forced across the entire floor.",
+      "version": 1,
+      "fingerprint": "396f51b364d3f6e325eab983b9295692037a71adbb7956f7040a64b7a81d282c",
+      "reviewed": "2026-12-29"
     }
   }
 }

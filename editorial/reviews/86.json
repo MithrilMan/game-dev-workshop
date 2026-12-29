@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender's Wave Texture distortion hint describes centering and scaling a noise output before adding it to coordinates. The Noise Texture inputs explain how detail and scale change the displacement field.",
+      "reason": "Blender’s current Wave Texture documentation gives the coordinate displacement used for distortion. Its Noise Texture documentation explains the input vector and scale, supporting a distinction between changing lookup positions and adding brightness.",
       "version": 1,
-      "fingerprint": "b8894f46dff322311bb233c375cdf3334e589f0870b03f5a3521e7dc41c03b88",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d8cc5c538ad0056e2e1870540ba81dd25624cdf52e08358888e9f6747ab02809",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "f8a4752ef5b07cd1f4e4a723c51cd322304e6e20e63e9a94b1f5539b3eedf935",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At field scale 4 the straight white vein developed tight bends with a maximum per-axis shift of 10.5% of slab width. Its rectangular boundary remained fixed, identifying a coordinate warp.",
+      "version": 1,
+      "fingerprint": "fecc00359979cf6a2725862dc4c8c31fbebf4b55c11329c129f31334cbfa69e8",
+      "reviewed": "2026-12-29"
     }
   }
 }

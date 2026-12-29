@@ -29,6 +29,13 @@ for (const course of paths) {
     if ('id' in stage) {
       const entry = entries[stage.id - 1]
       assert.equal(stage.title, entry.title)
+      assert.ok(existsSync('dist/learn/' + stage.id + '.webp'), 'Missing Learn recording ' + stage.id)
+      const presets = stage.experiment.presets
+      assert.ok(presets.length >= 2 && new Set(presets.map((p) => p.url)).size === presets.length, url)
+      for (const preset of presets) {
+        const setup = new URL(preset.url, 'https://localhost')
+        assert.ok(setup.pathname === url && setup.hash, preset.url)
+      }
       assert.ok(stage.json.endsWith(base + '/api' + entry.path.slice(base.length, -1) + '.json'))
     }
   }
@@ -41,7 +48,9 @@ let videoCount = 0
 let links = 0
 for (const { path } of [
   ...[...entries, ...groups].map((t) => ({ path: t.path.slice(base.length) })),
-  ...readdirSync('dist/compare').map((slug) => ({ path: '/compare/' + slug + '/' })),
+  ...readdirSync('dist/compare').map((slug) => ({
+    path: '/compare/' + slug + '/',
+  })),
   { path: '/' },
   { path: '/browse/' },
   { path: '/demo/' },
@@ -64,6 +73,14 @@ for (const { path } of [
     )
     assert.ok(html.includes('class="lab"') || html.includes('class="diagram"'), path)
     const data = JSON.parse(readFileSync('dist/api' + path.slice(0, -1) + '.json', 'utf8'))
+    // Each article owns a comparison, including the illustrated Canvas studies.
+    const { presets, watch, check, method } = data.practice
+    assert.ok(data.coverage.embedded && watch && method && check.question && check.reason, path)
+    assert.ok(presets.length >= 2 && new Set(presets.map((p) => p.url)).size === presets.length, path)
+    assert.ok(
+      presets.every((p) => p.url.startsWith(data.url + '#')),
+      path,
+    )
     const lessons = JSON.parse(
       html.match(/<script id="lessons" type="application\/json">([^<]+)<\/script>/)?.[1] ?? '{}',
     )
@@ -127,7 +144,9 @@ console.log(
 const server = serve()
 await once(server, 'listening')
 const origin = 'http://127.0.0.1:' + server.address().port
-const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL || 'chrome' })
+const browser = await chromium.launch({
+  channel: process.env.BROWSER_CHANNEL || 'chrome',
+})
 try {
   const context = await browser.newContext({
     viewport: { width: 1366, height: 850 },
@@ -309,7 +328,7 @@ try {
   assert.equal(await p.locator('.entry').count(), videoCount)
   await snap('collection')
   await go('/demo/')
-  assert.equal(await p.locator('.entry').count(), new Set([...labs, ...studies, ...studio]).size)
+  assert.equal(await p.locator('.entry').count(), entries.length)
   await button('Temple scenes').click()
   assert.equal(await p.locator('.entry').count(), studio.length)
   await button('3D studies').click()

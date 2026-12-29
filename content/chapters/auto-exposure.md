@@ -12,6 +12,6 @@ Two pictures can have the same histogram and put the exit in very different plac
 
 ## The time after the camera stops
 
-Move Adaptation time in the illustration. The window and the interior change together as the exposure approaches a new setting. Watch how long it takes before you would feel comfortable steering around an obstacle in the room.
+In the driving study raise Tunnel cover and leave it fixed. Advance Adaptation time. The meter samples 24 locations and applies one gain to the whole frame. Watch for the moment you can read the lane markings, then look back at the exit. In the room illustration, the window and crate share the same trade-off.
 
 For a practical test, stop at the entrance and wait for the image to settle. If the final image remains too dark, examine the chosen target and allowed range first. If it eventually looks right but the road stays unreadable during the first turn, investigate the speed of adaptation. A faster response also makes short flashes more likely to produce visible pumping.

@@ -10,6 +10,8 @@ Take a square made of two triangles sharing an edge. Six triangle corners refer 
 
 Look at two neighboring colors in the diagram. A vertex on their shared boundary can appear in both local lists. Splitting the surface into very small patches may increase the proportion of boundary vertices. Grouping triangles that rarely share an edge can also waste the opportunity to reuse work within a patch.
 
+At 50% Clip position in the strip study, fifteen panels lie on the visible side. Groups of ten force the middle batch to survive. Its five extra panels account for the ten triangles marked beyond the cut. The strip shows the cost of coarse rejection without measuring vertex reuse.
+
 ## Can the entire palm face away?
 
 On the broad palm of a statue, many triangles can point in similar directions. A renderer can bound that range of directions and, for suitable one-sided surfaces, reject the whole group when every triangle faces away. A curved group wrapping around the thumb may contain triangles pointing in opposite directions, making that decision much harder.

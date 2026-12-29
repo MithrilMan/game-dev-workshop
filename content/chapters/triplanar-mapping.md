@@ -6,7 +6,7 @@ The surface normal controls how much each projection contributes. A diagonal fac
 
 ## Color the three projections
 
-Imagine replacing the sand with red from above and green and blue from the sides. A level terrace becomes red. As the ground turns into a wall, red gives way to one of the side colors. A corner tilted equally towards all three axes can receive equal shares. This diagnostic view shows where the texture samples overlap.
+On the live block, gold identifies the projection from above. Teal and violet mark the two side projections. As a terrace turns into a cliff, the top color gives way to one of the side colors. A corner tilted equally towards all three axes can receive equal shares. This diagnostic view shows where the texture samples overlap.
 
 A typical blend takes the magnitudes of the normal’s three components and divides each weight by the sum. The weights then add up to one. That last step matters. If each projection displays the same gray, an angled slope should keep that gray instead of brightening wherever multiple projections contribute.
 

@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At 5 km and zero aerosols the recombined disk is nearly white. By 380 km blue transmission rounds to zero while red retains 11%. Gray aerosol extinction dims the disk further. The bands trace direct light only and exclude light scattered back into view.",
+      "reason": "Extending the direct path from 5 to 380 km reduced the blue readout from 83.9% to displayed 0.0%. Aerosols dimmed every channel at fixed distance. No sky radiance is added.",
       "version": 2,
-      "fingerprint": "ce70455cfbea621c65377d5de4b10b05926c94310704eb713465e18966a69427",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7b528c994cef79dd4e01b84f87fc24385f88e054502f4364f329138f6d0ef20b",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 8 km direct blue transmission is 75.9 percent. At 210 km it is 0.1 percent and the disk turns amber. No redirected skylight is included.",
+      "version": 1,
+      "fingerprint": "227952a4377138caf2b7eef1850e3f64f332d1d249d29d33a28bb9cd8f765b0f",
+      "reviewed": "2026-12-29"
     }
   }
 }

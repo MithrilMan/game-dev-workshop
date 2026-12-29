@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The less selective threshold adds short edge marks across the stairs and foliage to the strong depth breaks already visible around the sword.",
+      "version": 1,
+      "fingerprint": "0f4c074c8a6d22f59f0b4a2c126f32b45c0e9278d6ad4ea96854e9ff5afc2542",
+      "reviewed": "2026-12-29"
     }
   }
 }

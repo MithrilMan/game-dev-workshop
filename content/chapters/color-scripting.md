@@ -6,7 +6,7 @@ For a branching level, lay out the approach from both routes. If the inn loses i
 
 ## Find the smallest change that carries a beat
 
-Move Palette shift across its range. The horizon and trees give you fixed landmarks, so you can judge what happens to the mood independently of staging. Pick a version for the last quiet moment before a confrontation. Now choose a version for the first sign of danger. How far apart do they need to be?
+In the paired illustration, move Palette shift across its range. The horizon and trees give you fixed landmarks, so you can judge what happens to the mood independently of staging. Pick a version for the last quiet moment before a confrontation. Now choose a version for the first sign of danger. How far apart do they need to be?
 
 An abrupt change can suggest an event such as a flare going up. A gradual change along the same route can suggest evening arriving. A strip of thumbnails records the destinations. Adding a note about the length of the walk between them gives the lighting artist a way to judge the pace.
 

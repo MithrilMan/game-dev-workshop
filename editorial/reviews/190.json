@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Relates the authored cut density to structural scale and separates available pieces from release, interior materials and traversability.",
+      "reason": "Piece separation now follows four existing seams rather than an absent marked point. Designing smaller chunks near a puncture is a separate production decision with collision costs.",
       "version": 1,
-      "fingerprint": "0e534237be6f8433a0bec7e59589f99a89ac81c04904332fb6469ee1596332c0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "2c63474d572accde963944b7a2fdc3117c40dc351eedf855897eee79b338843c",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Destruction Overview describes constructing simulation assets from pre-fractured geometry and constraints. The clustering guide shows how fracture levels organize that prepared geometry.",
+      "reason": "Epic’s Destruction Overview separates authoring fractures from runtime connections. Clustering Fractured Geometry describes hierarchy editing and purely decorative embedded pieces. The diagram’s four sections are prepared cuts.",
       "version": 1,
-      "fingerprint": "6df99a76718a6914a86a34eb864380c65fca828891d42dc471d35851b6d23b94",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5055cd78b0fa432d154d069bd68a8913f6c787fd293a50bd869505e353927445",
+      "reviewed": "2026-12-29"
     },
     "study": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "9d2692ae2a37a387c65dc0af4105f03db6809879b82d2f8d07f64d417691bfbc",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The angled wall opens along the same slanted edges while the count stays at 24 blocks. Exposed side faces belong to pre-cut pieces.",
+      "version": 1,
+      "fingerprint": "165beb000ab33f3f50d35bbb1ea749c07d807df91554c4473d451925e351b49e",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The rock and road examples separate producers, readers and cached pages. A bridge over a stream shows why a projected texture cannot preserve arbitrary depth layers.",
+      "reason": "The tire track separates the stamp path from page availability. The rock and bridge examples explain projection limits and why writer selection matters.",
       "version": 1,
-      "fingerprint": "66ea570108443d7fbfd6bb7f4507677de1361209c8782658025a681770fa0aa2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c647d1e87d7959b62e2257026f0d57266cbd8a7efd41e48d1cbba6c0d5d85940",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Virtual Texturing overview separates runtime generation from streaming existing data. Runtime Virtual Texturing explains on-demand GPU texels and cached shading data used for landscape blending.",
+      "reason": "Epic’s Runtime Virtual Texturing guide describes on-demand GPU texels and cached landscape shading. Its virtual texturing overview separates generation from streaming.",
       "version": 1,
-      "fingerprint": "e58ecca4d2a8ad48cfe60950b82060bb8bd824816db0ab2813675e159b68f048",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0ed969ab23baddf5f34661afa2d8751bc3a38677e73a80932ff27707fdc054e5",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "With no resident pages the ground has no stamp. Loading pages reveals two rows of tire marks around the movable track. The procedural mask represents residency without feedback latency.",
+      "reason": "Zero resident pages hides the entire track and sixteen reveal both rows of marks. Moving the gold marker shifts the track and loaded region together. The display gates a procedural stamp on page availability.",
       "version": 2,
-      "fingerprint": "b27205547d4806395ea1853af3105d88c892884fa6945677aafc1ba9d22576ce",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d10fff543e8073d070d5e9eb7a378a9b986b7c312fad09b3d1df6979fddf2666",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Two pages display only part of the track below the marker. At sixteen pages both curved rows continue across the grid at the same position. The mask omits update delay.",
+      "version": 1,
+      "fingerprint": "f9be65e0214f219ac5297aa2e6de07249fd1efbf88a22403a2ab76565edbe1f1",
+      "reviewed": "2026-12-29"
     }
   }
 }

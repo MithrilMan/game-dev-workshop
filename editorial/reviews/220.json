@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The blade-count comparison links a single defocused light to the aperture and explains how overlapping points change the character of a blurred background.",
+      "reason": "The two rows connect the iris outline to defocus. A portrait against foliage then distinguishes outline from brightness within each highlight.",
       "version": 1,
-      "fingerprint": "36daacb89a3a38d88c3e0713c9d5bc4a6137a25dde5892bb4ef1752072a1f25d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "941d74ad34f489615c89322bc73b224ab073f6f520adad98a54e95b8725ddffc",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "The Number of Diaphragm Blades section in Cinematic DOF explicitly links the iris to bokeh geometry. Epic’s depth-of-field overview establishes why the light points are out of focus in the first place.",
+      "reason": "Epic’s post-process overview explains defocus. The diaphragm and blade discussion in Cinematic Depth of Field grounds the aperture shape comparison.",
       "version": 1,
-      "fingerprint": "5dbe66cbc7c9b7bb988bfc5a30030347b713c6cb78f017f7757810750b1132a2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "bb754a683a673364751be5829a0d959964fa6386067f65d7c3f8195ed50e2b5c",
+      "reviewed": "2026-12-29"
     },
     "engine": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 4 m focus three blue triangles become nearly circular twelve-sided shapes. The lower amber points remain small in both isolated views.",
+      "version": 1,
+      "fingerprint": "1ec06c6347f1ffb752eaa9877390249944d299fe4c5288c8d21afdceab7aad04",
+      "reviewed": "2026-12-29"
     }
   }
 }

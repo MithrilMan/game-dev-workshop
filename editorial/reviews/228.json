@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The radial-offset experiment separates apparent fringe width from source pigmentation. The account distinguishes lateral aberration from wavelength-dependent focus.",
+      "reason": "The grid uses Fringe while the image comparison uses Offset. A uniform patch and a high-contrast edge distinguish the sampling shift from edge content and axial blur.",
       "version": 1,
-      "fingerprint": "27b0125a0b4179f287383c3e6459af104360ccbdf4bf20e28b4441cdf00da055",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e47e1819723984bbd23226d41cbbb348a404242183480d6f75393ac1e74701ca",
+      "reviewed": "2026-12-29"
     },
     "interaction": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Chromatic Aberration controls describe color separation and a start offset. Blender’s node inputs distinguish direct channel offsets, scaling and radial dispersion.",
+      "reason": "Epic’s Chromatic Aberration section describes channel separation. Blender’s Chromatic Aberration node relates dispersion to colored fringes at high-contrast edges.",
       "version": 1,
-      "fingerprint": "d67002973191c00cb1925f9f14547d5ae18f3f89d0862d175165d4b7187cce34",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b229133605d3beb43ea0e5579e26228834044df0cb33640f90c0b1bd7b50d6c5",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 1,
       "fingerprint": "5959620a4820c2a55cc00aff19c298ee31ce4331a37a04e13f1c80060ba771ea",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At zero curvature the white grid separates into distinct red, green and blue lines most strongly near the corners. The central crossing remains aligned.",
+      "version": 1,
+      "fingerprint": "2b9fcec2d51a32c0034c6d708ff8ebf3933ee596436baa6c6f81761b116ddeb0",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -8,7 +8,7 @@ A small cube needs little storage but may struggle with steep changes between ne
 
 Imagine a table in which each stored output equals the input at that location. A sample halfway between two neighboring grid points also returns the original color when interpolated correctly. This identity table is a useful first test. If applying it changes a gray ramp, inspect the encoding and the way the table is sampled before blaming an artistic grade.
 
-Follow a single square in the diagram as Grade amount changes. The same position in the two palettes represents the same input. A complete three-dimensional table can contain many slices like these, each corresponding to another value of the remaining channel.
+Follow a single square in the diagram as Grade amount changes. The same position in the two palettes represents the same input. A complete three-dimensional table can contain many slices like these, each corresponding to another value of the remaining channel. In the road study, try two and fourteen steps per axis at full Grade mix. Those settings store 8 and 2,744 colors respectively. Inspect the sunset between the samples. A tiny table can still produce a smooth gradient while getting its hue wrong.
 
 ## When three curves are not enough
 

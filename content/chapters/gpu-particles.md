@@ -6,7 +6,7 @@ A particle is a small record. It can hold a birth time, position, velocity, size
 
 ## Predict the size of the shower
 
-Set emission to 200 sparks per second and lifetime to 1,000 milliseconds. Once the stream settles, approximately 200 sparks should be alive. Check the estimate in the corner of the lab. Double the lifetime and you expect about 400. Now halve the emission. You are back near 200, but the plume looks different. Fewer sparks leave the source each second and older ones have time to travel farther.
+Set Birth rate to 200 sparks per second and Lifetime to 1 second in the temple. The stream includes births before the clock starts, so you can count about 200 active sparks even while paused. Double the lifetime and you expect about 400. Now halve the emission. You are back near 200, but the plume looks different. Fewer sparks leave the source each second and older ones have time to travel farther.
 
 That estimate assumes continuous emission, a fixed lifetime and no early death. A single explosion is a burst, so the number alive follows the burst schedule. A configured particle cap can also cut the stream short.
 
@@ -16,6 +16,8 @@ Imagine replacing tiny sparks with large translucent smoke cards. Even with fewe
 
 For a collision that has to change a score or damage a player, decide where the authoritative state lives. A CPU-side event can trigger the visual shower without waiting for thousands of particle positions to come back from the graphics device.
 
-## What this lab demonstrates
+## Where the spark positions come from
 
-The browser example runs a deterministic two-dimensional calculation on the CPU. You can inspect emission, aging and the distribution of sparks while paused. The illustration shows how the effect reads. Neither view benchmarks a GPU or the performance of a particular engine.
+In the temple the CPU supplies a clock, the number of live sparks and shared settings. The GPU’s vertex shader works out each spark’s age and position from its birth order and a repeatable seed. Pause the stream and reverse Wind. An older spark two seconds into flight shifts twice as far as one a second old. No spark needs to know where its neighbor was last frame.
+
+That shortcut has a cost. A collision that permanently changes a spark’s path would require a way to store or reconstruct what happened. Open the separate Effect lab to see a two-dimensional CPU calculation with floor bounces. Its Lifetime uses milliseconds, so 1,000 ms corresponds to one second in the temple. The two examples use different motion models and cannot establish a CPU versus GPU speed ratio.

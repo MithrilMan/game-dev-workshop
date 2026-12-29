@@ -14,4 +14,6 @@ A preliminary depth pass can find the board’s distance with little material wo
 
 Replace the board with a metal grille represented by a rectangle and a cutout texture. Writing the entire rectangle into the depth buffer would hide the books visible through the gaps. The early pass must know where the holes are, which may require fetching a texture after all.
 
-Compare a crowded aisle with an empty room while keeping the camera resolution fixed. The useful measurement is the combined time of the preliminary draw and the later shading. A faster color pass alone leaves the cost of the new work unaccounted for.
+In the temple comparison, the solid depth draw hides lines behind the steps. Push Depth offset negative and even the front edges can disappear. The line geometry is unchanged. The test is now comparing those lines with depth written slightly too close to the camera.
+
+For a performance test, compare a crowded aisle with an empty room while keeping the camera resolution fixed. The useful measurement is the combined time of the preliminary draw and the later shading. A faster color pass alone leaves the cost of the new work unaccounted for.

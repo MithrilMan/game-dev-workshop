@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "fa4e03c090f09134f75f27ccb95a4af8b37e7630b2aeb49a01bd3ca79afc7e0b",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Raising the layer obscures the steps and base while the crown remains legible. The reference level shifts without moving the observer.",
+      "version": 1,
+      "fingerprint": "faf8fdcf920fb8579a8cdd1eff926388cff80849933e288e6f7a3b19a0e5e631",
+      "reviewed": "2026-12-29"
     }
   }
 }

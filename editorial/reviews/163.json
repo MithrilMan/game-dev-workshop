@@ -39,10 +39,24 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At frame 8, increasing wind-up draws the gold ball away from its target. Frames 12, 13 and 14 show the forward hand, release and first airborne pose. The endpoint stays fixed because the flight is keyed independently of the wind-up.",
+      "reason": "The ball starts above the shoulder and ends at the far target. At the default frame seven the wind-up limits move the ball from above the head to behind it while the dotted arc stays fixed. The release trajectory is prescribed.",
       "version": 2,
-      "fingerprint": "557d21ef749b65c966e9ebac0acde2d8247b8bde5d1a8b43da14a977d5fccdc7",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a379cd4aebacb4e610d6aa79741e768304de045e8bbf123e507660129119ae5d",
+      "reviewed": "2026-12-29"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "At frame 8 the loaded hand moved behind the head. Release remained at 13 and the ball followed the same arc. The exercise distinguishes stronger anticipation from extra reaction time.",
+      "version": 1,
+      "fingerprint": "8c8253fba0866c2d610fe81f7133c2ce4eb1e4e61cfa9bdcff33d4f633cc5f0d",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "On frame eight the deep wind-up carries the ball behind the shoulder. The dotted path still ends at the same target because the release and flight are keyed separately.",
+      "version": 1,
+      "fingerprint": "109ae2906a0a084ec58832880095dc2a7e5c7cda94fbf87850caa68f41b9f5b6",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A four-pixel cockpit example separates coverage from shading frequency. A turning camera tests the boundary of the rate map and explains limited savings.",
+      "reason": "The needle example distinguishes material evaluation from geometric coverage. The moving band explicitly simulates local rates by resampling an image.",
       "version": 1,
-      "fingerprint": "c92babb11dde46aba7ec91a91557c4b5456e03ded300f941a153858e8921a870",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3537ea299c527ce8d55f387e4e395293818e741b5a7ff114824c838274bc3ed1",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Microsoft’s VRS overview explains the relationship between shading rate and pixel coverage. Its Direct3D 12 example lets the reader vary rates independently across scene, refraction and postprocessing passes.",
+      "reason": "Microsoft’s VRS overview and Direct3D 12 sample explain sharing a shading result over a group of pixels and varying work within an image.",
       "version": 1,
-      "fingerprint": "fe4209b5c8e48f7f536a5216b85780df519ea5715caafbeed50a342b78b2e14e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3f0a0a576fdd7bb5cc15baee70348ba49c5b96f7c752fbb4ae443e746eafdd8d",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Increasing the peripheral rate makes large blocks outside the cyan boundaries. Moving the band restores fine road markings under it. The image is resampled without hardware shading-rate control.",
+      "reason": "Outside the cyan bars, spacing one shows much finer road detail than spacing six. Moving the focus to either end leaves a sharp roadside strip while the car stays centered and coarse. The shader samples a finished image.",
       "version": 2,
-      "fingerprint": "71d1fcf7b23fa1cde1135f10bbd79a16c50a36a8895af3e0a7cacf937c66a504",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6794e5575f440c6bb817718d34d47ef06e9fa7687a3652ae202475427007f893",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Moving the detail band left makes the plate blocky but restores sharp roadside stripes inside the band. The output remains fixed and no hardware shading-rate mode is requested.",
+      "version": 1,
+      "fingerprint": "2f427e21ffc16a1a8cfc3066f9d1dbb2c817666a85da4b9b3338ad309b9239ad",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A four-frame count makes jitter concrete. The cable and switching sign show separate reasons to reject old visibility and old shading.",
+      "reason": "A four-sample cable predicts fractional coverage. Zero history weight isolates whether the samples contribute, and a switched sign explains stale color at a valid position.",
       "version": 1,
-      "fingerprint": "fa760a07532d0f14aeb86bd05b95c666a49453ab921deee91fd9f298874468dc",
-      "reviewed": "2026-12-27"
+      "fingerprint": "35be598d7c5efa6d4691b07ff71df0c111f7b0ceec887f4474a4e81f94bb7c16",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Microsoft’s TAA sample links subpixel jitter to temporal accumulation and velocity handling. Epic’s TSR disocclusion discussion explains when history can no longer be trusted. Unity contrasts the spatial alternatives.",
+      "reason": "Microsoft’s TAA example separates sample jitter, history and motion. Epic’s TSR documentation addresses disocclusion and Unity contrasts temporal and spatial processing.",
       "version": 1,
-      "fingerprint": "46ff71d4cfd8371ab38e5cc121cd5babd8adbbf251445326ef2490a4a93549a5",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5f9ae041e66791d1ec16bd45f3334d4d5a75157a08eade32aa352ee8c1bb56da",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,24 @@
     },
     "study": {
       "status": "verified",
-      "reason": "With one frame or zero history the two wings match. More phases mix intermediate shades into fixed right-hand cells. The static jitter sequence does not test motion reprojection.",
+      "reason": "At one phase the wings match. Twelve displaced phases introduce mixed edge cells only on the right. Zero history weight restores hard steps and full weight exposes the averaged pattern. The wing never moves.",
       "version": 2,
-      "fingerprint": "1fc3ece5937b274258184da8a54a4d6db05b9b315b50162cd63bc1032c3d23d4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d733bd43de5d02b4db99d3482ec89601407209fc46ac06ebfd3898a46090a9e1",
+      "reviewed": "2026-12-29"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "The stripe stayed stepped with zero history or one jitter phase. Twelve phases at 90 percent softened the right edge while the reference held. The checkpoint asks why unseen background cannot reuse fence history.",
+      "version": 1,
+      "fingerprint": "677d8b22355d9fbe4f88d5d19ed052e41ce8d34a8a3d0a6d4fca719c529c313b",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "One jittered phase gives matching staircases. At twelve phases and full weight the right cells show intermediate coverage along the stripe. The shape stays still.",
+      "version": 1,
+      "fingerprint": "eb7484e22a2c01395ed4459c4143a12d64d427f8ce9d77e50e0055fa37ec025b",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "dd01cb1e1972241f67a1447ff8f0192219216e5c06037465426ec48354db0302",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Thread-scale marks appear within and outside the large red diamond while its gold trim stays aligned. The study distinguishes weave detail from a change of print scale.",
+      "version": 1,
+      "fingerprint": "53b2753e570c1f445c7f527ffbee91441fcc5a1a48e59e97f7e1797a270e3436",
+      "reviewed": "2026-12-29"
     }
   }
 }

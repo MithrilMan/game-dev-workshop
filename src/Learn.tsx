@@ -1,3 +1,4 @@
+import { Finale } from './learn/Finale'
 import { useEffect, useState } from 'react'
 import {
   ArrowLeft,
@@ -13,9 +14,7 @@ import {
 } from 'lucide-react'
 import { base, preference, remember, term, type Page } from './catalog'
 import { paths, learningPath, type LearningPath } from './learning'
-import { Bench } from './labs/Bench'
-import { Studio } from './temple/Studio'
-import { findExperiment } from './temple/experiments'
+import { Decision, GuidedLab } from './learn/GuidedLab'
 
 function savedIds(course: LearningPath) {
   const ids = new Set(
@@ -105,7 +104,6 @@ function Course({
   const stage = stages[index]
   const next = stages[index + 1]
   const remaining = stages.find((s) => !ids.includes(s.id))
-  const experiment = stage && findExperiment(stage.id)
   const count = stages.length
   const [reset, askReset] = useState(false)
   const crumbs = (
@@ -145,7 +143,7 @@ function Course({
                     </span>
                     <div>
                       <strong>{term(s.id).title}</strong>
-                      <p>{s.why}</p>
+                      <p>{s.question}</p>
                     </div>
                     <ChevronRight />
                   </a>
@@ -178,13 +176,14 @@ function Course({
                   Reset this path
                 </button>
               ))}
-            <h2>
+            <a className="lessonLink" href="#challenge">
               <Flag />
-              Final challenge
-            </h2>
-            <p>{course.challenge}</p>
+              Try the final challenge
+              <ArrowRight />
+            </a>
           </div>
         </div>
+        <Finale course={course} />
       </div>
     )
   const topic = term(stage.id)
@@ -220,6 +219,7 @@ function Course({
           <div className="courseMeta">
             Step {index + 1} of {count}
           </div>
+          <h2 className="lessonQuestion">{stage.question}</h2>
           <p>{stage.why}</p>
           <div className="exercise">
             <h2>
@@ -229,13 +229,7 @@ function Course({
             <p>{stage.exercise}</p>
           </div>
         </div>
-        <div className="lessonPlay" id="playground">
-          {experiment ? (
-            <Studio topic={topic.id} key={topic.id} embedded={experiment} notify={notify} />
-          ) : (
-            <Bench id={topic.id} />
-          )}
-        </div>
+        <GuidedLab key={stage.id} stage={stage} notify={notify} />
         <div className="stepFollow">
           <details>
             <summary>
@@ -245,6 +239,20 @@ function Course({
             </summary>
             <p>{stage.result}</p>
           </details>
+          <section className="reasoning">
+            <h2>How it works</h2>
+            <p>{stage.explanation}</p>
+            <p>{stage.application}</p>
+          </section>
+          <h2 className="quizHeading">Test your intuition</h2>
+          <Decision key={stage.id} check={stage.check} seed={stage.id} />
+          <aside className="labReading">
+            <h2>Read further</h2>
+            <a href={stage.reading.url} target="_blank" rel="noopener noreferrer">
+              {stage.reading.title} ↗
+            </a>
+            <p>{stage.source}</p>
+          </aside>
           <a className="lessonLink" href={topic.path}>
             <BookOpen />
             Full lesson and sources <ArrowRight />
@@ -257,11 +265,11 @@ function Course({
             >
               <ArrowLeft />
             </a>
-            <a className="pathAction" href={target?.url ?? course.url} onClick={complete}>
+            <a className="pathAction" href={target?.url ?? course.url + '#challenge'} onClick={complete}>
               {!target
                 ? ids.includes(stage.id)
-                  ? 'Path summary'
-                  : 'Finish path'
+                  ? 'Final challenge'
+                  : 'Finish and try challenge'
                 : target !== next
                   ? 'Next unfinished step'
                   : ids.includes(stage.id)

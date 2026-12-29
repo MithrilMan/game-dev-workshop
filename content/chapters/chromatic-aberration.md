@@ -6,7 +6,7 @@ Inspect the same railing at the center and corner. A radial model keeps the midd
 
 ## Find the color that was never painted
 
-Set Offset to zero and slide the divider across a bright stone edge against dark foliage. Increase the offset, then return the divider to that edge. One channel may now sample a bright stone pixel while another samples a much darker leaf. Combining those values produces a colored line even if the original edge was perfectly neutral.
+In the live grid, set Curvature to zero so that Fringe isolates the channel shift. In the separate stone image comparison, set Offset to zero and slide the divider across a bright stone edge against dark foliage. Increase the offset, then return the divider to that edge. One channel may now sample a bright stone pixel while another samples a much darker leaf. Combining those values produces a colored line even if the original edge was perfectly neutral.
 
 Find a broad patch of almost uniform stone at the same distance from the center. The sample positions still differ, but each retrieves a similar value. Little color separation appears. This is why a delicate railing can reveal the effect more clearly than a smooth sky filling an entire corner.
 

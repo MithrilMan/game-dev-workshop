@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Uses an empty sphere to justify step length and compares equal clearances at different distances before discussing grid error.",
+      "reason": "The empty-sphere example explains safe progress. The gold live path answers one visibility question and the ring analogy explains the extra estimate for partial light.",
       "version": 1,
-      "fingerprint": "505c507cb98d2349ff891c056f896f8f974adc44ee0dbe62412d91fc11bccaec",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0a25c660d28485f1d4d6190c32908cdaffc4d7fecff514dbe49601e15f151842",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Mesh Distance Fields defines the clearance used to advance a trace. Distance Field Soft Shadows applies it to visibility queries from the receiving point toward a source.",
+      "reason": "Epic’s Mesh Distance Fields describes sphere tracing through known empty space. Distance Field Soft Shadows explains the extra nearest-approach cone estimate beyond the single path shown here.",
       "version": 1,
-      "fingerprint": "8cbea184c0931971acda974f45d61f1022367bb523e915eb98fedbd388d9849e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c1f71f43d59e867e4a214d2f904341f17bafdc89b90f7d18c52e7650c46cdcc8",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "57f77560b4647a62e8984a361a729d48c499622e6cdddfaa1ce30c6fd239d73b",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At a 9° slope the clear line reaches the lamp in five steps. The lower sphere blocks it after three steps, with a dashed remainder. The question uses the circle as a safe step bound.",
+      "version": 1,
+      "fingerprint": "9af7baf08691ae4a8f528f889770549901a56257ed336c44fc394f1cdb469a18",
+      "reviewed": "2026-12-29"
     }
   }
 }

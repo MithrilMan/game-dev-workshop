@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "ca190d234d6dc611bcb73d72e2c7aeb2af02711a61f5fd027f668ae8ed27e24d",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 200 cm probe spacing the bar moved from equal weights to 93% gold near the right probe. The links changed width while both probe colors stayed fixed. The receiver uses one tint.",
+      "version": 1,
+      "fingerprint": "b4f8b4c1f018996a83024c2634aedac6cacac9c7fe494502b394814c1b28c748",
+      "reviewed": "2026-12-29"
     }
   }
 }

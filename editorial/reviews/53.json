@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "db25e915e2332f325aac32ea208392b5bd7f7d2996a0b4c2f906865ca295934f",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Separate white highlights on the round gold head become a directional band on the right. The other pawn retains its round reflections.",
+      "version": 1,
+      "fingerprint": "d4d2c0a9f4a77edbaf0639e51431db6335fae7af90f0e52d4e7af6b363bb0444",
+      "reviewed": "2026-12-29"
     }
   }
 }

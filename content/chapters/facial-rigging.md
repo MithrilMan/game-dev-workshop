@@ -2,7 +2,9 @@
 
 To say a word, a character may rotate the jaw, close the lips, raise one cheek and keep the eyes focused on another actor. A facial rig maps those intentions to joints, shape weights and other deformations. One control may coordinate several changes that should normally travel together.
 
-Try closing the lips with the jaw partly open, then smile on only one side. These combinations reveal whether controls can move independently where expression demands it. Examine the corners of the mouth and eyelids for gaps or intersections throughout the motion.
+The live mask gives you a jaw and a curl shared by both corners. Try to make a one-sided smile. No combination of those two sliders will get you there. Adding a separate left and right influence would give the animator that choice.
+
+On a full facial rig, try closing the lips with the jaw partly open, then smile on only one side. These combinations reveal whether controls can move independently where expression demands it. Examine the corners of the mouth and eyelids for gaps or intersections throughout the motion.
 
 ## Keep a blink out of the smile
 

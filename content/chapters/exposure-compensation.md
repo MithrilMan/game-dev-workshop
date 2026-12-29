@@ -8,7 +8,9 @@ Look at the snow and the sky together. A highlight-compressing curve may show a 
 
 Take two neighboring pixels on pale marble. Suppose their linear values are 0.6 and 0.8 on a scale where the image clips at one. With a one-stop increase, their values become 1.2 and 1.6 before clipping. Both reach the same displayed white. A darker pair starting at 0.1 and 0.2 reaches 0.2 and 0.4, leaving a visible difference.
 
-Move Exposure between zero and plus one in the lab. Drag the divider over the stone first and then the shaded foliage. This filter starts with an existing image, converts the stored colors to linear values and clips after multiplication. Lowering exposure here cannot recover the sky detail that was lost when the original image was made.
+In the live temple, switch to Isolate and raise Exposure from zero to +1 EV. The new white areas mark pixels where all three exposed channels reach at least one before the curve. A floating-point target can still hold their differences.
+
+In the separate image comparison, drag the divider over the stone first and then the shaded foliage. That filter starts with an existing image, converts the stored colors to linear values and clips after multiplication. Lowering exposure here cannot recover the sky detail that was lost when the original image was made.
 
 ## A bias can follow the meter
 

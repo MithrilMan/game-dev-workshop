@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At Y = 14 cm the straight arm meets X = 147 cm on the dotted arc. At 148 cm it reports a 1 cm miss. Moving the handle above and below that line bends the same pair of links on one chosen elbow branch.",
+      "reason": "The vertical extremes move the handle below and above the shoulder while preserving contact at X = 95 cm. At the far right the arm straightens with 126 cm left at the default height. The solver follows one elbow branch.",
       "version": 2,
-      "fingerprint": "07bbd278b18c40fce7fbcada69d6263751a2cc80412b9e7fbdab2bb68ad5bc8b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0e0379162266087f20534335441353f3fa97898fbe099789dbae4917bfd2763c",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At a fixed 14 cm height the elbow bends to reach X = 100 cm. At 205 cm the links straighten with 58 cm left to the crosshair, exposing the sum-of-lengths limit.",
+      "version": 1,
+      "fingerprint": "e895177929ff3a92936aaf9ceb0b4a19fde35143c474deab81cc74f6f786e258",
+      "reviewed": "2026-12-29"
     }
   }
 }

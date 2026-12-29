@@ -8,7 +8,9 @@ Spatial acceleration structures let the renderer skip groups of surfaces that a 
 
 Imagine a point on a desk, a lamp two meters away and a wall another meter beyond it. Extend a ray from the desk through the lamp. The wall is on that line, but it cannot block light arriving from the lamp. The interval of interest stops at the light. Move the wall between desk and lamp and the very same kind of intersection becomes a shadow.
 
-In the diagram, follow the ray through the first and second surfaces. For an opaque camera view the nearest hit wins. If the first surface were clear glass, the renderer could continue from that hit along a refracted direction. The second intersection on the original straight line might then cease to matter.
+In the diagram, move Sphere position until the sphere intercepts the ray before the box. For an opaque camera view the nearest hit wins. If the first surface were clear glass, the renderer could continue from that hit along a refracted direction. The second intersection on the original straight line might then cease to matter.
+
+The mirror study uses reflection. Start at zero extra bounces, then allow one. The first hit stays put and the outgoing ray turns about the surface normal there. The line shows the sequence of queries. It leaves out how much light each surface returns.
 
 ## Why test a box before a triangle?
 

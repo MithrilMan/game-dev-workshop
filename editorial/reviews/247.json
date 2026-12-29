@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A moving torch over engraved stone demonstrates what the lighting pass can reuse. A wet surface explains the limits of interpreting a single stored layer.",
+      "reason": "Turning light on engraved letters motivates the stored normal. The hemisphere uses a loop over lights and one texture, while a wet coating can require additional surface properties.",
       "version": 1,
-      "fingerprint": "01ad597872680579a03467caf337f40f64f73fa65f4756d09d39478b750d8b28",
-      "reviewed": "2026-12-27"
+      "fingerprint": "30d00f35698f81dece65d3e64e4f9bf4e0da98c2fa097947b4f4a39a15ce590f",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s rendering pipeline overview gives the engine-level ordering of passes. LearnOpenGL’s deferred rendering example separates surface attributes in the geometry pass from subsequent lighting.",
+      "reason": "Epic identifies deferred and forward paths. LearnOpenGL separates the geometry pass from subsequent lighting and identifies the surface attributes lighting reads.",
       "version": 1,
-      "fingerprint": "5d137397d035bc4079b7984d068ebf8d749ee92d2f575ab5d7b4579d26898a20",
-      "reviewed": "2026-12-27"
+      "fingerprint": "046f73e8791f8317c2ebfc6ffc0a47569895970d2524128d20935e127292f02a",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,24 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The encoded hemisphere stays fixed while the colored lobes on the right move and accumulate. Both panes sample one normal texture. No additional material or depth targets are implied.",
+      "reason": "A single light gives one red lobe, while six light contributions fill the hemisphere. The lamp offset rotates them without altering the view normals on the left. A shader loop reads one normal texture.",
       "version": 2,
-      "fingerprint": "dc34e9d8dd2f1e874d187e59ba7365a5b7dfe002648472e479894562750f4be4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "280430d1d0e2d202731011ed6dc110ec46d1c847e2c29be76c9e340f2a87891d",
+      "reviewed": "2026-12-29"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "At one light the red lobe moved from low to high while the left normal texture stayed fixed. Six contributions lit several sides. The exercise identifies a shader loop and an analytic buffer, not six draw calls.",
+      "version": 1,
+      "fingerprint": "dcc1384545789d20c671bba788099cd5ae2a04232c5ed74169a532b7eb087971",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Moving one lamp shifts a red lobe from the bottom to the top of the right hemisphere. The left encodes the same orientations in both pictures.",
+      "version": 1,
+      "fingerprint": "25846f6828e09defecda6978308b883ea37c973e582e80a1299862bbbbe354d5",
+      "reviewed": "2026-12-29"
     }
   }
 }

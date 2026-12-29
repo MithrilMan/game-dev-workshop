@@ -2,7 +2,7 @@
 
 A distant point light behind a sharply focused character may spread into a visible disk. The aperture and optical behavior of the lens influence its outline, the distribution of brightness inside it and how that shape changes near the image edge. A row of distant lamps makes these qualities easy to compare.
 
-Keep the subject and focus distance fixed. Try round disks, polygonal disks or a brighter rim. The same region can be equally far out of focus yet feel soft in one case and busy in another. This character of the blur is what photographers discuss as bokeh.
+Keep the subject and focus distance fixed. In the live test, focus at 4 m and compare three blades with twelve. The upper lamps change outline while the lower lamps stay sharp. Now imagine giving each disk a brighter rim. The same region can be equally far out of focus yet feel soft in one case and busy in another. This character of the blur is what photographers discuss as bokeh.
 
 ## A tiny lamp is a useful test pattern
 

@@ -4,6 +4,10 @@ A runner turns a corner. A camera that snaps to every change can make the enviro
 
 Try a fast reversal near a wall. A long catch-up can put the player behind scenery or outside the useful part of the frame. Limit the separation, account for collision and reset accumulated lag after a teleport so the camera avoids crossing an entire level.
 
+## Why the gap grows before a stop
+
+In the driving study set Smoothing high and advance Turn progress. The car keeps gaining ground while the camera catches up. The wider the gap, the faster this follower moves. At a steady target speed the gap can approach a constant size. The study ends during travel, so use the next comparison to reason about stopping.
+
 ## What happens after a stop?
 
 Move Elapsed time in the diagram and follow the gap between the amber target and the view center. The largest change happens early in the approach. Near the end the camera has less distance left to travel and can settle gently without an abrupt brake.

@@ -12,6 +12,8 @@ Now place a sheet of tinted glass across the stall. With the opaque surfaces dra
 
 ## Two ways to make the alley expensive
 
-First add ten lanterns above a single helmet. The same small piece of geometry now has many lighting contributions to evaluate. Next remove the extra lights and hang several transparent banners in front of one another. Each layer may need shading at the same screen location even with very few lamps.
+Try the seven columns first. Changing from one light to six raises the counter from seven to 42 possible pairs. Move Object spread. Some columns now catch different colors, yet the counter stays at 42 because it counts possibilities before any rejection. It cannot tell you the number of shader invocations.
+
+Now add ten lanterns above a single helmet. The same small piece of geometry now has many lighting contributions to evaluate. Next remove the extra lights and hang several transparent banners in front of one another. Each layer may need shading at the same screen location even with very few lamps.
 
 Choosing a smaller set of nearby lights for each region helps with the first problem. Reducing unnecessary overlapping layers helps with the second. A forward renderer can use clustered light selection while still producing shaded color as it draws each material.

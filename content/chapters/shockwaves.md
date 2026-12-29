@@ -6,7 +6,9 @@ Increase the radius over time and let the strength decay. The center returns to 
 
 ## Follow one point as the front passes
 
-Choose a dot halfway between the center and the edge of the illustrated grid. Advance Wave time until the orange circle approaches it. The dot shifts away from the blast, reaches its strongest displacement near the front and returns towards its original place after the circle passes. A second dot farther out follows later.
+Choose a dot two rows above the center of the illustrated grid. Advance Wave time until the orange circle approaches it. The dot shifts away from the blast, reaches its strongest displacement near the front and returns towards its original place after the circle passes. A second dot farther out follows later.
+
+The diagram moves dots outward. The live temple bends the picture by changing where it reads each color. In Isolate, notice the two bands on either side of the front. One reads inward and the other outward, with a zero crossing exactly at the chosen radius. A straight edge can therefore bend in both directions as the pulse passes.
 
 These dots describe a visual displacement field. If they represented actual bricks knocked away by the blast, their return would be a poor model of destruction. For a brief distortion in air, the return is essential because it lets the background settle as the pulse moves on.
 

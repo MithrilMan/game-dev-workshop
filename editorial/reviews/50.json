@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The entry and exit paths explain scatter radius. Wax drips preserve sharp surface reflections while a moving shadow isolates subsurface transport.",
+      "reason": "Scatter radius spreads exit positions in the diagram. Diffusion radius softens a wax stripe by channel in the study while the surface glint remains sharp. The distinction keeps a blur approximation separate from tracing paths inside wax.",
       "version": 1,
-      "fingerprint": "20301884756b2b82e1a701b675730930a123099d9922344337d8b7f59f14494e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3a157195d9d6b0bde92b6edfa14da13eeb237a4eff17bd0deaac6cbd599f06f0",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender's Principled Subsurface settings relate radius to the distance traveled inside a material. Epic's Subsurface Shading Model explicitly describes its cheaper backscattering approximation.",
+      "reason": "Epic’s subsurface shading model describes light spreading beneath the surface. Blender’s Principled subsurface radius specifies per-channel travel distances, which motivates the different widths in the illustration.",
       "version": 1,
-      "fingerprint": "3e9c9396d87569c5f15e995be23e87ffebace1def39450f3b2fe23e5d3aef184",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8fbb79bac808cc853b5a0210d69d029204a71e5509b9f1d57d1fbd47717da1e1",
+      "reviewed": "2026-12-29"
     },
     "study": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "b3d031864a82d563cfcfbc82c5baa86d4d84efaba3ffed0ac71905e1d0a917f3",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The right diffuse stripe spreads and loses its narrow red peak. A small white reflection remains localized over the broad patch.",
+      "version": 1,
+      "fingerprint": "fd6bef540495c0a09646c16ec9b1b3e9f625abbfccd69a7bdda9d4ea03b1ef6c",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Raising the tread by 62 cm folds the right knee. Switching between −24° and +24° rotates the sole with the contact plane, and the cyan normal stays perpendicular. At zero height and slope both feet align. The stance is fixed.",
+      "reason": "The dotted baseline stays level as the tread rises from 0 to 62 cm and the right knee folds. At 38 cm elevation each slope endpoint turns the sole and its perpendicular arrow together. The foot remains in stance.",
       "version": 2,
-      "fingerprint": "043758e560e2e0ef8f2c30393c888d937aa34e6d2cc4172962e1a7649a4df235",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c2416ab0c9054982d0a0560be4d26ab5e02c3bc0bc91fb4f52140675956548cd",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The sole tilts from −24° to +24° at a fixed 42 cm elevation. The short normal remains perpendicular to the tread, isolating the orientation part of stance placement.",
+      "version": 1,
+      "fingerprint": "d49f6b114f8edcb68d0449cc758ef2085f67cfc581a740ed3fcb137202c435c7",
+      "reviewed": "2026-12-29"
     }
   }
 }

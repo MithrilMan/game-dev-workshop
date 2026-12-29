@@ -10,6 +10,8 @@ Choose a carved flower beside the doorway. From the rooftop, removing a tiny not
 
 During asset preparation Nanite builds groups of triangles at different scales. Follow the small groups on the near side of the diagram towards the coarser shapes farther away. The engine can use a finer representation for one region while keeping another comparatively simple. Streaming supplies the needed data and visibility tests help avoid work on regions the camera cannot see.
 
+In the cliff study, the gold marker is a shortcut for choosing which patches get more triangles. Moving it leaves the total budget unchanged. Real selection depends on the projected error of the geometry. A carving at the edge of the frame can still need fine detail when it fills enough pixels.
+
 ## A wall made of overlapping stones
 
 Build a test arch by stacking detailed stone pieces. View it straight on and then along its face. A continuous opaque front surface can hide much of the geometry behind it. Several nearly coincident layers can leave many candidates close enough to the visible surface that rejecting them early becomes difficult.

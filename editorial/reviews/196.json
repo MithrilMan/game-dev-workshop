@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The paving study distinguishes a stain from a changed profile. A repeated shell hit and moving-light test expose blend and persistence choices.",
+      "reason": "The straight profile under the illustrative stain contrasts with the changing rim of the displaced terrain. The wheel example explains why visible deformation alone does not determine traversal.",
       "version": 1,
-      "fingerprint": "748ce0a8f81b752c2dd87a2905ae42253a19c1464591d48657dbdfa932597558",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f43bb13e8e9375ad28551aff354d0374061ff6b0501b3d14c062968828b47b31",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Decal Materials explains projected changes to base color, roughness and normals. The Blueprint render-target drawing nodes give an alternate way to record a mark. Destruction Overview distinguishes actual fractures.",
+      "reason": "Epic’s Decal Materials explains projected damage marks and the render target reference covers drawing to shared textures. Actual vertex displacement and fixed central depth were checked in the terrain implementation.",
       "version": 1,
-      "fingerprint": "847e56a14b2cbab7ada15354922cf8e797baec3727a29cbc4566160a564df332",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6818ed91ce7a3b8fd3e40dd0f7947a15d480da8658ee77c3afa582c75cbb9db2",
+      "reviewed": "2026-12-29"
     },
     "study": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "dbef547b30ce2380ec254d5b654f026210f965c92c673e4552ab983673da79af",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 50° the small dark pit broadens into the neighboring slopes. Rim radius changes from 0.24 to 0.92 and the center still drops by 0.49 units. The grid changes height as well as color.",
+      "version": 1,
+      "fingerprint": "9ebe74b172942d117daebbff5d7ad9a0d9ba39f9e242679e059649be084688b2",
+      "reviewed": "2026-12-29"
     }
   }
 }

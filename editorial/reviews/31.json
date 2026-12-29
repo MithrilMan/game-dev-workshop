@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The four-sided frame reveals corner and UV orientation constraints. Repeat length, texel scale and end treatments guide a reusable molding design.",
+      "reason": "Fitting a one-meter motif into ninety centimeters changes its spacing. The corner and mirrored arrows make orientation errors visible even when the border aligns, giving the reader two independent UV checks.",
       "version": 1,
-      "fingerprint": "9c935521b954670eb244f5a2036e522f6f922b00c98f0508ac8ae5888bee3b35",
-      "reviewed": "2026-12-27"
+      "fingerprint": "fe93a961363800b827bda61a7a0690b35a5e23949b9675564f925ae21eb27664",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Tim Simpson's Environment Art 101 tutorial directly connects trim textures with modular kits. Polycount lists production examples, and Blender's UV operators supply the island and margin controls.",
+      "reason": "Tim Simpson’s trim sheet tutorial gives the strip workflow. Blender describes UV layout and bake margins, while Polycount supplies the context for repeating that detail across modular parts.",
       "version": 1,
-      "fingerprint": "8740a51e93242756f08dc37d71aa3421198ad2749b0ad788657eef582214272c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "db31c9fb22232df5d4c88b40a9ae0032a9679a45c792b52f47a93d673558ba2d",
+      "reviewed": "2026-12-29"
     },
     "interaction": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "28842b82daf3656b38aaf234c7db3e4e6395a13683e41d252956322ca425169e",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Diamonds become crosses on both upright posts and the lintel. The highlight on the source changes rows while the number of copies stays fixed.",
+      "version": 1,
+      "fingerprint": "219bf6e7c7664d512a09111bd200f3f6bd1eb6a4c0756983003e48122b760e27",
+      "reviewed": "2026-12-29"
     }
   }
 }

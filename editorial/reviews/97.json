@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "5e34057bf7b977174942186a19bfac838b95e350ef329dd545a1f1edf91ecfe9",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At frequency 26, adding fine slope split broad diagonal highlights into glints inside the same border. The zero-gain question checks the neutral contribution of the second slope field.",
+      "version": 1,
+      "fingerprint": "b7b92b111ecabdbd8cff3518d68be10c71063275ec56f3349cef2f8b233598b1",
+      "reviewed": "2026-12-29"
     }
   }
 }

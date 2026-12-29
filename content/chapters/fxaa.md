@@ -14,4 +14,4 @@ Now watch the short colored stroke above that diagonal. It loses some definition
 
 Keep the sign still and pan the camera slowly. A cable that covers very few pixels can appear as a solid line in one frame and several disconnected dots in the next. Smoothing each of those pictures independently can soften the dots while leaving a visible flicker between frames.
 
-A useful comparison is to pause on a strong diagonal, then replay the same shot without stopping. The first view reveals the shape of the softened edge. The second shows whether rapid changes in the underlying samples remain distracting. A single-frame treatment has no saved view of yesterday’s cable to consult.
+A useful comparison is to pause on a strong diagonal, then replay the same shot without stopping. The first view reveals the shape of the softened edge. The second shows whether rapid changes in the underlying samples remain distracting. A single-frame treatment has no previous view of the cable to consult.

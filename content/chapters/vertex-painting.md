@@ -6,7 +6,7 @@ Add vertices along the track or store the detailed shape in a texture. A common 
 
 ## Predict the middle of the triangle
 
-Set Paint weight to its highest value. Imagine the top vertex holds one and the two bottom vertices hold zero. Halfway down either sloping edge the interpolated weight is one half. Every point on the horizontal line joining those two midpoints has that same weight. The bottom edge stays at zero.
+Set Top weight to its highest value in the diagram. The top vertex now holds one and the two bottom vertices hold zero. Follow the white ring halfway down the face. Halfway down either sloping edge the interpolated weight is one half. Every point on the horizontal line joining those two midpoints has that same weight. The bottom edge stays at zero.
 
 Reduce the painted weight to one half. The same midpoint now receives one quarter. The diagram translates weights into a color gradient so you can see the influence. A material could just as easily turn the number into a wetness amount or a limit on how far a leaf moves in the wind.
 

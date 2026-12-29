@@ -8,7 +8,7 @@ Inspect the spokes during motion and the paving just after the wheel passes. A s
 
 Suppose a fence post moves six pixels across an input that is half the width of the final image. The same displacement spans twelve pixels on the output grid. Expressed as a fraction of image width it has a third numerical value. All three describe the same motion only when the receiving system knows the units.
 
-Follow the two colors of sample points in the diagram. A small shift between frames can reveal different sections of the same thin slat. For those samples to reinforce each other, the integration must account for the relationship between sampling offsets and motion. The Intel developer guide describes the input conventions for the supported paths. The diagram is a sampling illustration, independent of the actual reconstruction code.
+Follow the two colors of sample points in the diagram. A small shift between frames can reveal different sections of the same thin slat. For those samples to reinforce each other, the integration must account for the relationship between sampling offsets and motion. The Intel developer guide describes the input conventions for the supported paths. In the car study, move the cyan tap away from the gold one and inspect the taillight strip above it. The two samples can now disagree even though the cell size is unchanged. The illustration simply averages them. It cannot predict how the XeSS model would reconstruct the light.
 
 ## Check the wheel against three backgrounds
 

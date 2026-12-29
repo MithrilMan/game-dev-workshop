@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "ca217f12430f69ecc0e145edf16431298661d825a4339805875375f848ac0ecd",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The centered walker enclosed 26 then 288 roots. The surrounding depression spread out with the ring while distant reeds stood up. Current distance alone cannot preserve a footprint.",
+      "version": 1,
+      "fingerprint": "f13171a55966d6d2b5d79844c04d7f7f1a6f6695a50579d4e9ffe769f04119ed",
+      "reviewed": "2026-12-29"
     }
   }
 }

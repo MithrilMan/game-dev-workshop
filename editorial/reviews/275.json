@@ -39,10 +39,24 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The gold side lines rotate and spread around a fixed eye. Boundary towers remain bright when their bounds still overlap. Only the two side planes are tested in this ground slice.",
+      "reason": "Yaw moves the highlighted candidates from one side of the eye to the other. The narrow cone keeps seven and the wide one 26 at default yaw. Overlapping edge bounds survive the two horizontal side tests.",
       "version": 2,
-      "fingerprint": "630aec6448038d7509461c256c5a2df78fc526074285e1d4a1e371fec1174d8c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3b92e1fa0004ace772894bed6c0d6bb234f856b75a5bc92aeaa458155324c0e3",
+      "reviewed": "2026-12-29"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "With yaw fixed at zero the narrow gate kept 7 of 39 bounds and the wide gate kept 27. The side-plane slice has no wall test. The lamp challenge separately hides the bulb without removing light.",
+      "version": 1,
+      "fingerprint": "4764e3505b31cc3c63c700e4cc3227508ca550c81ea519da2fd587e310487608",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At zero yaw, widening from 28° to 94° expands the candidates from eight to 26. A bright bound can overlap a gold side line while its center lies outside.",
+      "version": 1,
+      "fingerprint": "6630a34572d8cf06dd38b9d3093d9627924db5b20115490aa6404338edb016c2",
+      "reviewed": "2026-12-29"
     }
   }
 }

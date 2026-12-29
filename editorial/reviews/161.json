@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Reversing the comb swings the three gold guide tips and the strands together. With the comb centered, increasing frizz breaks the smooth outline while the guide nodes stay fixed. These interpolated curves do not model hair scattering.",
+      "reason": "Comb steers the three guides and their fine strands to either side. At the default comb the smooth edge becomes a tangle at maximum frizz while the gold guide points stay fixed. This is a geometric groom.",
       "version": 2,
-      "fingerprint": "30ebf3b79035b7851dbdf45f74261159d2ea1e1ebe3c35f14c81d3db438bf9b9",
-      "reviewed": "2026-12-27"
+      "fingerprint": "01bf2ce68d76648dcdd28824c93f94c70d343e718779fb26d4c7e1c0f3e2c86d",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At neutral comb the three gold curves stay in place while the fine strand tips spread into a ragged silhouette. This isolates geometric variation from guide motion.",
+      "version": 1,
+      "fingerprint": "89d812317b80bd1a6e7a07601af4b6a4e1d8c84852bb424e32434bb70e6ca3b9",
+      "reviewed": "2026-12-29"
     }
   }
 }

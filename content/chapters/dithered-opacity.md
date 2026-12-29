@@ -8,7 +8,7 @@ With temporal accumulation the renderer can vary the pattern and combine several
 
 Imagine four neighboring pixels assigned thresholds of one eighth, three eighths, five eighths and seven eighths. At half opacity, the first two survive the test. Reducing opacity to a quarter leaves just the first one. In an ordinary depth-writing masked pass, that one pixel can block another surface as completely as a brick wall.
 
-The slider describes the fraction discarded. Push it towards its maximum and more of the backdrop appears. Look at a single surviving mark, then back away until individual marks become hard to distinguish. The apparent fade depends on the scale at which your eye combines the foreground and background.
+The drawing labels its slider Discard fraction. Raise it and more of the backdrop appears. The live barrier uses Opaque coverage, so its slider runs the other way. At 25% coverage four cells in each group of sixteen remain solid. Look at a single surviving mark, then back away until individual marks become hard to distinguish. The apparent fade depends on the scale at which your eye combines the foreground and background.
 
 ## Stack two fading screens
 

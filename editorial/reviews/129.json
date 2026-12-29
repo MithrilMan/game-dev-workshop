@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "a861051d6576b2496ec38696035cb9f9c791a56aed5a1690b9cee720015d8a92",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Changing only the cool link moved the blue line to the knot, leaving the left object warm. Both actors stayed still. The question separates receiving illumination from blocking a shadow ray.",
+      "version": 1,
+      "fingerprint": "86bc3f25c29d120ca59662125acfca44ae187530e42e6d6c82a276001134769b",
+      "reviewed": "2026-12-29"
     }
   }
 }

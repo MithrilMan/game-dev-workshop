@@ -6,7 +6,7 @@ Trace that wedge as the camera approaches. A nearby branch crosses the screen mu
 
 ## Watch the shape of the opening
 
-Use Gap to bring the two towers together. Stop as soon as the beacon starts to touch an edge. A thin strip of sky around its top can matter more than a much larger patch of empty sky elsewhere. That strip tells you which part of the silhouette belongs to the distant structure.
+In the paired diagram, use Gap to bring the two towers together. Stop as soon as the beacon starts to touch an edge. A thin strip of sky around its top can matter more than a much larger patch of empty sky elsewhere. That strip tells you which part of the silhouette belongs to the distant structure.
 
 When two outlines just meet, they can appear joined even though the objects are hundreds of meters apart. Artists call this sort of accidental contact a tangent. Try a slight overlap and then a clear separation. Either can communicate depth more decisively than a barely touching pair of contours.
 

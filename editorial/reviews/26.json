@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "527f7d3487852783e04a8c0935c9f3bbdbd3f1c4a010e7955edaf359d5b8edfd",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Only the rounded right housing catches a thin bright strip along the new curved top edge. The left housing retains a hard corner.",
+      "version": 1,
+      "fingerprint": "3ab72e257d8fae32e71245c842183a6ea89bef6c592d5d99f5337e231264bc5b",
+      "reviewed": "2026-12-29"
     }
   }
 }

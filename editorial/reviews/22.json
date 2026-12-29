@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "07d87504f8f1db2665a1db4e07218ef41c08e73b381c66984af2c54d8bce9fea",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "A triangular opening with 78 triangles becomes an octagonal one with 208. The changing rim silhouette is visible even without the wire view.",
+      "version": 1,
+      "fingerprint": "768c093ef223053d34da202b07f75876c1317d8f2aea5328c2332ec325391b2f",
+      "reviewed": "2026-12-29"
     }
   }
 }

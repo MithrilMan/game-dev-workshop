@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Uses two shaded pavements to explain sky visibility and a sun-off test to identify leaks indoors.",
+      "reason": "The porch and alley compare visible sky. The temple test now explains why step tops and sides respond differently while the simple hemisphere fill cannot detect overhead shelter.",
       "version": 1,
-      "fingerprint": "6e17712beb3fe49193db05128244fb870279202bd302948ac24ef11c9babf393",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3d7b42ad581c172341be84184ca9bde6746b415c5d0d20823a151845e3510118",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Sky Lights covers environment capture and occlusion from geometry. LearnOpenGL’s Diffuse irradiance explains why a surface receives a range of incoming directions.",
+      "reason": "Epic’s Sky Lights documents stationary shadowing and the interaction with scene geometry. LearnOpenGL’s diffuse irradiance treatment explains incoming directions. The simple hemisphere in the temple omits those visibility tests.",
       "version": 1,
-      "fingerprint": "fe327bacdd2852e338740dfb0af521ee0d86b89771b803725c7835b25d8db8db",
-      "reviewed": "2026-12-27"
+      "fingerprint": "854ee3736cb8fdff8179bab7beef0cf01a1082b6e1c0759b1e04340ab1a8c141",
+      "reviewed": "2026-12-29"
     },
     "engine": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "654d482b8eed6ff68077d534eb6f9730a0f38517740e344e67b7d2b252b96704",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With sun power zero, raising sky fill brought back cool paving and warmer upright stone faces while the gem stayed luminous. The shelter question targets the missing roof test in this hemisphere model.",
+      "version": 1,
+      "fingerprint": "f872440d2f632e059d57c55b1ca60f659be4182fa594f32bbb01d5efbbe7af29",
+      "reviewed": "2026-12-29"
     }
   }
 }

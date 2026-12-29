@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "2cc2092e76a16f675dc1c9f3ec96ce00ae3a33e54324fd4d90a4055bce8ae782",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 16 mm groove width the wavy recess and ring turn from dark to pale speckles while the central gold circle stays clean. Removing the procedural deposit preserves the engraving.",
+      "version": 1,
+      "fingerprint": "1786f50b3e01e15655d1f11281c4dbe4ec457c0af2b1ed6c401f9fdb3e6bfbb9",
+      "reviewed": "2026-12-29"
     }
   }
 }

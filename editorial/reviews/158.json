@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At the same phase, the center stride matches the walk at 0% and the run at 100%. Moving from quarter-stride poses to mid-cycle changes knee lift and arm swing together. The analytic cycles share phase and do not lock the feet.",
+      "reason": "At 35% phase the center matches the walk or run at the two weight endpoints. The phase limits change leg swing on all three figures together. The mid-weight pose blends angles without holding a foot against the floor.",
       "version": 2,
-      "fingerprint": "ae9621d39a2ef99a78f46e61f231fe9de61df3a8186191bd46ad441629f7fa74",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9f882b5c79f171fc084089293191a57b06f4349225d8ca4a41aebce5bc329952",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At quarter phase the middle stride changes from the short left walk to the wide right run. Both reference poses remain in place. The question keeps phase separate from weight.",
+      "version": 1,
+      "fingerprint": "752fc2a56c7f8ddc5b588052c79652ebb17d8d700c601dafd675bb70103bfc3b",
+      "reviewed": "2026-12-29"
     }
   }
 }

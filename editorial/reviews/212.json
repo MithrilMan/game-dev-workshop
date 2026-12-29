@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At the horizon the sky above the ridge is orange. Raising the sun to 52° restores a broad blue sky. Additional aerosols brighten the halo around the sun. The angular map stretches the high disk and the integration includes only single scattering.",
+      "reason": "At zero elevation a narrow orange band outlines the ridges. At 52 degrees the disk stretches high in the blue angular map. More aerosol broadens the bright region near the sun at low elevation.",
       "version": 2,
-      "fingerprint": "4c2e4436e9cdf4e19c97afe44cc8b211014c708d265e3984c151d78ab267b2f7",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8151f41cb9b14532b40ba22f6248f0a232c78640e1928d57e5343a08126995f9",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The orange horizon at one degree gives way to a blue sky at 45 degrees. The mountain edge stays put and the high disk is stretched by the map.",
+      "version": 1,
+      "fingerprint": "48aebd5bb75465f0d9da68db3146858d2c2f87e74ba6bc3886c2349865c0bb6f",
+      "reviewed": "2026-12-29"
     }
   }
 }

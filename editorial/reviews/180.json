@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Explains reverse sampling with a ten-pixel shift and connects the two sine offsets and clamped edges to the actual temple lab.",
+      "reason": "The temple’s opposing radial lookups and the Effect lab’s sine offsets are separately identified. A ten-pixel shift explains reverse apparent motion and the border test exposes clamping.",
       "version": 1,
-      "fingerprint": "8eca0c61bcb0ac14fed6ddbb521a16af7df2cd14fd55ce6c6ca5509c34b293a4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "12d648124a20f42282a32a3b3571c726d72c34a1d365a65032d2d329a513c79e",
+      "reviewed": "2026-12-29"
     },
     "interaction": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "VFXDoc explains subtracting a spatially varying distortion map from UVs. GPU Gems 2 chapter 19 applies offset lookups to a rendered background, and Blender supplies a wave pattern.",
+      "reason": "VFXDoc’s texture coordinate distortion example offsets the lookup. GPU Gems 2 chapter 19 covers perturbing projected coordinates and the risk of unwanted samples. Blender’s Wave Texture covers pattern distortion.",
       "version": 1,
-      "fingerprint": "8d85224fdac60c9472227dfe95db919c7711a99f725c5e1dc00fe942b6c6e265",
-      "reviewed": "2026-12-27"
+      "fingerprint": "46a5188cf967105f8d2489ab34b5a60c428de4557eb499d6f65138817fab781f",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -36,6 +36,13 @@
       "version": 2,
       "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With radius fixed at 0.28 the plinth edge bends across the bottom of the ring at 35 px displacement. The outer wall stays aligned. The question tracks lookup direction back to the destination.",
+      "version": 1,
+      "fingerprint": "ac44e82dd87c8fca9f7bb28bf55cf56ac918719b6ba66ab0202133f510dd978f",
+      "reviewed": "2026-12-29"
     }
   }
 }

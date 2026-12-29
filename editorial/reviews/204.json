@@ -50,6 +50,20 @@
       "version": 1,
       "fingerprint": "887e6b1a388b5b27aa741888032157c74418cd61b1629d2a1dfe64ceca436ba6",
       "reviewed": "2026-12-28"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "Isolate showed the sword and cloth without temple depth. The wide outline expanded around that selection and zero intensity removed it. The challenge keeps current enemy information separate from discovered terrain.",
+      "version": 1,
+      "fingerprint": "990153ade51aeb033089285f2fde59932815fb3d56a08c0063d90d69a143798c",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 14 px the cyan line bridges gaps between cloth tails still separate at 1 px. The nearby walls receive no outline. Screen expansion explains the apparent join.",
+      "version": 1,
+      "fingerprint": "e6c5f02feacb88b5a5ff9fa0b5ecca014bfc050a9bff0147a671df570617e709",
+      "reviewed": "2026-12-29"
     }
   }
 }

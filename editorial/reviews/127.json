@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "5eb4c9a05884b60f39fc15eaa000fdf297237a0e00baee45c8d28dfbc8f1ee29",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "A 23 cm shift traded light and dark bars across the same central tiles while spacing stayed at 2.17 bars per meter. The fixed pool shows why a multiplying mask cannot light the area outside it.",
+      "version": 1,
+      "fingerprint": "6e1c29dc657dc70d883af3047d382d7d22a7958b84a8ea624926708ae90076a6",
+      "reviewed": "2026-12-29"
     }
   }
 }

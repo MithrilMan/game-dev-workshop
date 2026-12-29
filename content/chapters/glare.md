@@ -12,6 +12,6 @@ This is one reason details can feel submerged beside an intense source without a
 
 ## The star on the crown
 
-Look at the glint in the illustration. Follow one spike beyond the metal tip and compare its length with the size of the bright source. A small glint can produce a large directional shape. Extending several spikes independently of the central halo gives a different reading from enlarging a soft, round bloom.
+In the road study, change Aperture spokes from two to eight. More directions now cross the skyline even with Streak length fixed. The pattern is an artistic control, so counting rays here tells you nothing about a particular real lens. Now look at the glint in the illustration. Follow one spike beyond the metal tip and compare its length with the size of the bright source. A small glint can produce a large directional shape. Extending several spikes independently of the central halo gives a different reading from enlarging a soft, round bloom.
 
 Try placing the same star over every shiny object in a treasure room. Players may interpret each one as a collectible. If only one crown matters, let the other highlights stay quiet or use a separate interaction cue. That keeps the optical treatment from accidentally promising an action.

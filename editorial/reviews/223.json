@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The kick and recovery exercise distinguishes frequency, amplitude and duration. A nearby railing and distant hills reveal the different effects of translation and rotation.",
+      "reason": "The target wave separates frequency from damping. The car and road remain aligned through a kick, distinguishing an image shift from a translated viewpoint.",
       "version": 1,
-      "fingerprint": "9c8049c1bc5a4038482551667cd098c71b0692910a9519fa4993bf2bfbd5d6b6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1fcfc7058d5b5942e8c6666ad00b02b9a6d5f4de31cb24f254adc06c8bcba1e4",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s camera shake patterns expose location and rotation amplitude and frequency. Camera Shake Effect compares noise and wave oscillators, supporting the distinction between a shake pattern and its envelope.",
+      "reason": "Epic’s Camera Shakes documents location, rotation and noise controls. The Fortnite camera shake effect explains the amplitude and frequency of a wave oscillator.",
       "version": 1,
-      "fingerprint": "146fd33642d3f90ab655c3913e457e72e0212964035d822e731cf13f079a2bba",
-      "reviewed": "2026-12-27"
+      "fingerprint": "73d55daa359ff13f05d8ef8f8f0f7ac9ed99787d3b85807876051ca14db23ece",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,10 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The lamp posts lean after the impact and straighten as the envelope decays. Zero force holds them upright. The model translates and rolls a cropped image, without moving a physical rig.",
+      "reason": "The default tilted horizon straightens with zero impact and tilts farther at full strength. Advancing the hit reduces the reported envelope from 76% to 4.6%. The same crop transforms the road and car.",
       "version": 2,
-      "fingerprint": "36de6f6812c62bfa4aecc5a15b935975639749dc8af2ad44576887e6d733f518",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0c7229f5ba8bb075e4d0f1255a96730e3c0f7d03a32c89c0ca52ebba44dce3a6",
+      "reviewed": "2026-12-29"
     },
     "evolution": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "dbef547b30ce2380ec254d5b654f026210f965c92c673e4552ab983673da79af",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 2% the left tall lamp leans and the car tilts. At 90% both settle together with the same impact strength, consistent with one transformed picture.",
+      "version": 1,
+      "fingerprint": "4a1a369e7bbb6431a19e194d78ee980daabb24c3618459e66eeac9aa05ee65fe",
+      "reviewed": "2026-12-29"
     }
   }
 }

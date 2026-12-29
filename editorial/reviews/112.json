@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The contact seam is compared with a moving cast shadow. The reader can vary radius independently of strength and diagnose excess darkening. The two measured radii are distinguished from interpolation.",
+      "reason": "The lesson separates live camera-depth sampling, the isolated mask and the two pre-rendered radii in Effect lab. The pedestal joint and moving sun distinguish local occlusion from directional shadows.",
       "version": 1,
-      "fingerprint": "7f78289a49fd4082626a7610dd056e910131b83a80e6e92e1c65b4b23e6a188b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "542649d25143837503a2ab8c76fb2a7c7e235616dad2ae6c6f974d1d9ebb0b18",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,17 +32,17 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems chapter 17 covers hemisphere visibility and bent normals. LearnOpenGL explains the screen-space depth estimate. The local lab documents the separate render interpolation.",
+      "reason": "GPU Gems chapter 17 describes accessibility. LearnOpenGL’s SSAO uses projected samples and a radius. Blender’s Ambient Occlusion node defines Distance and Samples for the separate ray-based renders.",
       "version": 1,
-      "fingerprint": "305668e293e93641502e325c84d925ddb5fe079c94def574b03c84a3e032abbd",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3ff5a4e8a0561e22b4c8e438dd549d2456c3c07bf3de5ee30e09a5775c91ec2c",
+      "reviewed": "2026-12-29"
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Rechecked keyboard endpoints for the split, radius, strength, sample count and pillar position at 320 and 1440 pixels. The diagram reported seven hits. Spoken feedback remains unchecked.",
+      "reason": "Keyboard input reached 0.05–2 m and 4–32 samples at both widths. The second setup restored the occlusion mask offline. Nonvisual feedback about the location of darkening still needs review.",
       "version": 1,
-      "fingerprint": "eb5e819dde7d5fb958ebac51157228b212402a70a0f261847ba3bb65f77f5a50",
-      "reviewed": "2026-12-28"
+      "fingerprint": "0e78bed1d0e6142290af03c475646aa6de727acac8c8ba50f3db70cb7c0caeab",
+      "reviewed": "2026-12-29"
     },
     "engine": {
       "status": "verified",
@@ -57,6 +57,20 @@
       "version": 1,
       "fingerprint": "e4031d6b07654c4686b8e642a2a3fd4c6cceebba22729766b7c0d9bbfba9e47c",
       "reviewed": "2026-12-28"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "Increasing radius from 0.2 to 1.7 m at fixed strength broadened dark bands near the pedestal in the mask. The lesson calls out the full-image darkening and missing off-screen surfaces.",
+      "version": 1,
+      "fingerprint": "8c7bb28298750b0ab0291e28ce985cf6e54a5bd6d38abe6cd6abc585bcf6e33c",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Isolate at 0.65 m and 20 samples went from white to dark seams at the pedestal base and between stones. Strength alters the depth-based mask and the prompt distinguishes it from a sun shadow.",
+      "version": 1,
+      "fingerprint": "8ad44e3a1c9e73b21fadad585398344672dd481143928a8e827455e4fcfeb763",
+      "reviewed": "2026-12-29"
     }
   }
 }

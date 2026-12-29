@@ -8,7 +8,7 @@ Watch the gap between a bent arm and the chest. An oversized shell can fill that
 
 Imagine a standing figure with its origin between its boots. Scaling a copy around that point moves the top of the head a long way and barely moves the heels. The copy may give the figure a generous line on the crown and almost none around the feet.
 
-Moving each vertex outward along a surface normal gives a more local expansion. Raise Extrusion in the illustration and watch the new area that appears outside the original. The drawing shows the coverage you are trying to create. An actual model has to produce that area around every bend in three dimensions.
+Moving each vertex outward along a surface normal gives a more local expansion. Raise Shell expansion in the illustration and watch the new area that appears outside the original. The drawing shows the coverage you are trying to create. An actual model has to produce that area around every bend in three dimensions.
 
 ## The box with a broken corner
 

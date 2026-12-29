@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Connects the spacing illustration to the frequency meaning of blue noise and explains why temporal reuse needs additional sample variation.",
+      "reason": "The illustration rejects nearby dots, while the live candidate search can still accept a close pair. The shadow example and spectral caveat explain why spacing alone cannot certify blue noise.",
       "version": 1,
-      "fingerprint": "e794eb42e282a14a53d79969c685ca3480409c1c8dfb18577e69def17a0f6f6c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b053785cafddb7a8b13c606b5807cb143dff3b7f3a4bbf998f94ad54a60413a9",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "NVIDIA’s spatiotemporal blue-noise article compares distributions and frequency plots. Its sample repository provides reference textures. The spacing diagram illustrates one spatial cue only.",
+      "reason": "NVIDIA’s spatiotemporal blue noise discussion separates frequency content in space and time. The linked sample project discusses distance metrics. The tile’s periodic best-candidate rule was checked in the local renderer.",
       "version": 1,
-      "fingerprint": "4ebd99c6e7899dbf6f5143ac2553d900485eab1e192cab5f5a5d87070260e969",
-      "reviewed": "2026-12-27"
+      "fingerprint": "08fedd9f9266c8a2c165a40ed3c3a9f6ec118191dd37fb64621d3b6e7e158554",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "One candidate reproduces the random tile exactly. At 24 samples, trying 42 candidates changes the circled closest distance from 2.74% to 15.74% of tile width, including wraparound. Increasing density reduces spacing. The display does not measure a spectrum.",
+      "reason": "At the default candidate count, increasing density from 24 to 240 points shrinks the marked gap on the right from 13.11% to 3.68%. At one candidate the tiles match. This is a wrap-aware spacing comparison without spectral measurement.",
       "version": 2,
-      "fingerprint": "324f3804ab7e23c01ab0261987c357a59c6c7d8ceb93b5479645031f7dd172bf",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8510607641d3093592b2ea7a2c4beeb531d9ff0e8260207e27b883be362174c5",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With 24 points one candidate duplicates the random tile. At 42 candidates the marked pair spans the wrap and the gap rises from 2.74% to 15.74%. No spectrum was measured.",
+      "version": 1,
+      "fingerprint": "05ce3c607df8447092aad8df748999aa8711cef5bcf6c20e07e653629a78201e",
+      "reviewed": "2026-12-29"
     }
   }
 }

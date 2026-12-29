@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Separates similar poses by velocity and future path and connects the discrete trajectory choice to the limits of recorded coverage.",
+      "reason": "A straight request can lose to a turning clip on foot preference. The omitted braking action explains why no cost tuning can supply every requested transition.",
       "version": 1,
-      "fingerprint": "401b418271ba9ee5d3dc15f72d922da3e2c6714cd318e21be70d0ef49e69acde",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8e6203092283142e6f2e725495c6f92bff774c1e5ea32410b0a1936e0ff4b370",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Motion Matching guide identifies pose and trajectory channels in the search schema. The Game Animation Sample’s Pose History node supplies trajectory and previous pose data.",
+      "reason": "Epic’s Motion Matching schema separates trajectory and pose channels. The Game Animation Sample documents the captured traversal library. The five-candidate foot penalty is specific to this example.",
       "version": 1,
-      "fingerprint": "73425a88da23925b27de296c5e43c6f6f106b3ee6ba58cc566449d3cf678ceaf",
-      "reviewed": "2026-12-27"
+      "fingerprint": "86a8b32a180e1b27bcf304c82bcab6216512bb807f6cf3a7584a5d5eb3b14934",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "For a straight requested path the left-foot preference selects the straight clip. Reversing the preference selects the −28° right-foot clip instead. The turn endpoints highlight opposite branches. The search compares only five candidates.",
+      "reason": "With the default foot preference, the extreme requests select −28° and +29° right-lead clips. At a 16° request the left preference instead selects 0°. Matching weighs both inputs across only five alternatives.",
       "version": 2,
-      "fingerprint": "80e57d1f41efa7237e7d5d19ada07990efeacbb622a4983857f20e77918685c6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "cdbe77631c8a2e71281056b57f4ab780c70119489116c0f3c64c2b1c81205970",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At a straight request the right-foot preference switches the chosen path from 0° to −28° while the white dots stay vertical. The five-candidate cost trades heading against lead foot.",
+      "version": 1,
+      "fingerprint": "bbe63f5ca7411406fb18f510acc24c2f8d100e33e8f4edb5225a38dd30648ab8",
+      "reviewed": "2026-12-29"
     }
   }
 }

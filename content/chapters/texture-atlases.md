@@ -8,7 +8,7 @@ Extend each sprite’s border color into a gutter and inspect the smallest inten
 
 Imagine the four rectangles in the illustration filling an atlas with no gaps. The upper-left sprite takes half the width and half the height. Its center lies a quarter of the way across the sheet and a quarter of the way down. A mesh that samples the entire sheet by mistake puts the intersection of four sprites at its center.
 
-To select one sprite, shrink its usual coordinate range to the size of its rectangle and offset it to the correct corner. Increase Padding in the diagram. The available spacing changes, so an actual packer needs to report the new interior rectangle for every sprite. Empty space and a border filled with repeated edge pixels serve different filtering needs.
+To select one sprite, shrink its usual coordinate range to the size of its rectangle and offset it to the correct corner. Increase Sprite gap in the diagram. In the live example, Gutter reserves space inside each cell. The available spacing changes, so an actual packer needs to report the new interior rectangle for every sprite. Empty space and a border filled with repeated edge pixels serve different filtering needs.
 
 ## What happens when the icon scrolls?
 

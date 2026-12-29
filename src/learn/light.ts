@@ -1,0 +1,95 @@
+import { lesson } from './curriculum'
+export const light = [
+  lesson(
+    117,
+    'Where would you put the sun to reveal a column?',
+    'Look at the facets just above the base. Sunlight arrives from nearly one direction. A face turned toward the sun intercepts more of it than a face turned sideways. A face pointing straight at the sun can still receive none if something else intercepts that light first. Compare the gradual change around a shaft with the abrupt shadow across the ground.',
+    'For a doorway, rake the sun across one jamb. The bright edge can frame the destination while the shadow crosses the path. Here a separate sky and ground fill depends on orientation alone. It brightens even a sheltered recess. Inspect the isolated difference before deciding that a sunlit wall needs a stronger lamp.',
+    [
+      ['Fill only', [0, 1.15, -45], 'Scene'],
+      ['Add sun', [4, 1.15, -45], 'Scene'],
+      ['Sun signal', [4, 1.15, -45], 'Isolate'],
+      ['Turn sun', [4, 1.15, 65], 'Isolate'],
+    ],
+    [
+      'A dark patch moves across level paving as the sun turns. What changed at the edge?',
+      'Access to the sun',
+      'The paving normal',
+      'A flat floor has the same normal on either side. The moving edge traces the silhouette of a blocker seen from the light.',
+    ],
+    'Look at the diffuse dot product and the separate contribution of ambient light.',
+  ),
+  lesson(
+    118,
+    'How can a red wall color a neutral floor?',
+    'Follow two routes from the lamp. One runs straight down to the floor. The other ends at the painted wall first. Pigment absorbs some wavelengths more than others. Light scattered back out of the paint now carries its tint. A nearby floor patch catches more of this returning light than one across the room.',
+    'Hold the lamp near the wall for the first two views. The strongest comparison is along the seam, away from the core of the white pool. This model adds one shaped patch of bounce with distance falloff. A baked lightmap might store an effect like this for fixed scenery. Moving the lamp would leave that stored solution behind.',
+    [
+      ['Absorbing wall', [0, -165]],
+      ['Coral bounce', [95, -165]],
+      ['Lamp far away', [95, 170]],
+    ],
+    [
+      'A gray prop picks up pink near this wall. Which test separates bounce from a texture mistake?',
+      'Lower wall reflectance at fixed light',
+      'Dim every lamp',
+      'Suppressing the return path alone should remove the tint. Dimming the whole scene changes the direct reference too.',
+    ],
+    'See how Lightmass precomputes indirect lighting for static surfaces.',
+  ),
+  lesson(
+    112,
+    'Why does the plinth look glued down or floating?',
+    'Imagine standing on the stone floor looking out over a hemisphere. Beside the plinth, much of that hemisphere is blocked. Out in the courtyard, more of it can supply light. Ambient occlusion estimates this loss of access. Unlike a cast shadow, the contact band can surround the base on several sides at once.',
+    'In Isolate, follow the band around the foot of a column. Radius sets the neighborhood being tested. Strength exaggerates the estimate already found there. This particular pass darkens even directly lit stone, which can make seams look painted on. In a lighting pipeline you can apply the estimate selectively to the ambient contribution.',
+    [
+      ['Tight joints', [0.2, 2.4, 24], 'Isolate'],
+      ['Wide halo', [1.7, 2.4, 24], 'Isolate'],
+      ['On the stone', [0.65, 2.4, 24], 'Compare'],
+    ],
+    [
+      'The contact band has the right width but looks like ink. Change what first?',
+      'Reduce strength',
+      'Increase radius',
+      'Increasing radius admits more distant blockers. Reducing strength preserves the sampling neighborhood and softens its effect.',
+    ],
+    'Inspect how depth samples, range checks and blur produce a screen-space occlusion estimate.',
+  ),
+  lesson(
+    208,
+    'When can you see the path of a spotlight?',
+    'A bright pool on a floor tells you where the light ends. To see the cone from the side, light must also change direction on the way there. A ray from the camera can pass through several illuminated parcels of dusty air. Each sends a little light toward the eye and also attenuates light arriving from farther away.',
+    'The shader takes 28 steps through this volume. Look along the center of the cone, then at its edge where the ray spends less time in lit air. Thickening the air affects both scattering and transmission. For a route marker, check that the destination still reads. Multiple scattering between parcels is absent here.',
+    [
+      ['Clear air', [0, -23]],
+      ['Dust in light', [52, -23]],
+      ['Turn beam', [52, 26]],
+      ['Thick haze', [100, 26]],
+    ],
+    [
+      'The pool is visible but the air is black. What could reveal the beam from the side?',
+      'Add scattering particles',
+      'Polish the floor',
+      'The observer needs light from points along the path. A polished floor changes only the light arriving by way of the floor.',
+    ],
+    'Distinguish density in the volume from scattering intensity assigned to a light.',
+  ),
+  lesson(
+    219,
+    'Can you move attention without moving the sword?',
+    'A lens brings rays from one depth together on the sensor. Rays from nearer and farther points meet before or after it, leaving little disks instead of points. Widening the opening enlarges those disks for objects away from focus. It need not blur the object at the focus distance.',
+    'Keep the field of view fixed. Watch a thin edge of the sword against the distant stone as focus moves. The post effect gathers nearby colors using one depth per pixel. If a halo leaks across the edge, the renderer cannot fetch the hidden courtyard behind the blade. Reserve strong blur for a shot where the player can afford to miss that background.',
+    [
+      ['Closed down', [7.3, 0, 37], 'Scene'],
+      ['Sword', [7.3, 95, 37], 'Scene'],
+      ['Background', [17, 95, 37], 'Scene'],
+    ],
+    [
+      'The subject is sharp but the player needs to read a distant threat too. What helps?',
+      'Narrow the aperture',
+      'Move focus even closer',
+      'A smaller opening reduces defocus on both sides of the focused plane. Moving focus closer sacrifices more of the distance.',
+    ],
+    'Compare the near, focal and far regions in the depth of field visualization.',
+  ),
+]

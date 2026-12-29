@@ -1,0 +1,96 @@
+import { lesson } from './curriculum'
+export const world = [
+  lesson(
+    61,
+    'Can you move a gate without rebuilding the wall?',
+    'Imagine three artists making a gate, a stone bay and a parapet separately. They agree on bay width, ground height, pivot and the shape at each end. Now a designer can swap the middle bay without dragging its neighbors into place. A grid helps position pieces. Only the agreed edge profile keeps light from leaking through a seam.',
+    'Here seven requested door positions span the current wall. On three modules several requests resolve to the same socket. Watch the roofline as the gate snaps. In a real kit, test the corner and end cap first. Unique trim can hide repetition without changing the structural joints. Later you can batch compatible copies, a separate rendering decision.',
+    [
+      ['Three bays', [3, 1]],
+      ['Same socket', [3, 2]],
+      ['Center gate', [3, 4]],
+      ['Seven bays', [7, 4]],
+    ],
+    [
+      'Every pivot lands on the grid, but light leaks through the join. Inspect what first?',
+      'The mating edge profiles',
+      'The number of draw calls',
+      'Snapping aligns origins. A bevel or a mismatched edge can still leave a gap between meshes.',
+    ],
+    'Check how grid size and pivot conventions affect placement of building pieces.',
+  ),
+  lesson(
+    79,
+    'Does a hillside of trees need a draw per tree?',
+    'A mesh describes a local shape. An instance supplies enough extra information to place one copy, such as a transform for size and orientation. Here a batch of trunks and another of crowns reuse geometry across the grove. The tree count can grow without issuing a new pair of mesh draws for every accepted position.',
+    'Candidates are attempts at planting. Compare the placement count with the requested count and look for the steep slopes and high peaks that reject trees. Then turn the camera to stack the crowns. The GPU still transforms vertices for the instances and can shade overlapping foliage many times. A draw count alone cannot tell you whether the hillside is cheap.',
+    [
+      ['Few candidates', [24, 25]],
+      ['Dense hillside', [360, 25]],
+      ['Look across', [360, 110]],
+    ],
+    [
+      'Submission time falls but the dense view is still slow. What should you measure next?',
+      'Vertex work and overlapping pixels',
+      'Only the number of source files',
+      'Reusing one crown does not guarantee that its projected triangles are small or that hidden leaves are free to draw.',
+    ],
+    'Compare how static mesh foliage and actor foliage are grouped and rendered.',
+  ),
+  lesson(
+    273,
+    'How close can a coarse silhouette get before it gives itself away?',
+    'Look at the same contour in the solid and wire views. Both use the selected mesh. At a switch distance of eight meters, moving from seven to eight swaps the entire surface. The wire view exposes the triangles saved. The solid view tells you whether a viewer would notice the bargain.',
+    'Hold distance at eight and move the switch across it to remove the scale change from the comparison. A game often chooses by projected size so that a zoom lens can bring detail back. Different entry and exit thresholds, called hysteresis, can prevent rapid toggling when a camera hovers near a boundary.',
+    [
+      ['Fine at 8 m', [8, 9]],
+      ['Coarse at 8 m', [8, 8]],
+      ['Switch too soon', [3, 2]],
+      ['Far away', [19, 8]],
+    ],
+    [
+      'A telescope enlarges the mesh without moving the player. What signal should favor more detail?',
+      'Projected size',
+      'World distance alone',
+      'The object now covers more pixels. A fixed world distance misses the change in lens.',
+    ],
+    'Review how screen size can drive a level of detail transition.',
+  ),
+  lesson(
+    276,
+    'Can the renderer skip a beacon if only the tip peeks through?',
+    'Draw lines from your eye through the two edges of the slit and extend them beyond the wall. A beacon can contribute if its projected span overlaps that window at all. The center might be blocked while an edge is visible. This is a different question from whether the beacon lies within the camera frustum.',
+    'Slide the observer without widening the gap. A nearby wall sweeps across distant objects quickly. The minimum opening here still leaves a slit. This two-dimensional test assumes one opaque barrier. In a game, testing a hidden district as a group may pay for itself while testing each pebble separately may cost more than drawing it.',
+    [
+      ['Narrow slit', [0, 50]],
+      ['Lean left', [0, 27]],
+      ['Open gate', [85, 27]],
+    ],
+    [
+      'A thin slice of a large beacon might still show. Which mistake creates a visible pop?',
+      'Rejecting it too soon',
+      'Drawing it for an extra frame',
+      'An extra candidate costs work but the depth test still hides its covered pieces. A rejected candidate cannot contribute even its visible edge.',
+    ],
+    'Compare frustum rejection with visibility behind opaque blockers and the overhead of culling.',
+  ),
+  lesson(
+    281,
+    'Why refine just a few strips of one cliff?',
+    'An object-level switch treats the whole cliff as one decision. Here each strip can instead use a pair of triangles or a grid of 98. Give three strips the finer grid and move the priority point. Detail moves across the same object while the total triangle count stays fixed. Look at where the profile gains small bends.',
+    'Nanite organizes real geometry into a hierarchy of clusters, selecting detail according to the view and projected error. This toy ranks twelve strips by distance to a chosen point. Its budget is a teaching control, not a Nanite setting or an eye tracker. It cannot demonstrate streaming costs, seamless hierarchy transitions or the time to rasterize a frame.',
+    [
+      ['All coarse', [0, 20]],
+      ['Three left', [3, 20]],
+      ['Three right', [3, 80]],
+      ['All fine', [12, 80]],
+    ],
+    [
+      'A ridge needs detail at one end. What does local selection buy you?',
+      'Finer triangles only where useful',
+      'Free rendering of every triangle',
+      'A local choice avoids upgrading the whole mesh. It still costs work to select, fetch and draw the visible geometry.',
+    ],
+    'Read how Nanite breaks meshes into clusters, swaps detail and streams geometry.',
+  ),
+]

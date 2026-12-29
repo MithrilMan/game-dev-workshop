@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The index slider is distinguished from a numerical refraction solver. A pool step and parallel pane separate angle, path length and lateral displacement.",
+      "reason": "Lower medium index matches the diagram. A 45° ray entering index 1.50 predicts about 28° from the normal and gives the equivalent live control value. The oar example covers screen-edge failure.",
       "version": 1,
-      "fingerprint": "d2ddfe6d6da95591fa3763aa878abf475470e73379c8305c6a13dcc2057b7a1b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "39ea249ba362bc637670e00ec9eddff97073a5b5efdfe03576ed6f8786043140",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL's Cubemaps refraction section connects Snell's law to lookup direction. Epic supplies material indices, and Catlike Coding's Looking Through Water demonstrates the screen-image approximation.",
+      "reason": "LearnOpenGL’s Refraction section introduces Snell’s law and index ratios. Epic gives the index convention and Catlike Coding’s Fake Refraction shows a displaced background sample.",
       "version": 1,
-      "fingerprint": "c422807daf310c5743dbc257f0cfb38654ce5bf432178a5583e365937a564a07",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b112f8ae14832b9037c1acaf65c6ccfb4b34238334dbe8cc5f2e78973723a07b",
+      "reviewed": "2026-12-29"
     },
     "study": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "29da09ac359584c8a8f0253a724ccff1d8aad6e4f7c26cb5c638e85cf287a55b",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 54° incidence the outgoing ray followed the dashed line at index 1.00 and bent to 32.6° at 1.50. The vertical normal anchors both angles. No reflected power is inferred.",
+      "version": 1,
+      "fingerprint": "ebeed83d74444e439a80cf543299cebbe3bb748aa810f68e9693ab6f242c7566",
+      "reviewed": "2026-12-29"
     }
   }
 }

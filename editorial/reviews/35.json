@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A brick wall and paired paint samples separate reflectance from illumination, exposure and display encoding. The metal exception is explicit.",
+      "reason": "The compass sample stays fixed during relighting until Painted shadow changes the map. All three lesson cues are available in the article. The conversion of sRGB code 128 to about 0.216 linear separates an encoded sample from light energy.",
       "version": 1,
-      "fingerprint": "6c21cdedf97fedd37ec55b889c41fbc58d0595f62655cc89e7957a5b9ff4db56",
-      "reviewed": "2026-12-27"
+      "fingerprint": "abcfe69fda72e768bdf6048a5d5a9a0fb6bd85cf4d8c73243bf1a8b822c0107e",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's Base Color section describes polarized capture and measured values. LearnOpenGL separates diffuse color from outgoing lighting, and Blender's bake contributions explain how lighting can enter a map.",
+      "reason": "LearnOpenGL excludes baked lighting from albedo. Epic defines Base Color for different materials and Blender’s diffuse color bake can exclude direct and indirect lighting, supporting the extraction example.",
       "version": 1,
-      "fingerprint": "b72b1fc469c6a0b914b4429bb86f7ca911f7ba8873755907f181c239ac6f4b92",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4a49b2d8a8fe7f9d1671b3ec66d30e1a692428bd90331140c4d6b4a32ccf497b",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -50,6 +50,20 @@
       "version": 1,
       "fingerprint": "e4031d6b07654c4686b8e642a2a3fd4c6cceebba22729766b7c0d9bbfba9e47c",
       "reviewed": "2026-12-28"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "At hue 202 the unlit sample stayed #247EB2 as moving the light changed the lit sample from #5991B6 to #2B6489. Baking the shadow changed the unlit sample to #102E49. The lesson uses a dielectric color map, with no cel pass.",
+      "version": 1,
+      "fingerprint": "734873eb923b030e1c2b7fea548135386ec70b9af214ea2da9e83c7f795a121d",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The compass texture stayed #247EB2 at both lamp angles while the lit sample changed from #5991B6 to #2B6489. The source and lit views let the reader distinguish reflectance from illumination.",
+      "version": 1,
+      "fingerprint": "844d7a6b8c75d7383c8a364dd229aea7f2e8e69cef7b1224fc76be3f76eeba55",
+      "reviewed": "2026-12-29"
     }
   }
 }

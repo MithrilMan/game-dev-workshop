@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "278fec37fecf31a69d3a937334b1f5050973819c76864582ac1ca0a5d83cc90f",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The packed picture retains its ring, stripe and dots. Switching the extraction from red to blue replaces a grayscale ring with nine white dots.",
+      "version": 1,
+      "fingerprint": "b9a54629d31c18baf3080e6c6a2b511dd0ad7e96d3b99b2df8a39dd9c8f8387a",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "With shadows enabled, the blocker creates a coarse stair-step at 6 and 7 rows and a much finer edge at 78. Turning shadow weight off removes the wedge but leaves the blocker. Quantization starts at the grid edge and each view ray uses 24 depth slices.",
+      "reason": "At 6 cells high the shadow is a few large square steps, at 78 it becomes a clear wedge. Zero shadow weight removes the wedge but leaves the block at the same location.",
       "version": 2,
-      "fingerprint": "e3a0f452e42d63a95d5d19bf19e8db7e806240b7dbc8a7b767443d11abd7083d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9375e7c4acaa1b8a549b7d73a74eee2cbde6177f2b3334fa0cae25b40084d5d2",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Raising grid height from 7 to 70 resolves the diagonal shadow below the same blocker. The horizontal count also rises tenfold and there are still 24 depth slices.",
+      "version": 1,
+      "fingerprint": "189131f75ee401d46236a5121ef9ed86515594a181794b740cfbe5588739fffa",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "28edd10811f863f977540983fef397337bfac0b8084e7ab929a048eed51ae156",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 17° low shelves were already white. At 53° snow reached most of the same hill except for steep dark flanks. A cave floor tests the missing shelter information.",
+      "version": 1,
+      "fingerprint": "f933202035ea0743c36d9d72c24538e322aaa3d08e4c014c56cda54c3ddcf6ec",
+      "reviewed": "2026-12-29"
     }
   }
 }

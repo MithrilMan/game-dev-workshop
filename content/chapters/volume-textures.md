@@ -6,9 +6,9 @@ A ray through the cloud can sample many such points and accumulate their contrib
 
 ## A single slice can be misleading
 
-Move Slice index across the stack in the drawing. The turquoise cross section grows and then shrinks. One small patch could represent the tip of a large rounded cloud or the whole of a small wisp. The adjacent layers reveal which interpretation fits. The third texture coordinate lets the renderer ask for any of those locations.
+Move Slice through the six layers in the drawing. The turquoise cross section grows and then shrinks. One small patch could represent the tip of a large rounded cloud or the whole of a small wisp. The adjacent layers reveal which interpretation fits. The third texture coordinate lets the renderer ask for any of those locations.
 
-Consider a point halfway between two slices. One has a dense patch at that horizontal location, while the other contains clear air there. Linear interpolation along depth can return an intermediate density. In a 3D texture the renderer can also blend across the neighboring positions within each slice.
+Consider a point halfway between two slices. One has a dense patch at that horizontal location, while the other contains clear air there. Linear interpolation along depth can return an intermediate density. In a 3D texture the renderer can also blend across neighboring positions within each slice. The live study places its plane at the center of each of 32 layers. Stepping Slice index lets you compare those stored sections directly. It skips the spaces between layers where you would see the depth interpolation.
 
 ## A stack of pictures or a volume?
 

@@ -12,6 +12,6 @@ A simple teaching curve divides each input by one plus itself. Two becomes about
 
 ## What to inspect at the cave mouth
 
-Change Compression in the illustration. Count how many of the brightest steps you can distinguish, then look at the middle steps. Keeping detail in the brightest section may change the apparent separation elsewhere. The numeric example is one possible curve, independent of the illustrated shapes.
+Change Compression in the illustration. Count how many of the brightest steps you can distinguish, then look at the middle steps. Keeping detail in the brightest section may change the apparent separation elsewhere. The live temple adds a White point control to that teaching curve. At full Compression, setting White point to six maps a channel value of six to one. Lower it to one and values above one lose their separation again.
 
 Now imagine carrying a torch into the cave. Raising exposure to reveal a carving also pushes the entrance farther into the compressed region. A curve determines how values are distributed once they reach it. Exposure controls where the scene values enter that curve.

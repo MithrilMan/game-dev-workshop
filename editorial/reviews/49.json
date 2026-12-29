@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender's Wave Texture distortion hint explains adding centered noise to coordinates. The Noise Texture inputs distinguish overall scale from finer octaves, supporting the knot example.",
+      "reason": "Blender’s current Wave Texture manual describes bands, rings and distortion of the sample coordinates. The Noise Texture reference explains how scale and detail affect variation, supporting the wood grain exercise.",
       "version": 1,
-      "fingerprint": "3f6a6bb670480e8a745e0e4d784094229635be3cc24f8c9bc396184eea5642e3",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c368cdb30198ef0984107b0247543e4c18b284e6c23f4f984dff658762a7e93e",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "29da09ac359584c8a8f0253a724ccff1d8aad6e4f7c26cb5c638e85cf287a55b",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Near-horizontal grain bends around a central knot as the coordinate warp increases. Farther from the knot the repeated bands stay recognizable.",
+      "version": 1,
+      "fingerprint": "10224fba63bd65f7c1422fee665ad446df4dd4761394d91351ed0d44bb84b2e9",
+      "reviewed": "2026-12-29"
     }
   }
 }

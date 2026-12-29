@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The sky and stone comparison demonstrates texture masking. The fixed seed is distinguished from per-frame grain and from low-sample rendering noise.",
+      "reason": "The reader can vary strength without reseeding, then deliberately rearrange the specks. Sky, stone and indirect-light noise distinguish masking from a noisy lighting estimate.",
       "version": 1,
-      "fingerprint": "b2b75424f7b8e7663ac71dd4002a3c9c4432217c387d94f12e19718f6a82c951",
-      "reviewed": "2026-12-27"
+      "fingerprint": "cbc4ebaf0f082c0d1964f743eea81701ee658d47f3cdf248899075c555b98de1",
+      "reviewed": "2026-12-29"
     },
     "interaction": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity’s Grain effect describes simulated film noise. Epic’s Film Grain controls separately expose shadow, midtone and highlight intensities and the apparent texel size.",
+      "reason": "Unity Grain describes a noise overlay. Epic’s film grain settings distinguish grain size and strength, which the live sample varies independently.",
       "version": 1,
-      "fingerprint": "29dca1430c6fb4de452cfce31cd27bb8d22add193736419a5f41cbd721555a24",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5ea0fa0cb34bfdb2e7ac3b0c32336e485ea36ac2f54940d38c402bf78d6fad76",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -36,6 +36,13 @@
       "version": 2,
       "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At a fixed sample index and amount, fine gray noise resolves into large square cells at 8 px. The isolated field avoids confusing grain with stone texture.",
+      "version": 1,
+      "fingerprint": "6df9dff642ab01e04efe84892d298c60145c7d88ebecf052143b6617fcdc87a4",
+      "reviewed": "2026-12-29"
     }
   }
 }

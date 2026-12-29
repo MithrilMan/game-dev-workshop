@@ -16,16 +16,19 @@ export async function checkReader(context, origin, entries) {
         await page.evaluate(() => document.fonts.ready)
         const article = page.getByRole('article')
         await article
-          .locator('.monitorLabel, .benchInner fieldset:enabled input')
+          .locator('.monitorLabel, .benchInner fieldset:enabled input, .badgeLab fieldset:enabled input')
           .first()
           .waitFor({ timeout: 20000 })
         assert.ok(await article.locator('#playground canvas').isVisible(), path + ' inline demo')
-        const headings = article.locator('#part0 section').getByRole('heading', { level: 2 })
+        const headings = article.locator('#part0 section:not(.practiceCheck)').getByRole('heading', { level: 2 })
         assert.deepEqual(
           await headings.allTextContents(),
           chapters.map((chapter) => chapter.heading),
           path,
         )
+        const presets = article.locator('#playground .tryPair button')
+        assert.ok((await presets.count()) >= 2, path)
+        assert.equal(await article.locator('.practiceCheck .decision button').count(), 2, path)
         if (study) assert.equal(await article.locator('.study img').getAttribute('alt'), study, path)
         assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), path)
         assert.equal(await article.locator('.pause[aria-label="Pause"]').count(), 0, path)

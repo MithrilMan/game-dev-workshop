@@ -39,10 +39,10 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The arc stays attached when the right socket moves from low to high. With the high target and zero jitter both lengths are 4.95 m. Full jitter takes the sampled path to 8.23 m while the direct gap stays fixed. This is a frozen path.",
+      "reason": "At both target heights the core rests on the sockets. At the default height the straight path matches the 4.81 m gap and the irregular one grows to 8.14 m. This frozen shape does not simulate electricity.",
       "version": 2,
-      "fingerprint": "3875e1568b310db9b799878395b9e48cfc35433d79831eed9f254abcdc64d6b0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "189c5ea2556c5e10c2b57c0907a4094d90d33fce678457564a85213fc79068f3",
+      "reviewed": "2026-12-29"
     },
     "evolution": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "dbef547b30ce2380ec254d5b654f026210f965c92c673e4552ab983673da79af",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Both sockets remain attached at the same 4.89 m gap. Full jitter bends the measured path to 8.20 m. The seeded interior offsets taper at the ends.",
+      "version": 1,
+      "fingerprint": "304e3e3ddc77892ad894ced1320a8eb4111a760cb073a50d1bd549178734467d",
+      "reviewed": "2026-12-29"
     }
   }
 }

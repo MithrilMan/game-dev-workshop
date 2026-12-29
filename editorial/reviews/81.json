@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A branch pivot experiment distinguishes local rotation from inherited motion. A bent hinge and stretched tree identify transform-space mistakes independently of wind timing.",
+      "reason": "The fixed branch socket anchors a subtract, rotate and restore example. The local six-pivot demonstration is distinguished from exported hierarchies where a moving parent carries the hinge.",
       "version": 1,
-      "fingerprint": "299aa1e6748a572dece16623bdfc4ea3ac8bc3607654d9167dae95eb706e8311",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e50ae71f8cadfd90d73a5cffa8667783b0d1af53ae7d24b94e833dbcfd91ea84",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's Pivot Painter Tool 2.0 explains individual pivots and inherited motion. The content examples isolate locking pivots, rotating normals and delaying movement through a hierarchy.",
+      "reason": "Epic’s Pivot Painter 2.0 guide describes pivot textures, rotation and parent relationships. The Content Examples include an advanced tree with branch and leaf motion. The example here supplies vertex attributes.",
       "version": 1,
-      "fingerprint": "7be5edaa9d8884d1db8d834706027844f8232df605f6512a3d67e88e660c24fc",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9c690e6ebca1494a65f750f2072cb1d3282acc9cfbdce494efed5105c3dae1f6",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "fe63816950dacef65c0e39357d4de557fcd4c5cc8d40d453d09ce6632455ac00",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At phase zero, increasing sway bent the lowest pair of branches upward while all six gold sockets stayed fixed. The leaf tips rotated with the branches. This isolates a single pivot level.",
+      "version": 1,
+      "fingerprint": "fc3c6258835729898c9bb6dab12c4eaa92acbd9e06685a6842af43baa7c856ce",
+      "reviewed": "2026-12-29"
     }
   }
 }

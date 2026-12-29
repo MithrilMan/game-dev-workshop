@@ -12,6 +12,6 @@ A processor can update many such records in batches. The useful distinction here
 
 ## Separate population from work per particle
 
-Pause the spark lab, choose an emission of 100 per second and set Lifetime to 1,000 milliseconds. The steady population is about one hundred. Double the emission and halve the lifetime. The estimate stays close to one hundred while twice as many new records are created each second.
+In the live fountain set Births per second to 50 and Lifetime to 1,600 milliseconds. You get 80 active particles. Try 100 births per second and 800 milliseconds instead. The population remains 80, but a steady emitter would now create twice as many records each second. Watch the older embers near the floor disappear from the shorter-lived shower.
 
-A game doing expensive setup at birth can feel that difference. Another effect dominated by a collision check on every living particle may see a smaller change. The lab reconstructs a stylized shower in JavaScript. It lets you compare the distributions without assigning a performance figure to either implementation.
+A game doing expensive setup at birth can feel that difference. Another effect dominated by a collision check on every living particle may see a smaller change. The fountain rebuilds a snapshot in JavaScript by stepping each ember forward from birth. It keeps counting embers below the floor until their lifetime expires. The separate Effect lab gives sparks a bounce instead. Neither view measures the cost of a running game.

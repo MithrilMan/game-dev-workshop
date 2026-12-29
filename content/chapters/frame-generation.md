@@ -6,7 +6,7 @@ Follow the background uncovered behind the car and the speedometer drawn over it
 
 ## Halfway is a prediction
 
-A car moves eighteen pixels between two consecutive rendered pictures. Under steady motion, an intermediate image halfway through the interval would show the car nine pixels farther along. The amber mark in the diagram represents this estimate. Averaging the two images without moving their contents would instead show two faint copies of the car.
+A car moves eighteen pixels between two consecutive rendered pictures. Under steady motion, an intermediate image halfway through the interval would show the car nine pixels farther along. The gold figure in the diagram uses this same assumption. In the road study, set Between frames to 50%. The left side averages pictures without moving their contents and shows two faint cars. The right side uses the known travel of an isolated car layer to position a single car. A practical generator must estimate correspondence from the inputs it receives.
 
 Estimating where pixels travel lets a generator bring corresponding details together. A rotating wheel is a harder case than the car door. Several nearly identical spokes can appear at the same locations after a turn, making the apparent motion ambiguous. A sparkle visible only between the two source pictures may leave no evidence in either one.
 

@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "5959620a4820c2a55cc00aff19c298ee31ce4331a37a04e13f1c80060ba771ea",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With smooth water and 44% of the source remaining, the lower sail stayed reflected but both tips disappeared. The prompt distinguishes absent screen data from insufficient search steps.",
+      "version": 1,
+      "fingerprint": "c84ebb87e7ec45da73c395cc64cea7d98547a0b2107e5ac1f89e94d15cab33e8",
+      "reviewed": "2026-12-29"
     }
   }
 }

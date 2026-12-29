@@ -6,7 +6,7 @@ Behind the camera, perspective projection can flip that direction. Turn slowly t
 
 ## Move through the boundary
 
-Use Target position to follow the objective as it crosses the edge. Inside the picture, the marker can sit over the object. Once the object is outside, the arrow has a new job. It reports the direction to turn, while its distance from the edge stays roughly constant.
+In the diagram, use Target offset to follow the objective as it crosses the edge. Inside the picture, the marker can sit over the object. Once the object is outside, the arrow has a new job. It reports the direction to turn, while its distance from the edge stays roughly constant.
 
 Imagine a tall display and a wide one showing the same bearing towards the upper right. A line from the center can meet the top edge first on one screen and the right edge first on the other. Working out the intersection for the actual usable rectangle keeps the arrow on that bearing. Forcing both coordinates to their limits can pin many unrelated directions to a corner.
 

@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A four-sprite layout separates padding from edge extrusion. UV remapping and wrapping explain why packing behaves differently from separate textures.",
+      "reason": "The sprite gap in the drawing and the gutter within a fixed cell in the live test serve different comparisons. The cell center calculation explains coordinate remapping before the chapter asks how filtering can reach a neighbor.",
       "version": 1,
-      "fingerprint": "b1d8b4281fe1ae4e81ef52629aa1dd55892ed1e87d0cc470e64c6c87c45dc093",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6daede7d00027ffb1fe212eb96c27ee9a734dccb5dd142ffbff2c14ee6601ad6",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity's SpriteAtlasPackingSettings defines padding, rotation and tight packing. Blender's Margin Method explains UV spacing. Epic's rendering guidance supplies performance context rather than a fixed batching guarantee.",
+      "reason": "Unity exposes padding between packed sprites and Blender describes UV margins. Epic’s rendering guidelines explain why sharing a texture alone cannot establish the number of draws.",
       "version": 1,
-      "fingerprint": "b79a26416894855dac1415597257733b84ef50e66d726da685fd3440b9d5dd2a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "536cd5614aa5bba540d3cee258ff14c855bead732ecbe15130fbedd61a503970",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "74cf88e70d495c6330e347d759a0561c9539c1ea6901a101c2b55cb743572227",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Cell 3 keeps its five-point star. Twenty pixels of margin on each side reduce the usable width from 128 to 88 pixels, with a dark frame in the enlarged crop.",
+      "version": 1,
+      "fingerprint": "99fa1a4a7cb81f506e29bab9b445a88d93bd5460a1777892c79cb0c9b8b2183d",
+      "reviewed": "2026-12-29"
     }
   }
 }

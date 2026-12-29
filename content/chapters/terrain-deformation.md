@@ -1,6 +1,6 @@
 ## What should a tire rut remember?
 
-A wheel passing over snow can write a strip of lowered height into a map. The surface samples the changed heights and derives new slopes, so light catches the rut even after the vehicle leaves. A dark track painted on top would retain its color under every light.
+A wheel passing over snow can write a strip of lowered height into a map. The surface samples the changed heights and derives new slopes, so light catches the rut even after the vehicle leaves. A dark stripe painted on a flat road can imitate the color of a rut. Move a light from one side to the other. On a real groove the bright inner face changes sides. A stripe that changes only the base color cannot produce that reversal.
 
 Drive back across the rut. If the wheel should drop into it, the physics representation also needs the changed elevation. A visual-only deformation may be enough for powder underfoot. The lifetime of the tracks determines how much terrain history has to be retained.
 

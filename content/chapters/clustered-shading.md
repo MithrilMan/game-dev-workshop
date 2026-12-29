@@ -12,6 +12,6 @@ A list built for the whole square may include both lights. Divide the square’s
 
 ## A candidate still needs a test
 
-Move Cluster position and watch when a colored circle first touches the marked tile. The touch is enough to put the light on a conservative list. Most points in the tile may still lie outside that circle. The illustration shows a flat slice through the selection process. A real light volume can also miss a cluster in depth.
+Move Cluster depth in the diagram and watch when a colored circle first touches the violet cell. The touch is enough to put the light on a conservative list. Most points in the cell may still lie outside that circle. In the live study, hold Light reach fixed and raise Depth slices. Compare the total area highlighted before looking at the count. More small cells can be touched while covering less empty space. The illustration shows a flat slice through the selection process. A real light volume can also miss a cluster in depth.
 
 A lantern just across a wall might pass all of these distance tests. A shadow test can still be needed to decide whether its light reaches a particular point. Crowding dozens of lanterns into one tiny room leaves a long list even when the rest of the city is cheap to shade.

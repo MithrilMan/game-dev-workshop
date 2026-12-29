@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A threshold crossing and reverse scrub explain the fixed mask, and the chapter identifies the lab’s missing interior and background information.",
+      "reason": "The ruined pillar’s threshold example is identified as a picture filter. The object-space crystal instead discards fragments, exposing the background without constructing new interior stone.",
       "version": 1,
-      "fingerprint": "e1cb45fd26b4e1904456fe725fae0d626586c5d39d7c6a832c6b4ec003c72d67",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4a4f23a1597aed9d79bbe5662a19910da193d4ec0b10e49bd8248c2756a17c3d",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -25,17 +25,31 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "VFXDoc’s Alpha Erosion distinguishes a moving mask threshold from uniform opacity fading. Blender’s Noise Texture explains how layered noise can provide the mask detail.",
+      "reason": "VFXDoc’s Alpha Erosion shows the threshold comparison. Blender’s Noise Texture explains the underlying procedural signal. The crystal shader discards low values, while the separate image filter substitutes a dark color.",
       "version": 1,
-      "fingerprint": "5449401bebe9b4984d375f3e42c62a2c0282ff83f47802f0b53149900e7e25a3",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9c71d009d37d58332d7e40029fbf5618aacec6efe8731ec905dfcdf34c757fac",
+      "reviewed": "2026-12-29"
     },
     "study": {
       "status": "verified",
-      "reason": "The grayscale field stays intact while the right crystal goes from solid to absent as cutoff rises. At mid-cutoff, increasing rim width turns more surviving surface gold without filling the holes. The fragment test operates in object space.",
+      "reason": "The left field remains visible when cutoff removes the entire right crystal. At zero cutoff the crystal is solid. Changing rim width at the default threshold spreads gold across surviving regions without recovering discarded fragments.",
       "version": 2,
-      "fingerprint": "ea71444e94e8ee7fe9f26dc32f2ad7baae34ee209989bfdd2e287dab8cbc6f82",
-      "reviewed": "2026-12-27"
+      "fingerprint": "66f91400f4e239d2f38a53d83d6646e670ac5bf33d31703da23f180cd04bc356",
+      "reviewed": "2026-12-29"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "At a cutoff of 0.54 a wider rim increased gold on surviving areas while the same dark noise patches stayed open. At 1 the right object vanished. No mesh was displaced.",
+      "version": 1,
+      "fingerprint": "63c1b0e47dc48fbed1d738622e4b6d011940f67a0d92eb165dc251a768a31fd6",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The left noise pattern and the holes in the right crystal stay fixed at 47% cutoff. A wider rim turns more surviving faces gold. The test asks how to recover a discarded area.",
+      "version": 1,
+      "fingerprint": "402dd13e1acd429d65de259464a1ce1072056c8f4a4593c58f6d2b99a478ef93",
+      "reviewed": "2026-12-29"
     }
   }
 }

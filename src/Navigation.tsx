@@ -1,7 +1,7 @@
 import { galleryPath } from './evolution/scenes'
 import { learningPath } from './learning'
 import { lessons } from './labs/registry'
-import { findExperiment } from './temple/experiments'
+import { articleTemple as findExperiment } from './practice/modes'
 import { StudioLink } from './temple/Studio'
 import { scenes } from './worlds/lessons'
 import { surfaces } from './surfaces'
@@ -402,7 +402,7 @@ export function Listing({ current, saved }: { current: Page; saved: number[] }) 
       (!mode ||
         (mode === 'demo' && demos[t.id]) ||
         (mode === 'schema' && plates[t.id]?.control) ||
-        (mode === '3d' && (surfaces[t.id] || scenes[t.id] || lessons[t.id])) ||
+        (mode === '3d' && (t.id === 35 || surfaces[t.id] || scenes[t.id] || lessons[t.id])) ||
         (mode === 'engine' && findExperiment(t.id)) ||
         (mode === 'video' && video[t.id])),
   )
@@ -416,7 +416,8 @@ export function Listing({ current, saved }: { current: Page; saved: number[] }) 
       {!current.saved && (
         <p className="intro" role="status">
           {list.length} {list.length === 1 ? 'entry' : 'entries'} · {list.filter((t) => demos[t.id]).length}{' '}
-          effect labs · {list.filter((t) => surfaces[t.id] || scenes[t.id] || lessons[t.id]).length} 3D
+          effect labs ·{' '}
+          {list.filter((t) => t.id === 35 || surfaces[t.id] || scenes[t.id] || lessons[t.id]).length} 3D
           studies · {list.filter((t) => plates[t.id]?.control).length} adjustable diagrams ·{' '}
           {list.filter((t) => findExperiment(t.id)).length} temple lessons ·{' '}
           {list.filter((t) => video[t.id]).length} videos
@@ -425,8 +426,8 @@ export function Listing({ current, saved }: { current: Page; saved: number[] }) 
       {current.lab && <StudioLink />}
       {current.lab && (
         <p className="intro">
-          Open any entry to try its live example alongside the explanation. Temple lessons also open in the
-          shared 3D studio.
+          Open any entry to try its live example alongside the explanation. Each comparison also opens in the
+          shared studio.
         </p>
       )}
       {current.saved && <p className="intro">Entries saved in this browser.</p>}
@@ -512,7 +513,7 @@ function Entry({ t }: { t: Term }) {
             {plates[t.id].control ? 'Adjustable' : 'Illustrated'}
           </small>
         )}
-        {(surfaces[t.id] || scenes[t.id] || lessons[t.id]) && (
+        {(t.id === 35 || surfaces[t.id] || scenes[t.id] || lessons[t.id]) && (
           <small>
             <Box />
             3D

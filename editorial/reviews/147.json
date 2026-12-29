@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "With the same 32° elbow angle, the fixed and moving shoulders give different wrist headings. At zero shoulder they coincide. At +34° and +55° the right claw points almost straight up. These are inherited planar transforms.",
+      "reason": "Both elbow endpoints turn both claws around their respective upper arms. At the default 32° elbow, sweeping the shoulder leaves the left heading at 32° and takes the right from −4° to 66°. These rotations share one plane.",
       "version": 2,
-      "fingerprint": "e9bb3d81edef41e42308e807accea6ef0ece21c040d2d3e024d686a478a6a2e8",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d2f933886ebf79da5085b4706b9f4e6c6da634782d1c5de96e4a3345b54fa2ca",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With elbow bend held at 55°, the left claw keeps its heading while the right reaches 89° after a 34° shoulder turn. The two planar rotations add down the chain.",
+      "version": 1,
+      "fingerprint": "6a9be562805a0ebd2f2945423d33743d1c02ff5bf6355dd6975f44231acfc5b3",
+      "reviewed": "2026-12-29"
     }
   }
 }

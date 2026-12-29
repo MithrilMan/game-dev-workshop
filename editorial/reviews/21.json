@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "f7c57f2e1fa095c138c4332bb4e7917a1136b04c015311927e7537bfb530e95c",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The lip rounds as six sides become 96. The wire view and count change from 156 to 2496 triangles per coupling without a taller profile.",
+      "version": 1,
+      "fingerprint": "a36bcf6f5b41c8998e262ae124f38410a932fb9cb4ac63f6d4c3488cf06bae0c",
+      "reviewed": "2026-12-29"
     }
   }
 }

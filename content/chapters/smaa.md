@@ -14,4 +14,6 @@ Follow the marked run in the illustration to its ends. The edge map describes wh
 
 Imagine a diagonal crossing only a narrow corner of a dark pixel. A little light from the bright side can suggest that partial coverage. Applying the same blend everywhere along the run would give the edge a uniform fuzzy border. Varying the weights lets a shallow slope progress more gradually across the grid.
 
+On the live wing, compare Search distance one and ten at full Coverage weight. The model measures matching colors to either side and uses the difference in run lengths as a shortcut. It omits the precomputed areas and diagonal searches of the full method.
+
 The spatial evidence has a limit. A thin rail can disappear between sample locations during a pan. An edge search has very little to work with in the missing section. When comparing two SMAA options, check whether either also uses samples from other frames or additional coverage positions.

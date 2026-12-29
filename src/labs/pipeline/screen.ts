@@ -279,7 +279,7 @@ export function screen({ root, id, a, b }: Study) {
   if (id === 259) return 'Samples along the ground projection × ' + a
   if (id === 255)
     return (
-      'Car ' + (0.36 * a - 0.27 * b).toFixed(1) + '% · Background ' + (-0.27 * b).toFixed(1) + '% of width'
+      'Car ' + ((36 * a - 27 * b) / 100).toFixed(1) + '% · Background ' + (-0.27 * b).toFixed(1) + '% of width'
     )
   if (id === 237) return 'Middle patch before exposure · Untreated 0.500 / Linear 0.214'
   if (id === 221 || id === 222)

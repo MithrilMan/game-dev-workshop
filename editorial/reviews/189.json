@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Uses changing cross sections to explain interpolation and contrasts a continuous third coordinate with discrete texture-array layer selection.",
+      "reason": "The six-layer Slice illustration is distinguished from the 32-layer Slice index control. Layer-center sampling explains why the live plane cannot show intermediate filtering in depth.",
       "version": 1,
-      "fingerprint": "cd05e76ba9cab2ca805c7c7304f42b55bcff2a38e43deb82ec7a34049158a899",
-      "reviewed": "2026-12-27"
+      "fingerprint": "2edacf6b29878c3b8c2852804f81d09e9385d70648592bc064c7ac9dba4cc579",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity’s 3D textures introduction explains three-dimensional bitmap data and volumetric effects. Epic’s Volumetric Cloud guide provides a material-driven rendering application.",
+      "reason": "Unity’s 3D Textures manual describes the third dimension and density uses. Epic’s cloud documentation treats tracing separately. The live shader places its coordinate at a layer center.",
       "version": 1,
-      "fingerprint": "0c7e61dd7f5b5574e0eaf7a0cd03d88245890b532c06d096be60e6eb0e716650",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b93ec5c7c7a510d625c2a1979c070b855e50a6f29e25cfc052024fd7e4b5b7ac",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Moving from slice index 0 to 31 shifts the faint lobe to the opposite side on both the in-box plane and the enlargement. At the middle slice a gold contour encloses both lobes, then disappears at high threshold. This samples one layer of a 3D texture.",
+      "reason": "The default section outlines both lobes. Layer zero and 31 leave faint patches on opposite sides of the cube. Lowering threshold expands the contour and raising it removes the line. The view samples one layer at a time.",
       "version": 2,
-      "fingerprint": "4b79a9cc97cef58884d8e8f6b647da439012e33c00823c4e75b32346694462bf",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8fb3254c8255e02089efb8942c26d8f327b1498eb60a802f56d7d8b03b93e496",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At fixed 30% threshold the outlined density patch moves down and right between layers 0 and 31. The in-box plane and enlarged view show the same section at each depth.",
+      "version": 1,
+      "fingerprint": "6503d3ec9caf781b3a2f063aa107980ec7d03eeee0d90ab272ab60ea9bbff83a",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Relates restitution to squared rebound height and explicitly distinguishes the fixed sideways component in the diagram from damping in the lab.",
+      "reason": "The fixed-restitution arc isolates friction, including the missing slide at zero restitution. The Effect lab’s 78% tangential retention distinguishes it from the frictionless diagram.",
       "version": 1,
-      "fingerprint": "c12571efa73664ecaaa01e1b0cafd606e67c4d08f55bf33217c2051d796e36d6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8499769881219a808ce927415929512ad3ecb574e1b71be4207a9f7d5b37d8a2",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,17 +32,24 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity’s collision module distinguishes bounce, speed loss and lifetime loss. Godot explains why GPU particle collision requires a representation of environmental geometry.",
+      "reason": "Godot’s particle collision guidance addresses missed thin surfaces. Unity’s Collision module documents bounce and damping. The 78% sideways retention is a constant in the separate local spark simulation.",
       "version": 1,
-      "fingerprint": "6fba24c7ec476e08f2d22be7f6e8c3d9a4e7111ca02d8dc9587fa629d79364cf",
-      "reviewed": "2026-12-27"
+      "fingerprint": "96ecfb4a5b4cc91253210c8d1a5624e5bc31bcfda6d552bbb2dce1621a34d4aa",
+      "reviewed": "2026-12-29"
     },
     "study": {
       "status": "verified",
-      "reason": "At zero restitution the cyan rebound disappears even with 2 m/s across the floor. At full restitution the upward component returns to 4.4 m/s. Full friction removes horizontal speed and the arc becomes vertical. Ground sliding is omitted.",
+      "reason": "The contact point and incoming path stay fixed. Restitution changes upward speed from zero to 4.40 m/s. Friction removes only the horizontal component, leaving a vertical path at full friction. Sliding after impact is outside the display.",
       "version": 2,
-      "fingerprint": "10deeadc7b7ae8da4bec771d90b079d358b2a89120c56e96469dce0343ea6dfa",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e7c065e24f39117bac97f8c76b14fcae088ae647e1c70f942ef5e585896c764b",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 90% restitution the outgoing vertical speed remains 3.96 m/s while friction takes horizontal speed from 2 to 0 m/s. The cyan rebound becomes vertical.",
+      "version": 1,
+      "fingerprint": "8bb6bc600b115a4de6f64d8cbe23c46ef71495e8c8eb7aaec3d6d52d47219b3d",
+      "reviewed": "2026-12-29"
     }
   }
 }

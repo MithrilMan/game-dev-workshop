@@ -8,7 +8,9 @@ Now let a character uncover the stone. The old location may contain the characte
 
 Suppose the camera pans and a crack in the stone travels five pixels to the right. Combining the previous color at the same screen coordinate with the current one would mix different points on the paving. Instead, start at the crack’s current location and look five pixels to the left in the saved picture. The result can now describe the same patch of stone.
 
-Use Displacement and follow a point on the cube. Its previous location can supply useful history even after a large move, provided the same face was visible. Look behind the trailing edge. The newly exposed strip of background has a different problem. It was completely hidden by the cube in the older view. That transition is called disocclusion.
+In the car study raise Motion correction until the two plates coincide. The example can slide a complete car layer across an intact road. A saved frame usually contains just the combined image.
+
+In the diagram, increase Displacement and follow the white point on the violet square. Its previous location can supply useful history. Look behind the trailing edge. The gold stripes mark background completely hidden by the square in the older view. That transition is called disocclusion.
 
 ## When the stone stays still and the light changes
 

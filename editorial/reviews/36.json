@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The 3D pair and wear mask isolate metalness from roughness. The reflection test explains a dark polished object and mixed edge pixels.",
+      "reason": "Bare area changes the exposed fraction in the drawing. Comparing the material response at fixed roughness distinguishes a change in reflected color from a change in highlight width and explains intermediate values at mixed edges.",
       "version": 1,
-      "fingerprint": "27de5a3f98a6e0a7e5827d4a36e950d49c4101bb2083d32e7b98ca190808aa18",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8421c153e2c2cd43ae145e00e672f737496f27b5bcd58946964f5251924cc6e4",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's Metallic examples distinguish bare metal from covered regions. LearnOpenGL's Energy Conservation explains the different reflection responses, with Filament defining how base color is interpreted.",
+      "reason": "Filament and Epic describe the base color roles for metals and dielectrics. LearnOpenGL relates that choice to the balance of diffuse and specular reflection.",
       "version": 1,
-      "fingerprint": "6ac1ca19e951cdfd57be787a2d214a4ce2b106d0b0cf664e184453140b4b4e0d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a945e2e22d3e4120973df6b73f9c940352b85f8f6a117245e2ad266b4c7f5201",
+      "reviewed": "2026-12-29"
     },
     "engine": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "e4031d6b07654c4686b8e642a2a3fd4c6cceebba22729766b7c0d9bbfba9e47c",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The pale sphere darkens between bright tinted reflections at full metalness. It keeps its size and highlight placement, making the diffuse contribution easier to distinguish.",
+      "version": 1,
+      "fingerprint": "6feb47dfdbc53c6e5e068293b0acf864d7d93d0474c2b04b6047ae63c8cf294e",
+      "reviewed": "2026-12-29"
     }
   }
 }

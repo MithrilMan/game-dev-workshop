@@ -6,7 +6,9 @@ Hit the same wall in different places and see which fracture lines repeat. Small
 
 ## Inspect the pieces before the impact
 
-Trace the network of cuts around the marked point in the illustration. Small cells near the weak spot allow a local puncture. Larger cells away from it can preserve broad slabs of wall. If every piece were equally small, even a gentle failure could turn a recognizable structure into an expensive pile of fragments.
+Raise Piece separation in the illustration and trace the matching slanted cuts of the four pieces. Close the gaps and the original rectangular outline returns. The cut positions stay fixed throughout.
+
+To design a puncture, imagine placing more cuts around a weak spot. Small cells there can come loose without taking half the wall with them. Larger cells away from it can preserve broad slabs of wall. If every piece were equally small, even a gentle failure could turn a recognizable structure into an expensive pile of fragments.
 
 Imagine easing one piece out by hand. Its sides should reveal the thickness and material of the wall. A painted plaster surface can expose coarse concrete underneath. If the outer paint wraps continuously around the break, the fragment may look like an individual tile that was always separate.
 

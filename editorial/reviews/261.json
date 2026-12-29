@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The small accent line beside a diagonal explains incidental smoothing. The moving cable test distinguishes spatial quality from temporal stability.",
+      "reason": "The cyan accent and sign lettering expose the cost of filtering only visible contrasts. A moving cable distinguishes a cleaner still from temporal stability.",
       "version": 1,
-      "fingerprint": "b3ca3501dce4d4eb1eed7402962f13a085462a9183d87ed3b5131d88fa719da0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "98686de3927388675bfa9ce705a71c37671fe588f69c32cabb300f8c9dcf9950",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s FXAA section describes a high-contrast spatial filter applied after rendering. Unity’s anti-aliasing guide contrasts its low cost and lack of motion-vector requirements with temporal processing.",
+      "reason": "Epic describes FXAA as a spatial approach to contrast edges. Unity’s anti-aliasing guide contrasts it with TAA and the need for motion vectors.",
       "version": 1,
-      "fingerprint": "e33d128e4461c994047e0ccb79a1b9e648fdcb1bf7851a3498043fb36fb6c706",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a26cec25de9d0973a02ea032774ebc27452805bd249ec89a82f70fee543bc496",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The right stripe softens around stair corners at a low luma threshold. Maximum threshold or zero blend leaves the same steps as the left. The filter uses only immediate neighbors.",
+      "reason": "A low threshold and strong blend soften the right staircase and its thin accent. Maximum threshold or zero strength restores the hard left pattern. Immediate horizontal and vertical neighbors supply the contrast estimate.",
       "version": 2,
-      "fingerprint": "03c5bb63b38be15e85291dae0182e14720c6b51aa778bbe8bd1755d06bb04abd",
-      "reviewed": "2026-12-27"
+      "fingerprint": "825c94fe732394d4cff04c93f0c22f9bc730a4f2aac4e15b814066ad2a61fa90",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At full blend the strict threshold leaves identical stair steps. A lower threshold softens the cyan accent along the right stripe without changing the source.",
+      "version": 1,
+      "fingerprint": "a7ec6e7a8e923f76de6dd908ba0940977044a6307263bff88874ad59bba7c65a",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The storm exercise follows one number through distinct roof and road responses. A passing shower and spilled bucket distinguish shared input from local state and memory.",
+      "reason": "Separate tower bodies and tips demonstrate distinct consumers of shared parameters. A sheltered road and a spill show where a local mask or remembered wetness is needed.",
       "version": 1,
-      "fingerprint": "5284a65a382ea90d4cdf968dbbcb9ee6ea121033bced4105cd8632c18fd8dc0a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "db124396953be7ec8a2a2adac99b2dbdaf9b99827c1a4b8d2f1e29a45603cc84",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s collection guide describes scalar and vector references shared among materials. SetScalarParameterDefaultValue explicitly operates on the asset default, which the reading guide distinguishes from runtime changes.",
+      "reason": "Epic’s collection guide describes shared scalar and vector references. The scalar default API names the asset default separately from changing runtime weather.",
       "version": 1,
-      "fingerprint": "5f2abe16d5ef96982507b7929ad8f3d512bd1a87f7076b36762192d77f09c727",
-      "reviewed": "2026-12-27"
+      "fingerprint": "06edae0830e2bfa10269d73eaa48e2b740c58f9c4f0c8e42a3c8330cc674c68e",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The differently painted towers converge toward the same frost tint. Glow changes all five tips independently of frost. The controls stand in for shared parameters across several materials.",
+      "reason": "At zero frost the towers alternate green and brown. Full frost brings them to the same pale tint. Reducing glow darkens all five cores while leaving the body tint intact. Three.js supplies the shared inputs.",
       "version": 2,
-      "fingerprint": "3b496a31be5d044a81eb01ad87d277c6c019a9e39c3bbf4f854df4afd4173825",
-      "reviewed": "2026-12-27"
+      "fingerprint": "013e156128e50c89c4f91194d29c78ffde96749b04ccdd6b53d338d82b40ea14",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With glow fixed, the five green and brown towers converge to pale blue under full frost. The cyan tips stay bright, showing the independent shared glow parameter.",
+      "version": 1,
+      "fingerprint": "6b572cb775a6f40a7011fb80175b839f2bb5430fb1ad9f1af0e7182bff49a63c",
+      "reviewed": "2026-12-29"
     }
   }
 }

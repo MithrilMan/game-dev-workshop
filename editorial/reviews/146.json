@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "a39758dcabd78903a0a5a57be9a1345f13aa8ba8e329fd5be043daa9b87ddf66",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "A single centered connection hits the sphere. With the line light still centered, ten of 36 paths clear its sides and the floor ring lightens. Visibility is an equal-weight fraction.",
+      "version": 1,
+      "fingerprint": "13bcc1ac1ec2398f18ae40317b77e599c4242d21f2bd0a63a5877367a6847232",
+      "reviewed": "2026-12-29"
     }
   }
 }

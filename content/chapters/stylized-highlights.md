@@ -6,7 +6,7 @@ Spin the bottle in front of a dark wall. A glint painted directly onto the bottl
 
 ## How much of the pupil can the star cover?
 
-Move Glint size towards its smallest setting. Look for the point where the four arms stop reading as a star and become one bright dot. Increase the size and see how much of the dark pupil stays visible. The usable range depends on both the shape of the mark and the size of the eye on screen.
+In the diagram, move Glint height towards its smallest setting. The live example above changes the shape instead, from a soft spot to a star. Now imagine shrinking that portrait to inventory size. Look for the point where the four arms stop reading as a star and become one bright dot. Increase the size and see how much of the dark pupil stays visible. The usable range depends on both the shape of the mark and the size of the eye on screen.
 
 Compare that range on a large face portrait and on a tiny portrait beside a health bar. A small version can use shorter, wider arms or omit a second decorative fleck. Keeping every line in exact proportion can make the highlight lose its identity first.
 

@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "With three strokes the individual fibers and gaps are easy to see. Raising the count thickens the lock. At 88° even the dense single card nearly disappears, while differently oriented strips in the seven-card lock still show area.",
+      "reason": "Increasing from three to 28 strokes fills the gaps in the isolated strip. At 88° the strip nearly vanishes while the multi-card lock still has a broad outline. The hair strokes belong to a texture.",
       "version": 2,
-      "fingerprint": "da3f83a3efd6956c37f13e6a2cb293f090fca1694395eb899723e2ba822d097a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9c1725f75a5e36bbc4cc1643d9f4ffd08db8b7cf1c4f0c32efae72164c33b82b",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 28 strokes the single strip becomes a thin line at 88°, while the seven-card lock retains broad coverage. The question separates texture density from projected area.",
+      "version": 1,
+      "fingerprint": "e49016ef3d341666c0d2348431ab325bc3a5f57b0d6dfc21abe83737c9dffe30",
+      "reviewed": "2026-12-29"
     }
   }
 }

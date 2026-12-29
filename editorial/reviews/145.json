@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "42a661db8b539c79a472d2a080fe540263edad40cc317c4f8c26efe5e7e74ca6",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At a constant arm angle the merged shadow below the narrow stance separates into two local dark patches directly below the wide stance. The lower strip models leg and torso footprints without head detail.",
+      "version": 1,
+      "fingerprint": "8077091e053184f79528dae6e1ecf6f92e3b96d7276d6c154e950d345c6a710e",
+      "reviewed": "2026-12-29"
     }
   }
 }

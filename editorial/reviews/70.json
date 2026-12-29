@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "982a5aa866c384584d9a21e6ba5e2065a95c23a04264cf5e4923c87658a114f9",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The smaller peak emerged as the grid rose from 25 to 1,369 samples at fixed angle. More samples resolve ridges but still supply one height per horizontal position, the constraint behind the arch question.",
+      "version": 1,
+      "fingerprint": "0b0b9cdbd91fc4b8fd3703081aca18301f4962e9ccc4514478d4d7020037760f",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At five steps the white heads have short tails. Extending to 52 exposes circulating paths. A higher noise scale splits the broad turns into small eddies. Colors encode the initial horizontal direction of the rotated-gradient field, not two fluids.",
+      "reason": "The scale limits change long broad turns into small circulating paths. Raising trace time from five to 52 steps reveals trails behind the same 460 heads. Color distinguishes initial horizontal direction, without identifying separate fluids.",
       "version": 2,
-      "fingerprint": "8ae3c2f3c92e92ccb7dc8ad65c77b0134981732c5e01f84170d334674577230d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "13f012e3ea3d3f6cb60edf9d3a47c2174d32cefc57d295bea75776eb1e6b949e",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At scale two the short trails behind the 460 white heads develop into loops at 52 steps. The question relates the turns to a rotated numerical gradient.",
+      "version": 1,
+      "fingerprint": "96c859591d492b3883c23f17b89234797f85270f82dc71ca0312953f6c0c1820",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "7d29aecd3a29527094a0b377ea2508d2e72eeeea9a2d7bebe7e6d018c7112168",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With elevation zero the dot moved from the right edge region of +Z to the upper area of +X at 39° and 51°. The readout shows the face switch before texture orientation.",
+      "version": 1,
+      "fingerprint": "d73f9b1cf849e26d81ae73129b736bd47103697f3a7575bf2c941c89e0688bb7",
+      "reviewed": "2026-12-29"
     }
   }
 }

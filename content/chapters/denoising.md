@@ -8,7 +8,7 @@ Examine a fine reflected grille while the camera turns. Strong filtering may rem
 
 Freeze a scene and render the same view twice with different random samples. A line painted on the wall stays in place. Bright flecks caused by the particular light paths sampled tend to move. Across many repetitions the spread of those estimates gives a clue to where the image is most uncertain.
 
-In the diagram, increase Noise suppression and inspect the boundary between the bright object and its surroundings. Averaging only on the appropriate side can reduce the variation without pulling a gray fringe across the silhouette. This is easiest when a clear depth or normal change marks the boundary.
+In the diagram, increase Filter radius and inspect the circle boundary. The drawing knows exactly which samples belong together. The live road study has to guess from color differences alone. Compare the grain in the sky and the bars across the rear lights as you widen its filter. Averaging only on the appropriate side can reduce the variation without pulling a gray fringe across the silhouette. This is easiest when a clear depth or normal change marks the boundary.
 
 ## A mirror has two kinds of edge
 

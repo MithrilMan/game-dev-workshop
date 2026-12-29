@@ -14,4 +14,6 @@ The rock’s material finds a location in that region from its world position. I
 
 Imagine looking down at a bridge deck directly above a muddy stream bed. Both surfaces can project into the same patch of the virtual texture. A single stored ground color at that location cannot simultaneously describe both layers. Choosing which objects write to the texture is therefore part of the material design.
 
+In the tire-track study keep Track position fixed and lower Resident pages. A track can disappear at a tile boundary even though its path continues. The page mask demonstrates availability without modeling update delay.
+
 For a stable road crossing several landscape sections, reusing cached shading can save repeated work. If the road pattern changes every frame, the cost of keeping its pages current can undermine that benefit. Inspect what is written into the cache independently of how the rock blends the result.

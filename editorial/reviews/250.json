@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The finite lamp segment establishes a ray’s valid interval. Nested boxes and a moving cart explain why an acceleration structure can skip work without deciding surface hits.",
+      "reason": "Moving the sphere ahead of the box explains nearest hits. The lamp bounds a shadow segment and the mirror path shows why the next query may point elsewhere.",
       "version": 1,
-      "fingerprint": "c8cba3e4a5400f898f5ab2253c1bcc67defb771a6507d5efc1ba0c1141a9dd69",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f875a13d493d654b43f385b24bc7a1a5930a64ad2d373e72c84345eeb09e4bef",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "PBRT’s ray-object intersection and visibility discussion separates the hit query from lighting. NVIDIA’s hybrid rendering overview illustrates why a game may rasterize primary visibility and trace selected effects.",
+      "reason": "PBRT separates intersection and surface properties from lighting. NVIDIA’s integration article discusses acceleration structures and their updates for dynamic geometry.",
       "version": 1,
-      "fingerprint": "e6a14e953ffd65e7bf11c13b3ed94a31db9c17f94de5a4f70e43b7d16d0a5582",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8060735b1ea1cd122475806f518b3fc23198cbafb7601e6a2437fd918e555ccc",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Zero extra bounces stops the gold path at its first hit. More bounces continue from successive cyan normals and rotating the ray changes the route. The intersections are planar.",
+      "reason": "The angular endpoints send the ray toward a low mirror and an upper mirror respectively. Zero extra bounces gives one intersection and six allow seven. The connected segments represent planar geometric queries only.",
       "version": 2,
-      "fingerprint": "7228b2f76b40d55d6786ce39bcc88167a9bc427ee2bb4adf0e99b5d3b389251c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "201d01e12a3ed9219ad8f6f9877bb4053f2446785836ee6bfa7fef9a823f7986",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The first segment reaches the same central sphere at 9°. Four extra bounces extend it to five intersections including the left wall, with no radiance calculation.",
+      "version": 1,
+      "fingerprint": "b59d76c3e863a6e0c301439cfe6cf03a0a838b9cb61ed4851851ccce532facab",
+      "reviewed": "2026-12-29"
     }
   }
 }

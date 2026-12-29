@@ -12,6 +12,6 @@ Think of a narrow shadow cast across wax. Some light entering beside the shadow 
 
 ## Keep an eye on the sharp glint
 
-The candle in the illustration has a soft luminous body and crisp marks on the drips. Light reflected at the outer interface can carry a sharp image of a source without taking the long trip through the wax. Blurring the whole picture would soften both the glow and those reflections.
+Watch the white glint as you increase Diffusion radius in the live comparison. The stripe under it spreads while the small reflection stays crisp. Light reflected at the outer interface can carry a sharp image of a source without taking the long trip through the wax. Blurring the whole picture would soften both the glow and those reflections.
 
 For a practical comparison, slide a card between a lamp and a small wax figure. Keep the lamp and card fixed and replace the wax with painted plaster of a similar color. Compare the shadow edge on each material. A broad source softens shadows on both. Additional spreading inside the wax changes how that same shadow sits on the form.

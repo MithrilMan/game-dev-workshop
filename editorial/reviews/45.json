@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The three dyed projections explain normalized weights. The test cube separates axis choice, coordinate space and normal-map orientation.",
+      "reason": "The chapter identifies the gold top and the teal and violet side projections in the live block. Mixing normal components with weights that sum to one explains why a constant gray should retain its brightness even on a slope.",
       "version": 1,
-      "fingerprint": "28cb2782de3e5be762c0fb69865847f4101ecae179728d094cd4ad2a82bdfe62",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ea548a0677fc64b6348c6fd6dcd5e7ca580d84838638674f1c256d36c77ca920",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Catlike Coding derives projection weights from absolute normal components and tackles reorienting sampled normals. Epic's WorldAlignedTexture documents projection scale, blending and movement artifacts.",
+      "reason": "Catlike Coding derives three projection weights from absolute normal components and adjusts blend sharpness with an exponent. Godot specifies the normal’s coordinate frame and Epic documents world-aligned texture projection.",
       "version": 1,
-      "fingerprint": "26e727037034390605d5e24754bdb5730d6ffb4fc0dea513b448aa2aecb1fb76",
-      "reviewed": "2026-12-27"
+      "fingerprint": "274ec2c6e55af62d9467b032252241b57e382220e56cecc43c7d63c2f238b7f5",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "0cb3aac2c9b47be9f7361bacace5f7a00ea24cd220f871a20be2091eed173999",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "A higher exponent gives gold and violet separate boundaries across the rounded shoulder. The grid frequency and the three projection directions are unchanged.",
+      "version": 1,
+      "fingerprint": "7f3c83a60c4223c6a6f6cbd3c9848de4cc04f55f05c534d2aa4ef8b193a87115",
+      "reviewed": "2026-12-29"
     }
   }
 }

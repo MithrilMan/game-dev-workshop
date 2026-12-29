@@ -11,6 +11,10 @@ export async function publishWorker(prefix: string, ids: number[]) {
     '/mark.svg',
     '/mithril.webp',
     '/api/paths.json',
+    ...readdirSync('dist/learn')
+      .filter((f) => f.endsWith('.webp'))
+      .sort()
+      .map((f) => '/learn/' + f),
     '/api/scenes.json',
     ...gallery.map((s) => '/api/' + s.slug + '.json'),
     ...readdirSync('dist/scenes')

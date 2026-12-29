@@ -50,6 +50,20 @@
       "version": 1,
       "fingerprint": "654d482b8eed6ff68077d534eb6f9730a0f38517740e344e67b7d2b252b96704",
       "reviewed": "2026-12-28"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "Removing the sun left blue fill on stone. At fixed fill the isolated signal shifted across the plinth when azimuth changed. The doorway sketch treats bounce and dust as authored dependencies on that sun.",
+      "version": 1,
+      "fingerprint": "6c06854e55d35ab5ad42db66941c4ba20405fae0f473be0b95b48134863488c0",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The isolated sun contribution moved across the column bases and steps as azimuth changed from −65° to 65°. Shared sky fill is subtracted, so black in this view concerns the sun alone.",
+      "version": 1,
+      "fingerprint": "6b25040a71f6d9e45b4657e4b65f4475fb1f9949b2a7d1b47ed22eaaf2e0b6a6",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -10,14 +10,16 @@ A collaborative visual encyclopedia for game artists and developers. Look up a t
 
 - [Scene Evolution](https://mithrilman.github.io/game-dev-workshop/evolution/) — build seven interactive scenes with 60 techniques. Compare a wet neon street, a tropical coast, a tactical skirmish and more. Copy your mix into an implementation brief or [browse the scene data](https://mithrilman.github.io/game-dev-workshop/api/scenes.json).
 - [Ambient occlusion](https://mithrilman.github.io/game-dev-workshop/terms/ambient-occlusion/#playground) — drag the divider across the pedestal and change the sampling radius.
-- [How does a game render a frame?](https://mithrilman.github.io/game-dev-workshop/learn/render-a-frame/) — follow a pixel from visibility tests to tone mapping.
+- [Learning paths](https://mithrilman.github.io/game-dev-workshop/learn/) — work through 31 experiments and six interactive challenges. [Relight a compass](https://mithrilman.github.io/game-dev-workshop/learn/build-a-material/albedo/) or [track what a scout remembers](https://mithrilman.github.io/game-dev-workshop/learn/tactical-visibility/#challenge).
 - [Build an implementation brief](https://mithrilman.github.io/game-dev-workshop/agents/) — give a coding agent a gameplay goal and engine constraints. Start with [llms.txt](https://mithrilman.github.io/game-dev-workshop/llms.txt) or the [JSON catalog](https://mithrilman.github.io/game-dev-workshop/api/catalog.json).
 
 Already know the effect you want? Send your agent the lesson and tell it what to adapt. If you only know what looks wrong, try this with a screenshot of your scene.
 
 > The props in my game look like they're floating. Use https://mithrilman.github.io/game-dev-workshop/ to compare possible fixes for my renderer. Recommend one, explain why and link me to the demo so I can try it before we change the game.
 
-**289 entries across 25 topics** include illustrations, live examples and at least two references each. There are 234 focused Three.js studies. The other 55 lessons share 32 rendering experiments in a Blender-built temple. Explore 273 visual breakdowns (269 adjustable), 21 effect labs, 303 sources and six paths with 31 guided experiments.
+**289 entries across 25 topics** each have a live comparison, a question with feedback, an illustration and at least two references. Try [Albedo](https://mithrilman.github.io/game-dev-workshop/terms/albedo/#playground). Move the lamp, watch the two color readings, then paint a shadow into the texture.
+
+The main examples include 234 focused Three.js studies, 50 lessons sharing 32 temple experiments, four drawn art studies and the material compass. Explore 273 visual breakdowns (269 adjustable), 21 effect labs and 303 sources.
 
 ## Contribute
 

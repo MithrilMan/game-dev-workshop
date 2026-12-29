@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The antenna example distinguishes evidence supplied by game frames from a learned reconstruction prior. The mode comparison keeps output, motion and frame generation separate.",
+      "reason": "The antenna explains the use of earlier samples. The doubled bumper shows misregistration in a simple blend, and the chapter separates that result from inference and frame generation.",
       "version": 1,
-      "fingerprint": "ad22c17e7db5e3a38ddb7bc2cb891be2eb01f0f73579a84920a896498d767a66",
-      "reviewed": "2026-12-27"
+      "fingerprint": "21780f9575dc0ac3a75851b0d2ab63a41a96e25e645bae0bd9e63c1f7da22867",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "NVIDIA’s Super Resolution description identifies lower-resolution images, prior feedback and motion data, separately listing frame generation. Epic’s temporal upscaling overview supplies general terminology rather than DLSS implementation detail.",
+      "reason": "NVIDIA’s Super Resolution description identifies lower-resolution samples, motion and prior feedback. It lists frame generation separately. Epic supplies temporal reconstruction context.",
       "version": 1,
-      "fingerprint": "ba4d0b7a1a5c0506454fcd389069df44f897880213f3dbac3d7e4a22054dc805",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9758a706652f8b9f953204c8cd993002773bf92955e27ea38aa7d9ba633d5e64",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Zero motion error aligns the two bumpers. Increasing it separates a second bumper on the right even at high source width. This is a DLSS input failure case without inference.",
+      "reason": "The sun and car are blocky at 24 columns and much clearer at 150. Motion error zero aligns both crops, while full error splits the right car even with the current reference unchanged. No DLSS inference occurs.",
       "version": 2,
-      "fingerprint": "7133b1dbc23b6883dbada250e08584917724d5c150f3ac0d2d6bf03da28859a5",
-      "reviewed": "2026-12-27"
+      "fingerprint": "20e4995ed707f0ecd3c7b4ef7b630de062edbd83c8f0f3e447bb86299d8704a0",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With 120 source columns, the right bumper splits under motion error while the left car stays sharp. This deliberately misregistered blend tests an input failure only.",
+      "version": 1,
+      "fingerprint": "d417525fabb6a3e10f299f1b3e8a2456ab60ae300eafa2787a5f95eda4f19cf2",
+      "reviewed": "2026-12-29"
     }
   }
 }

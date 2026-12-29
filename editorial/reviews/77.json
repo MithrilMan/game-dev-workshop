@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "16950ba80713a60718af72c8531ac9376f0e4de238d34d63ea639b9b3cf110b9",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Width 22 to 90 cm tightened the inside curb but kept the 6.20 m center path and 19 dashes. The exercise ties spacing to the guide curve of the sampled ribbon.",
+      "version": 1,
+      "fingerprint": "da93af0c5ce085f20eb424e195a1d5d3eb8bc8c749785009ccc81dde5760fc12",
+      "reviewed": "2026-12-29"
     }
   }
 }

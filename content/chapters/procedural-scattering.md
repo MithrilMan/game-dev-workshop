@@ -8,7 +8,11 @@ Purely independent samples can still put two trunks inside each other. A spacing
 
 In the illustration, choose one stone near the trail and another near the outer edge. Increase Path width gradually. The near stone drops out first because the exclusion region reaches it first. Stones beyond that region retain their positions. The control demonstrates a change in which proposals are accepted.
 
-A rule based on distance to each stone’s center can still leave a boulder hanging over the path. For a route that needs clear space, include the stone’s footprint when testing the distance. A wide stone then needs more clearance than a small one. If the stone has a long axis, its rotation also matters.
+A rule based on distance to each stone’s center can still leave a boulder hanging over the path. That is why the diagram also tests the stone’s radius. Watch a large amber stone disappear even before the edge of the path reaches its center. A wide stone then needs more clearance than a small one. If the stone has a long axis, its rotation also matters.
+
+## Why a higher tree line still leaves bare rock
+
+The island uses the same idea with two tests. Each proposed tree needs ground below a chosen height and gentle enough for planting. Imagine marking every site on tracing paper, then laying two masks over it. Lifting the height restriction uncovers more of the sheet, but the steepest slopes remain covered. A bare patch can also mean that no site landed there in the first place.
 
 ## Read the scene at two heights
 

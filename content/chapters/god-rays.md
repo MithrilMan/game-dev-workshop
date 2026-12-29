@@ -2,6 +2,8 @@
 
 Sunlight entering through a high row of windows travels in almost parallel directions across the room. Perspective can make the illuminated paths seem to spread from a common point, much as parallel railway tracks appear to meet in the distance. Dust provides the scattered light that makes those paths visible.
 
+The live example puts a small light close to a slotted roof. Here the paths really do diverge. Move Sun position and follow the dark spaces as they pivot around that nearby source. The model exaggerates the opening of the fan so you can trace each gap.
+
 Move sideways behind a pillar. A beam fixed in the space should become hidden at the appropriate depth. A radial image effect may keep drawing across the pillar. The name describes the dramatic appearance and leaves several implementation choices open.
 
 ## Look for the dark spaces first

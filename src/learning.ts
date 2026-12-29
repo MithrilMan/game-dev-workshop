@@ -1,3 +1,5 @@
+import { projects } from './learn/projects'
+import { lessonFor } from './learn/lessons'
 import data from './generated.json'
 
 type Stage = { id: number; why: string; exercise: string; result: string }
@@ -26,7 +28,7 @@ const courses: Course[] = [
     overview:
       'Follow a deferred renderer from camera visibility to a displayable pixel. Each experiment isolates a different decision. Engines can combine or reorder these passes.',
     challenge:
-      'A wall hides a lamp but its glow still lights a visible floor. Which geometry can you skip? Which lighting work must remain? Trace one floor pixel through depth, material data, lighting and display mapping.',
+      'A parapet hides a lamp from the camera. The lamp has a clear path to the visible floor. Which geometry can you skip? Which lighting work must remain? Trace one floor pixel through depth, material data, lighting and display mapping.',
     stages: [
       step(
         275,
@@ -42,9 +44,9 @@ const courses: Course[] = [
       ),
       step(
         254,
-        'The visible surface needs more than a distance. In this example the renderer records attributes for the lighting pass at each screen location.',
+        'Imagine pausing before lighting a visible surface. What information should you save about it so that different lamps can shade it later?',
         'Rotate the gear, stop on a tooth and sweep Buffer channel from 0 to 3. Track the same point in every view.',
-        'The tooth stays registered across color, normals and depth. Its normal describes which way it faces. The final lit view uses those attributes rather than treating the normal colors as paint.',
+        'The same tooth lines up across color, normals and depth. Its normal describes which way it faces. The gold view previews how the surfaces could look after shading.',
       ),
       step(
         247,
@@ -91,7 +93,7 @@ const courses: Course[] = [
       step(
         112,
         'A broad fill can make props float. At a tight joint the surrounding geometry blocks many of the directions that contribute indirect light.',
-        'Use Compare and drag the split across the pedestal. Switch to Isolate and increase Sample radius while looking at the shallow joints.',
+        'Choose On the stone and drag the split across the pedestal. Switch to Isolate and increase Sample radius while looking at the shallow joints.',
         'Small radii pick out narrow gaps. A large radius casts a much wider dark band and can overstate the contact. This screen-space estimate cannot see hidden geometry.',
       ),
       step(
@@ -103,7 +105,7 @@ const courses: Course[] = [
       step(
         219,
         'Once the light guides the eye, the lens can reinforce the subject by leaving other depths less distinct.',
-        'Click the sword to focus, widen the aperture, then click a distant column. Compare their edges.',
+        'Choose Sword, change Aperture width and then select Background. Compare their edges.',
         'The sharp region moves with focus distance. A wider aperture increases separation but can hide details a player needs to read.',
       ),
     ],
@@ -111,41 +113,41 @@ const courses: Course[] = [
   {
     slug: 'build-a-material',
     title: 'Build a material',
-    image: 55,
+    image: 35,
     question: 'How can one surface look like paint, brass or varnish?',
     overview:
-      'Separate color, reflectance, fine relief and a transparent top layer. Follow the highlight to see which property you actually changed.',
+      'Take a compass badge from raw brass to painted enamel. Compare two finishes under the same lamp, read a pixel, stamp a pattern with normals and test a clear varnish.',
     challenge:
       'Design a lacquered wooden shield with exposed metal studs. Which parts need metalness, which need a coat and where would you spend geometry on the silhouette?',
     stages: [
       step(
         33,
         'A material describes how light interacts with a surface. Begin with the metal response before judging the color of a reflection.',
-        'Turn Metalness from zero to one. In Isolate, adjust Environment and inspect the guard.',
-        'The metal depends strongly on its surroundings. Removing the reflected room changes its appearance even though its shape stays fixed.',
+        'Choose Paint, then Bare metal. Move Light angle and watch the gold area between the points of the compass.',
+        'At zero the badges match. At full metal the right badge shows bright reflections and dark gaps between them. The painted reference keeps a body color even between highlights.',
       ),
       step(
         35,
-        'Separate what is painted on the object from the shading cast across it. The cel experiment exposes the base colors directly.',
-        'Sweep Light angle in Scene. Switch to Isolate and compare the same patch of stone.',
-        'The unlit colors omit those moving bands. Painting the bands into a base texture would make them stay put as the sun moves.',
+        'On a relightable prop, a deep blue shadow and a patch of navy paint can look identical. Move the light to tell them apart.',
+        'Compare Light left and Light right. Read the two marked pixels. Now try Painted shadow and move Light angle back to the left.',
+        'The unlit reading stays fixed as the lamp moves. Painting the shadow changes that reading too. Now the badge carries a dark patch even when the lamp shines on it.',
       ),
       step(
         37,
         'Two metals can have the same tint but different highlight widths. Roughness changes how widely the surface spreads reflected directions.',
-        'Fix Metalness at one and sweep Roughness. Orbit slowly around the fittings.',
+        'Choose Both polished. Increase Roughness and follow a bright strip on the right while keeping Light angle fixed.',
         'Sharp reflected features spread into broad patches. A surface can be metallic even when it reflects no crisp image.',
       ),
       step(
         39,
         'A normal map changes the local direction used by the lighting calculation. It can suggest stamped detail without adding a mesh for each ridge.',
-        'Increase Normal scale on the brass tile. Move View tilt almost to the edge.',
-        'The embossed sun responds to light, yet the outer edge stays flat. A deep notch that must alter the outline needs another technique.',
+        'Switch from Smooth to Stamped. Sweep Light angle across the sun, then compare both profiles in Grazing view.',
+        'The raised pattern catches light but both outlines match. A real chip in the rim would have to change the silhouette.',
       ),
       step(
         54,
-        'A thin glossy surface can sit above a rough base. The two responses are visible at the same time.',
-        'Increase Clear coat on the adjustable sample. Sweep Light angle and compare the reference.',
+        'A thin glossy surface can sit above a rough base. Look for a narrow reflection over the softer base.',
+        'Choose Bare paint, then increase Clear coat. Sweep Light angle and compare the reference.',
         'The narrow reflection moves over a broader response. Simply polishing the whole base would lose that distinction.',
       ),
     ],
@@ -164,7 +166,7 @@ const courses: Course[] = [
         163,
         'Before the strike the pose can point away from the target. That reversal tells the player to expect a fast release.',
         'Scrub Throw frame toward 8. Set Wind-up to zero and restore it without advancing time.',
-        'The hand travels back before release. More wind-up gives a stronger cue but delays the visible action if the animation is stretched.',
+        'A deeper wind-up changes the silhouette. Neither the release on frame 13 nor the flight of the ball changes.',
       ),
       step(
         164,
@@ -180,9 +182,9 @@ const courses: Course[] = [
       ),
       step(
         172,
-        'The hit needs a short burst of energy. Particle lifetime determines how much evidence of earlier emission survives.',
+        'The hit needs a short burst of energy. A continuous stream lets you separate the effects of spark lifetime and birth rate.',
         'Pause the sparks if they are moving. Double Lifetime without changing Birth rate. Increase Wind to separate the oldest sparks.',
-        'More sparks remain alive at the same rate. Older particles have accumulated more drift, so wind bends the top of the plume most.',
+        'A longer lifetime retains older sparks. Wind acts for longer on these, so the plume can spread farther even at the same live count.',
       ),
       step(
         170,
@@ -205,7 +207,7 @@ const courses: Course[] = [
       step(
         61,
         'Reusable pieces need compatible edges. A team can assemble many facades from a few bays only if the connections line up.',
-        'Increase Wall modules and move Door slot from the first bay toward the last. Inspect the joints.',
+        'Increase Wall modules and move Door position from the first bay toward the last. Inspect the joints.',
         'The parapet stays continuous as the entrance moves. A repeatable kit solves assembly, but repeating it alone does not reduce draw submissions.',
       ),
       step(
@@ -223,7 +225,7 @@ const courses: Course[] = [
       step(
         276,
         'Some objects inside the viewing volume are still fully hidden by nearer surfaces. A cheaper visibility test may let the renderer skip them.',
-        'Close Wall opening and slide Observer position. Track which beacons reappear first.',
+        'Minimize Wall opening and slide Observer position. Track which beacons reappear first.',
         'Visibility depends on the observer. A blocker that hides a whole group from one angle may leave it visible after a small move.',
       ),
       step(
@@ -247,8 +249,8 @@ const courses: Course[] = [
       step(
         198,
         'First decide whether one observer can see a point. Sight range alone cannot tell you what lies behind an obstacle.',
-        'Follow the line from the scout to the diamond. Raise Eye height until the red cross disappears, then lower it and move the target sideways.',
-        'A taller observer clears some blockers. The height model still cannot describe every opening under an overhang.',
+        'Compare Low eyes with Stand tall. Look for the first blocking point. Try another line by moving Target position sideways.',
+        'Both eyes rise together. An obstacle lower than that horizontal segment stops blocking it. Taller masonry can still interrupt the line.',
       ),
       step(
         199,
@@ -259,8 +261,8 @@ const courses: Course[] = [
       step(
         197,
         'Current sight and remembered terrain have different lifetimes. A map can retain a room after the last scout leaves it.',
-        'Choose Isolate and sweep Scout position away from the entrance. Open the full lesson’s Effect lab to compare explored terrain with current sight.',
-        'The temple remembers one earlier survey in gray. The map exercise remembers each tile you visit. That memory should not keep live enemies visible.',
+        'Alternate Small patrol and Leave post in Isolate. Look for an imprint of your first position, then compare Extend sight with On terrain.',
+        'Only the current footprint moves. Gray is a fixed survey drawn in blue on the terrain. The previous slider position leaves no new memory.',
       ),
       step(
         200,
@@ -271,7 +273,7 @@ const courses: Course[] = [
       step(
         204,
         'Sometimes the wall must remain solid. An outline can help identify a selected object without altering the rest of the scene.',
-        'Increase Line width around the sword and orbit. Compare the highlighted object with the pillars in Isolate.',
+        'Compare Selected depth with Fine edge. Widen the line around the sword and orbit until a column overlaps it.',
         'Only the selection feeds the outline. In a tactical game, filter that set by visibility first or the highlight can reveal something the player should not know.',
       ),
     ],
@@ -283,9 +285,11 @@ export const paths = courses.map((course) => {
   const url = learningPath + course.slug + '/'
   return {
     ...course,
+    project: projects[course.slug],
     url,
     stages: course.stages.map((stage) => ({
       ...stage,
+      ...lessonFor(stage.id),
       url: url + data.entries[stage.id - 1].path.split('/').at(-2) + '/',
     })),
   }

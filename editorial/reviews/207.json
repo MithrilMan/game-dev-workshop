@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The chord through a fog bank explains a soft-looking edge at constant density. A cave with a foreground fence distinguishes path length from a painted overlay.",
+      "reason": "The spreading bank starts at the crate and approaches the tree trunks. The ruler through a circle explains why a grazing ray sees less mist, then the two fences show why only the segment before an opaque surface matters.",
       "version": 1,
-      "fingerprint": "abfcf78d02a1271e440a5b0555b769b383f0f5f881b5997619ae0930ede629da",
-      "reviewed": "2026-12-27"
+      "fingerprint": "88f5266fca621d84a45c8b299b1d4dda0a3b0a7acb2e7225d300bb1a115d3eea",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,17 +32,24 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic describes spherical regions with radial fade. Unity’s Local Volumetric Fog setup documents sizing and masks, illustrating a different implementation of the same bounded effect.",
+      "reason": "Unity’s local fog workflow describes sizing and masking a bounded region. Epic describes spherical local fog volumes and radial fading. Uniform density is the simplified case for the ruler exercise.",
       "version": 1,
-      "fingerprint": "e01cdf1fa5646ef41db72e6f012d8c223f8430811fbd26f48b1a6ace9eb9b8d8",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b47ad638ac5e24c8037f9bb4e9f45b9656398e65efd344325333365dcaf69d19",
+      "reviewed": "2026-12-29"
     },
     "study": {
       "status": "verified",
-      "reason": "A 35 cm bank moves as a small isolated patch between the piers. At 220 cm the far stone turns blue while the closest surfaces interrupt the haze. Sliding the center across the arcade changes which columns are covered. Density is uniform within a sphere.",
+      "reason": "The projected bank moved across the arcade at ±230 cm. At fixed center the reported diameter grew from 0.70 to 4.40 m and grazing rays gained less fog than central rays.",
       "version": 2,
-      "fingerprint": "f3addd2ea53aa93bd71c882418b78ae0953ea45aa32e8a953e5099f2bb27ae7b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6d8e2012a88c3ab9a251302848e8577cca85c83b8f368c7027bfae283f77dd6f",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The 2.60 m bank moves between opposite arches. Its round edge fades and the lit air is clipped at the columns instead of tinting the entire arcade.",
+      "version": 1,
+      "fingerprint": "f5ab3e43098f0a6d5300484099139b907c43f614b8b39b0a3731272b7f0a74e6",
+      "reviewed": "2026-12-29"
     }
   }
 }

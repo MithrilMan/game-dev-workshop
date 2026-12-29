@@ -6,7 +6,7 @@ Choose stable, even illumination and capture the top and underside when possible
 
 ## Move the camera, keep the corner
 
-Adjust Camera baseline and follow the two rays aimed at the marked feature. Each photograph places that corner somewhere along a line extending from its camera. A second viewpoint constrains how far along the line it can be. When the lines are nearly parallel, a tiny error in either direction can move their apparent meeting point a long way.
+Adjust Camera spacing and follow the two rays aimed at the marked feature. Each photograph places that corner somewhere along a line extending from its camera. A second viewpoint constrains how far along the line it can be. When the lines are nearly parallel, a tiny error in either direction can move their apparent meeting point a long way.
 
 Stepping sideways increases the separation between viewpoints. Turning in place can produce a splendid panorama but gives almost no new perspective on the depth of the corner. At the opposite extreme, a very large step can hide the feature behind a projection or make it hard to match. A sequence of smaller overlapping moves bridges the change.
 

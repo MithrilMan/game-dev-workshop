@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Three distinct stages of the sign request explain delayed detail. The nearby billboard and repeat traversal distinguish budget pressure from first-time delivery.",
+      "reason": "Zoom and availability can be varied separately on the tiles. The sign and competing billboard distinguish desired resolution, requests and usable resident detail.",
       "version": 1,
-      "fingerprint": "84752071a37eb2d0adb4c7c2656bcaee48b94d34f081dad9d0d5e8ddb5918888",
-      "reviewed": "2026-12-27"
+      "fingerprint": "401b67ac5f46ca34c8dde8a8d7252e554eea40f4c771b29aa92fa9312edf312a",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Texture Streaming Overview separates desired resolution, memory constraints and actual requests. The rendering and optimization guides supply general context for managing assets and frame cost.",
+      "reason": "Epic’s Texture Streaming Overview distinguishes desired detail and available memory. Its rendering and optimization guides explain the surrounding asset budget.",
       "version": 1,
-      "fingerprint": "abcd333b528e5bbbf744a02f1d979e0953fa8c46d6620384ff3a72e0c93a2e29",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4bf9bf58d6336b75006ce90f16fbdca70efc8cfda49f3951dc1c348bf5971b23",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At low residency zoom enlarges a blurred patch. With all seven levels available the triangular markings become readable. The slider gates local texture levels without measuring a transfer.",
+      "reason": "One resident level limits the display to mip six. Seven allow level zero and reveal the colored inset trim. Zoom enlarges the available motifs without improving their source. This gate acts on local levels.",
       "version": 2,
-      "fingerprint": "571b10525c29a89964229f563c238c8c9cb5c06f73800c319e71ebc368f16229",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1505c722f54a9f3fd8db5554a3bff40c1f5f7bb25cde36817bef8fd1c7595281",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 85% zoom, one resident level leaves large blurry patches. With seven levels the nearest dark triangles acquire crisp colored trim. No transfer is timed.",
+      "version": 1,
+      "fingerprint": "4fde91bb025a26b3114f7e598cbf9e4d231b914d2b5b6e2d1f37be7750811e54",
+      "reviewed": "2026-12-29"
     }
   }
 }

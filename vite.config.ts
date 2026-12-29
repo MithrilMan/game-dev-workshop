@@ -22,6 +22,7 @@ export default defineConfig({
       output: {
         manualChunks: {
           framework: ['react', 'react-dom/client'],
+          curriculum: ['./src/learning.ts'],
           catalog: ['./src/generated.json', './content/sources.json'],
         },
       },

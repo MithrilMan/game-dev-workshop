@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At zero swirl all six paths are straight on both coarse and fine grids. Reversing swirl bends the paths from below the center to above it. Changing from 4 to 19 columns alters the interpolated routes. The grid prescribes velocity directly.",
+      "reason": "Reversing swirl sends the paths over or under the middle. At the default swirl four columns make a shallower turn than nineteen, despite identical entry positions. The field assigns velocity directly without accumulating forces.",
       "version": 2,
-      "fingerprint": "01a70870ffc91de700fadee4ae0b1f2c338c410f6d6d000810667ed792bf246a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "677f47caad1a1c177414e246f972e7048768c9cc9ed472547ea41dc7db0e0199",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "On the unchanged 16 by 9 grid, reversing swirl moves the six gold tracks from over the center to under it. A steady current remains when circulation is removed.",
+      "version": 1,
+      "fingerprint": "d089411ceb40da8a0ca83c0f9568e3ef13eca53659b449111a81e878e7c90be0",
+      "reviewed": "2026-12-29"
     }
   }
 }

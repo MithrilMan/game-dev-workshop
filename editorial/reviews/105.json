@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Relates ray density to energy per area and uses a raised receiver to expose the limits of projected caustics.",
+      "reason": "Flat water keeps incoming parallel rays parallel. The curved surface changes their landing density. Moving a slab through a focus tests the limitation of a projected pattern.",
       "version": 1,
-      "fingerprint": "f5033acffd7b96a229268982a5127f23cc1cc49a29df82314e184309c8d2dc09",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0049675c1def4309fc93a9e65e67d6422bae878933c0c25962251e707e1fb90d",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems chapter 2 explains ray concentration from curved reflecting or refracting surfaces. NVIDIA’s ray-guided water caustics article compares sparse sampling and caustic mesh approaches.",
+      "reason": "NVIDIA’s ray-traced caustics article describes photon footprints and caustic mesh reconstruction. GPU Gems chapter 2 covers the water and light geometry. The one-dimensional arrival count is illustrative.",
       "version": 1,
-      "fingerprint": "5c81ca583b62648c38251ae9ad5cbbef852187583da1bc23460e3258ac9bc88e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e3ab85d9575ed8a3725e8f38a5d632b870ef578ad8bdbcd35e0b2a5b3c1875bc",
+      "reviewed": "2026-12-29"
     },
     "interaction": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "29da09ac359584c8a8f0253a724ccff1d8aad6e4f7c26cb5c638e85cf287a55b",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 118 cm depth, parallel rays gave a uniform floor. Curvature produced narrow bands under converging bundles and a 4.8× peak relative to the mean. The model counts arrivals in one slice.",
+      "version": 1,
+      "fingerprint": "195a19eb835b3b36b35f0bded08b7589f91c5e4a81e92f352bf6311405cb65ce",
+      "reviewed": "2026-12-29"
     }
   }
 }

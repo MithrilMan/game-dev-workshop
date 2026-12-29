@@ -12,6 +12,6 @@ If the lamp had been cut down to one before calculating the reflection, its refl
 
 ## Where should ordinary white sit?
 
-Compare the bars in the diagram. A bright glint can extend above the level chosen for ordinary white surfaces. The height of the bar represents a value. The drawing itself cannot guarantee that your screen emits that luminance.
+Compare the bars in the diagram. A bright glint can extend above the level chosen for ordinary white surfaces. The height of the bar represents a value. The drawing itself cannot guarantee that your screen emits that luminance. In the live temple, raise the white point at fixed exposure and full compression. Watch for paving detail on the mapped side where the reference is already white. This checks how much information survived inside the renderer.
 
 Imagine showing white subtitles over a night street with a few bright headlights. Mapping the subtitles to the brightest light the screen can produce could make them overpower the scene. A separate reference level for ordinary graphics leaves room for intense highlights. A useful display check includes both a long reading passage and a small sun reflection so that each can be judged in context.

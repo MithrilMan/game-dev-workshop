@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "f839a0ed936fa960cc7ad23b4703f85103f7eb393dbafb3565519328cec63961",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At X 56 cm the enlarging cross intersected 5 then 21 bricks. The symbol stayed aligned across bare joints. The question addresses a common planar projector with no occluder clipping.",
+      "version": 1,
+      "fingerprint": "f2bd439b4f4e1f3a2e94d50b11606f33faf1a3770c3b5c4ed5b2a9ec73d76b25",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -150,11 +150,9 @@ function strike({ root, a, b }: Study) {
       stick(root, offset, offset.clone().add(polar(angle, len)), 0.12, glow(ink), 0.003)
     }
   if (impact) sphere(root, focal.clone().add(v(0, 0, 0.86)), 0.143, glow(gold))
-  return impact
-    ? 'Contact · single graphic frame'
-    : a < 0
-      ? 'Approach · ' + -a + ' frames to contact'
-      : 'Recoil · ' + a + ' frames after contact'
+  if (impact) return 'Contact · single graphic frame'
+  const frames = abs(a) === 1 ? '1 frame' : abs(a) + ' frames'
+  return a < 0 ? 'Approach · ' + frames + ' to contact' : 'Recoil · ' + frames + ' after contact'
 }
 function socket(root: Holder, x: number, y: number, color: number) {
   const at = group(root, v(x, y))

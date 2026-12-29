@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A two-tool neutral ramp follows input, working and output transforms. The roughness map example separates scene color from numeric texture data.",
+      "reason": "The sRGB midpoint calculation exposes the input mistake and names the unchanged primaries. The roughness example explains why numeric parameters bypass color transforms.",
       "version": 1,
-      "fingerprint": "0d6ca61ed060b4527707fb9fc22de8822e6f5c0fc93facef22a71c5661cd6e95",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9ea3ad2cf7f2b56cf21215cda76b0acefaf057ebca9165b2a017cea5d57828c5",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "The Academy’s system overview identifies input and output transforms. Epic’s ACES Filmic Tonemapper section shows one engine application, narrower in scope than the whole color workflow.",
+      "reason": "The Academy’s Input Transforms documentation explains conversion to relative exposure values. Epic’s filmic guide places the engine treatment within the wider color workflow.",
       "version": 1,
-      "fingerprint": "cb4192bef258ed9ecbe85a6e389de1839cfbe01b202d408f78c138e92a7c049d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a442c67cef593bc24f27183a81e5d217da13d8370b2b58e1f5a31b0757d98daf",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The central gray chip starts at code 0.5 in both halves. Decoding gives 0.214 on the right so it clips later as exposure rises. The shared shoulder isolates input handling and is not an ACES output transform.",
+      "reason": "At −3 EV the decoded ramp is darker than its untreated partner. At +4 EV more left chips clip. The common shoulder softens clipping on both sides, isolating an sRGB input decision without ACES output rendering.",
       "version": 2,
-      "fingerprint": "92af59e33d6f050b48858664e48abb3925f8736da77b1ad4befb9d9954bf6bcd",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f038b9c21a4e310512cdf128f487c1ed7105717e0e1cf46514d84a7aa2982c9e",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The fourth chip on the left reaches white at +1 EV with the shoulder disabled. The right chip stays gray after decoding the same code. No ACES rendering transform runs.",
+      "version": 1,
+      "fingerprint": "db916288e63e2b39960177262e76179ad4b578a82d5e67d531e5df1c4e5c0bda",
+      "reviewed": "2026-12-29"
     }
   }
 }

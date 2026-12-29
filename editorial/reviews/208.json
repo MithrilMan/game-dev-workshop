@@ -39,10 +39,24 @@
     },
     "study": {
       "status": "verified",
-      "reason": "With clear air the lamp leaves a bright floor pool and no cone. Increasing density reveals the shaft and cuts back-wall transmission to 4% at maximum. Opposite tilts move the pool with the beam. The 28-sample integration stops at the projected floor.",
+      "reason": "Clear air left only a bright floor spot. At maximum density the 28-step view showed a dim pool and 4% back wall transmission. Tilt swept the cone between sides.",
       "version": 2,
-      "fingerprint": "10addbe1b59ba489893d8ba48a0e83f04f46d0e6925d932163182ce264a8c963",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f25e47b936d9dff788dff1784db73a8b746042c2fe929ca70f281a69f3b81f8d",
+      "reviewed": "2026-12-29"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "At a fixed lamp angle the floor was bright in clear air. Adding dust made the cone visible while back wall transmission fell to 19 percent. The lesson separates the 28-step scattering model from the painted doorway.",
+      "version": 1,
+      "fingerprint": "9f60e6d579ff6d7b44bd39ab3f860b08891fca6f744e1257d8c92fae8bade4d5",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Adding density at the same lamp angle reveals a cone and dims its floor pool. Back wall transmission falls from 100 to 28 percent.",
+      "version": 1,
+      "fingerprint": "a955af35757d2173eabc527c7418c3fd00704a987e4a3581c5ad31dce012d650",
+      "reviewed": "2026-12-29"
     }
   }
 }

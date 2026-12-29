@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "654d482b8eed6ff68077d534eb6f9730a0f38517740e344e67b7d2b252b96704",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At phase 88° the flat teal pool acquired concentric glints as normal tilt rose to 36°. The brass frame stayed straight. A cork needs displacement beyond this shading change.",
+      "version": 1,
+      "fingerprint": "0433f17b9972decce61ae3027ae991d5ddcbf0cdde9ac11a3db2491f14459bd4",
+      "reviewed": "2026-12-29"
     }
   }
 }

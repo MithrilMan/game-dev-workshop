@@ -865,7 +865,7 @@
   },
   {
     "title": "Blender · Wave Texture Node",
-    "url": "https://docs.blender.org/UATEST/manual/en/dev/render/shader_nodes/textures/wave.html",
+    "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/wave.html",
     "terms": [49, 71, 86, 87, 180],
     "guide": "Look at how a regular progression of bands changes when its input coordinates are distorted."
   },

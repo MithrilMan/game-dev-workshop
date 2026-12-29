@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "With low damping the payload still sits 105 cm off the vertical at the 450 ms stop and then crosses to the other side. The trail keeps oscillating at 1600 ms. Full damping settles the load under the carrier. The strap can stretch.",
+      "reason": "The load starts under the carrier and at default damping is centered again by 1600 ms. At 640 ms the two damping limits leave the load on opposite sides of the stationary guide. The spring permits a changing strap length.",
       "version": 2,
-      "fingerprint": "40637e6c7d61e3fd474cbe1d7b487c38c2217235d1871d1c4fa50e31ee5eceaf",
-      "reviewed": "2026-12-27"
+      "fingerprint": "920372ec977a328140b6673d5ac246c8c89b7ca44dbe0614a47c3178e13c6386",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 1600 ms the carrier has stopped in both images. An oscillating trail and 101 cm offset at minimum damping give way to a centered load and zero offset at maximum.",
+      "version": 1,
+      "fingerprint": "d9101b3d5d32dd800ac35b6e4c13bfd8e55e3260f15b7193382992d4f80adad3",
+      "reviewed": "2026-12-29"
     }
   }
 }

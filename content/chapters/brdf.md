@@ -8,7 +8,7 @@ The renderer evaluates the function for incoming light and the direction towards
 
 Place an imaginary viewer on the right side of the diagram. Draw a line from the surface point towards that viewer. The distance from the point to the lobe boundary along that line represents the strength of the response in that direction. A longer line means a brighter return for the same incoming illumination.
 
-Move Lobe angle past the viewer. The eye would catch a bright flash as the peak passed through its direction. The lobe is a graph of possible responses. It has no physical size in the room. A real material constrains how the peak moves as the incident direction or surface orientation changes.
+Move View from normal past +45 degrees in the diagram. The cyan eye crosses the glossy peak while the gold light stays still. The live plot above shows a range of viewing directions together and lets you move the incident light. Its peak follows the mirror direction, and the graph compresses strong values to fit. The lobe is a graph of possible responses. It has no physical size in the room. A real material constrains how the peak moves as the incident direction or surface orientation changes.
 
 ## Why matte spheres still have shading
 

@@ -8,6 +8,8 @@ Place a road section under a bridge. It still receives the shared value, even th
 
 Set Rain halfway in the diagram. A shared scalar can mean that the storm is at half its intended intensity. The roof material could respond almost immediately by sharpening reflections. The road could wait until the rain passes a threshold before revealing standing water. Two materials reading exactly the same value can therefore reach very different visual states.
 
+In the live study the five tower bodies read Global frost, while their bright tips respond to Glow strength. Reduce the glow to zero. A frosted tower can remain pale with an unlit tip because each part reads the parameter relevant to its own material.
+
 A vector parameter can carry several related components, such as a wind direction. A cloth material might use that direction to bend a banner while a puddle uses it to orient ripples. Giving both effects one source of direction helps them agree when the wind shifts.
 
 ## What happens when the storm ends?

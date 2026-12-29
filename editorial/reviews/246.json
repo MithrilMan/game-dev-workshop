@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Following a lantern through glass, cloth and armor separates shading order from light selection. A near wall and isolated stalls explain different sources of cost.",
+      "reason": "The seven-column count separates candidate lights from shader work. Transparent banners in a market then distinguish repeated layers from repeated lighting.",
       "version": 1,
-      "fingerprint": "99673083d4cdeb2cd5d3bf7e10bd41ebfea4275da42f5cb4bf4b3615e3bc49cc",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3c59b9030b41b3d8447540a5a373c845e069bbe51f02fc045bed0737f010a028",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL’s introduction to forward shading explains the work done per object. Olsson and colleagues extend light selection to clustered forward rendering, showing why a long list of all lights is avoidable.",
+      "reason": "LearnOpenGL contrasts forward and deferred evaluation. The Olsson paper covers clustered light assignment in both paths, supporting the distinction between shading order and light selection.",
       "version": 1,
-      "fingerprint": "273d318696fc93b6468a58c69f9bbecaa3a6cb5321cfd979564eecdcf864c0d6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "fcdfb501ae5738cc15b4c8c2bb98ae4b78288ef1fdb5cd610febebd89b157be3",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Adding point lights changes the color pools across seven columns. Bringing columns together changes which pools overlap without changing the candidate pair count. This count cannot measure GPU time.",
+      "reason": "One to eight lights increase the displayed possibilities from seven to 56 and tint different columns. Changing column spacing preserves 35 candidates at five lights even as illumination changes. This is a geometric count before culling.",
       "version": 2,
-      "fingerprint": "69254f6ba6b79d24fd4e441f7e19f1f867703fc18dd135d0ed4b65b41aeac89f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d3f32ed49e41a31c76e91d486714b0d6c95f247ed5780c1818002cc0aed31a63",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With the same seven columns, six lights tint the end columns that receive little light from the single central lamp. The count of 42 is a pairing estimate.",
+      "version": 1,
+      "fingerprint": "6b2addda4d15ccde3eaab37b4b80d69e9df6fc02f9b072288f0b7d823aadc64b",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Identifies the fixed damage region and moving clock, then uses a three-meter escape to evaluate the usable response window.",
+      "reason": "Warning elapsed now matches the timer control. The quarter-area observation makes the radial timing explicit before a three-meter escape example budgets reaction time.",
       "version": 1,
-      "fingerprint": "0eed9d858b3e78a2d16fb48731516831c035acd4055b04405e6ee8c06a0adf80",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ec0dbbfb168b31a8d20a3d192a289187efdf645e69ee465867f783a7d174691d",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,17 +32,17 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Riot’s Clarity in League discusses matching visual effects to hitboxes. Microsoft’s contrast guidance explains foreground visibility. The growing countdown is an illustrative design choice.",
+      "reason": "Riot’s Clarity in League discusses reacting to spells and matching effects to hitboxes. Xbox guideline 102 addresses contrast. The timing and escape distances are worked examples of the local rules.",
       "version": 1,
-      "fingerprint": "48860c4bd8a18151a17ccf41765d7a6832dcaf26346226b47477aa5669232207",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9d9d5a08170185f80a88c1d453f091c44ab814786ad0e115ccc406abe6a4becd",
+      "reviewed": "2026-12-29"
     },
     "study": {
       "status": "verified",
-      "reason": "The expanding ring almost meets the red edge at 999 ms. At 1000 ms the strike appears. A player center at 148 cm is inside and at 149 cm is clear even though the body overlaps the boundary. This test ignores player radius.",
+      "reason": "At zero elapsed time only the outer danger boundary is present. The strike covers it at 1000 ms. At the default time the position endpoints switch from an inside to a clear status without changing the ring size. The test uses the center alone.",
       "version": 2,
-      "fingerprint": "c57bb7f7e40d73ec9dbdfd4e7491860a7a5f67eb3ebf385ba857411fae7cb693",
-      "reviewed": "2026-12-27"
+      "fingerprint": "62c0145be603180b678718a8083a1000935ff3eba371385ae13b6af97278e0b3",
+      "reviewed": "2026-12-29"
     },
     "evolution": {
       "status": "verified",
@@ -50,6 +50,20 @@
       "version": 1,
       "fingerprint": "887e6b1a388b5b27aa741888032157c74418cd61b1629d2a1dfe64ceca436ba6",
       "reviewed": "2026-12-28"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "At 999 ms the edge position had one millisecond left. At impact 148 cm counted inside but 149 cm was clear, despite sprite overlap. The lesson states the center-only test.",
+      "version": 1,
+      "fingerprint": "a95060c100ec9b1e688509eda18c7ce7dbd279dd6bd79ef1540f2afd353e8709",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The player remains at 102 cm as the countdown changes from 500 ms remaining to impact. The outer boundary stays put and the inner ring reaches it only at the strike.",
+      "version": 1,
+      "fingerprint": "ed9033e5e811c98e4c364a65ba48e286e7be5d33cd97220206adafce9e308a8a",
+      "reviewed": "2026-12-29"
     }
   }
 }

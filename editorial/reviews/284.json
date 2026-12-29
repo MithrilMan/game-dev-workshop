@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Extinguishing the campfire distinguishes spawning, updating and rendering. The smoke age exercise and repeated street fires expose different costs of particle systems.",
+      "reason": "The live presets separate spawn count from age. The diagram’s System age control shows smoke outlasting the sparks. Repeated fires expose CPU management costs.",
       "version": 1,
-      "fingerprint": "2209a7ef12b751f108e4c2b9fbaa90040a1f0a920002d139636de08d306e4771",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4dd79877e62e64943286392dbd5ac9c215c065bbd815eaeb1734b51046705d9c",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Niagara Overview separates system, emitter and particle operations. Scalability and Best Practices discusses work that remains on the CPU, complementing the lesson’s distinction between managing emitters and drawing overlapping sprites.",
+      "reason": "Epic’s Niagara overview distinguishes systems and emitters. Scalability and Best Practices specifies that system and emitter scripts still run on CPU for GPU particles.",
       "version": 1,
-      "fingerprint": "0c865e50963cbdc423bc9f5c6640f3340c2c0f1c54c92432fa54269172bd2115",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1d116f045d4e97a21aa9137fcdae3afacdc8b09a581e55c04a547dc553649d8e",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "One burst produces 33 particles and seven produce 231. Scrubbing separates fast violet paths from shorter gold sparks. The fixed update illustrates module roles without a Niagara runtime.",
+      "reason": "The opening four bursts contain 132 particles. One and seven give 33 and 231. Early compact groups spread into a shower, with violet streaks descending below gold sparks by the last frame. Positions are analytic.",
       "version": 2,
-      "fingerprint": "b4ab1f480b2ae4c771c3caded5dbcb8e159ef3abcdc47f080b002fcbb5b536f2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b194a732e398d906cb6ca88afdcdfb3a014119c5710936c91508e276dae5526d",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Two compact spawn groups spread into a broad shower by frame 15. Violet trails separate from gold dots while the initial count stays at 66.",
+      "version": 1,
+      "fingerprint": "cdc82cd18830fa36915100601ce16f7c7853edcd9b03274400eb6be034eb7db4",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -6,7 +6,7 @@ Now play the encounter past the guard. Does the exit become obvious when the mov
 
 ## A small door can outweigh a monument
 
-Set Emphasis low and glance at the three doors. Decide where your eye stops before you adjust anything. Raise the control and notice how much of the composition can stay unchanged while the arch becomes easier to pick out. Its size, position and distance from the viewer are fixed.
+In the paired diagram, set Emphasis low and glance at the three doors. Decide where your eye stops before you adjust anything. Raise the control and notice how much of the composition can stay unchanged while the arch becomes easier to pick out. Its size, position and distance from the viewer are fixed.
 
 In the painting, the path already points towards the arch. Increasing the difference between the opening and its immediate surround gives those converging lines a destination. Brightening an entire facade might increase the amount of light in the picture while making the entrance harder to distinguish from its neighbors.
 

@@ -12,6 +12,8 @@ A local operator can use the average brightness around each square to select dif
 
 ## What counts as a neighborhood?
 
+In the tunnel study keep Local correction high and enlarge Meter radius. Look for faint circles above the opening. The meter uses just nine samples, so a bright boundary can leave several distinct echoes. Real filters can use a denser neighborhood and weight the samples differently.
+
 A very small neighborhood might treat each fold of a dark curtain as a separate lighting region. Lifting its deepest creases can flatten the texture. A very large one may group the curtain with the sky outside and leave the fabric too dark. Some methods also consider differences in brightness when deciding which neighboring samples belong together.
 
 Pan past a row of narrow windows. If the indoor wall pulses as each opening enters the view, stop and inspect a single frame. A halo fixed to the frame suggests a spatial boundary problem. A brightness change that keeps settling after the pan suggests adaptation over time.

@@ -39,10 +39,10 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Both widths retained keyboard access to the divider, metalness, roughness, environment and light angle. Escape from the enlarged diagram restored focus. Spoken interpretation of the comparison remains unchecked.",
+      "reason": "Both widths supported keyboard adjustment of metal weight, roughness and panels. The second setup reported room light plus emission. Spoken comparison of the dark guard and self-lit gem remains unchecked.",
       "version": 1,
-      "fingerprint": "adbb28e59e54a53b2b38db55cb550ba92a90c4d6425de46244e25f2e39ce0f73",
-      "reviewed": "2026-12-28"
+      "fingerprint": "01148a91e901fcac28211c0cd3878feec6861e39b77278602302791213513474",
+      "reviewed": "2026-12-29"
     },
     "engine": {
       "status": "verified",
@@ -57,6 +57,20 @@
       "version": 1,
       "fingerprint": "e4031d6b07654c4686b8e642a2a3fd4c6cceebba22729766b7c0d9bbfba9e47c",
       "reviewed": "2026-12-28"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "The two compass badges matched at zero metalness. At full metal the adjustable gold darkened between reflections while the reference retained its diffuse color. The shield separates bare brass from a painted surface.",
+      "version": 1,
+      "fingerprint": "d68f174194be200707f9388589721b509fd9abc08ae2212b94c4350cdc6e6fef",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The lightless isolated view retains a cyan gem and blade mark. Restoring panels reveals the reflective guard and ball at the same metal weight and roughness.",
+      "version": 1,
+      "fingerprint": "129a8d9274ba1dcdd1ca00e628ecb0af85df904e345cc86103f28b1a375e3a05",
+      "reviewed": "2026-12-29"
     }
   }
 }

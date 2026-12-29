@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A diagonal flip demonstrates why vertex placement limits brush precision. The triangle experiment separates stored weights from resulting material appearance.",
+      "reason": "Top weight and the white midpoint predict a half-strength sample. Flipping a diagonal then shows why a painted track can change under simplification.",
       "version": 1,
-      "fingerprint": "766ac220c9593ec5737c8352feccca77ba41ad41cd7240b0978ba442ba48a529",
-      "reviewed": "2026-12-27"
+      "fingerprint": "675a54ba01d471ba9069904d8e5d0b2599f5feb04464fec1c6fae941cc538a30",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's Mesh Paint Mode distinguishes vertex colors and weights and identifies storage on an instance or shared mesh. Its layered materials overview explains how painted values can drive a surface blend.",
+      "reason": "Epic’s Mesh Paint Mode documents vertex colors and texture weights. Layered Materials and Landscape Layer Weights explain how the sampled values control a mix. The diagonal flip is a geometric example.",
       "version": 1,
-      "fingerprint": "e0641c090e96565034890e2e26c6fcaae148f35ed677bcfc7daf8642b26cb77c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "20d492ba99cb98e45a318d3792be43189344e32943658a9d9cd1105075ca9eee",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "6864764472e432c5fcf7ed33cd833a95705c22b2298c0d8787312a6ef73635ea",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At minimum brush size the off-center ring covered 0 of 9 then 3 of 375 dots. Green spread across adjacent triangles only in the dense grid, matching the question about where color is stored.",
+      "version": 1,
+      "fingerprint": "139400c9f98d951f734c64243f9f03a8d8b2004822ec91c115c25a9c74d1c8ad",
+      "reviewed": "2026-12-29"
     }
   }
 }

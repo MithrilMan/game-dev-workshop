@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Maps strip columns and rows to spokes and rings, then predicts center aliasing and aspect-ratio distortion on a portal.",
+      "reason": "The highlighted column now matches the whole spoke selection. Lettering near the rim and the undefined center give practical limits to the mapping.",
       "version": 1,
-      "fingerprint": "4f47e3f227c400211b50307b14a2b170de0009459e199ac2f38c04f57ab24fab",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c5ac069352bee8ce29c6db6c6d32e01cf3c755cccfb475a8413cff54381fbf2a",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity’s Polar Coordinates node defines distance and angle relative to a center. VFXDoc’s rectangular-to-radial mapping and The Book of Shaders show how ordinary UV patterns change.",
+      "reason": "The Book of Shaders derives polar shapes using distance and angle. Unity’s Polar Coordinates node documents both coordinates and their scaling. The diagram chooses columns as angular bins.",
       "version": 1,
-      "fingerprint": "87dfe6d6c92f18fb724f20938b77e999dac230a602fb1ce48097527a1ef1af0e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1b6e9e39152abef144836b2440515a67f3bb175fd5f4b9a9ec01f0294827e3c5",
+      "reviewed": "2026-12-29"
     },
     "interaction": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At zero twist, three straight bands on the left map to three radial spokes on the right. Raising the count packs 28 spokes around the same rings. Reversing twist reverses the spiral while the gold rings keep their radii. The core is masked.",
+      "reason": "The repeat limits turn three broad bands into 28 narrow spokes. Opposite twist limits wind them in opposite directions around rings that retain their radii. The central singularity is covered.",
       "version": 2,
-      "fingerprint": "cb3b9d6539c3b595ae0d400583c03cfc3fca4f980c4a507b1c90f0068e0ea513",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5ed994f7626f13398e5dfe97f8cde7edb16b0cc249fe068087a64b8ff3ea0ee5",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Nine straight bands map to nine radial repeats. At 180° twist they wind around the same gold rings. The center is hidden, avoiding the angle singularity.",
+      "version": 1,
+      "fingerprint": "cf6b2b9140eec7c11824bbe9fa6af4107021d2344f7fab59c406f1c09bf5eb46",
+      "reviewed": "2026-12-29"
     }
   }
 }

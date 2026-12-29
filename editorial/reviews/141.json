@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "a6ffb494129ed9e19ca3a14027ea2274b16deb44d33543d49a7134808ce9b4dc",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Ten rows persist in each band. Widening the near slice changes its cell depth from 1.20 to 5.80 m and compresses the middle cells from 6.00 to 1.40 m before projection.",
+      "version": 1,
+      "fingerprint": "77ccc9cec1be43253cf907c06e41eaa5c360d25dc58e0a29fbaac4e28433e6e1",
+      "reviewed": "2026-12-29"
     }
   }
 }

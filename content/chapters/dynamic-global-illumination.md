@@ -6,7 +6,9 @@ Watch both the color and the delay after the door moves. Reusing earlier lightin
 
 ## Separate the two journeys of light
 
-Place a pale card inside the hallway facing the sunlit red wall. Shade the card from direct sunlight with a small canopy. Open the door in the diagram and follow the colored spill along the inside wall. In the real setup the card can brighten because it now has a clear path to the illuminated plaster.
+Open the shutter in the diagram. Follow the white arrow to the sunlit floor, then the orange arrow to the card sheltered under a small canopy. The canopy blocks the direct path from the opening. The floor is still visible from the card, so the card can brighten.
+
+Try the same test in the hallway. Place a pale card where it faces the illuminated red plaster but gets no direct sunlight. Opening the door gives the card a view of that wall.
 
 Cover the red plaster with a white sheet while leaving the sun and doorway unchanged. The card should lose much of its red cast. A fixed orange light hidden near the doorway might reproduce the first result beautifully, but it would need separate instructions to respond to the sheet.
 

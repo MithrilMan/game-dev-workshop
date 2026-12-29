@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Zero anisotropy gives a sphere and 1× isotropic intensity at 90°. At +78% the lobe points forward and the readout drops from 36.78× at 0° to 0.07× at 180°. Negative anisotropy reverses the preference. The plotted radius is peak-normalized.",
+      "reason": "Negative anisotropy flips the main lobe against the incident direction. With positive 45% the observer reads 4.79 times isotropic at zero degrees and 0.26 at 180. Radius is normalized to the peak.",
       "version": 2,
-      "fingerprint": "5a91efb97a16a5a9218c7b5a7d079787ffd5eb9e892804e4a67f8d7ba2b6dcc6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c3c32f6526b1cad5b1d7e639ded4d9389f69a50292573e4831840d5b6f9badff",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Turning from 10 to 90 degrees at fixed positive anisotropy drops the sampled response from 8.51 to 0.40 times isotropic. The shape itself is unchanged.",
+      "version": 1,
+      "fingerprint": "823e23c54148babf563157b9320996f54c6eb5646ec46d975439ab5496ca99d7",
+      "reviewed": "2026-12-29"
     }
   }
 }

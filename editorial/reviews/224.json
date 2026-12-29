@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Following a stopped runner illustrates exponential catch-up. The frame-rate example and separate input comparison identify two distinct causes of delay.",
+      "reason": "The chapter explains why tracking error can grow during travel even as a follower accelerates. The stopped target and halving example handle the separate decay case.",
       "version": 1,
-      "fingerprint": "a996e0350d350b037a9bc2ce667ace4f880e2239396b2daba68387b8c18ad5a6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "353244485653cbefaa9ed99d1b803f2f3b6636f85968e4b08af2589b50e92bc3",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s CameraLagSpeed reference defines the speed of approach. Components and Collision configures lag on a spring arm. The halving example describes one smoothing law without claiming the engine uses that exact law.",
+      "reason": "CameraLagSpeed specifies the rate of reaching a target. Epic’s component example enables lag on a spring arm. The halving law is presented as an illustrative choice.",
       "version": 1,
-      "fingerprint": "9ef60807f21c6bde6776bac962064fbcbd1f563950ae39dfab5c6cd9856444d5",
-      "reviewed": "2026-12-27"
+      "fingerprint": "87fc2fe6af9874f577bd4dbcd8073a0e66404ddfb7a4723d1c6e4ef0fc6b6931",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "With smoothing off the car stays centered. Advancing the turn under heavy smoothing puts the car right of center. The measured gap comes from a constant-speed target and a first-order follower.",
+      "reason": "At the opening settings the plate sits 12.8% of a frame right of center. Zero smoothing or the beginning of the turn closes the gap. It grows as the turn proceeds under this constant-speed follower.",
       "version": 2,
-      "fingerprint": "21326e6547f3a41c76cebc544c13b1b775e9d5373feec753e5fcf19dab8f823a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1657db0917570a009de2f625d6314a94bc734e92076f24b54cd29e3bfc05f8f9",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The registration plate starts on the frame midpoint and drifts right at high smoothing for the same turn progress. The stop is a prediction beyond this moving interval.",
+      "version": 1,
+      "fingerprint": "6445127171fd02bdd9a70301dceb20cfe28856924adc0a26cb749be52d168794",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "4cd392bec395a3d2a8c55c9edfedd862d77c2e0875ab9837b2183925700a2af8",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At equal head scale the second pair separates into wide flat shoulder plates and tapered narrow shoulders. The unchanged chest badge provides a reference.",
+      "version": 1,
+      "fingerprint": "aadb20e461bd2b817492c610a5083c95407b2bddac868abdfbb35912d781d965",
+      "reviewed": "2026-12-29"
     }
   }
 }

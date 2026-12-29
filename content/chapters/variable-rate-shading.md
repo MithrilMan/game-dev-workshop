@@ -12,6 +12,6 @@ Move the group to the painted edge of an instrument needle. A narrow bright stri
 
 ## Where should the fine region go?
 
-In the diagram, the center of the image keeps finer shading than the outer regions. That can suit a scene where attention stays near a central target. A racing driver checking a side mirror or a pilot reading a warning at the edge needs detail elsewhere. A shading-rate map can protect those regions too.
+In the diagram, the center of the image keeps finer shading than the outer regions. That can suit a scene where attention stays near a central target. A racing driver checking a side mirror or a pilot reading a warning at the edge needs detail elsewhere. A shading-rate map can protect those regions too. Move the fine band from the plate to the roadside in the driving study. The plate breaks into blocks because the shader resamples a finished image. Hardware variable rate shading can instead reduce the number of shader evaluations while retaining separate geometry coverage tests.
 
 Compare the ordinary view with a view that colors regions by rate while turning the cockpit camera. A moving highlight may change character at a boundary. Dynamic resolution changes the number of internal image samples more broadly. Variable rate shading can retain the image dimensions while varying selected shading work within them.

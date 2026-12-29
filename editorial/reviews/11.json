@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "ae2a79e84ec50d9c165c002e30f130307a8d0cfcacd138b125acb6355337a5ac",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Thin pale chips appear along the planks next to the vertical strap. The chest shape and overall lighting gradient remain unchanged.",
+      "version": 1,
+      "fingerprint": "7ebb7a14fe8e4fa04488b1a68101206393789d7a6c1c6250a8892a4f6655d844",
+      "reviewed": "2026-12-29"
     }
   }
 }

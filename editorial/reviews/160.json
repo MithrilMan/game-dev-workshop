@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The pinned flag separates prescribed motion from a solver and the marked square distinguishes stretching, bending and mesh resolution.",
+      "reason": "Two prescribed pins and the three-pin simulated flag are explicitly distinguished. Propagating corrections explain windless sag, while the cape test separates collision and resolution limits.",
       "version": 1,
-      "fingerprint": "fc0918648a619bf551f09fb8ad80002f1a2ce8639d3769453e61e84d700fe792",
-      "reviewed": "2026-12-27"
+      "fingerprint": "16dbd1a87fc4ae1ea716526a3c901907fe4b4aa2ef007991eefffdb32fb972dd",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,17 +32,24 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender’s cloth examples start with a subdivided fabric mesh. Cloth Collisions describes object collision setup and how solving quality trades computation for fewer penetrations.",
+      "reason": "Blender’s Cloth Examples shows a pinned flag dropping to rest. Cloth Collisions explains smaller time steps and collision iterations. The study’s repeated distance corrections and omitted self-collision were checked separately.",
       "version": 1,
-      "fingerprint": "7c29b2ca846d27a1d8c768d42aa82906a0ffd89ef288eb8ef6e8246a44cada0a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c9b1fa22713959015463a1034fc1d647d71c1de3eb4cfb06b8b32d74962ecc2c",
+      "reviewed": "2026-12-29"
     },
     "study": {
       "status": "verified",
-      "reason": "Reversing wind swaps the side to which the free hem drifts while three top pins stay on the bar. Even with no wind, raising constraint passes from 1 to 12 reduces peak length error from 84.9% to 10.2%. No self-collision is modeled.",
+      "reason": "The banner’s hem bends to opposite sides at the wind limits while three pins stay fixed. In the default wind, one pass leaves 165.4% peak stretch error and twelve reduce it to 18.4%. Self-contact is omitted.",
       "version": 2,
-      "fingerprint": "96f739613487870eb5e3eae6cb9db4c6e2d1f709661bb46a7d596ea45ddbfd70",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b88f929443e93893ac759194a9f4c49c74ba736a347d044b378561755aa90855",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With wind off, extra passes shorten the sag under three fixed pins and reduce peak stretch error from 84.9% to 10.2%. Shared vertices explain residual constraint error.",
+      "version": 1,
+      "fingerprint": "f76948eb97c92f23834c28f023aaf861d8eb298ed65df1303869985c49fc3b28",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -6,7 +6,7 @@ In engine menus, translucency may also name a broad rendering category that incl
 
 ## Try a checkerboard behind the pane
 
-Raise Frost in the diagram. Watch the branch tips disappear while the broad shapes of both trees and the light from the lamp remain. Imagine replacing those trees with two checkerboards, one coarse and one fine. Light from adjacent bright and dark regions starts contributing to the same patch of the image. Tiny checks average together first. A large shadow can remain visible long after its internal details disappear.
+Raise Frost in the diagram. Watch the branch tips disappear while the broad shapes of both trees and the bright disk remain. Imagine replacing those trees with two checkerboards, one coarse and one fine. Light from adjacent bright and dark regions starts contributing to the same patch of the image. Tiny checks average together first. A large shadow can remain visible long after its internal details disappear.
 
 The same average amount of light can reach the eye in a clear image and a heavily softened one. A simple reduction in brightness would instead leave the small checks distinct until they became too dim to see. This is why a dark window can provide less privacy than a bright paper screen.
 

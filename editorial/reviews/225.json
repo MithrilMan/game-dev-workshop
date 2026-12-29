@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A post and bridge distinguish widening the lens from moving the viewpoint. Comparing horizontal and vertical framing explains why aspect ratio changes the result.",
+      "reason": "The car crop gives a visible consequence of adding 18° to the horizontal baseline. A fence post and bridge distinguish changing angle from moving the eye.",
       "version": 1,
-      "fingerprint": "8c31acacf43346e9d08735061502dec6418e35406b2eed8278448d4186c2d8c0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5eb19191bf05fa9d25ffeed84c2283dc0ee481459ba251fabb7b8136bd9f33c1",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity’s Camera.fieldOfView description specifies a vertical angle and the role of aspect ratio for horizontal coverage. Epic’s camera glossary explains why a wider angle includes more scenery.",
+      "reason": "Unity Camera.fieldOfView defines a vertical angle and its aspect-ratio dependency. Epic’s glossary explains angular coverage. The road’s horizontal baseline is explicit.",
       "version": 1,
-      "fingerprint": "175814a945fc21fed5ba476ffdb492ea47584f9c27551ccc551c5fd42430fc25",
-      "reviewed": "2026-12-27"
+      "fingerprint": "34f532c26c71b9ad8fb8fe2878408acd39b1464035aa68266370f492737f3550",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "A narrow angle crops the car and cuts off the lamp posts. More speed response brings peripheral road back into view. The center stays fixed because only the field of view changes.",
+      "reason": "The narrow end crops the rear lights. At the wide end peripheral lamps and both road edges return. At a 78° base, changing speed response moves the effective angle from 78° to 96° without introducing parallax.",
       "version": 2,
-      "fingerprint": "7ada252b7a36e34911e366d38e8c5c64a1c749e03c19db1bcdcd7976794f0241",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b46e7c4e05b9838c1db47b7328cde382f91b35d27a153b2f1f92ea3d533d2046",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At a 60° baseline the plate is below the crop. Full response fits the plate and rear lights while the road keeps the same vanishing point.",
+      "version": 1,
+      "fingerprint": "0ff722855b4e822b0241809ccfc8927a1a348390366086599e7ecdbfe3611973",
+      "reviewed": "2026-12-29"
     }
   }
 }

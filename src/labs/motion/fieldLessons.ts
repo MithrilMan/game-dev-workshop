@@ -71,7 +71,7 @@ export const fieldLessons: Record<number, Lesson> = {
     ['Simulation step', 1, 56, 40, ''],
     ['Pressure iterations', 0, 20, 9, ''],
     'Watch the amber and blue dye move through the same stream. Raise the pressure solve count and compare the remaining divergence in the readout.',
-    'A small grid advects velocity and two dye concentrations, then projects velocity with an iterative pressure solve. Bilinear sampling diffuses dye and the zero boundary values limit this toy solver.',
+    'The grid transports velocity, corrects it with an iterative pressure solve, then carries both dyes with that corrected flow. Bilinear sampling diffuses dye and the boundaries stay at zero.',
   ),
   189: lab(
     ['Slice index', 0, 31, 16, ' / 31'],

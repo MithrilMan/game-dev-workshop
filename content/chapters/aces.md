@@ -6,7 +6,7 @@ A game engine may offer an ACES-inspired filmic curve that reproduces part of a 
 
 ## Trace one gray patch
 
-A texture artist supplies a neutral ramp encoded for viewing on a standard monitor. A lighting artist supplies a scene-linear render in a declared working space. The same number halfway along a stored channel can mean different amounts of light in the two files. Their encoding determines how each should be interpreted.
+A texture artist supplies a neutral ramp encoded for viewing on a standard monitor. A lighting artist supplies a scene-linear render in a declared working space. The same number halfway along a stored channel can mean different amounts of light in the two files. Their encoding determines how each should be interpreted. In the road study the middle chip stores an sRGB code of 0.5. Decoding it gives about 0.214 in linear light. At one stop of gain the decoded value reaches only 0.428, while using the code as light reaches one. The study keeps the sRGB primaries throughout, illustrating one input mistake in isolation.
 
 Follow the two arrows entering the common space in the diagram. With the appropriate conversions applied, corresponding scene values can participate in the same calculation. ACEScg is one scene-linear working space designed for computer graphics. An output transform then prepares the result for a chosen viewing environment.
 

@@ -8,7 +8,7 @@ Ordinary averaging can wash out the contrast that made the gravel convincing. So
 
 Imagine a triangle laid over a patch of sand. Give each corner its own offset into a tileable sand image. At a corner you see that location’s version of the texture. Move towards the middle and the two other versions contribute more. Neighboring triangles sharing the same corner choices can meet without a hard seam.
 
-Look for the rows of stones in the illustration before and after the offsets change. The diagram shows the visual goal. An actual blending scheme must also decide what becomes of a distinctive pebble where three versions overlap. A partially transparent pebble can look like a stain suspended over the sand.
+The illustration and the live example use squares instead. Up to four shifted copies contribute inside each square. Follow a bright vein in the illustration as you raise Offset variation, then find a fading pebble in the live comparison. A pebble in one copy can land on bare ground in the other three. Its outline survives as a pale stain.
 
 ## Why the middle of a blend can look dull
 

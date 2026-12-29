@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The tower test distinguishes an authored fracture hierarchy from runtime release. A second impact and a falling slab expose the roles of collision and active simulation.",
+      "reason": "Frame zero identifies released blocks before travel. The chapter distinguishes the prescribed paths from the separate engine test for impacts and collision shapes.",
       "version": 1,
-      "fingerprint": "807a234dad1bb61e4d339171241e33218a7dcdea312b9d4a3a50856019cc6036",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a3ae28520839e20a1b126cbe9fe956714ca31b82551aa1f677b1cb01e0e321af",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Destruction Overview describes strain in the connection graph. The Cluster Geometry Collections guide explains parent-first fracture levels and fewer simultaneous collisions. These support the staged tower example.",
+      "reason": "Epic’s Destruction Overview describes pre-fractured geometry and rigid constraints. Its clustering guide explains grouping pieces before successive release.",
       "version": 1,
-      "fingerprint": "f91e2417805e0c91ffd1fca62b7b58df254c182bd4de964258bbf6407efdf8e1",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7ed3ba805d617fe917cdc92a6637b4bcaa8ebdfc775fd3e7f033a2da5d71be50",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At the opening impulse 31 gold blocks release and 24 stay in place. Frame zero shows the selected region before motion. At maximum impulse all 55 release along prescribed paths without collision response.",
+      "reason": "At zero impulse all 55 blocks stay in place and at full impulse all are released. Frame zero identifies the default 31 affected blocks before motion. At the final frame they settle below the remaining border without contact solving.",
       "version": 2,
-      "fingerprint": "c966db95b8e50f065ff0540e74819d17001bcb371f4721c837c645f3b6d6da07",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0f48f8554a6151bbdfa788fffc74234ba6efba1fcd5428ee7e1e4a2717f3a242",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At frame 12 the opening expands from nine released blocks to 41. The outer border narrows while the same prescribed trajectories govern motion.",
+      "version": 1,
+      "fingerprint": "f19a687de4ac74edb5c5f04761fd0308c6a9514b97a697f2c89f98f9ff5327fd",
+      "reviewed": "2026-12-29"
     }
   }
 }

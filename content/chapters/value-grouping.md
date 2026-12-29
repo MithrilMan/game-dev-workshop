@@ -6,7 +6,7 @@ Group distant rocks and shadows into a narrower range of midtones and reserve th
 
 ## Read the boundaries in the lab
 
-Set Bands high, then gradually take steps away. Follow the outline of the sword and the opening between the columns. When two neighboring patches land in the same brightness interval, their shared edge vanishes from the simplified view. The shape that swallowed them tells you which larger mass they belong to.
+Open the Effect lab and set Bands high, then lower Bands one step at a time. Follow the outline of the sword and the opening between the columns. When two neighboring patches land in the same brightness interval, their shared edge vanishes from the simplified view. The shape that swallowed them tells you which larger mass they belong to.
 
 At the lowest setting a small adjustment to brightness could push an entire wall across the cutoff. The result is a diagnostic sketch. It exaggerates some separations and hides others. Return to the full image and decide which lost edges actually carry information about a route or an object.
 

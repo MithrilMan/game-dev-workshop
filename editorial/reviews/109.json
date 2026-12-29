@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "02b3c64ef818d71f304cff7f9d8c02011544ac16c10f508706ade2ad9feaf9d2",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At phase 88°, adding short modes broke smooth swells into small crests on the same grid. The question concerns spectrum selection before the inverse transform, with authored frequencies.",
+      "version": 1,
+      "fingerprint": "5d1bfc38351a4eded9a57c277f39534ced3d2c51ea3c53cc3fc90b35d50d1c2d",
+      "reviewed": "2026-12-29"
     }
   }
 }

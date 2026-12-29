@@ -36,6 +36,13 @@
       "version": 2,
       "fingerprint": "78b7842b1a8c9ac9528d70d4ff86c730cc5ab2b69f7340d3bc94cea8328d6030",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Four hard color steps remain on the left. The right breaks the bands into an ordered mixture without additional output levels.",
+      "version": 1,
+      "fingerprint": "aaf0d5e19b01db9bb2a42919672939fadf71d59fc0502ae78d3de328961a4c9c",
+      "reviewed": "2026-12-29"
     }
   }
 }

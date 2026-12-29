@@ -39,10 +39,24 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The same gear switches from flat paint through colored normals to shading. Turning it changes the orientation colors while the teeth remain aligned. The views use separate overrides, not a simultaneous buffer capture.",
+      "reason": "Base color, normal and shaded views preserve the same teeth. In the depth channel the light side reverses between +33° and −33°. Extreme turns expose opposite sides in normal colors. Each view is a separate material override.",
       "version": 2,
-      "fingerprint": "ec2e56f95b02d11c0784a693a68d9f6239eca25c3d8902596fc1235bfc8b05fa",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c7f487c514135ef7512e3aef5a53771029b4c0ef176b640f13f5b5d97b0117f3",
+      "reviewed": "2026-12-29"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "At 27 degrees the same gear tooth remained registered through paint, normal, gray depth and lit views. The lesson identifies the four redraws as channel demonstrations, not simultaneous buffer writes.",
+      "version": 1,
+      "fingerprint": "85a01a44dba48bca73c892a70dbbe27eac38bf178a1069210c2550682bdec626",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At the same 33° turn, gold teeth become pink fronts and cyan side faces. The silhouette stays aligned while one override replaces the other.",
+      "version": 1,
+      "fingerprint": "7776498d1a9c0506a8c4c342dca5ceecfa2b9b2d013dff0dd8af6fd32801bd91",
+      "reviewed": "2026-12-29"
     }
   }
 }

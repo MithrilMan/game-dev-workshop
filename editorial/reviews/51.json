@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "08420d844882bc1778a997039e7077e5f2653c9ecb6d36c657a10b135fc6d26f",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The white hub becomes green through thick glass. Red transmission falls from 89 to 2 percent, while green still transmits 77 percent.",
+      "version": 1,
+      "fingerprint": "607b2895fc47045e2132f0918f52db456364290e093656ea3052f390a45883e8",
+      "reviewed": "2026-12-29"
     }
   }
 }

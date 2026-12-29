@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The four-sample example clarifies discard percentage and depth writes. Overlapping patterned screens reveal a failure of correlated coverage.",
+      "reason": "The diagram’s Discard fraction and the live barrier’s Opaque coverage are explicitly opposite. The sixteen-cell example predicts survivors before the two-screen correlation test.",
       "version": 1,
-      "fingerprint": "8ec799a3be4cfd30e2ded772f4f7220c14c95f4166746d3b2b7b24cc46b08ded",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9b3ed468b78a627018307c2c8f2aec0927ded9eb8a355e928a284919aababb72",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity’s Dither Node explains the screen-space threshold array and its use with alpha clipping. Epic’s Masked Blend Mode confirms the binary outcome for each surviving or discarded fragment.",
+      "reason": "Unity’s Dither Node uses a sixteen-entry screen-space threshold array. Epic’s Masked blend mode explains binary rejection. The barrier’s surviving samples remain solid.",
       "version": 1,
-      "fingerprint": "d906c023b779763e4fdf20eb77bb795d42fbbab8b3c52493e7aa34831fc8b365",
-      "reviewed": "2026-12-27"
+      "fingerprint": "94e9ed6a56df3e4aaf41f3aa7b69e249f24e8a3d699384e3b7c337d42f06d838",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Large cells reveal the ordered pattern. The surviving count changes from 0 to 1 between 3% and 4% coverage, and from 15 to 16 between 96% and 97%. Smaller cells visually merge the shields and barrier while surviving fragments stay opaque.",
+      "reason": "Coverage endpoints remove the barrier or hide both shields completely. At 46% coverage, enlarging the pattern makes holes obvious while seven of sixteen cells still survive. There is no temporal smoothing.",
       "version": 2,
-      "fingerprint": "abc2f33ebb729c42e918ded748af751fe398f4ab75111af6734b5dc1b6fac46b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e834008246dd5b0685e6d8eac23e7ab4e3464ccad4a202708a75a6ecd71de7e7",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The large barrier pattern resolves into holes at 14 px and visually blends at 1 px. Eight cells out of sixteen survive in both, preserving opaque coverage.",
+      "version": 1,
+      "fingerprint": "ba2b81a39c86ff435f9dbd65e0bdc2b0b7f803d756ab37216ad2cb7733f5ba4a",
+      "reviewed": "2026-12-29"
     }
   }
 }

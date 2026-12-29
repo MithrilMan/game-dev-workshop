@@ -1,0 +1,98 @@
+import { lesson } from './curriculum'
+export const effect = [
+  lesson(
+    163,
+    'Could you predict the throw from a single pose?',
+    'Watch the space between the throwing hand and the body at frame 8. Pulling the hand back separates its silhouette from the torso and sets up a reversal. The viewer can start following the hand before the fast part of the movement. That preparation is anticipation. A louder flash at release would come too late to do the same job.',
+    'Compare both preparations, then scrub through frame 13. The ball leaves at the same instant and follows the same path. The larger wind-up compresses more travel into the same few frames. To give someone more time to react, move the first readable pose earlier or release later. Test the change from the actual gameplay camera.',
+    [
+      ['No pullback', [8, 0]],
+      ['Load the arm', [8, 86]],
+      ['Release', [13, 86]],
+      ['Follow through', [18, 86]],
+    ],
+    [
+      'The throw looks stronger but the dodge still feels impossible. What actually buys time?',
+      'Show the warning earlier',
+      'Increase the angle at frame 8',
+      'Angle changes the pose. Reaction time depends on the interval between a readable cue and the last useful input.',
+    ],
+    'Look at how the preparation sets up the direction of the main action.',
+  ),
+  lesson(
+    164,
+    'At the last millisecond, which player gets hit?',
+    'An attack needs a spatial contract and a clock. Here the outer boundary marks a fixed reach of 148 cm. The timing ring advances toward impact. A player can stand inside during the warning and escape before the check. Conversely a late step inward can be fatal even after spending almost the whole warning outside.',
+    'Inspect the player center, even when the sprite straddles the boundary. This test includes equality at impact and ignores character radius. If the real game checks capsule overlap, a center-only warning can look unfair. Match the art to the actual damage test, then check whether the warning survives the dust of the previous strike.',
+    [
+      ['One tick early', [999, 148]],
+      ['On the edge', [1000, 148]],
+      ['One cm clear', [1000, 149]],
+      ['Safe margin', [1000, 192]],
+    ],
+    [
+      'A player leaves at 900 ms and stays outside. Does earlier contact count?',
+      'No, damage is sampled at impact',
+      'Yes, the entire warning deals damage',
+      'This is a single strike. A persistent hazard would need a different time test and a different visual cue.',
+    ],
+    'Read the discussion of gameplay clarity and how effect boundaries communicate area.',
+  ),
+  lesson(
+    167,
+    'Why does a curved slash leave a triangular trail?',
+    'Freeze a swing at a few moments. Each moment supplies two positions, one near the hilt and one near the tip. Connect consecutive pairs with two triangles. Three samples give only two straight spans, so the outside edge takes a shortcut across the bend. The tip travels farther than the hilt and exposes the shortcut first.',
+    'A wider swing needs closer samples to hold the same apparent curve. Compare the narrow and wide arcs at identical sample count. In a game you can insert samples when the tip moves far enough and start a fresh strip after a teleport. Here the path is continuous and the fading tail marks older poses, without simulating a damage volume.',
+    [
+      ['Short arc', [3, 42]],
+      ['Two spans', [3, 156]],
+      ['Eight spans', [9, 156]],
+      ['Dense trail', [29, 156]],
+    ],
+    [
+      'The attack is correct but the outside edge cuts corners. What fixes the geometry?',
+      'Sample more poses along the arc',
+      'Brighten the texture',
+      'A brighter texture still lies on the same straight chords. More recorded pairs reduce the gap to the intended curve.',
+    ],
+    'Follow the steps to create a ribbon renderer and see which particles supply the trail.',
+  ),
+  lesson(
+    172,
+    'How many sparks are you really paying for?',
+    'At a steady 120 births per second and a two second lifetime, about 240 sparks are active once the stream is full. Double the lifetime and you retain another two seconds of history. Double the birth rate instead and you can reach the same population with a much younger plume. The oldest sparks show the difference under wind.',
+    'Here a vertex shader evaluates each seed at its current age. The oldest sparks have drifted the longest. This is a continuous emitter standing in for an impact effect. A one-shot burst would stop spawning, then wait for the last particles to die. Even in one draw, many overlapping glows can repeatedly shade the same pixels.',
+    [
+      ['Short life', [120, 2, 1], 'Isolate'],
+      ['Long life', [120, 4, 1], 'Isolate'],
+      ['Fast births', [240, 2, 1], 'Isolate'],
+      ['No emission', [0, 2, 1], 'Isolate'],
+    ],
+    [
+      'Keep the older windblown tail but roughly halve the population. How?',
+      'Halve birth rate',
+      'Halve lifetime',
+      'The maximum age determines how long the wind can act. Fewer births leave that age range intact.',
+    ],
+    'Compare lifetime and emission settings with the number of GPU particles available.',
+  ),
+  lesson(
+    170,
+    'How can a crystal break up without moving a vertex?',
+    'The left crystal shows a noise field, with dark areas marking low values. Follow one dark patch to the crystal on the right. A rising cutoff rejects low values first. Nearby points often have similar values, so holes appear in patches. Because the field follows the object, the holes stay attached when you rotate it. The original mesh still exists underneath the discarded fragments.',
+    'The rim colors surviving values just above the cutoff. Its width is measured in noise values. A shallow gradient can make a wide streak where a steep one makes a hairline. Keep cutoff fixed and watch the same hole. A game must also decide whether discarded fragments cast shadows or whether the disappearing crystal can still block movement.',
+    [
+      ['First holes', [18, 4]],
+      ['Thin edge', [54, 2]],
+      ['Wide edge', [54, 20]],
+      ['Gone', [100, 20]],
+    ],
+    [
+      'The crystal is disappearing at the right pace but the hot edge is too wide. What should change?',
+      'Reduce rim width',
+      'Advance cutoff faster',
+      'The cutoff decides survival. The rim interval only shades fragments that already survived.',
+    ],
+    'Follow the mask threshold and the edge band in the erosion example.',
+  ),
+]

@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "17224054c45b391c99fcdccfd496ccc14644d8d8321fe5e7e56919636c22e8d1",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With a 145 cm sunlit patch, sparse bright specks resolved into a broad warm floor return at 32 rays. The question concerns sampling variance in a single diffuse bounce without denoising.",
+      "version": 1,
+      "fingerprint": "17a90ba832f9ff9c743bef27c8f2fe2ae8704a5f61853fe7f6a509e8ba2140bb",
+      "reviewed": "2026-12-29"
     }
   }
 }

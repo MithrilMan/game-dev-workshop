@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A reflected lamp and paper demonstrate why scene values above one matter before display conversion. The output comparison distinguishes reference white from peak luminance.",
+      "reason": "A lamp reflected at quarter strength explains why intermediate values above one matter. The live paving test and subtitle example separate render range from panel luminance.",
       "version": 1,
-      "fingerprint": "e0d15543087015ff048353900f3d4c6b5dcdc30af31c0b8e4f6befea185c4c75",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6c411277967e4d2cbb0067d9b4f95b75be7ef2b4f17b8d13f59974a27a6c63e2",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s HDR Display Output discussion distinguishes display characteristics and scene values. The Academy’s Output Transform Structure separates rendering from display encoding, which matters when interpreting the plotted brightness bars.",
+      "reason": "Epic’s HDR Display Output explains display limits and simulated illustrations. The ACES documentation describes preserving source fidelity across multiple outputs.",
       "version": 1,
-      "fingerprint": "dadfca6c3b55dc0ee66e32b0ba76809e87ae4933c045ea4ccd80bfa96635b473",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ee7352a3e4a038e9a8d8f52ef4218b3cc79c0a4a28b901d9746ad3d5fcc02b7d",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Increasing white point to six restores tonal differences on the mapped side of the steps. The left reference stays clipped, demonstrating internal highlight range rather than display capability.",
+      "version": 1,
+      "fingerprint": "e2595140c35f2b19ff35801d367935e1cdb1b98c86716591bf3f8060b1b77dee",
+      "reviewed": "2026-12-29"
     }
   }
 }

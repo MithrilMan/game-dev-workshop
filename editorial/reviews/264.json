@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The left grid becomes chunky at 24 source columns. Additional phases fill a smoother thin stripe on the right at that same width. Only the stationary reconstruction problem is modeled.",
+      "reason": "At 24 columns the left edge has broad square steps. At 150 they narrow. One phase leaves both sides alike and twelve give a continuous right-hand stripe by sampling staggered grids in a static image.",
       "version": 2,
-      "fingerprint": "16ced44f83287629028dd8a4b987cef0f9ba53dd58814a81f04dd95b8f421c3c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ce61a9b19c971caa74e978de5bcb758780847f2ec22c4a0d719b69627129e5c7",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 28 source columns the first phase leaves broken cyan steps in both panels. Ten phases give a more continuous stripe on the right without changing the source grid.",
+      "version": 1,
+      "fingerprint": "b00bb4ba20f573c2daf1cfd56db0498652becfbbec5022a7e6307c357dcf58e0",
+      "reviewed": "2026-12-29"
     }
   }
 }

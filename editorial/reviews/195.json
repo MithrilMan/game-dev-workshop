@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At zero tip motion the front row meets its red rest markers at both wind phases. Full motion shifts the tips across the markers while roots stay on the ledge. The vertex shader changes rendered world positions and leaves CPU geometry untouched.",
+      "reason": "With motion off, tips meet their red rest marks. Full displacement pulls the upper vertices away and the two wind phases reverse the bend along the row. The ledge and roots stay put. CPU geometry is unchanged.",
       "version": 2,
-      "fingerprint": "6af3f2e95c9734f317cf45f72c93cd73c76d1c293989a7610936a39249099960",
-      "reviewed": "2026-12-27"
+      "fingerprint": "13166e2ec37032bc1d828f47c94ef14593b7c5b6d40ad0e694be8bb37d39d2d3",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At the same gust phase the reed tips pull away from the red rest dots while their roots stay on the ledge. Render-time displacement leaves stored positions unchanged.",
+      "version": 1,
+      "fingerprint": "3b3f14596f2eb61af46b99ca658ab38c8f610697d4abdc35d29d3d220c170411",
+      "reviewed": "2026-12-29"
     }
   }
 }

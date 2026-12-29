@@ -8,7 +8,7 @@ Now place a warm lamp beside a blue window. One global adjustment cannot neutral
 
 Imagine recording a gray card as red, green and blue values of 0.6, 0.5 and 0.4 in a linear working space. Scaling the first channel down and the last one up until all three reach 0.5 would neutralize this particular patch. Apply the same gains to the rest of the picture and every colored surface responds too.
 
-Use Tint in the lab and sweep the comparison divider across the marble. Then inspect the green leaves and the warm details on the sword. This simplified filter varies the balance of red and blue. Its numbers are a way to study relative color, with no calibrated relationship to a lamp’s temperature in kelvin.
+In the live temple, keep Saturation and Contrast at one and adjust Warmth. In the separate image comparison use Tint and sweep the divider across the marble. Then inspect the green leaves and the warm details on the sword. This simplified filter varies the balance of red and blue. Its numbers are a way to study relative color, with no calibrated relationship to a lamp’s temperature in kelvin.
 
 ## What can a gray card tell you at dawn?
 

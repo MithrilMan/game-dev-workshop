@@ -6,7 +6,7 @@ Check the tips of the blades, then the stationary protective cage in front. Thei
 
 ## Assign motion to the right pixels
 
-Advance Object speed while watching a tree just beyond the ball’s path. The path length changes, but the bark should retain its detail. Blurring everything inside a rectangle around the ball would smear some of that bark, especially near the corners of the rectangle.
+In the road study compare a lamp above the roof with a rear light. Only the car layer moves during the exposure. Switch to the ball diagram and advance Object speed while watching a tree just beyond the ball’s path. The path length changes, but the bark should retain its detail. Blurring everything inside a rectangle around the ball would smear some of that bark, especially near the corners of the rectangle.
 
 A motion buffer can store the projected displacement of the surface visible at each pixel. Where the ball ends, the recorded value can jump from a large displacement to zero in one step. The blur filter must decide whether a moving foreground sample can contribute to a nearby background pixel and whether that background was actually visible during the exposure. Depth helps distinguish those cases.
 

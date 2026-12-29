@@ -6,7 +6,7 @@ Use a broad gust that travels across neighboring trees and a smaller motion with
 
 ## A blade needs two different numbers
 
-Raise Wind in the illustration and watch the tip of a single blade relative to its base. A weight along the blade controls how much of the motion reaches each point. A separate value describes how far the current gust has progressed at that plant. Two neighboring blades can therefore bend at the same time but through different distances.
+Raise Wind strength in the illustration and watch the tip of a single blade relative to its base. A weight along the blade controls how much of the motion reaches each point. A separate value describes how far the current gust has progressed at that plant. Two neighboring blades can therefore bend at the same time but through different distances.
 
 Imagine painting a dark band at the bottom of every stalk and white at the tip. Using those values as motion weights anchors the roots. A gradual increase concentrates the bend towards the top if the mesh has enough intermediate points. A card with a single top edge can lean but has few ways to curve.
 

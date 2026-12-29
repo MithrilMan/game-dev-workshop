@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender's Noise Texture Vector input establishes which coordinates determine each lookup. Epic's WorldAlignedTexture explains why a world position can continue across pieces and slide under moving geometry.",
+      "reason": "Epic’s WorldAlignedTexture documents world-unit scale and sliding on a moving mesh. Blender’s Wave and Noise references describe vector inputs, so the same procedural pattern can illustrate a change of coordinate frame.",
       "version": 1,
-      "fingerprint": "8dbc21fcf9839baece82a097887357a4882014b9a68e40966d39c7163033a473",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4e1018c6ed34e11067452ecbf06b11c509a63bbf1a53ee53fa3fe028c36156cd",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "9ef67f295b1e09047870fb0f1513eda8cd570fe4ca6ca9e52a43bfacc3355d3c",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At frequency 2 the upper yellow patch repeated four times at both offsets. The lower row continued through joins as the field panned. The exercise distinguishes common coordinates from a repeated seed.",
+      "version": 1,
+      "fingerprint": "c4fdb06b9f752cbeb5cfab77ad6dd7628b68acc11edacac8df6a4694e27c3d82",
+      "reviewed": "2026-12-29"
     }
   }
 }

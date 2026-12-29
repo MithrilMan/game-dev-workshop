@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Separates the diagram’s prescribed transport from a pressure solve and explains how tracer density can vary in an incompressible flow.",
+      "reason": "The pressure example now follows velocity transport, projection and dye transport in order. The RMS explanation distinguishes a low residual from cancellation or a dim patch of dye.",
       "version": 1,
-      "fingerprint": "819d741ff801a842780a6767abc64ff9307a5811afbf1035bc4fc3d085d168ea",
-      "reviewed": "2026-12-27"
+      "fingerprint": "97526fac4f80b36623976eedfb4ea2fa92d408b547d2f9d4d4b68a1448183743",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,17 +32,24 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems chapter 38 separates advection, diffusion, forces and projection. Epic’s render-target tutorial supplies a heightfield example with a narrower scope than volumetric smoke.",
+      "reason": "GPU Gems chapter 38 explains incompressible grid pressure, divergence and projection. Epic’s example instead uses a water height map. The two-dye solver measures divergence after its last pressure correction.",
       "version": 1,
-      "fingerprint": "a38d082279a7469b938d2110adfcb7a246665b7aa07946b1ce954ca0333e5d0d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ce34ab7db5ef17a84ecd6c207515c6ff3711693f6b14b9f9ca81616ca957634d",
+      "reviewed": "2026-12-29"
     },
     "study": {
       "status": "verified",
-      "reason": "The two dye spots spread into opposing plumes as the simulation advances. At step 56, increasing pressure iterations from 0 to 20 changes their shape and reduces RMS divergence from 0.1390 to 0.0500. The bounded 2D solver retains residual divergence.",
+      "reason": "The early dye spots become curved plumes by step 56. At step 40 pressure iteration limits reduce RMS divergence from 0.1312 to 0.0515. The same corrected velocity carries both dyes on a finite grid with zero boundaries.",
       "version": 2,
-      "fingerprint": "8e8b308b3fe33a93bbe2133fb55e7c07d293df68a19dd881f6c4c3a9df4ee888",
-      "reviewed": "2026-12-27"
+      "fingerprint": "557dccd3133470a93ce2de3018e8be899498b587afef6d4c66023f3e46d3792d",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "After 56 steps the two compact patches turn into curved plumes with 20 pressure iterations. RMS divergence falls from 0.1390 to 0.0500, leaving a measurable residual.",
+      "version": 1,
+      "fingerprint": "c7e2142461d67e430f8d2922419d627ceb9dbf9478a87f0cf780314417408754",
+      "reviewed": "2026-12-29"
     }
   }
 }

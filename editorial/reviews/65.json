@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Changing path width separates a placement rule from a seed. A boulder and a tower test footprint clearance and composition beyond density.",
+      "reason": "The stone radius protects the path even before its center is covered. The island adds separate altitude and slope tests, explaining why raising a tree line can leave gaps.",
       "version": 1,
-      "fingerprint": "6e3d6d330172176aa48a0b4c7476b4b4401800fdd90dec6ac6c7fc6be57d1184",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7ef1f34d05c8fadfd6ec3403454d49fec9b5d813daebbd5c436119c2129c200c",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's PCG overview defines point density, seed and bounds. Foliage Mode documents actual placement controls and batching. Path protection is a placement rule applied to those candidates.",
+      "reason": "Epic’s PCG Overview identifies transforms, bounds, density and seed on points. Foliage Mode describes filtering target surfaces and placing instances. The island and path use explicit illustrative rules.",
       "version": 1,
-      "fingerprint": "19efb69b334d4f4611679bf6c9fe71dff2e68c674743509557472fb066ed0e1a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "022a545ce9b81036d41b33c5a1077b11c7808d3fd0c3e526dedd74a8fe4e356a",
+      "reviewed": "2026-12-29"
     },
     "study": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "fa4e03c090f09134f75f27ccb95a4af8b37e7630b2aeb49a01bd3ca79afc7e0b",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Raising the tree line expanded 99 trees to 243 of the same 270 sites. Low crowns stayed put and steep faces retained gaps. The remaining slope test explains the bare rock.",
+      "version": 1,
+      "fingerprint": "bae6b4e53ffb01e1f710d2c631755e21adfee9b890d8c83c30afa47259d98dd3",
+      "reviewed": "2026-12-29"
     }
   }
 }

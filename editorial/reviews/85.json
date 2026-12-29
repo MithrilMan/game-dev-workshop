@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "20f01a41872d9ad24eb5f76b4242d274f470ef136dbbbf4ff43f953f14885118",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 6.8% transition span, amber seams at 17% sediment became a broad fill with exposed stone tops at 57%. The answer isolates relief ordering on a shaded plane.",
+      "version": 1,
+      "fingerprint": "589738a67090332fb919299006a62f114b901fdd9d70f2093e1a7eaa03b53d3e",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The pile starts with 95 pieces. Widening the launch cone spreads the fine chips across the scene, while at 1600 ms all 17 surviving chunks have settled. The chips expire separately. Gravity is shared and the fragments do not collide with each other.",
+      "reason": "At launch the debris forms a compact pile. At 695 ms widening the cone changes the settled count from eight to 42. The final state retains 17 chunks after chip expiry, without fragment-to-fragment collisions.",
       "version": 2,
-      "fingerprint": "ac2a45fc0e38ea89f1cd96cf5a7af982c5929b97e0503525cce8e5b126355886",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0dc75220ada1c5a2eef59eba0a4c7bd3a67688707c8806302d36e345f3b4a878",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At fixed 45° half-angle the early spray contains 95 pieces. At 1600 ms all 17 surviving chunks have settled and the gold chips have expired. Expiry is separate from landing.",
+      "version": 1,
+      "fingerprint": "cc21a6f9be4884751959c66994fe97486385bc6ea187fad6ccc58ee3b0d9fc9a",
+      "reviewed": "2026-12-29"
     }
   }
 }

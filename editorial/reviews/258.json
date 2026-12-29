@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Two independently sampled views explain how variance differs from detail. A mirror edge and a reflected grille expose distinct limits of geometry-aware smoothing.",
+      "reason": "Filter radius controls a diagram with known boundaries. The live road estimates similarity from color, while a grille in a reflection can defeat even surface-based filtering.",
       "version": 1,
-      "fingerprint": "397a633d83ab3b09dbabc5f4f2b1b9656223979549d9f5e5e31e306e716e6b68",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5de6a83db2581428a18264c3c54aa1eba5066233fadcac6b116649704779ecc3",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "XeGTAO’s main pass produces edge information for spatial denoising. Epic’s path tracer explains sample accumulation before denoising, while NVIDIA’s noise discussion gives temporal sampling context.",
+      "reason": "XeGTAO describes spatial denoising with optional temporal accumulation. Epic’s path tracer and NVIDIA’s sampling discussion supply context for noise from sparse estimates.",
       "version": 1,
-      "fingerprint": "7f5e28a99311c78f9c8b22d2476c0097c1b8c55365c4c07c5d4fdbf60a985e71",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8c8ca6f9ee7fb7d88873b9a76653bcfed3b1e2ec91850d83f6bfbd41a276094a",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Zero noise restores a clean sunset. With noise present the zero-radius filter leaves grain on the road and larger radii suppress it while also softening detail. This is one spatial neighborhood.",
+      "reason": "Turning off synthetic noise restores a smooth gradient. At high noise bright specks remain even after filtering. Zero radius leaves sharp grain and radius five softens both sky and grille through one spatial kernel.",
       "version": 2,
-      "fingerprint": "ad10a9620c9db3d4708d6a7d5937b7f32d71ba6096c5abb6c0dcdff92107559e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8485b84c22f71c8d892e20c8d11119773ee0f22100c69d6aff0d3193350b9259",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At fixed noise the wide kernel softens grain in the sunset while the bars around the plate lose definition. The 25 samples come from a single frame.",
+      "version": 1,
+      "fingerprint": "5516747fd2f9815c609da2d9dfb14bae74edf28b7aaa50145541ca9c8ffa1533",
+      "reviewed": "2026-12-29"
     }
   }
 }

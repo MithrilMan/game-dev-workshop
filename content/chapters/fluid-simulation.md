@@ -14,4 +14,6 @@ A useful mental separation is the difference between the air and the dye in it. 
 
 Imagine four neighboring cells all sending air towards the center of a box. Without a compensating outward flow, that central region would gain material. For an incompressible flow the solver looks for a pressure field whose influence on velocity brings the net flow closer to balance throughout the grid.
 
+In the live study the two jets inject colored dye into a common velocity grid. Each step transports the velocity, applies a pressure correction and then moves the dye. The readout shows the root mean square (RMS) of divergence. Squaring the local imbalances before averaging keeps a source in one cell from canceling a sink in another. A smaller reading means better local balance across the grid, even if some cells still have large errors.
+
 The smoke density itself can still vary. A bright patch of dye can arrive on one side while clear air leaves on the other. To examine a simulation, compare a velocity view with a density view. A disappearing wisp might reflect excessive smoothing during transport even when the air continues to circulate.

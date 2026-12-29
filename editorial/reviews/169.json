@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Traces the eight-cell order, uses lifetime to predict frame dwell and explains how inconsistent cropping can erase expansion.",
+      "reason": "The chapter now reconciles the eight-frame illustration with the twelve-cell live atlas. Skipping ten cells predicts the discrete switch at half age and the later section covers filtering bleed.",
       "version": 1,
-      "fingerprint": "3f4cd6e26de5ef36f334b3825b689fa068a0f5afae0b88dccfacae2437f81304",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9c3557b73e00ffd2d818b3a57c3c63af1ed96858e44723ef838b44e69698b3c9",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "VFXDoc identifies flipbook animation in its effects lexicon. Unity’s texture-sheet animation API supplies the particle implementation. The eight-cell sheet illustrates normalized age selection.",
+      "reason": "VFXDoc’s Flipbooks and Sub-UVs explains tiled frames and optional interpolation. Unity documents the texture sheet module. The local four-by-three atlas selects one whole cell after skips.",
       "version": 1,
-      "fingerprint": "14009cd530b30752eea8755ee4cf8d9ba137840d778c3599d1af1b89c8f92dd9",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5c7827bed0e4069dbafd3093028022e4628d568ae3ac85fbc6a003005cd13bb2",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "With no skipped cells, aging the burst moves the gold selection from cell 1 to 12. Skipping ten cells leaves only the last two. At 49% age cell 11 is selected and at 50% the magnified sprite switches to cell 12 without blending.",
+      "reason": "Skipping one cell starts the burst in cell two and finishes in twelve. At 54% age increasing skips to ten moves the highlighted image from cell seven to twelve. The sprite always shows one atlas rectangle.",
       "version": 2,
-      "fingerprint": "517a6017fa68f7f66b5a58072630ce49ec02b8bd05742624e88b07edca5729d6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3d0df9a8e90874ad86d3cd7872b340ef216c222c871eb07aa5e860638792fea0",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With ten skipped frames, 49% and 50% age select column three and four of the bottom row. The enlarged sprite steps from cell 11 to 12 with no intermediate blend.",
+      "version": 1,
+      "fingerprint": "692f065b773f1a38901c1e202aa168cb3787dadc8be2ab5053e6319b1e9ac563",
+      "reviewed": "2026-12-29"
     }
   }
 }

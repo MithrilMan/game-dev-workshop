@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Uses ring age and radius to explain timing, then compares a clipped ring with a reflected wave and ties update stability to spacing.",
+      "reason": "Time after impact controls fading ring strokes in the diagram. The two simultaneous sources reinforce at the midpoint. The revised explanation directs readers off-center for possible cancellation.",
       "version": 1,
-      "fingerprint": "a8246f745d610e77b7a6d6392b8f8bcabcf404f76842b63b1cb4e65cbdba99de",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9a8cb954033e1c370b4d0b68976f936d7762a679a98d936fdb4d025d94317b1e",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s fluid surface tutorial explicitly uses projectile or player impacts and render targets for height changes. GPU Gems supplies the distinction between geometric and fine normal-map waves.",
+      "reason": "GPU Gems chapter 1 distinguishes wave parameters. Epic’s Fluid Surface walkthrough describes the HeightSim material that propagates impacts. The midpoint prediction follows from the equal distances in the two-source model.",
       "version": 1,
-      "fingerprint": "be18656a179b74cf7b8bf4d5bd634dbf7a41bd5aae3b143905e1e0f08281ffe4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ef536af59627fbb7b99223512fd6d989159a059b2560128c38f10bbee33cadf4",
+      "reviewed": "2026-12-29"
     },
     "study": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "29da09ac359584c8a8f0253a724ccff1d8aad6e4f7c26cb5c638e85cf287a55b",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At spacing 56%, the center changed from −0.27 to +0.39 as the two rings overlapped. Matching downward and upward contributions distinguish interference from a ring that stops on contact.",
+      "version": 1,
+      "fingerprint": "baaea161f9712f5adcda498fdf8a941dc7e2fc099470bf1fabf2526a863d6e85",
+      "reviewed": "2026-12-29"
     }
   }
 }

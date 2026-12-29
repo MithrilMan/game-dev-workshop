@@ -8,6 +8,8 @@ Move towards the street and watch when individual houses take over. A proxy cove
 
 Count the individual buildings on the left side of the illustration. Each may already have a cheap distant mesh, yet the engine still needs to manage several objects. A proxy can combine their outer shapes, bake the appearance of walls into a shared texture and leave out surfaces completely hidden from the intended viewpoints.
 
+The diagram keeps the windows even as neighboring roofs merge. In the live study, lower Merge threshold below the current distance. All eight towers become a stepped outline without windows. These proxies spend their detail differently. A player navigating by a lit window may need that cue even at a distance.
+
 Combining vertices alone does not guarantee a single draw. A proxy retaining six incompatible material sections may still require several submissions. Inspect both the resulting mesh and its materials before estimating how much setup the block can save.
 
 ## A clock tower that cannot stand still

@@ -12,6 +12,6 @@ Move Smile weight through the drawing. The curved line represents a collective c
 
 ## Why halfway can look wrong
 
-An eyelid has to slide around a curved eyeball. A straight path between a vertex’s open and shut positions can pass through the eye midway, even when both endpoint sculpts fit perfectly. Pause the blink halfway and inspect the profile to see the problem.
+An eyelid has to slide around a curved eyeball. A straight path between a vertex’s open and shut positions can pass through the eye midway, even when both endpoint sculpts fit perfectly. On a production face, pause the blink halfway and inspect the lid in profile. The live mask here flattens the eyes to suggest closure. It lets you combine the blink and smile, but it cannot reveal penetration of a round eyeball.
 
 An intermediate target can guide the lid over the curved surface. Another approach uses rotating joints for the broad arc and smaller shapes to refine the final contact. The choice depends on what the character needs to express. An in-game portrait with a large close-up eye may justify more intermediate work than a distant crowd character.

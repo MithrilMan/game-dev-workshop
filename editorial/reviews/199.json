@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The bridge example and ten-cell calculation explain why overlapping contributions are counted once. The lab separates a shared live mask from remembered exploration.",
+      "reason": "The live board now removes only the amber contribution to a union. The Effect lab adds exploration history. The artillery example distinguishes relaying a location from a clear shot.",
       "version": 1,
-      "fingerprint": "413a405e75a00f71919f44351c1c4b1b0b1fc2e4daf97c186e923735cfd52d45",
-      "reviewed": "2026-12-27"
+      "fingerprint": "51320a781076adf64299e2ff5eaad9cfcd89b74b86ada30bd02a3619371ae012",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "OpenRA’s RevealsShroud relationship filter includes allied vision. Keesing’s unit rasterization and edge smoothing separate the accumulated visibility mask from its final presentation.",
+      "reason": "Keesing separates remembered coverage from current sight. OpenRA describes allied visibility contributions and Red Blob covers occlusion. The board explicitly counts cells seen by either scout once.",
       "version": 1,
-      "fingerprint": "4bac75eb4bb409aa54df1014e5d3759c88a04bc1706ea13c560529ed0874275d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "452c112562d632f2a8fe10a9622125978d3ed17cd1bcaea7a4bbb6b65e663dae",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,10 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At 158 cm range, crossing from −1 to +1 cm changes overlap from 69 white cells to one because the wall separates the scouts. At exactly zero the wall blocks the amber scout. With range zero only the cyan mask remains. There is no exploration memory.",
+      "reason": "At 158 cm range, shifting the amber scout between extremes changes shared coverage from 90 cells to none. At zero range the cyan footprint remains on its own. The union tracks no past visits.",
       "version": 2,
-      "fingerprint": "6cf9259d4d3fe3ce42eab089563da7d2bcec0d437f29ed9e42b506772b69d6de",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ee66ab09586253b43445e0834234a5ea60080415576b3c28877c43bf14cc1656",
+      "reviewed": "2026-12-29"
     },
     "evolution": {
       "status": "verified",
@@ -50,6 +50,20 @@
       "version": 1,
       "fingerprint": "887e6b1a388b5b27aa741888032157c74418cd61b1629d2a1dfe64ceca436ba6",
       "reviewed": "2026-12-28"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "Overlapping masks shared 138 cells. Separating the scouts removed white overlap and dropping gold range to zero retained 162 cyan cells. Withdrawing one observer in the final room preserved the guard.",
+      "version": 1,
+      "fingerprint": "b5961852a0a53732cf0e674223d3bd10bf1027c6e9b1017b5d9c688de71020fe",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 158 cm range the amber scout crossing the wall cuts shared cells from 104 to three, while total visible cells rise from 193 to 294. The question distinguishes union and overlap.",
+      "version": 1,
+      "fingerprint": "6204a497921b25627d9949220fefaac3e84468e693b4f13e2520c3159f9b9c05",
+      "reviewed": "2026-12-29"
     }
   }
 }

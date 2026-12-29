@@ -12,6 +12,6 @@ At eighty percent on each axis, the twelve-millisecond portion falls to about 7.
 
 ## A controller sees the past
 
-Move Render scale and follow the size of the internal cells against the unchanged display rectangle. The readout gives the actual grid dimensions, from 10 × 5 samples to 44 × 22. At 22 × 11 you have half the resolution on each axis and a quarter as many samples. A game usually has to infer what the next frame will cost from timing data gathered on earlier frames.
+In the diagram, move Render scale and follow the size of the internal cells against the unchanged display rectangle. The readout gives the actual grid dimensions, from 10 × 5 samples to 44 × 22. At 22 × 11 you have half the resolution on each axis and a quarter as many samples. Repeat the test in the live temple using Linear scale at 0.5. The source dimensions now depend on your viewport, so an odd number of pixels may introduce rounding. A game usually has to infer what the next frame will cost from timing data gathered on earlier frames.
 
 A brief explosion may be over by the time the controller reacts. Holding the reduction for too long leaves the quiet scene blurry. Restoring detail too eagerly can cause a second drop during the next burst. Compare one isolated explosion with a continuous barrage when choosing how quickly to respond.

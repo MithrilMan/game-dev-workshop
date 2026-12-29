@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "5959620a4820c2a55cc00aff19c298ee31ce4331a37a04e13f1c80060ba771ea",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "White grid lines near the sides bow outward as curvature rises. The middle axis remains straight at zero fringe, isolating the shared radial warp.",
+      "version": 1,
+      "fingerprint": "281106844374b1fa1a186a9c135355fb66df34bf7f4b4c0cdf9933d31c89d98c",
+      "reviewed": "2026-12-29"
     }
   }
 }

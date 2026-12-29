@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "98cf00ccb2872e521348a0881bab64f5b95a19161e1bb1920fc45961bbe16ebe",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At reach 310 cm, cropping the monitor changed the ring from 32 contributing samples to zero. The desk remained visible as its cyan spill vanished. The exercise excludes history and depth recovery.",
+      "version": 1,
+      "fingerprint": "36ef7793380883531b6df8dd32d970260dba5f35f73a02073b5ee38cb2f5d9de",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -6,9 +6,9 @@ Slide a broad highlight across the table to reveal fingerprints and wear. Those 
 
 ## Trace one reflected rectangle
 
-Open the studio and set Roughness low. Rotate the light until a bright strip sits against a dark region on both heads. Keep the angle fixed and increase the adjustable piece’s roughness. Watch the edge of the strip before looking at its center. The hard boundary softens, and neighboring dark regions begin to pick up some of the brightness.
+Set Metalness to one and Roughness near its minimum. Locate the bright rectangular reflections on the sphere beside the sword. Keep the camera and Environment fixed as you raise Roughness. Watch the edge of the strip before looking at its center. The hard boundary softens, and neighboring dark regions begin to pick up some of the brightness.
 
-Compare the narrow neck and broad head. A reflected shape can occupy very different amounts of the image on those surfaces because their curvature differs. Compare corresponding parts of the two pieces to isolate the material change. The diagram gives a simplified view of the same spreading response.
+Compare the curved sphere and the flat parts of the sword guard. A reflected shape can occupy different amounts of the image on those surfaces because their curvature differs. For a fair test, compare the same point on the sphere across both settings. The diagram gives a simplified view of the same spreading response.
 
 ## A large light can fool the eye
 

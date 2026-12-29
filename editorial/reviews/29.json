@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Baseline explains triangulation uncertainty, correspondence and why rotation in place is insufficient. A changing shadow illustrates relighting limits.",
+      "reason": "The marked corner gives two photographs a common feature to locate. Moving the camera supplies a baseline, while rotation in place, lost overlap and baked shadows explain distinct ways a capture can fail.",
       "version": 1,
-      "fingerprint": "5705426c8cd3141d61dddf0c20b3624711da8c2ee880f77f4c60819475f53a63",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b7c8ec58846fe203bb02cdadfb6c072fd2743beacd2c8884e450160696614874",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "The Young Archaeologists' Club capture steps emphasize a stationary subject, consistent illumination and multiple angles. Epic's camera movement advice adds view overlap and coverage, complementing the idealized rays.",
+      "reason": "RealityScan’s camera movement guidance calls for overlapping views around the subject. The Young Archaeologists’ Club capture guide also addresses coverage and consistent lighting.",
       "version": 1,
-      "fingerprint": "2e440e238ae0f475311f6b2091c289ea7a49eb26a52e144b2c0434b276ce92ee",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3f4582df93eae74e56bd935c2db4d196257d3d02c761108afa29d1ab0d9e4f09",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "d08c457f14536426f650502887a41727d195bf5a540741eb6852bea5dbbab659",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "An eight-degree bearing error separates the coral intersection from the yellow feature by 36 cm. The left ray and camera separation remain fixed.",
+      "version": 1,
+      "fingerprint": "9dd86dcfe6c9b785e80fabc837533868974bb613424fcd8ad88a30aa051c1c0a",
+      "reviewed": "2026-12-29"
     }
   }
 }

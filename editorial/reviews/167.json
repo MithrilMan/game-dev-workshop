@@ -39,10 +39,10 @@
     },
     "study": {
       "status": "verified",
-      "reason": "On a 156° swing, three samples make two 78° chords that cut across the dotted blade arc. With 29 samples the subdivisions shrink to 5.6°. The same three samples fit a 30° swing more closely. The strip assumes continuous movement.",
+      "reason": "At 122° sweep the triangular chord pattern with three samples becomes a close fit with 29. Holding eight samples and widening the swing increases the angular step from 4.3° to 22.3°. These samples belong to one continuous swing.",
       "version": 2,
-      "fingerprint": "a5775d269938c9ba543f0296695c8a07ff6fc74633355ac9a32d2ececed6697b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3cf453b2cc5473aa7f633df1efedec5ba09194642b3554390990d25119c74ddd",
+      "reviewed": "2026-12-29"
     },
     "evolution": {
       "status": "verified",
@@ -50,6 +50,20 @@
       "version": 1,
       "fingerprint": "dbef547b30ce2380ec254d5b654f026210f965c92c673e4552ab983673da79af",
       "reviewed": "2026-12-28"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "For a 156 degree sweep three samples produced two 78 degree chords and four triangles. At 29 samples the outside edge followed the arc with 56 triangles. The path is continuous and independent of collision.",
+      "version": 1,
+      "fingerprint": "500ab5bdc64584757ce26bca2ed6658aa327dc0aacf32605c5bd481cad6da594",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At a 156° sweep the two 78° chords cut well inside the dotted arc. With 29 samples the 5.6° segments follow it closely. This tests uninterrupted history.",
+      "version": 1,
+      "fingerprint": "3eb11b24bb8ce36e66214261a1662e77a3cc851bfec7d831b6be9184348acfe9",
+      "reviewed": "2026-12-29"
     }
   }
 }

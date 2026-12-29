@@ -6,7 +6,9 @@ In a screen-based approximation the shader samples a shifted position in an imag
 
 ## Use the vertical line as a reference
 
-Look at the point where the ray meets the water in the illustration. Increase Index contrast and follow the lower part of the ray. For a path entering a higher refractive index at an oblique angle, the transmitted direction lies closer to the surface normal. The drawing shows that trend schematically. An exact calculation uses the indices and the sines of the two angles, as described by Snell’s law.
+Look at the point where the ray meets the water in the illustration. Increase Lower medium index and follow the turquoise floor mark as it pulls away from the dotted path. The incoming angle stays at 45°. Entering a higher index turns the transmitted ray closer to the vertical normal.
+
+Snell’s law says that the refractive index multiplied by the sine of the angle is equal on the two sides. With air treated as 1.00 and glass as 1.50, the sine drops from about 0.71 to 0.47. That gives an angle of about 28°. In the live example, set Incident angle to 45° and Lower index × 100 to 150 to check that prediction.
 
 Aim straight along the normal instead. The path can cross into a different medium without changing direction. The interface can still reflect some light. A visible reflection does not require the submerged image to shift sideways at that point.
 

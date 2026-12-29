@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "fa4e03c090f09134f75f27ccb95a4af8b37e7630b2aeb49a01bd3ca79afc7e0b",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At unchanged cutoff and strength, exponent 0.75 gave a wide cyan band while 5 left a thin contour. The dark head-on center matches the view-dependent mask without a physical backlight.",
+      "version": 1,
+      "fingerprint": "19034233ad7eba5e4f4151b5b0d4c1534017b409360b8271273460c45c73f63d",
+      "reviewed": "2026-12-29"
     }
   }
 }

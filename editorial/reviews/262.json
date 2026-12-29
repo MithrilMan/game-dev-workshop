@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The staircase and corner example connects edge search to local coverage estimates. A disappearing railing explains why the spatial variant has a temporal limit.",
+      "reason": "The handrail example introduces crossing edges and area estimates. The wing study explicitly substitutes run-length differences for the full pattern and table search.",
       "version": 1,
-      "fingerprint": "f4185fdaa211f93e05044cb5ff54b4cf2ba8ca9498e6be4ced01f040600ccb7e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b809aa24ab233488a0487400e95132d42bf231d7961ad8537aea91b89b1cbf20",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "The SMAA authors’ reference implementation describes geometric pattern detection, lookup tables and subpixel area estimation. Epic’s FXAA overview provides a contrast with simpler spatial edge filtering.",
+      "reason": "The SMAA authors describe subpixel features and geometric pattern detection. Epic’s FXAA overview provides a simpler spatial filtering comparison.",
       "version": 1,
-      "fingerprint": "c99321ec1197e560a0aaf45bc86afd25411d0e6ca2b5cdc7f7ce6d8eafac10b3",
-      "reviewed": "2026-12-27"
+      "fingerprint": "126da4cb1140d6cf567125ca827db4f1f5986b8c5b401452f4ae942b2152302f",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Longer searches extend the ramp around the ends of the sloping steps. At zero coverage weight the right returns to the hard reference. This horizontal run search omits the diagonal lookup tables.",
+      "reason": "With a one-pixel search only short portions soften. A ten-pixel search spreads the ramp farther along the right stripe. Zero weight restores the reference. The approximation measures horizontal runs without SMAA area tables.",
       "version": 2,
-      "fingerprint": "98b6247f74f28dca27d400cb5e43fe68259d7a4c08f9b900705e282c4954ff0f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f5570de1d543814f5e4f8dcbae3b75de3607240990fd4f0ff858d5563356e7d3",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With full coverage weight the longer search extends blending along the right-hand steps. The left stair pattern stays fixed. The model measures horizontal runs only.",
+      "version": 1,
+      "fingerprint": "a18033694a3cb6536124a0ac73104aac0cc0007b0763b0433f54a4b683c9babe",
+      "reviewed": "2026-12-29"
     }
   }
 }

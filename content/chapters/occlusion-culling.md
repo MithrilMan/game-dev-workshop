@@ -12,6 +12,6 @@ Now consider the wall itself as a blocker. Replacing it with a solid box that co
 
 ## Walk past a narrow slit
 
-Follow the two outer boxes in the diagram. A line from the camera can reach part of each without crossing the wall. A renderer trying to reject a large region together must keep it if even a small section might be visible.
+The two controls change opposite things. Raising Wall opening in the beacon study exposes more of the far side. Raising Wall width in the diagram covers more of it. Follow the two outer boxes in the diagram. A line from the camera can reach part of each without crossing the wall. A renderer trying to reject a large region together must keep it if even a small section might be visible.
 
 Place the camera in a long arcade and move from one pillar to the next. A precomputed visibility set can identify groups potentially visible from each location. A depth-based method can use a view of nearby surfaces to test the current arrangement. A moving door is a useful stress test for either approach because the visible region changes while the player stands still.

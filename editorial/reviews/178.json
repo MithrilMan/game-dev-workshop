@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Moving the gold site across the field switches which neighboring cells share its edges. Widening the bright seams leaves all twelve sites in place. The seam follows the gap between the two shortest distances, so its screen width varies.",
+      "reason": "Drifting one seed moves the gold cell and changes its neighbors. The crack slider instead broadens the bright boundary around stationary sites. A difference of distances makes the visible line width direction dependent.",
       "version": 2,
-      "fingerprint": "c759c947d7724d65079557756d9f199464cfe73fd4317992a6cf2f27d02bf69a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "2b4b49d824e07337d2fc4ce1da08b5d45a9c3a55029b75d12ae8263885a9742d",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Moving one site shifts the gold cell and its junctions while the crack setting and eleven other sites stay unchanged. A tie between nearest distances locates each seam.",
+      "version": 1,
+      "fingerprint": "0cb68388d77d3b23583e51ccc18ab3deedf18f2060c41f888f4330d7c689245f",
+      "reviewed": "2026-12-29"
     }
   }
 }

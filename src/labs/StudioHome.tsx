@@ -2,8 +2,7 @@ import { useState, useEffect } from 'react'
 import { ArrowUpRight, ChevronLeft, ChevronRight } from 'lucide-react'
 import { groups, entries, term } from '../catalog'
 import { Studio } from '../temple/Studio'
-import { findExperiment } from '../temple/experiments'
-import { Bench } from './Bench'
+import { Example } from '../practice/Example'
 export function StudioHome({ notify }: { notify: (s: string) => void }) {
   const [id, select] = useState(0)
   useEffect(() => {
@@ -19,7 +18,6 @@ export function StudioHome({ notify }: { notify: (s: string) => void }) {
     location.hash = n ? 'lesson=' + n : 'focus'
     window.scrollTo(0, 0)
   }
-  const key = id ? findExperiment(id) : undefined
   return (
     <>
       <div className="labPicker">
@@ -63,7 +61,7 @@ export function StudioHome({ notify }: { notify: (s: string) => void }) {
           <a href={term(id).path}>
             Read the lesson <ArrowUpRight />
           </a>
-          {key ? <Studio topic={id} embedded={key} notify={notify} /> : <Bench id={id} />}
+          <Example id={id} notify={notify} studio />
         </div>
       )}
     </>

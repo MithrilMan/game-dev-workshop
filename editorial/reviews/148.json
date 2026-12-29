@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "With a 102° bend, widening the half-span from 1 to 12 spreads the mixed weights across 1 to 23 rings. The center still pinches to 63% of rest width. At zero bend only the weight colors differ.",
+      "reason": "The straight sleeve restores full width across the center. A 102° bend shrinks that gauge to 63%. At the default bend, changing the transition from one ring to 23 changes the color span while keeping the pinch at 80% in the linear blend.",
       "version": 2,
-      "fingerprint": "4ab2a4c5e3036272f8fa85fcdf48b1acec6773db0ccf3b51c6491fe5b07e6042",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f5ecc617328b6285d743a42da18a794611cccc8d5c9bb0520ab036eb36f02cd3",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The gold transition widens from one to 23 mixed rings but center width stays at 63% with the 102° bend. The midpoint question isolates linear position averaging.",
+      "version": 1,
+      "fingerprint": "7c5e96117209e26f566ad3033e4adcb7fe63efd50eb0827fa33adbd6dbbb5e1d",
+      "reviewed": "2026-12-29"
     }
   }
 }

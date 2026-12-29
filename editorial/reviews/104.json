@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "29da09ac359584c8a8f0253a724ccff1d8aad6e4f7c26cb5c638e85cf287a55b",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At −12° the near shaft brightened with higher silt while direct transmission after four meters fell from 68% to 8%. The question addresses redirecting light in a one-event model.",
+      "version": 1,
+      "fingerprint": "a19ae8ddbe8aaa785d6da47847029807197c2db083989d04fea9f7074f3dec4a",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -10,7 +10,7 @@ Imagine an eight-meter facade divided into four bays of two meters each. A ninet
 
 Now replace two bays with a broad gateway. If both module types put their pivots on the same lower corner, the gateway can take the place of the first and consume the second. A centered pivot may require a different snap increment. Try the exchange after rotating the wall a quarter turn to catch an inconsistent pivot convention.
 
-## Repeat a promise, vary a landmark
+## Which arch would you remember?
 
 Follow the arches across the valley. The regular spacing gives the aqueduct a strong rhythm and helps the player estimate the length of the crossing. Changing every arch would weaken that useful signal. A broken arch near a waterfall, on the other hand, can become a recognizable location.
 

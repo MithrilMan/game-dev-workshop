@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Stepping from −2 through +2 isolates the silhouette and burst to frame zero. The gold hit now sits where the blade tip meets the crate face in front view. Emphasis grows the burst on that frame without extending its duration.",
+      "reason": "The initial contact silhouette gives way to separated objects at −2 and a tilted crate at +2. At frame zero the burst grows from a small tip accent to a large radial mark. The single-step readouts identify one frame on either side.",
       "version": 2,
-      "fingerprint": "53103111ceeaeda4118ffd1f7528e105b948edc08adf46590e49103128c8bd12",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5da40ae5849acf4c620f1965596b1cb1f920c3701ab8be3934c2553536a08dfd",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At the same emphasis the blade closes the gap to the crate from frame −1 to zero. The black burst and palette switch occur on contact. Emphasis controls length within that frame.",
+      "version": 1,
+      "fingerprint": "9e998b40f55e29d447eb8e134feeeece85f8ad0afa27fd34a71dc690f67582f0",
+      "reviewed": "2026-12-29"
     }
   }
 }

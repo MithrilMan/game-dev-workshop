@@ -8,7 +8,7 @@ The art direction therefore becomes a set of rendering decisions. Choose which e
 
 Compare the bright and dark sides of the drawn sphere. Imagine cutting a small square from each side and counting the amount of paper left uncovered. The same black ink can produce two very different apparent grays by changing the spacing of the strokes.
 
-Follow the strokes as they cross the form. Their direction can suggest a rounded volume or the grain of a material. A second family of lines crossing the first can deepen the shadow. A designer now has three separate choices to make about a dark region, even if the palette contains only ink and paper.
+Follow the strokes as they cross the form. Their direction can suggest a rounded volume or the grain of a material. A second family of lines crossing the first can deepen the shadow. Watch the live example thicken the strokes and add crossing lines while the spacing stays fixed. A designer now has three separate choices to make about a dark region, even if the palette contains only ink and paper.
 
 ## Protect the drawing at a distance
 

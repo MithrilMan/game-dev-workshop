@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The marked tile is related to a 3D cluster with two depth ranges. A doorway example explains candidate lights, shadow tests and crowded lists.",
+      "reason": "Cluster depth follows the marked cell in the diagram. A cart and distant doorway explain why separate depth ranges help, even when a light still needs a shadow test.",
       "version": 1,
-      "fingerprint": "24d62c1e64f96051a57771e4393273e075a520f28b2113bdae9e8ce28010d681",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b8e72ae9ab6828c52ec72a8b8fc6f882e072b1f0c3084e0c0cdbbc6928a483e9",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Olsson and colleagues describe using depth and other sample attributes to group shading work and cull lights per cluster. LearnOpenGL provides the conventional deferred-lighting baseline for comparison.",
+      "reason": "Olsson and colleagues describe grouping by position and culling lights for clusters. The conventional deferred lighting pass in LearnOpenGL provides the baseline.",
       "version": 1,
-      "fingerprint": "ec3caf65303fe8e056dd40712997a9f27db5467365b6120486e80f33930581b6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4eedab7499e5610cc1f89c2cdfdf51497e770b4981dd8b14537d39955c80b32c",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At the default slice count increasing reach includes 3 to 24 cells. Subdivision changes the extent of the teal candidates around the same gold circle. This is a planar cluster slice.",
+      "reason": "At four depth slices the smallest light touches three cells and the widest reaches 24. Splitting the frustum from one to eight slices confines highlighted cells more closely to the circle. The test uses planar bounds.",
       "version": 2,
-      "fingerprint": "a0f43e4e262993ffe9846651f86ea5006a58148ac956de681a2d7bc52809d8f1",
-      "reviewed": "2026-12-27"
+      "fingerprint": "92f22a4f15c60fd253d3553b34d3ef16c8c627dcdcd00dd1763e788a0b688863",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The same gold circle touches four of eight broad cells and thirteen of 64 smaller ones. The selected area shrinks even as the count increases.",
+      "version": 1,
+      "fingerprint": "1a663c7c00564bf9878d2e184f402a321a5978c8917f50f245d83a2aa2b0402d",
+      "reviewed": "2026-12-29"
     }
   }
 }

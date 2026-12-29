@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The shutter example converts image speed to streak length at two exposure times. An uncovered sign explains missing information at the edge of a moving car.",
+      "reason": "Contrasting the sliding road image with a real tracking pan clarifies relative motion. Halving exposure predicts six pixels of travel and a passing sign illustrates missing visibility.",
       "version": 1,
-      "fingerprint": "8edf130b8953de01fd790fcc1fd428912723c4b922ced44c591afbf9b3caa3a8",
-      "reviewed": "2026-12-27"
+      "fingerprint": "bf9604f19575a4006f6a72ae59d487fb5dcc4bdb7be7a4e295d60e266cf8f90a",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,17 +32,24 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Motion Blur settings explain screen velocity. Setting Up Motion Blur contrasts a single velocity vector with several temporal renders distributed through the shutter interval.",
+      "reason": "Epic’s post-process motion blur overview and Setting Up Motion Blur distinguish screen velocities from rendering temporal samples during an exposure.",
       "version": 1,
-      "fingerprint": "dde01419ae0237c5a561d68a7ae0990333465fd0b91b22f37c475dba8567eb6b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1c7ec1d16616ad1672f11bb25e0124c3449a69d04ce66d3e0c46d88197353a94",
+      "reviewed": "2026-12-29"
     },
     "study": {
       "status": "verified",
-      "reason": "Zero shutter or zero pan restores both the skyline and rear lamps. With both active the entire scene smears horizontally, with visible steps at the long end from the 16 image samples.",
+      "reason": "The initial 5% sweep extends to 20.8% with a full shutter. Zero pan or zero interval restores both the plate and skyline. Sixteen translated samples leave repeated vertical edges at high travel.",
       "version": 2,
-      "fingerprint": "0988550744c94d00c50bffee0a8e37527854f6dc934808367ed2e742e0782cd3",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e502ad0951e68591658393fa2746c24670130b879e17fc4d72780afeebc89505",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At fixed pan speed a longer exposure stretches windows, lamp posts and the rear plate together. Distinct repeated marks reveal the finite samples.",
+      "version": 1,
+      "fingerprint": "a0f6d26be798cc60ff5b96caa87876fb9f6ee4670bf4238583a61216c98065aa",
+      "reviewed": "2026-12-29"
     }
   }
 }

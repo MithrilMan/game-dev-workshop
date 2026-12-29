@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "29cfe29e39fd551261fbe870aeb4570f9822e515886dbb2f1fd5b35559ff9bd3",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At six stripes, a 35% shift broke alignment across the left join while the right band still crossed it. The serial number question contrasts a moving local mark with the two-axis world projection.",
+      "version": 1,
+      "fingerprint": "7ae3ed1b6c09e984ace7b924f83f25b816cecde4fe1d4ee29702c5af2d3ddea8",
+      "reviewed": "2026-12-29"
     }
   }
 }

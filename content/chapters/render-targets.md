@@ -2,13 +2,15 @@
 
 A rendering pass can make an image that another pass consumes. A minimap displays a second camera’s view. A mirror uses a reflected viewpoint. A footprint system can instead draw small stamps into a persistent texture and let snow sample the accumulated result.
 
-Decide what should happen to the previous contents before drawing. A camera view normally replaces them. Footprints depend on preserving them. If each update must read yesterday’s marks and write a new result, alternating between two targets avoids reading and overwriting the same image in one operation.
+In the temple study the first pass draws the scene into a smaller image. Look at a stair edge with Bilinear filter off and on. The screen pass can soften the stair without changing the dimensions of its source.
+
+Decide what should happen to the previous contents before drawing. A camera view normally replaces them. Footprints depend on preserving them. If each update must read the last update’s marks and write a new result, alternating between two targets avoids reading and overwriting the same image in one operation.
 
 ## Give each step an address
 
 Imagine a square snowfield twenty meters wide represented by a texture a thousand texels across. One texel covers about two centimeters on the ground. A boot thirty centimeters long can span roughly fifteen texels along its length. A thin groove on its sole might be too small to record even though the overall print looks convincing.
 
-Advance Steps in the illustration. Each contact adds a mark in the offscreen image. A material sampling that image at the corresponding ground location can change the snow color, roughness or apparent indentation. The target holds the evidence of the contact. What the mark looks like on the surface depends on how the material interprets it.
+Advance Steps in the illustration. Each contact adds a mark in the offscreen image. The grass darkens at matching locations on the right. A snow material reading the same mask could instead change its roughness or apparent indentation. The target holds the evidence of the contact. What the mark looks like on the surface depends on how the material interprets it.
 
 ## Let snow cover the tracks
 

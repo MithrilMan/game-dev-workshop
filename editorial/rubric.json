@@ -1,6 +1,11 @@
 {
   "schema": 1,
   "criteria": {
+    "practice": {
+      "version": 1,
+      "watch": ["prose", "practice"],
+      "question": "Does the primary encyclopedia demonstration match the claim in this article? Compare the actual controls, rendered changes, observation, question, explanation and limitations. Name the visible feature that distinguishes this technique from its neighbors."
+    },
     "explanation": {
       "version": 1,
       "watch": [
@@ -43,6 +48,12 @@
       "requires": "engineLab",
       "watch": ["workshop"],
       "question": "What feature proves the lesson in the live renderer? Check one variable at a time, reference, isolated signal, limits and failure cases. Test the lesson and studio, saved state, narrow screens and fallback. Record the observed behavior for this specific topic."
+    },
+    "learning": {
+      "version": 1,
+      "requires": "learning",
+      "watch": ["pathLesson"],
+      "question": "Does the Learn step teach the named distinction? Inspect the source, renderer, preset changes, checkpoint and course challenge. State the observed change, the control held fixed and the limits."
     },
     "evolution": {
       "version": 1,

@@ -12,6 +12,8 @@ At a restitution of one half, an ideal collision returns half the incoming speed
 
 ## Compare the diagram with the sparks
 
-Start the lab with Bounce near zero. Watch where sparks stop rising after their first contact. Raise the control and follow the fastest ones. The lab keeps gravity fixed while changing how strongly each spark leaves the floor. It also removes some sideways speed at an impact, unlike the isolated vector example.
+In the live trajectory, raise Friction to 100% and leave Restitution high. The spark still rises, but now it lands on the contact point because the floor has taken away its sideways speed. At zero restitution the drawing stops at contact even if some horizontal motion remains.
+
+Open the Effect lab and start with Bounce near zero. Watch where sparks stop rising after their first contact. Raise the control and follow the fastest ones. The lab keeps gravity fixed while changing how strongly each spark leaves the floor. Each impact in that shower keeps 78% of the sideways speed. The paired diagram assumes a frictionless floor.
 
 A useful engine test fires one particle vertically and another at a shallow angle onto the same plane. Compare the height after contact with the distance traveled along the floor. A particle that rebounds correctly but slides too far points to tangential damping as a separate decision.

@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "8e6ece3c0793c6004b6f115203fb5e1528e6b990142b856f9436bc731061598a",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With the ball at −40 cm, widening overlap added a second window and raised copper weight from 0% to 35%. Blending two environments softens a switch without reconstructing depth.",
+      "version": 1,
+      "fingerprint": "181308b7402eb1cf5a97a71a31beb158694e83a8bf6dc18fb5a9edb085840e97",
+      "reviewed": "2026-12-29"
     }
   }
 }

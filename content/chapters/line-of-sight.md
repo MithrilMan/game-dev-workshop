@@ -6,7 +6,9 @@ On a square grid the exact rule for touching a corner matters. Two diagonal bloc
 
 ## Put an obstacle to the test
 
-Set Observers to one and Sight range to its maximum. The marked patrol is on the west side of the tall wall. Place the scout immediately east of the wall, level with the patrol. Although the range spans the gap, the patrol vanishes. Move the scout across to the west side without changing the range. The target becomes visible again.
+Start in the temple with both horizontal positions at 0.45 m. In Isolate, raise Eye height until the cross on the central pedestal disappears. The distance between the markers stays fixed. Both eyes rise together, taking the entire sight line over the obstacle. The Wall height drawing reverses the experiment by lifting the obstacle under a fixed ray.
+
+Now open the Effect lab for a top-down range test. Set Observers to one and Sight range to its maximum. The marked patrol is on the west side of the tall wall. Place the scout immediately east of the wall, level with the patrol. Although the range spans the gap, the patrol vanishes. Move the scout across to the west side without changing the range. The target becomes visible again.
 
 A little farther away, try moving along the open end of the wall. The border of the hidden region swings around the corner as the viewpoint changes. Even a small step can uncover a large patch of ground beyond a nearby obstacle. The grid rounds this change into steps because every cell gets a single answer.
 

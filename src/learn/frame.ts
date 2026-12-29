@@ -1,0 +1,112 @@
+import { lesson } from './curriculum'
+export const frame = [
+  lesson(
+    275,
+    'Which towers can the camera safely ignore?',
+    'Imagine walking into a city of 39 towers. Sending every triangle to the GPU just to discover that most lie behind you wastes work. A perspective camera encloses a truncated pyramid called a frustum. A renderer can test a cheap shape around each tower against its planes before submitting the detailed mesh.',
+    'The two gold lines here slice through just the side planes. A wide tower can cross a line while its center is outside. Rejecting centers alone would make walls blink out at the edge of the screen. A conservative bounds test allows some unnecessary draws because mistakenly dropping a visible building is worse. The next problem is overlap among the survivors.',
+    [
+      ['Narrow gate', [0, 24]],
+      ['Wide gate', [0, 100]],
+      ['Turn right', [32, 54]],
+    ],
+    [
+      'A tower crosses the right plane but its center is outside. What should the renderer do?',
+      'Keep it for now',
+      'Discard it immediately',
+      'Only a bound entirely outside one plane proves rejection. An intersecting bound leaves open the possibility of visible triangles.',
+    ],
+    'Find the bounding volume tests and compare the conservative sphere and box cases.',
+  ),
+  lesson(
+    253,
+    'How does the closest fragment win a pixel?',
+    'Two surviving surfaces can land on the same screen sample. In a conventional opaque pass, a fragment closer than the stored depth passes the comparison and can replace both color and depth. Draw the near wall first and farther fragments fail. Draw it last and it overwrites the floor. Ties and transparency require additional rules.',
+    'The hardware value is a projection of distance along the camera axis. Here more of the numeric range is spent near the eye. The left image converts it back to meters and displays a fixed 18 m span. The right visualizes perspective depth on a nonlinear scale. The exponent is a viewing aid. It cannot restore precision or geometry cut off by a clip plane.',
+    [
+      ['Near 10 cm', [0.1, 1, 64], 'Compare'],
+      ['Near 3 m', [3, 1, 64], 'Compare'],
+      ['Depth signal', [3, 1, 64], 'Isolate'],
+    ],
+    [
+      'Only the display exponent changes. Which triangles pass the depth test now?',
+      'The same ones',
+      'More distant triangles',
+      'The post pass changes how a stored value looks. Only the camera or the depth test changes which surfaces win.',
+    ],
+    'Follow the non-linear depth graph, then the conversion back into view distance.',
+  ),
+  lesson(
+    254,
+    'Why does the same gear turn purple, gray and gold?',
+    'A deferred renderer leaves a short record at each visible sample. Color describes the material. The normal supplies orientation. Depth can reconstruct position given the projection. A real graphics buffer often packs additional properties such as roughness or material flags into the available channels.',
+    'Pick a single tooth. In channel 1, hue represents an encoded direction in camera space. Channel 2 maps a narrow depth range around the hub to gray. Channel 3 is a possible shaded result. The demo redraws the gear with different shaders to explain the data. It does not write several render targets at once. In the next step you can watch a lighting shader actually read a stored normal.',
+    [
+      ['Base color', [0, 27]],
+      ['Normals', [1, 27]],
+      ['Depth', [2, 27]],
+      ['Shaded', [3, 27]],
+    ],
+    [
+      'A shoulder of the gear changes hue in the normal view as you rotate it. Has its paint changed?',
+      'No, its direction changed',
+      'Yes, the texture was recolored',
+      'Normal channels encode vector components. The same paint can face the camera or turn away from it. Check channel 0 at the new pose.',
+    ],
+    'Compare the attachments written in the geometry pass with the textures read by the lighting shader.',
+  ),
+  lesson(
+    247,
+    'Can a lamp move without rerendering a surface?',
+    'For one instant, imagine the view and all opaque geometry frozen. The screen-space surface records are still valid. Each lamp can combine its direction and color with the same stored normal. Facing the lamp gives a larger diffuse response than grazing it. Adding lamps changes the sum on the right, with no change to the encoded hemisphere on the left.',
+    'This example constructs the normal texture mathematically. The light contributions run in a loop inside one shader. Light passes here means the number of contributions, not measured GPU draws. A full deferred renderer also needs material and position data. Extra memory traffic can outweigh the savings in a simple scene. For a moving camera the records generally need rebuilding every frame.',
+    [
+      ['Low lamp', [1, 0]],
+      ['High lamp', [1, 100]],
+      ['Six lights', [6, 100]],
+    ],
+    [
+      'The camera moves behind the hemisphere. Can you keep the same screen-space record?',
+      'Rebuild it for the new view',
+      'Reuse it as if only the lamp moved',
+      'A screen location now sees a different surface. Lighting reuse assumes that the records still describe what the camera sees.',
+    ],
+    'Trace the inputs to the lighting pass and look for the cost of storing the full G-buffer.',
+  ),
+  lesson(
+    263,
+    'How can the last frame help with a thin edge?',
+    'A bright stripe can slip between sample positions. Taking a slightly offset sample on each frame produces several observations of the edge. For a stationary surface those observations can estimate how much of a pixel is actually covered. The static study averages deterministic phases and then mixes that result with one current observation.',
+    'Zero history is the control experiment. More jittered frames alone cannot change that side when its weight is zero. In motion, a real temporal resolve first estimates where this surface was in the previous frame. Reusing the old edge after a foreground object leaves can smear it across newly visible ground. Motion vectors and history rejection are central to that problem and absent from this static test.',
+    [
+      ['No history', [12, 0]],
+      ['One phase', [1, 90]],
+      ['Twelve phases', [12, 90]],
+    ],
+    [
+      'A fence moves away and reveals a bright wall. Which history is suspect?',
+      'The old fence samples',
+      'Every sample in the frame',
+      'At newly exposed pixels the old surface is unrelated. Rejecting it locally avoids a trail while other stable areas can still accumulate.',
+    ],
+    'Read the discussion of reprojection, ghosting and history sampling in the example.',
+  ),
+  lesson(
+    232,
+    'Why can two different bright stones both become white?',
+    'Lighting can produce scene values well above one. Suppose adjacent pixels have linear values of two and four. A hard clamp sends both to one, erasing the boundary. A tone curve can reserve progressively smaller differences for highlights, keeping some separation while fitting the result to the display.',
+    'One extra exposure stop doubles the input before the curve. In this example a modified Reinhard operator maps the chosen white point to one when compression is full. Values above it can still clip. The operator works per channel and may change hue. The preceding temporal step and this curve illustrate one possible order. Real engines sometimes accumulate in a different color space or fuse operations.',
+    [
+      ['Low exposure', [-1, 5, 1], 'Compare'],
+      ['Two stops', [2, 5, 1], 'Compare'],
+      ['Hard clip', [2, 5, 0], 'Compare'],
+    ],
+    [
+      'Can a curve restore texture after two values have already been clamped to white?',
+      'No, the difference was lost',
+      'Yes, raise the white point',
+      'The curve needs distinct inputs. Preserve scene range until the display conversion, then evaluate detail at the intended exposure.',
+    ],
+    'Look at exposure changes and how highlights roll off. The engine’s filmic curve differs from this exercise.',
+  ),
+]

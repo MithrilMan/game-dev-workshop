@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The smithy separates a gameplay event from its visual consequence. The article predicts the live population and identifies both sprite overlap and the limits of the CPU example.",
+      "reason": "The temple’s birth clock and shader reconstruction predict both live count and wind drift. The CPU Effect lab uses milliseconds and bounces. The comparison explicitly rules out throughput inference.",
       "version": 1,
-      "fingerprint": "9bbeb9fac2e98e63d304e1f02148ea1edba5eb95c685a51b33c236252c08af0e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0240ccb2c97c6ffbc1bf42292b35198c622dfb3c03487f6e981e4a02b5fd66bb",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -25,17 +25,17 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Godot documents amount and lifetime. VFXDoc describes a particle’s life and Niagara’s scalability guide discusses CPU and GPU trade-offs.",
+      "reason": "Godot’s GPUParticles3D reference relates amount, lifetime and emission. Epic’s Niagara scalability notes explain remaining CPU emitter overhead. The local vertex shader derives age from the clock and birth index.",
       "version": 1,
-      "fingerprint": "611e8be74d302666e8399e1bcdc3ba6e1be534e6ddd3aa4059d8e44b45a0936e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b6edeb2991e965568a2658ef09d45f29112ed0e0435f755105e6a14b168d8a9e",
+      "reviewed": "2026-12-29"
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Birth rate, lifetime, wind and the effect lab controls reached their keyboard endpoints at phone and desktop sizes under reduced motion. Spoken interpretation of particle density remains unchecked.",
+      "reason": "Repeated keyboard limits at 320 and 1440 px with reduced motion. Birth rate reached 400, lifetime reached five seconds and wind reversed. The emission-only view reopened offline. Spoken feedback on particle distribution remains unchecked.",
       "version": 1,
-      "fingerprint": "dd129def21bfa04cb1157ff5ed8ac16a93b901c004368847f9a9040e56f42f8c",
-      "reviewed": "2026-12-28"
+      "fingerprint": "9a6d2f5053b1307d478184cf9c68a13aa8dc2b3023fe2803bdf38e6493f81707",
+      "reviewed": "2026-12-29"
     },
     "engine": {
       "status": "verified",
@@ -50,6 +50,20 @@
       "version": 1,
       "fingerprint": "dbef547b30ce2380ec254d5b654f026210f965c92c673e4552ab983673da79af",
       "reviewed": "2026-12-28"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "In the isolated plume 120 births per second for four seconds extended farther downwind than 240 for two despite equal nominal population. Zero births removed the glow. The final timeline treats a burst separately.",
+      "version": 1,
+      "fingerprint": "5023815ab79c9e196ab86c140ac0057481e9db9ce2f0a57884b02e60ca154e53",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At a fixed 240 births per second and 2.9 s life, the paused isolated stream leans sideways most at the top. The shader multiplies wind by age without collision handling.",
+      "version": 1,
+      "fingerprint": "fb95f5ef8cac7acf4c440bf9bb2e8d0a8fee12a3f1b9214d2446878ae10aa6c6",
+      "reviewed": "2026-12-29"
     }
   }
 }

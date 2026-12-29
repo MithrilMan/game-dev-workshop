@@ -6,7 +6,7 @@ Compare two runs covering the same distance in the same time. Look at how much p
 
 ## Zoom out or step back?
 
-Pick a nearby fence post that lines up with a distant bridge. Widen Field of view in the illustration and notice how much more scenery enters the frame. If you did the same with a stationary perspective camera facing the fence, the post would still conceal the same point on the bridge. The rays through the camera center have kept their directions relative to the world.
+Widen Field of view in the illustration and count the trees that enter the frame. In the road study, keep Horizontal FOV at 60° and raise Speed response. The extra 18° at full response let you see more of the car while the camera stays put. Now imagine a nearby fence post that lines up with a distant bridge. If you did the same with a stationary perspective camera facing the fence, the post would still conceal the same point on the bridge. The rays through the camera center have kept their directions relative to the world.
 
 Move the camera back instead and the post can shift against the bridge. The two objects also change apparent size by different proportions because they started at different distances. This difference is especially visible in a third-person sprint where a camera pullback reveals space behind the character’s shoulders.
 

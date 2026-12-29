@@ -6,7 +6,9 @@ Watch the gaps between letters as the strength increases. Once the halos fill th
 
 ## Follow a single stroke
 
-Set Spread low and follow one edge of the rune. There is a sharp boundary to the painted stroke and a second, softer region around it. Increase Spread. The bright core can remain the same width while the soft region reaches onto more of the dark background.
+In the live temple, switch to Isolate and raise Threshold until the gem stands out against black stone. Return to Scene. Changing Gain now controls the added glow while the source stays bright.
+
+In the rune diagram, set Spread low and follow one edge of the stroke. There is a sharp boundary to the painted stroke and a second, softer region around it. Increase Spread. The bright core can remain the same width while the soft region reaches onto more of the dark background.
 
 A blur can distribute a contribution over more pixels without increasing its total strength. That is why a wide glow may have a faint edge while a narrow glow looks intense. Multiplying the blurred result controls how much of that contribution reaches the final picture. Selecting which source values enter the blur is yet another decision.
 

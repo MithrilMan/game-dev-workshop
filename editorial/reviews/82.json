@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The frame control follows one vertex address through time. A storage calculation and reordered mesh test explain costs and identity constraints.",
+      "reason": "Column 5 now matches the gold marker in the height diagram. The flag uses eight preview columns from 903 vertices, with signed depth offsets and a single selected row. The chapter makes the lookup difference explicit.",
       "version": 1,
-      "fingerprint": "39d6791ec39d5c21de7588a3da1bd7b1888b7464d9f61f69e026d3954ad0250b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "492400156f10c92558cdd62865816c595921c6257245b52ce125df4f9391926c",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "SideFX's VAT 3.0 node reference covers texture storage, compressed normals and limits on interaction. The Unity tutorial places that data in a runtime workflow. The colored table illustrates one fixed-topology layout.",
+      "reason": "SideFX’s VAT 3.0 node documentation separates stable-topology soft deformation from rigid and remeshed exports. Its Unity tutorial shows shader playback. The eight-column preview is specific to this flag.",
       "version": 1,
-      "fingerprint": "62a023c57fa8106124fd42ae9e2596136a136b08f119496103fc909b4218e29f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f54a582687c3e01ef3e81b4b2bbc59dd5c76c89e331e087ceb9235abe1cc854b",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "219ec134014bd6b590d7c8063fc7970ae97188e71c238bd4897d37c53935b233",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Rows 1 and 6 moved the white flag point and kept its table marker in the same column. The eight-column preview and vertex lookup question distinguish a recorded offset from simulated cloth.",
+      "version": 1,
+      "fingerprint": "9bf2f8a73bdce08fd9e665704773c2cb8d9e6e02e0879ecaef7fa704b8b4bd18",
+      "reviewed": "2026-12-29"
     }
   }
 }

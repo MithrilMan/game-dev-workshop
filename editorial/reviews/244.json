@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The leaf and marble filter is distinguished from hue and context effects. The route marker example adds a real-world test for cues that survive different backgrounds.",
+      "reason": "The neutral setting is one in the live grayscale test and zero percent in the image filter. The moving pickup motivates shape and background cues when color fails.",
       "version": 1,
-      "fingerprint": "fd50366dc112b274243345057569b704aa56815a190baa83de2102d1f9e6f383",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5c25b2c20884faff89efe4cf04f42fa21624f6cf075ab433351ecc0192660aeb",
+      "reviewed": "2026-12-29"
     },
     "interaction": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Xbox’s visual contrast guideline describes foreground and background luminance. Valve’s character guide discusses concentrating stronger value separation around important areas of the character, adding an art-direction example.",
+      "reason": "Valve’s Value Patterning section links value contrast to focal regions. Xbox guideline 102 concerns foreground and background luminance, distinct from a visual grayscale check.",
       "version": 1,
-      "fingerprint": "76eed198044f594e0349a411bdfda287fb9aef8fa5f413603bc108c30ecd5fb1",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0c7e46144c658f9a0ab559d49d08fdc6e21d5873a843c494c9801c3e88b6a5eb",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -36,6 +36,13 @@
       "version": 2,
       "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Both views remove the pennant hue. Raising contrast makes leaf shadows much darker and the paving brighter without restoring a color cue.",
+      "version": 1,
+      "fingerprint": "7e76244d0f0716772cfb4fa231ed1ad21429ef7e4da8947f622f9dce7dcc9b84",
+      "reviewed": "2026-12-29"
     }
   }
 }

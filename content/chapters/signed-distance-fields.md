@@ -10,9 +10,15 @@ Color everything below zero as land. Change the cutoff to plus two and a two-met
 
 In empty space the distance to the nearest surface gives a conservative step for tracing a ray when the field is exact. A sampled grid, a warped shape or a combination of fields may lose that guarantee. An exaggerated estimate can skip a thin wall. A sign alone is enough for some masks, but a tracing algorithm needs to know how much it can trust the magnitude.
 
+## Cut a tunnel through the sphere
+
+In the temple, imagine standing inside both the turquoise sphere and the cylinder used as a drill. The sphere alone gives a negative reading there. To remove the tunnel, reverse the sign of the cylinder reading and keep the larger of the two numbers. Your point now reads positive, so it belongs to empty space. A point inside the sphere but outside the drill still has two negative readings and stays solid.
+
+This rule locates the new boundary even where its value only gives a lower bound on the true distance. A ray can take that shorter step safely. Near the gold rim it may need many small steps. Reduce Step budget and switch to Isolate. An orange ray ran out of steps before it could settle the question of a hit.
+
 ## Move the shore past a stationary probe
 
-Return to the lab and place the probe just outside the white circle. Leave it there and increase Radius by ten units. The signed reading should fall by ten. If it started at plus four, it now reads minus six. The yellow segment shrinks to zero at the crossing and then grows again on the other side.
+Open the separate Effect lab and place the probe just outside the white circle. Leave it there and increase Radius by ten units. The signed reading should fall by ten. If it started at plus four, it now reads minus six. The yellow segment shrinks to zero at the crossing and then grows again on the other side.
 
 Adjust Band without moving the probe. The highlighted strip changes width, but the reading stays the same. Radius changed the shape whose distance you asked for. Band changed which answers you chose to highlight.
 

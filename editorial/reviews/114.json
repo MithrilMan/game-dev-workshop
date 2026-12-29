@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Relates the two limiting rays to partial coverage and separates the apparent angular size of an emitter from its physical size.",
+      "reason": "Emitter width matches the illustrated control. The rays from opposite source edges bound a region of partial visibility, and the hand and lamp comparisons separate blocker distance from emitter size.",
       "version": 1,
-      "fingerprint": "5c3aade9c20dbc28ae479e6a1c4ccfd983de47ec6467fe47c12fa08213be032c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1c1614df385a94821a4cd13bcfd6a0857ce6687e4a3a2383d859ccd398c36e57",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Distance Field Soft Shadows section on source radius relates source size and separation to penumbra width. Shadowing distinguishes the available rendering methods.",
+      "reason": "Epic’s Distance Field Soft Shadows links source radius to penumbra width and sharp contact. Its general lighting, light properties and shadowing guides give source and visibility context. The local demonstration uses disk rays.",
       "version": 1,
-      "fingerprint": "6c01118f0b007801cf1e9d26042b383082ce15128af7df363a549928195f6a6f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "2c895451c460d3a9a7055de76dab7ed9e07cb88dca849f1763728feeaea07e7d",
+      "reviewed": "2026-12-29"
     },
     "engine": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "e4031d6b07654c4686b8e642a2a3fd4c6cceebba22729766b7c0d9bbfba9e47c",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "In Isolate at a 0.38 m gap, changing radius from zero to 1.6 m replaced a crisp disk with a gray transition on the plate. The question connects gray to partial visibility across 64 rays.",
+      "version": 1,
+      "fingerprint": "d8f15c1bb7e609f158118a8c7c72c19690038b2590b23f6c38b851b05330ea30",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "b71ae7752ab22186a0ea0c924faacb4102fd78866bc7a2994859f9218541c4a5",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At a fixed 174 cm far ridge, raising the nearer one from 40 to 135 cm moves the gold horizon from the far top at 22.8° to the near top at 34.8°. The question asks why the shorter ridge can win this direction.",
+      "version": 1,
+      "fingerprint": "e773b8e6eeba9958764d0a5dceaa1a8a6a8b7b47c5d87b6ea94eadd5be1f903e",
+      "reviewed": "2026-12-29"
     }
   }
 }

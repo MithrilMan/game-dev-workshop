@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Projecting a beacon distinguishes view coordinates from world position. Two stacked markers expose ambiguity between bearing, visibility and route.",
+      "reason": "Following the target across the frame motivates the inset boundary and the effect of aspect ratio. The chapter covers the sign of depth behind the camera and explains why a marker can point through an impassable wall.",
       "version": 1,
-      "fingerprint": "af8201f619a7753d200218f1266d038567e523fa3c95bbc7c2b503c189ddf653",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8367fbc0928645aebf8f8381fca6300d51be0f98aa1b3e1b49dfc9126e054fb6",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity's WorldToScreenPoint explains pixel position, camera distance and off-screen results. Xbox guideline 102 addresses readable markers. The safe rectangle is an application of those constraints.",
+      "reason": "Unity documents pixel coordinates, camera depth and off-screen results for WorldToScreenPoint. Xbox addresses marker visibility. Clamping a bearing to an inset rectangle is the worked application.",
       "version": 1,
-      "fingerprint": "999dbe5ef8ea10e93afeb0bf329869c9bb4d06228cce959a14ae89e83992637a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "bf860fce555fc8a3cc53210cd1d34d56150c7982ce465e3c4ca4ea2dc5e61fb7",
+      "reviewed": "2026-12-29"
     },
     "study": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "887e6b1a388b5b27aa741888032157c74418cd61b1629d2a1dfe64ceca436ba6",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "A diamond inside the view becomes a right-edge pointer for the rear-right target. The target does not flip to the opposite border.",
+      "version": 1,
+      "fingerprint": "2b838fff29887823f816a021c63886dc9cc1058d1cc9a3afd421ab6ffaea5c19",
+      "reviewed": "2026-12-29"
     }
   }
 }

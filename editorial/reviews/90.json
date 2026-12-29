@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "654d482b8eed6ff68077d534eb6f9730a0f38517740e344e67b7d2b252b96704",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "In Isolate, the center lightened slightly from index 1.33 to 1.50 while both rims stayed brightest. The shader gives about 2% and 4% head-on. A dark sky tests fraction versus reflected brightness.",
+      "version": 1,
+      "fingerprint": "6543b169a0b58574f2fcd4da1ce563cc94496826d5361fab731998b5e2d0838b",
+      "reviewed": "2026-12-29"
     }
   }
 }

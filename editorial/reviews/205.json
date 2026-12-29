@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "654d482b8eed6ff68077d534eb6f9730a0f38517740e344e67b7d2b252b96704",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With falloff at zero the arch loses internal contrast and even the near steps become pale. The haze depends on distance without introducing a height gradient.",
+      "version": 1,
+      "fingerprint": "f0919860126d4ed9576fcf3a006211779668686465f692f63f7f4a69289a777f",
+      "reviewed": "2026-12-29"
     }
   }
 }

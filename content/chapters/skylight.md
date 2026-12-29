@@ -12,6 +12,8 @@ There is also a direction to this fill. A vertical door facing the courtyard ope
 
 ## Test the shelter before changing the color
 
-Raise Sky intensity in the illustration and compare the sheltered and exposed patches. In an engine, turn off the sun for a moment and lock exposure. Look for an orderly progression from the open pavement towards the back of a covered walkway.
+Raise Sky intensity in the illustration and compare the sheltered and exposed patches. In the temple, set Sun power to zero and change Sky fill. The tops of the steps face the blue sky and the vertical faces pick up more of the warm ground color. This simple blend uses orientation alone. It cannot see the roof that shelters a step.
+
+In an engine, turn off the sun for a moment and lock exposure. Look for an orderly progression from the open pavement towards the back of a covered walkway.
 
 If the deepest recess changes by nearly as much as the open sky-facing ground, inspect how the skylight is being shadowed. A brighter sky can make an outdoor character easier to follow, but a closed cellar that brightens with it may lose the visual contrast that tells players they have gone underground.

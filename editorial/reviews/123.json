@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "776314c892c9118b6912eea3a534888ad78b270be033b1a179c62b1531033d21",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Three to six samples per axis gave 27 then 216 local dots around the stone and retained all 140 outer probes. The exercise concerns storage density without solving illumination.",
+      "version": 1,
+      "fingerprint": "8793dfd12fe22408bac33e58be8377aa04af92793c4de352bbef7b76016eb1ca",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -12,6 +12,8 @@ Tracing from the camera focuses work on paths that can affect the picture. At a 
 
 ## More paths or longer paths?
 
-Raise Paths and watch the variety of routes. Increasing the number of paths per pixel gives more estimates to average. Allowing a path to continue through more scattering events changes which journeys it can include. A room behind a screen might need several reflections before any light reaches the corner.
+Raise Paths in the diagram and watch the variety of routes. Increasing the number of paths per pixel gives more estimates to average. Allowing a path to continue through more scattering events changes which journeys it can include. A room behind a screen might need several reflections before any light reaches the corner.
 
-Render a small region of that corner. Doubling the sample count with a very short path limit may only make a dark result cleaner. Letting light travel through the missing reflection can change the mean brightness itself. That distinction helps separate missing transport from ordinary sampling noise.
+In the live box, the ceiling emits light. With Surface hits set to one, only a direct view of the ceiling can return light. At two, a path can reach the floor and then the ceiling. At three it can first visit the shaded underside of the ball, then the floor, then the ceiling. This demo renders a fresh estimate at each setting, so waiting longer adds no samples.
+
+Now render a small region of the sheltered corner. Doubling the sample count with a very short path limit may only make a dark result cleaner. Letting light travel through the missing reflection can change the mean brightness itself. That distinction helps separate missing transport from ordinary sampling noise.

@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Only the right fox gains paired white reflections. The fixed graphic accents read independently of the shape of the cheek shadow.",
+      "version": 1,
+      "fingerprint": "19d1fd01189125e41d5b5f43eb35734f2739246dbd99511e6bc0f31939967119",
+      "reviewed": "2026-12-29"
     }
   }
 }

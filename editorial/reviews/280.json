@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The car crosses eighteen pixels between source images. A midpoint calculation distinguishes interpolation and display cadence from simulated time, response and hidden events.",
+      "reason": "The diagram estimates a pose while the two road views contrast a crossfade with known motion. The 60 Hz example separates display cadence from steering response.",
       "version": 1,
-      "fingerprint": "c08a9753d697c993fe4fd1f664c5388f6af856da18c67c7b8d9f3a30bc1c7bbb",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4468a32c6db685348a4211a363fa7ef2c03377268a26a6286ccee2527912467e",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "AMD’s frame interpolation section identifies optical flow and motion vectors as inputs for intermediate images. NVIDIA’s DLSS feature descriptions distinguish frame generation from reconstruction at higher resolution.",
+      "reason": "AMD describes interpolating intermediate images from consecutive sources. NVIDIA lists frame generation separately from Super Resolution, supporting the distinction between cadence and reconstruction.",
       "version": 1,
-      "fingerprint": "241fdfa1b6370c40678f2f838f975a3231b0379fed9f63598dd3679f9113e8f8",
-      "reviewed": "2026-12-27"
+      "fingerprint": "fb740a03975002611ba5912116902e79a2a3545a8a87d6286e21fc6033c76321",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Midway through a long move the crossfade shows two cars while the right image keeps one. The two agree at the endpoints. Known layer motion replaces optical-flow estimation.",
+      "reason": "The first and last poses coincide across panels, as does zero travel. Large travel makes the left double exposure obvious near the midpoint while the right holds one car. Interpolation uses a known layer displacement.",
       "version": 2,
-      "fingerprint": "47a4de9a4a29ac6bb163d506fdc5afa8e862a76ffffe19012ed5f24fc092e3bd",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c8f66f06b3f482da30584182ccfb34c7ab930c8889d321d80d09f2ff832ce9df",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The initial poses agree. Halfway through the same long trip the blend shows two translucent cars and the right pane shows one centered car. This uses known motion.",
+      "version": 1,
+      "fingerprint": "3f7da7d214ed9104640220478f2ffd76b39e60439b258c3a9fba32ab297a7d5c",
+      "reviewed": "2026-12-29"
     }
   }
 }

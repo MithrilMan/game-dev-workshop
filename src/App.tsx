@@ -5,9 +5,8 @@ import { Learn } from './Learn'
 import { Offline } from './Offline'
 import { Agents } from './Agents'
 import { StudioHome } from './labs/StudioHome'
-import { Studio } from './temple/Studio'
-import { findExperiment } from './temple/experiments'
-import { Bench } from './labs/Bench'
+import { Example, PracticeCheck } from './practice/Example'
+import { articleTemple } from './practice/modes'
 import { scenes } from './worlds/lessons'
 import { comparisons, comparisonPath } from './comparisons'
 import { Discover } from './Discover'
@@ -152,7 +151,7 @@ type ArticleProps = {
 function Article({ current, item: t, saved, notify, toggle }: ArticleProps) {
   const [copied, mark] = useState(false)
   const [section, choose] = useState(0)
-  const temple = findExperiment(t.id)
+  const temple = articleTemple(t.id)
   const secondary = temple && (surfaces[t.id] || scenes[t.id])
   useEffect(() => {
     const restore = () => {
@@ -236,13 +235,7 @@ function Article({ current, item: t, saved, notify, toggle }: ArticleProps) {
       </h1>
       <p className="intro">{t.intro}</p>
       <div className="lessonGrid">
-        <div className="lessonPlay" id="playground">
-          {temple ? (
-            <Studio topic={t.id} key={t.id} embedded={temple} notify={notify} />
-          ) : (
-            <Bench id={t.id} />
-          )}
-        </div>
+        <Example id={t.id} key={t.id} notify={notify} />
         <div className="reading">
           <div className="tabs" role="group" aria-label="Entry sections">
             {tabs.map(([title, Icon], i) =>
@@ -312,6 +305,7 @@ function Article({ current, item: t, saved, notify, toggle }: ArticleProps) {
                 ))}
               </section>
             ))}
+            <PracticeCheck id={t.id} />
             <h2>In practice</h2>
             <p>{t.use}</p>
             {otherNames.length > 0 && (

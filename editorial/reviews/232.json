@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The three-patch calculation compares clipping and compression. The torch example separates exposure from the choice of display curve.",
+      "reason": "Worked values of two, four and eight separate clipping from compression. The live white point adds a finite white level to the simple teaching curve.",
       "version": 1,
-      "fingerprint": "7e7f5e65aac2954b2127b0f73508195e61520a034321ca1a2b0176b8114bad28",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c4d644dac2c23e5dc0953e40aab5b295d62c86c65f11c4637cbe91265fcb9d22",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s filmic tonemapper discussion shows highlight roll-off. HDR Display Output distinguishes scene-referred values from output rendering. The chapter’s teaching curve is explicitly independent of a particular display transform.",
+      "reason": "Epic’s filmic guide explains shoulder control in the highlights. HDR Display Output distinguishes the scene and output ranges. The worked curve is specific to the study.",
       "version": 1,
-      "fingerprint": "530030b9e105be403aa5cf4550da2e487c67ead8cbeb50731721bf98b126f1b2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1fd00281c5a1ca8efaf60a85cb70aaf01cda880cc2e7cbb837c8cae21d8a7d89",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -43,6 +43,20 @@
       "version": 2,
       "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "At +2 EV the mapped side retained separation in bright masonry that washed out with compression disabled. The reading uses a different curve. The challenge demonstrates that changing exposure still matters before clipping.",
+      "version": 1,
+      "fingerprint": "f8c16f1e4a4f5a849566ac608a897a89dadb99e7fa3653f5d909f7736ab9fb12",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With +2 EV fixed, white areas on the pedestal and steps recover visible edges at full compression. The source must retain values above one.",
+      "version": 1,
+      "fingerprint": "6bce53d46dfe6a8c83e5034ea10afc0836455a1b57cb197f31368d524812371e",
+      "reviewed": "2026-12-29"
     }
   }
 }

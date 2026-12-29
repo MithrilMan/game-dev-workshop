@@ -1,6 +1,7 @@
+import { paths } from './learning'
 import { isolatedScene } from './evolution/sequence'
 import { compactStudy, primaryStudy } from './labs/studies'
-import { findExperiment } from './temple/experiments'
+import { articleTemple as findExperiment, special } from './practice/modes'
 import { scenes } from './worlds/lessons'
 import { readings, video, type Term } from './catalog'
 import { plates } from './illustrations'
@@ -12,16 +13,25 @@ export function coverage(t: Term) {
     p = plates[id],
     sources = readings(t)
   return {
+    primaryExample:
+      special[id]?.key === 'badge'
+        ? 'compass'
+        : special[id]
+          ? 'drawing'
+          : findExperiment(id)
+            ? 'temple'
+            : 'study',
     diagram: !!p,
     slider: !!p?.control,
     lab: !!demos[id],
     materialLab: !!surfaces[id],
+    learning: paths.some((c) => c.stages.some((s) => s.id === id)),
     evolution: !!isolatedScene(id),
     engineLab: !!findExperiment(id),
     sceneLab: !!scenes[id],
-    three: !!(compactStudy(id)),
+    three: id === 35 || !!compactStudy(id),
     study: !!primaryStudy(id),
-    embedded: !!(findExperiment(id) || compactStudy(id)),
+    embedded: !!(special[id] || findExperiment(id) || compactStudy(id)),
     art: !!t.study,
     video: !!video[id],
     interactive: !!(p?.control || demos[id] || surfaces[id] || scenes[id]),

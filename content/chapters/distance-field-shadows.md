@@ -8,6 +8,8 @@ Compare that clearance with the widening region occupied by possible light paths
 
 Suppose the nearest surface to a sample is two meters away in every direction or farther. The entire open sphere of radius two meters around it is empty. Advancing two meters along the light direction can reach the sphere’s boundary without crossing an earlier obstacle. The next sample supplies another local limit.
 
+The gold circles in the live study show this safe advance for a sphere. The solid line answers whether one path reaches the lamp. The study ends there. Estimating a soft edge would also require interpreting the near misses around that path.
+
 Follow the turquoise steps in the drawing. As the path grazes the corner the steps shrink even when the ray will eventually pass it. A long stretch running parallel to a nearby wall can therefore need many more evaluations than a longer journey across open air.
 
 ## Clearance relative to distance

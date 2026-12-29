@@ -8,7 +8,7 @@ Trace one spark through the stack. A spawn module assigns its initial velocity. 
 
 Stop creating new sparks and the old sparks can finish their arcs. Stop updating those same particles and they may hang in midair. Hide their renderer and they can disappear even if the simulation keeps advancing. The three changes produce quite different pictures from an identical starting frame.
 
-Use Smoke age in the diagram and follow the plume relative to the sparks. Imagine a wet log landing on the fire at that instant. An emitter can produce a brief extra puff while the system reduces flame strength. Existing smoke can continue to rise and thin until its own lifetime ends. Independent schedules let the effect show the cause of the change as well as the new state.
+In the live study set Bursts to two. Advancing Frame changes the trajectories of the 66 particles while leaving that initial count alone. The visible violet trails belong to fast particles. In the separate campfire diagram use System age to follow a smoke plume relative to the sparks. Imagine a wet log landing on the fire at that instant. An emitter can produce a brief extra puff while the system reduces flame strength. Existing smoke can continue to rise and thin until its own lifetime ends. Independent schedules let the effect show the cause of the change as well as the new state.
 
 ## One fire becomes a street of fires
 

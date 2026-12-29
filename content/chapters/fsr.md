@@ -8,7 +8,7 @@ Compare the same moving railing and translucent smoke with the exact implementat
 
 A shop wall fills a pixel for several frames. A translucent puff of smoke drifts across the same location. The current color now combines the wall and the puff, but there may be only one depth and motion value describing the wall. Aligning the old image using that motion value retrieves a stable picture of the wall, with no evidence of the new smoke.
 
-In a temporal FSR integration that supports it, a reactive mask lets the game identify pixels whose appearance may have changed too much to rely heavily on old samples. In the diagram, follow this extra input into the temporal path. A stronger response can make the smoke arrive promptly while also reducing the stability of fine lettering visible through it.
+In a temporal FSR integration that supports it, a reactive mask lets the game identify pixels whose appearance may have changed too much to rely heavily on old samples. In the diagram, follow this extra input into the temporal path. A stronger response can make the smoke arrive promptly while also reducing the stability of fine lettering visible through it. In the road study, look for the old cyan exhaust to the left of the bumper. The mask replaces that stale glow with the current plume. Its shape and blend weights are illustrative.
 
 ## Make the comparison fair
 

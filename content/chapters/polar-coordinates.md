@@ -6,7 +6,7 @@ Slide the angular coordinate to rotate the marks or animate the radius to make e
 
 ## Find the labels on a dial
 
-Follow the column containing the highlighted square in the rectangular grid. Every point on it shares an angular coordinate. On the circular grid those points lie on one spoke, from the hub to the edge. A horizontal row shares a radius and becomes a ring. This correspondence lets an artist draw the marks of a dial in a straight row before wrapping them around a clock.
+Change Column in the diagram and follow the highlighted strip of squares. Every point on it shares an angular coordinate. On the circular grid those points lie on one spoke, from the hub to the edge. A horizontal row shares a radius and becomes a ring. This correspondence lets an artist draw the marks of a dial in a straight row before wrapping them around a clock.
 
 An equal angular width covers more physical space towards the rim. A spoke that looks fine at the hub can become a broad wedge outside. To keep lettering legible, reserve a narrow band near the rim where that change of scale is small.
 

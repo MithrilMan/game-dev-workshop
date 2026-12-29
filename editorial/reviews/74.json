@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "4e1560ebc11570e134701f4fef1f324fe30e83372abf90eac800f6075103cbdd",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At fixed height, 48° to 155° widened stripe spacing and wrapped the tape toward both sides of the drum. The UV question concerns an opaque fitted strip, independent of deferred blending.",
+      "version": 1,
+      "fingerprint": "3af71930973696671b503aab7dbf16c818d3e6be515bd87bb5e15ba96912a52c",
+      "reviewed": "2026-12-29"
     }
   }
 }

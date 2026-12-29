@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "d5dbb7f4270648d3851461483264409f7f14db31c1fcd07c48a31339abcfe57c",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The central hole in the 23-block state becomes an open passage in the 18-block state. Outer blocks stay put. Geometry alone provides no collision result.",
+      "version": 1,
+      "fingerprint": "6a25a1c3db58462d1df399101cea55089ea7f6433bfa44cb8a49b7a510631b8f",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "42090841f0bd82b904d966df270e571869e95f0360e98e130b35ecc754c2d25b",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The rigid cover sweeps from closed to 109 degrees about the rear hinge. The box and hinge mounts stay in place as the inside becomes visible.",
+      "version": 1,
+      "fingerprint": "6293815cd792d81f098a21b40cebeb2ed6fd273a38e098fefeda77b60d561305",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "bfe3c3f6316b8532612fbb065ff35dd282bdce2c0e9dd59f394204f8dc950ebe",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The turquoise footprint expands from 38 to 155 mm. With push held at 80 the same central lift becomes a much shallower slope over the larger patch.",
+      "version": 1,
+      "fingerprint": "e0233c2f37f9e53a651d2f74bc758a7f2a071f0c606916c0f5646c9f4e5d6635",
+      "reviewed": "2026-12-29"
     }
   }
 }

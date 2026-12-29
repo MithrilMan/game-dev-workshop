@@ -6,7 +6,7 @@ A looping projected texture can sell this cue in a shallow pool. Compare it with
 
 ## Where the extra brightness comes from
 
-Picture a set of equally spaced rays approaching a still pool from the sun. A flat patch of water bends them nearly together, so their spacing on a flat bottom changes little from one group to the next. Give the surface a shallow curve and each ray encounters a slightly different normal. Their paths can now crowd together or fan apart.
+Picture a set of equally spaced rays approaching a still pool from the sun. A flat patch presents the same normal to each ray. They stay parallel after refraction, so equal strips of a level floor receive equal numbers of rays. Give the surface a shallow curve and each ray encounters a slightly different normal. Their paths can now crowd together or fan apart.
 
 Follow a bundle in the illustration and compare the width it occupies at the surface with its width on the floor. Delivering similar energy into a smaller patch increases the light received per unit area. The bright thread is paid for in part by the dimmer regions beside it.
 

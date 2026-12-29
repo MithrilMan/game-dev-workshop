@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Hatching on a sphere links line coverage to tone, while a ship changing size distinguishes screen-space stroke widths from attached patterns.",
+      "reason": "The chapter separates spacing in the drawing from wider ink and added crossing strokes on the sphere. The hull example makes the cost of anchoring a pattern to the screen apparent under motion.",
       "version": 1,
-      "fingerprint": "fb52bf4abfdaa54d0794e87787d0e961c827f553ee01b0fba426ae870d98583e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "385f0ff7df496cfaf60da1fdd83f745457bfda0f16235e0e15f09840caf4e081",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender's Freestyle Line Set separates silhouettes, creases and visibility rules. Valve supplies the art direction behind selective detail. The hatched sphere illustrates one possible mark style.",
+      "reason": "Blender Freestyle line sets distinguish silhouettes, contours and creases. Valve addresses readable detail at a distance. The hatched sphere illustrates a separate artistic decision about tone.",
       "version": 1,
-      "fingerprint": "6487bc47d0a898ed65effbfde458cbc1a8aad4c231a2651db9f44d1fb89832e7",
-      "reviewed": "2026-12-27"
+      "fingerprint": "2baa297b0440eae632c34a47e73ac002d8e9ca8a167f6265988a2621690fc697",
+      "reviewed": "2026-12-29"
     },
     "interaction": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Paper alone gives a flat disk. Adding strokes and a crossing family recovers the round form toward the lower right. The smooth reference stays lit from the left.",
+      "version": 1,
+      "fingerprint": "bbe11fce579fc21f58430d1c2964fbaf361653ec4be6f37f7a177b969643c6d5",
+      "reviewed": "2026-12-29"
     }
   }
 }

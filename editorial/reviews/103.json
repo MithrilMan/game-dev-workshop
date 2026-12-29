@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "29da09ac359584c8a8f0253a724ccff1d8aad6e4f7c26cb5c638e85cf287a55b",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 215 cm the far red transmission fell from 100% to 2% while blue stayed at 77%. The wedge demonstrates cumulative loss without a scattered-light term.",
+      "version": 1,
+      "fingerprint": "814cab00e19770589fb95c5be15dfabc083b0516224867ab566f94e1d99cabc0",
+      "reviewed": "2026-12-29"
     }
   }
 }

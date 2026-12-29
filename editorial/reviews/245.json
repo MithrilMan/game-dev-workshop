@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The triangle is explained as a chromaticity slice. Three saturated swatches show why smooth compression protects neighboring colors at the expense of peak saturation.",
+      "reason": "The diagram omits brightness. The live fit can collapse colors on a shared ray, motivating the earlier onset of compression in the dashboard example.",
       "version": 1,
-      "fingerprint": "b366e4b3b1fbbe506a7703a4baf5cf422a2a8bd029f8e0bc96efad2ff59cca43",
-      "reviewed": "2026-12-27"
+      "fingerprint": "64a042a3639ac7e3bbc91aff10ff43d263eb4fe7c71047127cf18db8fd90a9ef",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "The Academy’s gamut compression discussion explains moving colors toward the neutral axis relative to the target boundary. Epic’s HDR guide supplies device-gamut context. The triangle omits the lightness dimension.",
+      "reason": "The Academy’s gamut compression paper describes the target-gamut constraint and appearance tradeoff. Epic’s HDR documentation identifies display gamut as an output characteristic.",
       "version": 1,
-      "fingerprint": "e6b35749416efc2afa2031adb47af768f3a4cfe1167530c59549c4ee2473c10b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "11df9310e7a7c8f486e75c8cd8d152bb266c9f4f5fa3fbd05fc1c97436d5e2f8",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Under strong chroma boost the uncompressed sky clips to flat pink and yellow. Compression restores a gradation around the sun. This fits RGB components around a luminance axis.",
+      "reason": "The ordinary sunset grows intensely saturated as the boost reaches four times. Without fitting, the region around the sun becomes flat red. Full compression restores a pale gradient using an RGB bound.",
       "version": 2,
-      "fingerprint": "9ab408d14893f1413846797d66a5435b7afd77ab4e1cff5fc9a073c038f36e96",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f0fb7eaa609107de64076458c23d1564dd3d6c981fabd9db3d15fec9a89cbfa6",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The boosted sunset clips to a broad solid red area around a yellow sun. Full fitting replaces that patch with a gradient toward a pale center while the road stays aligned.",
+      "version": 1,
+      "fingerprint": "6a4abd2dcb7e80e455a595d4f4800e68407f2faee92a9adb3cfb0450ac3b0def",
+      "reviewed": "2026-12-29"
     }
   }
 }

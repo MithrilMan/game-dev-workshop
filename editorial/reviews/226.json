@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Following a ghost across the optical axis separates lens reflections from physical lights. The grate test explains gradual visibility changes at partial occlusion.",
+      "reason": "The road ghost supplies a controlled observation. Moving a grate across the sun requires a visibility estimate absent from the simple chain of disks.",
       "version": 1,
-      "fingerprint": "741e4edebe6d8c5a7ad8703fd818e40af721f57bffa52bb3c7e10f72d443db65",
-      "reviewed": "2026-12-27"
+      "fingerprint": "bb2f02a4ef0b9e0138f8c68c1b50a6c10b6bf28fdd3a2a069d20393dccedd95c",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,17 +32,24 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Lens Flare section defines the image-space effect. Unity’s flare component covers direction and fading, while the SRP occlusion controls explain depth sampling across a region of the source.",
+      "reason": "Epic’s lens flare discussion covers the image effect. Unity’s built-in flare asset and SRP occlusion settings ground the separate behavior of ghosts and source visibility.",
       "version": 1,
-      "fingerprint": "dbfcc371241b151ddf55445b60b611d4bb3627b342963a9a7f44735191b2d08c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "673020ae12bf4dfd612bb5add8ad86a0d81f09a6fdb17f19274212e4b2f9cc13",
+      "reviewed": "2026-12-29"
     },
     "study": {
       "status": "verified",
-      "reason": "As the sun crosses the frame the colored disks line up through the center on different diagonals. At zero intensity only the source remains. The disks are authored ghosts, independent of lens geometry.",
+      "reason": "At opposite sun positions the chain of disks crosses opposite lanes. Zero ghost strength leaves the source and near glow, while full strength reveals disks over the road. They are placed along an axis without tracing glass.",
       "version": 2,
-      "fingerprint": "f6e6c512882165d0526c5f5653fc2c07aeab7dc015a29bb45bec557bb52515e4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4f6867e6229e10151423529635fda81a9807e4f9c73b56c424eb0e93b052ae18",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With the car centered, the lowest translucent disk switches from the right lane to the left as the sun moves right. The model uses a line through frame center.",
+      "version": 1,
+      "fingerprint": "a8d0041312657239aa079d1906d5a45df905d87c670a4cd44def0928837f2282",
+      "reviewed": "2026-12-29"
     }
   }
 }

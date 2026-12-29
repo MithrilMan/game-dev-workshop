@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "29da09ac359584c8a8f0253a724ccff1d8aad6e4f7c26cb5c638e85cf287a55b",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Phase zero held marker height at 0.00 while its across offset rose from zero to 0.20. Grid lines pinched at crests. The marker is partly hidden by a crest, so the offset readout anchors the comparison.",
+      "version": 1,
+      "fingerprint": "bbe17eaa4da5d3633a072c8795d16f1ea531638df8fbbcc92ed160009ac8fd08",
+      "reviewed": "2026-12-29"
     }
   }
 }

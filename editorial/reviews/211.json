@@ -39,10 +39,10 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Both marked motes return to their starting line at zero travel. Moving to either side gives the nearer mote a trail four times as long. Raising the count from 20 to 460 adds specks without changing those guides. Only particles receive the simulated parallax.",
+      "reason": "Raising count from 20 to 460 populated the fixed forest with glints. Reversing camera shift reversed both trails with a longer path on the near marker. No wind is modeled.",
       "version": 2,
-      "fingerprint": "9b4dd4575e0a52234ebf3ea5a2e573a0edfe4b692776d1ff9554491e77dff368",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e9fb6ba65008ef4cf58488810fa39193af04110a39c2d3b92aebf4c8b6b4412b",
+      "reviewed": "2026-12-29"
     },
     "evolution": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "654d482b8eed6ff68077d534eb6f9730a0f38517740e344e67b7d2b252b96704",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "A 72 cm camera shift gives the larger marked mote a longer trail than the smaller one. All 205 motes use the same positions and only their projection changes.",
+      "version": 1,
+      "fingerprint": "beb176e622553158f01cd3a125b1463c76d5781f9be2e179b6fa8aa1857c8522",
+      "reviewed": "2026-12-29"
     }
   }
 }

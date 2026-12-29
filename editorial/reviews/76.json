@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Crater depth isolates height and rim changes. Repeated tire passes expose combination rules, update frequency and persistence across streamed regions.",
+      "reason": "A moving lamp separates an actual groove from a painted stripe by reversing which face catches light. Wheel contact and repeated passes identify separate collision and persistence decisions.",
       "version": 1,
-      "fingerprint": "baffbafd9051fd1ae5f93c0d09cac23ef1ed51d866019297123a43b63770cee2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3a862868d3f751b88d7dd4d066fd66c31d7f6476fe0466a5b32e7b2ac0c8464b",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity's TerrainData.SetHeights covers writing a sample region and the cost of updating terrain detail. Epic's world position offset and render target references contrast image-driven vertex motion with changing terrain data.",
+      "reason": "Unity TerrainData.SetHeights documents region writes and terrain update costs. Epic describes material vertex offsets and drawing into render targets. Its virtual texture reference concerns cached shading, separate from collision.",
       "version": 1,
-      "fingerprint": "c27c96a933455a274f24218c23b1ccd2bcf6e5ba56f263f6c1d2651bb59a9322",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7481bcfa056786ef504cadfb6f905a1ab69022c904283ba64628548781e58f4e",
+      "reviewed": "2026-12-29"
     },
     "study": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "62634088dec68ba2ae9e46e382232745153be25486354a6a09e177bda2817c43",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Two dark grooves followed the same crest at 0.266 depth and disappeared at zero. The visible displacement and accompanying tint cannot establish a change to wheel collision.",
+      "version": 1,
+      "fingerprint": "f591b56a9556146a57617df7c985888b175071b72464e802a0b251a00219c7d9",
+      "reviewed": "2026-12-29"
     }
   }
 }

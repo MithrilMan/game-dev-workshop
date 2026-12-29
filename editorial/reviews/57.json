@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The second optical path explains color cycles. The studio range is distinguished from the schematic ray colors and from an actual thickness map.",
+      "reason": "The drawing follows the relative phase of one wavelength as thickness changes. The pawn gives a color comparison across film thicknesses in nanometers, and the text identifies reflection phase shifts omitted from the path sketch.",
       "version": 1,
-      "fingerprint": "4eaeca5fb2cb163839bba4ff8f22c997330b34cc54ce535d5958ad67994cff2d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "58851a1acc603ea02384211598ca4eee73d403a1405382fd6b8a1e2bb3df4248",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "The Khronos iridescence extension describes reflections at two interfaces and specifies thickness and film index. Blender's Thin Film controls support varying these separately from viewing angle.",
+      "reason": "Khronos’s glTF iridescence extension includes optical path difference and phase shifts at both interfaces. Blender specifies film thickness in nanometers and a separate refractive index.",
       "version": 1,
-      "fingerprint": "fd9cca3bbbd3d28038c0a161502a1e2eca8dbfa3483a8b6263be501a856b5905",
-      "reviewed": "2026-12-27"
+      "fingerprint": "cc829f3cbb10a6f4e411ea6f8fa4ba91cc2280595b9a67e7cba62dfc555dac17",
+      "reviewed": "2026-12-29"
     },
     "study": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "8d3554a63aa24c9fbdb230a8883ac112b28b1939e28ef43a554c1712d5d95e20",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The left head keeps the 100 nm response. At 500 nm the right head has a pink center and green edge under the same lighting.",
+      "version": 1,
+      "fingerprint": "3b82f4b43a7288305e9a3e9ea0ff73d02af01a633e9a8edd5580c8223af5ad24",
+      "reviewed": "2026-12-29"
     }
   }
 }

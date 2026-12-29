@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The camera path connects the floor to the wall and lamp. Reversing it explains the flow of light. Additional bounces and more samples solve different problems.",
+      "reason": "The ceiling, floor and underside of the sphere give specific one-, two- and three-hit routes. The text clarifies that the live example is a fresh estimate, distinct from accumulating more paths over time.",
       "version": 1,
-      "fingerprint": "af65cb17a9b2520d01e6aa6db32ccad9819f01a1cdd45d492ec8caec500ca04c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "cb8d3e457e99ede5455ac30681c55323d037e388707df32307de1269a6e7d466",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "PBRT chapter 13 connects Monte Carlo path sampling to the light transport equation. Epic describes progressive accumulation, camera invalidation and denoising in the Path Tracer.",
+      "reason": "Physically Based Rendering’s surface transport chapter connects Monte Carlo integration with path tracing. Epic’s Path Tracer documents the separate bounce limit and samples per pixel controls. The box counts surface hits.",
       "version": 1,
-      "fingerprint": "7e6ad222712b969b0a84717a04fa3c514b8ebfbfb8964d79b3fc25ec53e17f52",
-      "reviewed": "2026-12-27"
+      "fingerprint": "060663cc80fb2f517ff7cd887dc471a3a1da8db8672eb094ee89829e21d0feee",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "902c7753d44df790b997a1915f16821bd1b10621a6fcf57b748bca2429440fc5",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 24 paths, allowing five hits instead of two brightened the underside of the sphere and exposed colored returns on the walls. The question separates permitted routes from noise reduction in the diffuse box.",
+      "version": 1,
+      "fingerprint": "a5115192f95cff61ba2f69963991bfdadb287537464e0effa04416ca11055600",
+      "reviewed": "2026-12-29"
     }
   }
 }

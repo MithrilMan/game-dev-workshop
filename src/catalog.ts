@@ -1,13 +1,8 @@
 import { galleryPath, gallery } from './evolution/scenes'
 import { learningPath, learningPages, learnPage } from './learning'
-import { lessons } from './labs/registry'
-import { findExperiment } from './temple/experiments'
-import { scenes } from './worlds/lessons'
-import { surfaces } from './surfaces'
 import { comparisons, comparisonPath } from './comparisons'
 import data from './generated.json'
 import sources from '../content/sources.json'
-import { demos } from './demos'
 
 export const { groups, entries, base, siteOrigin } = data
 export const repo = 'https://github.com/MithrilMan/game-dev-workshop'
@@ -21,13 +16,8 @@ export type Term = (typeof entries)[number]
 export const termJSON = (entry: Term) => base + '/api' + entry.path.slice(base.length, -1) + '.json'
 export const term = (id: number) => entries[id - 1]
 const examples = [112, 219, 197, 83, 172]
-export const interactive = [
-  ...examples,
-  ...entries
-    .filter((t) => lessons[t.id] || demos[t.id] || surfaces[t.id] || scenes[t.id] || findExperiment(t.id))
-    .map((t) => t.id)
-    .filter((n) => !examples.includes(n)),
-].map(term)
+// The publisher requires a live comparison on every entry.
+export const interactive = [...examples.map(term), ...entries.filter((t) => !examples.includes(t.id))]
 export const indexPath = base + '/browse/',
   agentsPath = base + '/agents/',
   studioPath = base + '/studio/',

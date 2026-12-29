@@ -25,6 +25,12 @@ This repository is a public, English-language visual wiki for people learning ga
 - Each article must mount a live example in `#playground`. Register focused studies in `src/labs/` by stable ID. Keep renderers lazy, give each control an observable consequence and describe any simplifications. Inspect the result in the article and in `/studio/#lesson=<id>`. Check both control extremes, shared settings, keyboard use and fallbacks. Use `primaryStudy(id)` for the focused example, including older scenes and material pairs. Preserve its URL key. Record `study` evidence for that example or `engine` evidence for a temple pass. Keep any secondary exercise under `interaction`.
 - For a studio experiment, inspect the real output with the camera, comparison and isolated signal. Check that controls change pixels, explain their limitations, exercise the offline deep link and keep a usable lesson when WebGL is unavailable.
 
+### Reviewing encyclopedia comparisons
+
+- For each stable ID, compare the actual chapter with the primary example in the article and in the studio. Use `articleTemple` and `special` from `src/practice/modes.ts` to resolve exceptions before consulting the historical temple registry. Keep the optional Effect lab and Learn course distinct.
+- Write the two setups, observation and transfer question in `src/practice/`. Change one variable at a time. Check the named feature in both frames, the units and extremes, both answer explanations, and the settings exported in `practice.presets`. Avoid a comparison that only works by reading a label. If neither preset demonstrates the claim, fix the renderer or replace the example.
+- Record an independent `practice` decision with the specific change seen and the invariant. Revisit `explanation` and `sources` after chapter edits. Record implementation checks under `study` or `engine` when applicable. Never promote reviews from automated checks alone.
+
 ### Reviewing focused studies
 
 - Predict which feature will change and what should stay fixed. Compare the rendered default with both ends of each control. Check a meaningful intermediate state for cycles, switches and coupled controls. A periodic control can have identical endpoint images.

@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The wind diagram distinguishes bend weight from gust phase. A marked field and tall reed show why rigid offsets cause sliding or stretch.",
+      "reason": "The diagram uses Wind strength for the frozen gust while the reed example separates phase and amplitude. Fixed roots, neighboring tips and a stretched reed make each choice visible.",
       "version": 1,
-      "fingerprint": "5c89aba390ff82eb4ec0df0dde2f3a9d522c17c4e61a54df48111623998587da",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4fed34717a907c9bc259f911d8d54347f8632af644d6091b4c3706ab977fb8af",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems chapter 7 distinguishes upper vertices from fixed lower ones using texture coordinates. Epic's Pivot Painter 2.0 adds motion inheritance along parent and child branches.",
+      "reason": "GPU Gems chapter 7 drives upper vertices using time and position. Epic’s World Position Offset and Pivot Painter explain vertex displacement and parent transforms. SpeedTree discusses canopy motion and shadow changes.",
       "version": 1,
-      "fingerprint": "40ffc3b264eec5c85ac78d86affa2433a69d339d1153d5751d58b43a63c5f67a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d6463a6b50b52bae301de168a959e83fd4da715f9fa4522e227e8b6089a8eab8",
+      "reviewed": "2026-12-29"
     },
     "study": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "fa4e03c090f09134f75f27ccb95a4af8b37e7630b2aeb49a01bd3ca79afc7e0b",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 95% bend the middle arrow reversed between 90° and 270° and reed tips leaned in patches over stationary roots. The question separates height weighting from a uniform shift.",
+      "version": 1,
+      "fingerprint": "320450b1ea6e929fcca573f373e2e4ed4002bfdc497746659c3d64e12d628f5a",
+      "reviewed": "2026-12-29"
     }
   }
 }

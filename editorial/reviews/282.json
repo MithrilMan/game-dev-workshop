@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Following a railing from receiver to shadow page explains sparse allocation. Camera movement and a waving flag distinguish newly requested pages from invalidated ones.",
+      "reason": "The diagram counts pages touched by a footprint while the live model allocates a fixed budget. The railing and flag distinguish a new request from invalidation.",
       "version": 1,
-      "fingerprint": "7e41972d0ceb012bde6c3062b6bbddccabe68d13a48cd501ba59c3abe5f60606",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d7c6cc38feb06a9c46a02f9eb912bb91afa6e6f73941bf22704483908ac07ba3",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Virtual Shadow Maps overview describes page allocation, clipmaps and reuse between frames. Movable Light Mobility provides the context for changing lights and alternative shadow techniques.",
+      "reason": "Epic’s Virtual Shadow Maps guide describes pages and directional clipmaps. Movable Light Mobility relates the method to dynamic shadows and other available paths.",
       "version": 1,
-      "fingerprint": "ae8740a9298139096514fc3bfebd2a2bcd91f23215477e65728636b52a632d83",
-      "reviewed": "2026-12-27"
+      "fingerprint": "76517c60a182ff5eae1eb532e0247b97609555b2af6b7176e728c0eaf69d044b",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The receiver moves across a fixed stepped boundary. Increasing budget fills slate pages with lit gold and dark occluded samples. The display models page demand with a prescribed edge, not measured light depths.",
+      "reason": "One page exposes a small portion of the grid. Sixteen show the full stepped shadow. Moving the receiver shifts the resident region while the edge remains fixed where pages overlap. The boundary comes from a curve.",
       "version": 2,
-      "fingerprint": "bb6463ca1c0cbc6479a17e1ab3ace7cf55e9fd980423aae28fc441b7af6e8bdd",
-      "reviewed": "2026-12-27"
+      "fingerprint": "2fdb44280964c5ebf8b22a6cb68f9d02f8f7ea70e2ebb2c7d035c186654e1dab",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At the same gold receiver, four pages reveal a central fragment of the edge. Sixteen expose its continuation across the grid. Blank slate tiles represent missing pages.",
+      "version": 1,
+      "fingerprint": "dac9c0d230e54948de01e6fa2288a0be79e851aba206fea34547038e10a16382",
+      "reviewed": "2026-12-29"
     }
   }
 }

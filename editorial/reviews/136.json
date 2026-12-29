@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "a96633ac84796460b6dd4824b1978424685909acf1c72b753aee46c152dbaf81",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Extending the same 96 rays from 65 to 200 cm produces 11 sphere hits from none. The nearest point is beyond the short radius regardless of sampling density.",
+      "version": 1,
+      "fingerprint": "bb139132e11715154fe3b7a73a287c53da669600282277369adc2c4760996b23",
+      "reviewed": "2026-12-29"
     }
   }
 }

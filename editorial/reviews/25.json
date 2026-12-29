@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "4b1e3f23c71e675c9d5bd955f7b704d70255af2e712d10c4b2a174da62d79b11",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "End support loops square the shoulders of the rounded block while both views report 14 control quads and 896 refined quads. This isolates placement from refinement.",
+      "version": 1,
+      "fingerprint": "9d5a95a340889a82f643e3f6ee592b10e57e60577ccfba3f0f412d12759238b4",
+      "reviewed": "2026-12-29"
     }
   }
 }

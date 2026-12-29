@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "5f5bd89dfaaacaca43f815812a0e9ee5180fe93da90618e0c241fac1bbc448c2",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At column 3 the same four requests initially showed only 10, then 10, 11, 17 and 18. The question separates page demand from residency. Flat missing tiles omit streaming time.",
+      "version": 1,
+      "fingerprint": "e16be71e61df0e21e8201aacb56c061fa996188a30fd8944473f357b5ffb69dd",
+      "reviewed": "2026-12-29"
     }
   }
 }

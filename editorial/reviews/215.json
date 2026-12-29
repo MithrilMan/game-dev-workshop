@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At low erosion the bank stays continuous. At full erosion it separates into wisps. Removing self-shadow brightens the undersides without changing those gaps. Three probes toward the sun approximate shadow per occupied step and omit multiple scattering.",
+      "reason": "Full erosion separates the silhouette into wisps. Removing self-shadow at the default erosion preserves the silhouette yet flattens the lit interior. Only three sun probes are taken per occupied step.",
       "version": 2,
-      "fingerprint": "6747dfe3fc927f51a93711cb055fda46211a2011c30458e2a747b3d41f3d8b64",
-      "reviewed": "2026-12-27"
+      "fingerprint": "079c9d72211c5775b5f487f70dbf8bd5357709104f7ba3ed52dc47814fd23a02",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The underside of the white strip breaks into shaded lobes at high self-shadow. The cloud boundary stays put, distinguishing light sampling from erosion.",
+      "version": 1,
+      "fingerprint": "0d4703aa25a3c43e8a6620fd0a4012a9e9ad65579a6fed6f9b506dea0950b6d4",
+      "reviewed": "2026-12-29"
     }
   }
 }

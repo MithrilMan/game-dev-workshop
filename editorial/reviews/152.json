@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The wrist follows the synthetic gold samples from the low reach to the high reach. At 100% arm scale the cyan wrist hits the marker at both ends. At 65% it falls short and at 135% it overshoots, despite matching segment directions.",
+      "reason": "The first and last generated samples move the hand from low to overhead. At sample 11 both scale extremes produce 51 cm of error, but the short arm falls inside the target and the long arm reaches past it. These are synthetic markers.",
       "version": 2,
-      "fingerprint": "f2b0372d4baafd7691a99e8e0fc0d782cbd5b1356d930ca02e0c3cd190c74b62",
-      "reviewed": "2026-12-27"
+      "fingerprint": "60c97257bcaf7f35ac5f1c6f697669cd11d35bb490f48875733707a273ceeb7d",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The cyan hand hits the gold marker at sample 17 with matching proportions. Scaling to 65% leaves a 58 cm gap at the same sample, illustrating retargeting on generated data.",
+      "version": 1,
+      "fingerprint": "5307d29e4d2be803f5f99c8da296ab7030f09cf5d0571e3a094d1fc59f83ec39",
+      "reviewed": "2026-12-29"
     }
   }
 }

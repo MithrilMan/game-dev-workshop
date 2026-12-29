@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The sword experiment separates blur strength from plane selection. A moving subject explains how focus targeting influences gameplay.",
+      "reason": "The blade separates changing focus from narrowing the opening. The chapter distinguishes the live depth gather from three fixed renders and explains foreground leaks.",
       "version": 1,
-      "fingerprint": "8a2fe12dd6e3cc332aa180d61d956d5f79e26668bcf774d07a0dbcd7387bea4b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "334a137d537f03bad0f82a899858b72f6b3cee6c652e09d45e2e77259a75a612",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Cinematic DOF discussion of subject focus and diaphragm settings complements the Post Process depth-of-field overview. Together they distinguish focal distance, out-of-focus regions and the appearance of blur.",
+      "reason": "Epic’s depth-of-field overview relates blur to subject distance. Cinematic Depth of Field separates the focus distance, aperture and focal length used in the blade test.",
       "version": 1,
-      "fingerprint": "88d2eea6101096d4cd170ad50333565e8640da382dbd0721ebf7989abccb14e2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "da27237d1f706656d0b6f27025c28a801bb261ddfc556217d4b574c9b83838c4",
+      "reviewed": "2026-12-29"
     },
     "engine": {
       "status": "verified",
@@ -36,6 +36,20 @@
       "version": 2,
       "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "With the same 37 degree field of view, opening the aperture softened the distant stones while the sword stayed sharp. Moving focus to 17 m blurred the blade instead. The single-depth gather can bleed at its edges.",
+      "version": 1,
+      "fingerprint": "551191b897bb70e268d47ffa298ee7d4414f264f06ed87fdcce77d43273cd7eb",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 7.3 m the blade is dark. At 15 m it turns teal while the far courtyard has the smallest blur. Fixed aperture and framing isolate the depth signal.",
+      "version": 1,
+      "fingerprint": "f938dd8e98a10d2f9ea470f954fabed3338d31709892c74e7ff514cdca9cbf3c",
+      "reviewed": "2026-12-29"
     }
   }
 }

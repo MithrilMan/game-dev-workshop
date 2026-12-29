@@ -1,12 +1,14 @@
 ## Keep the visible surface, light it later
 
-In the first stage the renderer records properties of the nearest opaque surface, such as a direction, a base color and roughness. Later lighting passes read those records. A lamp illuminating a small part of a city can then evaluate its contribution only where its influence matters.
+Turn a light across an engraved door. The bright edges of the lettering change sides while the carving itself stays put. A deferred renderer separates those two kinds of information. First it records properties of the nearest opaque surface, such as a surface normal, a base color and roughness. Later lighting passes read those records. A lamp illuminating a small part of a city can then evaluate its contribution only where its influence matters.
 
 The stored layout is a contract. A material that needs special information may require extra storage or a separate pass. Transparent layers pose a particular problem because several surfaces contribute through the same pixel. A single record describing the nearest surface cannot represent that stack.
 
 ## Turn a torch without redrawing the engraving
 
-Picture an engraved stone door filling the image. One part of the geometry pass reads a texture to work out the tiny changes in surface direction around the carved letters. Those directions can be stored in a geometry buffer alongside the base color. A later lighting pass reads them to determine which edge of each letter faces the torch.
+In the hemisphere study, set Light passes to one and move Lamp offset. The color pattern on the left encodes surface directions. One lighting shader reads that pattern on the right, looping over the requested lights. It models data reuse with a single texture.
+
+Now picture the door filling the image. One part of the geometry pass reads a texture to work out the tiny changes in surface direction around the carved letters. Those directions can be stored in a geometry buffer alongside the base color. A later lighting pass reads them to determine which edge of each letter faces the torch.
 
 Move the torch from left to right with the door and camera fixed. The recorded surface directions still describe the same carving, but the bright side of each letter changes. Within one frame several torches can use those same records. The geometry stage will generally run again on the next frame to account for a changing view.
 

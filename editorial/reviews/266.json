@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The railing and smoke example explains the role and cost of a reactive mask. A fixed-output comparison distinguishes spatial reconstruction, temporal reuse and generated frames.",
+      "reason": "The wall and smoke can share inadequate motion data. The exhaust example identifies exactly which stale contribution the illustrative mask reduces.",
       "version": 1,
-      "fingerprint": "6394ff97417d4dee6ca6ca538822ae8fa6b0b2980ba95dcae7d8bc944f4f821a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "608387a9d380671c079c41fe94cfee3a1cdd3d1d1ed46c74243ee1f125d7b8b1",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "AMD’s FSR 2 Reactive Mask section explains how current samples can gain influence on alpha-blended surfaces. The separate FSR Upscaling overview provides family context. The mask discussion is scoped to supporting integrations.",
+      "reason": "AMD’s FSR 2 Reactive mask entry names particles lacking suitable depth or motion data. The FSR Upscaling overview places this input within the broader family.",
       "version": 1,
-      "fingerprint": "adcfa2ee21ecaa681d7363e5ef26a5ecf7525fe41914817cb8431a63c7306cf3",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4a4a14d5323cc4eb65e1e1cce5ddb78a20224270d051da22060d749125e53ea7",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The left pane retains the old blue plume. Rejection removes it on the right and strengthens the current exhaust without moving the bumper. The mask is procedural and no FSR library runs.",
+      "reason": "Low source width turns exhaust into coarse blue squares. The mask at zero retains the earlier glow in both views. Maximum response favors the centered plume on the right without shifting the car. This isolates a temporal FSR input.",
       "version": 2,
-      "fingerprint": "a6f9705e180bc5217c96eaaaf45bee6fbcea919992205c850be7a4ddcd74eeb0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "10113311221bb30274ed788c29c0805af580caf9a9675ca4267fcf9c04357cd8",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At the same width, maximum reactivity removes the old cyan patch from the right and concentrates the plume under the bumper. The left retains the old position.",
+      "version": 1,
+      "fingerprint": "29072c74140e145ee34234f167c672274321dfe44d1d4ad485a37f8322cb1f3e",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Connects the separation control with a tilted card and explains how a two-stage blocker estimate can fail under overlapping shadows.",
+      "reason": "The ladder establishes contact as the visual clue. The two-card overlap shows a failure of a single blocker estimate, distinct from the disk’s direct emitter sampling.",
       "version": 1,
-      "fingerprint": "f1656d83ceb1f7d91fa7b047fb1a73667a17710a5efe2165174bdda4c480e59a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3d5e1bac6acecc88e029400f87e26a141e4bca0146bc00c5464a997af7a3b7b8",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s SMRT section directly links receiver separation and contact hardening. Distance Field Soft Shadows explains the influence of light radius. GPU Gems 3 chapter 8 discusses filtered approximations.",
+      "reason": "GPU Gems 3 chapter 8 describes the PCSS blocker search, penumbra estimate and filtering. Epic’s Distance Field Soft Shadows connects source radius to contact softness. The study instead counts 64 lamp positions.",
       "version": 1,
-      "fingerprint": "0c7c327745d1b5710f9749be3156a273ab64ecdc2bb6cd0bb847ad6a580f5a2f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9b53924276f774ad6b1ea038b5f0f922891144300e5b6558a36ffee4769525b7",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "bbd695a12f1806db0e52120e7ee89dbdc670ceb390588e55aac455aeaef1b9c8",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At contact the lower disk is solid and the projected edge lines meet. Raising the disk 110 cm under the same 2 m light eliminates the core and gives a 2.44 m spread in the sampled model.",
+      "version": 1,
+      "fingerprint": "328b13000e46efa0c1ddadac772d93fbcffaaba7bb1d83c4193fb7f311c7e7c8",
+      "reviewed": "2026-12-29"
     }
   }
 }

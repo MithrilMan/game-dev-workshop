@@ -39,10 +39,24 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Orbiting exposes the fixed gameplay ray through the pier. The central pier fades at 49 cm but returns to opaque at 50 cm even with a shoulder hidden. At center, changing fade from zero to full reveals the runner. Opacity is per overlapping face.",
+      "reason": "Both position endpoints clear the center sight and restore all piers. At the default position opacity ranges from fully opaque to zero on the central pier only. A 49 to 50 cm crossing still leaves a shoulder hidden by the center-only test.",
       "version": 2,
-      "fingerprint": "1a6bd734989fc128cdc06e36d6752bab27d303986f02aab8a5a42a4bf2e98547",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7249f545e7b4fc1fa69def2deb9ac8ea41a180af212fc9c65aeb69d53a0b8238",
+      "reviewed": "2026-12-29"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "At runner X zero the central pier changed from opaque to 15 percent per face. At 58 cm the center cleared and opacity reset although a shoulder remained covered. Camera fading does not grant sight.",
+      "version": 1,
+      "fingerprint": "9b9e709182a48c09d508e36354bab73a5ffd00579e52e2526fc2c2731f9f0ac6",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 49 cm the central pier fades to 5% opacity per face. At 50 cm it becomes opaque and covers a shoulder. The center ray alone determines the trigger.",
+      "version": 1,
+      "fingerprint": "5c09af60961f9b16ca5a0251a1322c86e1ce3729a3ede2710fbb327b9abb09ab",
+      "reviewed": "2026-12-29"
     }
   }
 }

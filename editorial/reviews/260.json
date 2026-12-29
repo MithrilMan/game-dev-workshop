@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "With one sample both staircases match. Extra sample points add intermediate coverage only on the right. Tilting the edge moves the partial cells on the fixed grid.",
+      "reason": "Tilting the edge changes a shallow staircase to a steep one. A single position matches the reference and eight create several intermediate colors on the right. The shader evaluates a synthetic pattern in a 27-cell grid.",
       "version": 2,
-      "fingerprint": "0305119dfb1590040d59d5a4852440c311c1a2448ffe5011770c8b3ecb06cb10",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5e70f933b67b1770479dcd566a61dba9524e39ab87997d36736e9531d9012ab7",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "One center test matches across both halves. Eight positions give the right grid intermediate edge squares while the diagonal angle and interior colors stay fixed.",
+      "version": 1,
+      "fingerprint": "479026f5247ad87ae9372a86c8bae5f7978212674d47481438956ee170c96a1b",
+      "reviewed": "2026-12-29"
     }
   }
 }

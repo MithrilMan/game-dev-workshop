@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "e05790752e874da94d0614b599a92c71b4ff520bbfee8af7a9528cb327ec9b23",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At fixed spray offset, 1 cm gave a hard circular cut on both stones. At 105 cm spray faded over a broader part of each rock. The question uses the gap along view rays.",
+      "version": 1,
+      "fingerprint": "0790e5fdc40201cc100d7a07bf1f9a72ad9eee132216f0828b8c0391a3a4521f",
+      "reviewed": "2026-12-29"
     }
   }
 }

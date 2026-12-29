@@ -8,7 +8,7 @@ When the camera crosses the threshold, the mist should remain in the room. A scr
 
 Draw a circle on paper and pass a ruler through its center. Mark the length inside the circle. Now slide the ruler towards the rim. The segment gets shorter even though the circle itself has stayed the same size. A view through a spherical fog volume works much the same way. A ray grazing the rim encounters very little mist even with uniform density inside.
 
-Increase Volume radius in the diagram and watch where the bank begins to overlap the crate. In a three-dimensional scene that overlap needs another question. Is the visible face of the crate in front of the bank, inside it or beyond it? The mist behind an opaque face cannot veil that face.
+Increase Volume radius in the diagram and follow the spreading edge from the crate toward the tree trunks. In a three-dimensional scene that overlap needs another question. Is the visible face of the crate in front of the bank, inside it or beyond it? The mist behind an opaque face cannot veil that face.
 
 ## The fence outside the cave
 

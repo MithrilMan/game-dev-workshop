@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Increasing the red interval replaces yellow and blue on the mapped sphere. The left shading and grayscale strip stay fixed, isolating the lookup.",
+      "version": 1,
+      "fingerprint": "01d381fe500c09eeaae3f13344c1a8758005b37aeb6751c7c693a8bbbe5669c7",
+      "reviewed": "2026-12-29"
     }
   }
 }

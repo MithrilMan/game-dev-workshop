@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The cloud-gap example explains the need for alternating visible shadow and light. A moving pillar and cropped sun distinguish perspective from a screen treatment.",
+      "reason": "The text distinguishes nearly parallel sunlight seen in perspective from genuinely diverging paths under the slotted roof. Moving the source explains the shifting gaps, and the pillar and off-screen tests expose limits of radial image effects.",
       "version": 1,
-      "fingerprint": "f781afc14621c9512cce80f4969f0e7885229814b2763282faa8b2c40c9eb7af",
-      "reviewed": "2026-12-27"
+      "fingerprint": "da001271983ee355f9423676120b7c2a68a3537c2051de98423b211c0c92c59a",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems 3 explains the post-process origin of radial shafts. Epic distinguishes light shaft occlusion from bloom and shows shadowed volumetric fog, supporting the comparison of screen and volume methods.",
+      "reason": "GPU Gems 3 describes radial sampling toward an image-space source. Epic’s light shaft and volumetric fog documentation distinguishes image-based effects from scattering and shadowing inside a volume.",
       "version": 1,
-      "fingerprint": "871321145064024543a380b9e222066440e3630c8f62e270f4f4ee480d54a815",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8010b017dd9e7a6f72aa733fc0c46bc065590d2699d6b0fec6b09a2baf0b5d4b",
+      "reviewed": "2026-12-29"
     },
     "interaction": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "With 4% gaps little light reaches the lower scene. Widening them produces broad lit columns and floor stripes. Moving the emitter to the opposite side reverses the fan while the openings stay fixed. The nearby source deliberately exaggerates divergence.",
+      "reason": "A 4% opening leaves hairline beams and an 80% opening floods most of the view. Moving the source reverses the slant through the same apertures. The bounded model uses 24 visibility tests per ray.",
       "version": 2,
-      "fingerprint": "019fd2c6c2515ef1d35d84bc274d11c18693f01b23757c51d636da24e937b3db",
-      "reviewed": "2026-12-27"
+      "fingerprint": "623e254a23627c4bd046b01628c89ae444acbb372e5a689b6e54f1c79e84c2cb",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Narrow illuminated lines become broad wedges between dark strips when the apertures open. Their divergence is real for this nearby emitter, unlike the perspective fan of sunlight.",
+      "version": 1,
+      "fingerprint": "c709e6c98706818f9a649a7c43aa514442ee951851c2b1e09fd788abe3aaf05c",
+      "reviewed": "2026-12-29"
     }
   }
 }

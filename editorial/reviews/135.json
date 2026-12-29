@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Explains cosine weighting via an inclined paving stone and distinguishes the reference integral from incomplete screen evidence.",
+      "reason": "The revised drawing instructions locate the single gold horizon and compare long vertical cyan spokes with grazing ones. The tilted paving stone and obscured railing distinguish cosine weighting from missing depth.",
       "version": 1,
-      "fingerprint": "9cd49b2ea3aad53d71fe4c90b1c16022bdb220202d43065c2d86a06026f609f3",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d540d8e20b2f8f0e2b45c6b423f1cd89691535cd42c20425903028d4fcba8f8d",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Intel’s XeGTAO implementation discusses hemisphere slices, horizon cosines and temporal sampling. LearnOpenGL introduces the depth-buffer constraints shared by screen-space techniques.",
+      "reason": "Intel’s XeGTAO implementation describes hemisphere slices, horizon handling and the assumptions of single-layer depth. LearnOpenGL’s SSAO tutorial gives the depth-sampling background. The weighted spokes teach one slice only.",
       "version": 1,
-      "fingerprint": "7077ffc70dfe73a21130ef8be852748938ae9825c0708789d6d33c82d9f135b6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6c68b7758ead5eeabb59a258024b3c4b75f0ce951619aac627fec7e0faa318a2",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "2b1f9d11e5a171c41767db48f601631eeb2e6f02f4b7d962e54b86148ec3c7ad",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The white normal turns toward the unchanged wall at 102 cm. Long dotted spokes replace open spokes and the weighted fraction falls from 100% to 46% for this slice.",
+      "version": 1,
+      "fingerprint": "d6ac3d2c19cf4abd9dc9a359f1664977bd8a87f86766e2c9c7f19e12e4a06526",
+      "reviewed": "2026-12-29"
     }
   }
 }

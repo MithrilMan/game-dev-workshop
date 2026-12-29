@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Connects the grid’s returning dots to a displacement field and uses a width-speed calculation to distinguish visual and gameplay timing.",
+      "reason": "A dot two rows above center lies within the diagram’s sweep. The one-way illustrative shift is distinguished from the two-sided temple offset and its zero crossing.",
       "version": 1,
-      "fingerprint": "21ea6c39cb1ede15b782f434ca23ed132b3c5ca849d8a28e9acedc2d0867927b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7b5af7bd5a7035285642f2de772091235fd469de62909fd882a9c9fba613a04c",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Apple’s WWDC24 Ripple shader computes arrival time from distance, then offsets samples radially with decay. VFXDoc explains radial coordinates. The chapter distinguishes the effect from gameplay forces.",
+      "reason": "Apple’s WWDC ripple displaces texture positions using a decaying wave. VFXDoc explains distorted lookups. The local temple uses an antisymmetric radial pulse with a zero at its radius.",
       "version": 1,
-      "fingerprint": "ea63474ba880f8107d68c9dc9801937de6684539016f8c776ad2484852298b4b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "22aa0679e19a59536eb5009e7d991e83b1093736d3437dd0f361ebcdd195a315",
+      "reviewed": "2026-12-29"
     },
     "engine": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "dbef547b30ce2380ec254d5b654f026210f965c92c673e4552ab983673da79af",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The band at radius 0.15 bends the blade. At 0.45 the blade straightens while masonry warps, keeping displacement at 35 px. This is a moving region of screen distortion.",
+      "version": 1,
+      "fingerprint": "61948010209a6f704ebdfa537839d7838c08d8bff46e6376dfa7d7d851056528",
+      "reviewed": "2026-12-29"
     }
   }
 }

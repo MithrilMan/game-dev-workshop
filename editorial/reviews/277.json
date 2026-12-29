@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "cba0196466cc572e1becb79771205f8b0a71b51f790f1baa15cd803e2c45db3e",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The two edge columns expand to a field of 84 crystals at the same angle. Both readouts report one crystal draw. The separate base is outside that count.",
+      "version": 1,
+      "fingerprint": "8b772a8a97f42897d567ea27d072699e3a85f4cc2d32bd6a2704daf4de5b281d",
+      "reviewed": "2026-12-29"
     }
   }
 }

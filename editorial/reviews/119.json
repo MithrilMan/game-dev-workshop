@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "7e9ce5e41b2b388c3eedd907e54e84e1d266dc684fa85cacd46e6f97b1226a9a",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 74% reflectance, two arrows led from the first patch to a second return at 44% energy. The calculation compounds a fixed transfer factor without solving geometry.",
+      "version": 1,
+      "fingerprint": "1f015e1b54440134d2a62f6845f7fd7d28cb560ea46f076abf61d07ec636374b",
+      "reviewed": "2026-12-29"
     }
   }
 }

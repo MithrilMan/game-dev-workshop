@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A catchlight size experiment connects recognition to pupil coverage. A blinking eye separates decorative sparkle from a surface highlight.",
+      "reason": "Glint height in the drawing moves the accent, while Star shape changes its profile in the live comparison. Reducing the portrait to inventory size tests whether that profile can still be read.",
       "version": 1,
-      "fingerprint": "fe68f46557a3da04416956c9dcbda4dfc1cc187d615dc91e26af7f6e356d78ca",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f5caf26b6339a4ee0e4ee1c9e460d9a2c308446a6f49ac021dcf0ecb2297c389",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Tanaka and colleagues describe changing highlight control points with light and view direction for hair. The eye is an analogous design exercise, with Valve supplying the gameplay-distance check.",
+      "reason": "Tanaka and colleagues describe controlling highlight shape and placement on hair. Blender documents converting shading to color for further processing, and Valve supplies the gameplay-scale readability context.",
       "version": 1,
-      "fingerprint": "2e203fbfdd3a55d7daf364c4a652961f422471d384ac5b459684934d81290f12",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4b962c3e4ccf099e892287f47fce779278227cfc73e054024d4190a16f413417",
+      "reviewed": "2026-12-29"
     },
     "study": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "60328ee42678535c78b8a84da8b7c4612e7b1cded4342ada30e0c2ebd62cb642",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The right eye gains four sharp points around the same highlight center. The left eye retains a round soft halo at both settings.",
+      "version": 1,
+      "fingerprint": "44517f3953517c426d16ef8a8ee0eae6c290674a79a27c410d7216d9cf8d7663",
+      "reviewed": "2026-12-29"
     }
   }
 }

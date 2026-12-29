@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "With the unturned mask, increasing frequency divides the same footprint into narrower light bands. Opposite mask turns reverse their slope across the projecting buttresses. The preview rotates with the spotlight texture. No grate casts shadows.",
+      "reason": "Two repeats cast broad bars and fourteen narrow them on the same projecting stones. Opposite turns reverse the incline in the preview and on the wall. The spotlight uses a mask without real grate shadows.",
       "version": 2,
-      "fingerprint": "ca92db0b508a8984012e981a9c65eef894bd7b5c828ef3b8af67bc28bf041c56",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c89f696dde751847b80e4f06bc97601d7b442d1ff90cd09780939695e7345e94",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The preview and projected stripes reverse their slant together between −45° and +45°. Buttresses stay fixed. A six-repeat spotlight texture supplies the pattern.",
+      "version": 1,
+      "fingerprint": "48467d7a50bacbcd778a6e75fc56bea039dc69aa1718d8362ed404e677a36689",
+      "reviewed": "2026-12-29"
     }
   }
 }

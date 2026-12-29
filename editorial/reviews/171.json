@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "5959620a4820c2a55cc00aff19c298ee31ce4331a37a04e13f1c80060ba771ea",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "In the isolated selection, the red cloth visible at zero threshold vanishes at two while the bright cyan gems remain. No temple stone enters either source image.",
+      "version": 1,
+      "fingerprint": "00f8441147f52856e84ae7744088486dc25c4e38bfef980d181aa4d4efe47520",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "An explicit four-meter bay calculation links repeat dimensions to interchangeable pieces. The arch exercise tests collision and repeated visual rhythms.",
+      "reason": "A two-meter bay within an eight-meter facade distinguishes the opening from the full frame. Rotated pivots, collision lips and a landmark arch cover different failure modes.",
       "version": 1,
-      "fingerprint": "02f566210b8fa73fc89f8f47cf9bda6dc76e40e69a5e68c8ac8af24d9a238e95",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a33ff39ad665a08937dd78d0db8fe29779084a839b7f1f57a5623c1b42e44594",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's Grid Snapping and Pivot Points sections explain how actors align with tiles. Polycount's modular examples and the KitBash3D production overview put those placement decisions in a reusable kit.",
+      "reason": "Epic’s Grid Snapping and Pivot Points sections describe actor placement and rotation. Polycount indexes modular production examples and KitBash3D shows kit development. The facade dimensions are illustrative.",
       "version": 1,
-      "fingerprint": "86c4752237ed9e6fb48eeb2186d287f61e6b21b680796017e0c26f05997d6c34",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1790147a3a89e558828fe0f1da7a8f2e70db774b33064aaa1d03b4144314d952",
+      "reviewed": "2026-12-29"
     },
     "interaction": {
       "status": "verified",
@@ -43,6 +43,20 @@
       "version": 2,
       "fingerprint": "14eb53b272749388ae98a34613f7aaafb5ae0a095c75127c93b16d3b85588a9c",
       "reviewed": "2026-12-27"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "Door positions one and two both placed the first entrance on three bays. Position four centered it on three and seven bays while preserving the joints. The forest challenge budgets draw submissions separately.",
+      "version": 1,
+      "fingerprint": "de9ce3c7cbe93d5b339b5d0192ba09f04a206eefe790644230c70c6b7cbad506",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With five bays, the arch and steps moved from bay 1 to 3 without disturbing the parapet or towers. The width question addresses the outer joints on this straight wall.",
+      "version": 1,
+      "fingerprint": "84303b27288c74f8cb442af4e34e9662a4e3e30a79008e05185dfff15a70483a",
+      "reviewed": "2026-12-29"
     }
   }
 }

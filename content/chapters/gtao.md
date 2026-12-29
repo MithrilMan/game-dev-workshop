@@ -6,7 +6,7 @@ GTAO estimates horizon angles in slices through the depth image and integrates a
 
 ## Cut a hemisphere like an orange
 
-Take a thin vertical slice through the imaginary dome above a paving stone. The blockers on either side leave part of the arc open. In the diagram, follow the orange directions until they stop. Then find the longest open segment pointing straight up from the stone. Its length illustrates how strongly this direction contributes.
+Take a thin vertical slice through the imaginary dome above a paving stone. The blockers on either side leave part of the arc open. In the first panel follow the gold line from the white floor point to the top of the wall. It divides the open directions from those the wall hides. In the second panel look for the long cyan spoke pointing straight up. Compare its length with the short spokes almost parallel to the floor. Their lengths illustrate how strongly each direction contributes.
 
 A patch of sky seen straight above the stone illuminates more of its projected area than an equally bright patch near the horizon. The calculation integrates the open part of the slice with this angular weighting. Repeating the operation in rotated slices estimates the full diffuse response. A stone tilted towards an opening can therefore receive more light without changing the size of the opening.
 

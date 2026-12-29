@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "654016907b08265eb703c6f04a7316d10f6bda926df2c9914a7a6fe15b5906fe",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Sixteen encoded normals collapse the flower to blocks. The 6400-sample bake restores petal highlights without displacing the receiver.",
+      "version": 1,
+      "fingerprint": "0fde61234882f0279f4d0a52992ce4d667b02d8c82f0e1f07bb9da95067bcd07",
+      "reviewed": "2026-12-29"
     }
   }
 }

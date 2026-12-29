@@ -39,10 +39,10 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At zero gain the treetop silhouettes stay sharp in front of the sun. At high gain the streaks fan out from whichever side holds the sun and smear across foreground trees. This comes from radial sampling of the screen mask without world depth.",
+      "reason": "With zero gain the trees stayed crisp in front of the disk. At full gain a dark wedge tracked a treetop as the sun crossed the screen. The 32 samples have no depth input.",
       "version": 2,
-      "fingerprint": "45306db740e3cad1ce2ea695d71f4fcba21021d450a0d5f011e2e8ae3faf4b72",
-      "reviewed": "2026-12-27"
+      "fingerprint": "cb4de4b3c5c4d4e3c6e5b35704a6111df5824ea72886aeadf563495a126dde66",
+      "reviewed": "2026-12-29"
     },
     "evolution": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "fa4e03c090f09134f75f27ccb95a4af8b37e7630b2aeb49a01bd3ca79afc7e0b",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Without gain there is only a tree silhouette and a disk. With gain the treetop beside the disk projects a dark radial wedge through the surrounding bright streaks.",
+      "version": 1,
+      "fingerprint": "7790dd33979caa136597ef31dcaa9f95584e7aceee576cca6ab7cac9d7a23b5d",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -14,4 +14,6 @@ Reverse the layers and blue dominates instead. Both pictures leave the same frac
 
 A method that keeps the individual fragments can sort them by depth at each pixel before combining their colors. A dense tangle of hair may generate a very long list in one small region even when most of the picture is empty.
 
-A weighted method can accumulate contributions as they arrive, often favoring nearby fragments, and estimate how much background should remain. Look at the overlap of the two colors in the diagram. A blended intermediate hue may work beautifully for soft smoke. It can be less convincing when the player expects to distinguish which strongly tinted pane is closest.
+A weighted method can accumulate contributions as they arrive, often favoring nearby fragments, and estimate how much background should remain. In the live example, set Cyan opacity to 100% and leave Amber opacity high. The checkerboard disappears from the overlap on both sides, yet the weighted side still contains amber. Multiplying the two transmissions correctly removes the background even when averaging the two pane colors gives the wrong foreground.
+
+Look at the overlap of the two colors in the diagram. A blended intermediate hue may work beautifully for soft smoke. It can be less convincing when the player expects to distinguish which strongly tinted pane is closest.

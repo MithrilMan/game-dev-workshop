@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "489e291e467e2a937b3c5a6fc3fdc736b68e9cff7c840790aa5a0aee5486c032",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Thaw reduced mean snow weight from 56% to 5%, exposing the saddle while leaving the highest cap. The fixed profile supports the local threshold explanation without modeling runoff.",
+      "version": 1,
+      "fingerprint": "d60a3fc418e027b9b8e7f5dfc9c62350725af9743a69ad5dc1e3872fec98d45c",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -1,0 +1,96 @@
+import { lesson } from './curriculum'
+export const tactical = [
+  lesson(
+    198,
+    'Can two scouts see over the same piece of masonry?',
+    'The floor line is a map of the test. Imagine lifting the entire segment from both markers to eye level. At each sampled location a top-down map gives the height of the highest stone. A sample taller than the sight line blocks the view. Raising Eye height lifts both ends together, so this is a horizontal test.',
+    'Try aligning the markers behind an obstruction, then moving the target toward a gap. A bridge exposes the weakness of storing just one height. The deck looks solid all the way to the ground. In a game with archways, a ray against the actual collision geometry may give the intended answer where this map cannot.',
+    [
+      ['Low eyes', [0.45, 0.45, 0.4], 'Scene'],
+      ['Stand tall', [0.45, 0.45, 3.2], 'Scene'],
+      ['Change lane', [0.45, -2.4, 0.4], 'Scene'],
+    ],
+    [
+      'A scout under an arch is wrongly blocked. Will twice as many samples always fix it?',
+      'No, the height map lost the opening',
+      'Yes, the ray will find the gap',
+      'Sampling more often helps with thin obstacles. A single top height cannot encode both the open space and the bridge deck.',
+    ],
+    'Trace the sight lines in the interactive visibility examples and compare their 2D assumptions with the height test here.',
+  ),
+  lesson(
+    199,
+    'What happens when one scout leaves a shared tile?',
+    'The cyan scout stays put. Gold moves. Each scout contributes its own visible cells after range and wall checks. White marks agreement. The team can see the union, meaning any cell seen by either scout. Track one white tile as gold moves away. It should become cyan where the first scout still has sight.',
+    'A game could rebuild the union each tick or count current observers per tile. With a count, two becomes one before it becomes zero. Clearing a moving scout’s old footprint wholesale would briefly blind its teammate. The board answers only who sees a location now. It cannot say whether someone visited yesterday.',
+    [
+      ['Overlap', [-100, 180]],
+      ['Separate posts', [165, 180]],
+      ['Withdraw gold', [165, 0]],
+    ],
+    [
+      'A cell goes from two observers to one. What should happen to an enemy standing there?',
+      'Stay visible',
+      'Disappear until both return',
+      'The team requires at least one current witness. Requiring both would compute an intersection instead of a union.',
+    ],
+    'Find RevealsShroud and inspect which players can receive a unit’s vision.',
+  ),
+  lesson(
+    197,
+    'Should a guard stay visible in a room you remember?',
+    'There are three useful answers for a tile. It can be unknown, explored but out of sight, or visible now. A game can add each new sight mask to a persistent explored mask. It should replace the live mask each update. A floor plan may outlast your visit while an enemy position becomes stale immediately.',
+    'In Isolate, compare the bright current footprint with the gray earlier survey. Scene tints remembered terrain blue. To make comparisons repeatable the temple has one fixed survey. Returning a slider to its starting point restores exactly the old picture. To implement real exploration you would store discoveries per team and decide separately whether to show last known units.',
+    [
+      ['Small patrol', [-3, 2, 1.7], 'Isolate'],
+      ['Leave post', [4, 2, 1.7], 'Isolate'],
+      ['Extend sight', [4, 7, 1.7], 'Isolate'],
+      ['On terrain', [4, 7, 1.7], 'Scene'],
+    ],
+    [
+      'A guard walks away while its room is remembered. Which information may the old survey safely provide?',
+      'The room layout',
+      'The guard’s new position',
+      'Memory can retain terrain that was observed. Updating an unseen guard would leak current information into the map.',
+    ],
+    'Compare currently visible and previously explored areas in the fog of war implementation.',
+  ),
+  lesson(
+    200,
+    'Can a wall hide your own runner without changing what the runner knows?',
+    'Picture a camera behind a pier. A line from that camera to the runner crosses the pier, even though the runner can see straight down the street. A camera system can fade that intervening surface. The runner’s collision and sight tests can continue to use a solid wall.',
+    'Drag the runner out from behind the center pier a little at a time. The fade turns off when the center clears, even if a shoulder is covered. Rotating this preview examines the model from outside. It leaves the gameplay ray fixed. A production camera might test several body points and ease the change to avoid a sudden flash.',
+    [
+      ['Hidden', [0, 0]],
+      ['Fade pier', [0, 85]],
+      ['Clear center', [58, 85]],
+      ['Next pier', [176, 85]],
+    ],
+    [
+      'The player sees through a faded wall. Should an enemy behind it become targetable?',
+      'Only if gameplay rules already allow it',
+      'Yes, the wall became transparent',
+      'The fade addresses a camera obstruction. Reusing its opacity as a targeting test would change the rules when the camera moves.',
+    ],
+    'Inspect how the camera fader detects objects between the camera and character.',
+  ),
+  lesson(
+    204,
+    'How can you mark an ally without revealing a hidden opponent?',
+    'Imagine drawing just the permitted objects into a private image before compositing the border. The sword and cloth write depth there. Pillars do not. Looking for nearby selected pixels just outside a silhouette draws a line even where a pillar would hide the object in the ordinary scene. Isolate exposes this separate input.',
+    'Widen the line and watch narrow tips. The sampling ring can skip a thin feature, especially at large widths. For a tactics game, build the selection from allowed targets before drawing the mask. If a design needs only visible edges, compare selection depth with scene depth too. A bright color alone solves neither rule.',
+    [
+      ['Selected depth', [4, 1.55, 0.08], 'Isolate'],
+      ['Fine edge', [2, 1.55, 0.08], 'Scene'],
+      ['Wide edge', [12, 1.55, 0.08], 'Scene'],
+      ['No overlay', [12, 0, 0.08], 'Scene'],
+    ],
+    [
+      'An unseen enemy outline appears through a wall. Where is the first fix?',
+      'Filter the selection before rendering',
+      'Reduce the line width',
+      'Even a one-pixel border can reveal a forbidden position. The effect must never receive the unauthorized silhouette.',
+    ],
+    'Find the custom depth and stencil visualizations and see what the extra pass records.',
+  ),
+]

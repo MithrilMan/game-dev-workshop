@@ -8,7 +8,7 @@ Move the hand closer to the table and that transition narrows. Enlarge the lamp 
 
 In the diagram, follow a line from one end of the emitter past the edge of the blocker. Repeat from the opposite end. The two lines meet the table in different places. Between those points, an observer on the table could see some of the source around the blocker. The endpoints mark the limits of partial visibility for that edge.
 
-Change Emitter size while keeping the blocker fixed. As the source grows, the two lines fan apart. The transition can become so wide that a small blocker fails to hide the whole source anywhere. Its shadow then has no fully dark center even in a scene with just one lamp.
+Change Emitter width while keeping the blocker fixed. As the source grows, the two lines fan apart. The transition can become so wide that a small blocker fails to hide the whole source anywhere. Its shadow then has no fully dark center even in a scene with just one lamp.
 
 ## Softness carries a scale cue
 

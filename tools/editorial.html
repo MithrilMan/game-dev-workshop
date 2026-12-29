@@ -166,7 +166,10 @@
       const formats = {
         'Inline example': (r) => r.facts.embedded,
         'Three.js study': (r) => r.facts.study,
+        'Learning path': (r) => r.facts.learning,
         'Scene evolution': (r) => r.facts.evolution,
+        'Compass comparison': (r) => r.facts.primaryExample === 'compass',
+        'Drawn art comparison': (r) => r.facts.primaryExample === 'drawing',
         'Temple experiment': (r) => r.facts.engineLab,
         'Has a comparison': (r) => r.facts.comparisons.length,
         'With reading notes': (r) => r.facts.guidedSources,
@@ -219,10 +222,11 @@
                 'small',
                 [
                   r.topic,
+                  'Primary example · ' + r.facts.primaryExample,
                   r.facts.proseWords + ' words',
                   r.facts.sourceCount + (r.facts.sourceCount === 1 ? ' source' : ' sources'),
                   r.facts.sourceHosts + (r.facts.sourceHosts === 1 ? ' host' : ' hosts'),
-                  ...['diagram', 'slider', 'lab', 'materialLab', 'sceneLab', 'study', 'engineLab', 'evolution', 'video', 'imagegen'].filter(
+                  ...['diagram', 'slider', 'lab', 'materialLab', 'sceneLab', 'study', 'engineLab', 'learning', 'evolution', 'video', 'imagegen'].filter(
                     (k) => r.facts[k],
                   ),
                 ].join(' · '),
@@ -234,7 +238,7 @@
                 create('dt', rubric.criteria[c.field].question),
                 create(
                   'dd',
-                  c.decision
+                  c.status !== 'absent' && c.decision
                     ? c.decision.reviewed + ' · ' + c.decision.status + ' · ' + c.decision.reason
                     : c.status,
                 ),

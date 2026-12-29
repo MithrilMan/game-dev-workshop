@@ -39,10 +39,24 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Distance shrinks the two copies and crossing the threshold switches the cage from 2,208 to 24 triangles. Moving the threshold can restore detail at the same distance. The switch is discrete.",
+      "reason": "At one meter the dense sphere fills much of the view. At 20 m the small silhouette is angular. Moving the threshold alone swaps the cage at fixed distance, with equality selecting the reduced topology.",
       "version": 2,
-      "fingerprint": "be63f05ea6bc6dbbfe230572b2236341bf67251d48c5358bfd7b337b459d5a97",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c40ac83dea55e67cf0ab9f43a77753e6105ef30521e6c5d3d0990ae151402944",
+      "reviewed": "2026-12-29"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "At 8 m, reducing switch distance from 9 to 8 m changed both the solid and wireframe from 2208 to 24 triangles at equal scale. The coarse outline was especially obvious in the near preset.",
+      "version": 1,
+      "fingerprint": "ee39eb294834fa41f9487aecbe2bfe6756d28e6e725d7399cb4fb9c235f38908",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 9 m, moving the threshold from ten to nine swaps a 2,208-triangle sphere for 24 triangles. Both the solid contour and wire topology change at the threshold.",
+      "version": 1,
+      "fingerprint": "d387e004695917b653e8aabf9a56512b7252043950328bcaf03b93424b450148",
+      "reviewed": "2026-12-29"
     }
   }
 }

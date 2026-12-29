@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "5959620a4820c2a55cc00aff19c298ee31ce4331a37a04e13f1c80060ba771ea",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The light at −12° changed from a thin unbroken stripe to a ragged reflection spread along the scuffs. The question places roughness on the surface, separate from the analytic light.",
+      "version": 1,
+      "fingerprint": "335a6223587681cf14ad1b19dee33a3736d290f7be26c692cff33f4b7abad35e",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The three-way blend explains continuous transitions and loss of variance. The wet pebble test checks coherence across color, height and roughness.",
+      "reason": "The text now distinguishes a three-corner thought experiment from the four shifted samples in the square demonstrations. A pale pebble shows how averaging can reduce contrast.",
       "version": 1,
-      "fingerprint": "f9389dc69b196d537c7c0b8ba9bc55791eb7fc0c3ca9630754c1b89ba15bf4ea",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4503c2d25b47f8bdcc4e53d0a95248a50d6bc35ac34648575e7a313a65c5338f",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Deliot and Heitz cover histogram changes and coarse mip color deviation in stochastic tiling. The GPU Gems chapters give contrasting approaches based on compatible tile edges and scattered stamps.",
+      "reason": "Deliot and Heitz describe histogram transforms and mip color shifts. GPU Gems discusses compatible tile edges and neighboring stamps as distinct methods. The example uses its own four-corner weighted blend.",
       "version": 1,
-      "fingerprint": "3d4e3de7cac6df646597fd4ccc2e00e145278a84c2f0ba1fe0e26eea40e0ab3f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e45ae3880da41c6447d4627ff20bee49ecceff84c94e5c84c3ebef9401ad0ac2",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "596b420ddf7f98bbeb015570d5ffd08a0aa5d010de2463f5163eed5bf2f301bd",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Five repeats initially matched on both sides. Full offset left the reference intact while the right showed broken diagonals and faded pebble outlines. The answer addresses contrast loss in the uncorrected blend.",
+      "version": 1,
+      "fingerprint": "cfbf094e42e3b8fe8ae8694bae0b11ee405f869b9f1bcdcdda7e892ae9b7ae4d",
+      "reviewed": "2026-12-29"
     }
   }
 }

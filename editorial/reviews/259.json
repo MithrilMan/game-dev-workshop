@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Increasing tilt crowds the distant checks. A single tap leaves waviness near the horizon while more taps average along the long footprint. The shader estimates its own footprint.",
+      "reason": "Low tilt keeps the triangle motifs readable throughout. Steep tilt crowds distant rows. One tap leaves broken bands near the horizon and twelve taps soften them along the estimated long axis. The sampler footprint is illustrative.",
       "version": 2,
-      "fingerprint": "c5f7e315a611d61b33e0a68a78ca142d215324c24a7856bed1463bf7e868767b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "50670430f72c0c9b4082082c46b6d54c3dcccc076ed8982e0d0aff462a762ef2",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At fixed steep tilt a single tap leaves sharp waviness in the upper rows. Twelve taps soften that interference while the near triangle centers remain distinct.",
+      "version": 1,
+      "fingerprint": "8a90177202013dde003c636aa188827c243517486c21d2706d692d02d802f7ef",
+      "reviewed": "2026-12-29"
     }
   }
 }

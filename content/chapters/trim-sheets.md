@@ -12,6 +12,6 @@ Try the frame with a row of tiny arrows along the trim. An accidentally mirrored
 
 ## Plan a length as well as a width
 
-Imagine a strip depicting one meter of carved leaves. A three-meter balcony can carry three complete repeats. A window ninety centimeters wide leaves a decision. Crop the last leaf, stretch the pattern slightly, or hide the ends beneath a pair of square corner blocks. The right choice depends on what the carving depicts.
+Imagine a strip depicting one meter of carved leaves. A three-meter balcony can carry three complete repeats. A window ninety centimeters wide leaves a decision. Crop the last leaf, compress the pattern slightly, or hide the ends beneath a pair of square corner blocks. The right choice depends on what the carving depicts.
 
 Repeating a plain groove tolerates almost any length. Repeating a readable inscription does not. When planning the sheet, pair a richly patterned band with a plain companion of the same width. The plain section can bridge awkward gaps while the decorated sections retain their intended proportions.

@@ -8,7 +8,7 @@ A camera-only vector would miss the bend. Grass displaced in a shader also needs
 
 Suppose the button was at pixel 100 along a row and is now at pixel 112. Its forward displacement is twelve pixels to the right. A shader starting at the current pixel and searching the previous picture needs to travel twelve pixels to the left. Both arrows describe the same motion from different starting points.
 
-Change Motion in the diagram and follow the endpoints of the arrow. A renderer may express displacement in pixels or as a fraction of image width and height. Sending a value measured in one convention to a pass expecting the other can turn a small camera movement into an enormous jump.
+Change Motion in the diagram and follow the endpoints of the arrow. The driving study uses the forward convention too. At 60% Travel the car moves 21.6% of the frame width. An 80% pan shifts the scene back by exactly that much. A stationary plate on screen can therefore belong to a moving car. A renderer may express displacement in pixels or as a fraction of image width and height. Sending a value measured in one convention to a pass expecting the other can turn a small camera movement into an enormous jump.
 
 ## A good vector can lead to bad evidence
 

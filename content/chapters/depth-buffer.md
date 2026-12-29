@@ -14,4 +14,6 @@ Now put a translucent window in front. You may want to test the window against t
 
 The diagram assigns light shades to nearby surfaces to make the separation clear. A raw buffer can use the opposite convention. Perspective projection also distributes its values unevenly with distance. Many distant objects can occupy a narrow interval of the stored range and appear almost identical when mapped directly to gray.
 
+Try the live temple in Isolate. With Near plane at 0.1 m most of the picture is nearly white. Raise it toward 6 m and watch the blade separate from the background. The projection changes even though the camera stays put. Objects closer than the new plane can be clipped entirely.
+
 To inspect a particular room, reconstruct view-space depth using the projection that produced the image. Display just the interval containing the floor and furniture. The change in visualization can reveal a missing chair or a wrongly occluding wall without changing the scene.

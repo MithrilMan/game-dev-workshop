@@ -6,7 +6,7 @@ Kitbashing borrows its name from physical model makers who took pieces from seve
 
 ## Make the silhouette do the work
 
-Use the assembly control above. Follow one yellow engine pod from the loose pieces to the finished ship. In the compact layout, the two engines hug the fuselage. In the wider layout the same engines open a gap. That space changes what the vehicle looks capable of carrying.
+In the paired drawing, adjust Engine spacing. Follow one yellow engine pod from the loose pieces to the finished ship. In the compact layout, the two engines hug the fuselage. In the wider layout the same engines open a gap. That space changes what the vehicle looks capable of carrying.
 
 Try covering the bright trims with your hand. Could you still tell which ship is which? If the answer depends on a tiny decal, move a major mass. Changing the outline usually buys more variety than adding another vent.
 

@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Explains how a diagnostic bar separates source size from roughness and why a glossy rectangle and a soft shadow need separate evaluation.",
+      "reason": "The glossy ball is explicitly tied to a curved car hood. A side mirror partially hides a panel from the floor, separating highlight extent from the visibility calculation behind soft shadows.",
       "version": 1,
-      "fingerprint": "36772c532ce2639004f92d1c3b86dd66baceb270fe6d4d8f4130e21e0cecac47",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3923001b38afbb8649e16adacec31ab2e9e580dd7e6927efe5ad57542bc8289d",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Rectangular Area Lights distinguishes emitter width and height in specular highlights from the method used for shadows. Light a Scene gives practical rectangular-source examples.",
+      "reason": "Epic’s Rectangular Area Lights distinguishes the width and height in reflection from the method used to compute shadows. Light Properties and the lighting overview explain source shape controls.",
       "version": 1,
-      "fingerprint": "3bf20699f9ee6d9fa180137896d9e2b9c772b8cc11710e0165331404dcf9c180",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b3a4212a60219eff3ec8f7c5091b1f6ddc142050d1e6c00a781451e5bdd1ace0",
+      "reviewed": "2026-12-29"
     },
     "study": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "49dbc0d1a18fcdd026c7b7fa0876e05579a507ba797123b1d8862b300e7fa750",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The same orb reflected a thin vertical strip and then a wide curved patch as panel width rose from 26 to 310 cm. The finite source explains this change without roughening the surface or calculating shadows.",
+      "version": 1,
+      "fingerprint": "bf54e2d0f041043994534ae6f84ae0d370df54c0ea86285721b4693121361c15",
+      "reviewed": "2026-12-29"
     }
   }
 }

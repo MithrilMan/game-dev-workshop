@@ -1,0 +1,90 @@
+.tryPair {
+  margin-bottom: 12px;
+}
+.tryPair > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 6px;
+}
+.tryPair button,
+.tryPair a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 8px 11px;
+  border-radius: 11px;
+  color: var(--ink);
+  font-size: 0.86rem;
+  font-weight: 600;
+  line-height: 1.35;
+  text-align: left;
+}
+.tryPair button {
+  flex: 1 1 124px;
+}
+.tryPair b {
+  flex: none;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  border-radius: 50%;
+  width: 24px;
+  line-height: 24px;
+  text-align: center;
+}
+.tryPair button[aria-pressed='true'],
+.tryPair button:hover,
+.tryPair a:hover {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, var(--panel));
+}
+.tryPair button[aria-pressed='true'] b {
+  color: var(--panel);
+  background: var(--accent);
+}
+.tryPair a svg {
+  width: 19px;
+}
+.tryPair p {
+  font-size: 0.91rem;
+  line-height: 1.5;
+  color: var(--body);
+  margin: 10px 0;
+}
+.styleView {
+  border-radius: 14px;
+  overflow: hidden;
+  color: #e4edff;
+  background: #111c30;
+}
+.styleView > div {
+  display: flex;
+  padding-top: 14px;
+}
+.styleView span {
+  flex: 1;
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.styleView canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.practiceCheck {
+  border-block: 1px solid var(--line);
+  margin: 28px 0;
+  padding: 24px 0;
+}
+.practiceCheck h2 {
+  margin-top: 0;
+}
+.articlePractice:has(.poster.still, .bench fieldset:disabled) .tryPair,
+.studioPractice:has(.poster.still, .bench fieldset:disabled) .tryPair {
+  display: none;
+}

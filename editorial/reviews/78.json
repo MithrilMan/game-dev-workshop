@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "cee75bfc253793fdc05abd2581ae16d284dc820ebe90311ec9bf2277204e4574",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At seed 31, clearance changed 103 pines to 21, with rejection crosses along the same route. Surviving trunks illustrate why canopy clearance would need extra information.",
+      "version": 1,
+      "fingerprint": "bed003f007285c1b94140673dc70b2e0352a431651517a5bd3f35b52fb0a4966",
+      "reviewed": "2026-12-29"
     }
   }
 }

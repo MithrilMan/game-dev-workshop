@@ -46,10 +46,17 @@
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Repeated keyboard limits at 320 and 1440 pixels with reduced motion. Leaf shift and filtered alpha spanned zero to 100. The GPU readout identified a gold pixel at alpha 0.94 with 4× MSAA. The diagram separately reported three samples kept out of four.",
+      "reason": "At 320 and 1440 px both shift and the illustrated alpha reached 0 and 100 by keyboard. The second setup reported a 4× GPU resolve with gold pixel alpha 0.94. The readout and answer feedback remained available offline under reduced motion.",
       "version": 1,
-      "fingerprint": "ddf4ea138d99be25776f69bf58daec730a34687082f4a0738c168fdaa3936a82",
-      "reviewed": "2026-12-28"
+      "fingerprint": "be7f4a45abb6553ee46e63899dd135a06aae8ff79bbba99004bc2aa7ad0ca1b3",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The 4× GPU readout reports alpha 0.47 at half shift. The cutoff leaves sky while the coverage magnifier has a partial leaf. At alpha 0.94 both show leaf. The dots remain illustrative.",
+      "version": 1,
+      "fingerprint": "c8da091c4e6a348e981821253ad4c371c2167108b15ca15cd66fd7ba261f738f",
+      "reviewed": "2026-12-29"
     }
   }
 }

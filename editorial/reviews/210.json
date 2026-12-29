@@ -39,10 +39,10 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Moving the cloud carries the dark patch over successive ridges. At zero tilt the dotted guide is vertical. Opposite tilts send it toward opposite sides of the cloud. The shader projects a flat mask onto the terrain, so local offsets differ from the level-ground readout.",
+      "reason": "Cloud travel moved the patch without changing the displayed level-ground offset. Reversing the extreme sun tilt reversed the estimate from 1.39 to −1.39 m. The rounded guide is not a simulated volume.",
       "version": 2,
-      "fingerprint": "b642c82dabf9add9931a1f3707b7eb10e23aeb43403f63921c09535830c836b0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "05fbd9f72d7c3fe9ba2adfedf257be544e3ffb7f640043734fe764f3ed282df9",
+      "reviewed": "2026-12-29"
     },
     "evolution": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "fa4e03c090f09134f75f27ccb95a4af8b37e7630b2aeb49a01bd3ca79afc7e0b",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Reversing the tilt shifts the flat-ground estimate from +0.96 to −0.96 m under a stationary cloud. The patch also changes shape across the hills.",
+      "version": 1,
+      "fingerprint": "16f7c00666787f2c7dac415b2d827f8fb66c4e9bf251e08a5302a59bb0bb6ddf",
+      "reviewed": "2026-12-29"
     }
   }
 }

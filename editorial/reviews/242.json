@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The rune comparison distinguishes spread and brightness from source selection. A passing hand explains why halo spill differs from illumination in world space.",
+      "reason": "The gem isolates source selection and gain while the rune illustrates spread. A passing hand shows why image-space spill cannot establish illumination of a surface.",
       "version": 1,
-      "fingerprint": "7fe0df7c51772dc91887fad88f2ddf95ad08e9d6cc007726b56e4a05f72f894f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d86bcb6d80f443d436f6ad58a25fd0ea9ec7a0868d11449bb69070a27eca8c76",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL’s Bloom discussion follows bright image regions into the surrounding image. Epic separates the glow effect from lens flare and dirt-mask settings, supporting the scope of the rune comparison.",
+      "reason": "LearnOpenGL describes extracting bright regions, blurring and adding them to the image. Epic separates bloom from dirt masks and lens flares.",
       "version": 1,
-      "fingerprint": "af463dafce7a280905624f8212ae130f3382d20dcccbb3eac4ded258126ec3ca",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e27b5af10e6b3fb7c75bb45c200b4cbdd2e362187331e7378da908f65c2e54cc",
+      "reviewed": "2026-12-29"
     },
     "engine": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "654d482b8eed6ff68077d534eb6f9730a0f38517740e344e67b7d2b252b96704",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At threshold 1.1 the gem remains bright with no added glow. Gain six spreads cyan over its border and along the blade at the same radius.",
+      "version": 1,
+      "fingerprint": "935edffc47fb4dfd5d74e5c0f73247e2fdb6914915e24cb2b7ac5cccf1a7d001",
+      "reviewed": "2026-12-29"
     }
   }
 }

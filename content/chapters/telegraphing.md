@@ -6,9 +6,9 @@ Watch the attack from behind another enemy and with sound muted. Decide which in
 
 ## Two circles answer different questions
 
-Move Countdown in the drawing and watch the outer boundary. Its size stays fixed. A player standing just beyond it can plan to stay put. The inner fill changes instead, giving the player inside the area an estimate of how much time remains. If both edges appeared to grow, the final extent of the strike could be hard to predict.
+Increase Warning elapsed in the drawing and watch the outer boundary. Its size stays fixed. A player standing just beyond it can plan to stay put. The inner fill changes instead, giving the player inside the area an estimate of how much time remains. If both edges appeared to grow, the final extent of the strike could be hard to predict.
 
-The fill percentage is meaningful only if the encounter teaches a reliable relationship between that motion and the hit. A steady fill suggests a steady clock. An accelerating fill can emphasize urgency, but a long last-moment pause can make a well-practiced dodge fail unexpectedly.
+The fill percentage is meaningful only if the encounter teaches a reliable relationship between that motion and the hit. Watch the radius of the growing circle. Half the radius covers only a quarter of the area, so halfway through this warning the area can still look surprisingly small. An accelerating fill can emphasize urgency, but a long last-moment pause can make a well-practiced dodge fail unexpectedly.
 
 ## Budget time for the response
 

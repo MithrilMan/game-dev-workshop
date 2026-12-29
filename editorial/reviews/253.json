@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The two drawing orders produce the same nearest surface. The glass and wall example explains why depth reads, writes and visualized brightness need separate interpretations.",
+      "reason": "The raw-depth example identifies a projection change and a possible clipping boundary. Drawing a crate twice separates opaque order from optional transparent depth writes.",
       "version": 1,
-      "fingerprint": "ccc4867cda8dfa15fd9a335cd51d605f20dbe491c66d9d87b2b89881a6fc5b55",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b35b0b6c9a2b87bcd4ef9f46315cc2a7a848b00e3f4051118fc7f6eea6652da9",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL explains the stored fragment test and its SSAO example illustrates later use. Unity’s URP walkthrough reconstructs world positions from screen coordinates and depth. Bright-near is the diagram’s display convention.",
+      "reason": "LearnOpenGL describes depth comparisons and nonlinear perspective storage. Unity’s URP depth reconstruction guide connects depth and projection to position.",
       "version": 1,
-      "fingerprint": "ac3cccaa35cb2b38a5ad54b10185cab3947a70c34a63319f0feff774949dbdb8",
-      "reviewed": "2026-12-27"
+      "fingerprint": "593bf822dd57b2303b6239113f91aa71eb8a521116ba4d5cfcd3bbab6f89c476",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -43,6 +43,20 @@
       "version": 2,
       "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
       "reviewed": "2026-12-27"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "Raising near from 0.1 to 3 m revealed the sword in perspective depth while the linear side retained its contrast. The comparison distinguishes display scaling from clipping and depth rejection.",
+      "version": 1,
+      "fingerprint": "71dafaf7979af8eb005d89bab287677f58f05a39a9ef779eb9b8e51cca1f403a",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The stored-depth view changes from almost white at 0.1 m to a dark blade against distant gray stone at 6 m. The same projection test keeps the far plane fixed.",
+      "version": 1,
+      "fingerprint": "b09cc94f19a001f37d49cfa57f0b0c3f384417cd62c09d2aaec5bef9d7bf1651",
+      "reviewed": "2026-12-29"
     }
   }
 }

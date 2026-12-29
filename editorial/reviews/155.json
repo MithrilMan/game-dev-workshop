@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Explains relative stiffness and distinguishes a geometrically satisfied reach from a pose with credible support.",
+      "reason": "The lever and bracing hand expose the cost of shifting a torso for one target. The counter example separates geometrically feasible contacts from maintaining balance.",
       "version": 1,
-      "fingerprint": "906991d0cecb7ed727a3cedd57b87f9f0d3db6c0ff8612ab596712a6eab3239b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b750e5e8ca773429990eef003bb177b78b57c5b396c495e872f14e2fb6e05261",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Full Body IK section describes multiple goals affecting the hierarchy, stiffness, preferred angles and bone limits. Blender supplies the simpler chain comparison.",
+      "reason": "The Blender IK introduction describes targeting the end of one chain. Epic’s IK Rig Solvers section on Full Body IK covers multi-goal influence, bone limits and stiffness.",
       "version": 1,
-      "fingerprint": "065831551a8ab72b122c0d690ac420380e0a591eb6f01087b4ea85520e009dc0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1ea5a59daf58137f2c7db925649190b2e120accf19f579d5cf34e099297a9f03",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "With reach at 235 cm, freeing the hips moves the pelvis 46 cm and reduces the hand gap from 96 to 50 cm. Both feet remain fixed. A 100 cm reach needs no shift. This planar search cannot resolve every target.",
+      "reason": "At 184 cm reach a fixed pelvis leaves 45 cm of error. Full freedom shifts it 44 cm while the feet remain on their blocks. The closest target needs no shift and the farthest retains a gap in this planar model.",
       "version": 2,
-      "fingerprint": "aa2205613dc5e16d736156bb84829246de01a826b19534e409e509b0e2814f8c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8ee411860a127b6df8c4fed78a988517a7f8d6742caddada6561ff30e4280903",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The feet stay on their blocks while the pelvis moves 46 cm and the 235 cm reach misses by 50 cm instead of 96. The trailing leg limits the planar search.",
+      "version": 1,
+      "fingerprint": "9970116842eb4add60579c4da0936c44f172ecc0854129e39f8634856c2338c2",
+      "reviewed": "2026-12-29"
     }
   }
 }

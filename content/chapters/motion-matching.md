@@ -12,6 +12,6 @@ Including velocities and samples of the future trajectory gives the search addit
 
 ## What changes at the switch?
 
-Move Desired turn gradually through the diagram. A highlighted path changes when a different candidate better fits the amber points. This example isolates trajectory choice. A complete search also considers the current body state and can discourage needless changes when the current clip is already close.
+Move Desired turn gradually through the diagram. A highlighted path changes when a different candidate better fits the amber points. The diagram isolates trajectory choice. In the live search, keep the desired turn straight and change the leading foot. The straight clip starts on the left foot. Asking for a right lead can make a turning clip win, even though its path misses the straight request. A complete search also considers the current body state and can discourage needless changes when the current clip is already close.
 
 Try a recorded library containing only gentle curves and ask for an immediate reversal. The closest continuation can still take several steps to turn. A transition blend can smooth the join and a small warp can align a step, but a convincing hard stop may require recording the missing braking action itself.

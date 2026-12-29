@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "ea1218f410e74bca8ddfdce621c7af30a9bc5bf2c17c6d612860106e058ecf66",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At minimum both pawn heads read as matte purple. White highlights and a narrow reflection along the neck appear only on the right at full weight.",
+      "version": 1,
+      "fingerprint": "6c74c47e9817959bc2a2549d49f3f86e86573aa400aebb9d2e153873fef716a1",
+      "reviewed": "2026-12-29"
     }
   }
 }

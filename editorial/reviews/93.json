@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A worked red and green decode links arrows to strength. A moving dot separates lookup direction from apparent travel and introduces phase resets.",
+      "reason": "The river now distinguishes downstream motion from the upstream texture lookup at the outset. A signed two-channel example and the white dot explain direction, speed and stretching.",
       "version": 1,
-      "fingerprint": "c16368292df2c7947b224c06ec3ded27f542c7a686b2da512fc92de7d078616c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3323958963d228308712eade370ee619b8ccefa83390ba2d1f77034dcb9b4f6a",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Catlike Coding's Texture Distortion decodes signed flow vectors and offsets a second sample by half a period. GPU Gems chapter 1 supplies the separate geometric wave context.",
+      "reason": "Catlike Coding’s Texture Distortion decodes two flow components and subtracts the time-scaled vector when sampling. GPU Gems chapter 1 supplies context for water texture coordinates and animated wave detail.",
       "version": 1,
-      "fingerprint": "2de031120883f0b1f0630cf0547451cfc98e1566706aba5fefa56ae8ce8db484",
-      "reviewed": "2026-12-27"
+      "fingerprint": "21b96a6fc094906149e5f8a34dc2ec9176d4fd3f62d62ee875e6eb7763e444d9",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "a85933aadaf6cefe5e6024246950581ecc92c2676f3991c99496bc8807c03c91",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With eddies at 90%, arrows stayed fixed as time bent the straight gold stripe into a deep central dip. At zero time the upstream offset vanishes. The example uses one lookup step.",
+      "version": 1,
+      "fingerprint": "cc55f6ac916f38d8b96028418a21158225c4f92a9797d8f0b046dd4df0afd565",
+      "reviewed": "2026-12-29"
     }
   }
 }

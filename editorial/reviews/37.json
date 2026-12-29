@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The fixed and adjustable studio pieces isolate roughness. Comparing reflected window edges explains why highlight size alone is ambiguous.",
+      "reason": "A dark divider in the reflected studio window gives the reader a detail to lose as roughness rises at fixed metalness. Changing the source size separately explains why the width of a lone highlight is ambiguous.",
       "version": 1,
-      "fingerprint": "16458ab15a2a2ff667ebb52a66e5b5b6fc8dcfb5dc968143a839eda33fe8b068",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c2a219e1a809013dbfdd17ce2a3986b560592293393118336b8b5fd97cbdbb34",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL's microfacet and Energy Conservation diagrams connect roughness to spread and peak intensity. Filament and Epic both document the artist-facing input and its application.",
+      "reason": "Filament describes roughness as controlling surface smoothness and LearnOpenGL relates it to the distribution of microfacet normals. Epic shows the corresponding change in reflected detail.",
       "version": 1,
-      "fingerprint": "3401ef5e018de9c34bd30e8726dcd87349d8eb4d08b6710d6456cbb2bee1ccc4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8ca1917a2824ba6499e0b87bd1b80b03f0148c4f0c5170ddb313e0684b007784",
+      "reviewed": "2026-12-29"
     },
     "engine": {
       "status": "verified",
@@ -50,6 +50,20 @@
       "version": 1,
       "fingerprint": "e4031d6b07654c4686b8e642a2a3fd4c6cceebba22729766b7c0d9bbfba9e47c",
       "reviewed": "2026-12-28"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "Both brass samples matched at 14 percent. At 88 percent the adjustable highlight spread across the dome while the reference panel reflection stayed narrow. Lighting and metalness remained fixed.",
+      "version": 1,
+      "fingerprint": "33d803d6f045265467c3ae610fd669b37ef5eed81e1935b3a7e43af226007377",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The reflected panel boundaries disappear on the metal ball as roughness rises from 0.07 to 0.62. Its outline remains crisp.",
+      "version": 1,
+      "fingerprint": "b89f0616cc51efd8831c9dc7a52066962f63ffe0e62f6fcf3eaa39cbc027460f",
+      "reviewed": "2026-12-29"
     }
   }
 }

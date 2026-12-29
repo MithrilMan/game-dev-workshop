@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "A strong toe drives the dark bumper and asphalt toward black. Increasing roll-off instead retains separation in the bright sky. The two controls act on a simplified RGB curve.",
+      "reason": "With the toe off, bumper detail lifts. At maximum toe the asphalt and bumper merge into shadow. Removing roll-off instead clips the sun surroundings and strengthening it dims the bright sky. The curve is synthetic.",
       "version": 2,
-      "fingerprint": "592d6dc4a97ab223fd6456af2b9c7cd51d637c0b3113aa8c3986ab75dff1650c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "af7f6b1509b834d62c57bad328e2d2445be52ae3e62ece3daefe8b33f5d7d591",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The bright patch around the sun contracts as roll-off increases with the toe held at 35%. The bumper also darkens, so the curve influences more than highlights alone.",
+      "version": 1,
+      "fingerprint": "2ce8faa73bc3a9ffbd5e921a015ab0b17409af81844803615791c0c15a33d4ca",
+      "reviewed": "2026-12-29"
     }
   }
 }

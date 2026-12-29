@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The Bands experiment distinguishes quantization from deliberate grouping. An archway and a shared brightness histogram illustrate why location matters.",
+      "reason": "The snowfield example predicts which dark shapes join when seen small. The Bands test now points to the separate effect lab, so its brightness thresholds cannot be mistaken for a control in the trail scene.",
       "version": 1,
-      "fingerprint": "f36d01fd822d5c17a0e890ce42483d07292d818d773428c546d0836c01a15e98",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1ea27e5d8669089445c3027cee2ad151bd932a1c5f9dc04e88d3a02b9bcdb4ef",
+      "reviewed": "2026-12-29"
     },
     "interaction": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Valve's Value Gradient and Value Patterning sections distinguish broad lightness groups from local contrast. Riot extends that readability hierarchy to a busy fight.",
+      "reason": "Valve discusses grouping values to reveal form and focal points. Riot explains how gameplay priorities set visual emphasis. The snowfield and its reduced tones are an application of those principles.",
       "version": 1,
-      "fingerprint": "c9f3ead0bbc474fb683f6cd870f88aeabf3481e0436bb23a22a439ab4de21927",
-      "reviewed": "2026-12-27"
+      "fingerprint": "181ec2ae0632158d9d8b561d131d691205ad8ee04b690dde68cf976bdd0adb38",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -36,6 +36,13 @@
       "version": 2,
       "fingerprint": "5637709ef72aec99ffd49e4c125a27911d5a0396654861e80b922ef918777f5b",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At zero separation only the trail, disk and window are legible. The same trail becomes an organized route between trees and ridges when the planes separate.",
+      "version": 1,
+      "fingerprint": "39b3d54377154789b0c2aaafec6e7bdd70bc184087a85872fc837411253863c0",
+      "reviewed": "2026-12-29"
     }
   }
 }

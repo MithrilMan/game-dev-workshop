@@ -1,0 +1,351 @@
+.lessonQuestion {
+  font:
+    650 clamp(23px, 2vw, 31px)/1.13 Space,
+    sans-serif;
+  letter-spacing: -0.04em;
+  margin: 0 0 14px;
+  text-wrap: balance;
+}
+.cueBar {
+  margin: 0 0 14px;
+}
+.cueBar > div {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.cueBar > div:first-child {
+  justify-content: space-between;
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+.cueBar button,
+.decision button,
+.badgeLab button {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 9px 12px;
+  text-align: left;
+  line-height: 1.35;
+}
+.cueBar button {
+  background: var(--tile);
+  padding: 8px 11px;
+  font-weight: 550;
+  font-size: 13px;
+}
+.cueBar > div:first-child button,
+.badgeLab button {
+  background: transparent;
+  color: var(--accent);
+  border: 0;
+  padding: 7px;
+}
+.cueBar svg,
+.badgeLab button svg {
+  width: 16px;
+  height: 16px;
+}
+.cueBar button span {
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+}
+.cueBar button[aria-pressed='true'],
+.cueBar button:hover,
+.decision button:hover,
+.decision button[aria-pressed='true'],
+.badgeLab button:hover {
+  border-color: var(--accent);
+  background: var(--dim);
+}
+.badgeLab {
+  background: var(--panel);
+  border-radius: 19px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+.badgeScreen {
+  background: radial-gradient(ellipse at 50% 30%, #243654, #10192d 65%, #0b1321);
+  padding: 18px 4px;
+  color: #e3eaf9;
+}
+.badgePair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 5px;
+  font-size: clamp(12px, 2.4cqw, 16px);
+  font-weight: 550;
+}
+.badgePair > span,
+.badgePair output {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+.badgePair b {
+  color: #69e0d1;
+  font: 600 12px monospace;
+}
+.badgePair > span + span b {
+  color: #ffcb78;
+}
+.colorPins {
+  font: 500 clamp(13px, 2.6cqw, 17px) monospace;
+}
+.colorPins span {
+  width: 17px;
+  height: 17px;
+  border-radius: 4px;
+  border: 1px solid #fff7;
+}
+.badgeVisual {
+  position: relative;
+}
+.badgeVisual canvas,
+.badgeVisual img {
+  width: 100%;
+  height: auto;
+  display: block;
+  aspect-ratio: 1000/510;
+}
+.badgeVisual i {
+  height: auto;
+  background: transparent;
+  position: absolute;
+  top: 39.31%;
+  left: 14.75%;
+  width: clamp(10px, 2.4cqw, 18px);
+  aspect-ratio: 1;
+  border: 2px solid white;
+  box-shadow:
+    0 0 0 1px #0008,
+    inset 0 0 0 1px #0008;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+.badgeVisual i + i {
+  left: 64.75%;
+}
+.badgeLab fieldset {
+  margin: 0;
+  min-width: 0;
+  padding: 17px 4% 5px;
+  border: none;
+  display: grid;
+  gap: 8px;
+}
+.badgeLab label {
+  font-size: 14px;
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1fr auto;
+  gap: 3px;
+}
+.badgeLab label output {
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+.badgeLab label input {
+  grid-column: 1/-1;
+  width: 100%;
+  margin: 0;
+  accent-color: var(--accent);
+  height: 26px;
+  cursor: pointer;
+}
+.badgeLab button {
+  justify-self: end;
+}
+.badgeLab p {
+  padding: 0 4% 18px;
+  font-size: 14px;
+}
+.stepFollow h2,
+.courseNote h3 {
+  margin: 22px 0 10px;
+  font:
+    650 21px/1.2 Space,
+    sans-serif;
+  letter-spacing: -0.03em;
+}
+.reasoning p + p,
+.worked p {
+  margin-top: 14px;
+}
+.labReading {
+  padding: 0 0 16px;
+  border-bottom: 1px solid var(--line);
+}
+.labReading a {
+  display: inline;
+  color: var(--accent);
+  font-weight: 600;
+  line-height: 1.5;
+}
+.labReading p,
+.worked p {
+  font-size: 15px;
+  margin-top: 8px;
+}
+.decision {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0;
+  background: var(--panel);
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+.decision strong {
+  line-height: 1.45;
+  margin-bottom: 5px;
+}
+.decision button {
+  min-height: 44px;
+  background: var(--tile);
+}
+.decision p {
+  font-size: 15px;
+  margin-top: 6px;
+}
+.decision p b {
+  color: var(--accent);
+}
+.courseNote .decision {
+  padding: 16px 0 0;
+  border: none;
+}
+.worked summary {
+  display: list-item;
+  padding: 10px 0;
+  color: var(--accent);
+  cursor: pointer;
+  font-weight: 600;
+}
+@media (min-width: 891px) {
+  .guidedStep .lessonPlay:not(:has(.expanded, dialog[open])) {
+    position: sticky;
+    top: calc(min(84px, 100vh - var(--labHeight, 950px) - 25px));
+  }
+}
+@media (max-width: 890px) {
+  .courseBody .courseNote {
+    order: 1;
+  }
+}
+@container (max-width:500px) {
+  .cueBar button {
+    padding: 8px 7px;
+    font-size: 12px;
+    min-height: 39px;
+  }
+  .cueBar > div {
+    gap: 5px;
+  }
+  .badgePair > span {
+    gap: 4px;
+  }
+}
+
+.finale {
+  margin-top: 42px;
+  scroll-margin-top: 94px;
+}
+.finale h2 {
+  margin: 12px 0;
+}
+.finale .courseNote h3:first-child {
+  margin-top: 0;
+}
+.caseStudy {
+  margin-top: 18px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--panel);
+  overflow: hidden;
+}
+.caseStudy .caseBoard {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: radial-gradient(ellipse at 50% 70%, #1e2a41, #0c1222);
+  color: white;
+  fill: #edf3ff;
+  font-size: 14px;
+  font-weight: 550;
+}
+.caseTools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 14px 4%;
+}
+.caseTools button {
+  border: 1px solid var(--line);
+  font-size: 14px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--tile);
+  color: var(--ink);
+}
+.caseTools button[aria-pressed='true'],
+.caseTools button:hover {
+  border-color: var(--accent);
+  background: var(--dim);
+}
+.caseStudy label {
+  padding: 10px 4%;
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+}
+.caseStudy input {
+  width: 100%;
+  height: 28px;
+  accent-color: var(--accent);
+}
+.caseStudy p {
+  font-size: 15px;
+  margin: 0 4% 16px;
+}
+.caseStudy p[role='status'] {
+  font-weight: 620;
+  color: var(--ink);
+}
+
+.presetStill > div {
+  overflow: hidden;
+  border-radius: 16px;
+}
+.presetStill img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.presetStill p {
+  padding: 16px 0;
+  font-size: 15px;
+}
+.cueBar button[aria-pressed='true'] {
+  box-shadow: inset 0 -3px var(--accent);
+}
+
+@media (max-width: 580px) {
+  .caseBoard text {
+    font-size: 14px;
+  }
+  .caseTools button {
+    font-size: 13px;
+  }
+}

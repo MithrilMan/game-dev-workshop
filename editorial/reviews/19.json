@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The ring and cross example identifies independent cues. A minimap test checks size, shape conflicts and whether palette settings reach every representation.",
+      "reason": "Moving the hues together leaves the ring and cross as a second way to distinguish the markers. The size check explains how that cue can fail, and the example avoids claiming to simulate a particular observer’s vision.",
       "version": 1,
-      "fingerprint": "9512cc11190637f5289a3bc89145d17ab27f58f03f17a0e6e38991a561b47c8c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d79e14d24d4ec03f31acf9a9d1601046427f74d45dcf55b0cea02b60ae991bbf",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "The Game Accessibility Guidelines resource points to the fixed-color warning. Xbox guideline 102 gives contrasting symbol and configurable color examples. The illustrated pair is a design comparison.",
+      "reason": "Game Accessibility Guidelines illustrates the risk of depending on color alone. Xbox guideline 102 covers contrast against surrounding content, a separate concern when the symbols get small.",
       "version": 1,
-      "fingerprint": "d81f0e839eaacfe862b0200815802c9ca9ca17cfdaf0d8eb8185ccc133861a32",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a63f7fc8f81b6ccd845be6295490c7db111e1c130e56c976f5d18fdbe2bbacc3",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "5a1c36c3ffc24ab5dd507ab164609b099c8d876adda66eefbdc1adea1425fec4",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The nearly identical red tokens become distinguishable by rings and crosses on the lower row. The plain upper row provides the control.",
+      "version": 1,
+      "fingerprint": "146ebf2d8b22654432ebb483af30f5893f5f49b6b9ca3f492cc5654e6f764b2a",
+      "reviewed": "2026-12-29"
     }
   }
 }

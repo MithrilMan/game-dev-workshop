@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The puddle and bollard experiment identifies a candidate depth crossing and its refinement. An off-screen shop sign illustrates the limit that smaller steps cannot fix.",
+      "reason": "The live ridge separates missing a sample from missing the scene itself. A foreground bollard demonstrates a false crossing at a depth discontinuity.",
       "version": 1,
-      "fingerprint": "4e12877a685142c7fee8f945eecfed09236eef5cbee72de8cd486aaaeb46d8e0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "010d0bb24bd6e0848d1871c093a805e762aee7a9f27cb44d5ce5269db789e4f2",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "McGuire and Mara discuss depth crossings, finite surface thickness and missing offscreen data. Epic’s Lumen technical details and SSGI overview show why another scene representation can be needed.",
+      "reason": "McGuire and Mara discuss finite surface thickness for robust crossings. Epic’s Lumen technical details explicitly follow screen traces with another scene query.",
       "version": 1,
-      "fingerprint": "4b2d1ac78d7a1b6a7fe1f24b839b8a683082b6d4eaf4a5fda24b9373d81ee38d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3f93ba5ad5f6e1911337e2c9df3ab581cb918ca4d8a3c6e2ca4cfd2c4c818221",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At the opening slope the coral hit is sample 7. Three steps miss the ridge entirely while 35 find it at step 14. The thickness test only knows about this strip of visible depths.",
+      "reason": "At the initial slope the hit is step seven. A shallow path passes above the ridge, while the steep end misses the accepted thickness. Three samples skip the ridge and 35 recover it on the fixed depth strip.",
       "version": 2,
-      "fingerprint": "1e833f582fba3172fa496fd0e3dbbe4846731ae19181407281857a9598439396",
-      "reviewed": "2026-12-27"
+      "fingerprint": "22819b6274b3183d261feebdceec856cc1ce069f0d543b2290527c89057b5c0b",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At slope 60%, three steps skip the tall ridge. Thirty-five steps produce the first accepted hit at step 14 without extending the depth strip.",
+      "version": 1,
+      "fingerprint": "b72306d6c099be6254ed53b196a39dadc463684352cfec50a4a4bf37b7a5fd18",
+      "reviewed": "2026-12-29"
     }
   }
 }

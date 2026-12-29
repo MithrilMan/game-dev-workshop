@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "748698f2e9e756406682954d2bade8414b90b2a4523ebce22d8a77bd408962d1",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Only the changing heights around petals and rings catch the oblique light. The grayscale map stays fixed and the two-triangle plane keeps a flat edge.",
+      "version": 1,
+      "fingerprint": "07b4c9504d61d658dbacddf13e3efa3ee335c71dd62c2aa7b9df3169165a6812",
+      "reviewed": "2026-12-29"
     }
   }
 }

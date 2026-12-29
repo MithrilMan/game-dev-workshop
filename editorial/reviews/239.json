@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The tunnel experiment separates target metering from adaptation timing. Histogram examples explain why two pictures of the same room can result in different exposure targets.",
+      "reason": "The 24-location tunnel meter and changing road visibility separate the exposure target from the time to reach it. Histogram and mask alternatives explain sensitivity to a small exit.",
       "version": 1,
-      "fingerprint": "cc25622e2fe30d74fc24e7e5511fce21585e8ee7aec64b10687509a49f287034",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4ed1e3cdcc81d9051e47d51437b057bf1d25c021453e9a3fa000861b613b06c2",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Auto Exposure metering modes document histogram-based estimation and the Post Process exposure overview describes adaptation to changing scene luminance. These support the distinction between target and response.",
+      "reason": "Epic’s Auto Exposure metering modes compare average luminance and histogram estimation. The post-process overview supplies the camera adaptation context.",
       "version": 1,
-      "fingerprint": "c288153dcb75e79c7934e841e904bb1e22b8598a920b14d9f82d598b6845a787",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1351f379c80a658008573b3db7480882313b8c82227f063736f4d50bfa97865b",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Covering the scene leaves a small bright exit. Advancing adaptation lifts the dark road and washes out the exit together. A single scale follows the fixed metering grid.",
+      "reason": "More cover shrinks the opening. The initial adaptation shows a washed-out exit, while zero time preserves its color but hides road detail. Full time applies about 98% of the bounded correction to the whole frame.",
       "version": 2,
-      "fingerprint": "9f3bbb8a4b54c65ce012ba3e8815303b20fe328c0d7f981285dcaeed0e16cba2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "36c135c0adfbd14da68c24889d439bf4e7ac315b5b826224d3989dcc16894105",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With the small exit fixed, adaptation lifts the dark road stripes while the exit washes out. The same gain reaches both regions.",
+      "version": 1,
+      "fingerprint": "efddd3c234ea0f1284bc0db13d497271bf4be33ccffb8776350560c60182dc48",
+      "reviewed": "2026-12-29"
     }
   }
 }

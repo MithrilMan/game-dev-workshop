@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "A narrow opening at either position reveals only a slice of the fixed skyline. Widening it exposes neighboring spires and the sun without moving the scenery. The arch writes stencil value 1 and the landscape tests equality. There is no second camera.",
+      "reason": "Both position extremes frame different towers, while the width extremes reveal a single narrow peak or neighboring spires and the sun. The view stays fixed and stencil value one gates the landscape.",
       "version": 2,
-      "fingerprint": "bf3dcea1d42d01ca85c4e19798dcd69d7121565b69127fb4bb8a7c893b5e5b87",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a3d9388ac473c26bf301db99349c007d1483df28561492466afcf9b009b5c1a3",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Sliding the same narrow arch exposes different towers on either side of the fixed skyline. The stencil equality test controls the opening without moving a camera.",
+      "version": 1,
+      "fingerprint": "1f1b17d0117fce94f769b8e304c91b73a23c5605ab66a8ece7cc679c9d5599cb",
+      "reviewed": "2026-12-29"
     }
   }
 }

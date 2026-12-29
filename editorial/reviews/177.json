@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "One octave matches the left ridge at either persistence endpoint. Six octaves add fine relief and high persistence amplifies it. The finest lattice spacing then falls below the mesh pitch, which limits the detail the right surface can show.",
+      "reason": "With one octave both surfaces match. At six the right mesh contains much finer relief. At four octaves higher persistence sharpens the small ridges while the left stays fixed. The finite grid limits fine detail.",
       "version": 2,
-      "fingerprint": "5e13bcc558481c2a046d74eaf5f2e11226024077e9fb1f6182576cc4423a711b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "85bdf1080365ec025182df26c004701d34bcd502dbfdebcd04dd44b87b918a83",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The right terrain initially matches the left base. At six octaves and 65% persistence it gains sharp relief at a reported finest spacing of 0.025 units. Mesh resolution stays fixed.",
+      "version": 1,
+      "fingerprint": "b9143a93e0c1dc666bf2a5b6c6377b703182271882d0e1efdcbbaec5f355c345",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A two-layer numerical blend separates physical layer order from draw order. The smoke and tinted-glass examples distinguish weighted approximation from exact storage.",
+      "reason": "Two half-opacity panes show the numeric effect of layer order. The opaque cyan test distinguishes background transmission from approximate foreground color.",
       "version": 1,
-      "fingerprint": "a07d421821ade9420360e6e871ee680907489cba529f27d9e6e268a4c98b53bf",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6a38ea3298c66e7f7d923d58b934b6079a68c9157b2ba3d251a7649475aae556",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "McGuire and Bavoil distinguish background coverage from approximate color in order-independent compositing. LearnOpenGL’s accumulation and revealage targets show how the separate quantities are combined.",
+      "reason": "McGuire and Bavoil distinguish accurate background coverage from approximate color. LearnOpenGL’s weighted implementation separates accumulation and revealage.",
       "version": 1,
-      "fingerprint": "935239fd3324aaa48a12f4aaded4c96896ba46816fa8927b540a7abf09ca26e7",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8cd5e52c8aff8074164aa91c7110a387b5984c0382dcb810460909977ab08d1b",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The checker shows through both circles. At high cyan opacity ordered compositing hides the underlying overlap while weighted accumulation retains amber. Removing either layer eliminates the ordering conflict.",
+      "reason": "Removing either pane leaves matching single-color circles. Full amber still contributes to the weighted overlap, and full cyan completely hides amber only on the ordered side. Background revealage and foreground color are computed separately.",
       "version": 2,
-      "fingerprint": "5ec8f85fbf7adc06b3a4a647be30051a7784824934f6b796ce947d57cc1add1d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "79339c798be0ec3f61de1becdf20f6231e9faa218c799cbe44b6575aad6972f7",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At opaque cyan the overlap loses its checkerboard on both sides. The ordered side turns cyan while the weighted side retains an amber contribution.",
+      "version": 1,
+      "fingerprint": "d820f3d12cdab476efd8d6ed55efa24011ca3e418ba889ec74ca84b3b7c520f7",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The equal-population spark test distinguishes birth rate from update workload and identifies the CPU illustration’s scope.",
+      "reason": "Both rate and lifetime choices now fit the fountain. The 80-particle comparison separates setup rate from live count, then distinguishes below-floor work from the separate bouncing shower.",
       "version": 1,
-      "fingerprint": "4f8877f894b46214b94beb3e3806c47e89a00db9d6f801e1ffc7f0b81f664c4b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c1bdb94ba521f0725eaea7934dd015199f2ffa6623961a0aad0b0e3a3487d817",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Godot’s particle introduction contrasts CPU and GPU implementations. Epic’s Niagara scalability guide covers CPU script execution, batching and per-emitter overhead.",
+      "reason": "VFXDoc distinguishes simulation and rendering. Epic’s Niagara overview and scalability guidance cover emitter work and CPU interaction. The local age loop and floor test explain the two counters.",
       "version": 1,
-      "fingerprint": "daccfb1c3875f2997102f6eefa312fc17c40fe549b836ebbc6f8cca4a644a738",
-      "reviewed": "2026-12-27"
+      "fingerprint": "21ebe6b619f2918814f877aece7338cf44a0a78010a2969cb69ecb2248789ed0",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,10 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At 145 births per second, extending lifetime from 200 to 1900 ms raises the live count from 29 to 276. Only 242 of those remain above the floor. At the lowest rate and lifetime just one ember is active. These are counts, not timings.",
+      "reason": "At 1230 ms lifetime the rate endpoints leave seven or 179 active sparks. At 90 births per second, raising lifetime from 200 to 1900 ms raises active count from 18 to 171, with 159 still above the floor. The CPU reconstruction measures no timings.",
       "version": 2,
-      "fingerprint": "e639f44a16486252b650f271383a47652212e9c74ca1eeaa676e16bdc005bb04",
-      "reviewed": "2026-12-27"
+      "fingerprint": "cd477de120713337a51002beac8a6ea63e1366d14b6e82d4042f766a670e7edc",
+      "reviewed": "2026-12-29"
     },
     "evolution": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "5959620a4820c2a55cc00aff19c298ee31ce4331a37a04e13f1c80060ba771ea",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 145 births per second the short-lived plume has all 29 embers above the floor. Longer life gives 276 active but 242 above it. This separates CPU work from visible count.",
+      "version": 1,
+      "fingerprint": "95ffabb623501b8165a1adcf893fff4333ec1d99fc99db9726a26ca5f4196c48",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -150,7 +150,7 @@
   "https://docs.acescentral.com/": {"checked":"2026-12-27","method":"http"},
   "https://docs.acescentral.com/system-components/output-transforms/technical-details/gamut-compression/": {"checked":"2026-12-27","method":"web"},
   "https://docs.blender.org/UATEST/manual/en/dev/render/shader_nodes/displacement/bump.html": {"checked":"2026-12-27","method":"http"},
-  "https://docs.blender.org/UATEST/manual/en/dev/render/shader_nodes/textures/wave.html": {"checked":"2026-12-27","method":"http"},
+  "https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/wave.html": {"checked":"2026-12-29","method":"http"},
   "https://docs.blender.org/manual/en/2.80/render/shader_nodes/textures/voronoi.html": {"checked":"2026-12-27","method":"http"},
   "https://docs.blender.org/manual/en/3.0/render/freestyle/parameter_editor/line_set.html": {"checked":"2026-12-27","method":"http"},
   "https://docs.blender.org/manual/en/3.6/modeling/modifiers/generate/subdivision_surface.html": {"checked":"2026-12-27","method":"http"},

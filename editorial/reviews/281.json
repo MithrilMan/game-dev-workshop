@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The carved doorway connects a projected change to cluster selection and streaming. Overlapping arches separate geometry visibility from material and overdraw costs.",
+      "reason": "The fixed patch budget is explicitly a shortcut. A close carving at the frame edge motivates projected error and overlapping stones illustrate why material costs remain.",
       "version": 1,
-      "fingerprint": "af3161ee0d38c8bfcf9f074ff114dfb225519d70a6e30ba2578718a9bb5ee58b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e3b3e6a6c9f3a223e5d0f38bb16a735f98c8eb850b89d80c2ffee78813f7b804",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Nanite overview explains how import builds triangle clusters and views select detail. The technical guide adds minimum residency and streaming constraints that limit what can appear immediately.",
+      "reason": "Epic’s Nanite overview describes hierarchical clusters built at import. Its technical guide links minimum residency to streaming and possible detail pop-in.",
       "version": 1,
-      "fingerprint": "708d46885c61151c159f99087147ca3bd9458632e3c10f893b872f0709976665",
-      "reviewed": "2026-12-27"
+      "fingerprint": "47419c5b6178d2b641e07f3aad2a47adc60778607b38ad2f7b18cce4797e2dd8",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,24 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The gold focus selects fine teal patches. Reducing the budget to zero leaves coarse facets and full budget covers the cliff. Both densities sample the same surface function. This omits streaming and seam repair.",
+      "reason": "The fine budget changes the cliff from 24 broad triangles to 1,176 small ones. Moving the center sends the seven default detailed patches to opposite ends without altering their count. A distance ranking substitutes for Nanite selection.",
       "version": 2,
-      "fingerprint": "bbfb4e08e1e5c6fdbe1253220fa4330f460ed4da520b6816294782e722c1a1d2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "029eae0ece7f7e7b22f8a783d9a5f1f5376fed3b9c456d1c3de8ec7ad2979fed",
+      "reviewed": "2026-12-29"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "Moving the focus with three fine strips moved detail across the cliff at a constant 312 triangles. Full detail used 1176. The exercise explicitly omits the real hierarchy, streaming and rasterization.",
+      "version": 1,
+      "fingerprint": "c20209be0c1142b816c1914faf9b8871f95c1dc3ab299ea47eb566aaf6e06ed5",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Moving the marker from left to right transfers the fine facets between cliff ends. Both readouts show four detailed patches and 408 triangles. This ranking omits real streaming.",
+      "version": 1,
+      "fingerprint": "c226443517e247eca4498034570764ebaa910c17b7596ed4e2fa6d71066ae586",
+      "reviewed": "2026-12-29"
     }
   }
 }

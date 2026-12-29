@@ -8,7 +8,7 @@ Increasing the power usually squeezes the band towards the rim. Try the same rul
 
 Suppose the cosine between the normal and the direction to the viewer is one half. Subtracting it from one gives a rim weight of one half. Squaring that weight gives one quarter. Raising it to the fourth power gives one sixteenth. A patch at a perfectly grazing angle keeps a weight of one through every change.
 
-Increase Rim tightness in the illustration and watch the region between the center and the contour. That is where the difference is easiest to see. The diagram shows the visual consequence of narrowing the response. The slider position itself has no universal conversion to a physical viewing angle.
+Increase Rim exponent in the illustration and watch the region between the center and the contour. That is where the difference is easiest to see. The diagram shows the visual consequence of narrowing the response. The slider position itself has no universal conversion to a physical viewing angle.
 
 ## A bright seam in an unexpected place
 

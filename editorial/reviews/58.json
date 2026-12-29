@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The lightning sign and emission studio distinguish a halo from direct material radiance and bounce. A mask exercise explains selective intensity and exposure.",
+      "reason": "At zero scene light the strip can still emit. Isolating it before the halo and checking the nearby guard distinguish the emissive mask, image blur and any actual lighting of neighboring geometry.",
       "version": 1,
-      "fingerprint": "a1ca2bac7b7608c98726666c9884359efba470b59660016fac94d7f89064e591",
-      "reviewed": "2026-12-27"
+      "fingerprint": "fca676cc85608d0ee243574a1d7fa5b011fc4c0cd9a25f84887261e0ced12f67",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender's Emission and Principled Strength settings cover the emitting surface. Epic's mask example isolates an emissive light source, leaving surrounding illumination dependent on the rendering method.",
+      "reason": "Blender documents emission color and strength in its Emission and Principled shaders. Epic demonstrates texture masks for restricting emissive regions, which explains how the strip is selected.",
       "version": 1,
-      "fingerprint": "7d00884f045e43778bb7538a0c88a8bbe49c70b613e3b03eaf87858bf6b0923b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5193a3f9016e0bb1dd8e6933156fbea0dad5cdb5d651c0ed07ff18716e4ecee6",
+      "reviewed": "2026-12-29"
     },
     "engine": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "654d482b8eed6ff68077d534eb6f9730a0f38517740e344e67b7d2b252b96704",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "With room illumination absent and halo off, emission reveals turquoise markings against black. It does not expose the surrounding temple.",
+      "version": 1,
+      "fingerprint": "404f8a9769f4c49257e1b01c3ca795efd5ad8a4d0de08136f80e0f1a075a8a03",
+      "reviewed": "2026-12-29"
     }
   }
 }

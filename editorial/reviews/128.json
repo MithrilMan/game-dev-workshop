@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Clarifies the meaning of polar lobe length and predicts how a change of mounting height alters footprint and illumination.",
+      "reason": "The chapter expands IES and connects angular intensity to the two synthetic lamp distributions. Doubling mounting height separates the recorded profile from its projected footprint.",
       "version": 1,
-      "fingerprint": "99dab6b36e3a02d63f75915fe3ba0bfbb0a612f11ac59061ebd3713832b12971",
-      "reviewed": "2026-12-27"
+      "fingerprint": "eb2b678839763cfdd2296a9f78fecc528619478c0e74baf69902c6bf1b2deea2",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s IES Light Profiles defines the measured distribution encoded by the file and explains its use with lamps. Light Properties provides the fixture settings.",
+      "reason": "Epic’s IES Light Profiles defines the Illuminating Engineering Society format for measured directional output. Light Properties explains fixture profiles and brightness controls. The illustrated lobes are synthetic.",
       "version": 1,
-      "fingerprint": "9f3a79b5157381016cc314cadc5b2900d5f2b54327fd374133df156809647472",
-      "reviewed": "2026-12-27"
+      "fingerprint": "37eca0b1ed6f1d70bcc18078f628376564eff135535bead5c26829daffd3d844",
+      "reviewed": "2026-12-29"
     },
     "interaction": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "8d21bbe1c19b6b6ea9d471895a3e35847bcffa15f732e512bc147c19dba9db1c",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At zero tilt, exponent 31 separated two bright pools on the right while keeping one narrow peak on the left. The answer distinguishes synthetic angular distributions from a measured fixture file.",
+      "version": 1,
+      "fingerprint": "1e81b5a5acf73742f7eac0c552f52df0cdc9b2cba3325f0fada360410a461ca3",
+      "reviewed": "2026-12-29"
     }
   }
 }

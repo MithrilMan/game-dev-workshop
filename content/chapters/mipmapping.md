@@ -12,6 +12,6 @@ Follow the shrinking copies in the illustration. A distant pixel can use one loo
 
 ## Watch the choice move across a floor
 
-Place a checkerboard on a long floor and walk forward. The region in front of you should reveal increasingly fine checks while the distant end stays steady. Temporarily tinting each level differently in a test material makes the transitions visible. Blending between adjacent levels can soften an abrupt line across the floor.
+In the tiled study force Mip level to five. Even the nearest tiles lose their triangular markings because that level applies everywhere. Now imagine walking forward across a checkerboard floor with automatic level selection. The region in front of you should reveal increasingly fine checks while the distant end stays steady. Temporarily tinting each level differently in a test material makes the transitions visible. Blending between adjacent levels can soften an abrupt line across the floor.
 
 At a very shallow angle, a pixel footprint can be long in one direction and narrow in another. A square mip level that steadies the long direction can blur the narrow one. Anisotropic filtering addresses that imbalance by gathering an elongated region.

@@ -8,7 +8,7 @@ A depth image normally gives the front surface at each pixel. It says little abo
 
 Imagine a reflection ray leaving a puddle and heading towards a bright sign across the street. Projected onto the screen, its path runs up several rows of pixels. At one sample the ray lies in front of a visible shop wall. A few steps later the ray lies behind it. Somewhere between those samples it may have met the wall.
 
-The drawing shows the progression of samples. A renderer can revisit the interval with smaller steps to locate the crossing more closely. At a likely hit it can use scene color already available there. This is especially attractive when the visible surface carries detailed material shading that would be expensive to reproduce.
+In the live depth strip set Ray slope to 60% and compare three steps with 35. The coarse samples straddle the narrow ridge without landing inside it. The closer spacing finds a point just behind its front surface, within the accepted thickness. A renderer can revisit the interval with smaller steps to locate the crossing more closely. At a likely hit it can use scene color already available there. This is especially attractive when the visible surface carries detailed material shading that would be expensive to reproduce.
 
 ## The sudden step at a bollard
 

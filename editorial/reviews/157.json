@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The amber footprints turn to either side. At 60° travel the two headings coincide without compensation, separate by 30° at half counterturn, and the cyan aim returns to the straight guide at full counterturn. This isolates orientation in one pose.",
+      "reason": "The amber footprints turn to opposite sides at the two travel limits. At 37° travel, uncorrected aim follows the lower body and full counterturn restores the straight dotted heading. This pose has no foot constraints.",
       "version": 2,
-      "fingerprint": "c6e4acefe36b780c818eb18a54ded9ff2f3b8470eab45b97ef6deeebf37aaa51",
-      "reviewed": "2026-12-27"
+      "fingerprint": "66c8e4a43b70bf7e4a39b790ac914303c9f0fe31f241da38011bdd72e68bfa5e",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 60° of travel, full compensation aligns the cyan arrow with the straight guide while the footprints stay turned. Half compensation would leave 30° in this pose.",
+      "version": 1,
+      "fingerprint": "87bdc8f4bfaf5015728c454088e5508959c7026d7aa36684028a125e1452a05a",
+      "reviewed": "2026-12-29"
     }
   }
 }

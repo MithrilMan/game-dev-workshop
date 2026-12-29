@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "2dc67fb2edb77c57c2d8d648de023db874d0de9af666c912a95912f78ed5dee3",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Increasing the film contribution at fixed 390 nm changes neutral lacquer to pink with a cooler edge. The left pawn and the light direction stay fixed.",
+      "version": 1,
+      "fingerprint": "21c5b658513b4ed58cfa356e9fc3f9cf7693b90d589f482dad33a7bf5012951b",
+      "reviewed": "2026-12-29"
     }
   }
 }

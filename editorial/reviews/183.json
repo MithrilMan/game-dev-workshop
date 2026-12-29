@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At strong flow the single lookup jumps from a bent streak at 100% to a straight one at 0%. The right panel shows the same second-cycle streak across that reset. At 50% both panels agree, and at zero strength neither lookup moves the pattern.",
+      "reason": "At zero flow both stripe patterns coincide. Strong flow exposes doubling in the mixed view at 85% phase. Across the cycle boundary the left snaps back while the second lookup fully carries the right. This is texture animation on a fixed surface.",
       "version": 2,
-      "fingerprint": "e4dcdb19ea102625fe9097cbf31f4d112e623dd886ae6827176945bd78524f66",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6d80d3e41d602ff9240103f7009eb6d9d0e7f367bdae0f47bd2c510448d436c8",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 150% strength the left stripes snap from bent to straight across the wrap. The right view stays curved with the second lookup at full weight on both sides.",
+      "version": 1,
+      "fingerprint": "942278392c0b2df337debc42bd209ab56b3684d85d46c5dbb262e6967dd701ea",
+      "reviewed": "2026-12-29"
     }
   }
 }

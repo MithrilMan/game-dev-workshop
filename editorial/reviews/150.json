@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At 108° the white gauges show 59% of rest width on both sleeves without correction. Full correction restores the right gauge to 100% without shifting its wrist. At zero bend both gauges match. The offset only targets the section.",
+      "reason": "At the default 88° bend, the left gauge stays at 72% as the right rises from 72% to full width. With no bend the gauges coincide. At maximum bend the uncorrected elbow narrows to 59%. Only this cross section is measured.",
       "version": 2,
-      "fingerprint": "3106fdc899497fb64e14a993a6662f50d33940028484a3944ce0b4b3d1d9f97d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "819cdb0db94f56085e501acae2786fc475a7be001c9183268821e7d1c1ef871e",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 108° both elbow gauges start at 59%. The right one alone opens to 100% under full correction. The checkpoint asks why the offset fades at rest.",
+      "version": 1,
+      "fingerprint": "053fe91439d8cb22a9130477f26625e4b403df4c762febf93c37df3baa931193",
+      "reviewed": "2026-12-29"
     }
   }
 }

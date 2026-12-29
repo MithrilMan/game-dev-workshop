@@ -50,6 +50,20 @@
       "version": 1,
       "fingerprint": "e4031d6b07654c4686b8e642a2a3fd4c6cceebba22729766b7c0d9bbfba9e47c",
       "reviewed": "2026-12-28"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "At a fixed lamp position the wall control took red bounce from zero to 84 percent and added a pink patch beside the white pool. Moving the lamp away reduced the estimate to 3 percent. It models one bounce.",
+      "version": 1,
+      "fingerprint": "9462350e56188d05d950ebeb4e4a73cba79180578267d4a205055fb6cb939d28",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Lamp position −125 cm kept the direct pool in place. Raising wall reflectance added a red floor wash and raised the return gain from 0% to 70%. The example models a single bounce.",
+      "version": 1,
+      "fingerprint": "320081b84deeabbc47fcd6cfefe0589b40a7ea66553638163a282d9901209205",
+      "reviewed": "2026-12-29"
     }
   }
 }

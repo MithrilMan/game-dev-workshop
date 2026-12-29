@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The Frost comparison tests shape contrast and preserved foreground edges. A lamp shade distinguishes transmitted brightness from seeing through a surface.",
+      "reason": "With more frost the fine tree detail disappears before the broad bright disk. The hand and checkerboard comparisons give a reason to consider the separation behind the pane and distinguish scattering from a render queue or blend choice.",
       "version": 1,
-      "fingerprint": "b3d4c95aa0f0b6badf265a36c4bbba7999af84e5a1ab3661de100cef703537f2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7aa7855d5281d6828ba6638253b2583524dc5c335e9de01d0448354d7df22c06",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Translucent section establishes the renderer’s blend category. Physically Based Rendering’s Dielectric BSDF treats transmission through smooth and rough interfaces, explaining the loss of detail behind frosted glass.",
+      "reason": "Epic describes translucent blending, Blender explains transmission and PBRT treats smooth and rough dielectric interfaces. Together they separate compositing from the physical change in transmitted directions.",
       "version": 1,
-      "fingerprint": "d29ae2e1ccc0a71026ab1f0da9389c0c32a31f7925fbf090258d08f70a267fe0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "43a4d15984cdc996568781127f12b91581e020508e6bfab7f3ef1d4210007e67",
+      "reviewed": "2026-12-29"
     },
     "study": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "fa4e03c090f09134f75f27ccb95a4af8b37e7630b2aeb49a01bd3ca79afc7e0b",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The right window loses its sharp crossbars before losing the broad yellow disk. The clear comparison remains unchanged.",
+      "version": 1,
+      "fingerprint": "52c99f7a83473523f0e6d3983e56c7bc6381447a39135d74ce7aea22d273b65b",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At −25 cm the sprite center meets the ledge. A 1 cm fade nearly matches the hard crop, while 80 cm softens only the right edge. Raising the sprite above the ledge removes the hard cut. The depth gap is analytic and uses the same units as the fade.",
+      "reason": "Lowering the sprite puts its center 35 cm behind the ledge. Raising it gives 97 cm clearance and both views look alike. At the default gap a long fade softens only the right contact against the synthetic depth slope.",
       "version": 2,
-      "fingerprint": "35c27be091a29ab7689617afe985b61555545764c0dad2dad41df3252ecc19fd",
-      "reviewed": "2026-12-27"
+      "fingerprint": "353cd29f630fdf4191bfddc150177472b023231a5e99e4bc4e77cfab40755676",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At a zero center gap the left crop remains hard while an 80 cm fade nearly removes the bright contact on the right. The shader uses a synthetic slope and positive depth gap.",
+      "version": 1,
+      "fingerprint": "cad3fc36b380d017ce12a14ba7fc5ca352518f8bb06f429de4570b1fdd4304f9",
+      "reviewed": "2026-12-29"
     }
   }
 }

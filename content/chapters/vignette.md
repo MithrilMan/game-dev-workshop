@@ -6,7 +6,7 @@ Place a small enemy near the corner and compare the scene with the effect enable
 
 ## Compare one spot with itself
 
-In the lab, put the divider near an upper corner and raise Strength. Sweep the divider back and forth over the same leaf or patch of sky. Then repeat near the sword. The difference between the two treatments grows towards the edge even though the scene lighting is identical.
+In the live temple choose Isolate. White passes all the light. Raise Feather to broaden the gray transition without moving its inner boundary. In the separate image comparison, put the divider near an upper corner and raise Strength. Sweep the divider back and forth over the same leaf or patch of sky. Then repeat near the sword. The difference between the two treatments grows towards the edge even though the scene lighting is identical.
 
 Follow the velvet folds in the illustration. The center stays bright enough to see the key and its teeth. As the cloth approaches the corners, its folds grow harder to distinguish. If raising the effect starts to erase details beside the key, the fade may be intruding too far into the part of the frame where attention is needed.
 

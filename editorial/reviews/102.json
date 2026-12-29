@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "1a2dbd587879203089c527ddb611469ca8edec27339bc510c1ab2aba4b5cb3d3",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At lamp angle 54°, 18 rays gave a compact yellow image then a grainy broad patch as spread reached 39°. The question separates sampling noise from the width of the reflection.",
+      "version": 1,
+      "fingerprint": "c417f70d2d3b9dbf6dd403cb656a577615138b12c6d43072aa9304c6de394898",
+      "reviewed": "2026-12-29"
     }
   }
 }

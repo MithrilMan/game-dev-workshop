@@ -4,11 +4,13 @@ Rotating all the leaves of a tree around the trunk makes distant branches sweep 
 
 At runtime a shader can rotate a leaf around its stem, then carry it with the moving branch. Freeze the larger motion to inspect the small one. If leaves orbit empty space, check how the exported pivot data and the mesh interpret scale and coordinates.
 
-## Turn around the orange point
+## Turn around the branch socket
 
-In the diagram, follow a branch tip and its orange attachment as Branch rotation changes. The tip travels through an arc while the attachment stays on the trunk. Every point on a rigid branch should keep its distance from the pivot throughout that turn.
+In the diagram, follow a white branch tip and its gold attachment as Branch rotation changes. The tip travels through an arc while the attachment stays on the trunk. Every point on a rigid branch should keep its distance from the pivot throughout that turn.
 
 Imagine subtracting the pivot position from the tip position. The result is a short vector from the attachment to the tip. Rotate that vector, then add the pivot position back. The same operation works for each vertex belonging to the branch. All those vertices need to agree on which pivot and axis describe their shared motion.
+
+In the live example the six sockets supply pivot coordinates directly to the leaf vertices. The branches swing independently. Epic’s Pivot Painter 2.0 tool can instead export the pivot data in textures and preserve a hierarchy of attachments. That distinction matters when the trunk moves too.
 
 ## What happens when the trunk moves?
 

@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The extrusion exercise diagnoses seams at split normals, explains why scale differs from local expansion and identifies limitations on internal strokes.",
+      "reason": "The expanded shell leaves its back faces visible beyond the original mesh. Comparing scaling with normal offsets accounts for uneven width and split normals, including why a painted seam receives no new geometry.",
       "version": 1,
-      "fingerprint": "4cd559be58512464862a85e64cb851a18d0cf83bda277190784e423b7572ace4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d8d20ba98b630e6146d456f1181e8cff383fb824456ea6f5bc12cad0c2188a1a",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "UCLA's inverse hull section demonstrates a second pass, scaling errors near the pivot and split-normal seams. Godot's cull_front documents the face selection needed for the shell.",
+      "reason": "ACM Studio at UCLA demonstrates an expanded outline pass with front-face culling in URP. Godot’s cull_front mode confirms which faces are removed.",
       "version": 1,
-      "fingerprint": "186ddc85f8f3ef46a46d1e6ad3d5273d9fe04df56a5400f6b0a5d1954ca4b1e0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b9666c5390fb1566ad58a1dbb423112d6a25622b03dd30d2eb67da4c105184b6",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "77e3880ef46f9fa9a9c3ff6190f3e525dbc96ce546f9f55e100e9307cb6a8ffd",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The expanded shell draws a heavy outer contour around the helmet and side pieces. The two inset eyes stay unchanged.",
+      "version": 1,
+      "fingerprint": "d88e68a99451214c4287b2c5716d3f4acaf42952a37294e58696fb12a79a2a44",
+      "reviewed": "2026-12-29"
     }
   }
 }

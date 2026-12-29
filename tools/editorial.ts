@@ -1,3 +1,8 @@
+import { exercises } from '../src/practice/catalog'
+import { special } from '../src/practice/modes'
+import { lessonFor } from '../src/learn/lessons'
+import { paths } from '../src/learning'
+import { samples } from '../src/learn/samples'
 import { gallery, locationFor } from '../src/evolution/scenes'
 import { primaryStudy } from '../src/labs/studies'
 import { lessons, domain } from '../src/labs/registry'
@@ -108,6 +113,38 @@ const articleCode = scriptDigest(
   'learn.css',
   'labs/Illustration.tsx',
 )
+const pathCode = scriptDigest(
+  'Learn.tsx',
+  'learn.css',
+  'learn/workshop.css',
+  'learn/Finale.tsx',
+  'learn/GuidedLab.tsx',
+  'learn/presets.ts',
+)
+const badgeCode = scriptDigest('learn/BadgeLab.tsx', 'learn/medallion.ts')
+const practiceCode = scriptDigest(
+  'practice/Example.tsx',
+  'practice/practice.css',
+  'practice/modes.ts',
+  'labs/StudioHome.tsx',
+  'learn/GuidedLab.tsx',
+  'learn/workshop.css',
+)
+function pathDigest(id: number) {
+  return paths.flatMap(({ stages, ...course }) =>
+    stages
+      .filter((s) => s.id === id)
+      .map(({ url, ...stage }) => [
+        { ...course, url: course.slug },
+        stages.map((s) => s.id),
+        stage,
+        settings,
+        pathCode,
+        sha(readFileSync('public/learn/' + id + '.webp')),
+        samples[id] ? [badgeCode, samples[id]] : primaryStudy(id) ? modelDigest(id) : workshop,
+      ]),
+  )
+}
 const assets = readdirSync('public/studies')
 const renders = sha(
   readdirSync('public/art')
@@ -122,7 +159,11 @@ type Decision = {
   fingerprint: string
   reviewed: string
 }
-type RecordFile = { id: number; schema: number; reviews: Record<string, Decision> }
+type RecordFile = {
+  id: number
+  schema: number
+  reviews: Record<string, Decision>
+}
 type Criteria = Record<string, { version: number; requires?: string; watch: string[]; question: string }>
 const criteria: Criteria = rubric.criteria
 const states = ['verified', 'needs-work', 'deferred']
@@ -166,8 +207,15 @@ const ids = new Set(entries.filter((t) => t.study).map((t) => t.id + '.webp'))
 assert.deepEqual(new Set(assets), ids, 'Caption and study files must match')
 function report(t: Term) {
   const { id } = t
-  const sourceLinks = readings(t).map(({ title, url }) => ({ title, url, check: checks[url] ?? null }))
-  const facts = { ...coverage(t), checkedLinks: sourceLinks.filter((r) => r.check).length }
+  const sourceLinks = readings(t).map(({ title, url }) => ({
+    title,
+    url,
+    check: checks[url] ?? null,
+  }))
+  const facts = {
+    ...coverage(t),
+    checkedLinks: sourceLinks.filter((r) => r.check).length,
+  }
   const p = plates[id],
     slug = t.path.split('/').at(-2)!
   const image = facts.art ? sha(readFileSync('public/studies/' + id + '.webp')) : null
@@ -182,13 +230,26 @@ function report(t: Term) {
       ])
     : null
   const inputs: Record<string, unknown> = {
+    practice: [
+      exercises[id],
+      practiceCode,
+      settings,
+      special[id]
+        ? id === 35
+          ? [badgeCode, lessonFor(35).cues, special[id], sha(readFileSync('public/learn/35.webp'))]
+          : [special[id], scriptDigest('practice/StyleStudy.tsx')]
+        : facts.engineLab
+          ? workshop
+          : modelDigest(id),
+    ],
     prose: [t.title, t.aliases, t.intro, t.guide, t.chapters, t.use, t.limit, t.related],
     references: [readings(t), video[id]],
     drawing: p ? [plateCode, plateStyle, diagram] : null,
     model: facts.study ? modelDigest(id) : null,
     workshop: facts.engineLab ? workshop : null,
+    pathLesson: facts.learning ? pathDigest(id) : null,
     scene: facts.evolution ? evolutionCode.get(locationFor(id)!.key) : null,
-    presentation: [articleCode, benchCode],
+    presentation: [articleCode, benchCode, practiceCode],
     art: [image, t.study],
     behavior: facts.interactive
       ? [

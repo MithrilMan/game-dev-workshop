@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The ball experiment connects a velocity discontinuity to edge bleeding. A rolling wheel shows why rotation creates different speeds across one mesh.",
+      "reason": "A car against fixed lamps and a ball passing bark expose a velocity boundary. The rolling wheel shows why a single vector for the entire object loses rotation.",
       "version": 1,
-      "fingerprint": "b32c72134a0efdcb5684fc945b0373c053e31023c0350bec81e04a592709ef45",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4e366666bb99f5dead97c951b63ada704b90f937f63202d5c64952069dcd5d9a",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Motion Blur section explains object contributions to the velocity map. The Velocity GBuffer discussion identifies single-vector limitations, crossing objects and missing secondary motion.",
+      "reason": "Epic’s velocity GBuffer discussion in Setting Up Motion Blur describes the one-velocity limitation. The post-process overview provides the object motion context.",
       "version": 1,
-      "fingerprint": "ceffedd66ba44c77566ea77bace9044c626238dfdba1baa581323911938fe85e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "16adacabea4fdfcc320a6d6afc4605d8cb174ba62e50c960814b7812229a3e9d",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The road markings remain sharp while the rear lamps stretch as travel or shutter increases. Either zero freezes the car. Only the car layer moves during the sampled interval.",
+      "reason": "At the longest interval the taillights span much of the road but lamp posts remain crisp. Either zero travel or zero shutter freezes the car. A separate car layer supplies the moving foreground.",
       "version": 2,
-      "fingerprint": "4bd5ac21b29e30227ea9b3fde714c0ea551297c5442f1f9152a8a16a6dcc1a77",
-      "reviewed": "2026-12-27"
+      "fingerprint": "05eb5749ad509210d796eb2b15ec6ccc8340366c8e3100c071771e8d0f253400",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The long shutter spreads the rear lights across both lanes while the tall roadside lamps remain crisp. The car is integrated as a separate layer.",
+      "version": 1,
+      "fingerprint": "f2f924f033a2daf0b7a7ec8585718cef5c82d7905af09338dbc6983b8b07402e",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -14,4 +14,6 @@ Lumen can continue queries against other representations. Its software tracing p
 
 Lumen’s Surface Cache records information about surfaces from a set of viewpoints called Cards. Looking up prepared information at a hit can avoid evaluating the full material and lighting there every time. A complicated interior may have recesses that the available views describe poorly.
 
-Try two changes in isolation. First turn the camera without moving any objects and inspect the cache coverage of the room that just left the picture. Then keep the camera fixed and swing the door shut. If the red tint gradually settles after the door stops, the time taken to update indirect lighting matters as much as the geometric visibility test.
+In the strip study lower Card coverage and raise Bounce strength. Only the strips with gold tabs pick up the red tint. The gaps illustrate a missing lookup. No rays are traced here, so use the diagram to examine the separate question of what happens at the screen boundary.
+
+In an engine scene, try two changes in isolation. First turn the camera without moving any objects and inspect the cache coverage of the room that just left the picture. Then keep the camera fixed and swing the door shut. If the red tint gradually settles after the door stops, the time taken to update indirect lighting matters as much as the geometric visibility test.

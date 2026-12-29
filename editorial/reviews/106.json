@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "654d482b8eed6ff68077d534eb6f9730a0f38517740e344e67b7d2b252b96704",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At phase 88°, broad white bands shrank into scattered tips when the cutoff rose from 35% to 80%. The answer identifies the risk of treating a smooth high point as a breaker.",
+      "version": 1,
+      "fingerprint": "650f898f24d1d98901aa8ce59ea0b109b6977468a48e4e1b5800b8ecc0c20f7a",
+      "reviewed": "2026-12-29"
     }
   }
 }

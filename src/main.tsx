@@ -10,6 +10,8 @@ import './labs/foliage/foliage.css'
 import './agents.css'
 import './offline.css'
 import './learn.css'
+import './learn/workshop.css'
+import './practice/practice.css'
 import './evolution/evolution.css'
 const root = document.getElementById('root')!
 const pathname = location.pathname.replace(/index\.html$/, '').replace(/\/?$/, '/')

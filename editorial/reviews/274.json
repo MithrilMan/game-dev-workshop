@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A six-building proxy explains when shared materials matter for draw count. A rooftop route and a changing clock reveal limits of grouping by distance alone.",
+      "reason": "Six buildings in the diagram retain windows while the eight-tower study discards them. These choices explain landmark loss and why mesh grouping alone cannot determine draw count.",
       "version": 1,
-      "fingerprint": "827da1d0fc9034bcbcf99c1e49ad42a901e0dac2aa4df2ab9c7b91f17b5071fd",
-      "reviewed": "2026-12-27"
+      "fingerprint": "35af364d647ffa253c804b834b6bfc6e431c1fbaa246f73f81f0b11b2938949a",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "World Partition HLOD describes merged and simplified proxy meshes for unloaded cells. Epic’s draw-call guidance explains why combining distant meshes and textures can reduce submission cost.",
+      "reason": "Epic’s World Partition HLOD guide describes merged proxies and instanced alternatives. Its optimization guidance explains material and submission costs.",
       "version": 1,
-      "fingerprint": "30def4a15cb512e3f09af5cc7906ed535d893c75ec2e6081aa64aab454b3f997",
-      "reviewed": "2026-12-27"
+      "fingerprint": "43094eb5398ebcf58f75e1686955e7fb4ba396648c1615e09e29234bae3328d4",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The distant group loses individual windows and roof trim together while preserving the stepped outline. Raising the threshold restores all eight towers at once. The replacement is one extruded skyline.",
+      "reason": "Nearby towers have separate windows and distant towers collapse to a small stepped block. Raising the merge threshold restores all eight at the same distance. The proxy uses one extruded outline.",
       "version": 2,
-      "fingerprint": "67c4d21337f6d87a609e1aeaaa0e074c6100a39cd6799a4fd419f2d60dc43793",
-      "reviewed": "2026-12-27"
+      "fingerprint": "eded425a391c2d47142e9cae403bacf6af0ce87b313d51f7524bbe81c4ac35f3",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 10 m the separate towers become one continuous stepped outline. Windows and gaps disappear together as the merge threshold moves below the viewing distance.",
+      "version": 1,
+      "fingerprint": "3ce797e50856297b3327bafd04cb113fa50fb1d88b9d35e8c19f35d2af811d9f",
+      "reviewed": "2026-12-29"
     }
   }
 }

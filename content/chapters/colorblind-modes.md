@@ -6,7 +6,7 @@ Check the instructions, minimap and world together. A changed marker with an unc
 
 ## Put the ring and cross under pressure
 
-Cover the colored centers of the markers in the diagram. Can you still assign each to its category? Now imagine shrinking them to the size of a distant map icon. A thin ring can close up as its pixels blend together, and a cross can lose its arms. A second cue helps only at sizes where it remains recognizable.
+Set Hue similarity to its maximum in the diagram. Compare the plain discs with the ring and cross. Can you still assign each to its category? Now imagine shrinking them to the size of a distant map icon. A thin ring can close up as its pixels blend together, and a cross can lose its arms. A second cue helps only at sizes where it remains recognizable.
 
 Place both markers over grass, snow and a crowded battle. A common dark or light backing can separate them from the terrain, leaving the shapes to distinguish them from each other. Check the chosen symbols against the rest of the interface. A cross already used for healing can make a poor danger signal.
 

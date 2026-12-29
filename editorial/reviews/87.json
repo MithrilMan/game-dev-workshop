@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "The Book of Shaders' Noise chapter treats noise as a field for shaping contours. Blender's noise inputs separate scale and detail. The radial bound is derived for this lesson's restricted circle example.",
+      "reason": "The Book of Shaders demonstrates changing contours with noise. Blender’s Noise and Wave texture references distinguish noise scale and detail from distortion of a repeating pattern. The radial boundary is the lesson’s application.",
       "version": 1,
-      "fingerprint": "3d7073e480e354f025966b12c1276903fa83eb8401d8e94958be78b91f73546d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "08816e6cb67c364fc1f72e68b948fc6e254d1d32a87a44433220a8d284610ee4",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -43,6 +43,13 @@
       "version": 2,
       "fingerprint": "d304d594e35dd2ddf2411804b345f91829087c6b19f265081a42a2c32476df78",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "Three broad lobes became 23 narrow spikes at the same 40.4% radius bound. The continuous edge supports the single-radius explanation and rules out detached holes in this model.",
+      "version": 1,
+      "fingerprint": "f542f735c64617f30507702dbcedd88aa9f5df6d9c2002d91b5a7bf35ad36003",
+      "reviewed": "2026-12-29"
     }
   }
 }

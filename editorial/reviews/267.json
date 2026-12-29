@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The bicycle and fence examples relate coordinate scale and subpixel shifts to XeSS reconstruction. A background reveal tests history separately from a static quality comparison.",
+      "reason": "Six input pixels become twelve output pixels at the stated scale. The car cells show a separate subpixel offset and explicitly distinguish their average from Intel reconstruction.",
       "version": 1,
-      "fingerprint": "e022b42476004c8d016b24ef8edce4fad48dcb7de468225f5ecd04dee05f43c5",
-      "reviewed": "2026-12-27"
+      "fingerprint": "067ac7ad924abdd8f166cba27e07359cb93a4ccc9454b513b1c2483cee7c3ea6",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Intel’s XeSS-SR Motion Vectors section specifies units, direction, dilation and depth requirements. Its debugging guidance addresses ghosting from missing motion. Epic supplies the general temporal upscaling context.",
+      "reason": "Intel’s XeSS-SR developer guide explains jitter, history warping and motion inputs. Epic’s upscaling overview supplies the distinction between internal and output resolution.",
       "version": 1,
-      "fingerprint": "a9f53f7b72d37b26dc5fed6a8fe076be79c08198f0eb2ec5534a281cdd407f9a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c864e79bb1693e045607ace964eed00c256be6da3c1451bd9d9e4da2f8a45fe3",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At zero offset the cyan dot covers the center of the gold dot and both crops match. A separated second sample changes the light strip on the right. The cell diagram illustrates XeSS inputs only.",
+      "reason": "The source crop goes from large blocks to recognizable lights as width rises. At zero jitter the dots overlap and the crops agree. At 0.65 px horizontal offset the second sample alters the right stripe. This illustrates sample placement before inference.",
       "version": 2,
-      "fingerprint": "6c72e94274326aa035c1ae54c7adf9e74c55852246ece62796bf6ba111484b08",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9ac01cf1db357dd35b432d0ffd81bc6691291fc581978f33e2c87998c73a7e8e",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At zero offset the bottom sample points coincide and the two crops agree. Separating the cyan points changes the light strip on the right at 56 columns. This is a two-tap average.",
+      "version": 1,
+      "fingerprint": "8eb5618c339bbdd2c1e3a9fb49cdf24f64b4f596faca6fcdf77e7d8b299e21e5",
+      "reviewed": "2026-12-29"
     }
   }
 }

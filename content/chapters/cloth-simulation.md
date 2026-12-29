@@ -6,7 +6,9 @@ Test a slow turn followed by a sudden sprint. Large changes between simulation s
 
 ## A flag held at two corners
 
-Follow the two amber points in the illustration as you raise Wind. They stay in place while the lower rows move sideways. The connecting lines show how attached and free regions can behave differently. This drawing prescribes the shape. A physical solver would have to find a shape compatible with its forces and constraints.
+Follow the two amber points in the illustration as you raise Wind. They stay in place while the lower rows move sideways. The connecting lines show how attached and free regions can behave differently. This drawing prescribes the shape.
+
+The live flag adds a third pin at the middle of the top edge and solves for the other points. With the wind off, watch the sag between the pins. Gravity first pulls free points down. Each pass brings connected pairs closer to their intended separation. Moving a point to fix one edge can stretch its neighbor, so several passes can make the same fabric hang much more tightly. This solver skips collisions between folds.
 
 Imagine marking one square of the fabric with ink. It can bend out of the picture plane and appear narrow without much change in the length of its edges. A simulation that lets those edges stretch freely can make a canvas banner behave like rubber. Resistance to bending and resistance to stretching control different aspects of the result.
 

@@ -6,9 +6,9 @@ Watch a quiet sky beside a detailed face. Frozen grain can look like grime on th
 
 ## A flat sky and a busy stone
 
-Set Grain low and sweep the comparison divider across the sky. Then find a stone with plenty of cracks and compare it at the same setting. The variation in the stone can disguise a pattern that is easy to spot in the sky. Raise Grain until it begins to compete with the natural texture on the stone.
+In the image comparison, set Grain low and sweep the comparison divider across the sky. Then find a stone with plenty of cracks and compare it at the same setting. The variation in the stone can disguise a pattern that is easy to spot in the sky. Raise Grain until it begins to compete with the natural texture on the stone.
 
-The lab uses a repeatable, monochrome pattern. Each adjustment changes the strength of the same specks. This gives you a stable comparison at a specific pixel. An animated grain pass could refresh the pattern for each frame and would need to be judged in motion as well.
+The image comparison uses a repeatable, monochrome pattern. Adjusting Grain changes the strength of the same specks. In the live temple, hold Grain size and Sample index fixed to make the same test with Amount. Change only Sample index to move the specks. This gives you a stable comparison at a specific pixel. An animated grain pass could refresh the pattern for each frame and would need to be judged in motion as well.
 
 ## When noise has another cause
 

@@ -8,7 +8,7 @@ Inspect it against the sky during a pan and again after a camera cut. Misaligned
 
 Picture two moments during a slow pan. In the first picture the antenna falls on a sample and appears as a dark dot. In the next it passes between samples. If the renderer can tell where that part of the building moved, the previous dot becomes evidence for a thin line in the new output.
 
-Follow the History, Network and Output blocks in the diagram. The game supplies observations from this particular scene. A trained model brings patterns learned during training to the task of reconstructing a higher-resolution image. The blocks explain the relationship between the inputs. They contain no measurements from an actual DLSS run.
+Follow the History, Network and Output blocks in the diagram. The game supplies observations from this particular scene. A trained model brings patterns learned during training to the task of reconstructing a higher-resolution image. The blocks explain the relationship between the inputs. They contain no measurements from an actual DLSS run. The road study stops at the same boundary. A deliberately simple blend exposes a second bumper when the motion estimate is wrong. The distance between the copies illustrates the input error. A trained model could respond differently.
 
 ## How to compare two quality modes
 

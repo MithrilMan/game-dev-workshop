@@ -39,10 +39,10 @@
     },
     "study": {
       "status": "verified",
-      "reason": "With power at zero, three large sparks remain bright but the masonry loses the pools of warm light. At full power, aging the sparks lifts the pools and reduces lamp power from 100% to 17%. The other 43 sparks carry no lights.",
+      "reason": "The three traveling lamps start low at 72% power and rise to 12% by the age limit. With power off the larger sparks remain visible against the dark bricks. The small sparks have no lights or shadows.",
       "version": 2,
-      "fingerprint": "5578ce37a3b1b68c588e83e29ee10fe5a4b738b85b499c79a35d2ebe86b7c831",
-      "reviewed": "2026-12-27"
+      "fingerprint": "81f232ed80f53b8aac7c83079327b2251197a11526d3462ef9ad174f4c68bc72",
+      "reviewed": "2026-12-29"
     },
     "evolution": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 1,
       "fingerprint": "dbef547b30ce2380ec254d5b654f026210f965c92c673e4552ab983673da79af",
       "reviewed": "2026-12-28"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At age 38% three bright cores persist with zero power. Enabling the lamps warms adjacent bricks at 68% remaining power. The other sparks do not carry lights.",
+      "version": 1,
+      "fingerprint": "113f4c0143c87b526a7f00c74e55c66fc170a8f3617452116832fdb02153a10d",
+      "reviewed": "2026-12-29"
     }
   }
 }

@@ -8,7 +8,7 @@ Now open a large door or move a bright forklift. A static capture continues show
 
 A capture usually records the light leaving surfaces as seen from one point. If a red toolbox occupied a shelf at capture time, the stored image contains red pixels in the relevant directions. There is no separate toolbox to move inside that image. A material sampling the old colors has no way to discover the empty shelf.
 
-The illustration separates the position of an object from the position of its recorded reflection. Picture the reverse case too. An object carried into the room after the snapshot can reflect the captured windows perfectly while being absent from every other captured reflection in the room.
+The illustration separates the position of an object from the position of its recorded reflection. Picture the reverse case too. An object carried into the room after the snapshot can reflect the captured windows while being absent from that same snapshot. The window positions may only be approximate because the new object need not sit where the room was photographed.
 
 ## Choose the instant deliberately
 

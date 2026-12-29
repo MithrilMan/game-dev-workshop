@@ -39,10 +39,17 @@
     },
     "study": {
       "status": "verified",
-      "reason": "At the same flight time a central strike leaves the crate upright. Moving the impulse 54 cm above or below center reverses the cyan corner loop while the gold center follows the same parabola. At time zero the crates overlap. This is free flight.",
+      "reason": "Opposite strike offsets reverse the corner loop and the sign of 12.27 rad/s spin. Time zero leaves overlapping crates and the last sample shows the same center trajectory with a rotated corner. Free flight omits the floor.",
       "version": 2,
-      "fingerprint": "e9b78226b674c37428dbe57605271777d72dadfbcb95bf81b2806e40198918bf",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c037a2ede4868f8a12eb5c4d617271f61dda1c66e4fafc0ca39d3fadff4f39ec",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "At 535 ms the cyan corner trace forms a loop for the high strike while horizontal speed remains 4.5 m/s. The central blow has zero spin in the same free flight.",
+      "version": 1,
+      "fingerprint": "efe90e80739f92b3b7171d5c84ed059de688b206a0b7ff0e3cf610227f575406",
+      "reviewed": "2026-12-29"
     }
   }
 }

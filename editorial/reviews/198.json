@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Moving across the wall with a fixed maximum radius isolates occlusion from range. A chest-height crate distinguishes visibility, awareness and projectile clearance.",
+      "reason": "The fixed-ground pedestal test raises both eyes, while the diagram raises a wall and the Effect lab checks range around a corner. A crouched guard exposes the limit of one ray.",
       "version": 1,
-      "fingerprint": "36be88eea310dd6fc5ffd67a30b37e23371dabdeb2f068379f89a1a81d70feb3",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5c09c4ad7bdd57ee55b7459705cab2c5d1e2d3828fac18812ff6871d824ee93c",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Red Blob’s Ray Casting discussion connects wall endpoints to visible triangles. OpenRA’s RevealsShroud documents range and height limits, showing how game-specific sight rules can extend a geometric test.",
+      "reason": "Red Blob’s 2D Visibility explains walls blocking directions. Keesing discusses grid visibility and OpenRA provides sight traits. The temple’s equal-height test samples a single height field.",
       "version": 1,
-      "fingerprint": "07bf7b6a892e33d40c72d8bcaaddf70814dd78c270f7d86d8cb4d32735fce9a1",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0afbbc5a9617bfef9057219d3349c471a25cf65336c653ba1c22df0c54793b41",
+      "reviewed": "2026-12-29"
     },
     "artwork": {
       "status": "verified",
@@ -50,6 +50,20 @@
       "version": 1,
       "fingerprint": "887e6b1a388b5b27aa741888032157c74418cd61b1629d2a1dfe64ceca436ba6",
       "reviewed": "2026-12-28"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "With aligned markers the low horizontal line hit masonry and showed a red cross. Raising both eyes cleared it. The bridge question distinguishes lost vertical openings from insufficient sampling.",
+      "version": 1,
+      "fingerprint": "9d2a2634e73d333a91ed62569134af9a6c8d9ef4745b15a1950459998819bd3f",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "The disk and diamond stay fixed as the first-hit cross on the central pedestal gives way to a continuous line at 3.2 m. The one-height representation explains the arch limitation.",
+      "version": 1,
+      "fingerprint": "7d90740876c94d9b6f12a3b991c3b66ead893fb1fffe9d4ad717ab652825fc81",
+      "reviewed": "2026-12-29"
     }
   }
 }

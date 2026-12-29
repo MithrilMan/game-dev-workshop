@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The courier and freighter scenario explains reuse, silhouette and what must change before a concept is playable. The exercise refers to the actual pod control.",
+      "reason": "Changing the pod spacing on a reused engine assembly exposes the cargo gap. A joint that looks plausible can still fail a collision check, which distinguishes free assembly from a kit with prescribed connections.",
       "version": 1,
-      "fingerprint": "1868c264fcca41a2c35b8b630d5fe598043156f631110d0d4f54c309a3b6ad8a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "555f1d1b3e77cf10395b05b4415e1cc58a6ec1bec3de9703f6417444eec1cfe7",
+      "reviewed": "2026-12-29"
     },
     "diagram": {
       "status": "verified",
@@ -32,17 +32,17 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Adobe shows how the spider reuses mechanical components. KitBash3D explains kit planning and Polycount illustrates joins and variation.",
+      "reason": "Adobe’s mechanical spider demonstrates reuse through assembly, KitBash3D explains how compatible parts are built and Polycount gives a modular environment workflow for comparison.",
       "version": 1,
-      "fingerprint": "3fc4581a36467318e47a69c7409ba730308d27aed0a57307f2f6f25051222c54",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3962c99daecd278d37b34cd115283664f86a4bc6590bf8183af7b07be9a095a7",
+      "reviewed": "2026-12-29"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Repeated the keyboard check at 320 and 1440 pixels under reduced motion. Engine pairs reached one and three, separation and spacing reached both ends. The readouts identify six pods, two wings and one canopy plus 158 px of spacing.",
+      "reason": "With reduced motion at 320 and 1440 px, keyboard input reached one and three pairs and both ends of separation and diagram spacing. The second setup reported six pods, two wings and one canopy. Offlining and reopening retained manual settings.",
       "version": 1,
-      "fingerprint": "3cbbecfa29331e630ba7441c12a97a13f8d3fbeb09081fcf17d46f49753e1b73",
-      "reviewed": "2026-12-28"
+      "fingerprint": "e9eeb2d874f63c34a2f2ac0bd83e7aa45d6649504edbac1591f236b0c8d4cba6",
+      "reviewed": "2026-12-29"
     },
     "study": {
       "status": "verified",
@@ -50,6 +50,13 @@
       "version": 2,
       "fingerprint": "b6168756cf8ced0a97d47b8d4f25d7ab06bde67976934689e7b09c4a50539632",
       "reviewed": "2026-12-27"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "One pair of yellow pods becomes three pairs. The counts for two wings and one canopy do not change, so the extra pods read as repeated modules.",
+      "version": 1,
+      "fingerprint": "66dd60cf37b4361d3de764f271a11eabb0c804afcaaadb1650cdf47e9db5b635",
+      "reviewed": "2026-12-29"
     }
   }
 }

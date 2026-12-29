@@ -6,7 +6,7 @@ Keep a reference frame with skin, a neutral wall and important gameplay colors. 
 
 ## Separate light from treatment
 
-Set Strength near zero and choose two patches on the same stone column, one facing the light and one in shade. Raise Strength and slide the divider across each patch in turn. The brighter region takes on warmth while the darker side cools. The boundary of the cast shadow stays in the same place.
+In the live temple, lower Saturation with Warmth at zero and Contrast at one. Both sun and shade lose color. The separate image comparison gives the two regions different treatments. Set its Strength near zero and choose two patches on the same stone column, one facing the light and one in shade. Raise Strength and slide the divider across each patch in turn. The brighter region takes on warmth while the darker side cools. The boundary of the cast shadow stays in the same place.
 
 A grade like this selects pixels by their values, so it can also warm pale cloth and cool the shadow beneath a tree. A new light placed beside the column would have a different reach. It could illuminate the column without reaching the distant tree, produce new shadows or change the reflections on nearby metal.
 

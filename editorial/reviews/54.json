@@ -43,6 +43,20 @@
       "version": 2,
       "fingerprint": "49df61f95a11aa0df6c78ba7815c11e353bb42ae56c5b06a4022de92bf26c30e",
       "reviewed": "2026-12-27"
+    },
+    "learning": {
+      "status": "verified",
+      "reason": "Adding a coat placed a compact white glint over the broad base. Lowering base roughness affected both sides. The lacquer scratch removes only the top layer over dielectric wood.",
+      "version": 1,
+      "fingerprint": "28cd15fa92f1cbb091f3223cc57c595fd450bf4d03325cb4d41225d057b1a3ba",
+      "reviewed": "2026-12-29"
+    },
+    "practice": {
+      "status": "verified",
+      "reason": "A sharp extra reflection appears on the right head and stem over the broad blue base. The left finish remains matte.",
+      "version": 1,
+      "fingerprint": "c6ae7c909ff3d1fc61262c5eae165747e271c526a6ffe3f9d667f5fe3592afbd",
+      "reviewed": "2026-12-29"
     }
   }
 }
