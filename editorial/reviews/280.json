@@ -1,6 +1,6 @@
 {
   "id": 280,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Two violet positions anchor the interval. The amber reconstruction sits between them and moves to either endpoint, illustrating an intermediate view without another simulation update.",
       "version": 2,
-      "fingerprint": "271a4d12d3ee90a3903fb38a53de41cc3b9f92d80a81a9f06cbbc1cc8ab86ce7",
+      "fingerprint": "cede3f3be930d84b9dc11341878e6db2073e950602117cd2ee5dab74adc48a88",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "The time control positions the estimate between two unchanged poses. The stated constant-motion assumption explains why this interpolation adds no input sample.",
       "version": 1,
-      "fingerprint": "3d011de15dba4793bafc944ad564ba5ab61610582ca292927e148ad28b97d55c",
+      "fingerprint": "ed2289a79fae7fbf795f0753b7f89a615ee6340788b29a660ce25f0df5760f62",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "The first and last poses coincide across panels, as does zero travel. Large travel makes the left double exposure obvious near the midpoint while the right holds one car. Interpolation uses a known layer displacement.",
       "version": 2,
-      "fingerprint": "c8f66f06b3f482da30584182ccfb34c7ab930c8889d321d80d09f2ff832ce9df",
+      "fingerprint": "2acdbe0f04735848bbde6f18d3da645a81e46876642f14816ab3643a52591b00",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "The initial poses agree. Halfway through the same long trip the blend shows two translucent cars and the right pane shows one centered car. This uses known motion.",
       "version": 1,
-      "fingerprint": "3f7da7d214ed9104640220478f2ffd76b39e60439b258c3a9fba32ab297a7d5c",
+      "fingerprint": "df4cf7868a7aec1289d8fd6842a251dba26f29b2c7d0ddb81b0e5222f61c5bd7",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "At halfway the text identifies two faded poses versus one intermediate car at unchanged travel, with the layer motion supplied. Keyboard at 320 and 1440 px · Between frames 0% to 100%, Travel 0% to 100%.",
+      "version": 1,
+      "fingerprint": "84740aa573f5affce447eaf993c4e4635989ff13ad1509dce6369b3beccb7f5e",
+      "reviewed": "2026-12-30"
     }
   }
 }

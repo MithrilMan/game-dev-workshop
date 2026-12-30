@@ -1,6 +1,6 @@
 {
   "id": 106,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "White streaks shrink from broad arcs to short marks near the tops of the same crests. The wave shapes remain stationary while the cutoff changes.",
       "version": 2,
-      "fingerprint": "d53364306d1d61ebba346854bc4edf2d1cb89fc5596f80ff555cde31201f7aa1",
+      "fingerprint": "85aac3139906edd4006fd4b16f3ac3ab3b27bea373cc0aac294936be507a75d1",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "A higher cutoff leaves only short white marks near the tops of the waves. Holding the crest shapes fixed isolates the threshold operation.",
       "version": 1,
-      "fingerprint": "8ed870cabe11b8179a0d5a9b99f1e8542ac2d6e217962fdd7e31651462770513",
+      "fingerprint": "0073f600425604225b5789ff514be0c1762fae5ca1c8a4da2f0b6621ef451130",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "Raising the threshold removed foam from the lower blue regions and finally the crest tips. Changing phase shifted the remaining white patches with the high points. The mask uses wave height and noise as a breaking proxy.",
       "version": 2,
-      "fingerprint": "bb4a913286c0515f75b7cc950f2cf7013fb5eeca7deba713838decb07148ae83",
+      "fingerprint": "e63cd0da6d65cb59c53a6ecf86b16295283d1ea3105e9dc7f8c33588ed835dfd",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "Stage 8 opens two foamy streaks either side of the transom. From Stern they move with the hull. Removing foam uncovers broken reflections on both sides without moving a lantern. The mask stores no flow history.",
       "version": 1,
-      "fingerprint": "299b396c15a8730aa3464204270a4261ad282f1f1d78de525a69e1562805c751",
+      "fingerprint": "48d3f38c4609e286695e4022aa7fbf947c69ecd8d549431a6f100a3a242008ed",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At phase 88°, broad white bands shrank into scattered tips when the cutoff rose from 35% to 80%. The answer identifies the risk of treating a smooth high point as a breaker.",
       "version": 1,
-      "fingerprint": "650f898f24d1d98901aa8ce59ea0b109b6977468a48e4e1b5800b8ecc0c20f7a",
+      "fingerprint": "765ba16dadd5ac1708c85250b6ef809f85e23751c2757bafa99bc6f2d945cc2c",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The readout identifies the 80% crest cutoff as a height proxy and the observation holds wave time fixed. Keyboard at 320 and 1440 px · Crest threshold 0% to 100%, Wave phase 0° to 300°.",
+      "version": 1,
+      "fingerprint": "4c12e2b1a35421393c49a5e447fbf92c019c20dafadf3b7f334654c3a9fdb441",
+      "reviewed": "2026-12-30"
     }
   }
 }

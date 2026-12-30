@@ -1,6 +1,6 @@
 {
   "id": 183,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "On the dotted start column all seven marks initially align. The middle mark travels farthest and those by the rocks barely move, tracing the velocity variation across the channel.",
       "version": 2,
-      "fingerprint": "966a0c8a1546836c05d830e403b75ae8c36d99bee8b1539f1c6380594eca0b9c",
+      "fingerprint": "8957cd803d61b47519c5386261488f775a84f8ffb3278a18bcc2c77bb058d032",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Increasing travel time pulls the initial straight row into a bow. The seven markers share a start time, so the center's lead reflects the illustrated current profile.",
       "version": 1,
-      "fingerprint": "75faefa5365a4b7fd7aea72b276f48790b3062f066cc6c80228601e100b3f954",
+      "fingerprint": "1b20ddc57dba538832d6ef3b404d6345b7d2407a50f2b506f024b5234cebaa67",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At zero flow both stripe patterns coincide. Strong flow exposes doubling in the mixed view at 85% phase. Across the cycle boundary the left snaps back while the second lookup fully carries the right. This is texture animation on a fixed surface.",
       "version": 2,
-      "fingerprint": "6d80d3e41d602ff9240103f7009eb6d9d0e7f367bdae0f47bd2c510448d436c8",
+      "fingerprint": "d86f09a57a5ea8859dd7fd265e8a882defbd96ac56d01b5ebc7e102a881eba39",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At 150% strength the left stripes snap from bent to straight across the wrap. The right view stays curved with the second lookup at full weight on both sides.",
       "version": 1,
-      "fingerprint": "942278392c0b2df337debc42bd209ab56b3684d85d46c5dbb262e6967dd701ea",
+      "fingerprint": "e577ecedeb5eb2271c37dab0174ceb2a63986631369d702febbeed6a3f38cc89",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The blend status reports zero first cycle and full second cycle after wrap, alongside a description of the left reset. Keyboard at 320 and 1440 px · Cycle phase 0% to 100%, Flow strength 0% to 150%.",
+      "version": 1,
+      "fingerprint": "7c5aa36b2b41d24311f94cc3ccfdd1868fd1d64b027959c66ae91eabd60e7bb9",
+      "reviewed": "2026-12-30"
     }
   }
 }

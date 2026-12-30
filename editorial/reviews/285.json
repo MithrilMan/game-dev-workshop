@@ -1,6 +1,6 @@
 {
   "id": 285,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The terrain swatch and transfer arrow identify the cached color source. Its green band spreads up the foot of the same rock while the silhouette remains fixed.",
       "version": 2,
-      "fingerprint": "d6930c38dd00f114d0cf45c012a2b23d4129d043817d74fe0bcaadbc4887ff41",
+      "fingerprint": "a3b4930ca67adf67ffad0d451cbf3b6151b65b40b076a20cc7f62d836ef6ea59",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "The height control changes how far the cached terrain color reaches up the rock. The stable profile isolates surface blending from changes to the mesh.",
       "version": 1,
-      "fingerprint": "e6086c6c9f71cc427fcfcab9d119f712a4b01c148cc854e3c1d6af6cea35d174",
+      "fingerprint": "a5b558c252a2b31f9e07b952228a785c7140a7890b64229bbb22f046fe1ce4c7",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Zero resident pages hides the entire track and sixteen reveal both rows of marks. Moving the gold marker shifts the track and loaded region together. The display gates a procedural stamp on page availability.",
       "version": 2,
-      "fingerprint": "d10fff543e8073d070d5e9eb7a378a9b986b7c312fad09b3d1df6979fddf2666",
+      "fingerprint": "9644b76b906e9d6a9e4d826de497acccc0a7b884e70cb8d2dae1613fdbf5ad04",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "Two pages display only part of the track below the marker. At sixteen pages both curved rows continue across the grid at the same position. The mask omits update delay.",
       "version": 1,
-      "fingerprint": "f9be65e0214f219ac5297aa2e6de07249fd1efbf88a22403a2ab76565edbe1f1",
+      "fingerprint": "a22948c0969688428f387e5767c38f4e517deca69ca39be5e8aafa69de0f076d",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The status identifies 16 resident terrain pages and explains why tracks depend on resident tiles at page crossings. Keyboard at 320 and 1440 px · Resident pages 0 to 16, Track position 0% to 100%.",
+      "version": 1,
+      "fingerprint": "aa2890f66e43718e81c885eeda7425950518121917d497a2b72368ae74913104",
+      "reviewed": "2026-12-30"
     }
   }
 }

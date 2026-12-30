@@ -1,6 +1,6 @@
 {
   "id": 46,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The middle grayscale tile changes only on its left. The packed image there moves from red to yellow in its lower interior and from magenta to white above, consistent with adding green alone.",
       "version": 2,
-      "fingerprint": "b31628f0ecd162b6762c703e7f9654ca02f03aae0534cb107ac55d40088f6449",
+      "fingerprint": "4f1d32d8e4155412893ad27a1cc1e20d7070f98e23756ad238615a5ac21a992f",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -32,24 +32,31 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing just the left part of the roughness tile moves the corresponding packed samples between zero and full green. The other half stays fixed as a reference.",
+      "reason": "Moving left patch roughness from zero to full changed the left green samples and their packed colors while the right patch stayed fixed. A keyboard adjustment from 40 to 41 survived selecting Occlusion. The diagram and the 3D feature-size control change different data.",
       "version": 1,
-      "fingerprint": "0e0c5f8811841bbe54fd5df482aa648a32c352df1ddf04801b53d9d34a97b14b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "68456e199f67ac3cbd5e70d30fa07bf1fbc4f9ba0cb0d8ada9e01341c40401c5",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "Switching channels keeps the packed image fixed while revealing a dark ring, diagonal stripe or nine dots. Feature size grows them together. These scalar masks illustrate a chosen channel order without compression.",
+      "reason": "In the article and phone studio, increasing feature size enlarged the same nine disks on the packed and blue tiles. The camera-only link restored the default 58% diagonal stripe at 4°. The model-only link restored 60% dots at 0°. Fresh, history and offline renders agreed. The shader constructs scalar masks, without texture compression.",
       "version": 2,
-      "fingerprint": "278fec37fecf31a69d3a937334b1f5050973819c76864582ac1ca0a5d83cc90f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d537232bce05b4ce7ac3983261835beb43ab282f4381c5a558c4bc849e55fece",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "The packed picture retains its ring, stripe and dots. Switching the extraction from red to blue replaces a grayscale ring with nine white dots.",
+      "reason": "Occlusion and Metalness both left the packed tile at 60%. The extraction changed from a dark ring to nine dots. The answer check identified the diagonal stripe as green in this convention. A model-only link selected Metalness in both the article and studio, even alongside a diagram setting.",
       "version": 1,
-      "fingerprint": "b9a54629d31c18baf3080e6c6a2b511dd0ad7e96d3b99b2df8a39dd9c8f8387a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "42bb79e8ba8584c864ba56a55c44333918ee20bae491ee44e1c71a31480933f3",
+      "reviewed": "2026-12-30"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "With feature size fixed at 60%, the readout named the dark occlusion ring and nine metalness dots. The packed image is identified as the unchanged reference. Keyboard at 320 and 1440 px · Mask channel 1 to 3, Feature size 0% to 100%.",
+      "version": 1,
+      "fingerprint": "22cc951ef64f0e6e922441410b4214af57743e43e68dd856c92cdbd61e451f6e",
+      "reviewed": "2026-12-30"
     }
   }
 }

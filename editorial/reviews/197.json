@@ -1,6 +1,6 @@
 {
   "id": 197,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -20,7 +20,7 @@
       "status": "verified",
       "reason": "The patrol is visible at twelve cells, lost at four and recovered at seven while the explored area persists. Keyboard movement and observer controls work at phone and desktop widths.",
       "version": 1,
-      "fingerprint": "d5f03197fa114676595a7e05d4d63a6cd706e30e3c44ac4d24c0ce37c8a3207d",
+      "fingerprint": "4f50bf8c0c7c012623d1114b8f85214f37685f4ad349cb250a6305ab24dea709",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -31,38 +31,38 @@
       "reviewed": "2026-12-29"
     },
     "accessibility": {
-      "status": "deferred",
-      "reason": "Visibility and memory reopened offline. At both widths the keyboard covered observer X from −5 to 5, radius from 1 to 14 and eye height from 0.35 to 7. Spoken distinction between remembered and currently visible ground remains unchecked.",
+      "status": "verified",
+      "reason": "Reducing radius from six meters to one placed the previous survey center outside current range. The canvas description explicitly distinguishes remembered, visible and unexplored ground. Keyboard at 320 and 1440 px · Scout position -5 m to 5 m, Sight radius 1 m to 14 m, Eye height 0.35 m to 7 m.",
       "version": 1,
-      "fingerprint": "0bd259948749f912e92da91da09f41e87a6efaef17e82031661db76bb5907c5d",
+      "fingerprint": "63d5af38005462b41291bf8aad6422e7611b7b86b198bd10acd558f5d522c0d1",
       "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
       "reason": "At a 1 m radius, the white footprint shrinks around the scout while the larger gray survey remains fixed. Moving across the courtyard shifts current sight but does not accumulate history. The blue temple uses one remembered visit.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "bc00de3b75b6ceed8217640d7db12fa38e2d878391f85e2cda15ab13940686fc",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With team colors retained, stage 2 dims the paving outside the moving scout’s circle and hides the lower guard. Removal reveals the clearing behind the patrol. This is current visibility only.",
       "version": 1,
-      "fingerprint": "9aa1ed6eabb391ea667dda896e4dd6bb4e1a8ff833778039c56cc63c2ae2826d",
+      "fingerprint": "23bcaacaf4bfccb86c944ba064bc8410ed4096d79a622e573bc155a5537f842c",
       "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",
       "reason": "Moving the observer left gray surveyed ground behind. The visibility-only preset removed it without revealing the guard beyond cover. The survey is fixed.",
       "version": 1,
-      "fingerprint": "bc6bf8cc95c4dd072900a29a715913c05be00f2c45f4a0d55aa2edd53e55b48a",
+      "fingerprint": "040a77b972fc4b9969e136b9e5b5a48f421835eb474162b6904d2999fb21ca23",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At a fixed scout position and eye height the white sight region contracts from 6 m to 1 m and exposes gray remembered ground. Only a predefined earlier survey supplies memory.",
       "version": 1,
-      "fingerprint": "b511adced36a71c5c1bceb6cc1b003f382c4bb1184fb84ffc038ff5950dd8546",
+      "fingerprint": "5ab14fedf9a27d5d1905b06cfcce8aefaa5af593501981690221b15595f11be9",
       "reviewed": "2026-12-29"
     }
   }

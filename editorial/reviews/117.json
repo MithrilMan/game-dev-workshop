@@ -1,6 +1,6 @@
 {
   "id": 117,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "At 85 degrees the card catches only the center ray and the readout falls to 9%. The visible normal turns with the card. The caption separates cosine illumination from the discrete ray count.",
       "version": 2,
-      "fingerprint": "7403ae8c4345efd9f91d102f5251ed93311f400774417692b61c2957cad8a2f6",
+      "fingerprint": "053395422c765eeb32eb7cfa441cece60c342d5568da59ee60e1dbe38dc47428",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "In the lantern study zero direct light removes the floor contrast while the fill remains. Raising it restores the cast shape, which rotates with the sun.",
       "version": 1,
-      "fingerprint": "7b2335c22938848f20081c745b087c9bfc3bb0f1cadce9476097c95c59cd497b",
+      "fingerprint": "76a076bcf36d77a41c50fb831f0668e3e563a1f5c139c21ebc42ae7d1c15ee77",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,29 +41,36 @@
       "status": "verified",
       "reason": "At zero Sun power, Isolate went black even at full Sky fill. Restoring the sun and sweeping azimuth moved the lit patches and cast shadows across the steps. This measures a directional source, with no distance falloff.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "0508415f33cf05b7d1d472e653826b930823ff41d0a795885fc0a6eed0bfd870",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "Stage 2 adds a distinct solar disk and a short glint behind the boat. Removal leaves the glowing stalls along both piers. The direct term does not trace shadows.",
       "version": 1,
-      "fingerprint": "299b396c15a8730aa3464204270a4261ad282f1f1d78de525a69e1562805c751",
+      "fingerprint": "48d3f38c4609e286695e4022aa7fbf947c69ecd8d549431a6f100a3a242008ed",
       "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",
       "reason": "Disabling direct light left the blue fill. Changing azimuth moved the bright face of the plinth in the isolated contribution, with the same sword position.",
       "version": 1,
-      "fingerprint": "210ee04499c2ade4a4319587f88a93453dbc7deeec7ecd2630f97815acf81eae",
+      "fingerprint": "7c2ea22d654cde41fb06eb35900eab5efafdb68a0355b60e1a958d4d74a3bd37",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "The isolated sun contribution moved across the column bases and steps as azimuth changed from −65° to 65°. Shared sky fill is subtracted, so black in this view concerns the sun alone.",
       "version": 1,
-      "fingerprint": "6b25040a71f6d9e45b4657e4b65f4475fb1f9949b2a7d1b47ed22eaaf2e0b6a6",
+      "fingerprint": "35c369751aa130ad580dbf0b4afb58ea3a401516a5153162d11e78573466d7bd",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The isolated direct term is described as the difference from a sunless render. The step example separates turning the sun from changing fill. Keyboard at 320 and 1440 px · Sun power 0 to 7, Sky fill 0 to 3, Sun azimuth -125° to 125°.",
+      "version": 1,
+      "fingerprint": "9ab437e14559e70cbdae80240b3ac6ae7e5430454f091c9604bcf393ce08154b",
+      "reviewed": "2026-12-30"
     }
   }
 }

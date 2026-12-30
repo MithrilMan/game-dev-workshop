@@ -1,3 +1,4 @@
+import { signalDescription } from './signalDescription'
 import { guidance } from './guidance'
 import { Divider } from './Divider'
 import { settingsHash } from '../settings'
@@ -109,6 +110,7 @@ export function Studio({
       ? 'Turn Sun azimuth or lower Map level. Each square stores a surface seen by the sun. The camera and filter do not change this map. Switch to Scene to see where those samples land.'
       : (guide?.tryIt ?? info.tryIt)
   const { canvas, engine, stats, failed } = useEngine(setup, playing)
+  const description = !failed && stats && signalDescription(setup)
   const pointer = useRef<{
     x: number
     y: number
@@ -311,7 +313,7 @@ export function Studio({
               tabIndex={failed || view === 'Light map' ? -1 : 0}
               ref={canvas}
               aria-label="Temple viewport. Arrow keys orbit, plus and minus zoom. W and S raise and lower the target."
-              aria-describedby="hint"
+              aria-describedby={description ? 'signalDescription hint' : 'hint'}
               onPointerDown={(e) => {
                 if (view === 'Light map' || !e.isPrimary || e.button !== 0) return
                 e.currentTarget.setPointerCapture(e.pointerId)
@@ -472,6 +474,11 @@ export function Studio({
               </label>
             ))}
           </fieldset>
+          {description && (
+            <p id="signalDescription" role="status" aria-atomic="true">
+              {description}
+            </p>
+          )}
           <p id="hint">{hint}</p>
         </div>
       </div>

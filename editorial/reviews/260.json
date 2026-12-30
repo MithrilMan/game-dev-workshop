@@ -1,6 +1,6 @@
 {
   "id": 260,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The single center sample gives a binary result. Four simultaneous tests resolve intermediate values, including one lit dot and a quarter-strength swatch at the default.",
       "version": 2,
-      "fingerprint": "8f671fd4e786c7e3b040db0a839c70d0d904a114a7276badeb4d4f599f41c23a",
+      "fingerprint": "ade21f0f1607f6602e4fd2482d174496fbdba72f5cd30b88776ed0cba4cb4819",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Sliding the diagonal past individual dots produces quarter steps in the four-sample result. The center-only result instead changes once, within the same frame.",
       "version": 1,
-      "fingerprint": "37066f77b35c8c4af638c8bbd147ee8f8bdb07a72fd6cfaf5b1a9c99032739f0",
+      "fingerprint": "37ab3f5347b5c8c660599357c4a0376b2174c5fd241b9250c7dbcf415ae5e56c",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Tilting the edge changes a shallow staircase to a steep one. A single position matches the reference and eight create several intermediate colors on the right. The shader evaluates a synthetic pattern in a 27-cell grid.",
       "version": 2,
-      "fingerprint": "5e70f933b67b1770479dcd566a61dba9524e39ab87997d36736e9531d9012ab7",
+      "fingerprint": "cde82cd64bc7a52358ef64e50816a12eb698ddaf53ccfb0a6aada3cb72a34563",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "One center test matches across both halves. Eight positions give the right grid intermediate edge squares while the diagonal angle and interior colors stay fixed.",
       "version": 1,
-      "fingerprint": "479026f5247ad87ae9372a86c8bae5f7978212674d47481438956ee170c96a1b",
+      "fingerprint": "8512aa90c9f546fee8e3ecdb485e29f1141022920d26fdfff8d9746a0646c6eb",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The two labeled grids compare a single center test with eight coverage positions per pixel at the same angle. Keyboard at 320 and 1440 px · Coverage samples 1 to 8, Edge angle 6° to 60°.",
+      "version": 1,
+      "fingerprint": "3aeaa7e7355f1f16e6c605517d69491c8f4e7223e28895c961ab1d023db0b85c",
+      "reviewed": "2026-12-30"
     }
   }
 }

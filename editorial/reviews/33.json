@@ -1,6 +1,6 @@
 {
   "id": 33,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The paint row separates an orange body from a neutral highlight. In the metal row the diffuse disk stays black and the tinted specular disk matches the result. The ray inset locates the two paths under a common light.",
       "version": 2,
-      "fingerprint": "a7ea39052252c5e2de1b668b7846db507dea77ba75395f733d9707c5ecc73bc4",
+      "fingerprint": "69f20c9705d775e9c8bed55e50e6b94f3512cfecc082ee78b35b554a42ffa94e",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "With the temple material comparison still available, the separate pawn control spreads reflected room lights across the curved gold base. Rotating the lamp leaves the polished reference sharp.",
       "version": 1,
-      "fingerprint": "fc3c2a6e2ba679bb20c748bd83eb6ae529f5d1958bd0c82e4af68ae41cb6ad19",
+      "fingerprint": "17920ef2f50972a57f088138eb11f7addf769e008a81f451065f2fdcc3e2986b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -38,38 +38,38 @@
       "reviewed": "2026-12-27"
     },
     "accessibility": {
-      "status": "deferred",
-      "reason": "Keyboard adjustments covered metalness 0 to 1, roughness 0.03 to 1 and panels 0 to 2 offline at both widths. Room light plus emission was available. Spoken identification of the self-lit gem against the dark guard remains unchecked.",
+      "status": "verified",
+      "reason": "With the environment at zero the isolated result described the dark guard and self-lit gem. Restoring panels changed the canvas description to a reflecting guard while the gem still emits. Keyboard at 320 and 1440 px · Metalness 0 to 1, Roughness 0.03 to 1, Environment 0× to 2×.",
       "version": 1,
-      "fingerprint": "03bb7df9f30be63811b6628208aab20ff926013cc1288a4cf50284d92022b3b8",
+      "fingerprint": "f23b9feab346400cf1aa01d2991a7af7c0adc5b084a24796a5026dc06c242253",
       "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
       "reason": "With Metalness at one and Environment at zero, Isolate left the cyan gem visible while the guard and sphere became black. Returning to Scene restored a direct highlight. Compare now keeps the room intensity identical on both sides.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "a164fdfc340735f7110313df2625ab246de24ef7851a3fc555e3d52ed66cdf42",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With color, metal and roughness fixed, stage 5 concentrates the bright spot high on the orb. Removing GGX keeps the city in place but changes that lobe. The environment is stylized.",
       "version": 1,
-      "fingerprint": "8aacaeb29f76cb6d905a3eab75663ff2ac04cff23bab9535cd9bbc94c578f07b",
+      "fingerprint": "9294ade17443b443827848ba228d665ebbb2a5957ebda7e432a82aa512af63ce",
       "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",
       "reason": "At zero metalness the two compasses matched. The full metal preset darkened the gold between reflections on the right, with the painted reference unchanged.",
       "version": 1,
-      "fingerprint": "0eb72db9b9d4391483cebae37d57678dcd00e498c12cc8ca0788687bf1558abf",
+      "fingerprint": "77e537a5fe9584670f0318cb9df82953dad332a75e9d881f30424584ef75a27f",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "The lightless isolated view retains a cyan gem and blade mark. Restoring panels reveals the reflective guard and ball at the same metal weight and roughness.",
       "version": 1,
-      "fingerprint": "129a8d9274ba1dcdd1ca00e628ecb0af85df904e345cc86103f28b1a375e3a05",
+      "fingerprint": "f7c3c56d75d410b4dc102bad7b562f37ad42130184a61c7e92d19fe8452a86f3",
       "reviewed": "2026-12-29"
     }
   }

@@ -1,6 +1,6 @@
 {
   "id": 166,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Both the dotted sightline and the beam aim at the ring across its full vertical travel. The bright core starts at the rotated muzzle and ends at the target, with no slide at the pin.",
       "version": 2,
-      "fingerprint": "498d0e32fcf13728104b4dd08e1c29a1239e2b499d9bdeb3498de65232b010e2",
+      "fingerprint": "b1fab14b9aec32a24f63210324c407638933b5bf73d69344c38229148d7fa56f",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Moving the target up the rail changes beam angle and muzzle direction together. The pin stays fixed and the core reaches the ring center across the sweep.",
       "version": 1,
-      "fingerprint": "899e165f4374db05dfa0f621560e2a66bce9472ea640fa27560068fdd2ec3e74",
+      "fingerprint": "dd1925908696c9e4bc94e4603df362d14b4346575365d5a480c87d17d81fc1ff",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "At both target heights the core rests on the sockets. At the default height the straight path matches the 4.81 m gap and the irregular one grows to 8.14 m. This frozen shape does not simulate electricity.",
       "version": 2,
-      "fingerprint": "189c5ea2556c5e10c2b57c0907a4094d90d33fce678457564a85213fc79068f3",
+      "fingerprint": "3a1dff860805e3a3f91eb19571946326a1bd71a32e4d609253d36edf242551f1",
       "reviewed": "2026-12-29"
     },
     "evolution": {
       "status": "verified",
       "reason": "Stage 1 sends the bright core from the opening between the teeth to the crystal. Scrubbing Jaws moves the beam origin with the upper jaw. Removal retains the thinner arc and sparks. The beam is a strip, not a flame simulation.",
       "version": 1,
-      "fingerprint": "fd7603c2ea7bf9df3bbd0496ede7352a8c9c20639dceb8c0f37c6a9816a85e31",
+      "fingerprint": "0fdb3e15097c4fa783c6ac60d2cc8427453a49bd733ecff0bb13d40dc6c42e2c",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "Both sockets remain attached at the same 4.89 m gap. Full jitter bends the measured path to 8.20 m. The seeded interior offsets taper at the ends.",
       "version": 1,
-      "fingerprint": "304e3e3ddc77892ad894ced1320a8eb4111a760cb073a50d1bd549178734467d",
+      "fingerprint": "709667cf4d32e0dd3237b06bed3714374a1e980f09d1e9dd78481eb792c222dd",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Separate lengths of 4.89 m between sockets and 8.20 m along the arc explain the detour without following the glow. Keyboard at 320 and 1440 px · Target height -100 cm to 100 cm, Arc jitter 0% to 100%.",
+      "version": 1,
+      "fingerprint": "148f95a8ef61f35a95b438feef3f9405ac86d6497a12cc5c8efd28c737166c5a",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 161,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Three gold guide curves remain visible among the generated strands. Frizz spreads the lower tips while maintaining the roots and all three guide shapes.",
       "version": 2,
-      "fingerprint": "56ed22dc7add00e0ae103301caa6d5f4e36e8cf698683969f5772b29b7101f4e",
+      "fingerprint": "9531acc61d2419f346bd467a77b456a71b7cc95693d1ad9d17159aa5ebc61fa8",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Frizz opens gaps between the lower strands while the gold guides retain their shape. The fixed roots isolate the variation applied to interpolated hairs.",
       "version": 1,
-      "fingerprint": "9d32fb803a38b74e60bdf857a8861f6b9a95588486595a6671c899d51ebb3ce4",
+      "fingerprint": "1d9a30e36f9132118f2d406f8634a219c21d70da6d8087bde2baa41fd3704b20",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Comb steers the three guides and their fine strands to either side. At the default comb the smooth edge becomes a tangle at maximum frizz while the gold guide points stay fixed. This is a geometric groom.",
       "version": 2,
-      "fingerprint": "01bf2ce68d76648dcdd28824c93f94c70d343e718779fb26d4c7e1c0f3e2c86d",
+      "fingerprint": "df5e462a11942f9adfa90d597921e1fac079cbfa7decb042cdd0c3b24520f257",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At neutral comb the three gold curves stay in place while the fine strand tips spread into a ragged silhouette. This isolates geometric variation from guide motion.",
       "version": 1,
-      "fingerprint": "89d812317b80bd1a6e7a07601af4b6a4e1d8c84852bb424e32434bb70e6ca3b9",
+      "fingerprint": "fe00d44833b0bf4f9bd0c08b591f3698f9573a7c3c2abf2c0c1a5a56a4a9041e",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The description separates guide curves from fibers that stray at the tips. Counts remain three guides and 130 generated strands. Keyboard at 320 and 1440 px · Comb -100% to 100%, Frizz 0% to 100%.",
+      "version": 1,
+      "fingerprint": "33ce1b99f05896b971cdfaac218bad2bba7fbacc38850de8065d21339a4c13e7",
+      "reviewed": "2026-12-30"
     }
   }
 }

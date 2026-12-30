@@ -1,6 +1,6 @@
 {
   "id": 95,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The turquoise ray coincides with the dotted extension for equal indices. At index 2.20 it travels closer to the vertical and reaches the floor left of the original mark.",
       "version": 2,
-      "fingerprint": "d9a7f9c60ad2f631c4a55f81b3993ac6635839282284dfe96cf50984d373fac1",
+      "fingerprint": "4f50ef228d0ec68fa148491c7302127278aa5551c27da55cdb47df83d58e7ff1",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Starting at equal indices provides an undeviated path. Raising only the lower index separates the floor hits and reduces the angle to the normal across the flat interface.",
       "version": 1,
-      "fingerprint": "4fb58386e5eb36e6339e53675beeba545bcc4ae0b58e6949340858d56744e9c2",
+      "fingerprint": "4bb0a7904e632206ab5c2080c742320b1916d10ed9138cb463fc4811fcbca2cf",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "With equal indices the transmitted ray followed the dashed continuation even at 75°. At 54° incidence, increasing the lower index from 1 to 2.35 reduced the lower arc to 20.1°. Snell’s law supplies direction only.",
       "version": 2,
-      "fingerprint": "53e53cef57896663c54c66b970e33f63e5c9b2491becb69923e0fd0efbfc1e5a",
+      "fingerprint": "83ccbb2330c85304063252b198ffa60e3d447cf4637988d6da0e9dcd060525da",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With bottom bands and waves, stage 3 bends the submerged buoy stem relative to its upper red casing. Removal keeps moving highlights but straightens the submerged view. One depth layer supplies the bed.",
       "version": 1,
-      "fingerprint": "69c93fb0cfe74aa9ed701d275120a2bfddb7810156a6500b2afad9db025ad170",
+      "fingerprint": "68a8b9c92f1e13aa2d0db29b587c2e1e9e7009f4bdae7d2cbfcceb540d04cb99",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At 54° incidence the outgoing ray followed the dashed line at index 1.00 and bent to 32.6° at 1.50. The vertical normal anchors both angles. No reflected power is inferred.",
       "version": 1,
-      "fingerprint": "ebeed83d74444e439a80cf543299cebbe3bb748aa810f68e9693ab6f242c7566",
+      "fingerprint": "faf655c776b982d559e2f2eb69c5b1f585998de2c48c307a85bf2474edd26da8",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "At fixed 54° incidence the second medium reached index 1.50 and the transmitted ray reported 32.6° from the normal. Keyboard at 320 and 1440 px · Incident angle 5° to 75°, Lower index × 100 100 to 235.",
+      "version": 1,
+      "fingerprint": "419515eb08ded304d8041ff69429aa07f92b6d27a6179cc8e9db852d0195b6e7",
+      "reviewed": "2026-12-30"
     }
   }
 }

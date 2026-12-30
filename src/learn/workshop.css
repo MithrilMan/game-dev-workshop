@@ -234,9 +234,9 @@
   font-weight: 600;
 }
 @media (min-width: 891px) {
-  .guidedStep .lessonPlay:not(:has(.expanded, dialog[open])) {
+  .guidedStep .lessonPlay[data-fits]:not(:has(.expanded, dialog[open])) {
     position: sticky;
-    top: calc(min(84px, 100vh - var(--labHeight, 950px) - 25px));
+    top: calc(var(--bar) + 10px);
   }
 }
 @media (max-width: 890px) {

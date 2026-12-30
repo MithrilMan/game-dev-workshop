@@ -1,6 +1,6 @@
 {
   "id": 137,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The nearest surface changes from the floor to the advancing roof. At the default extension the gap falls to 28 against the sample radius of 35. The sample overlaps the roof while its center ray still clears it.",
       "version": 2,
-      "fingerprint": "008c96a03bc466af4a9f0d720dde153bec094df1302a2b76d6f0586fe989c6b6",
+      "fingerprint": "fdd88d24dd5d47a457d3644d87c63823443a85a79ca0a3a534514e785f8b1745",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "At the reset position the 35 px sample overlaps the roof while its vertical center line still clears the edge. Extending farther closes that line too. The caption describes the extra samples a full estimate needs.",
       "version": 1,
-      "fingerprint": "4dbac4b923c374789bf09a04027c38f669b14ea5be847e27003f0c18dd981f6d",
+      "fingerprint": "12f760cc3b9c3fa36601cbc20e28be832e6a6dd21462d8bce388ef40cd8ec58d",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Extending the slab restricted the probes underneath it. Enlarging their requested radius exposed a gap between the pale request rings and the smaller red shells. This tests local box clearance without a full occlusion integral.",
       "version": 2,
-      "fingerprint": "da4b53f82fdfff8c7394cb633449dc5a28a8cc1d0666ca611fdd04c3f583ffee",
+      "fingerprint": "799963e58bd12ebf58ab1706b1c1ae98c89e7e286700db881c57f3af0148abaa",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The 72 cm probe requests initially fit under the short ledge. Three red shells shrink inside their request rings as the slab extends. This is clearance before lighting integration.",
       "version": 1,
-      "fingerprint": "29dcdc82c301224327a3cd955f14e8c3184d00a00b863a0870074855a7da4ccb",
+      "fingerprint": "66d01df5cdb11ecea87d8a0b36fa156df24f2240044e99d847f67fd1641bfa8f",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The output identifies three of six probes as clearance-limited under the deeper ledge and the note explains why they shrink. Keyboard at 320 and 1440 px · Overhang width 35 cm to 340 cm, Probe radius 8 cm to 79 cm.",
+      "version": 1,
+      "fingerprint": "7d987e01ae8f37acf4e8388a14a875020d340bf504f69fd73c4a14f77fe077bf",
+      "reviewed": "2026-12-30"
     }
   }
 }

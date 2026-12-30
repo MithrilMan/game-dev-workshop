@@ -1,6 +1,6 @@
 {
   "id": 135,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Moving the wall away drops its horizon from 76 to 29 degrees and increases the weighted sky estimate from 53% to 88%. Shorter cyan spokes show the cosine term in the overhead slice.",
       "version": 2,
-      "fingerprint": "e29627f50b043c636d5f0c297e7862cb8e4ee69a941e32a1e2624cebdd5d4646",
+      "fingerprint": "ee854cd9d2a48c9ecc29b9b8f2fa15256f247474c75f5f56148dbe73cd608682",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Moving the wall from 12 to 88 px away increases weighted sky visibility from 53% to 88%. Shorter grazing spokes explain the weighting within the overhead slice.",
       "version": 1,
-      "fingerprint": "419ebec88e6a03332ba849055f8a29f0f2d55bfe51bb4e2f8c7048fc42e58bc0",
+      "fingerprint": "d5e4d620e9a38f4fffe71fa15871910a3a81f83433679c741ae3fcf9a80e17a8",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Moving the blocker away narrowed the dotted sector. At fixed offset, tilting the normal away and toward the blocker changed visible weight from 100% to 39%. Spoke lengths encode cosine weighting in one slice.",
       "version": 2,
-      "fingerprint": "2b1f9d11e5a171c41767db48f601631eeb2e6f02f4b7d962e54b86148ec3c7ad",
+      "fingerprint": "8fd0f3cdd1fac7a95bc790155b0bbf1e9b5395a14c7005443cacea9ab1411191",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The white normal turns toward the unchanged wall at 102 cm. Long dotted spokes replace open spokes and the weighted fraction falls from 100% to 46% for this slice.",
       "version": 1,
-      "fingerprint": "d6ac3d2c19cf4abd9dc9a359f1664977bd8a87f86766e2c9c7f19e12e4a06526",
+      "fingerprint": "02c2dba067eeb4ae1eea0b752a3b2d1e59f8819ee06e5fcd7360b43c0e72c0cb",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Changing normal direction toward the wall leaves a stated visible slice weight of 46% and the note identifies the weighted spokes. Keyboard at 320 and 1440 px · Blocker offset 20 cm to 250 cm, Normal tilt -65° to 65°.",
+      "version": 1,
+      "fingerprint": "a35bfcd37dae2fcf2b3d64b9bef828d30aad400befb3fd170d93d6e2211f2e36",
+      "reviewed": "2026-12-30"
     }
   }
 }

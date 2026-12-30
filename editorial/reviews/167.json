@@ -1,6 +1,6 @@
 {
   "id": 167,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The three-sample arc has angular joins between cyan blade positions. At 21 samples the same first and last positions bound a smoother trail on both edges.",
       "version": 2,
-      "fingerprint": "13967a38ddd3ed067df9361d68c52bca007e66dd49145d01f36586ac137c53d4",
+      "fingerprint": "971e4f72d0633f65fa4ae2cb1efb14afaed472b5cbdff1c707f66a3798c975dc",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Going from three recorded poses to twenty-one reduces the polygonal bends along both edges. Identical endpoints isolate how sample density affects a joined ribbon.",
       "version": 1,
-      "fingerprint": "d403a00d1d939a9eba749e98439e643474d06feee5d553e82cf894d280c77418",
+      "fingerprint": "9acea3619898e727cfeafe91bd853fd03a3437905d273f3a07adb2716b7b2da5",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,29 +41,36 @@
       "status": "verified",
       "reason": "At 122° sweep the triangular chord pattern with three samples becomes a close fit with 29. Holding eight samples and widening the swing increases the angular step from 4.3° to 22.3°. These samples belong to one continuous swing.",
       "version": 2,
-      "fingerprint": "3cf453b2cc5473aa7f633df1efedec5ba09194642b3554390990d25119c74ddd",
+      "fingerprint": "c98863ddc2089d29fe64525f70ffe94598d1ccfd35899ba8283d5d6ab72b36f6",
       "reviewed": "2026-12-29"
     },
     "evolution": {
       "status": "verified",
       "reason": "Over the beam in stage 2, the thinner orange arc follows an older target position. In Jaws its narrow end still moves with the mouth. Removing it leaves the bright core intact. The renderer reconstructs target history only.",
       "version": 1,
-      "fingerprint": "fd7603c2ea7bf9df3bbd0496ede7352a8c9c20639dceb8c0f37c6a9816a85e31",
+      "fingerprint": "0fdb3e15097c4fa783c6ac60d2cc8427453a49bd733ecff0bb13d40dc6c42e2c",
       "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",
       "reason": "Across the wide sweep the coarse fan used four triangles and 78 degrees per step. The fine fan followed the same arc with 56 triangles and 5.6 degrees per step.",
       "version": 1,
-      "fingerprint": "74a6974226097ead0a18c9e1b1c302d02d1734a6e5f8d2a90dfee1cd517bf746",
+      "fingerprint": "961d0f1866efff31ab83c60061e9abb43da1d7f927e5f0a3a04b9c59691394b0",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At a 156° sweep the two 78° chords cut well inside the dotted arc. With 29 samples the 5.6° segments follow it closely. This tests uninterrupted history.",
       "version": 1,
-      "fingerprint": "3eb11b24bb8ce36e66214261a1662e77a3cc851bfec7d831b6be9184348acfe9",
+      "fingerprint": "33c73ce118cd6e313ce7aaebdd0c0e12d677ade3d2ad1f240b25d20e8604d0aa",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The same blade sweep now reports 56 triangles and 5.6° per step, distinguishing sampling from the arc itself. Keyboard at 320 and 1440 px · Samples 3 to 29, Sweep 30° to 156°.",
+      "version": 1,
+      "fingerprint": "7f7b857fed9af7a86f4e54d9c1274e46887fafb6656cd67786dd075ca5669ce0",
+      "reviewed": "2026-12-30"
     }
   }
 }

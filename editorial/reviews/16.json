@@ -1,6 +1,6 @@
 {
   "id": 16,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At zero depth gap the result explicitly reports no edge. Above the 28 cm cutoff only the door outline appears, even though its painted diamond has a strong color boundary.",
       "version": 2,
-      "fingerprint": "8cfba750c8b570baf7589e9c9af94a924fc21a1f4bfd32b5d34d427ccc809b94",
+      "fingerprint": "7d89f1150535fb9b5c99743515b7d67485d7fa1bce6665fca138a1073ec90376",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "The depth test is strict. A gap of 28 cm yields no contour and 29 cm outlines the door. Changing depth never outlines the painted symbol.",
       "version": 1,
-      "fingerprint": "9b443ed485b92c5037424ecd03f25c37e0a174c350a18215b605326040cf5e4a",
+      "fingerprint": "d67f4faaa6921899c158bb3e54a705802e623152f5949b5ddd3b19cbf493fc6c",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
       "reason": "Wider spacing thickened the contours around both sides of the blade and merged fine foliage. At zero ink opacity the scene was clean but Isolate still showed the same detected breaks.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "37204938f686bbaf6163c95c683a30c027d0846033c43508f3d57fdba0250eb6",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Larger sample spacing thickens the dark contours until separate marks on the steps merge. The camera and sword remain fixed.",
       "version": 1,
-      "fingerprint": "cb1a9ee97c4008af25f99cf8c69a8e2cff77ffe3492dd453167569f97ed12221",
+      "fingerprint": "ba1040e190e2e0050cdfcbe76a6806749dd25e0a8c91c76c6732ccd38ba46de9",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The hint distinguishes fine step lines from the sword edge. Sample spacing grew from one to five at unchanged threshold. Keyboard at 320 and 1440 px · Sample spacing 1 px to 6 px, Relative threshold 0.001 to 0.25, Ink opacity 0 to 1.",
+      "version": 1,
+      "fingerprint": "308fe6b6dc25761240d8b6e2b2861d11d8c33197d0cedc239fd966e99a293a4b",
+      "reviewed": "2026-12-30"
     }
   }
 }

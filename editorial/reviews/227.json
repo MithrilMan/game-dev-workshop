@@ -1,6 +1,6 @@
 {
   "id": 227,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The unchanged square grid provides a straight reference. Increasing barrel distortion bends the outer lines while both central axes remain straight and the corners stay ordered.",
       "version": 2,
-      "fingerprint": "16bbceb58f8e8b1666bf8d483bcc575d812a5ae7e0c8d508e24875844a843879",
+      "fingerprint": "2ee6be7adc151b3f33218eb1bd687843d62fc2cf5c20e28499e5e43afba457fd",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Increasing the distortion preserves the middle cross. Comparing an outer corner with its undistorted counterpart reveals stronger radial compression away from the center.",
       "version": 1,
-      "fingerprint": "c4e26352342373a49cbd5aefc6668472968daacd0c75f86654def1bae875b7e9",
+      "fingerprint": "a445c484630d9127ebded86315ccebb3ec6a3ed7b2ffcabdd7e3625f55e9bae8",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "With zero fringe the grid bowed in opposite directions at the two curvature limits, matching the side pillars. At positive curvature a black border exposed missing samples. Raising overscan to 1.65 cropped that border and part of the grid.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "23ef2eec45b0562fac117d97bd7b34622cb6020b12179b588388b2269eaa4918",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "Stage 7 bends vertical poster frames near both corners while the central ring stays nearly fixed. Removing distortion straightens the margins without changing the camera. One radial function warps the view.",
       "version": 1,
-      "fingerprint": "99deb072433bde947737b57d76a39d3cd7f85acb4dc26007ec7ae27205a31736",
+      "fingerprint": "c085ed6c1da606a22ebf0a3db17bd86b5e5b6239402030905b14373e62732e39",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "White grid lines near the sides bow outward as curvature rises. The middle axis remains straight at zero fringe, isolating the shared radial warp.",
       "version": 1,
-      "fingerprint": "281106844374b1fa1a186a9c135355fb66df34bf7f4b4c0cdf9933d31c89d98c",
+      "fingerprint": "428fea9f38e5fed67951c6a554e48840f01c5f7c4be55971c9528da6ab7ccedc",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Curvature reaches 0.45 at zero fringe. The test grid description contrasts bending at the side with the central axis. Keyboard at 320 and 1440 px · Curvature -0.55 to 0.55, Fringe 0 to 0.08, Overscan 1× to 1.65×.",
+      "version": 1,
+      "fingerprint": "8d5444488000449c7a0836b4f63a846542f061cafde41696e73a8e4bc5213ed6",
+      "reviewed": "2026-12-30"
     }
   }
 }

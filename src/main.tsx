@@ -1,3 +1,4 @@
+import './labs/audio/gate.css'
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import { App, screen } from './App'
 import { routes, base, redirects, page, term } from './catalog'

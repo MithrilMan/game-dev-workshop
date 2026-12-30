@@ -1,6 +1,6 @@
 {
   "id": 121,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The cyan island maps to the diagonal shadow. At four texels per side there are gaps between hits, while the sixteen-wide grid resolves a continuous stripe over the same wall.",
       "version": 2,
-      "fingerprint": "f4953f540c38fa7934bd9e1d3d3f1b2c750a88661152f16f22340291994be4b2",
+      "fingerprint": "60c2d29ef38e8840f17865f864e516de44de6e360fdc8ed591a6b55abf35980f",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "The cyan wall starts with 16 texels and ends with 256. Comparing the matching diagonal at both settings connects finer shadow coverage to the square texture budget.",
       "version": 1,
-      "fingerprint": "d237b91e6bc216a2075544d07caf899e0b21209e9c07703676c21f2c46ade25f",
+      "fingerprint": "9ce433aec986b6cbc97cb16e37b841db530f5d9261bfe45da14d9c84d3ad762a",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "At the default angle a four-texel map showed two large steps. At 64 texels the four slanted panes separated. Rotating the bake left the sampling grid fixed. Lighting is evaluated at texel centers with nearest filtering.",
       "version": 2,
-      "fingerprint": "c15056cee8eb0d97d85b4cefb97ea719f935469393d7b780e8826e01a28597a6",
+      "fingerprint": "d508b62d07a2246a74671c5d8f546a4653b0cf89a3df5b53b636529f9b44dbaf",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At 28° the 4 × 2 map showed two lit blocks. Four panes emerged with 64 × 32 samples. Nearest filtering exposes the lighting grid independently of wall paint.",
       "version": 1,
-      "fingerprint": "612a502440859b742fa74d9daa7c25b105d2d0b943b19f4b4040f308207a0bed",
+      "fingerprint": "bd1ba863a68da3c1a470503d3056351c7b72c977f1bf209b6b3a914bd325bd0f",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The map reached 64 by 32 with 2,048 stored samples. The shadow description connects resolution to visible stepping. Keyboard at 320 and 1440 px · Map width 4 texels to 64 texels, Baked angle -65° to 65°.",
+      "version": 1,
+      "fingerprint": "5d810b24e8c8ea876430d38d9a6002fda09c103a3c7557f5464af46b40ccba96",
+      "reviewed": "2026-12-30"
     }
   }
 }

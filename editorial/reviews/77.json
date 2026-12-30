@@ -1,6 +1,6 @@
 {
   "id": 77,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The five knots line up in both views. The road develops two bends and its dashed center follows the changing local direction while the narrow guide remains visible for comparison.",
       "version": 2,
-      "fingerprint": "6dccefa5fe14c3372f15cd2b1d1136b2b15b14ad69b6f45193199f13670ee6ae",
+      "fingerprint": "848d4de1bb18caf518bade17c5e311a15587d1f4bdab277180a93e892760c47a",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Changing bend moves guide points and redirects the center marks along the road. The ribbon makes the effect on a strip of geometry clear without simulating traffic.",
       "version": 1,
-      "fingerprint": "344c2228721c810ae5cc42520972cf95a8feb0e266d8ad205ee213048d7667a1",
+      "fingerprint": "bc50ce5bed58f7049a5d0169e90153bdd53d21a8d661aa39e13e6be93f3d9f82",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Zero bend lines up all five control points. Reversing bend swaps the inside edges. Widening the strip pushes the colored borders apart without changing the center dashes at fixed bend. A sampled ribbon models the road.",
       "version": 2,
-      "fingerprint": "16950ba80713a60718af72c8531ac9376f0e4de238d34d63ea639b9b3cf110b9",
+      "fingerprint": "0a9e268ad4ec3a3725a29957e289ac4b532188d7b01f4d0f7e175d219a74e543",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Width 22 to 90 cm tightened the inside curb but kept the 6.20 m center path and 19 dashes. The exercise ties spacing to the guide curve of the sampled ribbon.",
       "version": 1,
-      "fingerprint": "da93af0c5ce085f20eb424e195a1d5d3eb8bc8c749785009ccc81dde5760fc12",
+      "fingerprint": "9b5b4588a7b78fc6552086e7a35b03ca067d120d1c66c8bf06d753d34435dcb0",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The wide road reports 6.20 m and 19 center dashes. The inside bend is the reference for border movement. Keyboard at 320 and 1440 px · Bend -100% to 100%, Road width 15 cm to 95 cm.",
+      "version": 1,
+      "fingerprint": "f9d18268352f9c41ad0718d58744837626c533e42598861331db86e808c3a7cc",
+      "reviewed": "2026-12-30"
     }
   }
 }

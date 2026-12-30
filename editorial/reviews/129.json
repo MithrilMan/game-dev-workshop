@@ -1,6 +1,6 @@
 {
   "id": 129,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The intermediate selections illuminate just one actor with a corresponding arrow. None removes both paths and Both restores the reference, with the lamp and actors in fixed positions.",
       "version": 2,
-      "fingerprint": "9e7ce6c79cf12a8da590200bf63a4fbd11c3d54c4c8ae3e84e73226f3fd22813",
+      "fingerprint": "6a1d221906d25dbfa261b582782688bc16471406d79c8b638715f7bd4231dc54",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "The four receiver settings switch the arrows and lit figures together. The centered lamp never moves, so selecting one side demonstrates an inclusion rule independently of distance.",
       "version": 1,
-      "fingerprint": "d724c40bc9933687a3a61a53a9e65d63de814e1be2eac2b6d2a894340e524af8",
+      "fingerprint": "e57bb9bf64777333c4b86b175bb355291f9f7afcd8f16f2adac1799a4d624af0",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "With both selectors at zero neither actor received a link. Selecting the same actor mixed warm and cool contributions there alone. Swapping the two masks swapped the tints on fixed geometry. This tests receiver membership only.",
       "version": 2,
-      "fingerprint": "a861051d6576b2496ec38696035cb9f9c791a56aed5a1690b9cee720015d8a92",
+      "fingerprint": "50b13a6b26a67e546060da0f5f16db389021668d037d4beb6087e59849ad99a9",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Changing only the cool link moved the blue line to the knot, leaving the left object warm. Both actors stayed still. The question separates receiving illumination from blocking a shadow ray.",
       "version": 1,
-      "fingerprint": "86bc3f25c29d120ca59662125acfca44ae187530e42e6d6c82a276001134769b",
+      "fingerprint": "55c7667ac774c6eabc1f0f68ec63ec66da4ac97f4df74e00d2db8c20981d1b42",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The split setup explicitly routes warm light left and cool light right. The warm assignment stays fixed. Keyboard at 320 and 1440 px · Warm light links 0 to 3, Cool light links 0 to 3.",
+      "version": 1,
+      "fingerprint": "35ad69ca239a38f7e0461fd3fe1160fc162c80ba4669d7e96d82fede29a20757",
+      "reviewed": "2026-12-30"
     }
   }
 }

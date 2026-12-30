@@ -1,6 +1,6 @@
 {
   "id": 146,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "A center ray hits the blocker while two endpoint rays miss it. With 22 rays the diagram distinguishes eight square hits from fourteen clear dots and reports 64% visibility.",
       "version": 2,
-      "fingerprint": "1471d0b23a8f8f1e5671753110a03b4d4a6e6de617c396851ea10389a63d927e",
+      "fingerprint": "1d8466b1d2664eb60217afd22a0f4964a49e5914d6cb31eb980c27c007b4a1ee",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Two rays miss the blocker entirely. At 22 rays only 14 reach the panel, giving 64% visibility. The fixed center ray explains why this sampling result is an estimate.",
       "version": 1,
-      "fingerprint": "38e194d6ee487a20d1ba63e76642f2b90c90e893955aa05eb5272c572b0cb5b7",
+      "fingerprint": "e0845b956edd3f2b1dcc295c7600b7e0e2c32402dbbd7fe9bbb9169b81a2d191",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "One centered source sample was blocked at the floor ring. Moving the source to either extreme cleared that ray. At 36 samples the steps softened and 28 rays reached either offset source. The floor displays visibility from a line emitter.",
       "version": 2,
-      "fingerprint": "a39758dcabd78903a0a5a57be9a1345f13aa8ba8e329fd5be043daa9b87ddf66",
+      "fingerprint": "619a46d5927a617c82195578787c1fb33a34c16826a096eab27ba971b9d7ef4d",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "A single centered connection hits the sphere. With the line light still centered, ten of 36 paths clear its sides and the floor ring lightens. Visibility is an equal-weight fraction.",
       "version": 1,
-      "fingerprint": "13bcc1ac1ec2398f18ae40317b77e599c4242d21f2bd0a63a5877367a6847232",
+      "fingerprint": "0ee5e97f85b536ac75da16d8a1c1a76890bffd7694872fa951837140685fe969",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The ring visibility reading identifies ten of 36 light connections as clear. The central blocked path is described separately. Keyboard at 320 and 1440 px · Source samples 1 to 36, Source offset -158 cm to 158 cm.",
+      "version": 1,
+      "fingerprint": "bae6829e63121748f7e36db7eb3dc26474e0ef0b1c26c59e1046b2bd38cc4d8d",
+      "reviewed": "2026-12-30"
     }
   }
 }

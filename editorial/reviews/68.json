@@ -1,6 +1,6 @@
 {
   "id": 68,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The white probe connects one RGB texel to one ground cell. At the initial sample, 20% green and 80% blue give the same percentages for grass and stone. The endpoints isolate dirt and stone.",
       "version": 2,
-      "fingerprint": "5ccf9e85854baa6abf967b4b97c447253fb73a81f17e46753f5f9ae6585bd6fa",
+      "fingerprint": "04d94ab69c83f497593efa196cce4204255ff5bead1d011efee739228ed525f6",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Trail width spreads soil from a winding centerline. The reverse angle reveals the painted far slope without lowering any vertices.",
       "version": 1,
-      "fingerprint": "d2b5473bb27757f48f5164e56b02ba85a71dc82ec974597f5f544e6acc169fac",
+      "fingerprint": "47e722399c359f131a84969e3d2b1b3e5fd85a796a1fdd060d889e9010b3e3ef",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At zero width the orange trail disappears. Widening it paints a continuous soil band over the same hill silhouette. The reported weight measures the blend across grid samples.",
       "version": 2,
-      "fingerprint": "71ccd1917c75afa8d074904ff4460bb3f775dfb15b12d22bb0507e5be3d66e4b",
+      "fingerprint": "56f0bbd1be5ce2de7a1f2a7994e75df77b043431a110d276616a2d435a6b512b",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Soil rose from 4% to 31% mean weight as the ochre trail broadened over the same hill. Procedural vertex colors demonstrate sharing influence without displacing terrain.",
       "version": 1,
-      "fingerprint": "873de81050b67513dba1414a1911c8198546b60e0118a4cedcdc1d5ea36fc2d5",
+      "fingerprint": "b5f5c266f07becf5b7c07881f9a2d43f74e9c8ff440ff06ce61c070deb728f2b",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The wider footpath reports 31% mean soil weight. The text directs attention to unchanged terrain shape. Keyboard at 320 and 1440 px · Trail width 0% to 100%, View angle -180° to 180°.",
+      "version": 1,
+      "fingerprint": "d719e396d4700c5e698e167741649e0ae9c239d82a0b31f0c9a84ae9829f48e7",
+      "reviewed": "2026-12-30"
     }
   }
 }

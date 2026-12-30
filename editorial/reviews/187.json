@@ -1,6 +1,6 @@
 {
   "id": 187,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At zero power the same white stars appear on dark bricks. Increasing power brightens individual bricks around the four large stars while distant bricks retain their original shade.",
       "version": 2,
-      "fingerprint": "ac518c18ed46fc2f254b8090733715f9411531b6b74fb1a163ce1ac9295b181f",
+      "fingerprint": "515ce53ff8b888e9b983dff5031a10ce083d975b935e418d877183a73ac1a8aa",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "The half-power mobile view shows warm bricks beneath the four major embers. Home removes that light without dimming the sparks, exposing the stated per-brick lighting approximation.",
       "version": 1,
-      "fingerprint": "c778fb1dba8b96e8c473a2ebb8c0b2bca3fb6a24779ad3c81eeec405560be3bd",
+      "fingerprint": "56a4dc5e71ef96da18110f89a06092d90d4afdcbea65edccee5a56bf6abb0709",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "The three traveling lamps start low at 72% power and rise to 12% by the age limit. With power off the larger sparks remain visible against the dark bricks. The small sparks have no lights or shadows.",
       "version": 2,
-      "fingerprint": "81f232ed80f53b8aac7c83079327b2251197a11526d3462ef9ad174f4c68bc72",
+      "fingerprint": "51cb9501396dd6914200ef84817aaa91ca0c6d5d398d0b848f5b7d5bdc9fc0f2",
       "reviewed": "2026-12-29"
     },
     "evolution": {
       "status": "verified",
       "reason": "With the particles retained, stage 4 brightens the crystal base and nearby paving. Removal leaves the flying streaks without this pool of light. Five sample positions represent the spray.",
       "version": 1,
-      "fingerprint": "fd7603c2ea7bf9df3bbd0496ede7352a8c9c20639dceb8c0f37c6a9816a85e31",
+      "fingerprint": "0fdb3e15097c4fa783c6ac60d2cc8427453a49bd733ecff0bb13d40dc6c42e2c",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At age 38% three bright cores persist with zero power. Enabling the lamps warms adjacent bricks at 68% remaining power. The other sparks do not carry lights.",
       "version": 1,
-      "fingerprint": "113f4c0143c87b526a7f00c74e55c66fc170a8f3617452116832fdb02153a10d",
+      "fingerprint": "be94aa42cb4cb51b6557ca6c25d5bf4f5335f494d90d54b03ac5035524577d20",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The readout separates 46 glowing embers from three actual lamps. The description identifies the adjacent bricks as receivers. Keyboard at 320 and 1440 px · Ember age 0% to 100%, Light power 0% to 100%.",
+      "version": 1,
+      "fingerprint": "6fc136daa8869df0c64609bdaf57702ee9cc39144ca8fc53d9ccd53996d9f2f5",
+      "reviewed": "2026-12-30"
     }
   }
 }

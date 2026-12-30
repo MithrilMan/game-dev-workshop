@@ -1,6 +1,6 @@
 {
   "id": 186,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "One dark bar projects one wide gap onto the floor. Increasing to nine bars resolves nine corresponding gaps while the unobstructed beam spans the original floor width.",
       "version": 2,
-      "fingerprint": "e1cb00bf2fc9a497f75b8487074c359951c39bc2fce0088a75556e14e18fc00d",
+      "fingerprint": "ababafc7cd6625c5537e5b20ed721b4612066dbf829f3d0eca4f68f639455cfe",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "The bar count selects one to nine interruptions in the projected light. Each floor gap is broader than its source bar, matching the widening beam.",
       "version": 1,
-      "fingerprint": "38027deb735ebc59cf142b5e77c9c360cfa169982f5e8e761765ecd06ee52ad5",
+      "fingerprint": "1e15698e8dec4904a2a9a401a241c811f9bbb949ff726f206d315e563ee32028",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Two repeats cast broad bars and fourteen narrow them on the same projecting stones. Opposite turns reverse the incline in the preview and on the wall. The spotlight uses a mask without real grate shadows.",
       "version": 2,
-      "fingerprint": "c89f696dde751847b80e4f06bc97601d7b442d1ff90cd09780939695e7345e94",
+      "fingerprint": "bcd34dc4788b91cffcac9d366beae6638b54084efb301da2771d0511a14839bc",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "The preview and projected stripes reverse their slant together between −45° and +45°. Buttresses stay fixed. A six-repeat spotlight texture supplies the pattern.",
       "version": 1,
-      "fingerprint": "48467d7a50bacbcd778a6e75fc56bea039dc69aa1718d8362ed404e677a36689",
+      "fingerprint": "fb71325b42b14974b7c35725b78ba6f0e2ebffda75ce72b4083cbf8396e011b2",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The upper-left cookie reference and a reported 45° rotation distinguish shifted bright strips from movement of the buttresses. Keyboard at 320 and 1440 px · Grate frequency 2 to 14, Mask turn -75° to 75°.",
+      "version": 1,
+      "fingerprint": "d045361bf7fd5674cfe92ca02f770bb9dcbd717a398274de8cbc52304c3c1c0e",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 90,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The reflected path overlaps the incident path at zero incidence. Near grazing the gold return widens and rises from 2% to 64% while the transmitted fraction drops to 36%.",
       "version": 2,
-      "fingerprint": "d67dba2c81dcb4510aea4501095098bb697943d3392c5567c156a77b2fdf4c17",
+      "fingerprint": "1c975fc50dbbc036a612532941fba44462001135ddaaf763ed5013f4568e5621",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "The angular control runs from normal incidence to 85 degrees. The rising reflected share is paired with a falling transmitted share under the stated lossless water approximation.",
       "version": 1,
-      "fingerprint": "d67e6159b2c570a2418146dee51041c835a0176e7e0870d26676d3aa4c5f4a4d",
+      "fingerprint": "e5e19bae8cc3c25c88ea16df2910d34a82f763551f9c0d72888f177c32c22810",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "On the curved sample, the isolated head-on fraction measured about 2% at index 1.33 and 4% at 1.50 after linearizing the display. The outer ring stayed more reflective even when zero sky brightness made it darker. Compare uses a constant head-on weight on the left.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "0b07cf9459e0abb37969466acc607578228071183bca210fdafa6467c541d207",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "Against skylight, stage 5 makes the distant band of sea lighter relative to the near water. Removing it weakens that gradient under the shops. This angular weighting does not bend rays.",
       "version": 1,
-      "fingerprint": "299b396c15a8730aa3464204270a4261ad282f1f1d78de525a69e1562805c751",
+      "fingerprint": "48d3f38c4609e286695e4022aa7fbf947c69ecd8d549431a6f100a3a242008ed",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "In Isolate, the center lightened slightly from index 1.33 to 1.50 while both rims stayed brightest. The shader gives about 2% and 4% head-on. A dark sky tests fraction versus reflected brightness.",
       "version": 1,
-      "fingerprint": "6543b169a0b58574f2fcd4da1ce563cc94496826d5361fab731998b5e2d0838b",
+      "fingerprint": "5f4e6e09f7574b8b5316c5656cd22be2f3249d0f508d2c92908f1891e00ed2de",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The water and glass indices accompany a description of stronger head-on reflection with nearly full reflection at both rims. Keyboard at 320 and 1440 px · Refractive index 1.10 · F₀ 0.2% to 2.50 · F₀ 18.4%, Sky brightness 0× to 8×, Light from below 0× to 2×.",
+      "version": 1,
+      "fingerprint": "6fbcb07ddee8c39c0bb1e0ecad43d35ecbdef0508ea4966cd32c9ff74099d738",
+      "reviewed": "2026-12-30"
     }
   }
 }

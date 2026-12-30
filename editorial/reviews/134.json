@@ -1,6 +1,6 @@
 {
   "id": 134,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The distant crest initially wins at 30 degrees. At maximum the lower but closer peak subtends 54 degrees and the gold horizon ray touches it instead.",
       "version": 2,
-      "fingerprint": "6e24f36112ad39f7e9112c5256b192657d2580890e042709dca7337ef4b172fe",
+      "fingerprint": "3f0665a6fbf34b5f40263a52b4afcf29911223367c2014110bd309a094b58ad6",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Raising the near ridge changes the winning horizon from the far 30° slope to the nearer 54° slope. The comparison is confined to the indicated depth slice.",
       "version": 1,
-      "fingerprint": "e1f6767f84867fe443d74b1b56cd02864b61c5856715adc64e6c21f4870a1bb0",
+      "fingerprint": "454b5d9d5f8a143c89d9506422d387b425b0e230a0711cc7044b2efa9706a600",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "With the far ridge at 174 cm, lifting the near ridge from 81 to 82 cm switched the gold horizon from far to near. Raising the distant peak could reverse the choice. This compares elevations along a single direction.",
       "version": 2,
-      "fingerprint": "b71ae7752ab22186a0ea0c924faacb4102fd78866bc7a2994859f9218541c4a5",
+      "fingerprint": "850f8d61ba46b2cb9953da2af9bc97784dd08af8e749f344db7e62424a2f3bda",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At a fixed 174 cm far ridge, raising the nearer one from 40 to 135 cm moves the gold horizon from the far top at 22.8° to the near top at 34.8°. The question asks why the shorter ridge can win this direction.",
       "version": 1,
-      "fingerprint": "e773b8e6eeba9958764d0a5dceaa1a8a6a8b7b47c5d87b6ea94eadd5be1f903e",
+      "fingerprint": "5d4859abb9cd4c38c47afcd4e908d7caecb12fcaea0df8ee4236f18f83357a8e",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The nearer ridge sets a reported 34.8° horizon. The reference line explains how to compare the two ridge tops. Keyboard at 320 and 1440 px · Near ridge 5 cm to 175 cm, Far ridge 10 cm to 230 cm.",
+      "version": 1,
+      "fingerprint": "bc85a1a86bc4b451ccafe9bd47840ece3128a3c2295de258fe33edce1bcea420",
+      "reviewed": "2026-12-30"
     }
   }
 }

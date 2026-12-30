@@ -1,6 +1,6 @@
 {
   "id": 236,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The white reference separates unchanged dim bars from the 1.5× to 4× highlights. More headroom separates the gold bar heights without relying on an HDR display.",
       "version": 2,
-      "fingerprint": "2118a8781c5fa75641fd0cf8bb3d5a2a8afba864bf8ce4898a388254d0b9e1f8",
+      "fingerprint": "95aa3f2eeb8b1d4adccdc5d675e5e572eb86cebbddd294ae9d7736430594147e",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Raising headroom releases successively brighter bars from the ceiling while lower values remain fixed. Relative heights communicate the effect on an ordinary display.",
       "version": 1,
-      "fingerprint": "bd346747650036fdea3bd257b69e9d22458f6f26a26576ba15cc99dafd7a8eb5",
+      "fingerprint": "c2a32b0256748889971177054921d9a6d0f7ee1fc241cbc294b0ee53e227f27d",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
       "reason": "The renderer reported an HDR target. At zero exposure the gem already exceeded the channel limit. At +1 the mapped side retained gradations in paving that turned white on the clamped side. This tests internal range, not HDR display output.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "f19afa6cd4b94964df6deb51d52876d0b933c7459e0213260d5374739f686d37",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Increasing white point to six restores tonal differences on the mapped side of the steps. The left reference stays clipped, demonstrating internal highlight range rather than display capability.",
       "version": 1,
-      "fingerprint": "e2595140c35f2b19ff35801d367935e1cdb1b98c86716591bf3f8060b1b77dee",
+      "fingerprint": "51de3ba9d23badf0d36533d5b6d2077f3f46617f219938160f611ccb62935054",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The white point increases from one to six at unchanged exposure. The comparison distinguishes stored highlight detail from monitor output. Keyboard at 320 and 1440 px · Exposure -4 EV to 4 EV, White point 1 to 10, Compression 0 to 1.",
+      "version": 1,
+      "fingerprint": "c1084032608e954be18ad304c1d228d4b0bb528bc0bfb405ffc74693bc280430",
+      "reviewed": "2026-12-30"
     }
   }
 }

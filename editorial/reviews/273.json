@@ -1,6 +1,6 @@
 {
   "id": 273,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "Both objects shrink with projected size. The reference keeps 24 sides while the alternative switches to 12 and then 6, revealing how distance can hide a coarser contour.",
       "version": 2,
-      "fingerprint": "8858a9ae18a0f21a976344b8cea33eafc6a8dfd16f29cdf1f088c3225c529e71",
+      "fingerprint": "224a4b90903de1745778f6c6d69171cb7a010255372aa5acb84a0a93961c7a16",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Increasing distance continuously shrinks both objects. The count changes abruptly at LOD 1 and LOD 2 only on the simplified side.",
       "version": 1,
-      "fingerprint": "39afe6b7be8a23d352e096a33f7ec9fb955fbd201c15580f49410562ee8b56b2",
+      "fingerprint": "768709ad92b1810eba5eef9ab884ef062dc8272bfb08c1fcde6131e8ed9bedbd",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "At one meter the dense sphere fills much of the view. At 20 m the small silhouette is angular. Moving the threshold alone swaps the cage at fixed distance, with equality selecting the reduced topology.",
       "version": 2,
-      "fingerprint": "c40ac83dea55e67cf0ab9f43a77753e6105ef30521e6c5d3d0990ae151402944",
+      "fingerprint": "38ad1be79013345916fc87223fb45a02a30f4013318abebd6796c7f6fdff1683",
       "reviewed": "2026-12-29"
     },
     "learning": {
       "status": "verified",
       "reason": "The solid and wireframe spheres changed together from 2208 to 24 triangles at the switch. Moving the coarse version closer exposed the angular outline.",
       "version": 1,
-      "fingerprint": "63bd1be59267333c409b9baea57763ffde4e51b0c96cb67bb4efd1d9931986bf",
+      "fingerprint": "725e227482ed90b703e32ddc3adc31046cd05cf2158bc80cd507a39f1ebc83be",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At 9 m, moving the threshold from ten to nine swaps a 2,208-triangle sphere for 24 triangles. Both the solid contour and wire topology change at the threshold.",
       "version": 1,
-      "fingerprint": "d387e004695917b653e8aabf9a56512b7252043950328bcaf03b93424b450148",
+      "fingerprint": "09ef0229863d7103a86626c2f4a428ccc7db8f6b3389bfc95b72ceffc0cefaa5",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The nine-meter probe stays fixed. The reduced mesh is explicitly labeled as 24 triangles per sphere. Keyboard at 320 and 1440 px · Distance 1 m to 20 m, Switch distance 2 to 19.",
+      "version": 1,
+      "fingerprint": "bd227dfe8525191e3e8ab1a4affbbe288d224cf5a33a64f4305c801dba138bb1",
+      "reviewed": "2026-12-30"
     }
   }
 }

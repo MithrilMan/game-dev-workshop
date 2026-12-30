@@ -1,6 +1,6 @@
 {
   "id": 65,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The narrow path already rejects stones along its center. Widening the strip marks more candidate stones in amber. The turquoise stones left after exclusion stay registered to the source positions.",
       "version": 2,
-      "fingerprint": "97cb74271d05a28e2b48dae5ca08df0f38269477f9de646e163804fda9cb21fb",
+      "fingerprint": "dfba077f479d7a9fac9bfc53d7189064d3bf6e2d6956e6c159f065f19c0891b5",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Tree line filters a fixed pool of 270 candidates. Rotating the island exposes sites behind the ridge without resampling the distribution.",
       "version": 1,
-      "fingerprint": "831036f4abfafea0654c9dad23c2acf54e32ac944bfeb97dd787e5324daf4669",
+      "fingerprint": "1b8e96bd18b9c043a23c4d90cb066227375c9c22deb6218d95c78065f377ec47",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "At the lowest tree line the hills are empty. Raising it admits trees up the slopes but still leaves steep terrain bare. The reverse side confirms that the sites belong to the same island.",
       "version": 2,
-      "fingerprint": "a1809c17d8788ffc10ffdce7c3c20e13c6cfb99ac0c8601ffddcb3a596a70ec1",
+      "fingerprint": "39b3364c7cf4491a25c16ee091609e3b1832cb0a22adce17a1642368bf078480",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "Stage 1 adds ferns and grass along both edges of the path. Removal leaves the carved owl and the red caps in place. The seeded scatter reserves a winding corridor but does not resolve every overlap between plants.",
       "version": 1,
-      "fingerprint": "06de4c6fbedaf7e833531f78f3b17299b806630a2dc5873f247a0c180557faea",
+      "fingerprint": "16a1e71cd76e4887c923d8061ce502174cddc864a647b373f588b39cbf5c1028",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "Raising the tree line expanded 99 trees to 243 of the same 270 sites. Low crowns stayed put and steep faces retained gaps. The remaining slope test explains the bare rock.",
       "version": 1,
-      "fingerprint": "bae6b4e53ffb01e1f710d2c631755e21adfee9b890d8c83c30afa47259d98dd3",
+      "fingerprint": "2ec2089d92228ab54c6dff69f62d5efbfc620a9849578d3c004841060c38d61a",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "At the higher tree line the text alternative gives 243 trees from 270 sites, separating accepted trees from candidates. Keyboard at 320 and 1440 px · Tree line 0% to 100%, View angle -180° to 180°.",
+      "version": 1,
+      "fingerprint": "031723baf82b1181143cfdb802face91a870c57edc9cca432fa0305b19f14cbe",
+      "reviewed": "2026-12-30"
     }
   }
 }

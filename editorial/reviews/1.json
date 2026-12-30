@@ -1,6 +1,6 @@
 {
   "id": 1,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "With matching violet uniforms and the same helmet height, the broadened block and the narrow triangular torso still suggest different roles. At zero their bodies look alike.",
       "version": 2,
-      "fingerprint": "e4ff1ce6551fb3a3f169fa2040ba138c71f2bafc1d3e4ad7cff017be94ad2933",
+      "fingerprint": "11fb46fbe15efe7242953ffa14e1ab44a696230bad7897754bc6fd8f9c0f836a",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "The contrast slider lets the reader judge apparent speed as one torso tapers and the other broadens. Both characters remain still at the same height throughout the comparison.",
       "version": 1,
-      "fingerprint": "e12c12449f983f56c0051a969d359a9403d3c94f576bcebf3ee095afc41c827f",
+      "fingerprint": "85ef0f8f47243bddd8136c89ed25a33436c88dcb0067cd65ac779a32df1bc26e",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "At zero contrast the explorers share the same shoulder span, crest and paint. Full contrast broadens the guard and narrows the scout while head size scales both helmets together. Their roles are a design interpretation.",
       "version": 2,
-      "fingerprint": "4cd392bec395a3d2a8c55c9edfedd862d77c2e0875ab9837b2183925700a2af8",
+      "fingerprint": "a05f22b37a99a7b7c42d6a012aca2c63b47067de022f593092808ce8f26622d5",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At equal head scale the second pair separates into wide flat shoulder plates and tapered narrow shoulders. The unchanged chest badge provides a reference.",
       "version": 1,
-      "fingerprint": "aadb20e461bd2b817492c610a5083c95407b2bddac868abdfbb35912d781d965",
+      "fingerprint": "c941805c8d0cc3284997d69044d8321cf948241d3125ec6b46001fb81c51f1a7",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Matching builds gave way to a broad guard and tapered scout. The head reference makes their shoulder proportions comparable. Keyboard at 320 and 1440 px · Shape contrast 0% to 100%, Head size 0% to 100%.",
+      "version": 1,
+      "fingerprint": "8d58acfa5978c6c5ab8f6a92c11a5b3dc746fc0f989d6ea0add6478302882030",
+      "reviewed": "2026-12-30"
     }
   }
 }

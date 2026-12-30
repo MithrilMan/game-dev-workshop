@@ -1,6 +1,6 @@
 {
   "id": 170,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -20,7 +20,7 @@
       "status": "verified",
       "reason": "The threshold moves from visible stone to a fully removed right-hand view, consistent with the mask description.",
       "version": 1,
-      "fingerprint": "1cf5db116a9aa9414187c39edb46ab3cfc07241ff0a18b9391a5d21291a8670b",
+      "fingerprint": "8e912da7a4cb664c767706884aaf8207823f00cfec38b853c22fd2762ec31a70",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "The left field remains visible when cutoff removes the entire right crystal. At zero cutoff the crystal is solid. Changing rim width at the default threshold spreads gold across surviving regions without recovering discarded fragments.",
       "version": 2,
-      "fingerprint": "66f91400f4e239d2f38a53d83d6646e670ac5bf33d31703da23f180cd04bc356",
+      "fingerprint": "1681c0af170f45c94f214a8b977670fb641bbe2cc7cdd891bfc97c0aa4cd7858",
       "reviewed": "2026-12-29"
     },
     "learning": {
       "status": "verified",
       "reason": "At 0.54 the wider gold rim retained the same holes on the right sphere. At 1 the sphere disappeared while the noise reference stayed visible.",
       "version": 1,
-      "fingerprint": "e6bee0f8a9317805ff5d7e4829e1712ff35b41c38b798eadda6c086b89579e00",
+      "fingerprint": "4a886a1c7256b521ae37e1dc3b7fadaf0e9e81c85ba4dab093dfb82418c624d0",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "The left noise pattern and the holes in the right crystal stay fixed at 47% cutoff. A wider rim turns more surviving faces gold. The test asks how to recover a discarded area.",
       "version": 1,
-      "fingerprint": "402dd13e1acd429d65de259464a1ce1072056c8f4a4593c58f6d2b99a478ef93",
+      "fingerprint": "a571509fc8ff26dd84c11e97caa4bbc94f431624addecf4a80e0cf5d2bae05e8",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "A wider rim affects surviving fragments at unchanged cutoff 0.47. The description identifies the original noise field as reference. Keyboard at 320 and 1440 px · Cutoff 0% to 100%, Rim width 1% to 22%.",
+      "version": 1,
+      "fingerprint": "e456de99f5cd9e209f9858c0976bc3476cfd56d87dce158b130c1e375e19f300",
+      "reviewed": "2026-12-30"
     }
   }
 }

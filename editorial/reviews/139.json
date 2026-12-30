@@ -1,6 +1,6 @@
 {
   "id": 139,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The mask follows all three chevrons from thin marks to broad channels. Widening the cuts adds white area only in the recessed regions, leaving flat material black.",
       "version": 2,
-      "fingerprint": "0c74a259652dba1eeb9f8f62bfbddf5c80c4922975711ca364de4eeec1ed57f6",
+      "fingerprint": "0132050c99d2fe7df9ef3d750091929f13bfd6cd1ec34ab3d69ac48d97fd321b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Widening the grooves from 3 to 18 px increases the white area in the mask. Only the selection is shown, so it remains clear where a later dust effect could be applied.",
       "version": 1,
-      "fingerprint": "86109e25d9cf7a3f6c0bb68735a7b1267fcd6d7215cce082a0c33e60dcbe684a",
+      "fingerprint": "c10df77349b17841de09976cdc82beb1ecf39dbdfbcf40b0fda9dc0545651eda",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Widening the grooves expanded the deposit on the ring and engraving. Removing dust exposed the same dark recesses while the center stud stayed clean. The local mask affects material appearance without casting distant shadows.",
       "version": 2,
-      "fingerprint": "2cc2092e76a16f675dc1c9f3ec96ce00ae3a33e54324fd4d90a4055bce8ae782",
+      "fingerprint": "38487ebdbc691de64f5c1023f9349c50553e24302c202bfa51868da189ece219",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At 16 mm groove width the wavy recess and ring turn from dark to pale speckles while the central gold circle stays clean. Removing the procedural deposit preserves the engraving.",
       "version": 1,
-      "fingerprint": "1786f50b3e01e15655d1f11281c4dbe4ec457c0af2b1ed6c401f9fdb3e6bfbb9",
+      "fingerprint": "2255dd3132b6eb8d650e9909ae7924e7086cb8cb03efe319c7c9de2069f6001a",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The engraving stays 16 mm wide. The text distinguishes filling the cuts with dust from changing their shape. Keyboard at 320 and 1440 px · Groove width 2 mm to 25 mm, Dust deposit 0% to 100%.",
+      "version": 1,
+      "fingerprint": "2a8dedcb4db83b9567fd73b43c10e8b10d461413bd2625333c7360ffb8d7b080",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 112,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The floor strip darkens as orange squares replace open endpoints. At full proximity seven rays hit the pillar and the eight clear paths give 53% open under the equal-weight slice model.",
       "version": 2,
-      "fingerprint": "209e6dc049f480576ea03460382b7c82e59f9cf8b1aa5bac35a8576af720b702",
+      "fingerprint": "ee53960727dd18e6af55cf561a640ea07ba4130d85a4d36fc67ef7d4ab9aa475",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "The count of open paths falls as the pillar approaches. Increasing AO strength deepens contact around the pedestal on the enabled side of the image comparison. The ray sketch is a slice with equal weights.",
       "version": 1,
-      "fingerprint": "d4b20af56104e3a103f18e9d2e1a4b5ccf82bfb11d49c8dde461a4bd00d31dc9",
+      "fingerprint": "e5d264e8b4b8a7efcff1811e866028095c365e60597545fe2dcfbf865d65e7f8",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -38,38 +38,38 @@
       "reviewed": "2026-12-29"
     },
     "accessibility": {
-      "status": "deferred",
-      "reason": "The offline occlusion mask and keyboard controls for radius from 0.05 to 2 m and sample count from 4 to 32 worked at both widths. Nonvisual identification of where darkening occurs remains unchecked.",
+      "status": "verified",
+      "reason": "At strength zero the isolated mask described a white joint. At strength three the accessible canvas description locates darkening where pedestal meets paving, with 20 samples and a 0.65 m radius. Keyboard at 320 and 1440 px · Sample radius 0.05 m to 2 m, Strength 0× to 4×, Samples 4 to 32.",
       "version": 1,
-      "fingerprint": "b7f533ef1b24cdd22e619d6da9ca5cd88000bb088f3ff9c33ca06a9df6d0603a",
+      "fingerprint": "7db6d2ab769bf14433a3f601e5f8f97e156535dc7e3e9b2c126426405a61c03d",
       "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
       "reason": "At fixed view the stone rings and the seam where the pedestal meets the paving darkened as strength rose. At zero the isolated mask went white. The pass applies screen-space visibility to the combined image, including direct light.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "ba3ab7e8a59d45c57beb1a321d09fd58c4ef9fa4c8a4caae7546c557386cf53a",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "Stage 6 adds narrow dark seams at the foot of the stairs, pillars and lion plinths. Removal lifts the seams while the larger projected shapes remain. Distances from simplified footprints stand in for occlusion.",
       "version": 1,
-      "fingerprint": "8aacaeb29f76cb6d905a3eab75663ff2ac04cff23bab9535cd9bbc94c578f07b",
+      "fingerprint": "9294ade17443b443827848ba228d665ebbb2a5957ebda7e432a82aa512af63ce",
       "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",
       "reason": "The larger radius broadened the dark pedestal seams in the occlusion mask. Restoring the lit comparison retained the same camera. Screen depth only describes visible surfaces.",
       "version": 1,
-      "fingerprint": "56f08c67af0742d4cf10751e5916adcb588bd1ab9d8ef81f8c3c745ae73dfead",
+      "fingerprint": "51c35588c8aba75fee367ef530774b40beac15e4482f19c4eb18bd4945457a0f",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "Isolate at 0.65 m and 20 samples went from white to dark seams at the pedestal base and between stones. Strength alters the depth-based mask and the prompt distinguishes it from a sun shadow.",
       "version": 1,
-      "fingerprint": "8ad44e3a1c9e73b21fadad585398344672dd481143928a8e827455e4fcfeb763",
+      "fingerprint": "af3945d29c3bef7601a164f0b25439c163525ccd5943e127c37b97396b7d24ea",
       "reviewed": "2026-12-29"
     }
   }

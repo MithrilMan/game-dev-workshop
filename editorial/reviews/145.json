@@ -1,6 +1,6 @@
 {
   "id": 145,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The feet stay on the ground as the capsule legs spread. A single merged patch becomes two separate shadows below them. The caption identifies the simplified footprint model.",
       "version": 2,
-      "fingerprint": "2249cc551d84bea22b8abb26299896abffa56d88702aa7a8190e1c4381849be7",
+      "fingerprint": "9fe24dbd1d6c422de2e494b49c512a61a46228b4ed5d107a8ac81c7c81fe6bb0",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Raising foot spacing from 16 to 68 px separates the dark patches beneath the feet. The movement follows the leg proxies and the caption limits it to approximate grounding.",
       "version": 1,
-      "fingerprint": "980932182a5b1e565a4c9b448f553fea012f0b6e04b90f725c5ce2f31d1616d2",
+      "fingerprint": "d2f815a30d5e4297080d943650c08a8e69c0ef0bc75e7e70a6b1f7019a18cf9d",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Spreading the feet separated the contact patches. Raising the arms weakened the shadow under the wrist guides while foot positions stayed fixed. The grounding mask samples limb segments and uses a wider torso footprint, omitting the head.",
       "version": 2,
-      "fingerprint": "42a661db8b539c79a472d2a080fe540263edad40cc317c4f8c26efe5e7e74ca6",
+      "fingerprint": "a887914fa7c15f82892cdfed07baefb17227b026c056a19d5015c3df18e1849a",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At a constant arm angle the merged shadow below the narrow stance separates into two local dark patches directly below the wide stance. The lower strip models leg and torso footprints without head detail.",
       "version": 1,
-      "fingerprint": "8077091e053184f79528dae6e1ecf6f92e3b96d7276d6c154e950d345c6a710e",
+      "fingerprint": "35fa75c6162ac0d72fa9b2092201e3277c236987e819ebb944a457677ed2df8e",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The wide stance reports 212 cm separation with five proxies and describes the contact shadow splitting under the feet. Keyboard at 320 and 1440 px · Foot offset 18 cm to 106 cm, Arm elevation -65° to 65°.",
+      "version": 1,
+      "fingerprint": "f542fd62df9ad94071a4bc313468c269d01621e4ea3a7ab76ea6ea54845ba4e4",
+      "reviewed": "2026-12-30"
     }
   }
 }

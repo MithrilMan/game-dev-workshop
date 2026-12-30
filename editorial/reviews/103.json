@@ -1,6 +1,6 @@
 {
   "id": 103,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The one-meter reference and the variable glass are identical at minimum. After five meters red is down to 3% whereas blue still transmits 59%, exposing unequal exponential attenuation.",
       "version": 2,
-      "fingerprint": "cb159ed0770087d2ac9003fb079b6f06426c5ef4190fd9b43b4d2ff1fc998aa1",
+      "fingerprint": "391883dfc33ce978e84eaa0d60c9b75a3ac5f0f3651fef45c09cf53bd54612a6",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Path length changes the glass transmission in meters. The supplied per-meter fractions let readers predict the stronger loss of red and compare against a fixed one-meter path.",
       "version": 1,
-      "fingerprint": "4f83c8f799044feab2dae37834d51f57ec8fa8a6f13bc5e8a12cd2d2fbe01857",
+      "fingerprint": "bfd8646a3d3a958806ec76e93a90d855acd131605b66d1744fbbc62a93f5add8",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "Zero path length restored all stripes. At the default length the far blue channel stayed at 77% while reducing red absorption restored red from 2% to 100%. The wedge isolates exponential transmission without added light.",
       "version": 2,
-      "fingerprint": "1887d5d3a25b65861069241711a9df47486f9a64bc2245ef57c32463061c8341",
+      "fingerprint": "cdf6ad858f4faccea2cb9f28ed7f6066d0b14336c8dc27f48a2f2ca783bd295a",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With bottom texture, stage 4 darkens the channel between islands much more than the rim. Removal brightens submerged sand without changing the painted cliffs. Thickness is estimated before refraction.",
       "version": 1,
-      "fingerprint": "69c93fb0cfe74aa9ed701d275120a2bfddb7810156a6500b2afad9db025ad170",
+      "fingerprint": "68a8b9c92f1e13aa2d0db29b587c2e1e9e7009f4bdae7d2cbfcceb540d04cb99",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At 215 cm the far red transmission fell from 100% to 2% while blue stayed at 77%. The wedge demonstrates cumulative loss without a scattered-light term.",
       "version": 1,
-      "fingerprint": "814cab00e19770589fb95c5be15dfabc083b0516224867ab566f94e1d99cabc0",
+      "fingerprint": "273a0e06fe9dce55c9a184fd90254e2002f51fe249212b4e4db568bfda256c99",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Separate far-edge transmission readings of 2% red and 77% blue convey the wedge result without identifying stripe colors visually. Keyboard at 320 and 1440 px · Path length 0 cm to 450 cm, Red absorption 0% to 100%.",
+      "version": 1,
+      "fingerprint": "207cd52b7345cd9c89113845c87b2f660067b337358b5935c1d9b75748efd69f",
+      "reviewed": "2026-12-30"
     }
   }
 }

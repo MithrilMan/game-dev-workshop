@@ -1,6 +1,6 @@
 {
   "id": 171,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The two objects start sharp. Strengthening the blur grows a cyan halo only around the crystal even though the untouched white lamp is bright.",
       "version": 2,
-      "fingerprint": "0f1316c9b8b266c8736295effd7cfdc01c4e50ed9f9bb6c3c0485957b78fe31b",
+      "fingerprint": "1e8102cfcb8603dc14883ab65ebf026eb48253952d1be1cc344ac832e63a35ca",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "With halo strength at zero both sources are sharp. Increasing it softens only the masked crystal, using the still-bright lamp to rule out brightness alone.",
       "version": 1,
-      "fingerprint": "145226286af04adf3f3da5748c56e8a3b0d9655a14bc27847d897cf9d99bd44e",
+      "fingerprint": "e89ba1f012bd9593e51b5631a11ce38677b36ce5c0cc14caa2ac042dcead0a40",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "At zero threshold Isolate retained the sword and red pennant but omitted the bright stone and sky. At two, only intense details survived. Widening the blur put a halo outside the selection without adding background objects as sources.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "7518d465a8e2ad1fdf794dcc27d7ad3d2e6eb2cb129b023e22436fa53ec2199f",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With road paint retained, stage 6 spreads color from bright sign edges. In Coupe the tail strip gains a small red halo. Removing bloom narrows that halo but keeps the lamp lit. Only masked display colors contribute.",
       "version": 1,
-      "fingerprint": "99deb072433bde947737b57d76a39d3cd7f85acb4dc26007ec7ae27205a31736",
+      "fingerprint": "c085ed6c1da606a22ebf0a3db17bd86b5e5b6239402030905b14373e62732e39",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "In the isolated selection, the red cloth visible at zero threshold vanishes at two while the bright cyan gems remain. No temple stone enters either source image.",
       "version": 1,
-      "fingerprint": "00f8441147f52856e84ae7744088486dc25c4e38bfef980d181aa4d4efe47520",
+      "fingerprint": "436ec6e1e4c6e46630c9a14339c1c0e874b722e11ae8017acb7bac066aca1dea",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Raising threshold with spread and gain fixed trims weaker selected highlights. The description explicitly excludes bright unselected stone. Keyboard at 320 and 1440 px · Threshold 0 to 2, Spread 1 px to 32 px, Gain 0× to 9×.",
+      "version": 1,
+      "fingerprint": "8e6171ad35b610e0653b1221ac514a0062096642ef7bf66d4befccbbc023b50c",
+      "reviewed": "2026-12-30"
     }
   }
 }

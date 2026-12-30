@@ -1,6 +1,6 @@
 {
   "id": 237,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At the default, the linear and log inputs have different numbers but converge to 0.76 after decoding. The endpoints also agree. This isolates an encoding step within a color pipeline.",
       "version": 2,
-      "fingerprint": "53b64f08f78c2c6d0f7ba577e6c72a1b8c5b92cdca601a7b55ddbe8f2f2c30e1",
+      "fingerprint": "0e8edfe5797842425372e0f521877cc2f4d29c229fc4eee68d05229dae246494",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Selecting a midtone exposes different encoded readings that decode to one value. The caption bounds the toy transformation to the ACES input stage.",
       "version": 1,
-      "fingerprint": "1471a11acb3890f23f7af60f7c4e6eaae3358b179741ee294731839f3c291ae9",
+      "fingerprint": "a37ca1f5b451020672957a4967420354fdf64db5e32e5ae67b1d6ef7fbf19a15",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "At −3 EV the decoded ramp is darker than its untreated partner. At +4 EV more left chips clip. The common shoulder softens clipping on both sides, isolating an sRGB input decision without ACES output rendering.",
       "version": 2,
-      "fingerprint": "f038b9c21a4e310512cdf128f487c1ed7105717e0e1cf46514d84a7aa2982c9e",
+      "fingerprint": "d3011ae5264ce839c36391d264851a6750123946f8a2a151dfbbc68be46e2383",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "The fourth chip on the left reaches white at +1 EV with the shoulder disabled. The right chip stays gray after decoding the same code. No ACES rendering transform runs.",
       "version": 1,
-      "fingerprint": "db916288e63e2b39960177262e76179ad4b578a82d5e67d531e5df1c4e5c0bda",
+      "fingerprint": "911cf84623059f4c743ed02c51cfbf328ddaebd7244fb10f2369733f6f26b2f6",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The middle chip is reported numerically as 0.500 untreated versus 0.214 linear before exposure, identifying the decoding step. Keyboard at 320 and 1440 px · Exposure -3 EV to 4 EV, Display shoulder 0% to 100%.",
+      "version": 1,
+      "fingerprint": "71acfd894df348fc4300478e23d3445d65ec094d46607acae320ccd68c0829b2",
+      "reviewed": "2026-12-30"
     }
   }
 }

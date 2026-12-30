@@ -1,6 +1,6 @@
 {
   "id": 178,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The white ring initially belongs to the cyan seed. When the moving gold seed becomes closer, the highlighted distance segment changes direction and the matching cell changes to gold.",
       "version": 2,
-      "fingerprint": "dff5bc118650b806860362f6bd08db950263bf75bbfb578b0db9707da2812294",
+      "fingerprint": "970c0f942c6d068215d1b1bf0b80140c374ef50301425e45f6d52ae34ff046aa",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "At half travel the white probe is still cyan on the phone view. Continuing toward it switches both the winning distance and cell color. The caption identifies discrete grid samples.",
       "version": 1,
-      "fingerprint": "79a922dba18ac213ebecf723c39d359c268da7b1d0feb68ebf1dc13da76e8daf",
+      "fingerprint": "7a1d010437212f2732fbf1a809de397d5155b2e8bd7836e15985e694b5f1485b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Drifting one seed moves the gold cell and changes its neighbors. The crack slider instead broadens the bright boundary around stationary sites. A difference of distances makes the visible line width direction dependent.",
       "version": 2,
-      "fingerprint": "2b4b49d824e07337d2fc4ce1da08b5d45a9c3a55029b75d12ae8263885a9742d",
+      "fingerprint": "053343f4d7049edde0fb2b2b576a892915a1d53b550a85b210ee31d2377fd7b3",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "Moving one site shifts the gold cell and its junctions while the crack setting and eleven other sites stay unchanged. A tie between nearest distances locates each seam.",
       "version": 1,
-      "fingerprint": "0cb68388d77d3b23583e51ccc18ab3deedf18f2060c41f888f4330d7c689245f",
+      "fingerprint": "df97a14f4d82c9d55a79cf6c867c6915ca2ee71e751c5ca86bda39d663c93405",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The moving seed and its shared edges are described separately. The output gives 12 sites and near-equal distances at the boundaries. Keyboard at 320 and 1440 px · Seed drift -100% to 100%, Crack width 1% to 20%.",
+      "version": 1,
+      "fingerprint": "56e5e71427fa2f269e0154618b2e16d51def8d259717c19a0cac883cabc10c61",
+      "reviewed": "2026-12-30"
     }
   }
 }

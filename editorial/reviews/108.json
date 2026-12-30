@@ -1,6 +1,6 @@
 {
   "id": 108,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At full displacement several gold dots crowd the narrow wave peaks. The dots spread along the wider troughs while retaining their vertical coordinates relative to the reference.",
       "version": 2,
-      "fingerprint": "de62958842eaa89c81cb39a6ae6647b169937e94515ea6500af70c2e2a18b13e",
+      "fingerprint": "de738f4d6244149067d24e334f6ce7925eea8109ad08454fe45a1c951ff5065e",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Changing steepness changes the marker offset at the starting phase. The phase control returns to the same position after one turn, as expected for the periodic path.",
       "version": 1,
-      "fingerprint": "6e1c8e24cebf98142ab41ff06aaf042311b5825f99dda2aa75627b1472bd2069",
+      "fingerprint": "6e96e9b2b4b0a2adf40d672b39dd22c77362aa33570d7a7209491fa1aad61afb",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "Steepness shifts the marker sideways from 0 to 0.16 at fixed height. Advancing phase changes both coordinates. The two phase endpoints coincide after a full cycle. The marker follows a parametric wave, not a floating rigid body.",
       "version": 2,
-      "fingerprint": "9e3b7a67da843c3b64c56e5c2d7c325a9f840e436c1430255a82f4c068784800",
+      "fingerprint": "d542f9194b8ddde10e352879a42e3980115be2bd4dbc03e432a6dd2156cddb36",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "Stage 2 displaces the water beside the pier. In Sail, the waterline shifts across the painted hull. Removal flattens the waves but scrubbing still rocks the boat. Its motion is a separate loop without buoyancy coupling.",
       "version": 1,
-      "fingerprint": "69c93fb0cfe74aa9ed701d275120a2bfddb7810156a6500b2afad9db025ad170",
+      "fingerprint": "68a8b9c92f1e13aa2d0db29b587c2e1e9e7009f4bdae7d2cbfcceb540d04cb99",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "Phase zero held marker height at 0.00 while its across offset rose from zero to 0.20. Grid lines pinched at crests. The marker is partly hidden by a crest, so the offset readout anchors the comparison.",
       "version": 1,
-      "fingerprint": "bbe17eaa4da5d3633a072c8795d16f1ea531638df8fbbcc92ed160009ac8fd08",
+      "fingerprint": "47680fb92b1eb975e8c529a140392ebe049ba368fad21335b7bf29046606c642",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The phase-zero marker reports 0.20 across and zero upward motion, separating lateral travel from vertical lift. Keyboard at 320 and 1440 px · Steepness 0% to 100%, Wave phase 0° to 360°.",
+      "version": 1,
+      "fingerprint": "e46c0dacb0689cfd21313557b42a62c6076b04f87e0590707a59de93deec45d5",
+      "reviewed": "2026-12-30"
     }
   }
 }

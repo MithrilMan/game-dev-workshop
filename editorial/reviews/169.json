@@ -1,6 +1,6 @@
 {
   "id": 169,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The first highlighted atlas cell contains the large spark. The active cell advances to a wide thin ring with a small spark, matching the enlarged particle image and frame number.",
       "version": 2,
-      "fingerprint": "77892dee45f9370cd27d0e7af8289157b79149308f8ac2863b4e2fcaa0acfef6",
+      "fingerprint": "7585a33b35d6211db56cebe10284bc2b9657a187c48152066b8928e657a19264",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Particle age selects discrete cells, including the jump to the next row. The displayed frame index and enlarged ring let readers associate the particle with one atlas drawing.",
       "version": 1,
-      "fingerprint": "b9ce19d3ffc1577af95644c760b444394e4b79a31bad06c1b6f70db0b950297c",
+      "fingerprint": "43491b942f0d5f58a9fe710745c0a70102f97f5eda4a5309f941655ae7cc07e1",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Skipping one cell starts the burst in cell two and finishes in twelve. At 54% age increasing skips to ten moves the highlighted image from cell seven to twelve. The sprite always shows one atlas rectangle.",
       "version": 2,
-      "fingerprint": "3d0df9a8e90874ad86d3cd7872b340ef216c222c871eb07aa5e860638792fea0",
+      "fingerprint": "ad75cf3f0e47b2879231c76bffe3c83e0d86d3f65f043a397af8565eaccb2315",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "With ten skipped frames, 49% and 50% age select column three and four of the bottom row. The enlarged sprite steps from cell 11 to 12 with no intermediate blend.",
       "version": 1,
-      "fingerprint": "692f065b773f1a38901c1e202aa168cb3787dadc8be2ab5053e6319b1e9ac563",
+      "fingerprint": "ed554823f1499dcb10295f09935c496a64ec8e7f8a3c33ab4af7c79fa76dac08",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The frame change gives an exact address for the final cell, row three and column four of the sheet. Keyboard at 320 and 1440 px · Particle age 0% to 100%, Cells skipped 0 to 10.",
+      "version": 1,
+      "fingerprint": "51a7dac896c331a151456980ca662472238d2663746fb1529688351a1175d4d3",
+      "reviewed": "2026-12-30"
     }
   }
 }

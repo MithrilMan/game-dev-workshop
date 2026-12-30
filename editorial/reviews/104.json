@@ -1,6 +1,6 @@
 {
   "id": 104,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "A beam without scatterers reaches the card at full strength. With eleven particles the beam loses brightness at successive side branches and the direct-light readout falls to 13%.",
       "version": 2,
-      "fingerprint": "7f41b5d2de8eae8044af9d9970da47852eccc2076f422dab805f0a13169f819f",
+      "fingerprint": "a7370a9ef91786d0653d65174e41a153b938168af4505e7957807412999573be",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Adding particles creates more side branches and lowers the direct readout. The zero-particle endpoint restores the beam. The caption explicitly excludes light scattered back in.",
       "version": 1,
-      "fingerprint": "33716351db95ba969794316c82eaa07618fe3dd39ad159d625b907435ca89b54",
+      "fingerprint": "2376666d79bc3855436bbbe5aad9713388f7db2600b913639da9726e2edd2812",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "With zero silt the torch rotated without a visible shaft. Higher density brightened the near shaft and weakened the distant end, with the same background in place. The beam uses a single scattering estimate.",
       "version": 2,
-      "fingerprint": "d207c1bdf9672b9dd02a0ad4a3f2f35b2fc4c59f0d58c33dfeb5e2980d630522",
+      "fingerprint": "07f5cf5a40c117aa59618f61d076c3fde2771cb9d96182354bce46070f32de0b",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "Given absorption, stage 5 lifts the dark blue gap between pier and buoy toward cyan. Removal deepens it despite sky reflection. One scattering color approximates the return.",
       "version": 1,
-      "fingerprint": "69c93fb0cfe74aa9ed701d275120a2bfddb7810156a6500b2afad9db025ad170",
+      "fingerprint": "68a8b9c92f1e13aa2d0db29b587c2e1e9e7009f4bdae7d2cbfcceb540d04cb99",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At −12° the near shaft brightened with higher silt while direct transmission after four meters fell from 68% to 8%. The question addresses redirecting light in a one-event model.",
       "version": 1,
-      "fingerprint": "a19ae8ddbe8aaa785d6da47847029807197c2db083989d04fea9f7074f3dec4a",
+      "fingerprint": "bc32bf0a757672d8a17f4095558d567e5e678194f179c4fed86a22465131d714",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "At the same torch aim the dense silt output reports 8% direct light remaining after four meters. Keyboard at 320 and 1440 px · Silt density 0% to 100%, Beam direction -65° to 65°.",
+      "version": 1,
+      "fingerprint": "422da70a8337428c985f6839fdf4e08bb2ed83ae6ad6b62af97326f94d3fdd1c",
+      "reviewed": "2026-12-30"
     }
   }
 }

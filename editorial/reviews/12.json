@@ -1,6 +1,6 @@
 {
   "id": 12,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "A compact star grows across the pupil in place of a soft spot at the same location. The eye outline and iris diameter stay fixed.",
       "version": 2,
-      "fingerprint": "68f87cc44887a01c845e8e91e57022dc8cb8f81c3829dcb8844e98a52376d99f",
+      "fingerprint": "5c4b9b50c3dca01e5098c191edf99d47442db9852cef467660cccadcf4b093fa",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Glint height runs from 19 to 43 px, so even the minimum keeps a small sparkle. The fixed soft spot gives a reference for judging the graphic treatment.",
       "version": 1,
-      "fingerprint": "caa06de5e4f3e3ad51e7cd25f3abf8dbd8d8be82e40691d8137dc6aff3eb8795",
+      "fingerprint": "94a06c780221ccc3f9ceeb2d7ed6e70447b71a080cd9961d1037621c54bda744",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At zero star strength both irises show the same soft spot. Only the right gains four points at full strength. Changing angle moves both marks together in eye coordinates, independent of physical reflection.",
       "version": 2,
-      "fingerprint": "60328ee42678535c78b8a84da8b7c4612e7b1cded4342ada30e0c2ebd62cb642",
+      "fingerprint": "97a09890474c30e44acc833b896adc5e03418dd2955fb960be10acef7588f65b",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The right eye gains four sharp points around the same highlight center. The left eye retains a round soft halo at both settings.",
       "version": 1,
-      "fingerprint": "44517f3953517c426d16ef8a8ee0eae6c290674a79a27c410d7216d9cf8d7663",
+      "fingerprint": "0b44cd6c46a2b6b8f95cb2ec48ed7a98120652865939fe82c4dd33a57248c7de",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The left reflection is explicitly fixed and soft. The second preset names the four points of the changed glint. Keyboard at 320 and 1440 px · Catchlight angle -70° to 70°, Star shape 0% to 100%.",
+      "version": 1,
+      "fingerprint": "ce1b04eadd780ca8704b360c4a0bcbe0208b2b919c950b97f31f0fdf3677fd57",
+      "reviewed": "2026-12-30"
     }
   }
 }

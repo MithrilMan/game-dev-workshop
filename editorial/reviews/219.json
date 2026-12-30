@@ -1,6 +1,6 @@
 {
   "id": 219,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -20,7 +20,7 @@
       "status": "verified",
       "reason": "Selecting near and far transfers detail from the stone foreground to the distant pillars. The three available focus distances and interpolated blur are disclosed.",
       "version": 1,
-      "fingerprint": "ef344561a0078dce116c0bca8dcc274553d6972dd5b51464852ec0338404773d",
+      "fingerprint": "b72c1f8a05d745b8b22be4065620ce9bb542cd4a3c6b3a8176887fe6a90cc8c9",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Picking a surface changed the focus distance. In Isolate the focused blade was dark between teal foreground stone and orange background. Zero aperture restored sharp edges. A wide aperture revealed sampling artifacts at large depth differences.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "232a240fc1bbec8b174252a672f1442a2cb710d0979620f35d9cc1409ffd9641",
       "reviewed": "2026-12-27"
     },
     "learning": {
       "status": "verified",
       "reason": "Opening the aperture softened the distant stones while keeping the sword sharp. Moving focus to the distance softened the blade instead. This is a single-depth gather.",
       "version": 1,
-      "fingerprint": "1bb4b6698c6f9cce0c59e4ec1d475d00eea4f3d0107f39c1718fc3afa9f280da",
+      "fingerprint": "faa5e426c594502222caa804ca6ba9b5a228ed059d5ebb5ac0914814d3ceaaef",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At 7.3 m the blade is dark. At 15 m it turns teal while the far courtyard has the smallest blur. Fixed aperture and framing isolate the depth signal.",
       "version": 1,
-      "fingerprint": "f938dd8e98a10d2f9ea470f954fabed3338d31709892c74e7ff514cdca9cbf3c",
+      "fingerprint": "6ccf817127533e2572c547f2b6483597465a16e9683326ccf5bfdfd67657edae",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Moving focus from 7.3 to 15 at fixed aperture places the blade in front of the sharp plane. The caption decodes both sides of the blur map. Keyboard at 320 and 1440 px · Focus distance 1 m to 32 m, Aperture width 0% to 100%, Field of view 24° to 72°.",
+      "version": 1,
+      "fingerprint": "65584e0425ff685613a1bafe8657fb6d29dbb302545ac5fa086298b723b02b90",
+      "reviewed": "2026-12-30"
     }
   }
 }

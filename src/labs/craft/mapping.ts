@@ -116,7 +116,11 @@ export function mapping({ root, id, a, b }: Study) {
     case 42:
       return 'Straight lookup · Ray with ' + b + ' depth layers'
     case 46:
-      return 'Packed RGB · ' + ['Red / occlusion', 'Green / roughness', 'Blue / metalness'][a - 1]
+      return 'Packed RGB · ' + [
+        'Red / occlusion · Dark ring',
+        'Green / roughness · Diagonal stripe',
+        'Blue / metalness · Nine dots',
+      ][a - 1]
     case 50:
       return 'Local illumination · Diffused illumination'
     case 51:

@@ -1,6 +1,6 @@
 {
   "id": 127,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The white probe stays at the center of the same cone. Its indicated multiplier falls from 100% to 16% as a dim band arrives, while the unfiltered reference stays fully lit.",
       "version": 2,
-      "fingerprint": "ff983fa5df9a02e3667a9d144808040b23575ff6fa922890676bd79d3d57b34d",
+      "fingerprint": "693dd56969682a546a1d61178eae699f67043c8c6c018980f1071cfabcf94159",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Advancing the stripe phase changes the central mark from full intensity to about 16%. The fixed footprint and clear light path isolate projected modulation.",
       "version": 1,
-      "fingerprint": "d17243ab47d2a712ab9ce329792e06c18d6dcef2b616b82e113c03b0a4ed6039",
+      "fingerprint": "d9eb3ca4e820b8d61a48d4232b394b980d34188e2a473c06e2c6d2439010d89e",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Offset translated the slats across the same tiles while the spotlight boundary held still. Increasing spacing reduced the number of bright bars inside it. A periodic mask modulates the light without tracing physical blinds.",
       "version": 2,
-      "fingerprint": "5eb4c9a05884b60f39fc15eaa000fdf297237a0e00baee45c8d28dfbc8f1ee29",
+      "fingerprint": "eb86b4126816a326e37ddbc11af7f48b7697ce96bae5adf22c1f39d7459a5a40",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "A 23 cm shift traded light and dark bars across the same central tiles while spacing stayed at 2.17 bars per meter. The fixed pool shows why a multiplying mask cannot light the area outside it.",
       "version": 1,
-      "fingerprint": "6e1c29dc657dc70d883af3047d382d7d22a7958b84a8ea624926708ae90076a6",
+      "fingerprint": "0c0924e323ee9dc61eca05b4d485b492d893c11b28d80e5dc9a982870b0eaf66",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "A tile in the spotlight is the reference for sliding stripes. The output states pattern spacing as 2.17 bars per meter. Keyboard at 320 and 1440 px · Pattern offset -125 cm to 125 cm, Slat spacing 11 cm to 95 cm.",
+      "version": 1,
+      "fingerprint": "4d173e05312e19376f70d78c001d0529893eb944ac4a251284878f68e308113b",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 147,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The cyan joint moves along the dots when the violet arm rises. The two links keep the same relative angle, so the claw inherits the shoulder rotation without opening the elbow.",
       "version": 2,
-      "fingerprint": "d4b5e88fb2172e8100ac4988cfeb552186ad5857daa4927945d5b823a875b795",
+      "fingerprint": "98f7a54a9f6ceda195b765be607dbe3ec63237b9d0ce76803a3abd96df322537",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Shoulder rotation carries the second link along the elbow arc. The angle between parent and child survives the full sweep, making inheritance visible in a two-link chain.",
       "version": 1,
-      "fingerprint": "f4d86320a54e23b27a608687e9f59702e61a6f650cb395f5dd95eef226e26ab0",
+      "fingerprint": "ccb317c561140031b4bb0044d9feb03ae0f7899f1ff47cd7600a46664ef7655d",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Both elbow endpoints turn both claws around their respective upper arms. At the default 32° elbow, sweeping the shoulder leaves the left heading at 32° and takes the right from −4° to 66°. These rotations share one plane.",
       "version": 2,
-      "fingerprint": "d2f933886ebf79da5085b4706b9f4e6c6da634782d1c5de96e4a3345b54fa2ca",
+      "fingerprint": "fc970eb4e41fb240fd618cd4220828ad1fa4b795a728dd5b2258cc20454e9d0b",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "With elbow bend held at 55°, the left claw keeps its heading while the right reaches 89° after a 34° shoulder turn. The two planar rotations add down the chain.",
       "version": 1,
-      "fingerprint": "6a9be562805a0ebd2f2945423d33743d1c02ff5bf6355dd6975f44231acfc5b3",
+      "fingerprint": "991f2be9f9b45c3ece6ce6d88f41fa07d95ca099e5e0a90a23f168abd2721a12",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Raising the shoulder changes the reported wrist heading from 55° alone to 89° with the parent rotation included. Keyboard at 320 and 1440 px · Shoulder -36° to 34°, Elbow -55° to 55°.",
+      "version": 1,
+      "fingerprint": "44a289c4cf8709defd28d1d3fb486c3a707c252a04b0e00c6993d22d910c2702",
+      "reviewed": "2026-12-30"
     }
   }
 }

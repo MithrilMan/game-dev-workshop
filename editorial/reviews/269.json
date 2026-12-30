@@ -1,6 +1,6 @@
 {
   "id": 269,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The strongest setting emphasizes fine borders on the blocks and the base. The method describes an image operation on the rendered view.",
       "version": 1,
-      "fingerprint": "e143789a4043fc1bfc6cdc731c4dc44032979e8eb3e6a05cd66b76f5d1bb781a",
+      "fingerprint": "645cfecc71e7797574b5263d3d6df1c720374c4476a014c295bb1b8e52cd4b18",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,15 +34,22 @@
       "status": "verified",
       "reason": "At six pixels and high gain the correction showed opposed stripes along the blade and colored fringes on the guard. The split view showed exaggerated edges. Zero clamp flattened the isolated correction to gray even at maximum gain.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "d4c110153958db83fc781d637c6fa47c8b33a5b188cc935faaecee19a8d07ae1",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At gain three and fixed radius, zero clamp produces uniform gray. Opening the clamp reveals opposing light and dark bands along the blade and colored fringes on the guard.",
       "version": 1,
-      "fingerprint": "7d97da815236eebd9d1f53c35609a0b44df1f6256520d1878c76801d78963e95",
+      "fingerprint": "6842f9cbe29462aa0ec3d6e5eaf203947b5400f6cce3f7979b2b644506629b83",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The zero and 0.5 clamp settings share radius and gain. The residual description distinguishes edge strips from the flat gray field. Keyboard at 320 and 1440 px · Radius 1 px to 6 px, Gain 0× to 5×, Clamp 0 to 1.",
+      "version": 1,
+      "fingerprint": "6ddee148f07817eef59093619eae34fe685f15e28c87d075b68ab928f7eede66",
+      "reviewed": "2026-12-30"
     }
   }
 }

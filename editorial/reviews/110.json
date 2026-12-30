@@ -1,6 +1,6 @@
 {
   "id": 110,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Both views start at the same white impact point. The rings appear progressively, expand concentrically and fade. No inner ring appears before its radius becomes positive.",
       "version": 2,
-      "fingerprint": "431b9ebf82114837b3a19ae09ce4a43620f0e57c3c9fe961d85ffff5c7a557cd",
+      "fingerprint": "7c30c6aa31b7df56774cbc40e59520ac8ad9054cb2417e1df288b8a9be8f7b7d",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Scrubbing time carries the wave fronts across the grid. Moving the sources changes the overlap and the center reading from near zero to 0.26 at the tested time.",
       "version": 1,
-      "fingerprint": "53fa24ea51c0f0f2035129ce9f2ece5701536a37325c887ac4b63b2c7f1af725",
+      "fingerprint": "2f04e47bc2dfffa17c976b6a6782ff295b6811c14f4283883eb6ec5a2f071e44",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "Two compact rings spread and overlap before reaching the boundary. Changing source spacing changes center height even at fixed time. The surface adds two radial pulses without walls or reflection.",
       "version": 2,
-      "fingerprint": "eee0869b625841162f306381da48cbb8bb4713ecc5e23f067f975d50e22bbe99",
+      "fingerprint": "3e16d5da7760df206e78ea27969c023accb0205463141d1431418eac13f9558f",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With absorption retained, stage 8 adds rings expanding from the buoy. Removal clears the circles while the sailboat still rocks. The radial brightness pulses do not displace vertices.",
       "version": 1,
-      "fingerprint": "69c93fb0cfe74aa9ed701d275120a2bfddb7810156a6500b2afad9db025ad170",
+      "fingerprint": "68a8b9c92f1e13aa2d0db29b587c2e1e9e7009f4bdae7d2cbfcceb540d04cb99",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At spacing 56%, the center changed from −0.27 to +0.39 as the two rings overlapped. Matching downward and upward contributions distinguish interference from a ring that stops on contact.",
       "version": 1,
-      "fingerprint": "baaea161f9712f5adcda498fdf8a941dc7e2fc099470bf1fabf2526a863d6e85",
+      "fingerprint": "f59e456cd65617c4292b7310f8fe1b164fb4b11ede17cae3e626a156cb087199",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The named crest and trough comparisons give signed midpoint height, reaching 0.39 scene units between sources. Keyboard at 320 and 1440 px · Elapsed time 0% to 100%, Source spacing 0% to 100%.",
+      "version": 1,
+      "fingerprint": "9b6dd5afe814b004c75dd8d232f102c7e40b4f1b617dc3c4197b9726a5c09b13",
+      "reviewed": "2026-12-30"
     }
   }
 }

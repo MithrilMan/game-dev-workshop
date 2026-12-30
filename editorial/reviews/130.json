@@ -1,6 +1,6 @@
 {
   "id": 130,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "As the frame crosses the violet strip, the intermediate crop weakens the floor tint. At zero visible strip the tint disappears from the screen-only result while the reference keeps it.",
       "version": 2,
-      "fingerprint": "2ff0c7798fc2944d6674db18ddabb50c0c3e2cdbf269d7a2b915f810c9d0cfab",
+      "fingerprint": "7b9a308a5d22c2a6ed1c7dc6c94aa54b0176bf43ef8f70ab2ade17518e03a94c",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "The control reports the crop in pixels separately from the visible fraction of the violet wall. A 53.2 px crop excludes the source and removes the floor tint only in the screen estimate.",
       "version": 1,
-      "fingerprint": "3b2e67169011dced0248098d62d29bf3e6e98e67b3b1024f6bf27a9c90196464",
+      "fingerprint": "ae4a1fa550686f8cf6561fbf9666d4eaaa81e77bec9224124a9b69ac93463982",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "At the default crop, 25 of 32 monitor samples remained visible. Changing reach moved the count at the desk ring from zero to 25. Cropping away the monitor removed the spill with the ring still in view. No depth or frame history is reconstructed.",
       "version": 2,
-      "fingerprint": "98cf00ccb2872e521348a0881bab64f5b95a19161e1bb1920fc45961bbe16ebe",
+      "fingerprint": "5adeeb20554275bdaadbac6b67ec53b6ed02bebb8a88df926caa6bdf56f9155c",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At reach 310 cm, cropping the monitor changed the ring from 32 contributing samples to zero. The desk remained visible as its cyan spill vanished. The exercise excludes history and depth recovery.",
       "version": 1,
-      "fingerprint": "36ef7793380883531b6df8dd32d970260dba5f35f73a02073b5ee38cb2f5d9de",
+      "fingerprint": "b4e813ef26e2287c3cbef8e11d1c63f5f76c191c0b83fba2a85018178f947376",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "After cropping, zero of 32 monitor samples were in view and none reached the ring. Both counts were available in text. Keyboard at 320 and 1440 px · Crop progress 0% to 100%, Sample reach 10 cm to 420 cm.",
+      "version": 1,
+      "fingerprint": "551cc2562edada812afb90fa8121e117a628a0daece13c019b082af04f635357",
+      "reviewed": "2026-12-30"
     }
   }
 }

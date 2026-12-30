@@ -1,6 +1,6 @@
 {
   "id": 136,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "All eighteen short traces end clear. The longest setting puts seven square endpoints on the wall while the other traces retain their cyan open endpoints.",
       "version": 2,
-      "fingerprint": "251a70c019472e8c4295d24a495444771f3558b5b9d30895ff9617319873eacf",
+      "fingerprint": "5fae580a8094be2932cbda9424b7465d6111d13489f9278ea0a1fd0f5de79d3f",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "At 17 px all eighteen rays end in open space. At 96 px seven terminate at the wall. Fixed ray directions isolate the significance of the range limit.",
       "version": 1,
-      "fingerprint": "f144c33ac479b559e932017bac8f3c16e8b9fe7ba22e063cee25a59a722d5c8c",
+      "fingerprint": "f303358c4e5d6f098daae35882a4afa11fba791c4362a6a8a7d0dfc817558bba",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At 96 rays the first hit appeared between 87 and 88 cm of reach. Longer traces reached more of the sphere. Changing the ray count altered the finite estimate without moving the blocker. The CPU tests analytic 3D sphere intersections.",
       "version": 2,
-      "fingerprint": "a96633ac84796460b6dd4824b1978424685909acf1c72b753aee46c152dbaf81",
+      "fingerprint": "1a974f07c1d857216a173cd1b2704c9800f6fff18742fd9e23339e0c546dd19b",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Extending the same 96 rays from 65 to 200 cm produces 11 sphere hits from none. The nearest point is beyond the short radius regardless of sampling density.",
       "version": 1,
-      "fingerprint": "bb139132e11715154fe3b7a73a287c53da669600282277369adc2c4760996b23",
+      "fingerprint": "43069f9da49ad576e4651f4c6b1220c8eeeca7c0283f93b0c652990ae98c8853",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The extended rays report 11 blocked out of 96. This count distinguishes increased reach from adding directions. Keyboard at 320 and 1440 px · Ray radius 24 cm to 270 cm, Ray count 8 to 96.",
+      "version": 1,
+      "fingerprint": "6a3f70d5f73ba81db6f47454012498be29c26e32017c16aa23baf1340d4fa518",
+      "reviewed": "2026-12-30"
     }
   }
 }

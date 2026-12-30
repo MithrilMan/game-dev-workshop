@@ -1,6 +1,6 @@
 {
   "id": 255,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The gold vector joins earlier and current crate locations. The final rightward rise reads +134 px horizontally and −37 px vertically in the specified screen convention.",
       "version": 2,
-      "fingerprint": "498dca88603d48913a22f6aabc406e3b53d6d6fac48da6911393c005dc0923fa",
+      "fingerprint": "b4a2000d46e6fe86fd7d8641e5a2923ab11dd1f50828eb6434c7c6eef82f65f8",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Increasing motion lengthens the arrow and updates its signed components. The upward component becomes negative in the declared positive-down convention.",
       "version": 1,
-      "fingerprint": "dad2852fc5b49e7fabf97e6077999f28ec36f8d9d2526870077aceefad4c3466",
+      "fingerprint": "05b606290713ff1efd1b83215dabf4cf482d1dae158d24682930cc18b74ae66f",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "With zero travel the car and skyline shift left together. Without pan the skyline collapses to dots. Full pan reverses the default car vector. At 60% travel and 80% pan the corrected readout is 0.0% against −21.6% background displacement.",
       "version": 2,
-      "fingerprint": "849a3b88be8a0738b1bd32a21170f1dba069e07c45f7262888498db1e62b292a",
+      "fingerprint": "c627692428482b63c0ee74a861facc0ada6b6670de3e190c8e678aea415938ea",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "A car displacement of 21.6% is canceled by an equal pan at 80%. Background arrows point left while the car arrow contracts to a dot. Only horizontal motion is modeled.",
       "version": 1,
-      "fingerprint": "0acedbae0eaf48681494cd38c2a2d20ca258f70356ceb4983928165794dd3730",
+      "fingerprint": "c8585af090d6ad57b1dd3f03fc7ad894fe797cd39708f4ec01f8cd6ab645e912",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The tracking output separates zero car motion from background motion of −21.6% of frame width. Keyboard at 320 and 1440 px · Travel 0% to 100%, Camera pan 0% to 100%.",
+      "version": 1,
+      "fingerprint": "8ee1ff33ed43bd9118b48d6c2c286ed0c04348604b8d552bac1b91278ad64d35",
+      "reviewed": "2026-12-30"
     }
   }
 }

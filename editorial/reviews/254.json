@@ -1,6 +1,6 @@
 {
   "id": 254,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The ring locates one point across the object and its stored attributes. The encoded normal varies across the curved face while the albedo and roughness samples stay uniform.",
       "version": 2,
-      "fingerprint": "d2eccba35c6caa31db6260144b47d3119ff59c2c97c49cc7af9d25eb8132c4e1",
+      "fingerprint": "5c3c4bcbdf79352e719815ce349cb6880d974e2d9ad5fcb28ae67fb27000ef51",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,29 +34,36 @@
       "status": "verified",
       "reason": "Sweeping across the sphere links the same sample in each record. Only the normal changes with curvature on this uniform material.",
       "version": 1,
-      "fingerprint": "e0d50e619b1b8164129d8e273e37d39cc95b14d8f8defaa0f95e33cdfcd7faa8",
+      "fingerprint": "65d0a65b26d3358f96d9a3403aeacce14be4772cb25f1ad29585eded03639b81",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Base color, normal and shaded views preserve the same teeth. In the depth channel the light side reverses between +33° and −33°. Extreme turns expose opposite sides in normal colors. Each view is a separate material override.",
       "version": 2,
-      "fingerprint": "c7f487c514135ef7512e3aef5a53771029b4c0ef176b640f13f5b5d97b0117f3",
+      "fingerprint": "4efeab89f5095afa761b5d1b1509bd3e4257a5fdb32afc55267e26027b357dc7",
       "reviewed": "2026-12-29"
     },
     "learning": {
       "status": "verified",
       "reason": "The same rotated tooth remained aligned through base color, view normals, depth and shaded output. Each channel was displayed as a separate redraw.",
       "version": 1,
-      "fingerprint": "0f1e62764f91b3fa11ea92ed7ad21596680d6f2340e2f741852085eb24bac649",
+      "fingerprint": "7980c83c2e5b28694c688392dee38c209fdc1a5c18e13e6fc6835ddda461c3bb",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At the same 33° turn, gold teeth become pink fronts and cyan side faces. The silhouette stays aligned while one override replaces the other.",
       "version": 1,
-      "fingerprint": "7776498d1a9c0506a8c4c342dca5ceecfa2b9b2d013dff0dd8af6fd32801bd91",
+      "fingerprint": "255915a7abf3d5d67d0ebe166242d31e24fe5dd76e94ad390a2c78fd2f6badcb",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The gear remains at 33° while the channel switches from paint to normals. The caption explains how matching paint can hide different face directions. Keyboard at 320 and 1440 px · Buffer channel 0 to 3, Model turn -75° to 75°.",
+      "version": 1,
+      "fingerprint": "c3c225b185764e62446ea8e39d0fabb5bda8331d4964730931d78e5415fb0d5a",
+      "reviewed": "2026-12-30"
     }
   }
 }

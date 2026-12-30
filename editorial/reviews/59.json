@@ -1,6 +1,6 @@
 {
   "id": 59,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "A zero threshold retains even black cells. At the highest threshold only fully white source samples yield opaque green, and the checker is visible everywhere else.",
       "version": 2,
-      "fingerprint": "b8ccf170c82eafdb0caefcf095e6e40438fbab653b200e3dbabddfefd3eb4512",
+      "fingerprint": "2b5903305c7efb1583f59ad6616df658ae5e8394da67f7aa55c7140dbcd03ea2",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Home admits every cell of the rectangular mask. Raising the cutoff progressively removes dim samples, including the gray stalk at the highest setting. No partially blended pixels remain.",
       "version": 1,
-      "fingerprint": "6cebaf81f28995d64ba14dfff15982c5dfe7f6aff860f7d503028b5dceaf151f",
+      "fingerprint": "eef5b76b0773d0a11f92fa2ab3cbd5ff6d26acaaf0c30695e7bce5ab0d84292d",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Zero cutoff keeps the entire square and one keeps only the opaque core. Softness spreads the grayscale transition while the checker remains either visible or covered at each tested sample. This is a strict alpha test.",
       "version": 2,
-      "fingerprint": "f24a4c97fbee71e083bacbbb543e1a901eb0418176ea18884fe898cf95f22533",
+      "fingerprint": "3c71086d8aae1d64eb07c3aa323a1a1c9dac254e6c40dc31a9e18f5c56a55b4f",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At a zero cutoff even black mask regions pass. Raising the threshold exposes checkerboard around the leaf while the grayscale input remains identical.",
       "version": 1,
-      "fingerprint": "f8952856dd25c55be7468cc83970cd73ae7e21646dd1a260c99d56cb86571f7f",
+      "fingerprint": "dcbf2e149af9c20353d8c2950baa3e5fb418fbfdebcda00b82b4a1efe73ec75d",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The cutoff readout reached 0.57 and the explanation explicitly states why even black survives at zero cutoff. Keyboard at 320 and 1440 px · Alpha cutoff 0% to 100%, Edge softness 0% to 100%.",
+      "version": 1,
+      "fingerprint": "970f5e7bb7ad7c292911c2acb2e19a13077a8a75d2c5ba6e6fd44f0704069252",
+      "reviewed": "2026-12-30"
     }
   }
 }

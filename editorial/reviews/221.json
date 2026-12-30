@@ -1,6 +1,6 @@
 {
   "id": 221,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The pan direction and leftward window trails agree. The reticle stays sharp through the 40 px example, separating camera motion from movement of a screen overlay.",
       "version": 2,
-      "fingerprint": "a216a9cb0b7784009f12c8ac6a2883a63bceb1076bfa044958dc2b3dc45623fc",
+      "fingerprint": "75ee5057ca2f17253f94bd45d981cff2343aec662affa2d01b2290ed008c79d3",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "A zero shutter interval restores sharp windows. Longer intervals spread the skyline left beneath a stable reticle using the stated 16 samples.",
       "version": 1,
-      "fingerprint": "ee882ddb5fcbdc6615fb1ec37722572eec98fb640e77bdbe5591b05260bc80b7",
+      "fingerprint": "74020a453b82b8a6f7a615d49ff0cba7cefcf9928858dc3ec3bb7fd41cecb375",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The initial 5% sweep extends to 20.8% with a full shutter. Zero pan or zero interval restores both the plate and skyline. Sixteen translated samples leave repeated vertical edges at high travel.",
       "version": 2,
-      "fingerprint": "e502ad0951e68591658393fa2746c24670130b879e17fc4d72780afeebc89505",
+      "fingerprint": "89889b9fdebc12f4af6cd2cb94a4b19476a3b093654e3c8da52b7bf7b05dbb61",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At fixed pan speed a longer exposure stretches windows, lamp posts and the rear plate together. Distinct repeated marks reveal the finite samples.",
       "version": 1,
-      "fingerprint": "a0f6d26be798cc60ff5b96caa87876fb9f6ee4670bf4238583a61216c98065aa",
+      "fingerprint": "31804304efd2e7e0385f35e4fbc012b058ed9008d2f84e73ca230fde38588c19",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The readout reports 13.5% whole-frame travel during exposure. The note pairs gaps between posts with taillight streaks. Keyboard at 320 and 1440 px · Shutter interval 0% to 100%, Pan speed 0% to 100%.",
+      "version": 1,
+      "fingerprint": "13f68e6a92f231f2d6b37e087830e29739489541648bd412671714d668c6e6fe",
+      "reviewed": "2026-12-30"
     }
   }
 }

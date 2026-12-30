@@ -1,6 +1,6 @@
 {
   "id": 102,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The single mirror sample returns gold. Spreading the samples changes the tally from five of eleven gold at the default to three of eleven at maximum, shifting the floor swatch toward turquoise.",
       "version": 2,
-      "fingerprint": "f7510c92bc5039209c369c012f4c422b0a7372797962e7b3c9160af7838c7a3d",
+      "fingerprint": "1445500e9fd875ac5816df342d2f77ac332a4b183ebf548d9436520704488886",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "At half roughness seven of eleven rays still land on gold. The swatch changes in discrete steps as samples cross panel boundaries, exposing the small sample count.",
       "version": 1,
-      "fingerprint": "6a554cd175055b7451e9533a51b01802fb8e2cf8d63ecdd8c887880e2d52b223",
+      "fingerprint": "c1ca6f2f83b5bbf7dce539576a5911a70bd6f6d1653bb5dc2fe87eddb5a03ae7",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Turning the lamp moved its amber reflection across the orb. Raising roughness broadened the crisp emitter into a grainy patch. The shader tests 18 rays in a cone around the reflected direction against an analytic sphere.",
       "version": 2,
-      "fingerprint": "1a2dbd587879203089c527ddb611469ca8edec27339bc510c1ab2aba4b5cb3d3",
+      "fingerprint": "aa889569255c3520c478d46ee330945f2518cc4def7d5534d3d871eb511850b2",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At lamp angle 54°, 18 rays gave a compact yellow image then a grainy broad patch as spread reached 39°. The question separates sampling noise from the width of the reflection.",
       "version": 1,
-      "fingerprint": "c417f70d2d3b9dbf6dd403cb656a577615138b12c6d43072aa9304c6de394898",
+      "fingerprint": "1868a08fed789ac074572184810e8dade91496b885f2e022698d79db827b0ee4",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The rough orb reports 18 secondary rays spread up to 39° while the emitter remains fixed. Keyboard at 320 and 1440 px · Roughness 0% to 100%, Lamp angle -90° to 90°.",
+      "version": 1,
+      "fingerprint": "d89ebfbd319d78c29f2e0ac126f382c9b1d7219543e316a0dc5eaae0bcde6ddc",
+      "reviewed": "2026-12-30"
     }
   }
 }

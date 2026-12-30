@@ -1,6 +1,6 @@
 {
   "id": 200,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The character becomes readable through the same brick courses as opacity falls. The trees outside the wall stay unchanged, identifying the obstacle as the faded layer.",
       "version": 2,
-      "fingerprint": "dd2b034910f2cc5c13e632a12454e0e087474638b4f7c4aaa02fd4cdc103c385",
+      "fingerprint": "7b03f82c8ad67d8c7a7c26634a6ad47f21c9d2d6f18ffe4ecdeff5ec0df732f3",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "The fade can be reversed to hide the player again. The untouched trees show the control acts on the foreground wall alone.",
       "version": 1,
-      "fingerprint": "0a5c7651ec88fb1347c54b843220a0396f8e8c4198a1991c748cc4ebae725b13",
+      "fingerprint": "dba475115d60ac09fbbadc92aabf40a1f4b22bded9f0211319e419de4794314e",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "Both position endpoints clear the center sight and restore all piers. At the default position opacity ranges from fully opaque to zero on the central pier only. A 49 to 50 cm crossing still leaves a shoulder hidden by the center-only test.",
       "version": 2,
-      "fingerprint": "7249f545e7b4fc1fa69def2deb9ac8ea41a180af212fc9c65aeb69d53a0b8238",
+      "fingerprint": "03c8156d405e2967a91fb1bb9746eeefb3c0f45a4617e2bdaeefa02b85fed511",
       "reviewed": "2026-12-29"
     },
     "learning": {
       "status": "verified",
       "reason": "At center the pier faded from opaque to 15 percent per face. The offset preset cleared the center ray and restored opaque piers despite the shoulder overlap.",
       "version": 1,
-      "fingerprint": "1179c52d368a659690e950c340a642a1064fb8e37051f632dcbc288e63ec4fb8",
+      "fingerprint": "d23de8c7b434cfaf7f98321e34282fb728565ac6a717a98ae07fda6bec83b142",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At 49 cm the central pier fades to 5% opacity per face. At 50 cm it becomes opaque and covers a shoulder. The center ray alone determines the trigger.",
       "version": 1,
-      "fingerprint": "5c09af60961f9b16ca5a0251a1322c86e1ce3729a3ede2710fbb327b9abb09ab",
+      "fingerprint": "1cc2415ac0788fae4edd7067ad2e2a4ae7b643debef1b61a2724c6658e3ca720",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The one-centimeter change yields a clear center ray and all piers opaque. The text identifies the middle pier affected by the crossing. Keyboard at 320 and 1440 px · Runner X -245 cm to 245 cm, Wall fade 0% to 100%.",
+      "version": 1,
+      "fingerprint": "2b3e020ea7343729dbf7773e6c6739e21a3de149df99554e449e36eeef7d925a",
+      "reviewed": "2026-12-30"
     }
   }
 }

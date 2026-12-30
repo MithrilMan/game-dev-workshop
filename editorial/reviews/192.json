@@ -1,6 +1,6 @@
 {
   "id": 192,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The push lands above the body's center. A marker on the solid square turns along the flight arc while its side lengths stay fixed, separating rotation from translation.",
       "version": 2,
-      "fingerprint": "17b1e2f233df46baadd81232dde1e1e8a9176b6896a6a9e59e3783548985ccc5",
+      "fingerprint": "78eea2058c7605d6b9119a72b6e76c1fa3c9ccf102571361410b3911a77e6593",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Time lets the reader stop the illustrative flight midair and compare the corner marker with its starting pose. The turn persists even as the block descends.",
       "version": 1,
-      "fingerprint": "4b79c3354472290afbbf51c3cebed418cbde8c891ee6c7a2587eb57e4b1bed05",
+      "fingerprint": "5bced115fc4ef6cdf297088fde8a42eb789e5d60e906bb67cd58ab8bea94b7e1",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Opposite strike offsets reverse the corner loop and the sign of 12.27 rad/s spin. Time zero leaves overlapping crates and the last sample shows the same center trajectory with a rotated corner. Free flight omits the floor.",
       "version": 2,
-      "fingerprint": "c037a2ede4868f8a12eb5c4d617271f61dda1c66e4fafc0ca39d3fadff4f39ec",
+      "fingerprint": "5f0fb61b93bac2d79783893814a6cea8d10ead258e299baf2a0b6da4fd9cd0a1",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At 535 ms the cyan corner trace forms a loop for the high strike while horizontal speed remains 4.5 m/s. The central blow has zero spin in the same free flight.",
       "version": 1,
-      "fingerprint": "efe90e80739f92b3b7171d5c84ed059de688b206a0b7ff0e3cf610227f575406",
+      "fingerprint": "c58e92db6637314ea48f69eebad2f87acc014697f5dda8a4f5c606da57405b61",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The high blow reports center velocity separately from negative angular speed, matching the distinction between center and corner paths. Keyboard at 320 and 1440 px · Strike offset -54 cm to 54 cm, After impact 0 ms to 740 ms.",
+      "version": 1,
+      "fingerprint": "ab76f06bbedbdc669f7b3502d760777edbae15238800252917ade6433fec2435",
+      "reviewed": "2026-12-30"
     }
   }
 }

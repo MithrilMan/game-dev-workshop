@@ -1,6 +1,6 @@
 {
   "id": 87,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "Only the outline changes from circle to notched perimeter. The solid center persists even at maximum amplitude, separating an edge perturbation from overall surface noise.",
       "version": 2,
-      "fingerprint": "ed3c4203724f14cdf6af55686c697d7d385b2f617813b04eb1c065ff00f55344",
+      "fingerprint": "913a58c4f73ca11b38fe774e1cedc80e2fc3b305a03fd1b8aec73f4318d5f792",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Amplitude controls excursions around an initially round boundary. Even at maximum the middle stays filled, isolating a change in radius by direction.",
       "version": 1,
-      "fingerprint": "e1512a7c95242f4323639c5f7cb97dff89d09d0c1c6d6bca15580171f241752d",
+      "fingerprint": "b06da57ea8257850f8caf47cb5d31f8951f1de5f70145aa8137086af4a130a2b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Both lobe settings gave a circular rim at zero displacement. Increasing displacement produced deeper cuts, with many more narrow peaks at 27 main lobes than at two. Angular waves perturb one continuous contour.",
       "version": 2,
-      "fingerprint": "d304d594e35dd2ddf2411804b345f91829087c6b19f265081a42a2c32476df78",
+      "fingerprint": "1db021b139ce566f9a2b58ca1b5405f177b21d4634a7c24fdc831d0a72bdf402",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Three broad lobes became 23 narrow spikes at the same 40.4% radius bound. The continuous edge supports the single-radius explanation and rules out detached holes in this model.",
       "version": 1,
-      "fingerprint": "f542f735c64617f30507702dbcedd88aa9f5df6d9c2002d91b5a7bf35ad36003",
+      "fingerprint": "fdd33d7ccc66b064f73ab270b5c26b0bf59a303111ea5a9e767a09ca42c8ebb2",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The controls distinguish lobe count from edge displacement, with a stated maximum radial change of 40.4%. Keyboard at 320 and 1440 px · Edge displacement 0% to 100%, Main lobes 2 to 27.",
+      "version": 1,
+      "fingerprint": "bbfe24621fbbfc6bc70340433ff3f2daf6ae62adbb3288f2da2781886c47e596",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 211,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Individual pollen specks of several sizes accumulate in front of the same crate and pines. The underlying scene keeps its contrast between specks.",
       "version": 2,
-      "fingerprint": "eb552a0ff8be7e97470bc11463f860c5dcb3b61f1940cdfa62c92fb5d6a73eff",
+      "fingerprint": "5afbdbf5f6b724d466762e1db65c24d1fc587dbdfa08a4c5d8fd0b5b0f8ca242",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Particle count goes from a clear scene to distinct specks at several scales. The still background exposes the depth cue from apparent size alone.",
       "version": 1,
-      "fingerprint": "e61d759b3b2f6dd6d8fdc52fa41a2bfdc169f065a5cc3df54bcea4df9a5df0f4",
+      "fingerprint": "0b4ce6e587e1300003a3a8c8d1571cf1528d767cc27a2ca57eceb25ba1273b60",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "Raising count from 20 to 460 populated the fixed forest with glints. Reversing camera shift reversed both trails with a longer path on the near marker. No wind is modeled.",
       "version": 2,
-      "fingerprint": "e9fb6ba65008ef4cf58488810fa39193af04110a39c2d3b92aebf4c8b6b4412b",
+      "fingerprint": "865dc19a701f877a820b6b594c9ff1ee95d8a847c4f59ba5ae68aacdc5a7e644",
       "reviewed": "2026-12-29"
     },
     "evolution": {
       "status": "verified",
       "reason": "Stage 9 adds sparse bright points in front of the wooden docks. Removing them leaves lamps attached to the shopfronts. The depth-tested points cast no light.",
       "version": 1,
-      "fingerprint": "299b396c15a8730aa3464204270a4261ad282f1f1d78de525a69e1562805c751",
+      "fingerprint": "48d3f38c4609e286695e4022aa7fbf947c69ecd8d549431a6f100a3a242008ed",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "A 72 cm camera shift gives the larger marked mote a longer trail than the smaller one. All 205 motes use the same positions and only their projection changes.",
       "version": 1,
-      "fingerprint": "beb176e622553158f01cd3a125b1463c76d5781f9be2e179b6fa8aa1857c8522",
+      "fingerprint": "80138eb19ad613524ab90c6e656377a86f37b31eeb7ef836f2e9dc30c4814abd",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "At 72 cm of camera shift the readout keeps 205 suspended motes and the prompt identifies a near and far comparison. Keyboard at 320 and 1440 px · Motes 20 to 460, Camera travel -100 cm to 100 cm.",
+      "version": 1,
+      "fingerprint": "e39a1056d15c44d74343d45a84eecc8ff423f190d4392f9f8869acb7f5f256a4",
+      "reviewed": "2026-12-30"
     }
   }
 }

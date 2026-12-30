@@ -8,6 +8,7 @@ const base = await readFile(dist + 'base.json', 'utf8')
   .then(JSON.parse)
   .catch(() => '')
 const types = {
+  '.wav': 'audio/wav',
   '.glb': 'model/gltf-binary',
   '.json': 'application/json; charset=utf-8',
   '.html': 'text/html; charset=utf-8',

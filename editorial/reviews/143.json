@@ -1,6 +1,6 @@
 {
   "id": 143,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "At contact the cyan and gold rays share a landing point. Raising the card separates those intersections and produces a widening gradient under the same emitter.",
       "version": 2,
-      "fingerprint": "20bbf9a51dd369f3b4909e6c7993d144b6cdc155f6335f34c6b3918ffc3f8876",
+      "fingerprint": "e5dc30fbdf9f69902b83a523ca7653c96de369908167e7db027f41853e396e56",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "With zero gap the rays meet on the floor. At 46 px they delimit a wide transition. The fixed panel separates the effect of caster height from emitter width.",
       "version": 1,
-      "fingerprint": "b5c66ec4d05729e292fd10ddb7c8a81427e6b7c324246170235fd16310b0fd07",
+      "fingerprint": "91284c6f9f7f32d85a32bb0077b9a39aef443ff0154dbb9f9d60d1da00491e20",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At contact both emitter widths produced the same hard disk shadow. Raising the disk separated the edge rays, and a wide source eventually eliminated the dark core. The lower view averages 64 disk samples without shadow-map filtering.",
       "version": 2,
-      "fingerprint": "bbd695a12f1806db0e52120e7ee89dbdc670ceb390588e55aac455aeaef1b9c8",
+      "fingerprint": "eb7573aa830fb5573faf1536da791d9e980b773f77d9d7e5ab071619e9915d8c",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At contact the lower disk is solid and the projected edge lines meet. Raising the disk 110 cm under the same 2 m light eliminates the core and gives a 2.44 m spread in the sampled model.",
       "version": 1,
-      "fingerprint": "328b13000e46efa0c1ddadac772d93fbcffaaba7bb1d83c4193fb7f311c7e7c8",
+      "fingerprint": "e745cd9eeb6c2e1e965279059dfdd9c3a3436340990f8ed7a10562b3228b54d0",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Lifting the disk reports 2.44 m edge spread and explicitly states that no fully dark core remains. Keyboard at 320 and 1440 px · Blocker height 0 cm to 143 cm, Emitter width 10 cm to 210 cm.",
+      "version": 1,
+      "fingerprint": "e088aaa74b1e0b14b5f36a17bf40c3fc6f07290dfdc164bced05975d462a7e57",
+      "reviewed": "2026-12-30"
     }
   }
 }

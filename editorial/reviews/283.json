@@ -1,6 +1,6 @@
 {
   "id": 283,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The white screen trace stops at a pink boundary once the tree leaves the visible area. A cyan fallback still reaches it. Both representations agree when the tree fits.",
       "version": 2,
-      "fingerprint": "c4d0ff8d51ce2baf69733e7571bc64ffb5b50a8ab45251ae7c046ffe1959b0ef",
+      "fingerprint": "71745e156b2ff0283f2559ee6071e01af26ba9f645c406814827597e95fbcdd6",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Narrowing the view interrupts the screen trace while the auxiliary representation still finds the tree. The control demonstrates the fallback decision alone.",
       "version": 1,
-      "fingerprint": "4e5421d7b12f05d7d8cc7e2c4d8f20d5be684524f7ea743f23ed01470811fee5",
+      "fingerprint": "e637589484b4b5918802b540182f4eda4685722415587c1ff239d8c155c2481d",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Without cards the back wall stays dark. Full coverage lights all twelve strips. At the default four valid strips, zero bounce removes the tint but preserves gold tabs. Only the cached color lookup is represented.",
       "version": 2,
-      "fingerprint": "870e592e18659ce928226afb4e3e9217850c612141516e24055d0e10af14f47e",
+      "fingerprint": "1a4731d322158ba7947ded2c9fa0b7f88724ad2b1c556cf52aad8ae27cd88cc6",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "With bounce at 95%, the sparse cache lights three tabbed strips. Full coverage colors all twelve without moving the red surface. The study has no ray traversal.",
       "version": 1,
-      "fingerprint": "869dd1416ea533044c88287038ddb55cf5f8ead8762281b13ebcafbccaa15ed2",
+      "fingerprint": "5f4416864d51854588b43482663300b4095c54dc59b72306100b9e1b7ab0613f",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Twelve cached strips correspond to wall regions. The caption distinguishes added coverage from changing bounce strength. Keyboard at 320 and 1440 px · Card coverage 0% to 100%, Bounce strength 0% to 100%.",
+      "version": 1,
+      "fingerprint": "b3c53cd9ddc29f3f30a45ccdcf3f52f33ea7095f2c25da3c187ea389646f40e5",
+      "reviewed": "2026-12-30"
     }
   }
 }

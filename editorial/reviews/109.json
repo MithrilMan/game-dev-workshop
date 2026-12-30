@@ -1,6 +1,6 @@
 {
   "id": 109,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Changing the short-wave bar from zero to nine adds golden ripples over the unchanged cyan swell. The three-component sum is distinguished from the separate inverse FFT study.",
       "version": 2,
-      "fingerprint": "a11c0474949aed955c341ee06d613b3eec01f03c1b92f0307afc30f41664bdd2",
+      "fingerprint": "3594de29a53956625922ac43012a21a68b44c61e7eba2845b20f908ee3381844",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Reducing short waves to zero reveals the long and mid swell. The added fine oscillations are explicitly described as a three-wave reconstruction, distinct from the separate FFT study.",
       "version": 1,
-      "fingerprint": "dedb4eae48772f58125d7328a47b8f0f2a544ef3ff201766e985f0e58a087d54",
+      "fingerprint": "7fe75aa4c182db1d682578e5c5277d7786ef4eced9ae89feea1207d79a2e3d74",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Removing short-wave energy exposed the smooth long modes. Restoring it added fine crests to the same grid, and phase moved the crests without moving the camera. A 64 × 64 inverse FFT reconstructs an authored spectrum.",
       "version": 2,
-      "fingerprint": "02b3c64ef818d71f304cff7f9d8c02011544ac16c10f508706ade2ad9feaf9d2",
+      "fingerprint": "f0ea657f09389e81be27de77f2c71c9d7243b3a830165e64154c4c1e145811e4",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At phase 88°, adding short modes broke smooth swells into small crests on the same grid. The question concerns spectrum selection before the inverse transform, with authored frequencies.",
       "version": 1,
-      "fingerprint": "5d1bfc38351a4eded9a57c277f39534ced3d2c51ea3c53cc3fc90b35d50d1c2d",
+      "fingerprint": "8392cfbd17bc356e900b104698843591f2a04efb4114942bf194148e0ba1c75c",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The fine chop setup reports 95% short-wave energy across a fixed 4,096-bin field and identifies the broad ridge as reference. Keyboard at 320 and 1440 px · Short-wave energy 0% to 100%, Wave phase 0° to 300°.",
+      "version": 1,
+      "fingerprint": "29c2adf8a201a26187ebd44e8176cb7bcdef02cb4b7ec66ee4f3fc4b4ee3c77b",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 20,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The gold diamond initially lies inside both cyan viewports. An arrow takes over at the inset guide and keeps pointing toward the diamond as it passes outside the frame.",
       "version": 2,
-      "fingerprint": "b2868d0003810aefe943e74309335ff02ebe04b1962055f510af4372c5594a74",
+      "fingerprint": "13c536c715e8894b275103f4a4c80d1209a59102c684e103e5af28526162fb81",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "With the objective 42 px to the right, both panels show a gem. At 119 px the unclamped gem leaves the frame while its marker still indicates a projected bearing.",
       "version": 1,
-      "fingerprint": "e6e9455d203d977666341ca88925cf2afe310e1bfb11c9b5d72e993f081ced12",
+      "fingerprint": "cd054366a2cb954b102693f474c4a52675150020aebf5ff1cf71b741d4ef2424",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "At level elevation the projected diamond switches to an edge arrow between 50° and 51°. At ±135° the arrow keeps the correct side behind the viewer. Elevation clamps it to the upper or lower margin of a fixed safe rectangle.",
       "version": 2,
-      "fingerprint": "4a2813ad76e24e5dca6d036caae99311670187e477c71ed731239e3f99899ebd",
+      "fingerprint": "58169bb4fb8f82ef28614e5b929fdbf6b7e5a0f441bdc05b14b1f228a88857f6",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "Stage 8 places the gold direction marker over the right trees, independent of the guard motion. Removal keeps the selection border and warning circle. The projected objective remains in front of the camera.",
       "version": 1,
-      "fingerprint": "9aa1ed6eabb391ea667dda896e4dd6bb4e1a8ff833778039c56cc63c2ae2826d",
+      "fingerprint": "23bcaacaf4bfccb86c944ba064bc8410ed4096d79a622e573bc155a5537f842c",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "A diamond inside the view becomes a right-edge pointer for the rear-right target. The target does not flip to the opposite border.",
       "version": 1,
-      "fingerprint": "2b838fff29887823f816a021c63886dc9cc1058d1cc9a3afd421ab6ffaea5c19",
+      "fingerprint": "ebeba61f798fc8c67a7cfec17a50451a84868a81bf6b704c7b67efdef30cb9d8",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The behind-viewer readout retains the bearing. The comparison places the arrow on the inset border when the target leaves view. Keyboard at 320 and 1440 px · Target bearing -135° to 135°, Elevation -65° to 65°.",
+      "version": 1,
+      "fingerprint": "7fc81a67e52c4d2ad07021c689a1c7e8ee946e7701ee4a0d68b888e257ba0a56",
+      "reviewed": "2026-12-30"
     }
   }
 }

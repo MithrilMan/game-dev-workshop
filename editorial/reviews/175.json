@@ -1,6 +1,6 @@
 {
   "id": 175,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The isolated arrow matches the direction of the selected gold cell across the center row. The neighboring cyan directions stay fixed when the probe changes column.",
       "version": 2,
-      "fingerprint": "e4b51f82714296b14b3346e3e6f12d946cc7d2a40d0549925a64da5b05cd47fb",
+      "fingerprint": "9dbcdad2f8c58064daa66e4260d0e9a16cd2e295d37bed5ed6161e2da99e9f7d",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Changing the sample column selects a new local direction without editing the field. The isolated acceleration arrow makes clear that the control samples a cell rather than moving a particle.",
       "version": 1,
-      "fingerprint": "f16d923ddea9becb7c15b1c66ac6650031e2219b6f20c2de8dec6a9d8279f513",
+      "fingerprint": "eb31e4c74ff9cd413b874b146b73e5a8dbf52f298346f83dc6d3ab16388cc0b5",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Reversing swirl sends the paths over or under the middle. At the default swirl four columns make a shallower turn than nineteen, despite identical entry positions. The field assigns velocity directly without accumulating forces.",
       "version": 2,
-      "fingerprint": "677f47caad1a1c177414e246f972e7048768c9cc9ed472547ea41dc7db0e0199",
+      "fingerprint": "a0a244cfb27deee3c3d7905a01335d56e1161d3cc690a4a8dff289429b3de437",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "On the unchanged 16 by 9 grid, reversing swirl moves the six gold tracks from over the center to under it. A steady current remains when circulation is removed.",
       "version": 1,
-      "fingerprint": "d089411ceb40da8a0ca83c0f9568e3ef13eca53659b449111a81e878e7c90be0",
+      "fingerprint": "90d9e31f58d1971950b01cdd4e456c2b11cceeeb938335c847b1b80823e94ee7",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The field reversal uses six paths from the same starts. The text identifies the 16 by nine velocity sample grid separately. Keyboard at 320 and 1440 px · Swirl -100% to 100%, Grid columns 4 to 19.",
+      "version": 1,
+      "fingerprint": "9c6e355a3d144170ff6a7521a0b307c9d152f8d2236aa7e386ff7cf1f96f4e8d",
+      "reviewed": "2026-12-30"
     }
   }
 }

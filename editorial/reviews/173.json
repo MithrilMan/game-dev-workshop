@@ -1,6 +1,6 @@
 {
   "id": 173,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The three records advance together from zero to one second. The increasing displacements of 42, 84 and 126 pixels match the distinct final spark positions.",
       "version": 2,
-      "fingerprint": "170957340cbc8bc19e867035f5cc52051a610acd9efa9694630acd8b888ad693",
+      "fingerprint": "3eeed2ac71167279f1013880d63d648be80c54ac2eceb4625264e8cfc4fae5ed",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Three particle records advance different distances at the same time. In the paused CPU lab, increasing lifetime raises the reported live population while the source stays fixed.",
       "version": 1,
-      "fingerprint": "7de66be8146af8e56e852d4a4fcb7487578fec7fdc298a5603d1a83cc141413b",
+      "fingerprint": "58b7d41430a6cce12fd379443a9f4d098782b6c79d8f63a5712832ffee5ab471",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "At 1230 ms lifetime the rate endpoints leave seven or 179 active sparks. At 90 births per second, raising lifetime from 200 to 1900 ms raises active count from 18 to 171, with 159 still above the floor. The CPU reconstruction measures no timings.",
       "version": 2,
-      "fingerprint": "cd477de120713337a51002beac8a6ea63e1366d14b6e82d4042f766a670e7edc",
+      "fingerprint": "b9c204a34407cecd10c3e0d9adac5fe6c251878b5e1e463ba38018083a87e48d",
       "reviewed": "2026-12-29"
     },
     "evolution": {
       "status": "verified",
       "reason": "Stage 5 streaks rain across the elevated line and parked car. Removal clears the drops while the train remains. Fine splash rings on the road also require the wetness layer. The drops are short triangles, without collision tests.",
       "version": 1,
-      "fingerprint": "99deb072433bde947737b57d76a39d3cd7f85acb4dc26007ec7ae27205a31736",
+      "fingerprint": "c085ed6c1da606a22ebf0a3db17bd86b5e5b6239402030905b14373e62732e39",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At 145 births per second the short-lived plume has all 29 embers above the floor. Longer life gives 276 active but 242 above it. This separates CPU work from visible count.",
       "version": 1,
-      "fingerprint": "95ffabb623501b8165a1adcf893fff4333ec1d99fc99db9726a26ca5f4196c48",
+      "fingerprint": "052c5ffc98d8124f838775b99bf4a013b0227440f63f9bed1dd08d02192d428c",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The long-life readout distinguishes 276 active CPU particles from the 242 above the burner floor. Keyboard at 320 and 1440 px · Births per second 5 to 145, Lifetime 200 ms to 1900 ms.",
+      "version": 1,
+      "fingerprint": "bd2bdbdd5dd1779cc08be6ec0154f89290e9dbbee77c5528681d8b5e4bc86b9b",
+      "reviewed": "2026-12-30"
     }
   }
 }

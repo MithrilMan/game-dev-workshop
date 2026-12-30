@@ -49,6 +49,33 @@
     summary {
       cursor: pointer;
     }
+    #shared {
+      padding: 14px 18px;
+      border: 1px solid #44445d;
+      border-radius: 12px;
+      background: #171820;
+    }
+    #shared article {
+      display: grid;
+      gap: 6px;
+      overflow-wrap: anywhere;
+    }
+    #shared span {
+      display: inline-block;
+      margin-right: 10px;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    #shared button {
+      justify-self: start;
+    }
+    select,
+    input,
+    label {
+      max-width: 100%;
+      box-sizing: border-box;
+    }
     form {
       display: flex;
       align-items: end;
@@ -123,9 +150,16 @@
       <b>GAME DEV WORKSHOP / EDITORIAL</b>
       <h1>Editorial inventory</h1>
       <p>
-        Open an entry for evidence and file paths. The inventory records available formats separately from
-        quality decisions. <a href="coverage.json">View JSON</a>
+        Open a shared check for affected entries or an entry for individual evidence. The inventory records
+        available formats separately from quality decisions. <a href="coverage.json">View JSON</a>
       </p>
+      <details id="shared">
+        <summary></summary>
+        <p>
+          Check changed components once across representative entries. A baseline records the starting files
+          without a quality judgment. Entry decisions remain independent.
+        </p>
+      </details>
       <form onsubmit="return false">
         <label>Title, alias or ID<input type="search" id="query" /></label
         ><label
@@ -135,6 +169,10 @@
         ><label
           >Format<select id="format">
             <option value="">All formats</option>
+          </select></label
+        ><label
+          >Shared component<select id="scope">
+            <option value="">All components</option>
           </select></label
         ><label
           >Criterion<select id="field">
@@ -150,7 +188,7 @@
     </header>
     <main></main>
     <script>
-      const { rubric, rows } = __WORKSHOP_INVENTORY__
+      const { rubric, rows, shared } = __WORKSHOP_INVENTORY__
       const $ = (s) => document.querySelector(s)
       const create = (tag, text, cl) => {
         const el = document.createElement(tag)
@@ -159,6 +197,36 @@
         return el
       }
       const choice = (s, v, label = v) => $(s).add(new Option(label, v))
+      const pending = shared.filter((s) => !['verified', 'baseline'].includes(s.status))
+      const queue = $('#shared')
+      queue.open = pending.length > 0
+      $('#shared summary').textContent =
+        'Shared checks · ' + pending.length + ' open across ' + shared.length + ' components'
+      const unchanged = create('details', '')
+      unchanged.append(create('summary', 'Unchanged components · ' + (shared.length - pending.length)))
+      for (const item of shared) {
+        const { key, title, status, changed, ids, decision } = item
+        choice('#scope', key, title)
+        const block = create('article', '')
+        const heading = create('div', '')
+        heading.append(create('span', status, status), create('strong', title), create('small', ' · ' + key))
+        block.append(heading)
+        if (changed.length) block.append(create('code', changed.join(' · ')))
+        if (decision)
+          block.append(create('small', decision.reviewed + ' · ' + decision.status + ' · ' + decision.reason))
+        const button = create('button', 'Filter to ' + ids.length + (ids.length === 1 ? ' entry' : ' entries'))
+        button.onclick = () => {
+          $('form').reset()
+          $('#scope').value = key
+          render()
+          $('#scope').focus()
+          $('form').scrollIntoView()
+        }
+        block.append(button)
+        const section = pending.length && !pending.includes(item) ? unchanged : queue
+        section.append(block)
+      }
+      if (pending.length && pending.length < shared.length) queue.append(unchanged)
       for (const t of new Set(rows.map((r) => r.topic))) choice('#topic', t)
       for (const field of Object.keys(rubric.criteria)) choice('#field', field)
       for (const st of ['unreviewed', 'needs-work', 'deferred', 'stale', 'migrate', 'verified', 'absent'])
@@ -192,9 +260,11 @@
           f = $('#format').value,
           k = $('#field').value,
           s = $('#status').value
+        const scope = shared.find((item) => item.key === $('#scope').value)
         const found = rows.filter(
           (r) =>
             (!q || [r.title, ...r.aliases].some((a) => a.toLowerCase().includes(q)) || String(r.id) === q) &&
+            (!scope || scope.ids.includes(r.id)) &&
             (!t || r.topic === t) &&
             (!f || formats[f](r)) &&
             r.review.some((c) => (!k || c.field === k) && (!s || c.status === s)),
@@ -209,7 +279,7 @@
           found.filter((r) => r.facts.imagegen).length +
           ' ImageGen · ' +
           found.filter((r) => r.backlog.length).length +
-          ' with open checks'
+          ' with open entry checks'
         $('main').replaceChildren(
           ...found.map((r) => {
             const item = create('article', ''),
@@ -226,9 +296,19 @@
                   r.facts.proseWords + ' words',
                   r.facts.sourceCount + (r.facts.sourceCount === 1 ? ' source' : ' sources'),
                   r.facts.sourceHosts + (r.facts.sourceHosts === 1 ? ' host' : ' hosts'),
-                  ...['diagram', 'slider', 'lab', 'materialLab', 'sceneLab', 'study', 'engineLab', 'learning', 'evolution', 'video', 'imagegen'].filter(
-                    (k) => r.facts[k],
-                  ),
+                  ...[
+                    'diagram',
+                    'slider',
+                    'lab',
+                    'materialLab',
+                    'sceneLab',
+                    'study',
+                    'engineLab',
+                    'learning',
+                    'evolution',
+                    'video',
+                    'imagegen',
+                  ].filter((k) => r.facts[k]),
                 ].join(' · '),
               ),
             )

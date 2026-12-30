@@ -1,6 +1,6 @@
 {
   "id": 148,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "In the straight sleeve the dot colors grade from violet to cyan. Bending preserves the separate end sections while intermediate ribs fan out around the elbow.",
       "version": 2,
-      "fingerprint": "17aba07bd578600e83d34c1146fc913bde937656492982e5e190b198957b22ee",
+      "fingerprint": "26906354f285f3b01749345c48321a000d3388f0a85883234ebc0df8f2e5a2be",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Bending the forearm progressively fans the middle ribs between two rigid regions. The color gradient identifies which vertices share the motion of the two bones.",
       "version": 1,
-      "fingerprint": "d3be9a24093d6100e630e79f4d7e2f3c1cd49410692c8e2b50e68d8579147412",
+      "fingerprint": "3327ca2fe08a4473f5a814dca18525adc5588829a64bc5f08d612d3862e95b62",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The straight sleeve restores full width across the center. A 102° bend shrinks that gauge to 63%. At the default bend, changing the transition from one ring to 23 changes the color span while keeping the pinch at 80% in the linear blend.",
       "version": 2,
-      "fingerprint": "f5ecc617328b6285d743a42da18a794611cccc8d5c9bb0520ab036eb36f02cd3",
+      "fingerprint": "9ba98e3fa0b44864d5b89f1e20abd718d761fd9c362fb6658266eb1355654d59",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "The gold transition widens from one to 23 mixed rings but center width stays at 63% with the 102° bend. The midpoint question isolates linear position averaging.",
       "version": 1,
-      "fingerprint": "7c5e96117209e26f566ad3033e4adcb7fe63efd50eb0827fa33adbd6dbbb5e1d",
+      "fingerprint": "aebd5d48d3c9ed38aaf26189a65ba6b8ca5ce7268355a119ce44eff9877f1a30",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The wider skinning blend reports 23 mixed rings and a center width of 63% of rest, making the loss of volume explicit. Keyboard at 320 and 1440 px · Bend 0° to 102°, Blend half-span 1 rings to 12 rings.",
+      "version": 1,
+      "fingerprint": "60e033d02b0a93f76c195b72fce760ef91d5b8323ee4ac02b77bd009ae9908ae",
+      "reviewed": "2026-12-30"
     }
   }
 }

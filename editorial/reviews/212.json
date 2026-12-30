@@ -1,6 +1,6 @@
 {
   "id": 212,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "With a high sun the sky matches the blue reference. Lowering it warms the horizon first while blue remains higher up, showing a qualitative change in sky color.",
       "version": 2,
-      "fingerprint": "e5e19d7933884d19692789121b6829a4d531e288488431a4dc744fc0eb2f16cb",
+      "fingerprint": "028be7f85ff59ed5e05b576855e6157593d6fc82736f3e2ba47eb55cd0196346",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Sunset progress ties the falling disk to a warmer horizon. The caption identifies the sky as an illustration of the longer atmospheric path.",
       "version": 1,
-      "fingerprint": "eb187ba8bc5db4b936b3c312a5e8080288da797bdefbd3bc415147f78305979b",
+      "fingerprint": "e9161b2c41eb92d389524171ff5b1ba01e071860cfd87b61196abc9c2df13c7a",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At zero elevation a narrow orange band outlines the ridges. At 52 degrees the disk stretches high in the blue angular map. More aerosol broadens the bright region near the sun at low elevation.",
       "version": 2,
-      "fingerprint": "8151f41cb9b14532b40ba22f6248f0a232c78640e1928d57e5343a08126995f9",
+      "fingerprint": "a4c9f36c718a0c32e03c2e8a9632aced0ccdbb724189ac8c67147b69d4895b2d",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "The orange horizon at one degree gives way to a blue sky at 45 degrees. The mountain edge stays put and the high disk is stretched by the map.",
       "version": 1,
-      "fingerprint": "48aebd5bb75465f0d9da68db3146858d2c2f87e74ba6bc3886c2349865c0bb6f",
+      "fingerprint": "c337283668a4845b78521426f10650a9161979c996d78abb8232d1f748230823",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The high-sun result gives 45° elevation and the two sampling counts. The description identifies the horizon and overhead comparison. Keyboard at 320 and 1440 px · Sun elevation 0° to 52°, Aerosol load 0% to 100%.",
+      "version": 1,
+      "fingerprint": "6a80755c38569f3eaf46a9e6b45e5b8c5953e85215908e3f333420a3739d47c2",
+      "reviewed": "2026-12-30"
     }
   }
 }

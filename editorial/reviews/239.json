@@ -1,6 +1,6 @@
 {
   "id": 239,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The room and window share the same gain. As the crate emerges from shadow, the outdoor tree disappears into white, making the global exposure tradeoff visible.",
       "version": 2,
-      "fingerprint": "9bdc69b054e4b0ba9afdefa66557f7dfa3bd824f348fed970f06eb4bf5b87597",
+      "fingerprint": "f8762549be94b77ae0d19a25691d57ed1790df9c75dc4fe9a723d96e0d2dd452",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Scrubbing adaptation time from entry to the adjusted view trades outdoor contrast for indoor visibility. The same gain applies throughout the scene.",
       "version": 1,
-      "fingerprint": "bd8cea6ab158872d3d6adc767eff985163913c8b7542503c7575b3798eb2a288",
+      "fingerprint": "7f8f9a7945b1a9f18ef6b46f8220fcdfd4939a781a4d695fa1f7147fa1e1e928",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "More cover shrinks the opening. The initial adaptation shows a washed-out exit, while zero time preserves its color but hides road detail. Full time applies about 98% of the bounded correction to the whole frame.",
       "version": 2,
-      "fingerprint": "36c135c0adfbd14da68c24889d439bf4e7ac315b5b826224d3989dcc16894105",
+      "fingerprint": "cb34d03d10ea16361c68feedbc6e1bff704c37cea39e72ff9d23d248ceb8d38f",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "With the small exit fixed, adaptation lifts the dark road stripes while the exit washes out. The same gain reaches both regions.",
       "version": 1,
-      "fingerprint": "efddd3c234ea0f1284bc0db13d497271bf4be33ccffb8776350560c60182dc48",
+      "fingerprint": "271bb69f9931e36bd6fc65f362218882e14aedaf0fe66cbb6ec3f4f702b69a1e",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "At the same tunnel opening the adapted state reports 98% of the whole-frame exposure adjustment applied. Keyboard at 320 and 1440 px · Tunnel cover 0% to 100%, Adaptation time 0% to 100%.",
+      "version": 1,
+      "fingerprint": "490e2116c54b4e20626afb7b4969f92ed444c0088480bf3f5fa35635ef110047",
+      "reviewed": "2026-12-30"
     }
   }
 }

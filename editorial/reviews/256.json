@@ -1,6 +1,6 @@
 {
   "id": 256,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At partial opacity, reversing the layer order changes the conventional overlap color. The equal-weight example produces matching centers for both orders with unchanged outlines.",
       "version": 2,
-      "fingerprint": "7997a73e579ed77c6310b74df45341bdb3aa8a4ade97cfd5b64b49c1fb751abd",
+      "fingerprint": "afbdab23d83a6d9e20747e3516f5601bb0fac8b2614aed7ed2d7ca849276ea61",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Partial opacity exposes different back-to-front results. At high opacity the equal-weight version still mixes the colors, making its loss of front-layer priority apparent.",
       "version": 1,
-      "fingerprint": "8af8377a01baedb5f2454c5392e755c3fe9ab61a21061740127537461f54c093",
+      "fingerprint": "d94327b91907a437fdd4f4b3767c26877c5272861586080549a93c049d06ae37",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Removing either pane leaves matching single-color circles. Full amber still contributes to the weighted overlap, and full cyan completely hides amber only on the ordered side. Background revealage and foreground color are computed separately.",
       "version": 2,
-      "fingerprint": "79339c798be0ec3f61de1becdf20f6231e9faa218c799cbe44b6575aad6972f7",
+      "fingerprint": "7f8f5ad884b0621d3c8afbac34ab398472c2053469005a515196fb60c26aceba",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At opaque cyan the overlap loses its checkerboard on both sides. The ordered side turns cyan while the weighted side retains an amber contribution.",
       "version": 1,
-      "fingerprint": "d820f3d12cdab476efd8d6ed55efa24011ca3e418ba889ec74ca84b3b7c520f7",
+      "fingerprint": "4ccfafd44c87887050319bd868cdce146843ff02b884d125c41134cd3f59c79e",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "At unchanged amber opacity the description explains why opaque cyan hides amber in ordered blending but the weighted result retains some amber. Keyboard at 320 and 1440 px · Amber opacity 0% to 100%, Cyan opacity 0% to 100%.",
+      "version": 1,
+      "fingerprint": "8f95e8bec9dada7c167f9c2d3d7208e5209cfc795d4af0f5cfffe0876aeee8a7",
+      "reviewed": "2026-12-30"
     }
   }
 }

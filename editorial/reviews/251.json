@@ -1,6 +1,6 @@
 {
   "id": 251,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The positive depth direction and sample steps put the projected ray and scene profile in one coordinate system. A shallow miss contrasts with the marked first depth crossing.",
       "version": 2,
-      "fingerprint": "a50698a9b4a9f3d726ac79b1009d7767a62165744b8a55bebe9d896746965faa",
+      "fingerprint": "a3c5a10a8b6ac59dcc600f59049dd7cc009e2694d93f176d8983d766e4a023c0",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Tilting the ray changes which discrete step first passes behind the stored depth. The shallow setting can leave the screen without producing a hit.",
       "version": 1,
-      "fingerprint": "ee8d779ec8a7ec1616069654437ae7d3a52e04128e715047e3cffa6353664c5a",
+      "fingerprint": "d8a2230a864b3793b280e7cf359e1d0c7df968faf50f8631df212dba2cd06445",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "At the initial slope the hit is step seven. A shallow path passes above the ridge, while the steep end misses the accepted thickness. Three samples skip the ridge and 35 recover it on the fixed depth strip.",
       "version": 2,
-      "fingerprint": "22819b6274b3183d261feebdceec856cc1ce069f0d543b2290527c89057b5c0b",
+      "fingerprint": "d595b69c326fff677bfaf79b0dbef4927c1fdf0870549a4d62696c15bbd096a0",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At slope 60%, three steps skip the tall ridge. Thirty-five steps produce the first accepted hit at step 14 without extending the depth strip.",
       "version": 1,
-      "fingerprint": "b72306d6c099be6254ed53b196a39dadc463684352cfec50a4a4bf37b7a5fd18",
+      "fingerprint": "453fa8c4077c20cf88d946c404e6fb5154ba2a29dda48c9a0b0529b0c3e4002b",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The denser trace reports its first accepted hit at step 14. The caption identifies the same narrow ridge along the path. Keyboard at 320 and 1440 px · Ray slope 0% to 100%, Step count 3 to 35.",
+      "version": 1,
+      "fingerprint": "87c7c54607b5836343c2f53a6bbab5d070e4b07d4e91a2a37891fdb562c2f38e",
+      "reviewed": "2026-12-30"
     }
   }
 }

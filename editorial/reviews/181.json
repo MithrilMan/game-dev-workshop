@@ -1,6 +1,6 @@
 {
   "id": 181,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The highlighted grid column maps to one spoke through seven rings. Column 14 sits just counterclockwise from column 1, showing angular wraparound at the grid seam.",
       "version": 2,
-      "fingerprint": "9df8ec7d1f92d9d0fbfb2ee885535ca433c30d8b31770f088099669575fac594",
+      "fingerprint": "dedf2c2607ddce04e9e656c6cefd0435337555369dc7bf9622e39b70f5c0964c",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "The readout pairs each column with an angle. Moving from the final stop back to the first highlights adjacent spokes, revealing the wrap in a fourteen-column grid.",
       "version": 1,
-      "fingerprint": "f2b396802084e86faca085a7081d9ed08d7baa89760d8859b234fbf3a3405a22",
+      "fingerprint": "838a53eb5e80f7b34022d2404982475e8676dfeed0ba2a2c9474de5e7ee254ae",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "The repeat limits turn three broad bands into 28 narrow spokes. Opposite twist limits wind them in opposite directions around rings that retain their radii. The central singularity is covered.",
       "version": 2,
-      "fingerprint": "5ed994f7626f13398e5dfe97f8cde7edb16b0cc249fe068087a64b8ff3ea0ee5",
+      "fingerprint": "bd13730980a253a8760bd40b3c05977249dab057baf7e4a27f92c3f65d352166",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "Nine straight bands map to nine radial repeats. At 180° twist they wind around the same gold rings. The center is hidden, avoiding the angle singularity.",
       "version": 1,
-      "fingerprint": "cf6b2b9140eec7c11824bbe9fa6af4107021d2344f7fab59c406f1c09bf5eb46",
+      "fingerprint": "fe2d909563ba9e8632c5d44835daaf73438f65bd911e23a1167771d4113eafd8",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The text links flat bands to nine radial repeats and describes tracing a stripe from rim to center into a spiral. Keyboard at 320 and 1440 px · Spokes 3 to 28, Twist -180° to 180°.",
+      "version": 1,
+      "fingerprint": "43e8805f11240870b1e43095104998e5c2fa0df8fb75a5b877350b7c6bfd0b7d",
+      "reviewed": "2026-12-30"
     }
   }
 }

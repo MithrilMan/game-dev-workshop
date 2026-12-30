@@ -1,6 +1,6 @@
 {
   "id": 277,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "At five copies, separate gold submission paths contrast with a single branching path. The destination copies keep the same size and tint variations in both views.",
       "version": 2,
-      "fingerprint": "0c71a1f48ad0c6197c0c9c62b86f672285426cc092ef927329f6f1936c2c20a2",
+      "fingerprint": "7bd512113b7acae5deade1f817cab9fc130e2d8db398385d3d3ac21f066cd7d5",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "The number of crystals increases in steps of six while the draw count stays at one for the repeated mesh. Rotation reveals the rows hidden in the rear view.",
       "version": 1,
-      "fingerprint": "2b015eaae1e1093134c75d5cd46e1c542e7c498bf9d4a2bbaa063cc21c1d6c00",
+      "fingerprint": "195c0de512d7bd63dbcb1511e32404285550f674dd20d4d3756885d845847bc9",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Changing columns takes the crystal field from 12 to 84 instances. Turning it lines up the six rows. Only the crystals share the reported instanced draw, excluding the plinth.",
       "version": 2,
-      "fingerprint": "cba0196466cc572e1becb79771205f8b0a71b51f790f1baa15cd803e2c45db3e",
+      "fingerprint": "13d903671c2ebb854ff73536c519b5580116c88db3767fd55d3b784f7fadd685",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The two edge columns expand to a field of 84 crystals at the same angle. Both readouts report one crystal draw. The separate base is outside that count.",
       "version": 1,
-      "fingerprint": "8b772a8a97f42897d567ea27d072699e3a85f4cc2d32bd6a2704daf4de5b281d",
+      "fingerprint": "9c5982afca0cbc46e490547884f04b8e6b2764490fddf6ed293c2f9030f94b2f",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The labeled draw remains one instanced draw as six rows grow from twelve to 84 crystals. Keyboard at 320 and 1440 px · Columns 2 to 14, View angle -180° to 180°.",
+      "version": 1,
+      "fingerprint": "5534779613a942601b5718a2c055afde5454fcd980c76cea38833669a516f572",
+      "reviewed": "2026-12-30"
     }
   }
 }

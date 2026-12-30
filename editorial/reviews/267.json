@@ -1,6 +1,6 @@
 {
   "id": 267,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Empty rings and offset samples sit over the same thin slats. The green marks reveal seven new hits at the default and five at the far offset before reconstruction.",
       "version": 2,
-      "fingerprint": "03ba0b0703c3988895e9d13b80be9323902842f93e6b50898b85ebf38ca27006",
+      "fingerprint": "c8f2a926fecaee35e7688669ca0ee5d59e9cfdc68ec657bff0321f81968ac686",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Increasing jitter can both gain and lose slat hits. The count peaks above its endpoint value, demonstrating sample placement before reconstruction.",
       "version": 1,
-      "fingerprint": "7ca303743d25ac176df2408779372dc2bed36d3c9f169a13eec868c4c8cf799a",
+      "fingerprint": "86ae45d052af4a63afcea14a2df1265a50562087260c4446473e7ec0fd4b1b90",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "The source crop goes from large blocks to recognizable lights as width rises. At zero jitter the dots overlap and the crops agree. At 0.65 px horizontal offset the second sample alters the right stripe. This illustrates sample placement before inference.",
       "version": 2,
-      "fingerprint": "9ac01cf1db357dd35b432d0ffd81bc6691291fc581978f33e2c87998c73a7e8e",
+      "fingerprint": "45d411542bd7d06a030354045ad8c621e94de11e3a273e5e6b195eb71aa3484f",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At zero offset the bottom sample points coincide and the two crops agree. Separating the cyan points changes the light strip on the right at 56 columns. This is a two-tap average.",
       "version": 1,
-      "fingerprint": "8eb5618c339bbdd2c1e3a9fb49cdf24f64b4f596faca6fcdf77e7d8b299e21e5",
+      "fingerprint": "817eef20e353035b0a6217762182b0418de80de97c3e718fee8736b521c8cedc",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The two-sample output specifies a 0.65 pixel horizontal offset. The strip below the lights is the reference for averaging. Keyboard at 320 and 1440 px · Source width 24 to 150, Jitter offset 0% to 100%.",
+      "version": 1,
+      "fingerprint": "c2949f628f646c5a3c1b7c96a99cd285a5d2c37d4839303b15569390c360bc2b",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 82,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The row outline selects the first, seventh and last frames in the inspected views. A brighter fifth texel corresponds to a higher gold marker. The chart keeps all nine vertices in texture column order.",
       "version": 2,
-      "fingerprint": "47f07363b2cfcf2611cdae0ee3b0f319fff31b53d07a2237f8804c7398530278",
+      "fingerprint": "73c51090497ae41111a3e8189c263accd1c0f6102bb8f094abd9a1072a42b636",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "The eight frame stops select different rows of height samples. On frame 5 the dim highlighted texel and its low vertex are readable together at phone width.",
       "version": 1,
-      "fingerprint": "35e164f602756ff1bb0e80bcc395db04eb8cdf5d687a31b3108fb90961af887f",
+      "fingerprint": "942d5be16bf165046c1bef2fb541c8bc636c818f499a303db46e81bdfa051042",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Scrubbing rows 0 to 11 moved the selected white vertex on the flag and the marker in the table. At zero scale the table still advanced while the flag stayed flat. Both shaders fetch the same baked offsets, with no cloth simulation.",
       "version": 2,
-      "fingerprint": "219ec134014bd6b590d7c8063fc7970ae97188e71c238bd4897d37c53935b233",
+      "fingerprint": "67f410e15d9352e30853d9f0b6e1c761e5dde9edc79264adc26033dcd13129be",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Rows 1 and 6 moved the white flag point and kept its table marker in the same column. The eight-column preview and vertex lookup question distinguish a recorded offset from simulated cloth.",
       "version": 1,
-      "fingerprint": "9bf2f8a73bdce08fd9e665704773c2cb8d9e6e02e0879ecaef7fa704b8b4bd18",
+      "fingerprint": "89b30a432de59238a5c315832e8fd4570b768fae798165d6f6d6c47387217890",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The frame selector and readout identify row six and distinguish eight illustrated lookups from 903 total vertices. Keyboard at 320 and 1440 px · Frame 0 to 11, Motion scale 0% to 100%.",
+      "version": 1,
+      "fingerprint": "db65eb84fe576b031e6f04009f19e5ff7278ae37d74e27bb16c8919362b57df2",
+      "reviewed": "2026-12-30"
     }
   }
 }

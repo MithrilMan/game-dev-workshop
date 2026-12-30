@@ -1,6 +1,6 @@
 {
   "id": 258,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The reference and filtered views share a noise pattern at radius zero. A wider neighborhood reduces variation inside the disk and preserves its rim using the known boundary.",
       "version": 2,
-      "fingerprint": "d9aa78c77f3f9ef1627513a3450b1e0d60b6cb0482ea9cffb2b7b799ce6d59ff",
+      "fingerprint": "dd95a2a85272c98b709da4bc1aff192ccab8e8bbc807b29e448d7995bcf17b2c",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Filter radius zero recovers the noisy input. Widening the neighborhood reduces noise without crossing the circle, a benefit the caption attributes to a known boundary.",
       "version": 1,
-      "fingerprint": "421b3c6c5c0df569a644b32e18fd1d2d1a0b61275f8eea6edc914cbe9ec19d61",
+      "fingerprint": "107366e0c8adb68fb4e9893a1dd636ba2c520adc714d14ba98c7b33732a5bf4a",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Turning off synthetic noise restores a smooth gradient. At high noise bright specks remain even after filtering. Zero radius leaves sharp grain and radius five softens both sky and grille through one spatial kernel.",
       "version": 2,
-      "fingerprint": "8485b84c22f71c8d892e20c8d11119773ee0f22100c69d6aff0d3193350b9259",
+      "fingerprint": "2bbab5becfb408920f58a5bfdf92d0957d4ea8f12b61c6a990c0fe7a2490cc4a",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At fixed noise the wide kernel softens grain in the sunset while the bars around the plate lose definition. The 25 samples come from a single frame.",
       "version": 1,
-      "fingerprint": "5516747fd2f9815c609da2d9dfb14bae74edf28b7aaa50145541ca9c8ffa1533",
+      "fingerprint": "4231702b1629ccc3369fcb1a011fc04a8537e31d0c4f76a84195d7f923e5904a",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The five by five neighborhood gives more weight to similar colors. The text contrasts smooth sky noise with narrow grille detail. Keyboard at 320 and 1440 px · Noise level 0% to 100%, Filter radius 0 to 5.",
+      "version": 1,
+      "fingerprint": "cbbff8f5006fb052d2fa8e2e3cca1b2c76481748bf6749640bf4c63fd8efcb73",
+      "reviewed": "2026-12-30"
     }
   }
 }

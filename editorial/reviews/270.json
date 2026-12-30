@@ -1,6 +1,6 @@
 {
   "id": 270,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The smaller levels preserve large squares until averaging combines unlike texels. With 16 checks across, even the first reduction turns uniformly gray.",
       "version": 2,
-      "fingerprint": "cd27401a39ef4d5bd0dbb9df74f2fb988fef381f39cb510495f366c6177d511e",
+      "fingerprint": "2d119bdddce50c23aa4408887eda2f701927c860300f4c26bf8e76ffd7c7084e",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Changing the check frequency shifts the first uniform gray level up the chain. Aligned reductions make the averaging of neighboring light and dark texels visible.",
       "version": 1,
-      "fingerprint": "027696e692194665a6046c197d96014f70a61e4b5f2a2965a188fe780d81b03f",
+      "fingerprint": "72014be7cc515994184ba8ef02c9a706cf65c4be2999ac62e4a2d4d3ebd5bedd",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "With level zero the near tiles retain their outlines and the far grid aliases. Level six loses even the near triangles. Tilt changes the density of distant rows independently. A single forced mip bypasses local selection.",
       "version": 2,
-      "fingerprint": "fae129c3e649259e2d911964da0dc1df2840d7ffcf8fea2fd44b8858d82fc921",
+      "fingerprint": "0b487329c7ab815e4e5412eb6333b6dc691116c7310cfa60b80928e544d6ce23",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "With tilt held at 82%, level five softens the distant rows and erases the nearest triangles as well. The same mip is forced across the entire floor.",
       "version": 1,
-      "fingerprint": "396f51b364d3f6e325eab983b9295692037a71adbb7956f7040a64b7a81d282c",
+      "fingerprint": "ae01aa28e708ce6a8bfdebbfe7400b05681fec9a33b0743e5527694cad0d009d",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The status identifies forced mip five. The caption compares distant rows with near triangle detail under the same viewing conditions. Keyboard at 320 and 1440 px · Mip level 0 to 6, Surface tilt 0% to 100%.",
+      "version": 1,
+      "fingerprint": "7c73040f77dd4e67c2b91621ac7354470e8ee961d4fbd784c064a3b24b3dd976",
+      "reviewed": "2026-12-30"
     }
   }
 }

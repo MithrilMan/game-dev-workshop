@@ -1,6 +1,6 @@
 {
   "id": 92,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "A fixed bracket identifies the 10 cm sample. The zero-distance bypass keeps full water color, while at 40 cm the marker reads one quarter and the shoreline visibly fades.",
       "version": 2,
-      "fingerprint": "351f1da009d3ee6072dd04a395f3abde9d3d82cc7f2db7b01593041373528166",
+      "fingerprint": "8186b61f793c1bbf95b2d79aed20ef5b32b9ba97b9554f3aed533b33e30e15fc",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Half travel means a 20 cm fade distance, twice the marked depth gap. The predicted half contribution contrasts with the explicitly disabled fade at zero and quarter contribution at End.",
       "version": 1,
-      "fingerprint": "62007863ab4680f05d8a78b9bf3b9e26a076909a5fecd85b42bdce1fbde812c2",
+      "fingerprint": "8fb286fcb578b0ef8392af048c1c40b689a62e7cd118c44cb860a4548d548a61",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At a 1 cm fade the spray cut sharply around the stones. Increasing fade softened contact without moving the pattern. Changing offset alone put the sheet behind or in front of both rocks. The shader uses the nearest opaque depth along parallel rays.",
       "version": 2,
-      "fingerprint": "e05790752e874da94d0614b599a92c71b4ff520bbfee8af7a9528cb327ec9b23",
+      "fingerprint": "ef2c05ac3f8ddf6b554925132b770129e77db2aa7f763c4b76876396c9a366b7",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At fixed spray offset, 1 cm gave a hard circular cut on both stones. At 105 cm spray faded over a broader part of each rock. The question uses the gap along view rays.",
       "version": 1,
-      "fingerprint": "0790e5fdc40201cc100d7a07bf1f9a72ad9eee132216f0828b8c0391a3a4521f",
+      "fingerprint": "abec58aad6edd0adeac2fba783f7a07067eb3e3c138a25827021a54decd59561",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The caption locates the spray cut against the rocks. The longer fade reports full strength at 105 cm. Keyboard at 320 and 1440 px · Fade distance 1 cm to 140 cm, Spray offset -100 cm to 100 cm.",
+      "version": 1,
+      "fingerprint": "ec5922e9b18deb7338a0fb80db17388415b0bb37dde126567abcff52dd243d53",
+      "reviewed": "2026-12-30"
     }
   }
 }

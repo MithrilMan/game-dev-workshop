@@ -1,6 +1,6 @@
 {
   "id": 244,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The flat low-contrast right half gives way to separated dark leaves and bright stone. The unchanged scene supports judging readability.",
       "version": 1,
-      "fingerprint": "ffc395564a22f609ff2322ef632ed778d3dcc1c9467194b70db32cddf5018992",
+      "fingerprint": "076d0bbd44ef3eff723667cca8960fbe6363f4c814db9bd4f84771830c5bfdb6",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,15 +34,22 @@
       "status": "verified",
       "reason": "Removing saturation made the red pennant harder to distinguish against the leaves. Doubling contrast in grayscale deepened the dark creases and brightened the paving without restoring red as a cue. This separates color from lightness contrast.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "c561fd10b85098d5c06157e14d5d99f4197712961148896b0d8311c6dd368f87",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Both views remove the pennant hue. Raising contrast makes leaf shadows much darker and the paving brighter without restoring a color cue.",
       "version": 1,
-      "fingerprint": "7e76244d0f0716772cfb4fa231ed1ad21429ef7e4da8947f622f9dce7dcc9b84",
+      "fingerprint": "ff0324b6feca170271d029ac5c1e2b89e7db6e848dc19a6643566f27f9b1e4ba",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "At zero saturation the text explains the steeper curve separating values around middle gray and disclaims a measured contrast ratio. Keyboard at 320 and 1440 px · Warmth -1 to 1, Saturation 0× to 2×, Contrast 0.5× to 2×.",
+      "version": 1,
+      "fingerprint": "196b99bb4f462fedd40332f819ca5eaf7e533de0e65610746ad19dae94b857f4",
+      "reviewed": "2026-12-30"
     }
   }
 }

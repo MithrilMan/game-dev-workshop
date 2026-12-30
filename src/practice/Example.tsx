@@ -1,5 +1,8 @@
 import { useEffect, useState, useRef } from 'react'
 import { ArrowUpRight } from 'lucide-react'
+import { useLessonPanel } from '../labs/useLessonPanel'
+import { settingsHash } from '../settings'
+import { compactStudy } from '../labs/studies'
 import { Bench } from '../labs/Bench'
 import { Studio } from '../temple/Studio'
 import { Decision } from '../learn/GuidedLab'
@@ -17,6 +20,9 @@ type Props = {
 }
 export function Example({ id, notify, studio = false }: Props) {
   const temple = articleTemple(id)
+  const study = !temple && !special[id] ? compactStudy(id) : undefined
+  const model = study?.linkKey === 'model' ? study : undefined
+  const panel = useLessonPanel(!studio)
   const [recorded, fail] = useState(false)
   const [a, b, watch] = exercises[id]
   const root = useRef<HTMLDivElement>(null)
@@ -37,7 +43,7 @@ export function Example({ id, notify, studio = false }: Props) {
     }
   }, [id])
   useEffect(() => {
-    if (studio || temple || recorded) return
+    if ((studio && !model) || temple || recorded) return
     const el = root.current!
     const read = () => setLive(el.querySelector<HTMLElement>('[data-setting]')?.dataset.setting ?? '')
     const observer = new MutationObserver(read)
@@ -50,22 +56,34 @@ export function Example({ id, notify, studio = false }: Props) {
     return () => observer.disconnect()
   }, [id, studio, temple, recorded])
   const state = recorded ? active.slice(1) : live
+  // Match the state actually rendered, including implicit defaults on compact links.
+  const current = new URLSearchParams(live)
+  const selectedModel =
+    model && !current.has('orbit')
+      ? (current.get('model') ?? model.controls.map((axis) => axis[3]).join(','))
+      : undefined
   function apply(hash: string) {
-    const target = studio ? '#lesson=' + id + '&' + hash.slice(1) : hash
+    const diagram = !studio && model && new URLSearchParams(settingsHash().slice(1)).get('diagram')
+    const target = studio
+      ? '#lesson=' + id + '&' + hash.slice(1)
+      : diagram
+        ? hash + '&' + new URLSearchParams({ diagram })
+        : hash
     history.replaceState(history.state, '', target)
     window.dispatchEvent(new HashChangeEvent('hashchange'))
   }
   return (
     <div
+      ref={panel}
       className={studio ? 'studioPractice' : 'lessonPlay articlePractice'}
       id={studio ? undefined : 'playground'}
     >
       <div className="tryPair">
-        <div role="group" aria-label="Compare setups">
+        <div role="group" aria-label="Compare setups" aria-describedby="setupObservation">
           {(id === 35 ? lessonFor(35).cues : [a, b]).map((cue, i) => (
             <button
               key={i}
-              aria-pressed={active === articleHash(id, cue)}
+              aria-pressed={model ? selectedModel === cue[1].join(',') : active === articleHash(id, cue)}
               onClick={() => apply(articleHash(id, cue))}
             >
               <b>{i + 1}</b>
@@ -82,7 +100,7 @@ export function Example({ id, notify, studio = false }: Props) {
             </a>
           )}
         </div>
-        <p>{watch}</p>
+        <p id="setupObservation">{watch}</p>
       </div>
       <div
         ref={root}

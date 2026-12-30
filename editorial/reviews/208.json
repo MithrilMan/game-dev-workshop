@@ -1,6 +1,6 @@
 {
   "id": 208,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The floor pool and light path establish the source. Inside the cone an outgoing path points toward the viewer, explaining why scattering makes the air itself visible.",
       "version": 2,
-      "fingerprint": "6826107722fa005db7a950b1c904d74a245498464b94e2dddd7af088d15cbc1a",
+      "fingerprint": "2a107179d83cc4f72b7438fa5c9af4c4b550d90bf9ecdf666e7d0e3808de8db6",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Increasing scattering brings out the cone along the outgoing path to the eye. Holding the illuminated floor steady isolates the visibility of the air.",
       "version": 1,
-      "fingerprint": "4dd1a86953bee40e436146525a330ae24c4fb2be3c8273a4e1c4342265e5297b",
+      "fingerprint": "f752b713e7612591f164f50c6e15fe98259f5b00d3d9d7dcbabb556af009c829",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "Clear air left only a bright floor spot. At maximum density the 28-step view showed a dim pool and 4% back wall transmission. Tilt swept the cone between sides.",
       "version": 2,
-      "fingerprint": "f25e47b936d9dff788dff1784db73a8b746042c2fe929ca70f281a69f3b81f8d",
+      "fingerprint": "c4248f3b47d863b0a3a358f82bc60eaae4dd7c81e48452c4ea2e9c612107aba2",
       "reviewed": "2026-12-29"
     },
     "learning": {
       "status": "verified",
       "reason": "Dust revealed the beam and reduced back-wall transmission from 100 to 19 percent. Turning the light shifted the beam and the dense preset transmitted 4 percent, still with 28 samples.",
       "version": 1,
-      "fingerprint": "0c42229442b94206aceefff3e8aaff887d1754ef1193ccf61baa5bb6181c8303",
+      "fingerprint": "b30b97948062da00540c8a15934a7a7f929741ddc7fba8a3fba630719832af88",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "Adding density at the same lamp angle reveals a cone and dims its floor pool. Back wall transmission falls from 100 to 28 percent.",
       "version": 1,
-      "fingerprint": "a955af35757d2173eabc527c7418c3fd00704a987e4a3581c5ad31dce012d650",
+      "fingerprint": "116f6297215d2a1661750b15cefe988b9ff614200dfbc96965e1d9a8a1a0ea75",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The visible cone reports 28 samples and 28% transmission from the back wall. The prompt separates the shaft from the pool of light. Keyboard at 320 and 1440 px · Air density 0% to 100%, Lamp angle -35° to 35°.",
+      "version": 1,
+      "fingerprint": "d8551075777bc4f37c48bd10983622d804fae056d7bdd02fa8d0c3a0ed3d148f",
+      "reviewed": "2026-12-30"
     }
   }
 }

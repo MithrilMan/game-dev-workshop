@@ -1,6 +1,6 @@
 {
   "id": 205,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The distant tower loses contrast against the sky faster than the foreground trees. Its sharp outline distinguishes a change in atmospheric color from lost focus.",
       "version": 2,
-      "fingerprint": "aa18a073cc2e7060e7cd4e111733c4bad3d5c6d15ec9c497381c3a74cccdb963",
+      "fingerprint": "2a329067a39e7bc5924c34dccf1a2595473f81e6c494503d15a9d6c3b56dbd12",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Increasing haze washes out the distant ridge before the near trees. Watching a single tower edge isolates distance-dependent contrast loss in this layered scene.",
       "version": 1,
-      "fingerprint": "b127aa96108c4c8f102734de1f76d7c9eec93f37714d80af67c4dca2a3d3b567",
+      "fingerprint": "3170c4fb770551de455c86a53f5bf40bf3955067613cf5733ed59e081d2a3aa5",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "At zero falloff the distant arch faded toward blue more than the nearby blade. Removing density restored the paving. Maximum density nearly erased the entire scene. This is path attenuation with a fixed sky color.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "6cdbfec057d6c2f2a57ae6453f3c77bd74004ed878b7440f8b0683b44db9ef9e",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "Stage 3 softens the far lighthouse and roof silhouettes without blurring the nearer striped awning. Removal makes distant facades distinct again. Air color uses distance alone.",
       "version": 1,
-      "fingerprint": "299b396c15a8730aa3464204270a4261ad282f1f1d78de525a69e1562805c751",
+      "fingerprint": "48d3f38c4609e286695e4022aa7fbf947c69ecd8d549431a6f100a3a242008ed",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "With falloff at zero the arch loses internal contrast and even the near steps become pale. The haze depends on distance without introducing a height gradient.",
       "version": 1,
-      "fingerprint": "f0919860126d4ed9576fcf3a006211779668686465f692f63f7f4a69289a777f",
+      "fingerprint": "76265fa26d58af34e1626cc81d90e930c93ad7c1a1e86e1f23c5d106e5504542",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Density rose from zero at zero falloff. The description contrasts the far arch and near plinth in air of uniform density. Keyboard at 320 and 1440 px · Density 0 /m to 0.45 /m, Layer height -2 m to 5 m, Falloff 0 /m to 2 /m.",
+      "version": 1,
+      "fingerprint": "c50656349e8d76824a1b922452b546ced1dd4623f1974d2a0a6c319d6b45946c",
+      "reviewed": "2026-12-30"
     }
   }
 }

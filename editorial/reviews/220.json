@@ -1,6 +1,6 @@
 {
   "id": 220,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The aperture and three defocused lamps share the same blade count. Five and seven blades produce matching pentagons and heptagons alongside the circular reference.",
       "version": 2,
-      "fingerprint": "c09fe7790f6617ea60835ce45fc2af3419bb3de24ed4afd29d03a7f6b15d21fe",
+      "fingerprint": "12e493d8b5266b9dee87aced3493eb1f4d78635797329afbf326b4a1bf534db3",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Blade count advances an integer at a time. Counting the edges of one lamp against the opening works from the triangle to the nearly circular nine-sided aperture.",
       "version": 1,
-      "fingerprint": "af189d7b8206f9acdfe8d3f8bd398093a149a8f3e514a81250749b15a2956f15",
+      "fingerprint": "911a9bcd9213b758623da661c53eba568bd8ecb275ed87893ab8129e16c5c309",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Moving focus from 4 to 12 meters exchanged blue and amber footprints. At constant aperture three blades made triangles and twelve made nearly round disks. Closing the aperture returned both rows to points. The test lights are placed in camera space.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "cb8ad0a8a89faa6f51046a58db346e8a38b536e95fe5bc543da6196732e89d21",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At 4 m focus three blue triangles become nearly circular twelve-sided shapes. The lower amber points remain small in both isolated views.",
       "version": 1,
-      "fingerprint": "1ec06c6347f1ffb752eaa9877390249944d299fe4c5288c8d21afdceab7aad04",
+      "fingerprint": "22ba421829c18832b723177fc8194a85b6ed5ab1b63bb421d874fbb344d7b5f3",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "At four meters the lower lights stay pinpoints. The description links three versus twelve blades to the polygon on the upper lights. Keyboard at 320 and 1440 px · Focus distance 4 m to 12 m, Aperture 0% to 100%, Blades 3 to 12.",
+      "version": 1,
+      "fingerprint": "57d3311a89a67320f8039c1f823a075a15fe26ad7bfb73beedd7c58584f9ffc9",
+      "reviewed": "2026-12-30"
     }
   }
 }

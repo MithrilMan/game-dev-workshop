@@ -1,3 +1,5 @@
+import { towerPlates } from './tower'
+import { audioPlates } from './audio'
 import { art } from './art'
 import { materials } from './materials'
 import { terrainPlates } from './terrain'
@@ -14,6 +16,8 @@ export const plates: Plates = {
   ...motion,
   ...camera,
   ...rendering,
+  ...audioPlates,
+  ...towerPlates,
 }
 export const illustrated = Object.keys(plates).map(Number)
 export function drawing(id: number, right: boolean, value = 76) {

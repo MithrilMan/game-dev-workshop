@@ -1,6 +1,6 @@
 {
   "id": 276,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The advancing occluder fully hides three objects. Two partially exposed objects remain in the kept set, showing the distinction between overlap and complete occlusion.",
       "version": 2,
-      "fingerprint": "0689f74654445eabf08c4ef38feffda257b9e08839efe482d177ca4a9796c3a3",
+      "fingerprint": "a9b7c9507f392c351e65605a56948b0e4a65e45729ba5058bd21d1f3278c45c4",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,29 +34,36 @@
       "status": "verified",
       "reason": "Wall width opens the blocked wedge. A box remains eligible while one near corner is exposed, demonstrating the particular top-view test described in the caption.",
       "version": 1,
-      "fingerprint": "66c6c115c67cac3642ae8c34a51cc9664e6abd44bb713f3b8aa0c18a1e3b95f2",
+      "fingerprint": "ae28a1433f9d83a9c24cbc8fe9d58b0c603bab8a1b1511df897cda49d26bf849",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "At the initial eye, the smallest opening passes one beacon and the largest passes eleven. Moving the eye to opposite extremes exposes different sets of four through the fixed gap. The test assumes one opaque wall.",
       "version": 2,
-      "fingerprint": "396033f292248c564496999a3a7d651f9adc5f3f9fabae14b3489a9a36d6afaf",
+      "fingerprint": "159fd8c5a0d34427854c180ac1bebd56ad562a3b42f60ed0e0dedc6dabd0a0e0",
       "reviewed": "2026-12-29"
     },
     "learning": {
       "status": "verified",
       "reason": "One beacon remained visible through the slit. Leaning changed which one. Opening the gate revealed nine and left two occluded.",
       "version": 1,
-      "fingerprint": "be21298369ffb48a73e7380d39aa829ce92cd132335d1b6221df533329350a4d",
+      "fingerprint": "e0463618ed5bfa3232fdc2cfa7d712c0ebd683374cb1dd47c535960d24a08591",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "With the eye centered, only the middle beacon clears a 5% opening. At 95% all eleven have a path through the same wall.",
       "version": 1,
-      "fingerprint": "53e66b6077960ac759a8d4db625b7a0704a56ca058454c6dad3a8c09a1858bcc",
+      "fingerprint": "83ad3e583c77483a78126103ac27eeb33e9885ff7f4c36e62d13d91a6ae63897",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The wide gap yields eleven visible and zero fully occluded. The comparison keeps the eye centered while the beacon rays clear. Keyboard at 320 and 1440 px · Wall opening 0% to 100%, Observer position 0% to 100%.",
+      "version": 1,
+      "fingerprint": "cd98d31bf3609ede023f405e146c89c3c11a255841e05fa1b6c216ba6b68bc82",
+      "reviewed": "2026-12-30"
     }
   }
 }

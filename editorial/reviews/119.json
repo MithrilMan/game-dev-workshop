@@ -1,6 +1,6 @@
 {
   "id": 119,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The first added segment reaches the ceiling and the second reaches the shadowed side of the partition. Only the third bounce deposits a violet patch on the far floor.",
       "version": 2,
-      "fingerprint": "67e56f1d211268abae5aaf3d6f154ed63b87de157aa40c67f1f87d793a0e79f3",
+      "fingerprint": "24f7268266539c9194b955497a1f2bfd7897841e619ac7856f831f6a9805b8c7",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "The count adds one segment at a time after the first wall hit. Only the third bounce carries violet to the far floor, allowing a single route to be traced in order.",
       "version": 1,
-      "fingerprint": "93a80db6a7643e02ae3f7eb738e642af20a136685577e04e082b2a3edf92e914",
+      "fingerprint": "1b746561ca558c8fdf3b22832c34b4a75d9c6c5aeeef1d72c38e2ecc9cc80a13",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Advancing the bounce limit added a marked patch and an arrow at each hop. At 74% reflectance the second retained 44% of the starting energy. Zero reflectance left the direct patch alone. The transfer factor is illustrative.",
       "version": 2,
-      "fingerprint": "7e9ce5e41b2b388c3eedd907e54e84e1d266dc684fa85cacd46e6f97b1226a9a",
+      "fingerprint": "ddda65b2af944d52593b3dde592b8a7f3915a1fabcc48998ae6c2129d3dc8a13",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At 74% reflectance, two arrows led from the first patch to a second return at 44% energy. The calculation compounds a fixed transfer factor without solving geometry.",
       "version": 1,
-      "fingerprint": "1f015e1b54440134d2a62f6845f7fd7d28cb560ea46f076abf61d07ec636374b",
+      "fingerprint": "de131c3b66ae0d8b2829b5db553e890c673075f2e0a0d05ad1803900d7f38997",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The two-hop energy reading of 44% accompanies a description tracing successive returns from the directly lit patch. Keyboard at 320 and 1440 px · Bounce limit 0 to 4, Surface reflectance 0% to 100%.",
+      "version": 1,
+      "fingerprint": "cdbef455048ca53371082e2d6c3cbe884c8fedf2b3dd659e51a6f637986e730e",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 29,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "Wider camera spacing increases the angle between the two gold rays. Their intersection remains the same cube corner inside both blue fields of view.",
       "version": 2,
-      "fingerprint": "983f48db997161261b493aba6acf3bf0a201118c35ac6514783b62aa2f9d8a60",
+      "fingerprint": "afa6ed56a11a2a282b8b50363f27b02c1e1f2b2cd21d2e5603badbf517b29a08",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Moving the cameras 44 to 194 px apart changes the crossing angle at the same marked corner. This construction assumes that both views can still match that feature.",
       "version": 1,
-      "fingerprint": "79d3c8b59fab53c861d4880aba6ac411fc7c0ddbdd2d704167b5266b4f3e0bee",
+      "fingerprint": "8e17d4e30704e175972730629df02274d0c7674f49e77d09718633a4c9db3837",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At zero bearing error the ring encloses the same gold point across baselines. At 3° the narrow pair misses by 25 cm versus 14 cm at default spacing. Large errors trigger a visible zoom change. This triangulates one match with known cameras.",
       "version": 2,
-      "fingerprint": "d08c457f14536426f650502887a41727d195bf5a540741eb6852bea5dbbab659",
+      "fingerprint": "5993beb9927156d046bb5c80753bd9a94ac576cd61b87d3b5cb4ca200ab2b2e9",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "An eight-degree bearing error separates the coral intersection from the yellow feature by 36 cm. The left ray and camera separation remain fixed.",
       "version": 1,
-      "fingerprint": "9dd86dcfe6c9b785e80fabc837533868974bb613424fcd8ad88a30aa051c1c0a",
+      "fingerprint": "5963f46cb3f0160126c7d6304f1b52fe59f0b301bd01b5c3d621fe1996385784",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The wrong right-hand bearing produced a named 36 cm intersection error without a camera spacing change. Keyboard at 320 and 1440 px · Camera spacing 0% to 100%, Feature error -10° to 10°.",
+      "version": 1,
+      "fingerprint": "8b4382ef2fa53da280ecc80b30b932cae74a5c89273f468856413584dcc60a2a",
+      "reviewed": "2026-12-30"
     }
   }
 }

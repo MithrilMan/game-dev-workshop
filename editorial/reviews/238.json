@@ -1,6 +1,6 @@
 {
   "id": 238,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The clipped reference flattens abruptly. Labels locate the toe and shoulder of the alternative curve, whose middle steepens as the ends roll off.",
       "version": 2,
-      "fingerprint": "bc3f03f1a31819cc95c0ea5d55ddd1607c4a63f0548e19b08937614cc8b1654e",
+      "fingerprint": "e8a94a708c522e6a14caecac8806d625c2bafcb99ff905c19218ad99699b1151",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Curve slope changes midtone response between the compressed ends. Comparing it with the unchanged straight ramp makes the normalized sigmoid’s role visible.",
       "version": 1,
-      "fingerprint": "fae6cfebbf3c32d9a0bb0d4526c629c12328416be83ca6b1aebb67a78520f318",
+      "fingerprint": "6cbb5805dadf890ba14a2e6fe5816dd9aabd81a206d50538c90b92497213b9fc",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "With the toe off, bumper detail lifts. At maximum toe the asphalt and bumper merge into shadow. Removing roll-off instead clips the sun surroundings and strengthening it dims the bright sky. The curve is synthetic.",
       "version": 2,
-      "fingerprint": "af7f6b1509b834d62c57bad328e2d2445be52ae3e62ece3daefe8b33f5d7d591",
+      "fingerprint": "064fb266d823ec34e1e5a25543e42943ad205084cccf3716a863921ed3b02ff4",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "The bright patch around the sun contracts as roll-off increases with the toe held at 35%. The bumper also darkens, so the curve influences more than highlights alone.",
       "version": 1,
-      "fingerprint": "2ce8faa73bc3a9ffbd5e921a015ab0b17409af81844803615791c0c15a33d4ca",
+      "fingerprint": "b176dae5b405f56aa96aeca3a40bb9be82739cf3a9827671c558c9261a9456c2",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The output explicitly links the toe to the bumper and shoulder to the bright sky for the stronger highlight rolloff. Keyboard at 320 and 1440 px · Shadow toe 0% to 100%, Highlight roll-off 0% to 100%.",
+      "version": 1,
+      "fingerprint": "8a00c16900dbb28164fad594cd46d448f552bdbfe42f47d7734cb7b82bb2715d",
+      "reviewed": "2026-12-30"
     }
   }
 }

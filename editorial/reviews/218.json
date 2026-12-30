@@ -1,6 +1,6 @@
 {
   "id": 218,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Three gaps in the cloud deck feed separate fans of light. The rays end behind the hill silhouettes, placing the openings and illuminated valley in depth.",
       "version": 2,
-      "fingerprint": "bbc03a349142749b22c456624b28df66887d54438c18bed890571c6c95168493",
+      "fingerprint": "d33f4914631f785ea6c07fe1c153109fedc776af865aca25299c9107d75d37bf",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Closing the cloud gaps removes the shafts. Widening them exposes more lit air along the same perspective directions, separating opening size from beam angle.",
       "version": 1,
-      "fingerprint": "d9c2508152ec4a88314d86855dfa4d8783d1de3b3ce60745b7c414627cd5ece3",
+      "fingerprint": "d2d372b69ff84fb1407df0400d3304dd8d442e8f4d00547940564dbd08c20eb0",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "A 4% opening leaves hairline beams and an 80% opening floods most of the view. Moving the source reverses the slant through the same apertures. The bounded model uses 24 visibility tests per ray.",
       "version": 2,
-      "fingerprint": "623e254a23627c4bd046b01628c89ae444acbb372e5a689b6e54f1c79e84c2cb",
+      "fingerprint": "52efec642493f2982eaaa8be207af14b6b8dff8c6661f2a3e018a108dd588834",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "Narrow illuminated lines become broad wedges between dark strips when the apertures open. Their divergence is real for this nearby emitter, unlike the perspective fan of sunlight.",
       "version": 1,
-      "fingerprint": "c709e6c98706818f9a649a7c43aa514442ee951851c2b1e09fd788abe3aaf05c",
+      "fingerprint": "3efff30b77ad24ad69924637f9daabe3e3e20cdf27bcbe9affe15725ba475664",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The wider opening reports a 65% gap with 24 visibility tests per ray. The caption describes the changing intervals between beams. Keyboard at 320 and 1440 px · Gap width 4% to 80%, Sun position -80% to 80%.",
+      "version": 1,
+      "fingerprint": "2b2e5e4b04c307d540ca1fb0f76eff592092493eb59ddd6cdba7e0d60c0b4b18",
+      "reviewed": "2026-12-30"
     }
   }
 }

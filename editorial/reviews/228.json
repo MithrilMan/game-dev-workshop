@@ -1,6 +1,6 @@
 {
   "id": 228,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At large offsets the edges by the stairs split into colors while the central sword stays aligned. The note names the two displaced channels.",
       "version": 1,
-      "fingerprint": "b8da9980d1376a1b36fbe2462d5ac7b9e693cb9cf0cecad9265456278417af3a",
+      "fingerprint": "796a55048b1ba1971be3070d80c6370616251e5d1652312474cbe4c398268467",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "With zero curvature the isolated grid showed straight white lines. Raising fringe to 0.08 split them into RGB copies toward the edges while preserving the center. The side pillars acquired matching fringes. This models lateral separation only.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "a8df26169658023f81b6192c0ab6b0e910b374c674769404da5769831fe754f9",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "Stage 8 separates colors along the outer sign borders. Removing it preserves curvature but reduces the fringes. The filter shifts red and blue relative to green.",
       "version": 1,
-      "fingerprint": "99deb072433bde947737b57d76a39d3cd7f85acb4dc26007ec7ae27205a31736",
+      "fingerprint": "c085ed6c1da606a22ebf0a3db17bd86b5e5b6239402030905b14373e62732e39",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At zero curvature the white grid separates into distinct red, green and blue lines most strongly near the corners. The central crossing remains aligned.",
       "version": 1,
-      "fingerprint": "2b9fcec2d51a32c0034c6d708ff8ebf3933ee596436baa6c6f81761b116ddeb0",
+      "fingerprint": "a4df1ead7a099e7ff2df5842e73d48bfb33d413a345a030fa5e1afdf53bf6e2f",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The zero-curvature comparison describes red and blue sampling at different radii and greater separation toward the corners. Keyboard at 320 and 1440 px · Curvature -0.55 to 0.55, Fringe 0 to 0.08, Overscan 1× to 1.65×.",
+      "version": 1,
+      "fingerprint": "e99b14b619a9942335940a0b67aa7d49021110777b1017f613a7393c397e2d63",
+      "reviewed": "2026-12-30"
     }
   }
 }

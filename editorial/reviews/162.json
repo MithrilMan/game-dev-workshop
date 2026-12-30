@@ -1,6 +1,6 @@
 {
   "id": 162,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At two strands the paired curves expose the five card positions. At twelve strands per card the gaps fill in without adding strips to the control geometry.",
       "version": 2,
-      "fingerprint": "1a20c45b3ba3dfdb63d265d57521d642e9427380af9532ee5e363cfda1f98f25",
+      "fingerprint": "e569f6cfa4e1c1584bd8d348e79b0169be05ad4f02b68eff99c94596fea74f3c",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Taking the strand count from two to twelve fills the gaps on each strip. The constant five-card geometry makes the extra detail attributable to painted strands.",
       "version": 1,
-      "fingerprint": "f564e0418fcfa63e5f266af7d1d09307ec2f44a609f7f49e27b3378c0560bff5",
+      "fingerprint": "93cc1ff62fb574bb7be90b113336c63209af371f23d34f7ab914cc891b0eeb96",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Increasing from three to 28 strokes fills the gaps in the isolated strip. At 88° the strip nearly vanishes while the multi-card lock still has a broad outline. The hair strokes belong to a texture.",
       "version": 2,
-      "fingerprint": "9c1725f75a5e36bbc4cc1643d9f4ffd08db8b7cf1c4f0c32efae72164c33b82b",
+      "fingerprint": "aaf07ad53e4e437687632279af12499c79a03a57a4851514bfd12146e5c95427",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At 28 strokes the single strip becomes a thin line at 88°, while the seven-card lock retains broad coverage. The question separates texture density from projected area.",
       "version": 1,
-      "fingerprint": "e49016ef3d341666c0d2348431ab325bc3a5f57b0d6dfc21abe83737c9dffe30",
+      "fingerprint": "94ef7948bf5486b6975886b9fed768c83e5c1928e6ae91ec97f47ec01785443a",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The edge-on description explains the single strip nearly disappearing. The output distinguishes seven cards from 28 texture strokes. Keyboard at 320 and 1440 px · Strands per card 3 to 28, Turn 0° to 88°.",
+      "version": 1,
+      "fingerprint": "1502b2671c4dca4168904560316702257ef7f16488920db62f316870a4a45eca",
+      "reviewed": "2026-12-30"
     }
   }
 }

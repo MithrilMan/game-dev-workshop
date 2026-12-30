@@ -1,6 +1,6 @@
 {
   "id": 193,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Five large fragments are visible in both views. The added fine chips spread beyond them before settling, showing how secondary debris changes the apparent extent of the impact.",
       "version": 2,
-      "fingerprint": "662b97445d27ce5c2c518f4fe6828494e7c2c382cfab65503e2a514c57988590",
+      "fingerprint": "394811e4913706aeadb9b3cf463adb463e8a674e68fa7ad8988aaad572a1cb4f",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Scrubbing the same flight on both sides keeps the five main trajectories synchronized. The secondary particles change the apparent reach without redirecting the chunks.",
       "version": 1,
-      "fingerprint": "ee8fc66d56a0694e9db265cbff53166795f73b3b7c156b43ab960193b39c98c8",
+      "fingerprint": "1a85ef51ee5a2cfa285f5b5541c86b5fc3970686c3b04a801b2b5d814d091c09",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At launch the debris forms a compact pile. At 695 ms widening the cone changes the settled count from eight to 42. The final state retains 17 chunks after chip expiry, without fragment-to-fragment collisions.",
       "version": 2,
-      "fingerprint": "0dc75220ada1c5a2eef59eba0a4c7bd3a67688707c8806302d36e345f3b4a878",
+      "fingerprint": "802e82a0995adf97cb2e8de0b7a603684418638bc8f254c61cdd8a9d66d228f7",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At fixed 45° half-angle the early spray contains 95 pieces. At 1600 ms all 17 surviving chunks have settled and the gold chips have expired. Expiry is separate from landing.",
       "version": 1,
-      "fingerprint": "cc21a6f9be4884751959c66994fe97486385bc6ea187fad6ccc58ee3b0d9fc9a",
+      "fingerprint": "cf1fe1f9bbbfa5b1b2991ee0835f23b17d8b38050bb1ef3df9f242d8e58a8900",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The rubble result states that all 17 surviving pieces are settled. The note distinguishes small chips from larger chunks. Keyboard at 320 and 1440 px · Flight time 0 ms to 1600 ms, Cone half-angle 15° to 90°.",
+      "version": 1,
+      "fingerprint": "ea37e87a9c9cf32782d815f2c8f4ece718b6ade59106ad99a0c6c5cd93d8cf5c",
+      "reviewed": "2026-12-30"
     }
   }
 }

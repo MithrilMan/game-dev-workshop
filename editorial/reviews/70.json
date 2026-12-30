@@ -1,6 +1,6 @@
 {
   "id": 70,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "At zero scale the three markers share one elevation despite different source values. At maximum scale the pale second sample becomes the peak while both darker marks stay low.",
       "version": 2,
-      "fingerprint": "f335ac98ae452847ef4d2bae8adc08e39e0a41c7ebb7b2a519f706c92bedf2f3",
+      "fingerprint": "dd0276557079ec1f01edeff97cf09fcfdc8ff1e2233a3d90c2284531c5d5e895",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Grid divisions change both sample and triangle totals. Turning the mesh changes the visible ridge but preserves those counts.",
       "version": 1,
-      "fingerprint": "aae2c529b8fc6a6646501fd4b3946883154207ebb5e1a77c1239dd5e64b692c0",
+      "fingerprint": "bf368910588431703be4bb88eb2eff37d012f020526a495b55e8d564f5cadcf8",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The minimum grid produces angular slopes and loses the fine summit. Dense sampling restores it and hides most individual facets. The wire overlay shows the cost of the same height function.",
       "version": 2,
-      "fingerprint": "982a5aa866c384584d9a21e6ba5e2065a95c23a04264cf5e4923c87658a114f9",
+      "fingerprint": "0eb1d6c6add5738ad5167935ad15eb4e7fa3b6ed44089925377d881596f9ed91",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The smaller peak emerged as the grid rose from 25 to 1,369 samples at fixed angle. More samples resolve ridges but still supply one height per horizontal position, the constraint behind the arch question.",
       "version": 1,
-      "fingerprint": "0b0b9cdbd91fc4b8fd3703081aca18301f4962e9ccc4514478d4d7020037760f",
+      "fingerprint": "6df136ad4631acd2e686389e26818dd31eca0b871cf53f2ae1a7fc19be7644ef",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Increasing grid divisions to 36 reports 1,369 samples and 2,592 triangles for the hill profile. Keyboard at 320 and 1440 px · Grid divisions 4 to 110, View angle -180° to 180°.",
+      "version": 1,
+      "fingerprint": "701c1e71ef59d0c95e4539bd983e7c089c271a09d1cbb20bddc8fbbea626f5ce",
+      "reviewed": "2026-12-30"
     }
   }
 }

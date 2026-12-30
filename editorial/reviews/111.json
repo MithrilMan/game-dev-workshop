@@ -1,6 +1,6 @@
 {
   "id": 111,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "With the shutter closed both the floor patch and the reflected path vanish. Opening it reveals a white incoming arrow and an orange second leg to the shaded card. Intensities are identified as illustrative.",
       "version": 2,
-      "fingerprint": "aa0463a89475e71a9fc31b4652c9cde73fe360f7b00d897d9514a3b4d703e1a5",
+      "fingerprint": "6d4fec19bb7942c9eeb69606257451fe5e02baef22cb0590a350487d4d2add5e",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Closing the shutter removes the floor patch and the orange arrow to the shaded card together. Reopening it restores the indirect route with explicitly illustrative brightness.",
       "version": 1,
-      "fingerprint": "c92df88814b3a94cec4abab71066d73938791126126dad2e063c1a1cda895027",
+      "fingerprint": "315ce810676ad9cbd89768df5051f6a883271f78bdbabd82c6ed96cc6d6008c4",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Closing the shutter removed both the sunlit floor strip and the wall glow. With the shutter open, zero bounce strength removed only the wall glow. This immediate analytic return omits lighting cache updates.",
       "version": 2,
-      "fingerprint": "19e138a15c3db0439db056b8f5da2278c8cf80347dda321fbbee7ac822216ab1",
+      "fingerprint": "c6d5eaae1f23cc6c2f4bdf12d902372c90d8b62e67d46982cdd23f1f099123d6",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Opening the shutter with bounce strength at 90% produced a lit floor strip and warm glow on the wall above it. The question separates direct illumination from the immediate one-bounce estimate.",
       "version": 1,
-      "fingerprint": "bec3b01d5e0ab019d5289bb4b4dfabafa9e8c42aed82655bd9dd598b493e94cd",
+      "fingerprint": "e058c63c11137dfcace234e49a88527334f863460987c0e09a2bb59a59aa9c1d",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The shutter opened with bounce strength at 90. The explanation identifies reflected floor light reaching a wall outside direct sun. Keyboard at 320 and 1440 px · Shutter opening 0% to 100%, Bounce strength 0% to 100%.",
+      "version": 1,
+      "fingerprint": "a7f32b137141e21f8da4313562bee4296443edc47ff74d79973956dd12e44572",
+      "reviewed": "2026-12-30"
     }
   }
 }

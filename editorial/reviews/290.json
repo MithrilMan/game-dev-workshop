@@ -1,0 +1,62 @@
+{
+  "id": 290,
+  "schema": 2,
+  "reviews": {
+    "practice": {
+      "status": "verified",
+      "reason": "At 680 ms the gain stayed at zero dB for both warning marks. At 480 ms the flat −12 dB section covered both. The deeper late-cut answer still misses the interval as explained in the feedback.",
+      "version": 1,
+      "fingerprint": "f8613063cc445b8078d3f2880e1dbf2a9a65d1ab4163d7a2ab576e44c7cdf4d6",
+      "reviewed": "2026-12-30"
+    },
+    "explanation": {
+      "status": "verified",
+      "reason": "The opening now asks for an unaided count in the mix before the solo comparison. The chapter distinguishes the machinery bus from the master and places the entire 3,840-frame measurement window inside the early hold.",
+      "version": 1,
+      "fingerprint": "ab55797a6bd6fbcaf578b4f5041043c36330b6049d6b9fa0e1dd78b1ed4f70d7",
+      "reviewed": "2026-12-30"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At phone and desktop sizes and enlarged, the two gold marks stayed inside the same 500–580 ms band. A places the trough after both strikes. B places both on the −12 dB plateau. The live chart also shows the fixed slam.",
+      "version": 2,
+      "fingerprint": "7576592b691462748b2cc8a5b66fe80198f29a17858960a66e9508614580aeee",
+      "reviewed": "2026-12-30"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The original ImageGen close-up keeps both lit brass catches distinct from the rotating drive even at 320 px. The caption separates their roles and the public credits identify the source.",
+      "version": 1,
+      "fingerprint": "b15d9e98ca6bd6a06924e2cdfa2ac6a91e1881dde4a547dd0c93d819b0d02bb7",
+      "reviewed": "2026-12-30"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Keyboard depth changes removed the fall, hold and recovery rows at zero and restored them at 24 dB. The saved 480 ms setup opened silently offline in both views. The hidden round included a no-click trial.",
+      "version": 1,
+      "fingerprint": "e43c85795d434585e9af783c1d30cda2553ffc12151f164b36acab58904fe9bc",
+      "reviewed": "2026-12-30"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The measured click-to-motor ratio rose from −6.79 to +5.21 dB while latch and impact buffers matched. The late 24 dB cut left the original ratio intact. At zero depth both mixes matched and the table showed constant gain. Both start limits were exercised.",
+      "version": 2,
+      "fingerprint": "e6e20f67c39d13c223029b6bd6628b9ee63ffac3b94afa6c779c2cb4175b39f3",
+      "reviewed": "2026-12-30"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic Sound Mixes describes ducking by class. W3C GainNode specifies per-sample multiplication and OfflineAudioContext provides a rendered buffer. The zero-depth null result and the exact envelope are properties of the local setup.",
+      "version": 1,
+      "fingerprint": "7e6061d6294f4c69dc1c93641fd4ed70ac081e0c63b2cc80396b316633718762",
+      "reviewed": "2026-12-30"
+    },
+    "accessibility": {
+      "status": "deferred",
+      "reason": "At 320 and 1440 px the transport, solo choices, blind round and event table were keyboard reachable with reduced motion. The silent fallback reported the gain plateau. Physical listening comparisons on headphones and a small speaker remain open.",
+      "version": 1,
+      "fingerprint": "00fdec24b7b6f4614a465130dba9d1547db217fb81eaca8dca4f352fcc066430",
+      "reviewed": "2026-12-30"
+    }
+  }
+}

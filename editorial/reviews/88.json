@@ -1,6 +1,6 @@
 {
   "id": 88,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At 76% rain the count reads 11 of 15, with four pale dry stones left. At full rain all fifteen show darker bases and thinner highlights at the same angles.",
       "version": 2,
-      "fingerprint": "91b558607cc495fa4047a6a037ccacbfb931c123750ee89199cdf39d6a42b96a",
+      "fingerprint": "ae13af1cc2e70557a2683bfff0c419c1b97167d2f9dccdc7d9bb7d5e2a87d8e9",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Rain coverage changes how many stones switch to the dark, glossy state. The visible count separates the number of wet tiles from the intensity of a single reflection.",
       "version": 1,
-      "fingerprint": "1a055221c72e0c85f7aff4bf8b51128ad16bee0fcdef3d5a344eafc1ac44f142",
+      "fingerprint": "63578515e497da3bedd4b3cbad195aa6c589202775d4f269a40d860bd04f0ec3",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "Low rain revealed a broken reflection in the joints. At full rain the paving darkened and the window bars sharpened. Moving the window swept the highlight over the same cracks. The height mask has no water history.",
       "version": 2,
-      "fingerprint": "d9b79a1f2917c2c6931d0dd924f344a01aa9044cd064c078503617ccebf5ddc3",
+      "fingerprint": "ad99b6ff3160e1265b1e2f942e00d389a6d875910cfc8ff54736e8231956b5cc",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "Holding road paint, stage 2 darkens uneven patches around the center dashes. Removal lightens the asphalt even where signs are reflected. A mask varies with time without a fluid model.",
       "version": 1,
-      "fingerprint": "99deb072433bde947737b57d76a39d3cd7f85acb4dc26007ec7ae27205a31736",
+      "fingerprint": "c085ed6c1da606a22ebf0a3db17bd86b5e5b6239402030905b14373e62732e39",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "With the window at 25°, weak highlights in the joints became a sharp four-pane reflection over darker stones. This links diffuse and reflection changes without implying retained water.",
       "version": 1,
-      "fingerprint": "6e1ebe62bfdaba9d5aa9031b4330602df1a3a0a06ccb53f8ff9e242920534c50",
+      "fingerprint": "3efd4ae28fb01b91db336eb872b2f246059590d44c2394991f49f9ca04062bf7",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The paving joint anchors the reflected bars. The 92% rain state identifies low spots as the first to fill. Keyboard at 320 and 1440 px · Rain level 0% to 100%, Reflected window -65° to 65°.",
+      "version": 1,
+      "fingerprint": "4f6d72bbd52e0994ed5e703bc7df802a154182608cbce85c27033e071f441922",
+      "reviewed": "2026-12-30"
     }
   }
 }

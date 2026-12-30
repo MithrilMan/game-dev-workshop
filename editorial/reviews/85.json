@@ -1,6 +1,6 @@
 {
   "id": 85,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At the default sediment level stone 1 is covered while 2 still protrudes. At maximum both are buried. Only the uniform blend tints both crowns regardless of their height.",
       "version": 2,
-      "fingerprint": "7335f032f50b0dc900d90ea71bb7ead524c4600242eb9ea7cfd18442923dd723",
+      "fingerprint": "13d2e3c4416c94a5d2e58810e6d577928a224636e3bb4449eeebad25097a892c",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "The mud control passes two different burial thresholds. Comparing both numbered stones against uniform tint shows why a single mix fraction cannot model their different heights.",
       "version": 1,
-      "fingerprint": "37252884aa6ee689327efa1b3c42717207f464466357d107bac1a209904f3487",
+      "fingerprint": "518adfecfa0576047d4fe4177bb6672364b7f3023c77aeda6a9b3c0cf1c254da",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The amber layer filled the low seams before the raised basalt. At a fixed sediment level, widening the transition tinted neighboring stones without moving their outlines. The relief comes from a procedural height field on a plane.",
       "version": 2,
-      "fingerprint": "20f01a41872d9ad24eb5f76b4242d274f470ef136dbbbf4ff43f953f14885118",
+      "fingerprint": "ddf4397c69fa6a50ec5ca536d953a854569a353e1137e38ebf3b9e68efe32456",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At 6.8% transition span, amber seams at 17% sediment became a broad fill with exposed stone tops at 57%. The answer isolates relief ordering on a shaded plane.",
       "version": 1,
-      "fingerprint": "589738a67090332fb919299006a62f114b901fdd9d70f2093e1a7eaa03b53d3e",
+      "fingerprint": "c8b657a36a39516b9901d32f6b6f9e83e822bfa4ee5ad99bcc1452688b236480",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The seam description is backed by distinct readings for sediment midpoint and transition width, 57% and 6.8%. Keyboard at 320 and 1440 px · Sediment level 0% to 100%, Transition width 0% to 100%.",
+      "version": 1,
+      "fingerprint": "e7e19ec8572f4a9eae473b721fca99bbb30e5b6eb2b6391cfdbaf6e3a68450fa",
+      "reviewed": "2026-12-30"
     }
   }
 }

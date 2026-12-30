@@ -1,6 +1,6 @@
 {
   "id": 224,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "Quarter-second positions bunch near the gold target. The cyan camera center closes the gap gradually beside the immediate snap, showing how following slows near the destination.",
       "version": 2,
-      "fingerprint": "960c509308949b76526f6d935b9a51a7eb7e8968354b7853eb62ffd0b5a02d14",
+      "fingerprint": "17f43ae595bfc79672e0416ce518de64d1b197564611b36d26a7fa6457d4c6b7",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Stepping through equal time intervals reveals a large initial correction and a small final one. The instant view stays locked to the destination throughout.",
       "version": 1,
-      "fingerprint": "8d27f8df5bccd6a8d5a9874d532649852a493d8af5170b67e2d2f55b9fb0a58f",
+      "fingerprint": "5df385363b7c11812d8b89511b40b82d57fcca120e03d4436e9dec00c965f780",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At the opening settings the plate sits 12.8% of a frame right of center. Zero smoothing or the beginning of the turn closes the gap. It grows as the turn proceeds under this constant-speed follower.",
       "version": 2,
-      "fingerprint": "1657db0917570a009de2f625d6314a94bc734e92076f24b54cd29e3bfc05f8f9",
+      "fingerprint": "e57f324347dc0e28f6748deedb5450b41a96042f2d4ed52e0296e12ff14c459d",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "The registration plate starts on the frame midpoint and drifts right at high smoothing for the same turn progress. The stop is a prediction beyond this moving interval.",
       "version": 1,
-      "fingerprint": "6445127171fd02bdd9a70301dceb20cfe28856924adc0a26cb749be52d168794",
+      "fingerprint": "5bad6075808e4822ddff0faeef51382bf3adc024c1009d82f3e8e62f4b1c0950",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The plate and midpoint provide a fixed comparison. The slow follow state reports lag as 15% of frame width. Keyboard at 320 and 1440 px · Smoothing 0% to 100%, Turn progress 0% to 100%.",
+      "version": 1,
+      "fingerprint": "fc42e94e4e9d6453c9816a7fe4941269c41de1479f710d354e848cfdb4cb5b7a",
+      "reviewed": "2026-12-30"
     }
   }
 }

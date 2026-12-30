@@ -1,6 +1,6 @@
 {
   "id": 185,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The amber displaced points travel with the expanding ring. Interior rows recover their regular spacing before the front reaches the outer rows, which still fit inside the view.",
       "version": 2,
-      "fingerprint": "8cd141312923db34fa7c7f48150310f96557bf3ab875f229637d50e008a081eb",
+      "fingerprint": "d45bf08063ab549b36b05ec477e5348f94b2bf1465f93ecca36e829d1b161e33",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Advancing wave time displaces each row as the ring passes, then restores it. The moving highlighted band distinguishes a traveling disturbance from a permanent scale change.",
       "version": 1,
-      "fingerprint": "765c21eaca995ec0196fed44943e263a1f3009a06f1d29913874a1e8d2467dd7",
+      "fingerprint": "5637afc8abf876dde0191debde692c337a7eda32aaafebd2333cd5da11838a4b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "At radius 0.15 the ring bent the blade. At 0.45 it crossed the flanking masonry while the blade straightened. By 0.85 the front had nearly left the phone viewport. The isolated band describes a screen pulse without collision or wall tests.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "435ec9c791c726a1f456de6eb5ff58827a18fba8a3f953e7570fe7f80f694065",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With the beam active in stage 6, a bright ring travels over the dark rock. Removing the ring preserves the broken orange scar near the pedestal. It changes surface color, not geometry.",
       "version": 1,
-      "fingerprint": "fd7603c2ea7bf9df3bbd0496ede7352a8c9c20639dceb8c0f37c6a9816a85e31",
+      "fingerprint": "0fdb3e15097c4fa783c6ac60d2cc8427453a49bd733ecff0bb13d40dc6c42e2c",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "The band at radius 0.15 bends the blade. At 0.45 the blade straightens while masonry warps, keeping displacement at 35 px. This is a moving region of screen distortion.",
       "version": 1,
-      "fingerprint": "61948010209a6f704ebdfa537839d7838c08d8bff46e6376dfa7d7d851056528",
+      "fingerprint": "bcd45ea164c21071acb6864c00611ffc1f454f54152933474b03236c2d2322d5",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Increasing radius from 0.15 to 0.45 moves the strongest bend from blade to masonry with displacement held at 35. Keyboard at 320 and 1440 px · Wave radius 0 to 1, Band width 0.01 to 0.18, Displacement 0 px to 45 px.",
+      "version": 1,
+      "fingerprint": "029258833c500be8839006854a79951eab6be6baa382c059a35d31e3b3ce10bf",
+      "reviewed": "2026-12-30"
     }
   }
 }

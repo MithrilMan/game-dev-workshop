@@ -1,6 +1,6 @@
 {
   "id": 76,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The old level is visible across the depression. The active wheel descends until its amber contact point reaches the new profile while the ghost wheel stays at the old height.",
       "version": 2,
-      "fingerprint": "26c14b0ac50d4804c63a78a53c6f716fb76d081ed336cf8194358ea878e2a146",
+      "fingerprint": "72bf640a29071e70604ce347fd5e404a49b14c380788c0d7da233fa537ef8427",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Rutting now changes both the surface profile and the shading in the depressions. View rotation exposes the crossing at the crest without changing wheel spacing.",
       "version": 1,
-      "fingerprint": "c9c8975c1f7ca88c81dc94c0a1fbeafb5c92474f0336e1f3b5b7108f2c20fb9a",
+      "fingerprint": "fea9681a14d72ed512115de1d52e3e0dad0bfb4a825890dcab006855b6d11e33",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The flat ochre road at zero develops two dark grooves at high rutting. Their spacing follows the winding route in both views. The troughs are prescribed displacements.",
       "version": 2,
-      "fingerprint": "62634088dec68ba2ae9e46e382232745153be25486354a6a09e177bda2817c43",
+      "fingerprint": "fb1b7186f70e738f5e0e6bda807d5a0de716336afff54a0bcb5e1b4f488ebac3",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Two dark grooves followed the same crest at 0.266 depth and disappeared at zero. The visible displacement and accompanying tint cannot establish a change to wheel collision.",
       "version": 1,
-      "fingerprint": "f591b56a9556146a57617df7c985888b175071b72464e802a0b251a00219c7d9",
+      "fingerprint": "b741736a9451b3dd07a390bb776a4663ac593e21ea9ee4be5b4de28cc3bad8df",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The paired wheel tracks have fixed spacing and the deeper preset reports a rut depth of 0.266. Keyboard at 320 and 1440 px · Rutting 0% to 100%, View angle -180° to 180°.",
+      "version": 1,
+      "fingerprint": "ede26906964c7db1ae8bbf13234da30740432a439c4012ec3d8ad708825c25f8",
+      "reviewed": "2026-12-30"
     }
   }
 }

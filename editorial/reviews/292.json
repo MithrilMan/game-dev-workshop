@@ -1,0 +1,62 @@
+{
+  "id": 292,
+  "schema": 2,
+  "reviews": {
+    "practice": {
+      "status": "verified",
+      "reason": "At two voices the bell row was rejected in A. In B it took slot two precisely where the ratchet stopped. The unchanged winch and the silent rejected stem support the distinction between refusal and masking in the answer check.",
+      "version": 1,
+      "fingerprint": "a8eee8658711579f536c718263ca8cba975c0e4689745bd8e3d0c689cd64e547",
+      "reviewed": "2026-12-30"
+    },
+    "explanation": {
+      "status": "verified",
+      "reason": "The diagnostic starts by isolating the output and checking the request. The one-slot case explains why the ratchet loses before the alarm arrives. The text distinguishes group occupancy from CPU cost and explains why a retired voice does not resume here.",
+      "version": 1,
+      "fingerprint": "97f8577fb2cdf2970e236aeee44de73f453a8bd9c449f686558d15e80fcaa1da",
+      "reviewed": "2026-12-30"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The paired before and after diagrams retain the winch in slot 1 and switch only slot 2 from ratchet to bell in B. Checked the arrow, labels and rejected outcome at 320 and 1440 px and opened the enlarged view.",
+      "version": 2,
+      "fingerprint": "95556245ee2fb69ccd20c66ba49fcd8e49e2c4c46cba69fdbfcf11add88cc916",
+      "reviewed": "2026-12-30"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The original ImageGen panorama keeps the bell hammer, central ratchet and cable spool identifiable on mobile. The caption separates visible motion from the number of admitted voices. Credits cover both artwork and audio.",
+      "version": 1,
+      "fingerprint": "89a65193459cf94898bd45526d641fd3f3369cabd62caeb6ccf13c2609f23e58",
+      "reviewed": "2026-12-30"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Keyboard capacity changes reached both limits. At three voices the bell started under either policy. The two-voice steal preset survived an offline reload and the article-to-studio link. Reset restored a silent bell.",
+      "version": 1,
+      "fingerprint": "b649fc954acc3d87a2bcc6a301c6afe4142f5e7fc3eda2a9aabd923bcfbf3a60",
+      "reviewed": "2026-12-30"
+    },
+    "study": {
+      "status": "verified",
+      "reason": "The refused bell stem contained zeros. Stealing admitted the bell at frame 38400 and the ratchet stopped. The winch stayed identical in this pair. Three slots preserved the ticking under either rule. The study uses one fixed priority group.",
+      "version": 2,
+      "fingerprint": "acdf077ce72c16e6b99a419e77cb567297183ac7e507961371dc044662418db2",
+      "reviewed": "2026-12-30"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Epic documents Max Count, Prevent New and Stop Lowest Priority. FMOD Studio 2.04 Mixing covers instance limits and stealing. MDN documents scheduled stops. The fixed voice ranks, one group and 4 ms retirement fade are choices in this model.",
+      "version": 1,
+      "fingerprint": "be7ab9a38f34ae807985368840ded43715e8bce5f7d12ccd0a0946ce753af46a",
+      "reviewed": "2026-12-30"
+    },
+    "accessibility": {
+      "status": "deferred",
+      "reason": "At phone and desktop sizes the text table identified the refused or displaced voice even without audio. Checked keyboard transport, hidden round and reduced motion. Separate headphone and small-speaker identification remains untested.",
+      "version": 1,
+      "fingerprint": "748e5af62b2e736568a8f88191bdab3f105728b2323132035bc0f0e9bc974fa4",
+      "reviewed": "2026-12-30"
+    }
+  }
+}

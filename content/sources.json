@@ -1816,5 +1816,109 @@
     "url": "https://goldmario100.artstation.com/projects/n0mJmK",
     "terms": [165],
     "guide": "Watch how a brief graphic frame punctuates an impact and read the artist’s notes on a moving camera."
+  },
+  {
+    "title": "Epic Games · Audio Engine Overview, Sound Mixes",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/audio-engine-overview-in-unreal-engine?application_version=5.9",
+    "terms": [
+      290
+    ],
+    "guide": "Look at how a class modifier can lower ambience when another sound plays."
+  },
+  {
+    "title": "W3C · Web Audio API, GainNode",
+    "url": "https://www.w3.org/TR/2021/REC-webaudio-20210617/#GainNode",
+    "terms": [
+      290
+    ],
+    "guide": "Follow the multiplication of each input sample by the current gain. The gate ramps linear amplitude."
+  },
+  {
+    "title": "FMOD Studio 2.04 · Glossary §28.143, Quantization",
+    "url": "https://www.fmod.com/docs/2.04/studio/glossary.html#quantization",
+    "terms": [
+      291
+    ],
+    "guide": "Read when a transition or instrument becomes eligible to trigger on a beat or bar."
+  },
+  {
+    "title": "Epic Games · Overview of Quartz",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/overview-of-quartz-in-unreal-engine?application_version=5.9",
+    "terms": [
+      291
+    ],
+    "guide": "Follow a request from the game thread to a scheduled boundary on the audio thread."
+  },
+  {
+    "title": "W3C · Web Audio API, currentTime",
+    "url": "https://www.w3.org/TR/2021/REC-webaudio-20210617/#dom-baseaudiocontext-currenttime",
+    "terms": [
+      291
+    ],
+    "guide": "Compare the audio rendering clock with the moment a display can present a frame."
+  },
+  {
+    "title": "W3C · Web Audio API, OfflineAudioContext",
+    "url": "https://www.w3.org/TR/2021/REC-webaudio-20210617/#OfflineAudioContext",
+    "terms": [
+      290,
+      291
+    ],
+    "guide": "See how to render a graph to a buffer without sending sound to an output device."
+  },
+  {
+    "title": "Xbox Accessibility Guideline 103 · Additional cues",
+    "url": "https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-103-additional-cues",
+    "terms": [
+      290,
+      291
+    ],
+    "guide": "Compare sound cues with complementary visual and textual signals."
+  },
+  {
+    "title": "Epic Games · Sound Concurrency Reference Guide",
+    "terms": [
+      292
+    ],
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/sound-concurrency-reference-guide?application_version=5.9",
+    "guide": "Compare Max Count, Prevent New and Stop Lowest Priority. Check how active components are counted and how voice steal release time affects transitions."
+  },
+  {
+    "title": "Winifred Phillips · Music Game Plan, Part Three",
+    "terms": [
+      293
+    ],
+    "url": "https://winifredphillips.wpcomstaging.com/2016/11/02/music-game-plan-tactics-for-the-video-game-composer-part-three/",
+    "guide": "Follow the composer’s example of independent parts that work both alone and together. Listen for changes in instrumentation as game states change."
+  },
+  {
+    "title": "FMOD Studio 2.04 · Mixing, instance limiting",
+    "terms": [
+      292
+    ],
+    "url": "https://www.fmod.com/docs/2.04/studio/mixing.html",
+    "guide": "Compare the event instance limit and stealing options with the single shared group used in the example."
+  },
+  {
+    "title": "MDN · AudioBufferSourceNode.loop",
+    "terms": [
+      293
+    ],
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/AudioBufferSourceNode/loop",
+    "guide": "See how a repeating source can keep its place when a separate gain control silences the output."
+  },
+  {
+    "title": "MDN · AudioScheduledSourceNode.stop()",
+    "terms": [
+      292
+    ],
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/AudioScheduledSourceNode/stop",
+    "guide": "Inspect how a scheduled source ends on the audio clock when another sound needs its place."
+  },
+  {
+    "title": "W3C · Web Audio API, AudioBufferSourceNode",
+    "terms": [293],
+    "url": "https://www.w3.org/TR/2021/REC-webaudio-20210617/#AudioBufferSourceNode",
+    "guide": "Check playback offsets and loop points. Starting partway into a loop can preserve a shared position without playing its first beat again."
   }
 ]

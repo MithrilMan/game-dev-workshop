@@ -1,6 +1,6 @@
 {
   "id": 25,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "Bringing the cyan support lines closer to the gold corners tightens the rounded contour at all four corners. The caption identifies this as a cross-section sketch.",
       "version": 2,
-      "fingerprint": "33a6e6117ab0fdecd61fe12da77e06afded9e12ea4ec997a31a095709c0855b3",
+      "fingerprint": "4aba39f77eb3c8816bdea8509a10575161b2bcd9453e6d97837a66b55b6f51ca",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Increasing support reduces the displayed gap from 43 to 9 px. The outline approaches the corner dots in this cross-section, which the caption identifies as a sketch of subdivision.",
       "version": 1,
-      "fingerprint": "50fd7e9aad5e9cebb2dd77398ce5f760f5d0f2f345d997f0dd845694ff200958",
+      "fingerprint": "f347fa3c9745d214f50e63f020047c0a2c38c00430b477e66d6fca586fed5b22",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The 14 control quads match the unrefined body. Four passes yield 3584 quads and a rounded silhouette. Closing the support rings toward the ends sharpens the shoulders at fixed refinement. Finite passes approximate the limit.",
       "version": 2,
-      "fingerprint": "4b1e3f23c71e675c9d5bd955f7b704d70255af2e712d10c4b2a174da62d79b11",
+      "fingerprint": "1816d4753e54b63aa13251c2e90ab43d3305faacf9da65ab9f18ecbbd5603b85",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "End support loops square the shoulders of the rounded block while both views report 14 control quads and 896 refined quads. This isolates placement from refinement.",
       "version": 1,
-      "fingerprint": "9d5a95a340889a82f643e3f6ee592b10e57e60577ccfba3f0f412d12759238b4",
+      "fingerprint": "91bb6d67e5dc739ace68efdd331d724f4f711e0d5c095516ffecf21747e8f779",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Corner support tightened both ends while refinement stayed at three. The readout separates 14 control quads from 896 refined quads. Keyboard at 320 and 1440 px · Refinement 0 passes to 4 passes, Corner support 0% to 100%.",
+      "version": 1,
+      "fingerprint": "f9ef681465d7c80d0923d4a34fdfdfd7690a5a5415be489ca099db521ce55416",
+      "reviewed": "2026-12-30"
     }
   }
 }

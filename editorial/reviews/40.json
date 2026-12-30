@@ -1,6 +1,6 @@
 {
   "id": 40,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "At zero height all three arrows point up. As the sampled bump grows, the two side arrows lean apart and the peak normal stays vertical. The caption identifies the bars as height data.",
       "version": 2,
-      "fingerprint": "c13aa559e4bbc3243e0a34729c87dd2cc95c7c7887062ef0cdad5438d2dbb7aa",
+      "fingerprint": "a8d43bd97e8864277bf8f7434e08608c69f2b6e0065176dc8169634d1eb5f620",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Bump scale restores or removes the slope highlights. Tilting the result leaves the grayscale input in place, making it possible to trace each edge back to its source.",
       "version": 1,
-      "fingerprint": "24707cf4f44d711088b1b0c19ab5ecce915139ae705d7232e71e738203f3177d",
+      "fingerprint": "c50803fb18defc4e79e75f6a80c6a15c3533fb6e74a797a11a5002770a972b56",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The white rays on black supply heights. Strength brings out the boundaries rather than the flat center. At grazing incidence the brass plane still has a straight edge.",
       "version": 2,
-      "fingerprint": "748698f2e9e756406682954d2bade8414b90b2a4523ebce22d8a77bd408962d1",
+      "fingerprint": "27888551ddd9ed16e23c62a17eedf8c2ccfab0500195328e12320c0124421657",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Only the changing heights around petals and rings catch the oblique light. The grayscale map stays fixed and the two-triangle plane keeps a flat edge.",
       "version": 1,
-      "fingerprint": "07b4c9504d61d658dbacddf13e3efa3ee335c71dd62c2aa7b9df3169165a6812",
+      "fingerprint": "b8399cd597c88db26b05ea7a626064d45aef3f366ddbd6b3ab3b86004a11a457",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The height-field description follows a petal slope. The readout explicitly keeps the surface flat with two triangles. Keyboard at 320 and 1440 px · Bump scale 0% to 100%, View tilt 0° to 89°.",
+      "version": 1,
+      "fingerprint": "a45564224b821a29ca67c0203b4f500b15f797aaa03ae129984cc03f34bfca72",
+      "reviewed": "2026-12-30"
     }
   }
 }

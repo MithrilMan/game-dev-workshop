@@ -1,6 +1,6 @@
 {
   "id": 234,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "A white outline identifies corresponding palette entries. Its sample changes from yellow-green to green alongside the other graded swatches, illustrating a lookup by input color.",
       "version": 2,
-      "fingerprint": "c42f44c187b7d4f859b366e2c64a1a46db74a41b5efd1dbed5a453a7f01d79ca",
+      "fingerprint": "ecf2e32e91283b9a09a6f602f297250269d681b6229811b873b45a3c4ce88429",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Grade amount blends from the original palette toward replacement colors. The outlined sample can be followed throughout this small subset of a lookup table.",
       "version": 1,
-      "fingerprint": "e6a436eed852569528dc94ca12a0ecb0abe32a1dc3893d46c9fb53c03a87f272",
+      "fingerprint": "e0338a6b65c85c2ad338c9da8b24499ae943d023cf4c044b5e72cf93a62c8574",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "An eight-entry cube gives a muted sunset where 2,744 entries produce strong green and yellow. The default 216-entry table disappears visually at zero mix. Trilinear sampling approximates a generated grade.",
       "version": 2,
-      "fingerprint": "0400fc61894e6ac8979bb0d78dc0f87a2f32dea281becb231aff0fbdadfed753",
+      "fingerprint": "eb8ba37837217cdd53ce53a0201b8c7d3071e1c13b3426559e240e19a5595a72",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At full mix the two-step cube produces a pinkish sky. Fourteen steps produce a green sky with a yellow sunset band, while the car stays aligned.",
       "version": 1,
-      "fingerprint": "bbf6fbdcd86bab759a25ac32123ba1369f9f00bfd1b0fe20c384a160b2bd9294",
+      "fingerprint": "3ad2545d0b74afa8bf2acde4fad0b7bfec8de3af2ee270b9e69dfd62db0095f8",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The denser cube reports 2,744 table entries and the text links interpolation density to the sunset band. Keyboard at 320 and 1440 px · Steps per axis 2 to 14, Grade mix 0% to 100%.",
+      "version": 1,
+      "fingerprint": "bba42f831c3730c18c0634950a886b4e79fe662674cacb8e4d588323f22ed286",
+      "reviewed": "2026-12-30"
     }
   }
 }

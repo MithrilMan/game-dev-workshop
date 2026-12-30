@@ -121,6 +121,13 @@ export function exportCatalog(origin: string) {
     const entry = {
       practice: {
         ...practice,
+        ...(study?.linkKey === 'audio' && {
+          mode: 'audio',
+          observation: watch,
+          feedback: reason,
+          sampleRate: 48000,
+          autoplay: false,
+        }),
         watch,
         check: { question, correct, alternative, reason },
       },

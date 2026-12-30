@@ -1,6 +1,6 @@
 {
   "id": 160,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Even with wind at zero, the cloth sags below the two gold anchors. Increasing wind displaces the bottom farther than the top. The caption identifies the prescribed deformation.",
       "version": 2,
-      "fingerprint": "925d3cd37b6e943ee316f334a7081b4616cec0bec283ff2f25f996cf2a47a4cc",
+      "fingerprint": "e5d196b6df4c27431a49da6af9a51ea9119e89f623c75b4d6c5bb8c591392278",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "The pinned cloth still sags with wind off. Raising wind moves the free edge farther than the constrained edge, with the prescribed bend explicitly distinguished from a dynamics solve.",
       "version": 1,
-      "fingerprint": "f2d7197148f46b2a676e02c23d01fcb6d49986b668a53412ee09144a98b13a45",
+      "fingerprint": "bb9200cde73db01e7f5111b663d1c656ef590fa815ae5328188aa2c350ba030b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The banner’s hem bends to opposite sides at the wind limits while three pins stay fixed. In the default wind, one pass leaves 165.4% peak stretch error and twelve reduce it to 18.4%. Self-contact is omitted.",
       "version": 2,
-      "fingerprint": "b88f929443e93893ac759194a9f4c49c74ba736a347d044b378561755aa90855",
+      "fingerprint": "bc4b94138edb5c3826ba190762d52df08fcdfc2c7183e101c9933e3950a6c0d2",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "With wind off, extra passes shorten the sag under three fixed pins and reduce peak stretch error from 84.9% to 10.2%. Shared vertices explain residual constraint error.",
       "version": 1,
-      "fingerprint": "f76948eb97c92f23834c28f023aaf861d8eb298ed65df1303869985c49fc3b28",
+      "fingerprint": "2058aa126870f0430ba8daafa6bf1e135704f25c4f7720821c10db452c00d261",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Wind is held off and all three pins remain fixed. The twelve-pass readout reports 10.2% peak stretch error. Keyboard at 320 and 1440 px · Wind -100% to 100%, Constraint passes 1 to 12.",
+      "version": 1,
+      "fingerprint": "514296f3628bde2210282763bce7161cc17fe5446d6bcb0ef628020e6eae1b27",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -8,6 +8,7 @@ import sharp from 'sharp'
 export async function publishWorker(prefix: string, ids: number[]) {
   const core = [
     '/offline.html',
+    ...readdirSync('dist/audio').sort().map(f => '/audio/' + f),
     '/mark.svg',
     '/mithril.webp',
     '/api/paths.json',

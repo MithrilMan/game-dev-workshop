@@ -1,6 +1,6 @@
 {
   "id": 214,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The ten density bars line up with elevations on the tower. The base remains full as the upper bars decay to a small fraction of it, making the vertical falloff measurable.",
       "version": 2,
-      "fingerprint": "871716f4fe8014c008eab5b960ec39a05e815c2d1bfec93043411e9594d8a2ba",
+      "fingerprint": "868acc0a15488007b5c1de9ac98bd2c36f66d4a6d721a2bc799d41b0f4e6201d",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "The falloff control changes the ratio between successive height bars. The fixed bottom bar shows why increasing falloff clears the tower top first.",
       "version": 1,
-      "fingerprint": "7436f75c58f56cc70247dc35a2bc858f5d304cd8bcc1d2208ac8d34f32854840",
+      "fingerprint": "f890047241e9e1f4929c23b7d1ae00c33ad27749187ffe6f905c1d58b8e33703",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At zero falloff the uniform haze almost hid the upper arch. Raising falloff to two per meter cleared the upper foliage but retained a dense floor layer. The profile uses one exponential along each ray.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "8c2080dc121385084420da0022cb61f875f851b47a9433f5a95c3056fde59389",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At fixed reference density the uniform setting washes out the whole courtyard. High falloff restores foliage above the arch while the floor remains veiled.",
       "version": 1,
-      "fingerprint": "4c6a8863c737f4b6ceb0388fbae837b42b16ad2deb21187c79720de7faa16de6",
+      "fingerprint": "0186551f555d9887e26bee091f4417278684aa94a630a34445e7751fedbdb566",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The caption distinguishes a rapid vertical falloff from uniform air while the density at layer height remains 0.15. Keyboard at 320 and 1440 px · Density 0 /m to 0.45 /m, Layer height -2 m to 5 m, Falloff 0 /m to 2 /m.",
+      "version": 1,
+      "fingerprint": "7ec735aef2c526573579dc25279f4f52f4ee77ebcdc317f87db3bd09ceb3883e",
+      "reviewed": "2026-12-30"
     }
   }
 }

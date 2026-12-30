@@ -1,6 +1,6 @@
 {
   "id": 240,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The room lifts while the tree remains distinguishable outside. Matching window boundaries show where the simplified local mask protects bright detail.",
       "version": 2,
-      "fingerprint": "1755374af5ac7a537f03771ee5946890d24b266e7570528b40e569c7061fcd18",
+      "fingerprint": "bea0160c96ae3b4771fc2b64a427304b6e0d0f302d695200a2aff69db448b3e3",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Raising interior gain leaves the outdoor tree readable at maximum. The fixed-region caption explains how the example separates the two brightness ranges.",
       "version": 1,
-      "fingerprint": "dc4bcfec5a6215765ad8aa0667c4e7c8bc7a34de3dc8977a3ee8ba001a534b40",
+      "fingerprint": "a4e23d8305bca28ce504bbf7dfdd228de172c9da48daa814a5d345601e0579c1",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At zero correction the exit has a plain edge. Full correction emphasizes the rim. Widening sample spacing from 0.5% to 20.5% of frame height creates repeated arcs around the fixed opening from the nine taps.",
       "version": 2,
-      "fingerprint": "69f5c19e032ea4ee91f727a0fc3d0d44dfa5407e3ac2703d2aceb6a9153c13de",
+      "fingerprint": "08628d663c9d682f4702178e787428279e9fcc540ac821e85a0ff2405cebc419",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At full correction, wider spacing produces distinct dark arcs above the exit while the center brightens. The repeated shape exposes the sparse nine-sample estimate.",
       "version": 1,
-      "fingerprint": "2c0c5473ea1270b64c08a5369317e2e9dcd2d27cf711691041039b4b31a72532",
+      "fingerprint": "e995b4655933b63261ec5723ba2a5201100747efdd0d5f261e3a6f4f8ef60b30",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The broader neighborhood gives nine samples spaced by 19.5% of frame height. The description locates the affected rim at the opening. Keyboard at 320 and 1440 px · Local correction 0% to 100%, Meter radius 0% to 100%.",
+      "version": 1,
+      "fingerprint": "b8331babc33bf598f866278ac4a7b22d7ea03f4eb08943be268557874b406b5a",
+      "reviewed": "2026-12-30"
     }
   }
 }

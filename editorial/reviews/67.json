@@ -1,6 +1,6 @@
 {
   "id": 67,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The fan of blades points away from the character at either end of the walk. Upright grass on the distant side distinguishes contact from a field-wide gust.",
       "version": 2,
-      "fingerprint": "839c59c5991b911d37a924581ab21f4ec39d65edebdc1e04d5fae87bec815e17",
+      "fingerprint": "b4e91b438e965837c07dc524a49f8cb012a7f2551549307ab51fad19a63ba741",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Moving the walker from side to side releases the grass behind it and deflects the next clump. Distant blades isolate the local contact response.",
       "version": 1,
-      "fingerprint": "c9cb47cd53764320ebb1f818d996f29d948363d340e07c5c4dcc088a13bd0d9e",
+      "fingerprint": "83624c6b42acfe8fe37293db2e8551a2610aaa345d26008873a46d63085a882e",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At the initial walker location, increasing reach moves the root count from 13 to 297. The depression follows the walker to either edge without bending the far reeds. The distance response stores no recovery state.",
       "version": 2,
-      "fingerprint": "ca217f12430f69ecc0e145edf16431298661d825a4339805875375f848ac0ecd",
+      "fingerprint": "f517bc040d2a5c0386b2ff33722f1f786fa30ba7f140cc343a9085943ca72230",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The centered walker enclosed 26 then 288 roots. The surrounding depression spread out with the ring while distant reeds stood up. Current distance alone cannot preserve a footprint.",
       "version": 1,
-      "fingerprint": "f13171a55966d6d2b5d79844c04d7f7f1a6f6695a50579d4e9ffe769f04119ed",
+      "fingerprint": "bf6755e97700b1dab72d2e61bb4fcd0adad35f59fc04c4c15fc53f2eb1343dc7",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "With the walker centered the larger reach reports 288 roots inside the circle, giving a count independent of color. Keyboard at 320 and 1440 px · Walker position -100% to 100%, Reach 0% to 100%.",
+      "version": 1,
+      "fingerprint": "9080205c3acb42ac9dc4ac7f13c4b282c93129bb8b314118d2bfa91704185940",
+      "reviewed": "2026-12-30"
     }
   }
 }

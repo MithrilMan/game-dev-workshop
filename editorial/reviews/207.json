@@ -1,6 +1,6 @@
 {
   "id": 207,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "A bounded bank grows around the central crate toward the adjacent trunks. The perimeter and clear sky allow the viewer to locate the local volume.",
       "version": 2,
-      "fingerprint": "18d4a4f5de65766b5742faf149d0a9c7557043d5dcd150428ab4f84f547d0744",
+      "fingerprint": "48158e6a38e505e1dbdefd8e1d16df5910c17ad50227df54dbbd9156b127aad6",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Expanding the radius extends fog sideways to nearby trunks. The treetops stay outside the illustrated volume even at the largest radius.",
       "version": 1,
-      "fingerprint": "05cea879655e05fba21259ec5ea4658b4417d9ca8425380739628573d31dda20",
+      "fingerprint": "1ae91b20e133b9ed10d6728b202a21392505c6bbe79127185ac419ffac06451b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The projected bank moved across the arcade at ±230 cm. At fixed center the reported diameter grew from 0.70 to 4.40 m and grazing rays gained less fog than central rays.",
       "version": 2,
-      "fingerprint": "6d8e2012a88c3ab9a251302848e8577cca85c83b8f368c7027bfae283f77dd6f",
+      "fingerprint": "eda7fa39617ae88f353dcf30d709294004f3a07f49bf2901ce8d46f1bdbcd0e5",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "The 2.60 m bank moves between opposite arches. Its round edge fades and the lit air is clipped at the columns instead of tinting the entire arcade.",
       "version": 1,
-      "fingerprint": "f5ab3e43098f0a6d5300484099139b907c43f614b8b39b0a3731272b7f0a74e6",
+      "fingerprint": "addad065cde9b1070d7a9433d8ed40026ac01a3226a28bbbec76f0cf04b877a8",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The text identifies the crossing bank as a 2.60 m sphere and distinguishes grazing the volume from passing through it. Keyboard at 320 and 1440 px · Bank center -230 cm to 230 cm, Radius 35 cm to 220 cm.",
+      "version": 1,
+      "fingerprint": "38ef78e91b95bb1ec86c9be5fbdd235b22211ce3cbf56fc0360c5025776e50da",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 123,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At zero added samples the two lattices coincide. The new gold rows then step upward with the geometry, leaving the sample spacing above the open part of the room unchanged.",
       "version": 2,
-      "fingerprint": "26991b3f20bb950b1d59b526b9e11eaa8734434724eb62789de3adcd20f41f2e",
+      "fingerprint": "5fde5be732f040dd1b36f6b42a24f679d48016ac365a4c877fe1919cc86d235e",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "The first 15 extra samples sit just above the treads. At 75 they reach farther above each step while the open-air grid stays coarse. The caption identifies the vertical slice.",
       "version": 1,
-      "fingerprint": "90900b9f471a4a8dbb21be35d3e24f03de3026f349afd7a37fc151995ff55b45",
+      "fingerprint": "d0053227256a83847cdff4e041c5044975cca47ad372799c1921bfe2ab47d928",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Increasing grid width from two to nine samples changed the local count from 8 to 729. Widening the five-sample grid changed spacing from 22.5 to 82.5 cm while retaining 125 positions. The lattice shows allocation only.",
       "version": 2,
-      "fingerprint": "776314c892c9118b6912eea3a534888ad78b270be033b1a179c62b1531033d21",
+      "fingerprint": "b1f45d830976b2301df581b37ed2c633c7eafe5d02ea8dd5f77f2e64075e1398",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Three to six samples per axis gave 27 then 216 local dots around the stone and retained all 140 outer probes. The exercise concerns storage density without solving illumination.",
       "version": 1,
-      "fingerprint": "8793dfd12fe22408bac33e58be8377aa04af92793c4de352bbef7b76016eb1ca",
+      "fingerprint": "326ecb8218f9f221b7b6e18ecd8c72087a9ebee6e3585d4499685fcd57d2e027",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The dense lattice reports 216 probes, 40.8 cm spacing and a distinct outer count, with six samples per axis. Keyboard at 320 and 1440 px · Fine grid width 2 samples to 9 samples, Grid half-width 45 cm to 165 cm.",
+      "version": 1,
+      "fingerprint": "499da7008a8463bc4c34b410712e47c856da59347b42b7608eaed1d71117693a",
+      "reviewed": "2026-12-30"
     }
   }
 }

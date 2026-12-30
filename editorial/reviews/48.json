@@ -1,6 +1,6 @@
 {
   "id": 48,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "New amber deposits cross the seam between the purple paint and exposed gray surface. The outline of the chip never moves as the top mask fills.",
       "version": 2,
-      "fingerprint": "98a7de2a95a0e6cb5ffe4e76df9589f66efde9294c65d8aba41034228c82311f",
+      "fingerprint": "44b9e39c073591bfa2259300473d4dc7e015b8ade535c2b5fa84c6f025f63a8b",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,29 +34,36 @@
       "status": "verified",
       "reason": "Reducing coverage removes the dust and reveals the precise underlying chip again. Increasing it places gold grains across both exposed regions without repainting the original mask.",
       "version": 1,
-      "fingerprint": "935962f57b70f289418c11f1795a0df93b5a96eede7cbec695aef11d96caa64c",
+      "fingerprint": "30eab5766960afaab368b43e60922bbacfd3338d784a1fcd2a86b12c8d6e6882",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Removing paint reveals steel beneath the teal finish and gold stripe. Full dust masks both layers, while zero dust leaves the chip boundary clear. These ordered masks blend colors only.",
       "version": 2,
-      "fingerprint": "29886688b58051e2709ad9e9987af1426fe5c481229264315ed33d7bbb5eb3f0",
+      "fingerprint": "e486ca93cefbac95a8a0c6ee0a2ad1074d3dbc0e6158058f88c46012e8b219be",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "Stage 1 adds worn dashed paint down the road between the illustrated storefronts. Removal drops those lines without changing signs. Only paint color is layered.",
       "version": 1,
-      "fingerprint": "99deb072433bde947737b57d76a39d3cd7f85acb4dc26007ec7ae27205a31736",
+      "fingerprint": "c085ed6c1da606a22ebf0a3db17bd86b5e5b6239402030905b14373e62732e39",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At 51 percent paint loss steel breaks through the teal enamel and interrupts the yellow stripe. Both layers remain visible together, with dust held at 12 percent.",
       "version": 1,
-      "fingerprint": "1b6fc78e0e85a3d4c9e5562e029ba58e73c5beedc103c399316aed8e1b9992c8",
+      "fingerprint": "795c02ac6b4da7dfb12ac617e6f68be4575900418c32c5ea74db96527d17e5d1",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The named steel, enamel and dust order explains which layer appears through the worn stripe. Keyboard at 320 and 1440 px · Paint loss 0% to 100%, Dust cover 0% to 100%.",
+      "version": 1,
+      "fingerprint": "62aa3f72d51f153c8cde2e1339fca0d5051892cd3c444d1d858c13cfcd4fdb1a",
+      "reviewed": "2026-12-30"
     }
   }
 }

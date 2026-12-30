@@ -2,7 +2,7 @@
 
 [**Explore the wiki**](https://mithrilman.github.io/game-dev-workshop/) · [All terms](https://mithrilman.github.io/game-dev-workshop/browse/) · [Learning paths](https://mithrilman.github.io/game-dev-workshop/learn/) · [3D studio](https://mithrilman.github.io/game-dev-workshop/studio/) · [Agents](https://mithrilman.github.io/game-dev-workshop/agents/)
 
-A collaborative visual encyclopedia for game artists and developers. Look up a term, change a parameter and see what happens. Each lesson explains the idea, where it helps, what the demo approximates and where to learn more.
+A collaborative visual encyclopedia for game artists, audio designers and developers. Look up a term, change a parameter and see or hear what happens. Each lesson explains the idea, where it helps, what the demo approximates and where to learn more.
 
 [![A traveller overlooking a crystal observatory, an aqueduct and a lake at dusk](public/art/observatory-small.webp)](https://mithrilman.github.io/game-dev-workshop/)
 
@@ -17,9 +17,9 @@ Already know the effect you want? Send your agent the lesson and tell it what to
 
 > The props in my game look like they're floating. Use https://mithrilman.github.io/game-dev-workshop/ to compare possible fixes for my renderer. Recommend one, explain why and link me to the demo so I can try it before we change the game.
 
-**289 entries across 25 topics** each have a live comparison, a question with feedback, an illustration and at least two references. Try [Albedo](https://mithrilman.github.io/game-dev-workshop/terms/albedo/#playground). Move the lamp, watch the two color readings, then paint a shadow into the texture.
+**293 entries across 26 topics** each have a live comparison, a question with feedback, an illustration and at least two references. Try [Audio & music](https://mithrilman.github.io/game-dev-workshop/topics/audio-music/) to compare ducking, voice limits, musical timing and layers. Or start with [Albedo](https://mithrilman.github.io/game-dev-workshop/terms/albedo/#playground). Move the lamp, watch the two color readings, then paint a shadow into the texture.
 
-The main examples include 234 focused Three.js studies, 50 lessons sharing 32 temple experiments, four drawn art studies and the material compass. Explore 273 visual breakdowns (269 adjustable), 21 effect labs and 303 sources.
+The main examples include 234 focused Three.js studies, 50 lessons sharing 32 temple experiments, four drawn art studies, the material compass and four Web Audio studies. Explore 277 visual breakdowns (269 adjustable), 21 effect labs and 316 sources.
 
 ## Contribute
 

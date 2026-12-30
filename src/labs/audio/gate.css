@@ -1,0 +1,191 @@
+.gateLab {
+  background: var(--panel);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  font:
+    500 0.9rem/1.45 Inter,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  min-width: 0;
+}
+.gateLab :is(button, select) {
+  border-radius: 9px;
+  font: inherit;
+  color: var(--ink);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  min-height: 40px;
+  padding: 7px 11px;
+  cursor: pointer;
+}
+.gateLab button:is(:hover, [aria-pressed='true']) {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.gateLab button.gatePlay {
+  background: #77edd3;
+  color: #0c2829;
+  border-color: transparent;
+  font-weight: 700;
+  min-width: 83px;
+}
+.gateLab button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.gateHUD,
+.gateLegend,
+.gateRule {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+}
+.gateHUD {
+  background: #111c30;
+  color: #d4def0;
+  padding: 13px 15px;
+  border-bottom: 1px solid #263349;
+}
+.gateHUD .lit,
+.gateLegend :last-child {
+  color: #70edda;
+}
+.gateHUD .lit {
+  text-shadow: 0 0 14px #61fcd7aa;
+}
+.gateScore {
+  height: auto;
+  display: block;
+  width: 100%;
+  background: #101929;
+}
+.gateLab .gateBody {
+  padding: 14px;
+}
+.gateLegend {
+  margin: -14px -14px 14px;
+  padding: 0 14px 12px;
+  background: #101929;
+  color: #ffc16a;
+}
+.gateButtons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.gateButtons button,
+.gateButtons label {
+  flex: 1 0 auto;
+}
+.gateButtons label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+}
+.gateLab input[type='range'] {
+  width: 100%;
+  min-width: 0;
+  height: 26px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+.gateLab .gateButtons input[type='range'] {
+  flex: 1;
+  width: 70px;
+}
+.gateRange {
+  display: block;
+  margin: 10px 0;
+}
+.gateRange output {
+  float: right;
+  color: var(--accent);
+}
+.gateStatus,
+.gateLab .gateMeter {
+  font-size: 0.82rem;
+  color: var(--body);
+  margin: 7px 0 12px;
+}
+.gateRule,
+.gateButtons + .gateButtons {
+  margin: 10px 0;
+}
+.gateLab .gateReadout {
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+  margin: 12px 0 0;
+  font-weight: 700;
+}
+.gateLab summary {
+  cursor: pointer;
+  color: var(--accent);
+  padding-block: 5px;
+}
+.gateLab table {
+  width: 100%;
+  font-size: 0.87rem;
+  border-collapse: collapse;
+}
+.gateLab :is(th, td, caption) {
+  padding: 6px 0;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+.gateLab td {
+  text-align: right;
+}
+.gateLab .earTest {
+  padding: 20px;
+}
+.studioPractice:has(.gateLab) {
+  max-width: 690px;
+  margin: auto;
+}
+.articlePractice:has(.gateLab) + .reading .study img {
+  aspect-ratio: 2/1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .gateCursor {
+    visibility: hidden;
+  }
+}
+@media (max-width: 500px) {
+  .gateLab .gateButtons label {
+    flex-basis: 100%;
+  }
+  .gateLab button {
+    min-height: 44px;
+  }
+  .gateLab .gateBody {
+    padding: 11px;
+  }
+  .gateLab .gateLegend {
+    margin: -11px -11px 10px;
+  }
+  .gateLab .gateButtons button {
+    padding-inline: 7px;
+  }
+}
+
+.articlePractice:has(.gateLab) .tryPair button {
+  flex-basis: 100px;
+}
+@media (max-width: 500px) {
+  .articlePractice:has(.gateLab) .tryPair button {
+    padding: 7px;
+    gap: 4px;
+  }
+}
+
+@media (max-width: 500px) {
+  .towerScore text {
+    font-size: 15px;
+  }
+}

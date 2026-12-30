@@ -1,6 +1,6 @@
 {
   "id": 35,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The diagonal shadow darkens the photographed corner while the corresponding purple brick in the base map keeps the same value. At zero shadow both walls match.",
       "version": 2,
-      "fingerprint": "424484a2a31ace08020ed3e6d17b2c14c15b8d939ef5f829acf9e69e447a090c",
+      "fingerprint": "21f2fb6f70897b639d83b01400dce3ba1c83b6f0fd401107fbd129b46bff1f24",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,7 +34,7 @@
       "status": "verified",
       "reason": "Home removes the shadow and End covers the same upper-left bricks. Comparing a single brick at both endpoints exposes why a baked shadow does not belong in albedo.",
       "version": 1,
-      "fingerprint": "0947252febf8a33e4cbf65ca5f6072e7f6dfcf4a95a74886eb20f9514af44bf0",
+      "fingerprint": "be9f2479e0d9e585ba8dc2352d5dc8d1a0e6faf37775fe19526f9f9fab89d9f0",
       "reviewed": "2026-12-27"
     },
     "engine": {
@@ -48,22 +48,29 @@
       "status": "verified",
       "reason": "Stage 1 reveals the cloth, steps and patterned stone. In Lion the gray chest ornament gains a turquoise center and warm trim. Removal drops these colors without moving the environment. This is a lit comparison.",
       "version": 1,
-      "fingerprint": "8aacaeb29f76cb6d905a3eab75663ff2ac04cff23bab9535cd9bbc94c578f07b",
+      "fingerprint": "9294ade17443b443827848ba228d665ebbb2a5957ebda7e432a82aa512af63ce",
       "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",
       "reason": "Offline, the unlit swatch held #247EB2 while the lit swatch moved from #5991B6 to #2B6489. Baking the shadow changed the unlit swatch to #102E49. The copied hue 360 setup survived a reload.",
       "version": 1,
-      "fingerprint": "6e72ae383be653c42b001df26eb87e73ae1406ce4da4215fe651d41e87f937d4",
+      "fingerprint": "45faa213b4870b988ee56caab4a1e834f22216a76bd0c0924f0664754860a7eb",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "The compass texture stayed #247EB2 at both lamp angles while the lit sample changed from #5991B6 to #2B6489. The source and lit views let the reader distinguish reflectance from illumination.",
       "version": 1,
-      "fingerprint": "844d7a6b8c75d7383c8a364dd229aea7f2e8e69cef7b1224fc76be3f76eeba55",
+      "fingerprint": "1d7423e37bf0ff353eacfcdd10dfa726248de8292b4857df982c2eb53011a7f4",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "At lamp angles −64° and 64° the unlit and lit readings had separate named color outputs. The observation distinguishes light from a shadow painted into the map. Keyboard at 320 and 1440 px · Paint hue 0 to 360, Light angle -80 to 80, Baked shadow 0 to 100.",
+      "version": 1,
+      "fingerprint": "4fe766c6220be780e59e3d5755f802a981e692e47ed1ea5056f7ace1684966c8",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 72,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The zero-offset views share the same diagonal bright veins. At high variation the repeated ridges lose alignment and blend into neighboring patches. The drawing samples one periodic pattern with four weighted offsets.",
       "version": 2,
-      "fingerprint": "216876afa0cde9f6e47bf35e2e1a5765787bf774a95a233e5232878ad782cfc4",
+      "fingerprint": "dd89162cbb0fa325a8fa305d5c13bb2b6812831a1dbcb7301fdb7bd200898204",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Home recovers the tiled diagonal veins. At the shared halfway setting individual veins change course and blend across patch borders, legible even in the small raster on a phone.",
       "version": 1,
-      "fingerprint": "8f115047d9d2830e897a4d727ca056717987451201b1acb2548a2a502b86cee8",
+      "fingerprint": "85fff34248d8275cfdaf9e947badad3697cb0cfc1fa403c37e9323bcab1cc426",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Zero offset matches the regular pebble grid. At full offset the right repeats are harder to follow and some edges fade. Two patches make blending especially visible. The weighted samples lack histogram correction.",
       "version": 2,
-      "fingerprint": "596b420ddf7f98bbeb015570d5ffd08a0aa5d010de2463f5163eed5bf2f301bd",
+      "fingerprint": "9c0d72a2d1215aa7569a8dd0a75e5ffb1258d3a4876930200cdfd9d892757c9a",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Five repeats initially matched on both sides. Full offset left the reference intact while the right showed broken diagonals and faded pebble outlines. The answer addresses contrast loss in the uncorrected blend.",
       "version": 1,
-      "fingerprint": "cfbf094e42e3b8fe8ae8694bae0b11ee405f869b9f1bcdcdda7e892ae9b7ae4d",
+      "fingerprint": "9ded8c9d32d4da0b831175b33d9b6bad88ef8d6688217226b7d41123203a032d",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "At five patches, the offset comparison describes a broken diagonal and ghost pebbles from overlapping shifted copies. Keyboard at 320 and 1440 px · Random offset 0% to 100%, Patch count 2 to 8.",
+      "version": 1,
+      "fingerprint": "ab2a63d3efb797e57d14cc1f5367b44a12753225e912baf0da74cb9b3a0bf788",
+      "reviewed": "2026-12-30"
     }
   }
 }

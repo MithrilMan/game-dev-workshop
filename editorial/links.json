@@ -301,5 +301,18 @@
   "https://www.sidefx.com/tutorials/vertex-animation-textures-in-unity/": {"checked":"2026-12-27","method":"http"},
   "https://www.unrealcode.net/NaniteLandscapeMaterials/": {"checked":"2026-12-27","method":"web"},
   "https://www.vfxapprentice.com/blog/the-soul-of-effects-what-is-timing-in-vfx": {"checked":"2026-12-27","method":"http"},
-  "https://www.yac-uk.org/activity/how-to-do-photogrammetry/": {"checked":"2026-12-27","method":"http"}
+  "https://www.yac-uk.org/activity/how-to-do-photogrammetry/": {"checked":"2026-12-27","method":"http"},
+  "https://dev.epicgames.com/documentation/unreal-engine/audio-engine-overview-in-unreal-engine?application_version=5.9": {"checked":"2026-12-30","method":"web"},
+  "https://www.w3.org/TR/2021/REC-webaudio-20210617/#GainNode": {"checked":"2026-12-30","method":"web"},
+  "https://www.fmod.com/docs/2.04/studio/glossary.html#quantization": {"checked":"2026-12-30","method":"web"},
+  "https://dev.epicgames.com/documentation/unreal-engine/overview-of-quartz-in-unreal-engine?application_version=5.9": {"checked":"2026-12-30","method":"web"},
+  "https://www.w3.org/TR/2021/REC-webaudio-20210617/#dom-baseaudiocontext-currenttime": {"checked":"2026-12-30","method":"web"},
+  "https://www.w3.org/TR/2021/REC-webaudio-20210617/#OfflineAudioContext": {"checked":"2026-12-30","method":"web"},
+  "https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-103-additional-cues": {"checked":"2026-12-30","method":"web"},
+  "https://dev.epicgames.com/documentation/unreal-engine/sound-concurrency-reference-guide?application_version=5.9": {"checked":"2026-12-30","method":"web"},
+  "https://winifredphillips.wpcomstaging.com/2016/11/02/music-game-plan-tactics-for-the-video-game-composer-part-three/": {"checked":"2026-12-30","method":"web"},
+  "https://www.fmod.com/docs/2.04/studio/mixing.html": {"checked":"2026-12-30","method":"web"},
+  "https://developer.mozilla.org/en-US/docs/Web/API/AudioBufferSourceNode/loop": {"checked":"2026-12-30","method":"web"},
+  "https://developer.mozilla.org/en-US/docs/Web/API/AudioScheduledSourceNode/stop": {"checked":"2026-12-30","method":"web"},
+  "https://www.w3.org/TR/2021/REC-webaudio-20210617/#AudioBufferSourceNode": {"checked":"2026-12-30","method":"web"}
 }

@@ -1,6 +1,6 @@
 {
   "id": 246,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The active lamp markers are attached to individual objects. As lights enter the lists, their respective spheres brighten on the matching draws, making per-object shading traceable.",
       "version": 2,
-      "fingerprint": "63b062ba5958c6d91e1efaf5d88005983f0e13cc3a854349a60f399485ce6d19",
+      "fingerprint": "d00fbb67a54b113b35a9b3b8c71503df34ada0d6c9b9949b09faed098d87c610",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Stepping through the lamp count lights one additional sphere per assignment. One lamp per object keeps the example focused on when shading occurs.",
       "version": 1,
-      "fingerprint": "0f901ff642145e7dafbf219c7f32248c26e4f2317758e49b6efae406680c29e3",
+      "fingerprint": "0d0a49afbb0440a69da1d8fc73daa708ad9db9f7ef9dacb43dd3ad9fdfad1d71",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "One to eight lights increase the displayed possibilities from seven to 56 and tint different columns. Changing column spacing preserves 35 candidates at five lights even as illumination changes. This is a geometric count before culling.",
       "version": 2,
-      "fingerprint": "d3f32ed49e41a31c76e91d486714b0d6c95f247ed5780c1818002cc0aed31a63",
+      "fingerprint": "ec78b7c17552b4ae2227c5ce5ed631ebe851d71c33ec39ce830519414fcb26be",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "With the same seven columns, six lights tint the end columns that receive little light from the single central lamp. The count of 42 is a pairing estimate.",
       "version": 1,
-      "fingerprint": "6b2addda4d15ccde3eaab37b4b80d69e9df6fc02f9b072288f0b7d823aadc64b",
+      "fingerprint": "f1c42eb60d19a44389a807f6b45b7b572500951a7a6457535d11fc7603812cfd",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The light count rises to six against seven fixed columns. The output gives all 42 candidate pairs. Keyboard at 320 and 1440 px · Lights 1 to 8, Object spread 0% to 100%.",
+      "version": 1,
+      "fingerprint": "612fd1faa7fe2ea708df20cd4a533b48cf55b0b5ae429f6b5ca619929655b065",
+      "reviewed": "2026-12-30"
     }
   }
 }

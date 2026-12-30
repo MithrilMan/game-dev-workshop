@@ -1,6 +1,6 @@
 {
   "id": 125,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Both white subjects look alike at full exposure. Four stops down the clipped lamp darkens with the paper, while the 16.0 HDR source retains a bright core. Stored values remain labeled.",
       "version": 2,
-      "fingerprint": "5d487e72551f13997c2926ada14d2b9ed333f1419d39e894c5ed0968768d0161",
+      "fingerprint": "ce0bd211b2c598fb808d0dd0de693fe793843153f961f6a4352bece3f68a7fbc",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "At 0 EV both lamps can show a white core. Lowering exposure to −4 EV separates the stored 16 from the clipped 1 while the two paper patches still agree.",
       "version": 1,
-      "fingerprint": "dee85ad94ea8255e399fd123e647d64fbec11addd59e4da0ce4f7d72934e14a7",
+      "fingerprint": "773337309746f4f683f87d3317d4a00c119601ea37903228cc9f0a564baf9313",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "At −2 EV the clipped lamp and reference window dimmed together on the left. Raising lamp radiance kept the right lamp bright at lower exposures. Both skylines share geometry and a standard display, with different clipping order.",
       "version": 2,
-      "fingerprint": "b06c4cb05ae85d974b222e2ec41c5ac6c540ef3b70426e7c2da812afae2f6654",
+      "fingerprint": "dded4b4d66e7281c6ff9452d400e485acd4376b62153cc99a1df78d51ebc34f8",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At lamp radiance 16 and −4 stops both left windows dimmed together. On the right the lamp retained a red value of 1.00 beside a dark reference. The question tests clipping order.",
       "version": 1,
-      "fingerprint": "cc373cf618757db9b731dfabf9ef216591f219356ed25a3ce4ed485517332747",
+      "fingerprint": "cf582b679ef2c36be5723db9f3713f5650596977d6911a2a779e2d3ce1d678d3",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Four stops down the two red readings were 0.06 and 1.00. The description identifies the lamp that stays brighter than its reference. Keyboard at 320 and 1440 px · Exposure -5 EV to 1 EV, Lamp radiance 2× to 40×.",
+      "version": 1,
+      "fingerprint": "e40250e7ff3e062aa1cfaa81847a5abfa16fb972e03fa8663e76597d0ed427d5",
+      "reviewed": "2026-12-30"
     }
   }
 }

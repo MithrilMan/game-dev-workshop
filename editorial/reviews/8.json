@@ -1,6 +1,6 @@
 {
   "id": 8,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The same upper-left lighting pattern is sampled smoothly and in discrete tones. The two-tone boundary divides the ball clearly, and at eight tones the transitions form smaller steps.",
       "version": 2,
-      "fingerprint": "dffcb8770723b96ccc2a9e6eeb57be1b4dbfd2ca19d01c3c96bb4433b179028f",
+      "fingerprint": "47140785c363034c67b8550bf9f86f3401bfa2f837e899319d5fa62178692cb7",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "The reader can count a single transition at two tones and several at eight. The smooth reference stays put while the discrete gradient changes resolution.",
       "version": 1,
-      "fingerprint": "77a639bc21d44489efef3b918e65512684036fed08261ef83aedc78dde95b3ef",
+      "fingerprint": "6568edd45eb7b5d7142d1cdccbfd63e08c23e0d88b18861fdd3adcbf4ba74071",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
       "reason": "The sphere changed from a single sharp divide at two bands to a stack of narrow transitions at nine. In Isolate it stayed a single orange color, ruling out painted stripes.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "2430c6b326a077726d476ad81760f22dc6a0e3e432d4bea7525ca8f3183eba91",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The orange test ball resolves a single hard transition at two levels and several distinct arcs at six. The stepped response is also visible on the temple stone.",
       "version": 1,
-      "fingerprint": "87f9b90b15bc890275b452da5f924f400eccbbbaa5bafa39aab59a3af7fd4198",
+      "fingerprint": "30b4685db381690167149d260d069ce9f04be2d618206f223daf2a524733b33f",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The band control exposed two versus six tones with the same threshold and lamp angle. The hint locates the stepped response on the sphere. Keyboard at 320 and 1440 px · Bands 2 to 9, Threshold shift -0.45 to 0.45, Light angle -100° to 100°.",
+      "version": 1,
+      "fingerprint": "55fd16e39c521073eb818d44fa7c73a2757e888e05bbb29b1500fbcd1ed4ed38",
+      "reviewed": "2026-12-30"
     }
   }
 }

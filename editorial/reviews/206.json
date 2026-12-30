@@ -1,6 +1,6 @@
 {
   "id": 206,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The low band first covers the feet of the trunks, then reaches toward the crowns while the upper sky remains clear. Height is visible against the fixed scenery.",
       "version": 2,
-      "fingerprint": "5238e42abf9c07fdf853cbf2ae58532357dcf4ff1ebe3b43c28259e74f747479",
+      "fingerprint": "a4dcde58492f0034300c8b90dfa6903f8fd65664201ef6334309710a691443f8",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Moving the soft band up a tree exposes the difference between mist at the trunk and clear air above. The caption identifies the simplified height profile.",
       "version": 1,
-      "fingerprint": "c5bf8d03006a4f746ede934092b62c10245ea5e5054e92cf82b794431e4ccf5a",
+      "fingerprint": "6eceee61daa599945098cb8239716795033d3af1c0582fcedbb790baca9f48a0",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "Raising the layer buried the lower paving before the arch disappeared. At the lowest layer the stone steps regained contrast. Isolate showed darker paths near the floor. No volumetric shadows are computed.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "287c9c20b98f03c24ecce12830d476e891a90c138a6703800fea30959d34f6f1",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "Stage 6 adds turquoise mist to the path approaching the gate. Removal restores contrast around the steps without extinguishing the moving turquoise rim. The fog uses camera distance and height, not shadowed volumes.",
       "version": 1,
-      "fingerprint": "06de4c6fbedaf7e833531f78f3b17299b806630a2dc5873f247a0c180557faea",
+      "fingerprint": "16a1e71cd76e4887c923d8061ce502174cddc864a647b373f588b39cbf5c1028",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "Raising the layer obscures the steps and base while the crown remains legible. The reference level shifts without moving the observer.",
       "version": 1,
-      "fingerprint": "faf8fdcf920fb8579a8cdd1eff926388cff80849933e288e6f7a3b19a0e5e631",
+      "fingerprint": "6b419e45e3dd4d02324d4ce255533aee8be911a7fbc8264eac57375924811869",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Layer height moves from −0.5 to two at fixed density. The text follows the denser region from steps toward the arch. Keyboard at 320 and 1440 px · Density 0 /m to 0.45 /m, Layer height -2 m to 5 m, Falloff 0 /m to 2 /m.",
+      "version": 1,
+      "fingerprint": "c2e285f5146b52d038dbbfdbfac0d6df2d2cf13d67c467f85eac2234f80230e3",
+      "reviewed": "2026-12-30"
     }
   }
 }

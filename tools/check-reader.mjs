@@ -1,7 +1,13 @@
+import { readFileSync } from 'node:fs'
 import assert from 'node:assert/strict'
 
 // Use the catalog as the reference for reader-visible content after hydration.
 export async function checkReader(context, origin, entries) {
+  const audio = new Set(
+    JSON.parse(readFileSync('dist/api/catalog.json', 'utf8'))
+      .entries.filter((t) => t.coverage.primaryExample === 'audio')
+      .map((t) => t.id),
+  )
   const queue = entries.slice()
   const errors = []
   async function visit() {
@@ -11,16 +17,25 @@ export async function checkReader(context, origin, entries) {
     await page.setViewportSize({ width: 320, height: 780 })
     try {
       while (queue.length) {
-        const { path, chapters, study } = queue.shift()
+        const { path, chapters, study, id } = queue.shift()
         await page.goto(origin + path)
         await page.evaluate(() => document.fonts.ready)
         const article = page.getByRole('article')
         await article
-          .locator('.monitorLabel, .benchInner fieldset:enabled input, .badgeLab fieldset:enabled input')
+          .locator(
+            audio.has(id)
+              ? '.gateLab [data-ready=true]'
+              : '.monitorLabel, .benchInner fieldset:enabled input, .badgeLab fieldset:enabled input',
+          )
           .first()
           .waitFor({ timeout: 20000 })
-        assert.ok(await article.locator('#playground canvas').isVisible(), path + ' inline demo')
-        const headings = article.locator('#part0 section:not(.practiceCheck)').getByRole('heading', { level: 2 })
+        assert.ok(
+          await article.locator(audio.has(id) ? '#playground .gateScore' : '#playground canvas').isVisible(),
+          path + ' inline demo',
+        )
+        const headings = article
+          .locator('#part0 section:not(.practiceCheck)')
+          .getByRole('heading', { level: 2 })
         assert.deepEqual(
           await headings.allTextContents(),
           chapters.map((chapter) => chapter.heading),
@@ -37,6 +52,8 @@ export async function checkReader(context, origin, entries) {
         await page.keyboard.press('Tab')
         assert.ok(await page.evaluate(() => document.activeElement?.matches('#part2 a.reference')), path)
       }
+    } catch (error) {
+      throw new Error('Reader check failed on ' + page.url(), { cause: error })
     } finally {
       await page.close()
     }

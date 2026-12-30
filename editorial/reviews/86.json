@@ -1,6 +1,6 @@
 {
   "id": 86,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The five gold points lie along one straight row at zero. At higher displacement they follow the bent row while remaining on the corresponding cyan columns. Both directions use the same coordinate transform.",
       "version": 2,
-      "fingerprint": "6afc7e3bdd1eac41ec64f104eb01a9490563fb4f1233f8acf8d3561418bf8675",
+      "fingerprint": "fcc48c52ef924b8acbe648d2572e7d07e1cded9cabdc15d8532ec401c5887d26",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Going from zero displacement to full warp distorts the intervals between gold crossings. The shared grid makes the control a demonstration of sampling coordinates.",
       "version": 1,
-      "fingerprint": "ba5de8c3c4fff2383b998cc25e7116ae1494b2d107094f26b32317052e27978f",
+      "fingerprint": "a6166ba1c975d49d1c5794e5f343eceb5b694ef1d32c820741b4c0207b3d1036",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "With warp at zero the pale vein stayed straight at both field scales. At nonzero warp, increasing scale replaced broad bends with tight curls inside the same slab. Two noise channels offset the lookup coordinates.",
       "version": 2,
-      "fingerprint": "f8a4752ef5b07cd1f4e4a723c51cd322304e6e20e63e9a94b1f5539b3eedf935",
+      "fingerprint": "38d70a8e6688afd31c3346b0bd3fb56e5e8496d7a0fd11858fcfb870fb150087",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At field scale 4 the straight white vein developed tight bends with a maximum per-axis shift of 10.5% of slab width. Its rectangular boundary remained fixed, identifying a coordinate warp.",
       "version": 1,
-      "fingerprint": "fecc00359979cf6a2725862dc4c8c31fbebf4b55c11329c129f31334cbfa69e8",
+      "fingerprint": "cd6b5f35a41e227b06a1b43771de458f55ce783d86beb9426fac93adc1d288a9",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The warped vein is described as a changed lookup. The output bounds each axis shift at 10.5% of slab width. Keyboard at 320 and 1440 px · Warp strength 0% to 100%, Field scale 1 to 12.",
+      "version": 1,
+      "fingerprint": "d24bd96360646b9b209b5d20b11c4d255b16657a7502710734cd3e76dcd0d5f2",
+      "reviewed": "2026-12-30"
     }
   }
 }

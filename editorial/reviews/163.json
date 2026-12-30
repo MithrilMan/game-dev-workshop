@@ -1,6 +1,6 @@
 {
   "id": 163,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The dotted pullback arc points behind the shoulder before the second arc passes over the head. The fist then extends forward with the same planted stance.",
       "version": 2,
-      "fingerprint": "01f8a361c725de2dcbb5954037830c756c938164338c85a488e369e19f9b3517",
+      "fingerprint": "bb0496d91dbc5eaa09723e13e71293fc39a28616dcc3d4efb02f95f66a66a1ae",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "The release scrub starts with the fist pulled back and ends fully forward. The earlier, oppositely directed preparation remains visible for comparing the two phases.",
       "version": 1,
-      "fingerprint": "9a5e03abc5956d469b4da02594291c6c07021425cd9fab36776c18e7a66531a8",
+      "fingerprint": "3afa403216556ee8f9cea4641e395f18675976dc0e9b4ac0634ea5526e10a9b5",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "The ball starts above the shoulder and ends at the far target. At the default frame seven the wind-up limits move the ball from above the head to behind it while the dotted arc stays fixed. The release trajectory is prescribed.",
       "version": 2,
-      "fingerprint": "a379cd4aebacb4e610d6aa79741e768304de045e8bbf123e507660129119ae5d",
+      "fingerprint": "669b07850d76f395d622547cbd5d9edb0dc7894a25920a5eae1bf5711a4d5a41",
       "reviewed": "2026-12-29"
     },
     "learning": {
       "status": "verified",
       "reason": "At frame 8 the second wind-up pulled the hand farther back. Release remained at 13, with the ball following the marked trajectory at 18.",
       "version": 1,
-      "fingerprint": "95e7333756152334fc9b7eca8c9f403bc69a0e9e879c948c59631360b5c294f0",
+      "fingerprint": "aaf70635b4171edf852bdf593a87630c3c6e49d808b96201d38073534702038d",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "On frame eight the deep wind-up carries the ball behind the shoulder. The dotted path still ends at the same target because the release and flight are keyed separately.",
       "version": 1,
-      "fingerprint": "109ae2906a0a084ec58832880095dc2a7e5c7cda94fbf87850caa68f41b9f5b6",
+      "fingerprint": "d1c0ce2e1e038fc72dfd8acbeac22375ff930d20cdb6fdb4ab248540a35019ce",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Frame eight stays fixed as the hand draws farther from the target. The text identifies the flight path as unchanged. Keyboard at 320 and 1440 px · Throw frame 0 to 20, Wind-up 0° to 90°.",
+      "version": 1,
+      "fingerprint": "a63c4370d90d92ca7eed68d77f6c9bcd3c9b188cb3212c888410eb27dce60cb8",
+      "reviewed": "2026-12-30"
     }
   }
 }

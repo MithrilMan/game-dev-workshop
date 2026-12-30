@@ -1,6 +1,6 @@
 {
   "id": 194,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "sources": {
       "status": "verified",
@@ -20,7 +20,7 @@
       "status": "verified",
       "reason": "At 49% the intact door still matches the reference. At the 50% marker the edge becomes jagged in one step and the cyan hinge stays put.",
       "version": 2,
-      "fingerprint": "d495d2cd38db410e64bac651193d4ea6a851f4026a33b277e61b32c471767e96",
+      "fingerprint": "64723ac975ceeb2aa64d06df33a5a42aedecaab7c145282f26cba9a6efd038f3",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Damage switches among 24, 23 and 18 visible blocks. The reverse angle shows the breach reaches through the wall.",
       "version": 1,
-      "fingerprint": "23aeaf8e1ad2fc561d638073b5e3c08f500a2d32071334aac582093fd69c0ee2",
+      "fingerprint": "d21cbe3d57da4d86219e7fa5ed844efae1a1128acc1031800cef041d6dad695e",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "The three states move from a full wall to a single missing block to a full-height breach. Turning the wall shows an actual opening. The states swap authored geometry rather than solving a break.",
       "version": 2,
-      "fingerprint": "d5dbb7f4270648d3851461483264409f7f14db31c1fcd07c48a31339abcfe57c",
+      "fingerprint": "e2779f94eb9c5f1cdd35a0bda2368360f7c44996fd513499a65bd021673a1315",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The central hole in the 23-block state becomes an open passage in the 18-block state. Outer blocks stay put. Geometry alone provides no collision result.",
       "version": 1,
-      "fingerprint": "6a25a1c3db58462d1df399101cea55089ea7f6433bfa44cb8a49b7a510631b8f",
+      "fingerprint": "ff34f60400468b917dd41fc9a1b9117d9146fd7f108f5ffe22f7ced76f4a4887",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The second mesh is explicitly labeled a breach with 18 blocks. The comparison identifies the central opening against fixed outer stones. Keyboard at 320 and 1440 px · Damage state 0 to 2, View angle -180° to 180°.",
+      "version": 1,
+      "fingerprint": "f40b576d634f62d36a87e426af43becc93bff5dd9f37793b4b59ebf61d4566db",
+      "reviewed": "2026-12-30"
     }
   }
 }

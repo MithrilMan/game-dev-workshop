@@ -1,6 +1,6 @@
 {
   "id": 253,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "A fixed probe reads the tree at 8 m until a closer crate covers it. The corresponding 3 m depth is brighter in the illustrative linear display.",
       "version": 2,
-      "fingerprint": "1c268f67e9efd0178b31dd0dfa859c28cde04389df490b47eed0799ab664cdc8",
+      "fingerprint": "a3732e22e32d211410326e60e24ac245383e1f3f807b45e4c04b5b59d5cc7c92",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,29 +34,36 @@
       "status": "verified",
       "reason": "Moving the crate across the probe switches the distance rather than averaging the two surfaces. The caption identifies the display as a linear visualization.",
       "version": 1,
-      "fingerprint": "fdcbd6651207847bdaa12921625b972e3088a4779756a3205310e3effcee58fa",
+      "fingerprint": "e66fc78bc52b0d829847621bf9aeddd96a1fae7fa6c4cd3b583ae6773ef04d94",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
       "reason": "Moving the near plane from 0.1 to 6 meters kept the center hit at 7.23 m but changed its projected value from 0.9877 to 0.1881. The raw display regained contrast. The readout is projected from a ray hit before depth quantization.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "65fc5681348cd8c19f81456ad3a020dc9528dec74f6cb4c1decd1b136c5897d1",
       "reviewed": "2026-12-27"
     },
     "learning": {
       "status": "verified",
       "reason": "Moving the near plane brought the sword out of the pale perspective depth image. The stored-depth view preserved the silhouette. The paired display uses a distinct linear scale.",
       "version": 1,
-      "fingerprint": "feb07b0748927fafba75c02b3f7d18799e559b7522b1a10c924afcb561531701",
+      "fingerprint": "07efbeeadb398ec89907739bc3ae55a7e5bcc933d43e8c81d3b09c2bbb66a461",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "The stored-depth view changes from almost white at 0.1 m to a dark blade against distant gray stone at 6 m. The same projection test keeps the far plane fixed.",
       "version": 1,
-      "fingerprint": "b09cc94f19a001f37d49cfa57f0b0c3f384417cd62c09d2aaec5bef9d7bf1651",
+      "fingerprint": "2de5efa59c0e2733baf31cbd1b5bf05cbb72bcc422a724ef62c729fb8e304b2b",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The center readout distinguishes metric distance from projected depth while near plane moves from 0.1 to six meters at fixed far plane. Keyboard at 320 and 1440 px · Near plane 0.1 m to 6 m, Display exponent 0.5 to 6, Far plane 18 m to 100 m.",
+      "version": 1,
+      "fingerprint": "542fb16a38842ec5a1b73a00a0e62b8c07965cc64f9bf1e4c182bd220da97e02",
+      "reviewed": "2026-12-30"
     }
   }
 }

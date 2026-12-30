@@ -1,6 +1,6 @@
 {
   "id": 58,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At minimum the two bolt shapes match. Emission brightens only the cyan symbol, keeping surrounding brick values unchanged and separating emission from bloom or an indirect bounce.",
       "version": 2,
-      "fingerprint": "384a1defcd0e1d6f28157a98496aec7015fa06243b12d6c9ab38daa7037d7a17",
+      "fingerprint": "6dbdbe5d727fea29ecd40b73bce9fca1ed35268d8938dfdc2fb62cce4cb91082",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Rotating the lamp behind the control piece leaves the emissive pawn bright cyan. At zero emission the two return to matching dark lacquer. No indirect illumination is added.",
       "version": 1,
-      "fingerprint": "d67446d711e212dccc7e14c591fc03a2c31dbf749a5ab23c8001d577852d41bd",
+      "fingerprint": "456d6b31401e517154cad059feceea5a6fc03d65844e7f295a91d49e5ee69272",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "With all scene lights off and Halo at zero, only the cyan gem surfaces remained. Halo spread the image without illuminating the guard. Zero emission removed both. Isolate distinguished 0.4× from 2× even when the displayed gem looked saturated.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "e628377333656162056cc50a08d5a2be7a4007b38311b7434c588dfaa5d3f6a2",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "Stage 4 lights the pier lanterns and the cabin panes. In Stern, disabling the pass darkens the squares under the roof while leaving the rope and red paint visible. The painted mask emits color without lighting nearby wood.",
       "version": 1,
-      "fingerprint": "299b396c15a8730aa3464204270a4261ad282f1f1d78de525a69e1562805c751",
+      "fingerprint": "48d3f38c4609e286695e4022aa7fbf947c69ecd8d549431a6f100a3a242008ed",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "With room illumination absent and halo off, emission reveals turquoise markings against black. It does not expose the surrounding temple.",
       "version": 1,
-      "fingerprint": "404f8a9769f4c49257e1b01c3ca795efd5ad8a4d0de08136f80e0f1a075a8a03",
+      "fingerprint": "d2e65562be9f0e1b92feb3b4862cd684dcfe21bd11ac0b7bc53c3edd038abc96",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The unlit scene and emission-only comparison identifies the gem and blade as the shapes that remain visible against black. Keyboard at 320 and 1440 px · Emission 0× to 2×, Scene lights 0× to 1×, Halo 0× to 6×.",
+      "version": 1,
+      "fingerprint": "bd8da6a5c9ab72ac47025ed80e74576d07ce898100e0ec211264e7e486026069",
+      "reviewed": "2026-12-30"
     }
   }
 }

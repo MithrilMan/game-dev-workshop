@@ -1,6 +1,6 @@
 {
   "id": 289,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The four positions reveal the intersection of geometric and alpha coverage. Zero shows only sky, while the missing upper-right sample limits even fully opaque coverage to three of four.",
       "version": 2,
-      "fingerprint": "6e34677e91413496828ef4ab9adb420e4fb41112542f4c6364c8d2bd9fcbd06c",
+      "fingerprint": "c8fb58771126de4ef0d96d95a3ae9c31501dbd8c04209f9f4c908e0994a3548e",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -25,17 +25,17 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The coverage sketch caps the visible count at the three geometrically covered positions. The leaf control changes which edge crosses the gold pixel. Sample buttons reported GPU resolve at 2×, 4× and 8× in the tested browser.",
+      "reason": "At 320 and 1440 px, changing the sample selection and returning to 4× left the chosen shift intact. Reset brought the leaf back to 0.50 px. The sample mask is a prediction, distinct from the GPU result.",
       "version": 1,
-      "fingerprint": "65f84b3b295790f5b0daeae3287dd1442e0bc6e4594b926f58a85038a1cb61c7",
-      "reviewed": "2026-12-27"
+      "fingerprint": "fba6eb7a45558c7ac3d5a5f201dc43a0f5e191650219024874800d46e039e765",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "At a half-pixel shift the gold sample read alpha 0.47. Cutoff left sky while 4× resolved 50% leaf. The 2× and 8× selectors changed the sample display. The dots are a prediction, distinct from the measured resolve.",
+      "reason": "The fern remained on the GPU path across the 2×, 8× and 4× selections in Chrome. The center alpha moved from 0.00 to 0.94 at the shift limits. With WebGL disabled the 4× view explicitly reported a simulated resolve at alpha 0.47.",
       "version": 2,
-      "fingerprint": "ecef930dabd3965b350498a88530d231267c31fc62f3ac0e0f744b164d76ac86",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f017d542871c60d06adf2f816591e5cd14c870cee96811552c121266d05429b9",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
@@ -46,17 +46,17 @@
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At both phone and desktop widths the keyboard reached both ends of the shift and alpha ranges. The GPU resolve readout identified 4× MSAA and gold pixel alpha 0.94. The copied setup reopened offline.",
+      "reason": "Home and End moved the fern from zero to one pixel in both readers offline. The keyboard selected all three sample counts. The copied setup restored the one-pixel shift with 4× MSAA and read out the alpha value in text.",
       "version": 1,
-      "fingerprint": "d3de7f5fd352c21aba19dd678ac2c26807449b1c4f7a0ded98c59d898242839f",
+      "fingerprint": "62b4da7ba8ff99452a34fd2452715f440c143123ce793f0c066f74efabae0e3b",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "The 4× GPU readout reports alpha 0.47 at half shift. The cutoff leaves sky while the coverage magnifier has a partial leaf. At alpha 0.94 both show leaf. The dots remain illustrative.",
+      "reason": "Rechecked both fern setups in the article. At half shift the same gold pixel showed sky on the cutoff side and 50% leaf with 4× coverage. At full shift the two magnifiers both showed leaf. The studio restored the full shift.",
       "version": 1,
-      "fingerprint": "c8da091c4e6a348e981821253ad4c371c2167108b15ca15cd66fd7ba261f738f",
-      "reviewed": "2026-12-29"
+      "fingerprint": "619150e3313607aaea20950ade4f7cbfb740969301b7fba857f3ade7d9ec8004",
+      "reviewed": "2026-12-30"
     }
   }
 }

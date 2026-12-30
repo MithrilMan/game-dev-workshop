@@ -1,3 +1,4 @@
+import { audioStudies } from './practice/audio'
 import { readings } from './readings'
 import { paths } from './learning'
 import { isolatedScene } from './evolution/sequence'
@@ -14,8 +15,9 @@ export function coverage(t: Term) {
     p = plates[id],
     sources = readings(t)
   return {
-    primaryExample:
-      special[id]?.key === 'badge'
+    primaryExample: audioStudies[id]
+      ? 'audio'
+      : special[id]?.key === 'badge'
         ? 'compass'
         : special[id]
           ? 'drawing'
@@ -30,12 +32,12 @@ export function coverage(t: Term) {
     evolution: !!isolatedScene(id),
     engineLab: !!findExperiment(id),
     sceneLab: !!scenes[id],
-    three: id === 35 || !!compactStudy(id),
+    three: id === 35 || (!!compactStudy(id) && !audioStudies[id]),
     study: !!primaryStudy(id),
     embedded: !!(special[id] || findExperiment(id) || compactStudy(id)),
     art: !!t.study,
     video: !!video[id],
-    interactive: !!(p?.control || demos[id] || surfaces[id] || scenes[id]),
+    interactive: !!(audioStudies[id] || p?.control || demos[id] || surfaces[id] || scenes[id]),
     imagegen: !!t.study,
     comparisons: comparisons.filter((c) => c.ids.includes(id) || c.overview === id).map((c) => c.slug),
     guidedSources: sources.filter((s) => s.guide).length,

@@ -1,6 +1,6 @@
 {
   "id": 93,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At rest all cells have identical channel values and all vectors collapse. At high speed the yellow upper right corner has a downward-right arrow, matching the two positive channel offsets.",
       "version": 2,
-      "fingerprint": "2832d92b7cdade7bb4b8309d65ee322d21f57e9e3b1bf71e1f9063f67dc4b8cf",
+      "fingerprint": "df1be1157f30314b7fc375b8bce27bb3aa416f68af753586eb539dbce6663a3e",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "The speed control increases both arrow length and channel deviation from neutral. The caption gives the screen axes, so the yellow corner can be decoded as positive right and down.",
       "version": 1,
-      "fingerprint": "1b8c767a21b2cc87bdf9bd739f825139a427467739c499d3c1e03f376c75c9b3",
+      "fingerprint": "7c4776649593bd59ed5a540d599486e7a393baa19f9fec2fcbfad8c0c6e33be3",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "At time zero the arrows turned with eddy strength while the gold stripe stayed straight. Advancing time bent the stripe across both eddies. At zero eddy strength the dashes translated uniformly. One upstream texture lookup models advection.",
       "version": 2,
-      "fingerprint": "a85933aadaf6cefe5e6024246950581ecc92c2676f3991c99496bc8807c03c91",
+      "fingerprint": "67518a00bae01c3b9a4029fc25e792f36157b531bb7e71fe00a0650a5f464584",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "With eddies at 90%, arrows stayed fixed as time bent the straight gold stripe into a deep central dip. At zero time the upstream offset vanishes. The example uses one lookup step.",
       "version": 1,
-      "fingerprint": "cc55f6ac916f38d8b96028418a21158225c4f92a9797d8f0b046dd4df0afd565",
+      "fingerprint": "760c854c4f9194f4f6a0306cbbe37b601d4c0af5470b6882504e174f2bd1be01",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The text explains the upstream lookup bending the dye stripe as time advances while eddy strength stays at 90. Keyboard at 320 and 1440 px · Advection time 0% to 100%, Eddy strength 0% to 100%.",
+      "version": 1,
+      "fingerprint": "ba13fffff5f830c44af0fd93d223efe5c47d7cda8dfd447f9dcde1e6daf27955",
+      "reviewed": "2026-12-30"
     }
   }
 }

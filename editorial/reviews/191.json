@@ -1,6 +1,6 @@
 {
   "id": 191,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "Both walls contain 18 bricks. The gold root links two nine-brick children at rest. Once released, each colored half travels with its own node and preserves its brick spacing.",
       "version": 2,
-      "fingerprint": "a3a92dfa9d4a68a80ce6cfcb177519853cc9a72d1bf2d932add44f8ad9f201ba",
+      "fingerprint": "e18508d2ecdd0774ec9825cabe2ad45f32a02859c98215c9461cadab6cb46ac3",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Break stage switches from one wall through four groups to separate blocks. Rotating the intermediate state keeps the child pieces together.",
       "version": 1,
-      "fingerprint": "1cdbc4e9da376bdcc9e1a605fdb64c16ff0298f9e0df833eac6809cb5eaa5c51",
+      "fingerprint": "a856382b26775bb0dfce49e57e49617fc2730d053feb7a960170d4331ff428c9",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The middle state splits the wall into four color groups. The final state separates 24 pieces while preserving those colors. This is a staged hierarchy, independent of impact dynamics.",
       "version": 2,
-      "fingerprint": "61cf8cb762788ce5fb7df0dc3f1aa198c81b1ebdd1fe79488786171c267a2ac9",
+      "fingerprint": "cb938ee9606b7a662e0406738ccf7b2560f605f6b1e57de6a1f61bbdd09b9258",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The four colored panels separate into 24 pieces without losing their parent colors. At the same view angle internal seams open only at the second stage.",
       "version": 1,
-      "fingerprint": "5e6adf868450c042c36a0d9ee784b78c0e1c952eb04272f7cc8e674760c68e66",
+      "fingerprint": "baadd5e16ef63982d2429d88d676ea9bb75f4a820bb89d6cdd4c3239a5b08af1",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The comparison distinguishes parent groups from 24 loose pieces and describes following one group through separation. Keyboard at 320 and 1440 px · Break stage 0 to 2, View angle -180° to 180°.",
+      "version": 1,
+      "fingerprint": "f8e4be9de5e966e5f6d4f49de807019347afde52d90f1a22d05b6536086ae72e",
+      "reviewed": "2026-12-30"
     }
   }
 }

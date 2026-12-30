@@ -1,6 +1,6 @@
 {
   "id": 57,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Increasing film thickness lengthens the cyan detour while the gold path remains fixed. A larger relative phase shift appears in the wave pair. The text flags the omitted interface shifts.",
       "version": 2,
-      "fingerprint": "eea194ad26b147885e7a5cd579cd17642affa1dff403f1cfa229389aba62ac5f",
+      "fingerprint": "bcb492eab4a7d6dffad3f7e040a8e0ef575e628dbc71580db74943b994bcee62",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "The displayed thickness spans 100 to 900 nm, with the left piece fixed at the actual minimum. Lamp rotation changes the lit area independently.",
       "version": 1,
-      "fingerprint": "f90772ac52017bb1d8bc36099f322a112c6d055f957117cf9012f462b799adbd",
+      "fingerprint": "0190969d245b32668867b54bd24b9c4503b16b9aa036e91e7b1df0d8f5f6a1ff",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At 100 nm both crowns appear warm. The 740 nm sample is cyan beside the fixed 100 nm reference. Backlighting shifts the glints on both. This tests an RGB approximation of interference.",
       "version": 2,
-      "fingerprint": "8d3554a63aa24c9fbdb230a8883ac112b28b1939e28ef43a554c1712d5d95e20",
+      "fingerprint": "bfec8196cbf8b21397a2c55fb70f2b6fc865c8ff26db6e122069749adc9d7247",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The left head keeps the 100 nm response. At 500 nm the right head has a pink center and green edge under the same lighting.",
       "version": 1,
-      "fingerprint": "3b82f4b43a7288305e9a3e9ea0ff73d02af01a633e9a8edd5580c8223af5ad24",
+      "fingerprint": "5a15549538d10299a40b2b10ee51a0858bd59d95fb7bc6942e296c6e0c2a7c50",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The readout presents both thicknesses in nanometers, keeping the left at 100 when the right reaches 500. Keyboard at 320 and 1440 px · Film thickness 100 nm to 900 nm, Light angle -180° to 180°.",
+      "version": 1,
+      "fingerprint": "703f6095e2f8b89c699976c0858276e0f443a2aafdf17fde3867509ccbdf4758",
+      "reviewed": "2026-12-30"
     }
   }
 }

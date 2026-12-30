@@ -1,6 +1,6 @@
 {
   "id": 140,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The rising blocker changes the first hit for B from 6 m to 3 m. The second panel compares that value to the 6 m wall and marks B in shadow while A stays lit.",
       "version": 2,
-      "fingerprint": "140577363c6a77b4e9777417119b057a52e94475ce169abecb6568433bf05cfa",
+      "fingerprint": "e9d43ce3de12e53c9b990cc601b7b507d8fabb17c9ec42c2fad89b9950486fab",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "The small map breaks the roof shadow into coarse steps. Increasing map level refines those steps on the same slab while sun angle moves the footprint.",
       "version": 1,
-      "fingerprint": "9fe6f9e2529fd8450b5f3ced7ede80bf97ceb8301abe4bcf4a1f3bc9dc545744",
+      "fingerprint": "f38521811456a3cc61cf88d059207a40229ffd8d70ae76bf7811d5628b8477b1",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The sun view showed large square texels at 64 by 64 and finer silhouettes at 2048 by 2048. Rotating the sun turned the map. The scene showed stair steps along the shadow across the plinth. Light map estimates depth through comparisons at texel centers.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "97b1cbef739b878097537bcd6787627ec8cca689a9cbdbc2aa568dec3e68a93b",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At a fixed sun angle of 42°, the blocky merged shadow to the left of the base resolves into distinct leaf silhouettes. The map changes from 64 to 2048 across at zero filter radius.",
       "version": 1,
-      "fingerprint": "6db3f3ae00d3d5870a67844ab4127c0a3fbbfb52323b24323340d8ec3dff7bed",
+      "fingerprint": "c68729cc2816277b885bc0b75ddb5d9d18558aa3cc4785a428f8120957a20a23",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The map size control reports the actual resolution. The fixed sun and zero filter isolate the change in leaf shadow detail. Keyboard at 320 and 1440 px · Sun azimuth -125° to 125°, Map level 64 × 64 to 2048 × 2048, Filter radius 0 texels to 8 texels.",
+      "version": 1,
+      "fingerprint": "4a5671a660d6a96dd3300d80aebbad0a74bd6f1848b2827ed3dc726aac7b66c6",
+      "reviewed": "2026-12-30"
     }
   }
 }

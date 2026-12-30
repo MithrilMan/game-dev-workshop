@@ -1,6 +1,6 @@
 {
   "id": 152,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The isolated wrist and elbow samples move from below the shoulder to above it. Connecting those same dots in the fitted view reconstructs the raised arm without moving the legs.",
       "version": 2,
-      "fingerprint": "bacbf3ea6297e6e7b7b33a4bca6e5913dd6b5f051f1221ecccc5327fdf8bbc6d",
+      "fingerprint": "89068cc294126bc8e93d6b77c8f6c00ac904f0585ac471c2f1caac0a389c0cd9",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Scrubbing the one-second mock capture moves the same two arm markers in both views. The fitted links clarify what the pose reconstruction adds to the observations.",
       "version": 1,
-      "fingerprint": "14cc22c99c9feef49f3d7a4d5d3f4a16e7c1032ca235d7844d78a6e82b7c6439",
+      "fingerprint": "c8f625f09d1037ea79f3c1ea432e90fb53509ebc36812765bcf288f7199ec98c",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "The first and last generated samples move the hand from low to overhead. At sample 11 both scale extremes produce 51 cm of error, but the short arm falls inside the target and the long arm reaches past it. These are synthetic markers.",
       "version": 2,
-      "fingerprint": "60c97257bcaf7f35ac5f1c6f697669cd11d35bb490f48875733707a273ceeb7d",
+      "fingerprint": "3e3da65fa43f3a4570d27b54dc509ad1dca28f9baf463ca2870bfc62dae718fa",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "The cyan hand hits the gold marker at sample 17 with matching proportions. Scaling to 65% leaves a 58 cm gap at the same sample, illustrating retargeting on generated data.",
       "version": 1,
-      "fingerprint": "5307d29e4d2be803f5f99c8da296ab7030f09cf5d0571e3a094d1fc59f83ec39",
+      "fingerprint": "cdbf96f4fb0af751482a6face78ab067c84b76c4d3915bf6a2385ef85f716c56",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The retarget description compares wrist and marker at one sample. The shorter arm reports a 58 cm hand error. Keyboard at 320 and 1440 px · Sample 0 / 20 to 20 / 20, Arm scale 65% to 135%.",
+      "version": 1,
+      "fingerprint": "9f410aa70667284cc5049a0bbf9daa3e6493359d74d578f416c94d17ef81827a",
+      "reviewed": "2026-12-30"
     }
   }
 }

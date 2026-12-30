@@ -1,6 +1,6 @@
 {
   "id": 64,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "Cyan spots initially sit at the same end of each oval. The varied orientation of those spots at high jitter identifies rotation separately from the shifts and size changes.",
       "version": 2,
-      "fingerprint": "d28267507505939e29ded0318072d15ad8e4051f929a56331633e9a6c60786dd",
+      "fingerprint": "1e5a5b45b78c349c2eecd8049e207aeb433862e85fb8dae4091423a3b09d4ad1",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Zero jitter restores regular rows. Increasing it varies the spot direction as well as stamp placement. The caption explicitly groups size, offset and rotation under this one control.",
       "version": 1,
-      "fingerprint": "7fd26ad143100c76a3071293f5f2117fb12146173a6c3877bf89d36120cf6703",
+      "fingerprint": "29f450ee791706c6f3bcf8df3a4691f6e9fba5bbe8223163b48c5c173b2736e9",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Zero jitter centers repeated clusters on the dotted grid. At full jitter complete spots span cell boundaries. Raising density changes the grid from 4 × 2 to 18 × 9. Stamps are composited onto one canvas.",
       "version": 2,
-      "fingerprint": "dfdc4d0b2197126f28970df55deb250f89c781d959bd344efd85e6e8ca2f6fc5",
+      "fingerprint": "3663f06f06e6c8d822ed8babaf6b8b675786451a7a40008ecf42de80099923f9",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The same 8 × 4 lattice went from centered rows to displaced clusters that crossed dotted edges intact. Whole stamps on a canvas illustrate why a shader would need neighboring cells.",
       "version": 1,
-      "fingerprint": "48f520dff63aed5545dfbcdffaa827d6237814e82d798510c52385d4f8fdae80",
+      "fingerprint": "2ed4dd5850cac11acc5338ce7a029dea14f83f13b25c19c1647b41c649676af9",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The readout fixes an eight by four grid and identifies unclipped stamps. The jitter comparison moves clusters relative to those cells. Keyboard at 320 and 1440 px · Stamp jitter 0% to 100%, Stamp density 2 to 9.",
+      "version": 1,
+      "fingerprint": "a295e08d82d63c98bbab84107969b9cbc7aa0b5a463f6629c5018d604562b2f0",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -19,15 +19,18 @@ async function create(el: HTMLCanvasElement, id: number): Promise<View> {
 export function Bench({ id }: { id: number }) {
   const { observation, controls: axes, method, linkKey } = compactStudy(id)!
   const custom = linkKey === 'model'
-  const { values, update, share, reset } = useSettings(
-    linkKey,
-    axes.map(([, min, max, start]) => [min, max, start] as const),
-  )
-  const camera = useSettings('orbit', [
+  const model = axes.map(([, min, max, start]) => [min, max, start] as const)
+  const orbitRanges: [number, number, number][] = [
     [-52, 52, 0],
     [-45, 45, 0],
     [75, 205, 100],
-  ])
+  ]
+  const { values, update, share, reset } = useSettings(
+    linkKey,
+    model,
+    custom ? { key: 'orbit', ranges: orbitRanges } : undefined,
+  )
+  const camera = useSettings('orbit', orbitRanges, custom ? { key: linkKey, ranges: model } : undefined)
   const [x, y, zoom] = camera.values
   const [result, setResult] = useState('')
   const [status, setStatus] = useState<'ready' | 'loading' | 'unavailable'>('loading')
@@ -125,7 +128,9 @@ export function Bench({ id }: { id: number }) {
         <div className="benchGlass">
           <canvas
             ref={canvas}
-            aria-label={observation}
+            aria-label={
+              custom ? `Interactive study · Horizontal ${x}°, vertical ${y}°, zoom ${zoom}%` : observation
+            }
             aria-describedby="studyHelp"
             tabIndex={custom && status === 'ready' ? 0 : -1}
             onPointerDown={(e) => {
@@ -196,6 +201,18 @@ export function Bench({ id }: { id: number }) {
                 : 'Live study unavailable. This view needs WebGL 2. Continue with the illustrated lesson.'}
             </div>
           )}
+        </div>
+        <div className="benchBar">
+          <div className="benchReadout" role="status">
+            {status === 'unavailable'
+              ? 'Illustration · Controls unavailable'
+              : result ||
+                (linkKey === 'surface'
+                  ? 'Left at minimum · Right adjusted'
+                  : custom
+                    ? 'Drag to orbit · Arrow keys rotate · Home centers'
+                    : 'Adjust the settings below')}
+          </div>
           {custom && status === 'ready' && (
             <div className="glassTools">
               <button aria-label="Zoom out" onClick={() => zoomBy(-10)}>
@@ -206,16 +223,6 @@ export function Bench({ id }: { id: number }) {
               </button>
             </div>
           )}
-        </div>
-        <div className="benchReadout" role="status">
-          {status === 'unavailable'
-            ? 'Illustration · Controls unavailable'
-            : result ||
-              (linkKey === 'surface'
-                ? 'Left at minimum · Right adjusted'
-                : custom
-                  ? 'Drag to orbit · Arrow keys rotate · Home centers'
-                  : 'Adjust the settings below')}
         </div>
         <fieldset disabled={status !== 'ready'}>
           {axes.map(([label, min, max, , unit], i) => {

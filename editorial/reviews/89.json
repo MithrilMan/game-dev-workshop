@@ -1,6 +1,6 @@
 {
   "id": 89,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The symbol follows the square from the left to the right of the wall, crossing mortar lines. Its white center bar remains horizontal and brick boundaries never shift.",
       "version": 2,
-      "fingerprint": "284a60245d5b05a71fab3711a504731f46ab2579699b2172641e57b8bbcbfc44",
+      "fingerprint": "8e5bb696331b4f352788520b93d25183f2e5de20ad53a76af339dd97fd9f8a13",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Moving the projector relocates the white bar across fixed mortar joints. The outlined footprint shows exactly which part of this flat wall receives the image.",
       "version": 1,
-      "fingerprint": "b31608ac067e3a8506daa91d024b3306e40bfe44dc1a7a4284aae6aa8ab6e863",
+      "fingerprint": "daf84528daf2830fe3ae1bfe45a626623d7b5b65a6461db9c163bb4eb307d86f",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Sliding the rescue emblem across the staggered wall left the joints bare. At the default center, increasing diameter changed the intersected brick count from 5 to 21. The shared planar projection omits occluder clipping.",
       "version": 2,
-      "fingerprint": "f839a0ed936fa960cc7ad23b4703f85103f7eb393dbafb3565519328cec63961",
+      "fingerprint": "5044f3c86bfb7b31e91048e9eb0459c20cb4d5f155e92906d0e6b057382aa2ab",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At X 56 cm the enlarging cross intersected 5 then 21 bricks. The symbol stayed aligned across bare joints. The question addresses a common planar projector with no occluder clipping.",
       "version": 1,
-      "fingerprint": "f2bd439b4f4e1f3a2e94d50b11606f33faf1a3770c3b5c4ed5b2a9ec73d76b25",
+      "fingerprint": "0ee04733ea41cf1b44962435b3822872d185fe4160440017bb4b4990270e966e",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The enlarged emblem keeps its center and reports a footprint intersecting 21 bricks. Keyboard at 320 and 1440 px · Projector X -190 cm to 190 cm, Mark diameter 55 cm to 260 cm.",
+      "version": 1,
+      "fingerprint": "82d28c3929714c1b51b6ffea1ccb20a76c94cfa69e8b85e66274f86158c7eaa7",
+      "reviewed": "2026-12-30"
     }
   }
 }

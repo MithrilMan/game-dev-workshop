@@ -1,6 +1,6 @@
 {
   "id": 262,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Two corners bracket the measured run of the staircase. As it grows from two to six pixels, the softened pixels on the companion edge follow the new pattern.",
       "version": 2,
-      "fingerprint": "d55329ccb33e6379bc88eaa7350941f0d4ab5e3bceb7db52b94c04ef418ce97f",
+      "fingerprint": "562c4fc12f07ca836bf2b7f41cba46ab758d11b6d0fdb34e690a1bb35b94ac9f",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Changing run length moves the highlighted corners and redistributes the edge blend. The caption identifies the weights as examples of partial coverage.",
       "version": 1,
-      "fingerprint": "99adcd3d74f2bf473807d20e4cf1739f07c646a8db416f9d7b2e1a0a6eaabd83",
+      "fingerprint": "5ff595dd9fbb4cc964026abff1551a75f072cf31138446176ae01c98b3aaba74",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "With a one-pixel search only short portions soften. A ten-pixel search spreads the ramp farther along the right stripe. Zero weight restores the reference. The approximation measures horizontal runs without SMAA area tables.",
       "version": 2,
-      "fingerprint": "f5570de1d543814f5e4f8dcbae3b75de3607240990fd4f0ff858d5563356e7d3",
+      "fingerprint": "d35f6edcfc834c26cb27c09db372d533094e92ed2081be8525aebcb7b511f733",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "With full coverage weight the longer search extends blending along the right-hand steps. The left stair pattern stays fixed. The model measures horizontal runs only.",
       "version": 1,
-      "fingerprint": "a18033694a3cb6536124a0ac73104aac0cc0007b0763b0433f54a4b683c9babe",
+      "fingerprint": "1fa1e06a4d01d5ca312b7abd6e2b038a9d8f8de17ffa70e79e59b9f64b785b07",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The step-end description and ten-pixel search radius distinguish increasing the search distance from changing coverage. Keyboard at 320 and 1440 px · Search distance 1 to 10, Coverage weight 0% to 100%.",
+      "version": 1,
+      "fingerprint": "ff8929b00a90ec92d50702b14ce09424d27146936bdc83fc1c330e62385cbb89",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 274,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Six separate meshes become two groups and ultimately one simplified block. Windows provide landmarks for matching the combined proxy to its source buildings.",
       "version": 2,
-      "fingerprint": "62c17f541ce2eae40b5758d2f712ab78ddb7c682b2946dfbb8ebe0a1d4e0983a",
+      "fingerprint": "4c27ab4de435ec678d6d7315f0237a851a09db7d9653588d6f7ec8c6921fa905",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Raising buildings per proxy reduces the remaining block count. Roof differences disappear while the repeated windows demonstrate a cue the simplified street retains.",
       "version": 1,
-      "fingerprint": "11bc51565ee0c2145653f5deeb5e86b4c4309426ef36bbaa5a6bc469a41e9473",
+      "fingerprint": "9f280c043763202d629596d7638a9249709953a4bb799e269de190fb59a7aecf",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Nearby towers have separate windows and distant towers collapse to a small stepped block. Raising the merge threshold restores all eight at the same distance. The proxy uses one extruded outline.",
       "version": 2,
-      "fingerprint": "eded425a391c2d47142e9cae403bacf6af0ce87b313d51f7524bbe81c4ac35f3",
+      "fingerprint": "e6f64a6714a1cdace6364f34d888adfca9d5a9e5c00aecd037b831b8598dd1e6",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At 10 m the separate towers become one continuous stepped outline. Windows and gaps disappear together as the merge threshold moves below the viewing distance.",
       "version": 1,
-      "fingerprint": "3ce797e50856297b3327bafd04cb113fa50fb1d88b9d35e8c19f35d2af811d9f",
+      "fingerprint": "cc1265bd284af986b487d6f1c80a6023947bbbb8f801472d0a25c3e594fc96c5",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The skyline proxy output names the omitted windows and roof trim. The text distinguishes gaps between separate towers. Keyboard at 320 and 1440 px · Distance 1 m to 20 m, Merge threshold 2 to 19.",
+      "version": 1,
+      "fingerprint": "e6c2772bd191fd9ca0727bc5419cb710194a52af7509db3d6e46e011e1a03501",
+      "reviewed": "2026-12-30"
     }
   }
 }

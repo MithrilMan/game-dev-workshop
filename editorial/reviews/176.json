@@ -1,6 +1,6 @@
 {
   "id": 176,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The brightest and darkest potential regions exchange positions as phase changes. Arrows trace opposite circulation around the two kinds of extrema in the stated regular test field.",
       "version": 2,
-      "fingerprint": "234d8abc56c45e06ca3b07b546cc58b4ade6c3775cc04d67ed5f4b36ead9a72e",
+      "fingerprint": "c931e6178158c9cacda8c75ad4927e7324ca38342279596909725a8e805456f4",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Advancing potential phase swaps peaks and hollows and reverses the surrounding circulation. The caption identifies the regular test field used to expose this relation.",
       "version": 1,
-      "fingerprint": "51f515b15254388251b81a24441b69ee0073fe5b568de91b16f10833737eaeae",
+      "fingerprint": "1e5e5d2b7b25040ed9428439b65ce1e306f7970ea3875296718ef44e25edc9f1",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "The scale limits change long broad turns into small circulating paths. Raising trace time from five to 52 steps reveals trails behind the same 460 heads. Color distinguishes initial horizontal direction, without identifying separate fluids.",
       "version": 2,
-      "fingerprint": "13f012e3ea3d3f6cb60edf9d3a47c2174d32cefc57d295bea75776eb1e6b949e",
+      "fingerprint": "37a11cc24dc647acecea790d920e8d2f83d2e424cd460ca39d09b35bb1c76d6b",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At scale two the short trails behind the 460 white heads develop into loops at 52 steps. The question relates the turns to a rotated numerical gradient.",
       "version": 1,
-      "fingerprint": "96c859591d492b3883c23f17b89234797f85270f82dc71ca0312953f6c0c1820",
+      "fingerprint": "7041dc50ded0a657638f82fde50c27c66eea6d0e2bfa6b3f1083d2f4758e31b5",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The output identifies 460 tracers and 52 steps, with text explaining that longer tails represent additional tracing steps. Keyboard at 320 and 1440 px · Noise scale 1 to 5, Trace time 5 steps to 52 steps.",
+      "version": 1,
+      "fingerprint": "d511500292dc4a4f40d61d38131e333517e6bdc36cca557d7dd879714dfed490",
+      "reviewed": "2026-12-30"
     }
   }
 }

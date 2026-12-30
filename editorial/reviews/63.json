@@ -1,6 +1,6 @@
 {
   "id": 63,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "At the left and right limits the gold band trades ends of the world-mapped block under the fixed pointer. The object-mapped band stays halfway between its bolts.",
       "version": 2,
-      "fingerprint": "e6498a94783633d3fa6b5d4b357bde10ab68540b6c2f8e4c91bf66ab91dbcaf8",
+      "fingerprint": "625f565f29a6a96dfb83f48b543e45266219b30178258360764825a6049f3462",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Scrubbing block position changes the distance from the stripe to the bolts only for the world projection. The pointer gives a fixed landmark as stripes leave the block.",
       "version": 1,
-      "fingerprint": "7bfb711c410325c2da9b57e379a534d0541c41591185fda4b0062d6bc1502aa5",
+      "fingerprint": "09d54dcf624de1eccd354871a6ae248bc7727dae4db8ee235dbb8cee9d7c42cb",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Sliding the upper blocks carries the local stripes across the seam on the left. On the right they remain continuous with the wall at both shifts. Stripe count changes both frequencies. The projection uses two world axes.",
       "version": 2,
-      "fingerprint": "29cfe29e39fd551261fbe870aeb4570f9822e515886dbb2f1fd5b35559ff9bd3",
+      "fingerprint": "b568e2c4b4558d7b7db24c397b10da17ad76c7f1e3f55fb4ee1fdde0cce42b4e",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At six stripes, a 35% shift broke alignment across the left join while the right band still crossed it. The serial number question contrasts a moving local mark with the two-axis world projection.",
       "version": 1,
-      "fingerprint": "7ae3ed1b6c09e984ace7b924f83f25b816cecde4fe1d4ee29702c5af2d3ddea8",
+      "fingerprint": "b16cf4054d53aad446558aff11e6638780405489535bdc3cbb1e5bb230369f07",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The local and world coordinate labels distinguish a stripe carried by a sliding block from one fixed in space. Keyboard at 320 and 1440 px · Block shift -100% to 100%, Stripe count 2 to 12.",
+      "version": 1,
+      "fingerprint": "929e9dfde037a441427b9459dc7133206180dd816e582040129c00809f14e2ab",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 288,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "At 30% impact the wall remains a locked grid. At 31% the pieces begin to separate and turn, exposing the release threshold without implying a full contact simulation.",
       "version": 2,
-      "fingerprint": "bc579f4d2d7bbb6e959755c06b4009afb2e348e36d31d1436df9b7c4b5d235ec",
+      "fingerprint": "9a6ed0ee0f860ff419e44b16ecf1784cb1001521a75064e44198c65f84584221",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Moving from 30% to 31% releases the cluster. Further increases spread the fragments in a posed breakup whose caption explicitly excludes simulated contacts.",
       "version": 1,
-      "fingerprint": "28e4bacdaeeba5664f2b82ebf8165c3c430dc928b6000e1003b899a367a288b2",
+      "fingerprint": "ced7df6ee2152e0298c0116d4cb2d2482b37d30963732f5d5c96fd1f6765ab12",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At zero impulse all 55 blocks stay in place and at full impulse all are released. Frame zero identifies the default 31 affected blocks before motion. At the final frame they settle below the remaining border without contact solving.",
       "version": 2,
-      "fingerprint": "0f48f8554a6151bbdfa788fffc74234ba6efba1fcd5428ee7e1e4a2717f3a242",
+      "fingerprint": "5d85a287262123a903a7474db213673598a7f2653e4bff13965cacfb56697fce",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At frame 12 the opening expands from nine released blocks to 41. The outer border narrows while the same prescribed trajectories govern motion.",
       "version": 1,
-      "fingerprint": "f19a687de4ac74edb5c5f04761fd0308c6a9514b97a697f2c89f98f9ff5327fd",
+      "fingerprint": "e7ae46594a085f183cbfcd75b474162746335017631ee0a465cec68169cbad69",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The stronger impact reports 41 released blocks and 14 intact ones. The comparison holds frame time fixed for the remaining border. Keyboard at 320 and 1440 px · Impulse 0% to 100%, Frame 0 to 20.",
+      "version": 1,
+      "fingerprint": "351d3bd8a4a4cbeb31a163507692d9f40c245b4094bbcd5c1382b4a257c1a230",
+      "reviewed": "2026-12-30"
     }
   }
 }

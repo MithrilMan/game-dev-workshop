@@ -1,6 +1,6 @@
 {
   "id": 195,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "Dots identify individual vertices on the original straight strip. Vertical guides connect those same points to the displaced surface and leave the flat collision reference visible.",
       "version": 2,
-      "fingerprint": "9bc4a6593128a89230223adb5d2801dfc28f06e15c4965979184bfbbeab26f2a",
+      "fingerprint": "e49be22d45e8cc9cfbae5a40911d83ac379a9b437fbcd55aaaea7ba201dcf91b",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Returning vertex offset to zero collapses the guide lines. Raising it separates only the rendered vertices from the flat surface used for comparison.",
       "version": 1,
-      "fingerprint": "76c2a3856addbaeafc64e637f27c42cee3c23ad9bb4a96007b32e8aa51831bde",
+      "fingerprint": "9ea68f8e67483fd3e75b21b2818366f0a67b751f5cbf00c92934a67f9684ac15",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "With motion off, tips meet their red rest marks. Full displacement pulls the upper vertices away and the two wind phases reverse the bend along the row. The ledge and roots stay put. CPU geometry is unchanged.",
       "version": 2,
-      "fingerprint": "13166e2ec37032bc1d828f47c94ef14593b7c5b6d40ad0e694be8bb37d39d2d3",
+      "fingerprint": "e6409a75f810aea5d142d29de5a181f218830a18edd6ce19540123b0cbed861c",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At the same gust phase the reed tips pull away from the red rest dots while their roots stay on the ledge. Render-time displacement leaves stored positions unchanged.",
       "version": 1,
-      "fingerprint": "3b3f14596f2eb61af46b99ca658ab38c8f610697d4abdc35d29d3d220c170411",
+      "fingerprint": "673d94155c86cc86e73db0f164aab8af607774ab0e1fe714623dbffaa9bf347e",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The text locates the front tips at rest and gives 45 blades and 900 vertices for comparison with the bent state. Keyboard at 320 and 1440 px · Wind phase 0° to 230°, Tip motion 0% to 100%.",
+      "version": 1,
+      "fingerprint": "b8ac327df677c7704c9c4ecdeeeb76a30d673508affb484347d36d570ea7c41c",
+      "reviewed": "2026-12-30"
     }
   }
 }

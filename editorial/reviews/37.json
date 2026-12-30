@@ -1,6 +1,6 @@
 {
   "id": 37,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The fixed white point and soft patch start alike. The right patch gets wider and dimmer against the same ball, distinguishing spread from a change of object size.",
       "version": 2,
-      "fingerprint": "5700a38dbadbbf310c7621d58356884ba89ec85f343c68eff44bee7797093b75",
+      "fingerprint": "1fde8e86e7200f1f8b8e774afd8357b60a7a1abd328703913f7d07dce17b4e88",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "At the smooth end both heads mirror the room. Raising roughness softens the right neck and base even when rotating the light. The left stays polished.",
       "version": 1,
-      "fingerprint": "de8738521bba8d296263e2458a6b44bc17cc57f8760abfaccd6c316c121db7df",
+      "fingerprint": "78976de77ccf3bf1372fe840eabe4c7eeb1ad72db8542513aa23c13b1102fd8e",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,29 +41,36 @@
       "status": "verified",
       "reason": "At low Roughness the copper sphere resolves rectangular studio lights. Increasing it to one spreads them into a soft orange gradient in the room-only lighting view. The sphere makes the change easier to read than the narrow bevels.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "2c38b05d98d961332f5318ca78a42a6d47ca90acc47fe18bc87f4fd422351abe",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With color and metal fixed, stage 4 sharpens the band of dark reflected columns on the globe. Removal broadens the reflection while the small ticks of the moving hoop remain crisp. The city is sampled from a painted environment.",
       "version": 1,
-      "fingerprint": "8aacaeb29f76cb6d905a3eab75663ff2ac04cff23bab9535cd9bbc94c578f07b",
+      "fingerprint": "9294ade17443b443827848ba228d665ebbb2a5957ebda7e432a82aa512af63ce",
       "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",
       "reason": "The rough preset spread the white reflection over the brass dome. The left highlight stayed narrow. Returning to matching roughness restored the same reflection on both badges.",
       "version": 1,
-      "fingerprint": "e1d37d78f5c505b36b44a2c1e7f9a38a01f68bc137c9168f37e67c24ec59a3fb",
+      "fingerprint": "8e8738172816a48b44c44ba4b8a1a727e3901b993d2cc6c3a66003f463720651",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "The reflected panel boundaries disappear on the metal ball as roughness rises from 0.07 to 0.62. Its outline remains crisp.",
       "version": 1,
-      "fingerprint": "b89f0616cc51efd8831c9dc7a52066962f63ffe0e62f6fcf3eaa39cbc027460f",
+      "fingerprint": "5f9acfdcf12b31d6b5f8b55ef30f7a9b9ec8380609b914dfc02f344a5970c457",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The 0.07 and 0.62 settings share full metalness. The description explains the softened border and filled gap between panels. Keyboard at 320 and 1440 px · Metalness 0 to 1, Roughness 0.03 to 1, Environment 0× to 2×.",
+      "version": 1,
+      "fingerprint": "57ee88dd5c8b7b7f63582390c97737e6dd0f9e1a658d6348e4d81426d08f73f4",
+      "reviewed": "2026-12-30"
     }
   }
 }

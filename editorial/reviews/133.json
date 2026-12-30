@@ -1,6 +1,6 @@
 {
   "id": 133,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The depth columns all land on the low floor at minimum radius. The widest neighborhood puts four gold squares behind the first surface, matching the four depth probes that reach the higher step.",
       "version": 2,
-      "fingerprint": "1359eb3e799c30073db489cccf4f17e1df2254288507a27d242ac4c012c6613e",
+      "fingerprint": "c585d5ea75802a01e2bf71d0ce6ebfe7ba772b4d34e5c6096f72e91d1ae6b216",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Increasing radius from 20 to 80 px sends four of eleven candidates behind the depth step. The square markers count potential blockers before any distant-depth rejection.",
       "version": 1,
-      "fingerprint": "4146e7d3d4aa7adc96c7c564c239a2c42802ddc4039145e7c5bc35362c5dd527",
+      "fingerprint": "56cb4c8a54a83954c1986487cfe4425d98a2faec882a17ab4c1b0e186454522e",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Four depth taps left grain across the pedestal and in the creases. At 32 the dark lower joint remained with less speckle. Orbit changed the sampled neighborhood. The camera depth cannot supply hidden blockers.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "3979d6099016321ca4e12eab4174f0af32678038aba45ad92cc0c1788f790064",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The dark joints of the pedestal remain in the isolated depth estimate at 32 taps while the grain around the base drops noticeably from four. The radius stays at 0.85 m and missing depth stays unavailable.",
       "version": 1,
-      "fingerprint": "1de7f588b5298d18b2b45fa0f7263b252997fda9fcf46de802ef4f3f541f5158",
+      "fingerprint": "903750cdd578ffe3e17e4c5222edda26e8bae7a192cd6908b30602e5b4e464f9",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Four and 32 taps shared a 0.85 m radius. The mask description locates the seam and the caption separates sampling density from kernel width. Keyboard at 320 and 1440 px · Sample radius 0.05 m to 2 m, Strength 0× to 4×, Samples 4 to 32.",
+      "version": 1,
+      "fingerprint": "7ebb4a25bdad5a7be330e669903533f6980f7c04e770c733e7be7063443b5874",
+      "reviewed": "2026-12-30"
     }
   }
 }

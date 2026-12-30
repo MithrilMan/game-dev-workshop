@@ -1,6 +1,6 @@
 {
   "id": 158,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The moving bracket starts as short as the walk stance and ends as wide as the run stance. The intermediate pose changes both stride and forward lean at one gait phase.",
       "version": 2,
-      "fingerprint": "47716635d4c25afbb6055a936398f0eef8759531feb711f0357a930f4e7e4afa",
+      "fingerprint": "adebb107fa64300a807bc0ca30e305f0e52eeafde8b9c237d51af96266a00b31",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "The run-weight endpoints reproduce the two source stride widths. The half-weight bracket provides a measurable intermediate prediction at the same gait phase.",
       "version": 1,
-      "fingerprint": "4e2ac2f51da24a18c1debb53c780086b2d253922e1761ef9e94cfa5adf1da013",
+      "fingerprint": "cc60907f4da727a74775f86f8a3687ce58c9daca876912e040a0bdaa80cfe9c0",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At 35% phase the center matches the walk or run at the two weight endpoints. The phase limits change leg swing on all three figures together. The mid-weight pose blends angles without holding a foot against the floor.",
       "version": 2,
-      "fingerprint": "9f882b5c79f171fc084089293191a57b06f4349225d8ca4a41aebce5bc329952",
+      "fingerprint": "27971dbe0d4cd1746bdb63f908ab825ba6f93da3c820f0374268d6a117e6c2e1",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At quarter phase the middle stride changes from the short left walk to the wide right run. Both reference poses remain in place. The question keeps phase separate from weight.",
       "version": 1,
-      "fingerprint": "752fc2a56c7f8ddc5b588052c79652ebb17d8d700c601dafd675bb70103bfc3b",
+      "fingerprint": "f8f15b7aa5480de3aa54ff1a58901cebbc1a9ab6b7d458c14ee03bac2890b065",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "At quarter phase the middle pose reports 100% run and the description compares stride and arm swing to both endpoints. Keyboard at 320 and 1440 px · Run weight 0% to 100%, Phase 0% to 90%.",
+      "version": 1,
+      "fingerprint": "e0bf69acf6c8bdde73dde73c6cbccc3a30359b4e7101fe931f0ea767c83b97df",
+      "reviewed": "2026-12-30"
     }
   }
 }

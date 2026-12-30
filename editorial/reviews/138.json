@@ -1,6 +1,6 @@
 {
   "id": 138,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Both arrows start vertical when the wall is out of range. Bringing it near removes the rightmost directions, so only the average of open directions tilts left.",
       "version": 2,
-      "fingerprint": "561e6967fad89f22da40dd06e759c5a87aaee68881f6f19bc45edd9daa1b9aae",
+      "fingerprint": "a367dcac1cd8271fea0ffc62e5b84316d02fff8bcacb7e00740fd1c35cc433a6",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "The displayed gap falls from 76 to 8 px as proximity increases. Losing right-hand directions pulls the average left while the geometric normal stays upright on the same flat floor.",
       "version": 1,
-      "fingerprint": "de8fd9ddd623611283f1ffa8223e061cbbbde272a9b525cabc4130ab1feaba6b",
+      "fingerprint": "9d05e4c0cbd7122e59eb829c12a115f9ac3acd397bc78c46aa7879d45f8f5099",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "With an 86 cm radius, moving the blocker between −75 and +75 cm reversed the 15° bend. Centering the blocker returned the arrow to vertical even with 22 blocked rays. The normalized direction summarizes the openings, independently of their count.",
       "version": 2,
-      "fingerprint": "03b76a565f7184b5b7289ce12864c02549fee8c5acd505d3a7c19c455d8d03c0",
+      "fingerprint": "776f690cd2a8dee9d9b1e16044dbd7cd9cb85e0cf6cb36f6bd326e3b1ce96aad",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "With the same 86 cm blocker mirrored, the gold arrow leans 15° in opposite directions and both counters show 63 of 78 rays clear. The vertical normal stays fixed.",
       "version": 1,
-      "fingerprint": "e2980ecab1d311d2bbb1cecee028c4d1f57f16305370fd0ba981456b7d65b5f4",
+      "fingerprint": "2ca7accce3d3adcd2043d612e40677dd18f21fb041096087736ad059b5db6cf0",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The mirrored blocker is paired with a vertical reference. The result names a 15° bend and 63 clear rays out of 78. Keyboard at 320 and 1440 px · Blocker X -170 cm to 170 cm, Blocker radius 16 cm to 86 cm.",
+      "version": 1,
+      "fingerprint": "c7981996d6a4d5dac13393accd7ebb3326dbc23006de2df0d27b903754bfdcf8",
+      "reviewed": "2026-12-30"
     }
   }
 }

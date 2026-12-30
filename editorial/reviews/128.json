@@ -1,6 +1,6 @@
 {
   "id": 128,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Across both tilt limits the broad fixture has equal spokes. The directional example rotates a longer central beam and its weaker side lobes together. The curves are marked illustrative.",
       "version": 2,
-      "fingerprint": "724b6eed379fbbda9536a6846c9dc2ce75b90973a6ec64ed7ee509800a4620ba",
+      "fingerprint": "eb0a14ccceb2ccf5ad56c2e1875b443c87e5ba0bafa096438dc0d48e91054175",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Sweeping from −30° to +30° tilts the long central lobe past the vertical. The equal-length fan provides a comparison for two illustrative angular distributions.",
       "version": 1,
-      "fingerprint": "8fab0feeca7ec85d64ca8d5a9eb1bd0136a02aa743274c480af85036fef0cea6",
+      "fingerprint": "c32b1e01783e03788604e721921aae3453dc2284deaf0c74123461869014d3a5",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Both fixtures and their pools followed tilt. A high exponent separated two narrow lobes on the right while the left retained one peak. The floor reads synthetic angular profiles with distance falloff, without a measured IES file.",
       "version": 2,
-      "fingerprint": "8d21bbe1c19b6b6ea9d471895a3e35847bcffa15f732e512bc147c19dba9db1c",
+      "fingerprint": "dc7cc773faf4d8620bba2370fa2a3853eeece0c76a8757b3a19cfc3611a62c6b",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At zero tilt, exponent 31 separated two bright pools on the right while keeping one narrow peak on the left. The answer distinguishes synthetic angular distributions from a measured fixture file.",
       "version": 1,
-      "fingerprint": "1e81b5a5acf73742f7eac0c552f52df0cdc9b2cba3325f0fada360410a461ca3",
+      "fingerprint": "23f31761d70dbc2e792458dc28e72479e869235c8104c257bcabd0690f9a6155",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The profile output distinguishes a single left peak from right lobes at ±26° with both fixtures upright. Keyboard at 320 and 1440 px · Fixture tilt -65° to 65°, Beam exponent 2 to 35.",
+      "version": 1,
+      "fingerprint": "542dbedede40b51141f95110b1b7a85d9c84a6615ea08060574cd04db56023ae",
+      "reviewed": "2026-12-30"
     }
   }
 }

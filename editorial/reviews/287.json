@@ -1,6 +1,6 @@
 {
   "id": 287,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "Heel and toe marks align between the stored mask and the grass. Earlier prints remain as the ninth stamp arrives, making persistence across updates visible.",
       "version": 2,
-      "fingerprint": "1c79103a843ec6bf5a6d3d043e484b5607f4e6f7d203c075c8a6134066fcb5f4",
+      "fingerprint": "440a0051e0fff46c117245234b7341f3b20980bd011b2a1205dab1a0dc2b8a8c",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Stepping forward appends heel and toe stamps to the existing pattern. Earlier marks remain visible in both mask and grass, demonstrating retained texture writes.",
       "version": 1,
-      "fingerprint": "fc1bb0eaf6fa818411c387a14cdb512ff591c6dc5b5684bc624f75f657e17e4b",
+      "fingerprint": "9d375ea46f9ab0d12d56625b03723355bb0671597c649ee0fb9ae3214848313d",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At 0.2 scale the phone view rendered into a 65 by 46 target. The central magnifier exposed individual blade texels. Bilinear filtering softened the displayed steps without changing the source texels in Isolate.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "4f8131ec4b7fb1baad06ecf04de9bc35d79ff7bb8b1da9bc736c92f0b2f94e54",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Both views report a 124 × 62 render target. Bilinear display softens the sword and stair steps with no additional source texels.",
       "version": 1,
-      "fingerprint": "9238a4991346108f15239c4c8462c4bcdc63972f543d474d15e477b85fc68ae9",
+      "fingerprint": "2e70f916ff3a346a50c15900ab9ec89e348c55663bd54854a326de75ba12824e",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Switching from nearest to bilinear kept the target at 45 by 37 on the phone layout and 91 by 48 on desktop. The text attributes smoothing to sampling rather than extra source pixels. Keyboard at 320 and 1440 px · Linear scale 0.05× to 1×, Bilinear filter Off to On, Field of view 24° to 72°.",
+      "version": 1,
+      "fingerprint": "0b70dba8e87e3c3a154bd830bc4923c41c3f00e0a3ae64636e5b65708afc0c4a",
+      "reviewed": "2026-12-30"
     }
   }
 }

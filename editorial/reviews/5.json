@@ -1,6 +1,6 @@
 {
   "id": 5,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The three violet arches begin with equal contrast. The gold path leads to the center gem as the outer portals fade into the masonry.",
       "version": 2,
-      "fingerprint": "d2ec6598f3a04995cdd86a9e0471722868cbb613e2c0d9de02a2907abd0cb1a0",
+      "fingerprint": "575adf2e6f198145bc5242d21c20062491b3be0b759b32b43ae26d683ac8caab",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Home gives all three entrances equal weight. End emphasizes the route by lighting the central path and dimming the alternatives. This tests those cues together.",
       "version": 1,
-      "fingerprint": "167a115eb21c0ba72d07b0aa127d310ccbe02c572fb60a87af0d9cf4333a9ad1",
+      "fingerprint": "c832ceccc07f8276a5c638d8e17bfe7bb412460f17044c1b7aacbf4dcff8778e",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -48,8 +48,15 @@
       "status": "verified",
       "reason": "Extinguishing the two competing doorways leaves one bright destination directly above the same walkway. No gaze measurement is implied.",
       "version": 1,
-      "fingerprint": "62ea61a050a5cc2b679647cdc6754f3365a3a18d29f4942f023c7006437e65ae",
+      "fingerprint": "19b38a5d51ecfc7ead0538a5755afba152c945772f56ebce6b9078c06f8a562d",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The arch stayed at 80 as the lanterns fell from 95 to 8. The comparison asks which light draws attention. Keyboard at 320 and 1440 px · Arch light 0 to 100, Side lanterns 0 to 100.",
+      "version": 1,
+      "fingerprint": "a7b1d70fd19bb7d284a7b875c3bab940d81100dc380db48ff14c86934075698f",
+      "reviewed": "2026-12-30"
     }
   }
 }

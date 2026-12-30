@@ -1,6 +1,6 @@
 {
   "id": 4,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "Blue changes through red to amber only in the second scene. The moon, hills and two trees keep their positions across the two story beats.",
       "version": 2,
-      "fingerprint": "2e13c4728d57e703ddc883fe0065981091317ab6224194c524c112082ec96b33",
+      "fingerprint": "b3a178f601bf60727f3e602fec21b13d4ac8478e58a0de4c05c21d2d27d0316d",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "At a zero hue shift the two scenes agree. Reset puts the second view 129° away, enough to change its mood using only the palette.",
       "version": 1,
-      "fingerprint": "e5e7d644fba1e52d6e913ba2e1e1da83e844f1482f8f17b7c2b04c10f68a3ded",
+      "fingerprint": "d9283e7bb307e8769c09757693863e4c78be96a8cb15a5ae309576fdefec60ea",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "With the same tower and winding path throughout, the first palette stays blue. The middle darkens independently and only the arrival warms to orange. The thumbnails plan a sequence without relighting a scene.",
       "version": 2,
-      "fingerprint": "6cd9d6dc6033494ed0acb14545f210aeb370aea488c61b72d23a89171b0d1021",
+      "fingerprint": "3808c01048f06425216ad40348e086061e0be0813e0982343e14575939dd0fef",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The middle valley stays dim and the first stays blue. A warm last panel changes the relationship between the descent and the exit.",
       "version": 1,
-      "fingerprint": "ab2874ca7641c259ce445074cf27f45902577cfc12f00cf24ace83993b37e319",
+      "fingerprint": "6788dfa5b2ff746789dab305684796c085b92d5ffa0a4ae57974061ec535c156",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The three phases are named in sequence and the observation identifies arrival as the only palette change. Keyboard at 320 and 1440 px · Warm arrival 0% to 100%, Midpoint darkness 0% to 100%.",
+      "version": 1,
+      "fingerprint": "b87c150579b036192d4e07568df454d7ed6e6f531d21638d792865cff3593786",
+      "reviewed": "2026-12-30"
     }
   }
 }

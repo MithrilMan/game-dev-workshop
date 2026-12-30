@@ -1,6 +1,6 @@
 {
   "id": 275,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "Opening the view wedge increases the included bounds from 12 to 18 of 20. Partly intersecting markers are retained along the edges, clarifying the conservative test.",
       "version": 2,
-      "fingerprint": "c09e75fa93c271875b0e454f4327f05fb5704192f69e68e829ba1fcfd2304749",
+      "fingerprint": "9cc69cf4f3345d93995a04c4fdec2c48c8d76f32dc17c3048fde4bbd7787f983",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Widening the view admits bounds that straddle a wedge edge. Checking the tower center separately explains why the example tests a circular extent.",
       "version": 1,
-      "fingerprint": "ec0d32f0bf0c440a83144921a5dd7917e2f6aed09c848c661bf6d7a6208d4f16",
+      "fingerprint": "7d8f4fbb9ee18c53d7ab89af5d9aadfe6bb5ace471545b7ff85f02a2807977ac",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "Yaw moves the highlighted candidates from one side of the eye to the other. The narrow cone keeps seven and the wide one 26 at default yaw. Overlapping edge bounds survive the two horizontal side tests.",
       "version": 2,
-      "fingerprint": "3b92e1fa0004ace772894bed6c0d6bb234f856b75a5bc92aeaa458155324c0e3",
+      "fingerprint": "7d859f17097404bf3188705872dffc029a4955529637540959155c19c068b035",
       "reviewed": "2026-12-29"
     },
     "learning": {
       "status": "verified",
       "reason": "The narrow gate retained 7 of 39 bounds and the wider gate retained 27. Yaw shifted the accepted set to 18. The slice tests side planes only.",
       "version": 1,
-      "fingerprint": "e7f4b106dc4fdc32ac137a020c32240841a1b2bbbb9f01f5b55d26f492469bc0",
+      "fingerprint": "f6effee9a3aef2c38ed904136288951a11e54a6ed24278811e56a356b92cb9a2",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At zero yaw, widening from 28° to 94° expands the candidates from eight to 26. A bright bound can overlap a gold side line while its center lies outside.",
       "version": 1,
-      "fingerprint": "6630a34572d8cf06dd38b9d3093d9627924db5b20115490aa6404338edb016c2",
+      "fingerprint": "3362e86477c8cacd5815a2008ddc9c922723dc0bd5218fb1fc6d783de009c43d",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "At the wider cone the count gives 26 of 39 bounds intersecting the side planes, describing bounds rather than individual pixels. Keyboard at 320 and 1440 px · Camera yaw -38° to 38°, Field of view 24° to 100°.",
+      "version": 1,
+      "fingerprint": "dde01f13d3cfc487f37440ddd67ad67acd2bc19dd93f37b1b4cfb2af4305907c",
+      "reviewed": "2026-12-30"
     }
   }
 }

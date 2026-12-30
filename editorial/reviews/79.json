@@ -1,6 +1,6 @@
 {
   "id": 79,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The mesh count stays at one as the instance count reaches fifteen. Different tint and scale preserve the tiered branch shape of the source tree.",
       "version": 2,
-      "fingerprint": "75aaf627376a70926b1e97011aef1d392a579266d5de4090e5ec79c59af3e927",
+      "fingerprint": "bbc9e2ff8833604ede24732f9acb11035cfa152d277fc99ae35983d5692b5703",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Increasing the pool fills additional sites. The readout separates tree population from the two instanced parts, which stay constant as the view rotates.",
       "version": 1,
-      "fingerprint": "75790ae9244357cb9275a8e417049a013c7767b17300427d507b3c74c6111823",
+      "fingerprint": "2d995233621f1498c202c2dd9cde74f062ad0227c531e94e186c8c74baa4abf4",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "Five and 306 accepted trees at the candidate limits still use two batches, one for trunks and one for crowns. Turning the island reveals the depth of the forest. Counts are not measured frame times.",
       "version": 2,
-      "fingerprint": "a343ef9b686e6480d77c23c49836ef692a21937fa29011fb0c14e0eee85c9cd8",
+      "fingerprint": "914a8fc40950b878d9b21f0b5079597ab6fe2ebc8a2762d59757d126681ae3e1",
       "reviewed": "2026-12-27"
     },
     "learning": {
       "status": "verified",
       "reason": "The two forest densities showed 21 and 306 trees. Both used two batches and turning the denser view kept the count. The two batches separate trunks from crowns.",
       "version": 1,
-      "fingerprint": "a0800ba99eadbfe95f7b692d1a082102d5deea64e4595d8846331c383d66da0b",
+      "fingerprint": "abd361f046d1d49c2c7afd0639fad469287e6a97cc0b3fb5e076baf2c1b7662f",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "Tree population rose from 21 to 306 in the same island view while trunks and crowns stayed in two batches. The question separates draw submission from per-instance vertex work.",
       "version": 1,
-      "fingerprint": "d35dd6e31939347f6b300ddb46bfff9d1f31ba64974ea36f5e8e570e2aac0cb4",
+      "fingerprint": "d507eef3ad2f4eb2a903c3865f9f5042815881f70fb5d1e94d6ae1b0fb20064a",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The higher population reports 306 trees but only two batches, identified as trunks and crowns. Keyboard at 320 and 1440 px · Tree candidates 5 to 360, View angle -180° to 180°.",
+      "version": 1,
+      "fingerprint": "9e22160078a9a1479b8969bd450f4dc5db4039eb59b223fc6d78bc6dd9f5ad90",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 231,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "Glare moves over matching views of a clean and dirty lens. Fixed rings light up near the glare, distinguishing a lens artifact from marks attached to scenery.",
       "version": 2,
-      "fingerprint": "a78c326923da3beab69183374c79c4f44ffe45ad605e80f1a48c866291684758",
+      "fingerprint": "96792f134a3f1f95f0aad3475437d5af3800afcbd9b2a2afd8620a54c5cc2b9c",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Sweeping glare over one spot brightens and then hides the ring at a fixed lens coordinate. The clean view isolates the moving light.",
       "version": 1,
-      "fingerprint": "747e7589ae2e252d2ef825f0699288adb13b5940138878ab434c6ab85f93beb8",
+      "fingerprint": "b585f730918267af91c86fb6ba959b3e35920a6c7cbc0de5371f54b47bd97626",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Moving the source across the sky lights a different region of the fixed speck pattern. The sun remains at zero residue and the dust becomes conspicuous at full residue. The mask is independent of depth.",
       "version": 2,
-      "fingerprint": "b307f37b759c8f5c835c3f5f0b6b4cecf60ba7935f5673fa91a8435e4f53b7d9",
+      "fingerprint": "255e6b4c53cc01e63eed4b96ae9182e0a73d98eb2be4253890d56bb5b37b305c",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "The bright patch changes sides with the sun. Several spots by the center skyline stay at their original positions and fade as the halo moves.",
       "version": 1,
-      "fingerprint": "bdb3e2a794ef09803a7c11b72c8b9ea1c3848a8514b4f9e7d20082402c6c049f",
+      "fingerprint": "e11c6ee1cb77dade56c7363f0db92ee5ed4c3f5c21696c7ae64ef765db4a9fd7",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The output distinguishes stationary dust from the moving sun. A speck near the building anchors the brightness comparison. Keyboard at 320 and 1440 px · Sun position 0% to 100%, Residue 0% to 100%.",
+      "version": 1,
+      "fingerprint": "af0f03eb594167264e5700871249353001719674aef4181ce86aa2418e440a9e",
+      "reviewed": "2026-12-30"
     }
   }
 }

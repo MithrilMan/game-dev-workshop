@@ -1,6 +1,6 @@
 {
   "id": 98,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At capture the cube sits over its dim counterpart. Moving the live object to the right leaves an empty space above the cached image and no updated image below the cube.",
       "version": 2,
-      "fingerprint": "dc08e735320eba7d86548dd92cb48c2c4ef71417c6ecb72b55c175b87776b4b3",
+      "fingerprint": "7c030215a2183c39b07dc61dde15a276bca3a8c2d5a898d484b28f01fac94f28",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "At zero travel the cube and its cached counterpart line up. Moving away and back changes the mismatch without refreshing the stored capture.",
       "version": 1,
-      "fingerprint": "fc444c7ea66adc1180aa2d7d07911b6d281b83fea07ceb5eff77dd79df021659",
+      "fingerprint": "58ebff100d054ab7b4b62b08a944cbdc1d1499e2ba380b52eea12cd8b245e655",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Moving the solid beacon left its amber reflection locked to the outlined capture. Moving the outline brought the reflected spot across the sphere, including when both positions matched. These are independent synthetic environment states.",
       "version": 2,
-      "fingerprint": "a904358d52d5377b081d346abaff420d009fbbb178363261a17624c04122117e",
+      "fingerprint": "430533b1f0fd52ef78ef409129aa6233935acc8d04a7c5d44c7ca6612477033b",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The solid beacon traveled 260 cm from its outline while the bright spot stayed on the left of the orb. The answer identifies the frozen source state and the need for a refresh.",
       "version": 1,
-      "fingerprint": "0ab737d450edb64ca49a69a39b06a9091e1f8dae43e1f5f14bda27eb17923ff1",
+      "fingerprint": "9ed6be9d17857c3b7fdc081c42b6ba73b61cd5b22f7696f6bd62b5827becb13e",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The capture stayed at −130 while the beacon moved to 130. The readout exposed a 260 cm mismatch and the text explains the stationary reflection. Keyboard at 320 and 1440 px · Beacon position -200 cm to 200 cm, Captured position -200 cm to 200 cm.",
+      "version": 1,
+      "fingerprint": "eafe35578e8745d7c52b4851b2c3a11b10b8eca4d2e14ed7a5ed0314dfc51287",
+      "reviewed": "2026-12-30"
     }
   }
 }

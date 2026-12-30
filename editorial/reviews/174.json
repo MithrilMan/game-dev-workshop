@@ -1,6 +1,6 @@
 {
   "id": 174,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "With no restitution the cyan velocity lies along the floor. At full restitution the triangles span equal widths and equal vertical magnitudes, with the vertical direction reversed.",
       "version": 2,
-      "fingerprint": "ad5850accdb16cb7988b952ee88d8af6bbe9ce10dfe864d35d4029566237cc0b",
+      "fingerprint": "5c122d132dde3182b121508adad2051b4608058040c35404226b61743b422983",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "The component sketch reverses the normal velocity as restitution rises. The effect lab shows sparks returning farther above the floor at high bounce with the emitter unchanged.",
       "version": 1,
-      "fingerprint": "cb520e7fc194d8aa12bb9dccd5013a9d2eda8dba6db30319d745c5657123c49d",
+      "fingerprint": "d07620c7276e9f721db5c68e853cf29c6620ee375f0c344eb119104f0adec77b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The contact point and incoming path stay fixed. Restitution changes upward speed from zero to 4.40 m/s. Friction removes only the horizontal component, leaving a vertical path at full friction. Sliding after impact is outside the display.",
       "version": 2,
-      "fingerprint": "e7c065e24f39117bac97f8c76b14fcae088ae647e1c70f942ef5e585896c764b",
+      "fingerprint": "40087000f8da0337433f0c4f5d84f82a23ec4dcce282e70dfb0d0389c07e1972",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At 90% restitution the outgoing vertical speed remains 3.96 m/s while friction takes horizontal speed from 2 to 0 m/s. The cyan rebound becomes vertical.",
       "version": 1,
-      "fingerprint": "8bb6bc600b115a4de6f64d8cbe23c46ef71495e8c8eb7aaec3d6d52d47219b3d",
+      "fingerprint": "7bcc49982b98be59b650b07ee82640cadf9117cf36dbe409fc069f9eec52951b",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The outgoing vector is reported by axis. Losing tangential motion left zero across and 3.96 m/s upward. Keyboard at 320 and 1440 px · Restitution 0% to 100%, Friction 0% to 100%.",
+      "version": 1,
+      "fingerprint": "9ff96e24e20d84c0ae84252edbc5db2be0b9f5553b1ff9d5be83853e133f4047",
+      "reviewed": "2026-12-30"
     }
   }
 }

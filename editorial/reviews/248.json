@@ -1,6 +1,6 @@
 {
   "id": 248,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The highlighted cell progresses from near to far through the same five ranges. Its numbered candidates change from 1 to 3 and 4, then 5, with excluded circles dimmed.",
       "version": 2,
-      "fingerprint": "9860e8ebe4dc95fcfde634a70e5b2b50a2634762c8cf9c91782a9b11a27bbba3",
+      "fingerprint": "671e3d347f304cbe4a4faa64294052bc4e744d7ded277c32d18b7c8c4d0c5bde",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Moving through eight depth slices changes the local light list only where ranges cross the cell. The side view allows each included lamp to be checked by eye.",
       "version": 1,
-      "fingerprint": "b17aa34e4b385004209a44cd3cddd40840cbab701329f9284843aa6828473848",
+      "fingerprint": "927ac138624274bb4259796eef9f0bdbe51bdeff99ce36669ae7e4e14a9544f0",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At four depth slices the smallest light touches three cells and the widest reaches 24. Splitting the frustum from one to eight slices confines highlighted cells more closely to the circle. The test uses planar bounds.",
       "version": 2,
-      "fingerprint": "92f22a4f15c60fd253d3553b34d3ef16c8c627dcdcd00dd1763e788a0b688863",
+      "fingerprint": "bbebf35bae0258cc61f3853dfb3d0e7d417a971eb9a85fb77512a8787022032f",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "The same gold circle touches four of eight broad cells and thirteen of 64 smaller ones. The selected area shrinks even as the count increases.",
       "version": 1,
-      "fingerprint": "1a663c7c00564bf9878d2e184f402a321a5978c8917f50f245d83a2aa2b0402d",
+      "fingerprint": "69a0d10723617f8cadcd20b564d1bd0fbd67006b717cb60c296cd4652dbd2a80",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Eight depth slices give 13 of 64 cells containing the same light. The description identifies the spatial coverage comparison. Keyboard at 320 and 1440 px · Depth slices 1 to 8, Light reach 0% to 100%.",
+      "version": 1,
+      "fingerprint": "0a8a27d092d7281b70d00565c46e0ce73281c497151a0fb39d9a8bf396b4ec9a",
+      "reviewed": "2026-12-30"
     }
   }
 }

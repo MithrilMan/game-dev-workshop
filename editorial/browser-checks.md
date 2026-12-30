@@ -2,6 +2,17 @@
 
 This record describes local Chrome reviews of the English catalog. Use the individual records in `reviews/` to decide which entries still need editorial work.
 
+## Keyboard and nonvisual descriptions · 2026-12-30
+
+The accessibility criterion covers the primary lesson, its keyboard controls, reduced motion and the text available without interpreting the image. The review used Chrome with desktop viewports of 320 and 1440 CSS pixels in a fresh profile. After the service worker took control, the server was stopped and the context set offline.
+
+- On each of 293 articles, activate the first setup with Enter, tab to the second and use Space. Check the pressed states and the changed values. Inspect the accessible name of the canvas or chart, the description of the comparison group and the result or observation that explains the difference. Compare these with the specific evidence in the entry record.
+- Exercise Home and End on the primary range inputs (637 across all entries, including the four audio volume sliders). Check the focus indicator state and both answers of the transfer question. On the narrow layout also check keyboard access to the first source. The two widths can legitimately report different pixel dimensions for a scaled buffer.
+- For Physically Based Rendering, Ambient Occlusion, GPU Particles and Fog of War, compare both Isolate presets with the scene and Chrome accessibility tree. The result is a description derived from the control values and the rendering model. It is not a measurement of screen pixels. Check the offline studio link and switch between Scene and Isolate. The description should appear only for the isolated signal.
+- Leave the four audio judgments deferred until a listener compares the hidden rounds with headphones and a small speaker. The text tables and keyboard tests alone do not establish perception.
+
+These browser observations do not test physical phones, screen reader speech order or timing, or establish WCAG conformance.
+
 ## Scene Evolution · 2026-12-28
 
 - In Chrome on the project subpath, visited all seven players offline. Inspected cumulative frames, the isolated pair and a removal from the complete image for every stage. All 60 changed the rendered image in the three comparisons. Check the per-term evolution decision for the observed effect and limits.

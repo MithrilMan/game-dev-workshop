@@ -1,6 +1,6 @@
 {
   "id": 116,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At zero strength the silhouettes match. The arrow from the upper-right light identifies the side that gains the cyan rim while the face remains dark.",
       "version": 2,
-      "fingerprint": "1da4cb09e135373571f3961751a49d6dfd3d0eef1167a0a05dd8566d0bf1363d",
+      "fingerprint": "23fc1e974686d15f30d770d96b35ad16e34c85a3eb8df51134abca0c71fcf0f4",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "At minimum the cyan edge disappears entirely. Raising the light traces one side of the head and shoulder while the unlit front stays dark, a one-sided silhouette cue.",
       "version": 1,
-      "fingerprint": "9634f02af736872dc8d5c3a932890b3a7d67b799465c502cb471fcb6c60674e2",
+      "fingerprint": "a9fd2382f6d2e2a719df89af2eb69b52d1135a47423d0c8255df2f85bd017689",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "Raising Cutoff left a narrow cyan contour on the dark sample. Strength changed the visible brightness without altering the mask. Under orbit the stone patches moved independently of the circular rim. This is a graphic cue without a backlight.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "db711664578067506b6b1aca62609d7c84359e201e8c3fd4750ba5fc1264cf17",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With scattering retained, stage 7 adds thin highlights to the caps and the lit side of the carved owl. Removal softens these edges but preserves the bright cyan eyes. A grazing term favors the light direction.",
       "version": 1,
-      "fingerprint": "06de4c6fbedaf7e833531f78f3b17299b806630a2dc5873f247a0c180557faea",
+      "fingerprint": "16a1e71cd76e4887c923d8061ce502174cddc864a647b373f588b39cbf5c1028",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At unchanged cutoff and strength, exponent 0.75 gave a wide cyan band while 5 left a thin contour. The dark head-on center matches the view-dependent mask without a physical backlight.",
       "version": 1,
-      "fingerprint": "19034233ad7eba5e4f4151b5b0d4c1534017b409360b8271273460c45c73f63d",
+      "fingerprint": "2bb33705dcfa66849f8fea9ccc20d578a676ab42a811ac4d30cf3aa59123ce9c",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The exponent rose from 0.75 to five. The caption narrows the grazing rim without changing cutoff or strength. Keyboard at 320 and 1440 px · Exponent 0.25 to 8, Cutoff 0 to 0.95, Rim strength 0× to 4×.",
+      "version": 1,
+      "fingerprint": "2c1b024fdc5b5b126f15465258b4be5f8aa6da9544287af612049bc2fa4c7eb2",
+      "reviewed": "2026-12-30"
     }
   }
 }

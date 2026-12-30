@@ -1,6 +1,6 @@
 {
   "id": 230,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Noise becomes visible on the sky and pillars at maximum strength. The caption identifies a static seeded pattern.",
       "version": 1,
-      "fingerprint": "c7dc564b6c8615b2174494f6636f5fe7d91917f6b5f1f53d0ce6815cfd3e78da",
+      "fingerprint": "b24cd73fd09ec377c7a967295ea5d48b086f854c533638e1905f581fb9d32b69",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,15 +34,22 @@
       "status": "verified",
       "reason": "The isolated field turned uniformly gray at zero amount. With 8 px cells at 0.55 the blocks rearranged between sample indices 0 and 60 without changing the temple. The noise is a repeatable screen sample, independent of the stone geometry.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "1de3f35a4388af59a7994411bb0b9d84e7bafcd7c2b9a57c97c27a83b785d26c",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At a fixed sample index and amount, fine gray noise resolves into large square cells at 8 px. The isolated field avoids confusing grain with stone texture.",
       "version": 1,
-      "fingerprint": "6df9dff642ab01e04efe84892d298c60145c7d88ebecf052143b6617fcdc87a4",
+      "fingerprint": "e460ed307bbb2369af373c43eee17bf4b634d7e2e6076b5d340afab3757a0eef",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Grain size changes from one to eight with sample four fixed. The text explains grouping more pixels under one offset. Keyboard at 320 and 1440 px · Grain size 1 px to 8 px, Amount 0 to 0.6, Sample index 0 to 60.",
+      "version": 1,
+      "fingerprint": "fe334449192bfdceb85a7667582161b4e50cddbd1cfc478491b4cab04a0d83a8",
+      "reviewed": "2026-12-30"
     }
   }
 }

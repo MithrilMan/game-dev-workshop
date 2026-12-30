@@ -1,6 +1,6 @@
 {
   "id": 131,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The single sample reaches a dark region. The larger fan finds one bright hit among two rays, then four among fourteen. The counts show how strongly this estimate depends on sample locations.",
       "version": 2,
-      "fingerprint": "8eda204942e3e2ff6838a1281a152b57d060df719f0908b5e1d83d16f5082169",
+      "fingerprint": "e1abd73bd11f99443a213ead4a6a126ced8c8e9de5f3ea018a1cdd0221bbe2ad",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Two samples give one bright hit and fourteen give four. The changing ratio explains why finding more bright points need not increase the estimate for this one receiver.",
       "version": 1,
-      "fingerprint": "681e943569c3805fdc8310e8c0b28cb37b5e3202f9b9c2ddf04d24b20b2be244",
+      "fingerprint": "4732e600a5d7f6292fdcad0df184ccc5d439668b895be494071066b4084e87fa",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Narrowing the sunlit strip left far fewer colored samples on the floor. Increasing rays from 1 to 32 smoothed the same brick-colored spill. The floor queries reflected radiance from the lit wall for one diffuse bounce, without denoising.",
       "version": 2,
-      "fingerprint": "17224054c45b391c99fcdccfd496ccc14644d8d8321fe5e7e56919636c22e8d1",
+      "fingerprint": "3e0b8fa0879a7a09eb30fccc61f6003781f897eb8be46a33175430ec445ea199",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "With a 145 cm sunlit patch, sparse bright specks resolved into a broad warm floor return at 32 rays. The question concerns sampling variance in a single diffuse bounce without denoising.",
       "version": 1,
-      "fingerprint": "17a90ba832f9ff9c743bef27c8f2fe2ae8704a5f61853fe7f6a509e8ba2140bb",
+      "fingerprint": "e115d27aaf4fa953e15830601ba6b033d49c6c5f393067a3eb6f199d30d3077a",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The caption keeps the sunlit strip fixed and reports 32 rays per floor pixel for one bounce from brick. Keyboard at 320 and 1440 px · Rays per pixel 1 to 32, Sunlit width 20 cm to 330 cm.",
+      "version": 1,
+      "fingerprint": "ae774fc4e17050bdd715c435db354d40a35748ee1bfb33535c87f0e556780214",
+      "reviewed": "2026-12-30"
     }
   }
 }

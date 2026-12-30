@@ -1,6 +1,6 @@
 {
   "id": 51,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "All beams end at the first face in the reference. On the right the entering rays retain their brightness while the outgoing segments and transmission meter rise together.",
       "version": 2,
-      "fingerprint": "cdb3afb24e1098767855182e718034c79338bfe585b1647e744f06c5dae8fb3b",
+      "fingerprint": "88129ff507d525fe1cf87ad7427425a985d520f8ace5977a69e70f1931c0ed6b",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "The percentage meter and emerging rays reach zero together and recover together. The source and opaque comparison never change, isolating the transmitted fraction.",
       "version": 1,
-      "fingerprint": "5584405283807a35d88c8d1a9024a13189be4f9dfb58d172161e3534ed5fb9a3",
+      "fingerprint": "2efca312e0c66c90b95e4e3b86388865dc9d2c73e0f3a12e428906ae673d04e0",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At the default transmission, increasing thickness from 1 to 35 mm drops red throughput from 67% to 1% and green from 75% to 57%. At zero transmission only the filtered panel goes black. The slab omits refraction.",
       "version": 2,
-      "fingerprint": "08420d844882bc1778a997039e7077e5f2653c9ecb6d36c657a10b135fc6d26f",
+      "fingerprint": "c37bb4f88aa0ac6e7b2f624851ebbf9a11e915cdb485490cc5b411a00d206744",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The white hub becomes green through thick glass. Red transmission falls from 89 to 2 percent, while green still transmits 77 percent.",
       "version": 1,
-      "fingerprint": "607b2895fc47045e2132f0918f52db456364290e093656ea3052f390a45883e8",
+      "fingerprint": "44db5b725066c1113e41482c9ffa3049bf99d40aae3cd349abce3ef9f1c5cee7",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The white hub provides the reference and the thick pane reports red, green and blue transmission separately as 2%, 77% and 22%. Keyboard at 320 and 1440 px · Transmission 0% to 100%, Glass thickness 1 mm to 35 mm.",
+      "version": 1,
+      "fingerprint": "80312b04539698295996049b5826aea6c6a6a164157ffc03ea5358eece09e40d",
+      "reviewed": "2026-12-30"
     }
   }
 }

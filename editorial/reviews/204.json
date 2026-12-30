@@ -1,6 +1,6 @@
 {
   "id": 204,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "A contour fits every gem in the reference. The filtered pass retains a single gold contour on the selected silhouette, leaving the other gem colors untouched.",
       "version": 2,
-      "fingerprint": "bdbcedb28ca1b714ac12471ae09b2202ebbb8565659dd31bfb4c225b76183154",
+      "fingerprint": "d482be0fb52fdf9e3f6c9f8601aaca302a86689ece2817e632f9f5cdeeac9086",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,36 +34,43 @@
       "status": "verified",
       "reason": "Moving between gems switches the contour in discrete steps. The other panel continues outlining every object so a change of selection is easy to isolate.",
       "version": 1,
-      "fingerprint": "eee68abd342c4701fa6265d5bd0df9ad68e299690ce26db1d5a50453c7666e9a",
+      "fingerprint": "250bfb15cc2e04cfc12e25a5139ce7172bfd27864660fe37eb3f4a89d70c3993",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
       "reason": "Expanding the ring from 1 to 14 pixels bridges the gaps between the pennants while the surrounding masonry stays unmarked. Zero intensity erases the line without erasing the selected depth. Orbit moves the contours on the cloth.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "077f5b38f6320a1484226320d86ab1fce6fbb14562b60ffcccdf7b5dfbe36792",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With team colors retained, stage 6 outlines the visible friendly shield, crest and blade. Removal keeps the cloth tint and the separate occlusion cue on the left. The edge expands a screen mask at the current pose.",
       "version": 1,
-      "fingerprint": "9aa1ed6eabb391ea667dda896e4dd6bb4e1a8ff833778039c56cc63c2ae2826d",
+      "fingerprint": "23bcaacaf4bfccb86c944ba064bc8410ed4096d79a622e573bc155a5537f842c",
       "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",
       "reason": "The isolated sword and cloth mask excluded the temple. The wider outline traced those shapes. Zero intensity removed the yellow border without moving the sword.",
       "version": 1,
-      "fingerprint": "a9d156be146b979cb1d40fc3159a6d3a01688065de7ebff617233a5139cd617c",
+      "fingerprint": "ce2d673444a9d1ad632519720d2833cc5d270329910b115fd60a2aea56b14f44",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At 14 px the cyan line bridges gaps between cloth tails still separate at 1 px. The nearby walls receive no outline. Screen expansion explains the apparent join.",
       "version": 1,
-      "fingerprint": "e6c5f02feacb88b5a5ff9fa0b5ecca014bfc050a9bff0147a671df570617e709",
+      "fingerprint": "bd91d2b97a700394399b46b18eaf7d18803a544b533d2fed201d651e1cac2e99",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "With intensity unchanged the 14-pixel ring bridges pennant gaps while masonry remains unselected, as explained beside the controls. Keyboard at 320 and 1440 px · Line width 1 px to 14 px, Intensity 0× to 3×, Cool to warm 0 to 1.",
+      "version": 1,
+      "fingerprint": "654de94f722778e7362a23baff8cb543fcc1eae74ea277c94cc83426d1c1e2a5",
+      "reviewed": "2026-12-30"
     }
   }
 }

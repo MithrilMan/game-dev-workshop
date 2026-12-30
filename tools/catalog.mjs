@@ -6,7 +6,7 @@ const read = (file) => readFileSync(file, 'utf8')
 const base = new URL(process.env.SITE_URL || 'http://localhost/').pathname.replace(/\/$/, '')
 assert.match(base, /^(\/[a-zA-Z0-9._-]+)*$/)
 const topics = JSON.parse(read('content/topics.json'))
-const notes = ['art', 'world', 'lighting', 'effects', 'pipeline'].flatMap((file) =>
+const notes = ['art', 'world', 'lighting', 'effects', 'pipeline', 'audio'].flatMap((file) =>
   read('content/' + file + '.txt')
     .trim()
     .split(/\r?\n/)

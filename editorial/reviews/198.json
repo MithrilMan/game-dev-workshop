@@ -1,6 +1,6 @@
 {
   "id": 198,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "Both eyes stay fixed. The line reaches the target at 66% wall height, then terminates at the near wall face with a blocked label at 67%. This tests one sightline.",
       "version": 2,
-      "fingerprint": "c27c58adf1c32565686c7e029dc0c4a072da09315ec81acdfea9f5de8f0d8238",
+      "fingerprint": "1bf286b267159736817b243e71cb6533f96dd93a3453195401d13407432ffc49",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Raising the wall changes the ray endpoint from the target to the near face. In the grid study the patrol status changes as sight range reaches an unobstructed target.",
       "version": 1,
-      "fingerprint": "44e46c8de7396c5019bb29903cbd82b3714c829c32a60e3ff1b564923d64e24d",
+      "fingerprint": "99a3950088e48ce638a2e39b3ece3bbfb8ccdeab1ef66ddb41f2a2ab9b23b8d5",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,29 +41,36 @@
       "status": "verified",
       "reason": "At 0.6 m the segment meets the striped pedestal at a cross. Raising the eye to 3.2 m removes that obstruction and connects the diamond with a continuous line. Moving the scout to either side also clears the original path at low height.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "d76bb408f0b1e33f84e25446821535b6578e7a38136f40c29a35838babc3b0ee",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With teams and fog held, stage 3 cuts a wedge out of the lit paving behind the left wall. Removal fills the wedge at the same step of the patrol. The test uses wall footprints, independent of the animated weapon height.",
       "version": 1,
-      "fingerprint": "9aa1ed6eabb391ea667dda896e4dd6bb4e1a8ff833778039c56cc63c2ae2826d",
+      "fingerprint": "23bcaacaf4bfccb86c944ba064bc8410ed4096d79a622e573bc155a5537f842c",
       "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",
       "reason": "The low line stopped with a red cross at the masonry. Raising the endpoints cleared the obstruction at the same horizontal positions.",
       "version": 1,
-      "fingerprint": "1c8b421f6b0fb8086b3932ad2478b5f985a1d012ed0ead1480a1f937d3b1d6ac",
+      "fingerprint": "59abd151f1f131307f74d867bcca50aa7194476613d253113907635e1df81275",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "The disk and diamond stay fixed as the first-hit cross on the central pedestal gives way to a continuous line at 3.2 m. The one-height representation explains the arch limitation.",
       "version": 1,
-      "fingerprint": "7d90740876c94d9b6f12a3b991c3b66ead893fb1fffe9d4ad717ab652825fc81",
+      "fingerprint": "cf71bfde1c660d375a0bd9309a54965eac5d918c02aa6e56573cbd3bb9dd8c8b",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The caption explains how raising eye height from 0.6 to 3.2 clears the pedestal without changing either ground position. Keyboard at 320 and 1440 px · Scout position -2.4 m to 3.2 m, Target position -2.4 m to 3.2 m, Eye height 0.35 m to 3.2 m.",
+      "version": 1,
+      "fingerprint": "f176adb81442adfc64689200d0d0cb8b29f69b3ef38d9f1323e057d425aa69ec",
+      "reviewed": "2026-12-30"
     }
   }
 }

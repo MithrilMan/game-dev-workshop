@@ -1,6 +1,6 @@
 {
   "id": 243,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Six tapered rays extend beyond the fixed circular glow. Their distinct directions make the star pattern easy to separate from the underlying diffuse halo.",
       "version": 2,
-      "fingerprint": "01f74c6327f3b978a9ded2a018e95549f944b9b44ddc3c55063a8d004f7c2937",
+      "fingerprint": "81a9d4d16e048a3fce19d0e734c6ea8c067fe84519a670523c1c76af5789c13d",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "The streak-length control extends rays on six fixed axes. With the control at zero the round source remains, isolating the directional part of glare.",
       "version": 1,
-      "fingerprint": "334400a68cb8ae6e1846acb20fe1619bd423ed921501ad18ad0dfb08fc8bb6b1",
+      "fingerprint": "e1ddb09311e55695aa20abd2d77873ef298259d5c3280c0597332087e91f7bbc",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "The default six rays change to a horizontal pair or a twelve-ray star. At minimum length the disk dominates while maximum length reaches the road. The pattern is angular and has no wavelength model.",
       "version": 2,
-      "fingerprint": "0f3b741bfa8a2c6045bc9651398d5520ee8268f8689b986aa2f006d39b21bf03",
+      "fingerprint": "29020d9602d63a966523381fb5fdb389496e1947735c8b95febd66bd9ead0d86",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "A single horizontal streak through the sun becomes an eight-direction star at fixed decay. Some rays intersect the skyline without changing the source disk.",
       "version": 1,
-      "fingerprint": "890f4711546a7fc45dabf7fc175d6307845d2f5c175737dc8a7a4bc566436a72",
+      "fingerprint": "8fba3b9090ca6ef16735d2ea069fc1ae1041770f35a1db5eacefc6586514c71d",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The eight-ray result reports 45° spacing, separating the count from source position and decay. Keyboard at 320 and 1440 px · Aperture spokes 2 to 12, Streak length 0% to 100%.",
+      "version": 1,
+      "fingerprint": "5d30d8edd0f12062177c25c4c977eb2bfbc2c94a8f052b729faa57fc3cd2cd6b",
+      "reviewed": "2026-12-30"
     }
   }
 }

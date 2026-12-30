@@ -1,6 +1,6 @@
 {
   "id": 164,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The filled warning starts empty and reaches the red perimeter at impact. The cyan actor remains beyond that fixed perimeter, separating danger area from elapsed warning time.",
       "version": 2,
-      "fingerprint": "6f1d0e4ce5b5848c9934441b5f8054f84b361dc8fa41b5d34fba4c7312d7f04b",
+      "fingerprint": "6f22168ec8cd81f4b72d46203356458bf78d1cc9dccb30d8f91d9fbd308b39a1",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Elapsed warning time grows the fill up to the Impact setting. The outside actor remains safe throughout because the rim already defines the final area.",
       "version": 1,
-      "fingerprint": "e11ec215ec38e184dada0fc0bf48037fc084bcd2241273bf8eb62c8ce5ca7597",
+      "fingerprint": "d1564008e6bc32bd5e69b04d10a3842b9c13ea85f8262a4f15126468cce66dbf",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,29 +41,36 @@
       "status": "verified",
       "reason": "At zero elapsed time only the outer danger boundary is present. The strike covers it at 1000 ms. At the default time the position endpoints switch from an inside to a clear status without changing the ring size. The test uses the center alone.",
       "version": 2,
-      "fingerprint": "62c0145be603180b678718a8083a1000935ff3eba371385ae13b6af97278e0b3",
+      "fingerprint": "5a0cb93906bbf03323876679d30e3550d8a4c392b451b3025fc548587e9df7e1",
       "reviewed": "2026-12-29"
     },
     "evolution": {
       "status": "verified",
       "reason": "With team colors, stage 5 puts an orange warning perimeter under the red knight. Shield shows the stance changing while the disk stays on the ground. Removal loses the pulse and rim. No hit is resolved.",
       "version": 1,
-      "fingerprint": "9aa1ed6eabb391ea667dda896e4dd6bb4e1a8ff833778039c56cc63c2ae2826d",
+      "fingerprint": "23bcaacaf4bfccb86c944ba064bc8410ed4096d79a622e573bc155a5537f842c",
       "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",
       "reason": "The first setup showed one millisecond remaining. At zero the adjacent positions changed from inside to clear while the sprite still touched the marker. The timing challenge also reported zero and clear.",
       "version": 1,
-      "fingerprint": "aeaf74ce9e8c6eb7c6e01c13e0ebd9bc0082e3e2ea496583326fc356db016b3a",
+      "fingerprint": "6bf342a2cd49e444eaa68b52db244602c9e7cb28984e15818ac29bd2b397ab8b",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "The player remains at 102 cm as the countdown changes from 500 ms remaining to impact. The outer boundary stays put and the inner ring reaches it only at the strike.",
       "version": 1,
-      "fingerprint": "ed9033e5e811c98e4c364a65ba48e286e7be5d33cd97220206adafce9e308a8a",
+      "fingerprint": "7e1426f73f13f2856bff648c4efaa09ab90b249627a6166de235c7712b103ce5",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The status identifies both time to impact and danger membership, reaching zero milliseconds while the player remains inside. Keyboard at 320 and 1440 px · Elapsed 0 ms to 1000 ms, Player position 0 cm to 230 cm.",
+      "version": 1,
+      "fingerprint": "a2a2f37e7cfbca93c43eb6f833633f3cd8dc1ddbebcff4699303b761a9db20a3",
+      "reviewed": "2026-12-30"
     }
   }
 }

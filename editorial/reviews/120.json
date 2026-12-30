@@ -1,6 +1,6 @@
 {
   "id": 120,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "Moving the crate leaves a conspicuous dark patch at its starting point. The reference keeps the crate aligned with the baked lighting through the whole comparison.",
       "version": 2,
-      "fingerprint": "3c4ee9cfef0de214beac16ac07670a46aa8034c3cfa26dea57cb9f843fb14cf7",
+      "fingerprint": "361f882ced8dd3edbde090acc85d84fc9be1ea2f2c4833f421f8164d973e06b5",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "A 112 px crate offset exposes the entire baked patch. Returning to zero brings object and shadow back together without updating the ground lighting.",
       "version": 1,
-      "fingerprint": "aa1c6b18cfce525085d5ba80d4df464964942181a971352a58dd540bd3e50798",
+      "fingerprint": "eb408b603f1b97ee5d4df9cf2f6872c6f862885f19631c33339ccf1d881d635c",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Matching the two positions put the crate over its footprint. Moving only the crate exposed the old shadow, and moving the bake changed the patch without moving the crate. A stored floor mask stands in for precomputed lighting.",
       "version": 2,
-      "fingerprint": "59b8c13e99c6ea84e006da5145165bae8ff2a40bf4fbb033b361cdb4ee68bdeb",
+      "fingerprint": "31a6eb67e464ab1fef39f436f5247353020bcc2ef14b5f1ae95e3eef0d48184a",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Moving the crate 240 cm from its baked position exposed the stationary dark footprint. A higher resolution bake would preserve that mismatch. The answer addresses dynamic casting.",
       "version": 1,
-      "fingerprint": "2e7abc36f112b1963b0339cc1a1e3f7ba9e569ae1389ca02b7732d34aeb28c77",
+      "fingerprint": "028f53294276f8cbad7c2aef702b484cf379180d34292129dc99bf51714b7956",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The readout separates current from baked position by 240 cm and the text locates the lighting mismatch on the floor. Keyboard at 320 and 1440 px · Crate position -205 cm to 205 cm, Baked position -205 cm to 205 cm.",
+      "version": 1,
+      "fingerprint": "51c70e982453c8f7771b2049aaa69f1aa8a8eefe6a08d735f37edb2f96425566",
+      "reviewed": "2026-12-30"
     }
   }
 }

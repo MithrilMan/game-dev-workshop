@@ -1,6 +1,6 @@
 {
   "id": 144,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The low blocker stops the trace in a single step. A narrow opening needs ten advances in the intermediate view, while a wider gap reaches the lamp in four. The lamp lies beyond the block in all three cases.",
       "version": 2,
-      "fingerprint": "8d96d4961f94302735fd6b10131065628a5d555567bf2d746e823fb712864a26",
+      "fingerprint": "68290d3673ca99f7a40b9a37109cc5f7197f35a9befd72463d737dc1e4acced7",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "The first 4 px opening lets a single trace reach the lamp in 18 steps. At 28 px it needs four. The blocked state ends at the obstacle instead of counting a clear path.",
       "version": 1,
-      "fingerprint": "216ec9d02effffc9aaa2a5f59decdbd8ed825894dbb83a8ab19b7c3087a94ac5",
+      "fingerprint": "dd878a45a37dfcb809d80dae422d801c0e7185f5ea84ceafd4ca22645e2c05e1",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Lowering the sphere onto the ray shortened the clearance steps and left a dashed remainder after the hit. Changing slope let the trace reach the lamp again. Each circle uses the analytic sphere distance with a finite step budget.",
       "version": 2,
-      "fingerprint": "57f77560b4647a62e8984a361a729d48c499622e6cdddfaa1ce30c6fd239d73b",
+      "fingerprint": "e69c8a7fe69424efb3d9e640d453d0df7a33e55d33d8eb3726af067134cbee77",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At a 9° slope the clear line reaches the lamp in five steps. The lower sphere blocks it after three steps, with a dashed remainder. The question uses the circle as a safe step bound.",
       "version": 1,
-      "fingerprint": "9af7baf08691ae4a8f528f889770549901a56257ed336c44fc394f1cdb469a18",
+      "fingerprint": "177b43e9c2cd51af9dcb5a252434b278a04a7285f122f24809cfe40a1d16053f",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The fixed lamp path changed to blocked in three steps, with text distinguishing open space from a surface hit. Keyboard at 320 and 1440 px · Blocker height 54 cm to 177 cm, Ray slope -7° to 23°.",
+      "version": 1,
+      "fingerprint": "491daabe037edc377be2b5647b16dce3b4dbeeaeabbddd884aad4a9527077515",
+      "reviewed": "2026-12-30"
     }
   }
 }

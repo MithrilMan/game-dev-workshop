@@ -1,6 +1,6 @@
 {
   "id": 271,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "Five residency steps turn a gray texel into a readable INN sign. The sign outline stays fixed, isolating the effect of making higher texture levels available.",
       "version": 2,
-      "fingerprint": "9a722417a4a1db099a9ab4dfd56871f5e1a37390939f9ef2881893cd40cc67d2",
+      "fingerprint": "5edc3afc316d4322d36b82adf57c7628856eb5668c3cb4a4b1f0919e6822bf2f",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Advancing proximity adds residency bars and eventually resolves the lettering. The sign stays the same size for a controlled comparison of loaded texture detail.",
       "version": 1,
-      "fingerprint": "2b6c73bc5d09893c7ed4799f4d75f59dbff643e04e29469f86c51b5cb7d52d4d",
+      "fingerprint": "a29093c127fb010c9c3734efc4a7c53242792a23b2a3c1eed70d4779a1b30a76",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "One resident level limits the display to mip six. Seven allow level zero and reveal the colored inset trim. Zoom enlarges the available motifs without improving their source. This gate acts on local levels.",
       "version": 2,
-      "fingerprint": "1505c722f54a9f3fd8db5554a3bff40c1f5f7bb25cde36817bef8fd1c7595281",
+      "fingerprint": "f74d9861beca00f3bbf95813a8626ece2d2d08ac78e2f9940f2c16893adbc134",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At 85% zoom, one resident level leaves large blurry patches. With seven levels the nearest dark triangles acquire crisp colored trim. No transfer is timed.",
       "version": 1,
-      "fingerprint": "4fde91bb025a26b3114f7e598cbf9e4d231b914d2b5b6e2d1f37be7750811e54",
+      "fingerprint": "7606b6075b7521abfa97f493170dbefebb9c1dac86d5b00bab5ea02c40df997b",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "With seven levels available, the finest resident level is reported as zero. The note keeps inspection zoom fixed on near trim. Keyboard at 320 and 1440 px · Resident mips 1 to 7, Inspection zoom 0% to 100%.",
+      "version": 1,
+      "fingerprint": "703dd89a06c4a5de184305f14e26379a09f752f73b60d6bd316a48da705233e0",
+      "reviewed": "2026-12-30"
     }
   }
 }

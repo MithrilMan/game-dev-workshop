@@ -1,6 +1,6 @@
 {
   "id": 30,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Both engine pods can be matched to the loose components. The second ship keeps the cockpit centered as the pods travel outward on their connecting rails.",
       "version": 2,
-      "fingerprint": "54194a69a4540c36aa53293e0b7a18122f566c379e2da56841314f16687b4337",
+      "fingerprint": "68e86fadf9ed2dddc379a8cf4c502c42cf214208af4e798b1df76dbbd180b4ba",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Increasing center spacing from 62 to 158 px uncovers space beside the hull. The loose pieces remain visible for checking that the pods retain their shape.",
       "version": 1,
-      "fingerprint": "787809cd9bf78f50cc927ab282b9bbd5171864da92dfcaf23caae608fdc7c3d8",
+      "fingerprint": "615b7521c8e8fb291d0672b8a272249eb763d8721b27535ebf3067b3be705660",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,21 +41,21 @@
       "status": "verified",
       "reason": "With reduced motion offline at 320 and 1440 px, keyboard adjustments covered one to three pairs and 0 to 100 separation. The preset reported six pods, two wings and one canopy. The link restored the setup after reload.",
       "version": 1,
-      "fingerprint": "6285fa258f44618094ef2b469fe0233492ec3fa55965120e79a3ec4fc8cacc58",
+      "fingerprint": "40d688ba646f6265547e009c3ce0e8b65c6b8d29e342fc9149426e8660275047",
       "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
       "reason": "One to three mirrored pairs give two to six pods around the same hull. The exploded view separates canopy, wings and pods and closing it returns them to their sockets. The kit tests assembly only.",
       "version": 2,
-      "fingerprint": "b6168756cf8ced0a97d47b8d4f25d7ab06bde67976934689e7b09c4a50539632",
+      "fingerprint": "07306cac3f1844efca67c011fd8adda06ae39235b9440c082105348078cc402f",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "One pair of yellow pods becomes three pairs. The counts for two wings and one canopy do not change, so the extra pods read as repeated modules.",
       "version": 1,
-      "fingerprint": "66dd60cf37b4361d3de764f271a11eabb0c804afcaaadb1650cdf47e9db5b635",
+      "fingerprint": "1011f6fb39dfe4dd32606dcbd63a26944080290859a2ef1e0a1376693f2b58f0",
       "reviewed": "2026-12-29"
     }
   }

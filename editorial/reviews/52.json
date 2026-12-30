@@ -1,6 +1,6 @@
 {
   "id": 52,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The tree edges and sun are clear at first. Frost obscures the trunks yet leaves a bright patch at the sun. The caption identifies blur as the proxy for angular mixing.",
       "version": 2,
-      "fingerprint": "1bc45f764e3560b6602c032ef9084c2695f744b01ac8572ca73f925840aca4ed",
+      "fingerprint": "147c5266e32213fa4f23f531898245834057653d18b5c7624696c92b42ae6ead",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Frost softens the pair of trees and the lamp without turning the pane dark. At minimum the two images align, exposing the blur approximation directly.",
       "version": 1,
-      "fingerprint": "76f16f02c76c5789830947579fdcce095222965e87a99b0e495161fa50ba8666",
+      "fingerprint": "27b4bb484ce96f630befc12825862a3bd49c5e3a65174d9391f57bd6a83fd85c",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "At zero scatter the bars match. Raising it smears their edges on the right, but the broad glow follows the disc from side to side. The disk average approximates scattering in screen space.",
       "version": 2,
-      "fingerprint": "ffdca468182c2d750554e28f308494c10e0571da1c83fb0d3711981b2dd5b350",
+      "fingerprint": "0897f281893f887171eb0bfd3cd3a86c626f8a347b9957ec790ae410eda487cc",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With scattering fixed, stage 4 opens yellow-green highlights on the backlit leaves flanking the portal. Removal darkens the blades without dimming the crystal pair. This thin-leaf approximation ignores thickness.",
       "version": 1,
-      "fingerprint": "06de4c6fbedaf7e833531f78f3b17299b806630a2dc5873f247a0c180557faea",
+      "fingerprint": "16a1e71cd76e4887c923d8061ce502174cddc864a647b373f588b39cbf5c1028",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "The right window loses its sharp crossbars before losing the broad yellow disk. The clear comparison remains unchanged.",
       "version": 1,
-      "fingerprint": "52c99f7a83473523f0e6d3983e56c7bc6381447a39135d74ce7aea22d273b65b",
+      "fingerprint": "37d956392744026f98485411a8d817e2719f9482ac7793b030eee3f595a20e06",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The clear pane is identified as the sharp reference while the privacy pane scatters the window bars. Keyboard at 320 and 1440 px · Scattering 0% to 100%, Light offset -100% to 100%.",
+      "version": 1,
+      "fingerprint": "d3c4029c35debaa50430f476ef467a85ca4c5c76397704c79337b72e489de8ca",
+      "reviewed": "2026-12-30"
     }
   }
 }

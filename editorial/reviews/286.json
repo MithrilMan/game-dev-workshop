@@ -1,6 +1,6 @@
 {
   "id": 286,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "One rain value branches to roof and road. Their highlights grow by different amounts from the same dry starting point, showing material-specific responses to a shared parameter.",
       "version": 2,
-      "fingerprint": "b72c11dd0e7b37ef8a469179efe8a98247846ea1910dbe5ca80d21d7a758e08b",
+      "fingerprint": "057698362100f350edeef7198daf5c34d91763b1807f22c0fe37ba0731c00953",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Increasing a single rain parameter drives unequal highlight widths on roof and road. Returning to dry removes both responses together.",
       "version": 1,
-      "fingerprint": "d9bb88e4cb545b7a11f5f4762eee6e15bbe51e2a048eaf940ae75512feae08f9",
+      "fingerprint": "ce1029355a29b9593198b8fc95801b9e82c31b27506fd568743d513da44b965c",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At zero frost the towers alternate green and brown. Full frost brings them to the same pale tint. Reducing glow darkens all five cores while leaving the body tint intact. Three.js supplies the shared inputs.",
       "version": 2,
-      "fingerprint": "013e156128e50c89c4f91194d29c78ffde96749b04ccdd6b53d338d82b40ea14",
+      "fingerprint": "061cc740012ed1abc5cf94dd25892bec700b975babd865f4c511d50d076c9530",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "With glow fixed, the five green and brown towers converge to pale blue under full frost. The cyan tips stay bright, showing the independent shared glow parameter.",
       "version": 1,
-      "fingerprint": "6b572cb775a6f40a7011fb80175b839f2bb5430fb1ad9f1af0e7182bff49a63c",
+      "fingerprint": "f216874aa5936a607b22667df78ed5d35f9f1258a814a9333f013b4d7de65644",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The readout separates two shared parameters from five beacons. The description follows the frost change across different base paints. Keyboard at 320 and 1440 px · Global frost 0% to 100%, Glow strength 0% to 100%.",
+      "version": 1,
+      "fingerprint": "efaa40c034a385c8388a27d003495d33ae9eb370f72a0bc6b88d723a33da9dd8",
+      "reviewed": "2026-12-30"
     }
   }
 }

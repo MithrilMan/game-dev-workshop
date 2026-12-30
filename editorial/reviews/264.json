@@ -1,6 +1,6 @@
 {
   "id": 264,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The source remains a 16 by 8 staircase. Four distinct offsets progressively replace duplicated coarse values on the finer grid, illustrating the extra information available in a static scene.",
       "version": 2,
-      "fingerprint": "8cd0d018917e511b04d083f67143d3d20bd49f34aacb983cc53518bd670a3948",
+      "fingerprint": "330059c26f130aba1c0579650aa076d3f81fd0135d1b40792db0c84e2f7229d6",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Adding the second and third offsets fills distinct positions before all four are present. The example explicitly limits this reconstruction to aligned static frames.",
       "version": 1,
-      "fingerprint": "73148eda064246a02fa35621f66659a239a2a242926ed8684d963db705d6af15",
+      "fingerprint": "befca1f2ceb8013531c23dc4bda3711ed833310a8884eb3b9d829c457764acab",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "At 24 columns the left edge has broad square steps. At 150 they narrow. One phase leaves both sides alike and twelve give a continuous right-hand stripe by sampling staggered grids in a static image.",
       "version": 2,
-      "fingerprint": "ce61a9b19c971caa74e978de5bcb758780847f2ec22c4a0d719b69627129e5c7",
+      "fingerprint": "dd043ff68b8b3f40ac191e6f993e6fad4a0fee8eb6a886f5b35ce1236612145d",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At 28 source columns the first phase leaves broken cyan steps in both panels. Ten phases give a more continuous stripe on the right without changing the source grid.",
       "version": 1,
-      "fingerprint": "b00bb4ba20f573c2daf1cfd56db0498652becfbbec5022a7e6307c357dcf58e0",
+      "fingerprint": "7ddc01043748f56a038e99e77001ffcc06f5ee3dc3388d3e0db49614fd01ebdf",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The coarse source grid remains identified while the right stripe combines ten jitter phases, separating continuity from source resolution. Keyboard at 320 and 1440 px · Source width 24 to 150, Accumulated phases 1 to 12.",
+      "version": 1,
+      "fingerprint": "b9fd709e86848e9eb4e130b0d60ea4106732751390eef8a6ea3d65aa9da6e644",
+      "reviewed": "2026-12-30"
     }
   }
 }

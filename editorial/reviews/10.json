@@ -1,6 +1,6 @@
 {
   "id": 10,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The marker moves from the start to four fifths of the ramp. The darkest facets switch to violet while the brightest facets stay gold and their grayscale inputs stay fixed.",
       "version": 2,
-      "fingerprint": "7167062817a921cd71b59e9a059185891c10f0d0ebd57929c37a521ab761dd27",
+      "fingerprint": "f427f26917261b76762eec4718c17b6517f1a13c85ecacf128bd40c0898d354f",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "The 0–80% threshold moves the first color boundary only. Comparing corresponding facets shows which inputs cross that boundary while the gold range stays anchored.",
       "version": 1,
-      "fingerprint": "9e9ff65cd77bcda2adddbec48de728ad21850853d2eb58c2fd522ccb8f65b9a8",
+      "fingerprint": "257aff8ea8d368e8af023b1826185e38f69224762095018ca76440df2e6ac94c",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -48,8 +48,15 @@
       "status": "verified",
       "reason": "Increasing the red interval replaces yellow and blue on the mapped sphere. The left shading and grayscale strip stay fixed, isolating the lookup.",
       "version": 1,
-      "fingerprint": "01d381fe500c09eeaae3f13344c1a8758005b37aeb6751c7c693a8bbbe5669c7",
+      "fingerprint": "f53ef9f76430aa712d03ef427ab01b374b1b57e213c87c2a282390b920a38622",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Both the lamp and ramp width are identified. The description sequences shadow to light and locates the wider red interval. Keyboard at 320 and 1440 px · Red band 0 to 80, Light angle -75 to 75.",
+      "version": 1,
+      "fingerprint": "546e8b133cca9c899b23076329a54f460d385c1e17cd2535faf845939b4dd77f",
+      "reviewed": "2026-12-30"
     }
   }
 }

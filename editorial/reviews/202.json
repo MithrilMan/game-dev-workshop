@@ -1,6 +1,6 @@
 {
   "id": 202,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At the ring the main sample switches from player at 6 m to wall at 3 m between 49% and 50%. The separate player pass still reads 6 m behind the obstruction.",
       "version": 2,
-      "fingerprint": "327baf1bf2612cb0cc744a50eb04b9d4af5119de288798a5c22675214de63588",
+      "fingerprint": "c4c3e72825aa6f8098d3a56c7c4684d49caee0bb422079da2702ecace3822e56",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Nudging height across the sampled ring changes the main reading at 50% while the player-only pass ignores the wall. The two distances expose the occlusion test.",
       "version": 1,
-      "fingerprint": "42a2ca55b80300007e4b75c71dfdf0cf3db3d17b9c367d001f7f4db31be61aa6",
+      "fingerprint": "94d6fbc3905bee08f7e02dd74af6c1826c471ae82cd6d9cd3b27157ef666f53b",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
       "reason": "A 5.2 m slice reaches the sword in the private buffer while the ordinary pass loses parts of the blade behind the planter. At 1 m only foreground foliage turns gold. In Isolate hidden sections turn orange and the exposed grip stays blue.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "3cf988ed91160bb186d646dc119f0826646e39e389273f0a3dc8a2933810383e",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At a constant slice thickness, 1 m marks foreground leaves gold on the scene side while 5.2 m reveals the selected sword behind them. Each buffer retains its own nearest surface.",
       "version": 1,
-      "fingerprint": "61041dfc94c75e4fd6d017710854d63891a433d7662b964e45b93c537aa8c006",
+      "fingerprint": "2f490d8597d86a21e6e820e320a7ef9e3bf791c48334e7ee893846d54fa198cb",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The divider uses named scene and selected depth buffers. The observation follows the blade as slice depth changes with thickness held fixed. Keyboard at 320 and 1440 px · Slice center 0.2 m to 14 m, Slice thickness 0.05 m to 4 m, Depth tint 0 to 1.",
+      "version": 1,
+      "fingerprint": "87a24403b09852341575a0e267836d00c34393df530253d4c2e1aaee8c786733",
+      "reviewed": "2026-12-30"
     }
   }
 }

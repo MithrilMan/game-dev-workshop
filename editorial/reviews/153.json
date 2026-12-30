@@ -1,6 +1,6 @@
 {
   "id": 153,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "At the midpoint the gold request runs straight along clip 3. At the two extremes clips 1 and 5 light up. Continuous steering and discrete clip selection are separate, with pose cost held constant.",
       "version": 2,
-      "fingerprint": "0ce42bbd708bb6c93148251197eb6febe305a8abdf99aa4c8ef1d71b17c29aa0",
+      "fingerprint": "f391f352d986e7cc910e455e24eb6eed7a968986887254d51958309a896d5459",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "At the shared midpoint the control reads Straight and the selected path reads Clip 3. Steering to either extreme switches clips in steps. The caption holds the pose cost constant.",
       "version": 1,
-      "fingerprint": "4b7713ee846feaa2019effb595e562a313373de3ccf92f800f0c72ec731cce5a",
+      "fingerprint": "1330f4ab2e0433484900f0c829f4c5c6da3e2af75d5e733e24d6bf54eb5f5b36",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "With the default foot preference, the extreme requests select −28° and +29° right-lead clips. At a 16° request the left preference instead selects 0°. Matching weighs both inputs across only five alternatives.",
       "version": 2,
-      "fingerprint": "cdbe77631c8a2e71281056b57f4ab780c70119489116c0f3c64c2b1c81205970",
+      "fingerprint": "b927c285b0639e88639229d9214b1feb21edd1deb2b0491648759f20572eba52",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At a straight request the right-foot preference switches the chosen path from 0° to −28° while the white dots stay vertical. The five-candidate cost trades heading against lead foot.",
       "version": 1,
-      "fingerprint": "bbe63f5ca7411406fb18f510acc24c2f8d100e33e8f4edb5225a38dd30648ab8",
+      "fingerprint": "70b71c29b2bab4d822acd76aba2d9f9ac1ca0b0cf48cb3c222d35492a506028d",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "With the request held straight the selected clip reports the right lead, −28° path and 0.19 cost. Keyboard at 320 and 1440 px · Desired turn -65° to 65°, Lead foot bias -100% to 100%.",
+      "version": 1,
+      "fingerprint": "1054551b4bec2078124f073a4d956c45dc0169c3d4d20ac41af47273ee174ed2",
+      "reviewed": "2026-12-30"
     }
   }
 }

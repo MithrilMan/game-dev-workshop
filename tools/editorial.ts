@@ -1,13 +1,17 @@
 import { readings } from '../src/readings'
 import { sceneAssets } from './scene-assets'
 import { exercises } from '../src/practice/catalog'
-import { special } from '../src/practice/modes'
+import { sharedReport, sharedPath, type SharedLog } from './editorial-shared'
+import { experiment, findExperiment, initial } from '../src/temple/experiments'
+import { guidance } from '../src/temple/guidance'
+import { panels, eventTable } from '../src/labs/audio/panels'
+import { special, articleHash } from '../src/practice/modes'
 import { lessonFor, detailedStage } from '../src/learn/lessons'
 import { paths } from '../src/learning'
 import { samples } from '../src/learn/samples'
 import { gallery, locationFor } from '../src/evolution/scenes'
-import { primaryStudy } from '../src/labs/studies'
-import { lessons, domain } from '../src/labs/registry'
+import { compactStudy, primaryStudy } from '../src/labs/studies'
+import { domain } from '../src/labs/registry'
 import { scenes } from '../src/worlds/lessons'
 import { createHash } from 'node:crypto'
 import { existsSync, readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs'
@@ -31,34 +35,14 @@ const directory = 'editorial/reviews'
 const read = (path: string) => readFileSync(path, 'utf8').replaceAll('\r\n', '\n')
 const sha = (v: unknown) => createHash('sha256').update(JSON.stringify(v)).digest('hex')
 const scriptDigest = (...scripts: string[]) => sha(scripts.map((p) => read('src/' + p)))
-const workshop = sha([
-  scriptDigest(
-    ...readdirSync('src/temple')
-      .sort()
-      .map((f) => 'temple/' + f),
-  ),
-  createHash('sha256').update(readFileSync('public/art/temple.glb')).digest('hex'),
-])
+const templeAsset = sha(readFileSync('public/art/temple.glb'))
+function workshop(id: number) {
+  const key = findExperiment(id)
+  return key ? [key, experiment(key), guidance[id], initial(key, id), templeAsset] : null
+}
 const evolutionCode = new Map(
   gallery.map((place) => {
-    const names = [
-      'comparison',
-      'geometry',
-      'models',
-      'shaders',
-      'sequence',
-      'load',
-      ...(place.key === 'harbor' ? ['renderer'] : ['stage', 'actors']),
-      place.key,
-    ]
-    const sources = scriptDigest(
-      ...names.map((name) => 'evolution/' + name + '.ts'),
-      'evolution/Viewport.tsx',
-      'evolution/CameraBar.tsx',
-      'evolution/Evolution.tsx',
-      'evolution/evolution.css',
-      'temple/Divider.tsx',
-    )
+    const sources = scriptDigest('evolution/' + place.key + '.ts')
     const frames = Array.from({ length: place.layers.length + 1 }, (_, i) =>
       sha(readFileSync('public' + place.frame(i).slice(base.length))),
     )
@@ -69,40 +53,39 @@ const evolutionCode = new Map(
     ]
   }),
 )
-const benchCode = scriptDigest('labs/OrbitBench.tsx', 'labs/studies.ts', 'labs/lessons.css')
-const studyRenderer = scriptDigest('labs/runtime.ts', 'worlds/primitives.ts')
-const implementations = new Map<string, string>()
-function modelDigest(id: number) {
-  const group = domain(id)
-  if (!group)
-    return [
-      primaryStudy(id),
-      benchCode,
-      scenes[id] ? [worldCode, scriptDigest('worlds/' + modules[scenes[id].theme] + '.ts')] : materialCode,
-    ]
-  if (!implementations.has(group)) {
-    const dir = 'labs/' + group + '/'
-    implementations.set(
-      group,
-      scriptDigest(
-        ...readdirSync('src/' + dir)
-          .sort()
-          .filter((f) => /\.(tsx?|css)$/.test(f))
-          .map((f) => dir + f),
-      ),
-    )
-  }
-  if (group === 'foliage')
-    return [lessons[id], scriptDigest('labs/Bench.tsx', 'labs/lessons.css'), implementations.get(group)]
-  return [lessons[id], benchCode, studyRenderer, implementations.get(group)]
+const audioFiles: Record<number, string[]> = {
+  290: ['motor', 'latch', 'slam'],
+  291: ['pulse', 'latch', 'reply'],
+  292: ['motor', 'latch', 'bell'],
+  293: ['pulse', 'drums'],
 }
-const settings = scriptDigest('settings.ts')
-const plateCode = scriptDigest('Diagram.tsx')
-const plateStyle = scriptDigest('illustrations/diagram.css')
+assert.deepEqual(
+  new Set(readdirSync('public/audio')),
+  new Set(
+    Object.values(audioFiles)
+      .flat()
+      .map((x) => x + '.wav'),
+  ),
+)
+function modelDigest(id: number) {
+  const study = compactStudy(id)
+  if (study?.linkKey === 'audio') {
+    const [a, b] = exercises[id]
+    const code =
+      id === 290 || id === 291
+        ? scriptDigest('labs/audio/render.ts', 'labs/audio/Timeline.tsx')
+        : scriptDigest('labs/audio/towerRender.ts', 'labs/audio/towerPlan.ts', 'labs/audio/TowerChart.tsx')
+    return [
+      study,
+      panels[id],
+      code,
+      [a, b].map(([, v]) => eventTable(id, v[0], v[1])),
+      audioFiles[id].map((name) => [name, sha(readFileSync('public/audio/' + name + '.wav'))]),
+    ]
+  }
+  return [study, domain(id), scenes[id] && scriptDigest('worlds/' + modules[scenes[id].theme] + '.ts')]
+}
 const pbrCode = scriptDigest('illustrations/PbrDiagram.tsx', 'illustrations/reflectance.ts')
-const labCode = scriptDigest('Lab.tsx', 'filters.ts', 'simulation.ts')
-const materialCode = scriptDigest('studio.ts', 'MaterialLab.tsx')
-const worldCode = scriptDigest('worlds/stage.ts', 'worlds/primitives.ts', 'MaterialLab.tsx')
 const modules = {
   island: 'landscape',
   waves: 'landscape',
@@ -111,37 +94,7 @@ const modules = {
   relief: 'workbench',
   forge: 'workbench',
 }
-const articleCode = scriptDigest(
-  'App.tsx',
-  'Article.tsx',
-  'Listing.tsx',
-  'Navigation.tsx',
-  'header.css',
-  'styles.css',
-  'agents.css',
-  'Offline.tsx',
-  'offline.css',
-  'learn.css',
-  'labs/Illustration.tsx',
-)
-const pathCode = scriptDigest(
-  'Learn.tsx',
-  'PathCards.tsx',
-  'learn.css',
-  'learn/workshop.css',
-  'learn/Finale.tsx',
-  'learn/GuidedLab.tsx',
-  'learn/presets.ts',
-)
 const badgeCode = scriptDigest('learn/BadgeLab.tsx', 'learn/medallion.ts')
-const practiceCode = scriptDigest(
-  'practice/Example.tsx',
-  'practice/practice.css',
-  'practice/modes.ts',
-  'labs/StudioHome.tsx',
-  'learn/GuidedLab.tsx',
-  'learn/workshop.css',
-)
 function pathDigest(id: number) {
   return paths.flatMap(({ stages, ...course }) =>
     stages
@@ -151,10 +104,8 @@ function pathDigest(id: number) {
         { ...course, url: course.slug },
         stages.map((s) => s.id),
         stage,
-        settings,
-        pathCode,
         sha(readFileSync('public/learn/' + id + '.webp')),
-        samples[id] ? [badgeCode, samples[id]] : primaryStudy(id) ? modelDigest(id) : workshop,
+        samples[id] ? [badgeCode, samples[id]] : primaryStudy(id) ? modelDigest(id) : workshop(id),
       ]),
   )
 }
@@ -184,7 +135,7 @@ const filename = (id: number) => directory + '/' + id + '.json'
 const [mode, key, aspect, judgment, reason] = process.argv.slice(2)
 const pending = new Map<number, Map<string, Pick<Decision, 'status' | 'reason'>>>()
 const writes = new Map<string, RecordFile>()
-if (mode) {
+if (mode && mode !== 'shared') {
   assert.ok(
     mode === 'record' || mode === 'import',
     'Use record <id> <criterion> <status> <reason> or import <file.json>',
@@ -242,38 +193,35 @@ function report(t: Term) {
         [0, 25, 50, 76, 100].map((v) => [drawing(id, true, v), drawing(id, false, v)]),
       ])
     : null
+  const model = facts.study ? modelDigest(id) : null
+  const pass = facts.engineLab ? workshop(id) : null
+  const [a, b] = id === 35 ? lessonFor(id).cues : exercises[id]
   const inputs: Record<string, unknown> = {
     practice: [
       exercises[id],
-      practiceCode,
-      settings,
+      [articleHash(id, a), articleHash(id, b)],
       special[id]
         ? id === 35
           ? [badgeCode, lessonFor(35).cues, special[id], sha(readFileSync('public/learn/35.webp'))]
           : [special[id], scriptDigest('practice/StyleStudy.tsx')]
-        : facts.engineLab
-          ? workshop
-          : modelDigest(id),
+        : (pass ?? model),
     ],
     prose: [t.title, t.aliases, t.intro, t.guide, t.chapters, t.use, t.limit, t.related],
     references: [readings(t), video[id]],
-    drawing: p ? [plateCode, plateStyle, diagram] : null,
-    model: facts.study ? modelDigest(id) : null,
-    workshop: facts.engineLab ? workshop : null,
+    drawing: diagram,
+    model,
+    workshop: pass,
     pathLesson: facts.learning ? pathDigest(id) : null,
     scene: facts.evolution ? evolutionCode.get(locationFor(id)!.key) : null,
-    presentation: [articleCode, benchCode, practiceCode],
+    presentation: [facts.primaryExample, special[id], model, pass],
     art: [image, t.study],
     behavior: facts.interactive
       ? [
-          settings,
-          ...(domain(id) === 'foliage' ? [modelDigest(id)] : []),
-          p?.control ? [plateCode, diagram] : null,
-          facts.lab ? [demos[id], labCode, renders] : null,
-          facts.materialLab ? [surfaces[id], materialCode] : null,
-          ...(scenes[id]
-            ? [[scenes[id], worldCode, scriptDigest('worlds/' + modules[scenes[id].theme] + '.ts')]]
-            : []),
+          facts.primaryExample === 'audio' || domain(id) === 'foliage' ? model : null,
+          p?.control ? diagram : null,
+          facts.lab ? [demos[id], renders] : null,
+          facts.materialLab ? surfaces[id] : null,
+          scenes[id] ? modelDigest(id) : null,
         ]
       : null,
   }
@@ -357,11 +305,16 @@ function report(t: Term) {
 }
 function generateReport() {
   const rows = entries.map(report)
+  const log: SharedLog = JSON.parse(read(sharedPath))
+  const shared = sharedReport(rows, log, mode === 'shared' ? process.argv.slice(3) : undefined)
+  if (mode === 'shared') writeFileSync(sharedPath, JSON.stringify(log, null, 2) + '\n')
   for (const [file, record] of writes) writeFileSync(file, JSON.stringify(record, null, 2) + '\n')
   // Keep each entry on its own line so unrelated editorial changes merge cleanly.
   const data =
     '{"rubric":' +
     JSON.stringify(rubric) +
+    ',"shared":' +
+    JSON.stringify(shared) +
     ',"rows":[\n' +
     rows.map((row) => JSON.stringify(row)).join(',\n') +
     '\n]}\n'
@@ -381,6 +334,14 @@ function generateReport() {
       rows.filter((t) => t.backlog.length === 0).length +
       ' with no open checks',
   )
+  const open = shared.filter((item) => !['baseline', 'verified'].includes(item.status))
+  console.log(
+    rows.flatMap((r) => r.review).filter((r) => r.status === 'stale').length +
+      ' stale entry checks · ' +
+      open.length +
+      ' open shared checks',
+  )
+  for (const item of open) console.log(item.key, item.status, item.changed.join(', '))
   console.log('Open editorial/index.html or read editorial/coverage.json')
 }
 generateReport()

@@ -1,6 +1,6 @@
 {
   "id": 168,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At zero rotation every fragment exposes a gold facet. At the default angle only some remain and at 180 degrees none do. The sprite faces and the marked spawn layout stay fixed.",
       "version": 2,
-      "fingerprint": "80494c55c3788d7168fed91402dff1e50294649d247768e017164ed37c9fec25",
+      "fingerprint": "8eb97d135657f0a3e9fad407afeaf3be2cd5a2e206f7bad8493bff68d496c82c",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Flight time changes positions and orientations of the same 65 solid shards. Rotation shows the spread along the third axis without restarting the burst.",
       "version": 1,
-      "fingerprint": "11989a0527341d264e2fc7f5d480b6f0cca5072d98f805c11bbe82e8d2c95324",
+      "fingerprint": "422f6932887b51db5c7981972a9b4e5d4679dc2e97b10879f1192e190f521027",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At launch the shards occupy a tight point. Scrubbing fans them out into visibly different tumbling facets. The back view reveals the depth of the burst. Trajectories are analytic.",
       "version": 2,
-      "fingerprint": "bfe6606fba2ac0f4fd1712dc12ff1b09f9965f3532e70a5bb9f763a93cb408c3",
+      "fingerprint": "8627aa8abed4d127db38798072cf907bdf471ed7a5e663a221ace7cfd9855659",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The same 65 shards spread from a tight launch cluster into a fan at 72% of flight. Differently oriented triangular faces remain legible at the fixed 25° view.",
       "version": 1,
-      "fingerprint": "071ea89731c24ee844e6a2a6c2c5f0ba62a2601884438037c18b7771ee237791",
+      "fingerprint": "d2069d1e83a3f67510eb593e9017735a076d89bcb5f5b06b782493716e796b60",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Flight progress reaches 72% with 65 solid shards. The note links separation to elapsed flight at fixed view. Keyboard at 320 and 1440 px · Flight time 0% to 100%, View angle -180° to 180°.",
+      "version": 1,
+      "fingerprint": "8e3d73a3ccac994572edf82e39ed10b3c1b1a925db58d186b8734cf3b1321680",
+      "reviewed": "2026-12-30"
     }
   }
 }

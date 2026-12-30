@@ -1,6 +1,6 @@
 {
   "id": 189,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The selected violet plane moves from bottom to top. Its cyan area expands at intermediate slices before returning to a smaller cap, matching the enlarged cross-section.",
       "version": 2,
-      "fingerprint": "90f711a01665668aa793ae57ba2f627fdad6c4bb6744771ac638608a0dfd2da8",
+      "fingerprint": "dab381b478b6c11b7d5fc166ef5d17b5d7f9656224af847f91b529d56adff1ef",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "The six slice stops move a single plane through the stack. The large preview grows then contracts, showing discrete depth selection instead of a uniform change in object size.",
       "version": 1,
-      "fingerprint": "6f0205ae2ab2e89acec0d68bb333a44e8fbc0141484eb3ffb72b544c3866f8b0",
+      "fingerprint": "2b78ba59011ce2fada1c37e088b46a75e69f5a0bf6997bf5f5a99235ad69ff3c",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The default section outlines both lobes. Layer zero and 31 leave faint patches on opposite sides of the cube. Lowering threshold expands the contour and raising it removes the line. The view samples one layer at a time.",
       "version": 2,
-      "fingerprint": "8fb3254c8255e02089efb8942c26d8f327b1498eb60a802f56d7d8b03b93e496",
+      "fingerprint": "982d064849990b3d4ed6387b6d8ddb9fc098ed16bd7213188c1d9c900dc29a0e",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At fixed 30% threshold the outlined density patch moves down and right between layers 0 and 31. The in-box plane and enlarged view show the same section at each depth.",
       "version": 1,
-      "fingerprint": "6503d3ec9caf781b3a2f063aa107980ec7d03eeee0d90ab272ab60ea9bbff83a",
+      "fingerprint": "f3ed6267e45ef13dd6fc0fb97b090d908bb11d80f77bf3afaa7097e67ef2eedd",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The output identifies index 31 as the last of 32 slices and gives the full 32,768 voxel count. Keyboard at 320 and 1440 px · Slice index 0 / 31 to 31 / 31, Density threshold 5% to 95%.",
+      "version": 1,
+      "fingerprint": "50a191c19f6ac3afc0778b258c4a6c4e2200b7a2ef92a52c082f28b30f83073d",
+      "reviewed": "2026-12-30"
     }
   }
 }

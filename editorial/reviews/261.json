@@ -1,6 +1,6 @@
 {
   "id": 261,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The hard staircase and the colored accent provide two edge types. Softening the steps also weakens fine contrast, exposing a visible cost of the simplified image filter.",
       "version": 2,
-      "fingerprint": "ac70517be5fa65ff66da2a72d85c9a91459485673e0b9c7eb323d4fb5009759a",
+      "fingerprint": "cc7ff721e6f6877065a981ae96b71e2ea46f3e4e5ad8d2093f61aba5cf9b84ea",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Increasing the blend softens both staircase and thin accent. The caption flags the exaggerated loss of fine detail in this edge-filter example.",
       "version": 1,
-      "fingerprint": "693bf52936fe34e10b7f7d605d899b1ae1b546b3ab80adcf1de28ef4f98c55ba",
+      "fingerprint": "a4e67e5b0a16aeaed6071a149d0702196ea5b05e1163094393f85597be623eda",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "A low threshold and strong blend soften the right staircase and its thin accent. Maximum threshold or zero strength restores the hard left pattern. Immediate horizontal and vertical neighbors supply the contrast estimate.",
       "version": 2,
-      "fingerprint": "825c94fe732394d4cff04c93f0c22f9bc730a4f2aac4e15b814066ad2a61fa90",
+      "fingerprint": "d36c38420a483fe75a1fcabe28ad756558e427ed648d23d07d971db31700fc38",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At full blend the strict threshold leaves identical stair steps. A lower threshold softens the cyan accent along the right stripe without changing the source.",
       "version": 1,
-      "fingerprint": "a7ec6e7a8e923f76de6dd908ba0940977044a6307263bff88874ad59bba7c65a",
+      "fingerprint": "309081bc559a6b04e2b612bd0fda219a2aa1857116bf2c9c44ed4592f806ec65",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The sensitive setting explicitly states that contrast over 8% qualifies for blending and identifies the unchanged wing as reference. Keyboard at 320 and 1440 px · Contrast threshold 0% to 100%, Blend strength 0% to 100%.",
+      "version": 1,
+      "fingerprint": "43e7acf24ada60da1b7494f1d578b9b39590ef66e2f9f8b23b5172fb55528e5b",
+      "reviewed": "2026-12-30"
     }
   }
 }

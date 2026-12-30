@@ -1,6 +1,6 @@
 {
   "id": 242,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "A narrow rune stays crisp at the center as its soft halo expands. At zero the two views coincide, establishing the source of the spread.",
       "version": 2,
-      "fingerprint": "6b16f77a411b47cf8c28e6e27d8bced2a84ee2b3430db5f94f9a96d94ce0c3a5",
+      "fingerprint": "92ee6fede29a4965e4c1c6158ef9fa741a793ff58dfdc2806d57c247a56942cc",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Spread changes the radius of the glow around an unchanged stroke. Taking it back to zero demonstrates the contribution of the blurred layer alone.",
       "version": 1,
-      "fingerprint": "4a2a105b445c0fa4e055bc034e150d9483ceac44a3ab0138fc51073173cb11e9",
+      "fingerprint": "d585666a3481bfdfbaaa2acc63e18911706981a9051f3064eba91b830e925319",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "At zero threshold the full temple fed the glow. At 1.1 the masonry vanished from Isolate while the cyan gem remained. With gain at zero the halo disappeared but the gem stayed bright. Spread changed the halo footprint.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "a721e0e70e6af8704e94b064ef7054b35217a663bef025c0e63b6250a9358768",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With emission held, stage 10 softens the boundary between the cabin panes and the dark roof. Removal preserves the bright rectangles but contracts the halo around the floats. The two blur passes operate on reduced display values.",
       "version": 1,
-      "fingerprint": "299b396c15a8730aa3464204270a4261ad282f1f1d78de525a69e1562805c751",
+      "fingerprint": "48d3f38c4609e286695e4022aa7fbf947c69ecd8d549431a6f100a3a242008ed",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At threshold 1.1 the gem remains bright with no added glow. Gain six spreads cyan over its border and along the blade at the same radius.",
       "version": 1,
-      "fingerprint": "935edffc47fb4dfd5d74e5c0f73247e2fdb6914915e24cb2b7ac5cccf1a7d001",
+      "fingerprint": "d5234f77c337fd242cb3870eca52f9e5ff34f9e87089e1f62165323b53322736",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The caption separates persistent gem emission from halo gain rising to six at unchanged threshold and spread. Keyboard at 320 and 1440 px · Threshold 0 to 4, Spread 1 px to 32 px, Gain 0× to 9×.",
+      "version": 1,
+      "fingerprint": "394764238dca7ee7a95f5bf5c87392e15f58e2a54d00321773e17a7896dcfee9",
+      "reviewed": "2026-12-30"
     }
   }
 }

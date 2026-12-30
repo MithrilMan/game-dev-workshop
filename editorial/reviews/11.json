@@ -1,6 +1,6 @@
 {
   "id": 11,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The second crate has grain even with wear at zero. Pale chips spread from the corners along both edges while the outer profile and diagonal braces hold their shape.",
       "version": 2,
-      "fingerprint": "cd76a770fbe78519e7957325e9284edc461846a6ddb0ed5082eb960fc95c14d6",
+      "fingerprint": "83d7c5900c215ec7f283bd1f7782880d8e286956a0f1cf61dce729e97047807b",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Removing every corner mark leaves the grain in place. Adding up to 18 marks per corner tests how much wear can be implied with paint alone.",
       "version": 1,
-      "fingerprint": "0412f208b6697998475cce8a82dfa7074dbfb9af4c258ebc213359bea36da957",
+      "fingerprint": "7b6cd0be64ca5fc9b4cfefb775b7eea6aa6a97759aec5a2df39ae9aa0216bd9f",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Zero wear leaves wood grain. Full wear adds paired pale and dark strokes. Reversing the key light darkens the front and brightens the side without moving the marks on the UVs. The brushwork is generated.",
       "version": 2,
-      "fingerprint": "ae2a79e84ec50d9c165c002e30f130307a8d0cfcacd138b125acb6355337a5ac",
+      "fingerprint": "fe3a685eea69805b108a4f17981ba707f858545f9648cdf2188633296bc21263",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Thin pale chips appear along the planks next to the vertical strap. The chest shape and overall lighting gradient remain unchanged.",
       "version": 1,
-      "fingerprint": "7ebb7a14fe8e4fa04488b1a68101206393789d7a6c1c6250a8892a4f6655d844",
+      "fingerprint": "a4b14866bac9255dff104fe96ad4892bafd12bd094632e695949b00a28b454bb",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The readout separates brush marks per plank from lamp angle. The top board beside the strap is the reference for wear. Keyboard at 320 and 1440 px · Worn edges 0% to 100%, Key light -70° to 70°.",
+      "version": 1,
+      "fingerprint": "e919071c6a191012e8d879c4beee4dfd49361d6d847ef4fdd4665dc29e011738",
+      "reviewed": "2026-12-30"
     }
   }
 }

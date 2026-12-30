@@ -1,6 +1,6 @@
 {
   "id": 157,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The aim and travel arrows start parallel. At 85 degrees the cyan footprints turn with travel while the gold aim and shoulder bar keep their original orientation.",
       "version": 2,
-      "fingerprint": "07a3f85dc2854b251cd23bf64883f3b3a356355e01845ba2c1b215f111f19758",
+      "fingerprint": "8356583f04330531299cc1cbc51ccb92d3dbeda4cee3190a4ecda36c90c59493",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "At zero degrees travel and aim agree. Turning travel almost sideways changes the foot direction independently of the upper body, a visible split in this overhead pose.",
       "version": 1,
-      "fingerprint": "c29745ba2f2b4211597ec83be5849a28ca1ba7f5149b3771e7f91e929ecc5423",
+      "fingerprint": "d8a8d681f880f181e6aaffc0bcc79635778c47bbe265b450a77a24f738b0e6be",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The amber footprints turn to opposite sides at the two travel limits. At 37° travel, uncorrected aim follows the lower body and full counterturn restores the straight dotted heading. This pose has no foot constraints.",
       "version": 2,
-      "fingerprint": "66c8e4a43b70bf7e4a39b790ac914303c9f0fe31f241da38011bdd72e68bfa5e",
+      "fingerprint": "46f51eac6fc429c442f83fe2236f16c9dc37fca43937fd0b204594dcb5cc3dc9",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At 60° of travel, full compensation aligns the cyan arrow with the straight guide while the footprints stay turned. Half compensation would leave 30° in this pose.",
       "version": 1,
-      "fingerprint": "87bdc8f4bfaf5015728c454088e5508959c7026d7aa36684028a125e1452a05a",
+      "fingerprint": "c6caaf744b670f6d9ac16e28286a7629e1f25c35f1940974a7f761f24e718e2f",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Full counterturn restores zero aim drift while travel stays at 60°. The observation distinguishes spine compensation from moving the tracks. Keyboard at 320 and 1440 px · Travel angle -60° to 60°, Counterturn 0% to 100%.",
+      "version": 1,
+      "fingerprint": "d370fc7a88b6d752d95f4c2868eb033eae9ccd54043c40df0fe63af5622c0d60",
+      "reviewed": "2026-12-30"
     }
   }
 }

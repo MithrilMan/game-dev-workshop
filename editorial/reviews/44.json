@@ -1,6 +1,6 @@
 {
   "id": 44,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The five broad bands align across both panels at all settings. The small woven checks strengthen inside the same bands, preserving the large pattern.",
       "version": 2,
-      "fingerprint": "3c26dd996d449ae43117c136d48fc8ae42191e5f9701057d2b84f59f4b06f801",
+      "fingerprint": "0f3d5617c84602cd8ff3fb9b354bfb227d5899be065ae3a52a38ca74c57d8224",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Thread weight zero removes the checks entirely. The high-contrast weave reappears across several bands without moving any of the vertical boundaries.",
       "version": 1,
-      "fingerprint": "8cb08165e844a668ac66d3f57542ce982e1791d0a064ced71c4c810c5b09e93d",
+      "fingerprint": "e78622bb692fe748e87289f944beef732a28b7d4bf6e71521a725d0f297f3519",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At zero contrast the fine weave disappears. Four to 40 repeats change the crossing size while the large red diamond and gold lines stay put. This modulates surface color without modeling actual fibers.",
       "version": 2,
-      "fingerprint": "dd01cb1e1972241f67a1447ff8f0192219216e5c06037465426ec48354db0302",
+      "fingerprint": "eb55dd0f32ef25132d1a24aff25b4522602cab26d8535bba10fe338219c5e99d",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Thread-scale marks appear within and outside the large red diamond while its gold trim stays aligned. The study distinguishes weave detail from a change of print scale.",
       "version": 1,
-      "fingerprint": "53b2753e570c1f445c7f527ffbee91441fcc5a1a48e59e97f7e1797a270e3436",
+      "fingerprint": "374e471bf35f2cf0670cd758e0c55c5bed27f42784fb68965778e22ab8ea3bcc",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The diamond provides a fixed reference for the finer crossed threads. Weave density was reported as 18 repeats per cloth height. Keyboard at 320 and 1440 px · Thread contrast 0% to 100%, Weave repeats 4 to 40.",
+      "version": 1,
+      "fingerprint": "f65124db46289503bc706c875f97828a2e13f3a8207c95b9ef5ec88777d5f79f",
+      "reviewed": "2026-12-30"
     }
   }
 }

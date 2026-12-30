@@ -1,31 +1,40 @@
 import { useEffect, useRef, useState } from 'react'
 type Range = readonly [number, number, number]
+type Partner = { key: string; ranges: Range[] }
+
+function read(hash: URLSearchParams, key: string, ranges: Range[]) {
+  if (!hash.has(key)) return ranges.map(([, , v]) => v)
+  const raw = hash.get(key)!.split(',')
+  if (raw.length !== ranges.length || hash.getAll(key).length !== 1) return
+  const values = raw.map(Number)
+  if (
+    values.every(
+      (v, i) => raw[i].trim() !== '' && Number.isInteger(v) && v >= ranges[i][0] && v <= ranges[i][1],
+    )
+  )
+    return values
+}
+
 // Only named, bounded numeric values are ever imported from or exported to a link.
-export function useSettings(key: string, ranges: Range[]) {
+export function useSettings(key: string, ranges: Range[], partner?: Partner) {
   const defaults = ranges.map(([, , v]) => v)
   const [values, set] = useState(defaults)
-  const initial = useRef(ranges)
+  const initial = useRef({ ranges, partner })
   useEffect(() => {
     function restore() {
       const hash = new URLSearchParams(location.hash.slice(1))
-      const incoming = hash.get(key)?.split(',')
-      if (!incoming) {
-        if (!location.hash || ['lab', 'surface', 'diagram', 'scene'].some((k) => hash.has(k)))
-          set(initial.current.map(([, , v]) => v))
-        return
-      }
-      if (incoming.length !== initial.current.length) return
-      const next = incoming.map(Number)
-      if (
-        next.every(
-          (v, i) =>
-            incoming[i].trim() !== '' &&
-            Number.isInteger(v) &&
-            v >= initial.current[i][0] &&
-            v <= initial.current[i][1],
-        )
+      const { ranges, partner } = initial.current
+      // A shared study omits groups at their defaults. Accept or reject the pair together.
+      if (partner && (hash.has(key) || hash.has(partner.key))) {
+        if (!read(hash, partner.key, partner.ranges)) return
+      } else if (
+        !hash.has(key) &&
+        location.hash &&
+        !['lab', 'surface', 'diagram', 'scene'].some((k) => hash.has(k))
       )
-        set(next)
+        return
+      const next = read(hash, key, ranges)
+      if (next) set(next)
     }
     if (location.hash) restore()
     window.addEventListener('hashchange', restore)

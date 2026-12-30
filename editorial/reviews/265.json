@@ -1,6 +1,6 @@
 {
   "id": 265,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The amber history antenna meets the current cyan one at 6.5 px of motion and overshoots it at 9 px. The adjacent network block identifies where those inputs would be used.",
       "version": 2,
-      "fingerprint": "f6a9e8ba3140013917ac79caad7e043552a5cf3a791e478b92e2cb87b255576e",
+      "fingerprint": "b97a54e7f6d8af50b69f4e24b42a3d279cae48bcba9b289d68c02f57c2f9ab2f",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "The estimate can undershoot, align at 6.5 px, then overshoot the antenna. The alignment readout tests motion input quality before network inference.",
       "version": 1,
-      "fingerprint": "3bb97c4e42f9f3fb1f56480c7453f67a6fe47105cd2aac819254e87bd882fa5f",
+      "fingerprint": "d327ece69b313307ecb37a1aeaea9cd73f88a3cf339a36b039e3f7ed7a46758b",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "The sun and car are blocky at 24 columns and much clearer at 150. Motion error zero aligns both crops, while full error splits the right car even with the current reference unchanged. No DLSS inference occurs.",
       "version": 2,
-      "fingerprint": "20e4995ed707f0ecd3c7b4ef7b630de062edbd83c8f0f3e447bb86299d8704a0",
+      "fingerprint": "363b4ba4328b3f0516ba691b0f28f2911a5e634b6815c7adf2294fd016014be1",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "With 120 source columns, the right bumper splits under motion error while the left car stays sharp. This deliberately misregistered blend tests an input failure only.",
       "version": 1,
-      "fingerprint": "d417525fabb6a3e10f299f1b3e8a2456ab60ae300eafa2787a5f95eda4f19cf2",
+      "fingerprint": "6583a6ac3f92f80b704edaa00a6853934ce9ac760a51acf3a181bc69ba9aef58",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The bumper is a fixed reference for the history offset. The output reports 22.4 source pixels of motion error. Keyboard at 320 and 1440 px · Source width 24 to 150, Motion-vector error 0% to 100%.",
+      "version": 1,
+      "fingerprint": "306ddaa45ba32dc7b191293bdabef3cc8ffb3ed3cf9d321148b23637988401ea",
+      "reviewed": "2026-12-30"
     }
   }
 }

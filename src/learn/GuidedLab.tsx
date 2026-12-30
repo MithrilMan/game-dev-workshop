@@ -1,6 +1,7 @@
 import { base } from '../catalog'
-import { useState, useRef, useEffect } from 'react'
+import { useState, useEffect } from 'react'
 import { Link2 } from 'lucide-react'
+import { useLessonPanel } from '../labs/useLessonPanel'
 import { Bench } from '../labs/Bench'
 import { presetHash } from './presets'
 import { Studio } from '../temple/Studio'
@@ -14,14 +15,11 @@ export function GuidedLab({ stage, notify }: { stage: Lesson; notify: (message: 
   const { id, cues } = stage
   const key = findExperiment(id)
 
-  const lab = useRef<HTMLDivElement>(null)
+  const lab = useLessonPanel()
   const [selected, select] = useState<Cue>()
   const [recorded, fail] = useState(false)
   useEffect(() => {
     const el = lab.current!
-    const resize = new ResizeObserver(() => el.style.setProperty('--labHeight', el.offsetHeight + 'px'))
-    resize.observe(el)
-
     const unavailable = () => fail(true)
     const sync = () => select(cues.find((c) => presetHash(id, c) === location.hash))
     sync()
@@ -30,7 +28,6 @@ export function GuidedLab({ stage, notify }: { stage: Lesson; notify: (message: 
     el.addEventListener('webglcontextlost', unavailable, true)
     window.addEventListener('hashchange', sync)
     return () => {
-      resize.disconnect()
       el.removeEventListener('webglcontextcreationerror', unavailable, true)
       el.removeEventListener('webglcontextlost', unavailable, true)
       window.removeEventListener('hashchange', sync)

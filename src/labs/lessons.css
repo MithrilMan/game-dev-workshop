@@ -109,14 +109,20 @@
   padding: 22px;
   text-align: center;
 }
-.glassTools {
-  position: absolute;
-  bottom: 10px;
-  right: 10px;
+.benchBar {
   display: flex;
-  background: #070a15bb;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+.benchBar .benchReadout {
+  border-bottom: 0;
+}
+.glassTools {
+  display: flex;
+  margin: 4px 10px 4px 0;
+  background: var(--dim);
   border-radius: 10px;
-  color: white;
 }
 .glassTools button {
   padding: 8px;
@@ -342,12 +348,9 @@
     grid-template-columns: minmax(0, 1.24fr) minmax(0, 1fr);
     gap: clamp(26px, 2.4vw, 48px);
   }
-  .lessonPlay {
+  .articlePractice[data-fits]:not(:has(.expanded, dialog[open])) {
     position: sticky;
     top: calc(var(--bar) + 10px);
-  }
-  .lessonPlay:has(.expanded) {
-    position: static;
   }
   .reading .prose p {
     font-size: 15.5px;
@@ -490,13 +493,6 @@
     font-size: 12px;
   }
 }
-@media (min-width: 1240px) {
-  .lessonPlay:not(:has(.expanded)) {
-    scrollbar-width: thin;
-    max-height: calc(100dvh - var(--bar) - 16px);
-    overflow: auto;
-  }
-}
 .labPicker,
 .labPicker label,
 .labPicker div,
@@ -627,12 +623,6 @@
   .visualPair dialog .diagram .controls {
     position: sticky;
     bottom: 0;
-  }
-}
-@media (min-width: 1240px) {
-  .lessonPlay:has(.expanded) {
-    overflow: visible;
-    max-height: none;
   }
 }
 .inlineStudio .toolrow button:focus-visible,

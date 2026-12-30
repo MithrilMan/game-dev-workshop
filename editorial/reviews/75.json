@@ -1,6 +1,6 @@
 {
   "id": 75,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The first highlighted pages are 0, 7, 15 and 20. The last set is 5, 6, 14 and 19. Both requests map to the same four cache slots, with loading latency explicitly excluded.",
       "version": 2,
-      "fingerprint": "730d804db2eb3dc7d28b81fc6d8d58054b6681da389f9ae76f87ba3360cd46e9",
+      "fingerprint": "1b9b0295fa8831829079c83ec38b88476e8141b90c7f48d29d0dd6b7ade287bf",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "The six request sets change the page identifiers in four fixed slots. The caption excludes loading time, so each abrupt replacement reads as a residency snapshot.",
       "version": 1,
-      "fingerprint": "84d2159e7872cdd55dd97fe891b371b667ed65960b5e4b932a33f67899fa97d6",
+      "fingerprint": "9c8bfe4823966aaf54739b9116cb253872cece4b139af42fc572c07bd1c01648",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Moving the request window changes the numbered slots. At column 3 one resident slot keeps page 10, and four restore 10, 11, 17 and 18. Missing tiles show flat color. A static CPU model omits streaming latency.",
       "version": 2,
-      "fingerprint": "5f5bd89dfaaacaca43f815812a0e9ee5180fe93da90618e0c241fac1bbc448c2",
+      "fingerprint": "77eeedb727725bc4fbeb80ef63989968f3017dec0e4d82c5b489e4f12efcb302",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At column 3 the same four requests initially showed only 10, then 10, 11, 17 and 18. The question separates page demand from residency. Flat missing tiles omit streaming time.",
       "version": 1,
-      "fingerprint": "e16be71e61df0e21e8201aacb56c061fa996188a30fd8944473f357b5ffb69dd",
+      "fingerprint": "3d538893adcd346c3ad380babf6f5a1b85b0a51b1c70fe7c91fb4e7bfa7a2d66",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The four-page result enumerates resident page IDs 10, 11, 17 and 18 and reports zero missing pages. Keyboard at 320 and 1440 px · Page column 1 to 6, Resident pages 1 to 4.",
+      "version": 1,
+      "fingerprint": "8d5227c92d2e93366bd9f0c2ce4817bc7c001bdc60f65ea23e1d0686e694b873",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -3,7 +3,7 @@
 ## Edit an entry
 
 1. Find its stable ID in `content/topics.json`. The English name determines the slug. The optional search field and legacy routes support earlier bookmarks and searches. Keep existing public paths stable. Use the next unused integer when adding a term to any topic. ID order controls previous and next links. Do not assign a legacy route to a new topic.
-2. Update the matching line in `content/art.txt`, `world.txt`, `lighting.txt`, `effects.txt` or `pipeline.txt`. The pipe-separated fields are ID, comma-separated aliases, introduction, example, limitation, space-separated related IDs and explanation. Keep each entry on one line. The catalog generator validates identity and related links. Add the substantive lesson in `content/chapters/<slug>.md`. Use plain text with level-two headings and blank lines between paragraphs. The same content feeds the HTML and term JSON. Inline Markdown, scripts and HTML are not interpreted.
+2. Update the matching line in `content/art.txt`, `world.txt`, `lighting.txt`, `effects.txt`, `pipeline.txt` or `audio.txt`. The pipe-separated fields are ID, comma-separated aliases, introduction, example, limitation, space-separated related IDs and explanation. Keep each entry on one line. The catalog generator validates identity and related links. Add the substantive lesson in `content/chapters/<slug>.md`. Use plain text with level-two headings and blank lines between paragraphs. The same content feeds the HTML and term JSON. Inline Markdown, scripts and HTML are not interpreted.
 3. Link a reading in `content/sources.json`. Use a direct public HTTPS link, publisher or author, recognizable title and the relevant IDs. Explain the exact evidence and any version limits in your pull request. Confirm that redirects still lead to the intended work. Supply at least two distinct sources and two lesson sections per entry. The required `guide` string on a reading identifies the useful section or experiment for all linked entries.
 4. Illustrate the distinction in the relevant module under `src/illustrations/`. The paired views take a normalized parameter. Only authored geometry and static text belong in the SVG builder. Never interpolate issue content, query strings or other untrusted text. Interactive scenes live in `src/Lab.tsx` and `src/demos.ts`. The original material and scene studies use `src/surfaces.ts` and `src/worlds/lessons.ts`. Verify both controls at their extremes, keyboard reset and a round trip through Copy link. Keep the text and illustration useful without WebGL.
 5. Add any supporting WebP study to `public/studies/` under its numeric ID. Provide a visual description in a studies JSON file and credit the asset in `public/credits.txt`. Strip metadata. Keep source captures and drafts outside version control.
@@ -34,6 +34,10 @@ The home page, `/learn/`, course overviews and individual steps use the same rec
 ## Inline examples
 
 Every term opens with a working example in `#playground`. The top-level build checks this contract. On wide screens the experiment stays beside the reading column. At smaller sizes the article stacks and provides a shortcut back to the controls. Keep the written explanation and diagram available with WebGL disabled. To check a deep link, change the controls, copy the article link and open it in a fresh tab. Also try `/studio/#lesson=221` and follow the link back to the article.
+
+Use the shared `Example` (article and studio) and `GuidedLab` (Learn) templates. Both use `useLessonPanel` to pin the experiment only when it fits below the header. Check a short window and expand any details. The document should scroll all the way through the controls without a second scrollbar. Keep zoom tools outside the image.
+
+For orbit studies, `model` and `orbit` describe one setup. Either group may be omitted at its defaults. In Channel Packing, follow `#orbit=4,0,100` after selecting Metalness. Expect a diagonal roughness stripe at 58%. Then follow `#model=3,60`. Expect nine dots at the default camera and the Metalness button pressed. Compare with fresh loads, Back and Forward. Changing a separate diagram must leave the selected setup intact.
 
 Use `src/labs/registry.ts` to find the domain for a new study. Declare two bounded axes, an observation and a method in the domain's `index.ts`. Implement the matching ID in its `render.ts` or a dedicated module. Only the selected domain renderer is loaded. The runtime rebuilds the scene on parameter changes, reuses it for camera changes and owns resource disposal. Make a prediction the reader can test. Label simplified vendor and engine examples as models of specific behavior. Check for meaningful pixel differences at both extremes, then judge the actual result. A changed image alone says nothing about accuracy.
 
@@ -84,10 +88,26 @@ The command creates or updates just that decision under `editorial/reviews/112.j
 
 - **Absent** means a required format is missing. **Unreviewed** means applicable with no decision yet.
 - **Verified**, **needs-work** and **deferred** are explicit judgments. Only verified closes that check.
-- **Stale** means a dependency changed. Inspect the old evidence and the change before recording a fresh decision. Some dependencies are shared, so changing a renderer can reopen multiple reviews.
+- **Stale** means a watched input changed. Inspect the old evidence and the change before recording a fresh decision.
 - **Migrate** means the file schema or criterion version differs. Retired criteria also appear in the backlog until their records are reconciled.
 
 Add a criterion in `editorial/rubric.json` with a positive version, a question, optional boolean coverage prerequisite and watched inputs from `tools/editorial.ts`. A new criterion immediately appears on applicable rows. Bump its version when the definition changes. Existing decisions need reassessment. For a structural change, bump the schema, implement a conversion that preserves old evidence and verify it on a copy before updating sidecars. Do not copy an old pass into a different criterion. Keep repository-safe records under version control and exclude work files, reviewer identities and local details.
+
+### Shared components
+
+Read both `rows[].backlog` and the top-level `shared` array. The entry queue tracks what the lesson teaches, including its text, diagram output, exercise, control definitions, preset URLs and relevant media. The component queue tracks shared templates, controls and rendering code. A change to `src/labs/lessons.css` opens one `practice` component check. A changed preset value still reopens the corresponding entry comparison. Both queues can have work at once.
+
+Each component lists its stable key, status, changed paths and potentially affected IDs. In the HTML report, use **Filter to** to narrow the list. Review the diff before selecting examples. For layout, inspect short and tall panels, keyboard operation, expanded details, mobile and desktop. For rendering code, trace changed branches to the lessons that actually use them. Compare their signals and limits. Record individual decisions for changed teaching outcomes and keep unresolved impact open. A component decision never changes an entry decision.
+
+After checking one component, run the following command with the actual key, outcome and evidence.
+
+```sh
+npm run editorial -- shared <scope> <verified|needs-work|deferred> "<tested examples, result and remaining work>"
+```
+
+The command updates only that component in `editorial/shared.json` and regenerates both reports. A new component starts unreviewed. Changed files remain visible across ordinary builds until reviewed or reverted. An initial **baseline** is a migration reference only. It carries no approval. Unresolved decisions stay open. Register shared files with their audience in `tools/editorial-shared.ts`. Keep lesson data and specific assets in `tools/editorial.ts`. Update the audio dependency list when changing sample assignments.
+
+Schema 2 separates these queues. The migration reproduced the previous entry digests with their recorded shared inputs before projecting the same decisions onto the new inputs. It preserved criterion versions, evidence, dates and outcomes, including deferred checks and archived decisions for absent formats. Future migrations must leave unmatched decisions open.
 
 ## Review proposals
 
@@ -100,6 +120,21 @@ The public forms encourage focused reports. GitHub users and API clients can sti
 ## Reader checks
 
 Run `npm run verify:all` after building to exercise every lesson in Chrome at 320 pixels with reduced motion. The extra pass checks that each inline example loads, section headings, access to further reading from the keyboard, illustrations and narrow layouts. See [browser observations](../editorial/browser-checks.md) for what has been exercised. Keep manual accessibility decisions separate. A browser check cannot establish that a diagram makes sense by ear.
+
+## Audio studies
+
+Use the audio practice registry in `src/practice/audio.ts` and the tower pair in `src/practice/tower.ts`. The two axes and their order are the public contract for presets and the audio fragment. Never restore playback, monitoring volume or hidden rounds from a link. The spatial studies keep their own registry. The inventory tracks the audio renderer and its PCM sources separately from the Three.js examples. Keep only the final licensed mono WAVs in `public/audio/`. Credit the instruments, processing and rights in the public credits.
+
+For the closing gate, capture the three channels returned by OfflineAudioContext at 48 kHz. Count from frame zero. The first is the bed, the second is the latch and the third is the impact or reply. The mono output sums the selected channels at gain 0.8 before volume. Inspect the peak without normalizing either take.
+
+- For 290 use frames 24,000 through 27,839. Subtract the motor RMS in dBFS from the click RMS. Moving the 12 dB cut from 680 to 480 ms should add 12 ± 0.1 dB. Compare the entire click and impact channels and check identical mixes at zero depth. The prediction and event table should then show constant motor gain.
+- For 291 compare the isolated reply with its complete source beginning at frames 120,000 and 192,000 for a request at 2,125 ms. Check that the bed and dry click match. At 3,875 ms compare the full mixes. At 2,000 ms an exact boundary is eligible under either rule.
+- Check keyboard controls, motion preferences, silent restoration, the no-audio tables and offline playback in both the article and studio. Keep these observations separate from listening evidence. On headphones and a small speaker, vary the order and conceal the setup. Record click counts including an empty dip and ask what the musical reply seemed to answer. Neither the samples nor the screen clock measure perceptual or device latency.
+
+For the signal tower, inspect the output tracks before monitoring volume. In the 48 kHz offline render the master mix gain is again 0.8.
+
+- For 292 check the winch, ratchet and bell in order. With two voices and rejection, the bell track stays zero. Stealing must preserve the winch, silence the ratchet from frame 38,400 and start the bell at that frame. Both mixes must match with three slots. With one slot the ratchet must never start.
+- For 293 the first two channels are strings and drum. With two silent beats the drum returns at frame 144,000. Its strong stroke is at 4 s when following and 3 s when restarting. Verify every string sample is unchanged. With a full four-beat break the mixes must match. If replacing the drum sample, confirm only the deep hit exceeds the displayed detector threshold.
 
 ## Loading and offline delivery
 

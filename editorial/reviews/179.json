@@ -1,6 +1,6 @@
 {
   "id": 179,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At zero spacing the clusters coincide across views. With the largest gap, close pairs are removed without aligning the points to rows. The point count stayed at 88 for all 101 input values.",
       "version": 2,
-      "fingerprint": "6ceb1b46f7a5d3c292805b823afbd2670b18b10ee2ef865a18aea9b3dbefcc80",
+      "fingerprint": "542a7af111d3f601be577941ef129e28f3814d69b3c914e21fcfbe0e2fe9bd26",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Increasing the minimum separation removes near-touching pairs without changing the population. The caption limits the example to spacing, one property of blue noise.",
       "version": 1,
-      "fingerprint": "f903c7a00f2f3a8f2ccd520367d87d12836154739cb26ed3fbaaab54470ecddb",
+      "fingerprint": "77f7a4b06c62e9a93ac861802cd77c3bcb8e613599c24be4aca12e95843b7aca",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "At the default candidate count, increasing density from 24 to 240 points shrinks the marked gap on the right from 13.11% to 3.68%. At one candidate the tiles match. This is a wrap-aware spacing comparison without spectral measurement.",
       "version": 2,
-      "fingerprint": "8510607641d3093592b2ea7a2c4beeb531d9ff0e8260207e27b883be362174c5",
+      "fingerprint": "53210b44c1d140d4ede12c5574023d58fac394dd4f681d01c614b2233abbb300",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "With 24 points one candidate duplicates the random tile. At 42 candidates the marked pair spans the wrap and the gap rises from 2.74% to 15.74%. No spectrum was measured.",
       "version": 1,
-      "fingerprint": "05ce3c607df8447092aad8df748999aa8711cef5bcf6c20e07e653629a78201e",
+      "fingerprint": "1a1b6b5923efa85b884085daccae08de24d48cb2302dd938a5552ff6a960d96a",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The closest-pair reading increases from 2.74% to 15.74% of tile width, making spacing comparable without seeing the circles. Keyboard at 320 and 1440 px · Sample count 24 to 240, Candidates 1 to 42.",
+      "version": 1,
+      "fingerprint": "fe622680d0452d0050eb2592569dbcc05623a91e6b02909558b17885998ab39b",
+      "reviewed": "2026-12-30"
     }
   }
 }

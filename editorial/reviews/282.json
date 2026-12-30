@@ -1,6 +1,6 @@
 {
   "id": 282,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The footprint highlights intersected pages in a 50-page grid. It touches six at either end and nine at the default, making the illustrated allocation depend on page boundaries.",
       "version": 2,
-      "fingerprint": "06096225fc015eb88df83dd6d165a8218079cd8c40da44ff6987c9a798067c65",
+      "fingerprint": "5e55007e5b1c4dbc87b22031927205cd62ea2f63d28f895725765c610e29015f",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Sliding the same footprint across page boundaries makes the page count rise and fall. The example explicitly excludes reuse and additional filter requests.",
       "version": 1,
-      "fingerprint": "3bb1d908c4fde3cb5a4e75644f226eef335b86030eb01bdfca5328a3951db5b6",
+      "fingerprint": "18ba681c20c522352da15eec09ee500c86ee3d44107c140ed6286a2f93961486",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "One page exposes a small portion of the grid. Sixteen show the full stepped shadow. Moving the receiver shifts the resident region while the edge remains fixed where pages overlap. The boundary comes from a curve.",
       "version": 2,
-      "fingerprint": "2fdb44280964c5ebf8b22a6cb68f9d02f8f7ea70e2ebb2c7d035c186654e1dab",
+      "fingerprint": "2f09ec3edf81af18999d144cf26ebbb8d945ef526070c79b47bfeb62f545bd27",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At the same gold receiver, four pages reveal a central fragment of the edge. Sixteen expose its continuation across the grid. Blank slate tiles represent missing pages.",
       "version": 1,
-      "fingerprint": "dac9c0d230e54948de01e6fa2288a0be79e851aba206fea34547038e10a16382",
+      "fingerprint": "cfe9232bc8f11ae8c71ee10059489bcc3a8b68202717ae3ca4b0eaa22335154a",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The dense allocation reports all 16 shadow pages and names lit and occluded regions independently of the page count. Keyboard at 320 and 1440 px · Page budget 1 to 16, Receiver position 0% to 100%.",
+      "version": 1,
+      "fingerprint": "c92a65fa363df785ffc2b1605388e2883be5c6c3fd2e4e2ca414d60dfece15d1",
+      "reviewed": "2026-12-30"
     }
   }
 }

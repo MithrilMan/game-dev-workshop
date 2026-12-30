@@ -1,6 +1,6 @@
 {
   "id": 101,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The reflected actor moves down as the visible actor rises. The two trees keep touching the fixed blue plane, isolating the equal and opposite displacement of the jumper.",
       "version": 2,
-      "fingerprint": "2aaccb2d02588a306bd0431b02e6af195cd1dcf66c0c9ae2ba315ada6f71a38c",
+      "fingerprint": "050117fc6f58bbb24842a996cd47b98b0469f10938b505f46ba3d5cdb9f67609",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,29 +34,36 @@
       "status": "verified",
       "reason": "Jump height controls the gap on both sides of the plane. The reflected feet move away below by the same amount, consistent with the ideal flat mirror in the caption.",
       "version": 1,
-      "fingerprint": "10e9d62f0c3dacfaed2e5b5501a90d810cdebbc846bc027e36caa861deb03e54",
+      "fingerprint": "406e299aa051a7a9dff7e5291b1c6b695940a09a417629f7acf43e64b5ffd02f",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Banking from −25° to +25° exchanged the wingtip nearest the mirror. Both dashed guides stayed bisected as altitude changed. The glider uses a mirrored transform, without a second camera render.",
       "version": 2,
-      "fingerprint": "cda3f0eaf1b31d62813fcaa8d1d0fe00626dff6fc5bbaf4f1b3444d0ba29cf0b",
+      "fingerprint": "09d49f879cfbee9fa322622eb11edbd2bf7a68d37380d9ea8ff5dc192563a64b",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With skylight and emission, stage 6 mirrors both docks. Stern also shows an inverted red stripe below the launch. Removal loses the hull image but keeps the wake. A second camera assumes flat water.",
       "version": 1,
-      "fingerprint": "299b396c15a8730aa3464204270a4261ad282f1f1d78de525a69e1562805c751",
+      "fingerprint": "48d3f38c4609e286695e4022aa7fbf947c69ecd8d549431a6f100a3a242008ed",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "Reversing the bank exchanged the shorter wingtip guide while both stayed bisected at the mirror. Center separation held at 122 cm. The exercise tests mirrored geometry alone.",
       "version": 1,
-      "fingerprint": "72648126bc3734e041d14c7743542cd8794ba73a0e849e51fbcd42005a31d4b2",
+      "fingerprint": "7f62bab43b939199499e9997b156779f1bb62621cd16971481a28fcb0fafc432",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "With altitude fixed at 61 the two bank angles swap the shorter wingtip guide. Center separation remains 122 cm. Keyboard at 320 and 1440 px · Altitude 48 cm to 82 cm, Bank angle -25° to 25°.",
+      "version": 1,
+      "fingerprint": "c0a01168ee2ac8d964bedd56aed78d5fb92d8bae605db3360eaed608d436efd5",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 272,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The five plain building proxies acquire individual roofs as geometry arrives. Changes to the skyline distinguish this update from improved surface detail.",
       "version": 2,
-      "fingerprint": "f686a22cd6c81a7f3ec045e50d4011e507c7f921d05079678059f1a295c7b5ee",
+      "fingerprint": "8bab67612ea1dbf2bff34f9069a42e79dabc46cc07f7c1cb91c41cc090d6685a",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "The resident-detail control replaces buildings in sequence. An unfilled slot still shows its proxy, making the transition easy to follow along the street.",
       "version": 1,
-      "fingerprint": "051eff96e259439a18bde2cc194a066ca2fd80b838128742369a64bdd7c32f45",
+      "fingerprint": "db3037cf720477d51957ce6c67bf797365f86f319efbb9da4de19ce91bcc8e60",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The default five solid sections leave three wire cages. One and eight arrivals bracket that substitution. Turning the row exposes the depth of the solid panels while keeping the arrival count fixed. There is no storage read.",
       "version": 2,
-      "fingerprint": "76031ad6380bf68188245359e597f562d295f7e92903bc793e73b5b69d59a8b5",
+      "fingerprint": "39afc721a0716a83339de904f2704865ce9fc3afcf475fc7f0d466fe426068d1",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "The first two towers remain solid at the same inspection turn. Six wire cages to their right acquire walls and windows as the remaining local chunks become available.",
       "version": 1,
-      "fingerprint": "7cf8d20f8eaee68346a5d7be1abdfee326d7a9af95a6db9cbc6f64f40ac32bd0",
+      "fingerprint": "5494ef94059763bb22c1caa339c567ccb5196d18378537ce0b038d20c0ac75b9",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "All eight chunks are reported resident and the text explains how solid walls and windows replace placeholder cages. Keyboard at 320 and 1440 px · Arrived sections 1 to 8, Inspection turn 0% to 100%.",
+      "version": 1,
+      "fingerprint": "605e9264cba0f58e81fe280b73056dc65d8dcb857f0e75c3721a74f9d236dee4",
+      "reviewed": "2026-12-30"
     }
   }
 }

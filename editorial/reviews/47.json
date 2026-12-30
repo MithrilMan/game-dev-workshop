@@ -1,6 +1,6 @@
 {
   "id": 47,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At four texels the rays hit four troughs and produce an even strip. At thirty the colored normals and corresponding bands of light recover variation across the same ridges.",
       "version": 2,
-      "fingerprint": "fda5409c81dfbf0c7d47a5e8836bb2470d61f69337a92998e1fd485bc68abfca",
+      "fingerprint": "c96a3b6d823414e655c1a7db864a2697ecd938e71a08eb9a97d60296b7864272",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Reducing the bake to four texels makes a uniform light strip despite four ridges. Additional rays recover distinct slopes. The discrete sample count explains the missed detail.",
       "version": 1,
-      "fingerprint": "df81d353a45a245d0044155b31eeb025fc49795f3ffc9a8347d40b5308abb5cd",
+      "fingerprint": "72258ab24459dcd6242f874d6dc07f0033838f6cc03c3536379286b503f8c812",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "A 4 px bake loses the flower that reappears at 96 px. Opposite light directions flip the highlight on the gold receiver while the encoded tile stays fixed. The CPU estimates slopes from adjacent heights on a flat domain.",
       "version": 2,
-      "fingerprint": "654016907b08265eb703c6f04a7316d10f6bda926df2c9914a7a6fe15b5906fe",
+      "fingerprint": "681cedb31bb011543ae57ae7e4720ce67872a4e0f02ec9eb0216938fd195d8b9",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Sixteen encoded normals collapse the flower to blocks. The 6400-sample bake restores petal highlights without displacing the receiver.",
       "version": 1,
-      "fingerprint": "0fde61234882f0279f4d0a52992ce4d667b02d8c82f0e1f07bb9da95067bcd07",
+      "fingerprint": "b07c9a8df7cef5341baaa0a3d875f8f95c4b95abdabdb816684921e1e9e0d665",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The detailed bake reports 6,400 stored normals on a flat receiver. The tip detail belongs to the stored response. Keyboard at 320 and 1440 px · Bake size 4 px to 96 px, Light direction -70° to 70°.",
+      "version": 1,
+      "fingerprint": "9eb255f203cd9d12b78ef04e2cc3fe198530e9729fdc9c845e6b944e26e603b0",
+      "reviewed": "2026-12-30"
     }
   }
 }

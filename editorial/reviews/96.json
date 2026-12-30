@@ -1,6 +1,6 @@
 {
   "id": 96,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "As the white viewport moves down, the reflected crown disappears before the trunk. At the final position water is still inside the frame but none of the tree is available to reflect.",
       "version": 2,
-      "fingerprint": "dccc7ea745898ba0de6f524bd6ede543daa4a41d50863256a2fba7073058c1db",
+      "fingerprint": "1f09d70e55ae84fdf55069a84d7d62ace55827b425e2a8e413f5874e60e3694e",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Panning changes which tree pixels remain inside the frame. The final loss of the reflection with the water still visible demonstrates the screen data limit directly.",
       "version": 1,
-      "fingerprint": "b35c13fb477885a91765d927e1e2a8f7e1704430a7e5321ed8b7c8be17663fda",
+      "fingerprint": "931fb21aa8f89250072fd2fe1334bf4b64b54226081f33a3c5983ba2ad0ae168",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "The sail tips disappeared from the reflection as the crop crossed them. Full crop left water with no boat. Increasing chop distorted the remaining samples without restoring the missing sail. This isolates screen bounds without a depth march.",
       "version": 2,
-      "fingerprint": "884dfba9a2bcf201d47a07cc518872ade448f5d4f32b481bd6b27386a2c54be2",
+      "fingerprint": "896d649dd50548422aec1129f7116cdbde8a84fb9673eb7451d2356f6a048549",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With wetness on, stage 3 reflects shop signs in the road. In Coupe the rear tire and bumper repeat below the car. Removal clears both images but leaves the wheel and signs visible. Rays only find surfaces in camera depth.",
       "version": 1,
-      "fingerprint": "99deb072433bde947737b57d76a39d3cd7f85acb4dc26007ec7ae27205a31736",
+      "fingerprint": "c085ed6c1da606a22ebf0a3db17bd86b5e5b6239402030905b14373e62732e39",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "With smooth water and 44% of the source remaining, the lower sail stayed reflected but both tips disappeared. The prompt distinguishes absent screen data from insufficient search steps.",
       "version": 1,
-      "fingerprint": "c84ebb87e7ec45da73c395cc64cea7d98547a0b2107e5ac1f89e94d15cab33e8",
+      "fingerprint": "073cc77e6bd134b77a2a0e0fd47b464b4a8ab27793a59439d829cf19d3932c64",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The crop leaves 44% of the source above the waterline. The description connects the missing sail tip to its missing reflection. Keyboard at 320 and 1440 px · Frame crop 0% to 100%, Water chop 0% to 100%.",
+      "version": 1,
+      "fingerprint": "2065a2a19e0daa2abafb72c6cc1e26b0bb7b93c4538aa14eda740cd3ef8ac682",
+      "reviewed": "2026-12-30"
     }
   }
 }

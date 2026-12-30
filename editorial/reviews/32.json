@@ -1,6 +1,6 @@
 {
   "id": 32,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "All four sprite shapes remain intact inside a single square texture. Increasing the gap widens the dark internal gutters and leaves less margin at the atlas perimeter.",
       "version": 2,
-      "fingerprint": "87dfc390f10f9a1c85c05c8d90d5c16f3dec959f21597acf7212614ab4840661",
+      "fingerprint": "df00025713dd08ccc569b55bf7764dfa7f349da9e55ffdaa4da9a78cc2d116a7",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "The gutter grows from 2 to 18 px with sprite sizes fixed. The sheet shows where padding could go before edge extension or filtering.",
       "version": 1,
-      "fingerprint": "a1eed3b286e0cc6053cfabbbb6b1a8868430e9f38fbc5c11eace79a03ebcf666",
+      "fingerprint": "d731e9db54e18500d857ed2f5e0cdf9b10f5ac32db2d69071929c3aaa3f60991",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Selecting a corner cell moves the outline and copies its icon into the large crop. Increasing gutter from zero to 20 px shrinks the usable width from 128 to 88 px. The gap illustrates spacing without mip extrusion.",
       "version": 2,
-      "fingerprint": "74cf88e70d495c6330e347d759a0561c9539c1ea6901a101c2b55cb743572227",
+      "fingerprint": "7df838fcb3620feba3b7a190f6eeeee93229bee98f75c034f5cd01e8c98d7d2f",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Cell 3 keeps its five-point star. Twenty pixels of margin on each side reduce the usable width from 128 to 88 pixels, with a dark frame in the enlarged crop.",
       "version": 1,
-      "fingerprint": "99fa1a4a7cb81f506e29bab9b445a88d93bd5460a1777892c79cb0c9b8b2183d",
+      "fingerprint": "2068a0781e57f7156e2fd4560b5cc0744696ad0b178f015a157d78446499cf54",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The star stayed in cell three. The readout exposes 88 usable pixels after reserving the gutter. Keyboard at 320 and 1440 px · Atlas cell 1 to 4, Gutter 0 px to 20 px.",
+      "version": 1,
+      "fingerprint": "284a27f9c511842d8405a44180ba5640b947c9272a02925fdf698439be4c1c8e",
+      "reviewed": "2026-12-30"
     }
   }
 }

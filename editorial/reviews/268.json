@@ -1,6 +1,6 @@
 {
   "id": 268,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The target occupies the same output area on both grids. At 50% per axis, 22 by 11 pixels replace 44 by 22, matching the indicated quarter of the original count.",
       "version": 2,
-      "fingerprint": "70ee3421296f7515ebba57dd4090601a03dc98edce9709bb504275e890aa5c1e",
+      "fingerprint": "931c9599baaba0868c84ecbe35b99ccce20d31ccfb0c6f020a4f22136d4d2b14",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "At half scale the displayed dimensions halve on each axis and the pixel count drops to 25%. The caption cautions that total frame time includes other work.",
       "version": 1,
-      "fingerprint": "6bee9f0458197da88f96e17210936487ad302a3cf458dbdc24e0912a5dcdef6f",
+      "fingerprint": "30f5652eb702e4bfe2146de7b43c2dee504ed18b115472f95fb1d7fa36aef29d",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At 0.5 scale the 324 by 230 view used 162 by 115 source pixels. The thin blue blade softened and the source squares grew in the magnified view. The slider demonstrates the resolution change manually, without a timing controller.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "a29373e7a8d4fef877b6421137cb4df9b0770c4e5e08f38bb97e01b3a6d3f0e9",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The magnified source changes from 777 × 390 to 389 × 195. The blade crosses fewer texels at the same field of view, with rounding on the odd dimension.",
       "version": 1,
-      "fingerprint": "b541aafd6a0774b243d246196c6664fbdae736f9c48d00ecb5fa45a9c573e435",
+      "fingerprint": "fb28f0491dfc543d30749b72f87c04a6cf36a9db78c0da93c391f6e0b4c7f4f2",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "At sixfold inspection zoom the half-scale source read 142 by 115 on the narrow screen and 285 by 152 on desktop. Filtering stayed fixed. Keyboard at 320 and 1440 px · Linear scale 0.05× to 1×, Bilinear filter Off to On, Field of view 24° to 72°.",
+      "version": 1,
+      "fingerprint": "3590ab60f532f1d3255bdf3831cbf982110464d759bfb0d345c7c753f7f6ff9e",
+      "reviewed": "2026-12-30"
     }
   }
 }

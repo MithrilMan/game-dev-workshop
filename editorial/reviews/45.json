@@ -1,6 +1,6 @@
 {
   "id": 45,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The top projection leaves a solid wall beside long streaks. The turquoise and amber side-axis stripes maintain spacing on both walls. The caption distinguishes the axis-aligned case from blended slopes.",
       "version": 2,
-      "fingerprint": "df429b2291ef5e34d10e6d2ad27c0e25fc70e02925dddd3ce1f7ed5ccd2e0b11",
+      "fingerprint": "b44442f2f6a80a8d4b71d895f478fc2f2def1eec12a47b48e1fb7b88a0d54a36",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Changing density from three to ten stripes leaves one wall solid in the top-down projection. The separately projected walls both gain stripes under the same change.",
       "version": 1,
-      "fingerprint": "e15d9f09cfb43e251c83d6d92a69f813991d9a697591d2aad70744c194c2cffc",
+      "fingerprint": "860ba186838659cd61118b12010880f50700af51d5295cac92a12a7ce36aceeb",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "With the stone fixed, exponent 1 spreads mixed colors across rounded corners and 16 makes each axis dominate sooner. Scale tightens the three grids together. Diagnostic tints expose the projection weights.",
       "version": 2,
-      "fingerprint": "0cb3aac2c9b47be9f7361bacace5f7a00ea24cd220f871a20be2091eed173999",
+      "fingerprint": "6ebd10cc5752f44ac20b649d413530e9bafee228607a50b34b03315b4f652154",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "A higher exponent gives gold and violet separate boundaries across the rounded shoulder. The grid frequency and the three projection directions are unchanged.",
       "version": 1,
-      "fingerprint": "7f3c83a60c4223c6a6f6cbd3c9848de4cc04f55f05c534d2aa4ef8b193a87115",
+      "fingerprint": "7aa27e2d0b1ca9ab9de95b9857309109c57e670dff8330286c61de08a3776fc0",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The projection axes have text labels. At unchanged scale the higher blend exponent favors one direction and narrows the transition. Keyboard at 320 and 1440 px · Blend exponent 1 to 16, Texture scale 2× to 12×.",
+      "version": 1,
+      "fingerprint": "6ddcd4871716c9fdebbf88b06fd43a978bb476bc10726b327dda198f162e790d",
+      "reviewed": "2026-12-30"
     }
   }
 }

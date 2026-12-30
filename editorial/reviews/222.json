@@ -1,6 +1,6 @@
 {
   "id": 222,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "Only the moving ball spreads into a directional streak against fixed trees. At maximum speed its contribution extends over 102 px and dims over that distance.",
       "version": 2,
-      "fingerprint": "a0c6c1182d08c2e90cf21b6c1287a8552cc4d8e2cbd4a89ebb0ca1d120a041c0",
+      "fingerprint": "9ad960bde0935f4aafb892a26553df41977b26e02a20fa8b0869bbb12fe22e66",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Changing speed varies travel per exposure. The ball grows fainter along a longer path while stationary features stay aligned in the 18-sample blend.",
       "version": 1,
-      "fingerprint": "fe502371f66fede5d97afbb9392d3a89ac5c6779e3d96446f824248dccc4880a",
+      "fingerprint": "384f72f4310a4954ac94522fdf65ff58a989446cb278504766b8da55825d1b62",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At the longest interval the taillights span much of the road but lamp posts remain crisp. Either zero travel or zero shutter freezes the car. A separate car layer supplies the moving foreground.",
       "version": 2,
-      "fingerprint": "05eb5749ad509210d796eb2b15ec6ccc8340366c8e3100c071771e8d0f253400",
+      "fingerprint": "d4a3b2052366513e29e77b7d630e36bacea1c6f7c1a567301770cc2c364b8a8a",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "The long shutter spreads the rear lights across both lanes while the tall roadside lamps remain crisp. The car is integrated as a separate layer.",
       "version": 1,
-      "fingerprint": "f2f924f033a2daf0b7a7ec8585718cef5c82d7905af09338dbc6983b8b07402e",
+      "fingerprint": "a901662e308134cb059ce701fdaf6da70ac4bd5981efb3f57e4b66c3ecd66690",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The 26.9% travel readout explicitly limits exposure to the car and names the overhead lamp as the stationary reference. Keyboard at 320 and 1440 px · Car travel 0% to 100%, Shutter interval 0% to 100%.",
+      "version": 1,
+      "fingerprint": "8f514015b16bfbcc6f420e192562a6f63124d34c881b93182ea882507bfeed15",
+      "reviewed": "2026-12-30"
     }
   }
 }

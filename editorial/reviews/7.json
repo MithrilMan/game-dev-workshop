@@ -1,6 +1,6 @@
 {
   "id": 7,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Seven ink lines leave a mostly pale disc. At 37 lines the lower right reads as a dense shadow, matching the dark side of the smoothly shaded reference.",
       "version": 2,
-      "fingerprint": "7cdde5a94438565f7d41e665da16e7227881c982fb5c4c7687f862bc1b8cbb72",
+      "fingerprint": "be01ad1fc72301abb271a81c055d7780ce54c2e26a4ca4a192ccc299f612f3da",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,7 +34,7 @@
       "status": "verified",
       "reason": "The count moves from seven to 37 strokes across a fixed disc. The lower right darkens by denser marks alone, a still example of tone through hatching.",
       "version": 1,
-      "fingerprint": "889934218d1263bdaa678c8207a91168e241ba1029bb97bd788752b825d35ad5",
+      "fingerprint": "bc34870a9f8cffbc45e598afa7f7d2dd6edff9250558b080be5dd2c182e1c479",
       "reviewed": "2026-12-27"
     },
     "engine": {
@@ -48,8 +48,15 @@
       "status": "verified",
       "reason": "Paper alone gives a flat disk. Adding strokes and a crossing family recovers the round form toward the lower right. The smooth reference stays lit from the left.",
       "version": 1,
-      "fingerprint": "bbe11fce579fc21f58430d1c2964fbaf361653ec4be6f37f7a177b969643c6d5",
+      "fingerprint": "4cfe498302bf30dfbe34de06665e5ed7a46b0b4937ed3ea67fc7f192091811e2",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The labeled ink and smooth views and the paper versus crosshatch controls separate the hatch treatment from light direction. Keyboard at 320 and 1440 px · Hatching 0 to 100, Light angle -75 to 75.",
+      "version": 1,
+      "fingerprint": "8fbe8da0f69bd837f5495a86849ac05b1de26a23e0fbcee8b0f4fbbced47d55e",
+      "reviewed": "2026-12-30"
     }
   }
 }

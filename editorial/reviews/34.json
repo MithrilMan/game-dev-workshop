@@ -1,6 +1,6 @@
 {
   "id": 34,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The eye sweeps from −80° to +80° under one fixed gold incident direction. The white intercept on the semicircle holds at 0.38, while the glossy response approaches its peak at +45°.",
       "version": 2,
-      "fingerprint": "2eaf8b189cd68c9ed5648bda5cf973570ea2a65e508309ba5cdca59b3f385514",
+      "fingerprint": "a117543dcfad776cf699bd6d2a7735033cc453fae91e907b5562a43d46fbc07c",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "The eye and measured intercept move together on both lobes. Near the mirror direction the glossy value reads 0.98 at reset, then falls to 0.16 at the positive limit. The diffuse response remains constant.",
       "version": 1,
-      "fingerprint": "55e03de82194aea46dad41be636b4f0503982b63203841ebc7375816555c0240",
+      "fingerprint": "6386d9a66bde3683f20aae284c76c83453be936b5f7008d4105ee800c01b8c02",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The gold ray and turquoise peak swap sides across the normal at ±62°. Roughening broadens the lobe and lowers its peak along the same mirror direction. The polar plot compresses a specular cosine power model.",
       "version": 2,
-      "fingerprint": "37e51c2f130249033180e678299cc1d07aa38c4a936ad2f15270575330c4ceb7",
+      "fingerprint": "a2c744c6d6d603ab3f1f09a6e187e2fa5718ee3f7899e7036dee549f3811f916",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The lobe exponent falls from 40.8 to 1.9 while its axis remains at minus 36 degrees. The lobe spreads across the dashed normal, away from the unchanged gold incident ray.",
       "version": 1,
-      "fingerprint": "14ef2bf3ddd12c57c3d90e50aa53693da57987061e50b4c170dc11b9ed36caaf",
+      "fingerprint": "c5a03c167895e4f32ac27be44765c84aaccc2b903df7da948702f714d3f62b94",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The caption distinguishes the surface normal from the reflection axis. The readout names the −36° axis and the broader lobe at exponent 1.9. Keyboard at 320 and 1440 px · Incident direction -62° to 62°, Roughness 0% to 100%.",
+      "version": 1,
+      "fingerprint": "3d8808d8f43a8a5f817053ebba92b892c5e2e2c9c83a620f45d215a768756882",
+      "reviewed": "2026-12-30"
     }
   }
 }

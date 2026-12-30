@@ -1,6 +1,6 @@
 {
   "id": 252,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The four overlapping layers are paired with counts of shaded samples. Full overlap leaves 48 visible samples against 192 shaded back to front, isolating the work a prepass can save.",
       "version": 2,
-      "fingerprint": "8ec571fa5b882bafcd1e4c1783440a21db5790f6ebb0d7119dd37390e288b959",
+      "fingerprint": "059c8687227100f80efff8d2843fc9ece20130c5f697b9166e03365a3b6c4407",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Aligning the four rows reduces the shaded count after depth testing. The caption separates that one-row saving from the additional cost of running the prepass.",
       "version": 1,
-      "fingerprint": "c91cae2161beb4aca4b73a7e34a9edeb2e67bdf55dada17d4dadcf6090a2ea68",
+      "fingerprint": "75b3ceef172240e0681236ea796fe68d5d5e1151cee3c67f33c981e714a0c128",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
       "reason": "The left side filled with lines behind the steps. Drawing solid depth first left the visible rings legible on the right. Isolate marked lost lines in amber. Negative offset also rejected front edges. This tests visibility rather than frame time.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "52b3b9eb4efdae307f6b42be5dcde64678d6b7872e5a68898fe8685788b1e0be",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At fixed near plane and framing, positive offset keeps step rings on the prepassed side. Negative offset erases many front edges while the dense wire reference stays unchanged.",
       "version": 1,
-      "fingerprint": "370a0725f8c5d5365e9cbcca70a2b4b64e998d3d8360a24047a52417697210d6",
+      "fingerprint": "f3d5200c3373ee479a27cc60f66331c810ecc467192b4acad195e9aeb5895f0e",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The step-edge description distinguishes hiding rear wires from erroneously rejecting front wires as depth offset changes from one to −2. Keyboard at 320 and 1440 px · Near plane 0.1 m to 8 m, Depth offset -2 to 3, Field of view 24° to 72°.",
+      "version": 1,
+      "fingerprint": "cdbc97e33a3e63c3cb9049fc3ea3ebf9ca75638c45eaf72a1052d4b9aa4f48ba",
+      "reviewed": "2026-12-30"
     }
   }
 }

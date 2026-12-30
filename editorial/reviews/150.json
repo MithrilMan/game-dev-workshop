@@ -1,6 +1,6 @@
 {
   "id": 150,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The white contour starts inside the cyan target. At maximum correction the two contours coincide while the elbow and wrist remain at their original coordinates.",
       "version": 2,
-      "fingerprint": "287c503a055057b361c91cde21b3c30e4e309488611c5f775ebc951e72ebba75",
+      "fingerprint": "d6fe28f48475affafa631593f76d6f578165cedb962884e1a58997150b58ce71",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "With correction off, the bent sleeve caves in. Increasing the weight restores its outline at a constant pose, isolating the shape adjustment from the bend itself.",
       "version": 1,
-      "fingerprint": "4aec3437d793bd5241bbd7aac55bfd4f4dc0bb8040c5096ed1a848c564e4d1ca",
+      "fingerprint": "56176dc83c2af8d82eb6bde43bd8300fae3e1670507b3f85228c83a9aa2c1da2",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At the default 88° bend, the left gauge stays at 72% as the right rises from 72% to full width. With no bend the gauges coincide. At maximum bend the uncorrected elbow narrows to 59%. Only this cross section is measured.",
       "version": 2,
-      "fingerprint": "819cdb0db94f56085e501acae2786fc475a7be001c9183268821e7d1c1ef871e",
+      "fingerprint": "dd0eac056fc1d20f2e260f24fc38b0c4be46b0d8b82ee9f05403dee859f1bdb6",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At 108° both elbow gauges start at 59%. The right one alone opens to 100% under full correction. The checkpoint asks why the offset fades at rest.",
       "version": 1,
-      "fingerprint": "053fe91439d8cb22a9130477f26625e4b403df4c762febf93c37df3baa931193",
+      "fingerprint": "28635c2a002a2287542975e9f55e1c7199bd0b617f2c2990cb0e45ebf772be6e",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "For the same deep bend, the elbow gauges report restoration from 59% to full resting width. Keyboard at 320 and 1440 px · Bend 0° to 108°, Correction 0% to 100%.",
+      "version": 1,
+      "fingerprint": "b1d7f3b5ca3fb606609a10fdd13d69a2ab868dfbe97a0b1797606f52e08d9301",
+      "reviewed": "2026-12-30"
     }
   }
 }

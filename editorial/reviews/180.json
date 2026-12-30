@@ -1,6 +1,6 @@
 {
   "id": 180,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At zero amplitude the straight steps match. At maximum the same edges curve repeatedly on the right, with a two-wave approximation identified.",
       "version": 1,
-      "fingerprint": "f7876feda05435da88be483000d0098df79c00e2f22fa8f63c3242071c7fc5dc",
+      "fingerprint": "f8a26162a9b7fd7ef87d01428a907db11c3355abd8cc498884fbe0ec8c7ecb36",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,15 +34,22 @@
       "status": "verified",
       "reason": "At a radius of 0.28 the two bands marked opposite lookup directions across the steps and pillared opening. Setting displacement from 30 px to zero restored straight edges. The shader offsets scene samples while leaving the mesh unchanged.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "c938b9dbf5bf9c43115e2b495170dc75817148a6ec8ecf1657ffbe3c028ef4eb",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "With radius fixed at 0.28 the plinth edge bends across the bottom of the ring at 35 px displacement. The outer wall stays aligned. The question tracks lookup direction back to the destination.",
       "version": 1,
-      "fingerprint": "ac44e82dd87c8fca9f7bb28bf55cf56ac918719b6ba66ab0202133f510dd978f",
+      "fingerprint": "b95d7244d384d2683609d6851a5133a443197e41f7d7b3ba46deee25d0d5615d",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The ring and band width stay fixed while displacement rises to 35. The text locates the bend in sampled color and keeps the masonry rigid. Keyboard at 320 and 1440 px · Wave radius 0 to 1, Band width 0.01 to 0.18, Displacement 0 px to 45 px.",
+      "version": 1,
+      "fingerprint": "d15f97b260fe145f4cc1f86746693655695f57338afee66c824094692ba250f5",
+      "reviewed": "2026-12-30"
     }
   }
 }

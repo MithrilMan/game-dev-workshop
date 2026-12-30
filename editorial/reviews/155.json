@@ -1,6 +1,6 @@
 {
   "id": 155,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The initial pink reach deficit closes when the torso leans and pelvis shifts. Both knees move, yet the cyan feet keep their ground positions under the fixed hand target.",
       "version": 2,
-      "fingerprint": "c8d39742bebd2161bdde36a4a29c3386a2345aa6ec85e25544b43712caaa7e76",
+      "fingerprint": "ba6ca52c1ba01659ba99d3453fa35fedebccd801a97572ef852ebdf7b7c92c8a",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Increasing body shift trades the pink shortfall for a hip and knee adjustment. The stationary soles let the reader judge the coordinated reach in this pose sketch.",
       "version": 1,
-      "fingerprint": "c798c88796f4c1385a0dd6c995f6163f12457378a4cf7136605c6bcced89c148",
+      "fingerprint": "dc95c1ce0f2fdb557799b21a825804a7a6df68d85f92804494d1fb67eae43bbc",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At 184 cm reach a fixed pelvis leaves 45 cm of error. Full freedom shifts it 44 cm while the feet remain on their blocks. The closest target needs no shift and the farthest retains a gap in this planar model.",
       "version": 2,
-      "fingerprint": "8ee411860a127b6df8c4fed78a988517a7f8d6742caddada6561ff30e4280903",
+      "fingerprint": "0d4174003da40e0c396d42363c25d9f24cdfbb300e90cf56db709ecfc5a84f3e",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "The feet stay on their blocks while the pelvis moves 46 cm and the 235 cm reach misses by 50 cm instead of 96. The trailing leg limits the planar search.",
       "version": 1,
-      "fingerprint": "9970116842eb4add60579c4da0936c44f172ecc0854129e39f8634856c2338c2",
+      "fingerprint": "1c8341cf526346a316d5b4a2e66725b15d060b60da44fee6dc8111135176de66",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The output distinguishes a 46 cm pelvis shift from the remaining 50 cm hand gap at the target. Keyboard at 320 and 1440 px · Reach 40 cm to 235 cm, Hip freedom 0% to 100%.",
+      "version": 1,
+      "fingerprint": "9e66307d4967a6f89cd208bbcbb5a94f53381ab291975a775df9c5cec8721f02",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 80,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The camera crosses the bottom arc. The green card rotates with it and stays perpendicular to the gold sightline, unlike the stationary overhead branch pattern.",
       "version": 2,
-      "fingerprint": "63d1abfe6700373e6e7ce9c0b9cfcd8549da5b698b50885e11c92f261606239f",
+      "fingerprint": "b7c9781464ff0110789da9b20ab829defe4501714108b093a37b629e5b5ad502",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Orbiting through the signed angles rotates the edge of the card with respect to the stationary crown. The overhead view makes the right angle to the sightline testable.",
       "version": 1,
-      "fingerprint": "16acb433155f684ee5a12eb60274d8e2c186d99c8283d7b29985ce428ebf7a9c",
+      "fingerprint": "3a9b588b7656e69de15ebf540e4a7f5c0c84c4fd87404015bd7b42f3817b9469",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The front views share two visible ornaments. Turning the mesh reveals other ornaments while the aligned card keeps the original pair. At 65° removing alignment narrows the card. Only one painted view is available.",
       "version": 2,
-      "fingerprint": "4b06ee401a6a8b1e93bf50045dd6cbd85e8f4872cc2644e0eb65360a40fcc4fd",
+      "fingerprint": "296a95fceeccefaa50e3af6882f984c8f49adea85085b014bdb131833f93e8e9",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At 65° the left tree showed a changed ornament layout while the card kept the front pair at 0° alignment error. The missing side motivates multiple captures.",
       "version": 1,
-      "fingerprint": "597473063d71f2a7d6ec41b9ca821e4048320a685746b866c88699073a9de289",
+      "fingerprint": "34e351986061a9ab37605abce3318946b6712a247f641a36fee1213dc4083bd7",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "At a 65° turn the text explains the mesh revealing new ornaments while the aligned card repeats its painted pair. Keyboard at 320 and 1440 px · Viewing angle -65° to 65°, Card alignment 0% to 100%.",
+      "version": 1,
+      "fingerprint": "2901890b30b7542688c666dc2ce43b5c1389d3d3ff0189b8c73835583d91f20c",
+      "reviewed": "2026-12-30"
     }
   }
 }

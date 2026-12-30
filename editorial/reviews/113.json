@@ -1,6 +1,6 @@
 {
   "id": 113,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The annotated heel exposes a narrow light gap between the boot and the long shadow. The contact patch closes it while preserving the original shadow direction and boot position.",
       "version": 2,
-      "fingerprint": "a6732ecd50fb01d9ab8dea9e2a086ad48de571b07086b974d7fc717900b838f6",
+      "fingerprint": "0538bed1ede0bc6fa018f21ca5caf1a0a18c441790efc5031bf1eb6b0ebef478",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Clearance lifts the lantern through 0.70 units. Changing sun angle moves the cast shape across the receiver while keeping the foot gap fixed.",
       "version": 1,
-      "fingerprint": "88eddc8a9678f4836b6cc23c85a27f5c246c632c086e335bbe63fe89e7be6bc8",
+      "fingerprint": "78b22fe1c3b77a482b83f2755cf4c4f4a4a84aa5a0f221b19f0b76d7655f543c",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The shadow touches the lantern feet at zero clearance and separates at the high end. Opposite sun positions place the gap on different sides. This isolates grounding with a shadow map, without screen rays.",
       "version": 2,
-      "fingerprint": "dfbb8aa21400f4035faf481eb45e78d99305849d81feda7b46cd7ab6bc70b170",
+      "fingerprint": "30ff0a06335699efba4613bd54624a6a6b523530e54ea817caccdcad91ce862e",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Sun at −130° put the shadow on the right. Lifting the lantern from 0 to 0.70 units exposed clear paving between the feet and shadow. The light camera demonstrates the contact cue without a screen-space pass.",
       "version": 1,
-      "fingerprint": "d99b638d2f2deb5c40e8c3170c64208f39e6f15a8d73a70e08235931855c2beb",
+      "fingerprint": "2c497d9493e09e290e835170c1ed08d8a59b98c5e551905c1b83b3c544fac245",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The lantern feet and the beginning of their shadow are distinguished by a gap reading reaching 0.70 units. Keyboard at 320 and 1440 px · Foot clearance 0% to 100%, Sun angle -130° to 130°.",
+      "version": 1,
+      "fingerprint": "74968a141d20ab71179f7ac3568e26b6567bcbd97934754ef5db46d9c457ff8b",
+      "reviewed": "2026-12-30"
     }
   }
 }

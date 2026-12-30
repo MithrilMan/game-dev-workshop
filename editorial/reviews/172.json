@@ -1,6 +1,6 @@
 {
   "id": 172,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -20,7 +20,7 @@
       "status": "verified",
       "reason": "With emission fixed at 200 per second, doubling lifetime from one to two seconds changes the live estimate from 200 to 400 on both viewport sizes. The note identifies CPU simulation.",
       "version": 1,
-      "fingerprint": "af8eeab037bfdc165fc86065bc776b6c509a7d98d34b1c32593dcf5da49d7f6b",
+      "fingerprint": "173f79274ef5c7e397870c6fa1226a89fdb9d30fae72fba25ea7d38bf4abb3e3",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -31,38 +31,38 @@
       "reviewed": "2026-12-29"
     },
     "accessibility": {
-      "status": "deferred",
-      "reason": "In the offline emission view the keyboard reached 0 and 400 births, lifetimes of 0.5 and 5 seconds and wind of −2 and 2 at both widths. Nonvisual interpretation of the spray distribution remains open.",
+      "status": "verified",
+      "reason": "Still air and crosswind had distinct status text. At 0.9 m/s over 2.9 s the canvas description gives zero drift at birth and up to 2.61 m for older sparks. Keyboard at 320 and 1440 px · Birth rate 0 /s to 400 /s, Lifetime 0.5 s to 5 s, Wind -2 m/s to 2 m/s.",
       "version": 1,
-      "fingerprint": "8558c34168d5c5cfbbb61498aff2247a059796f3590410032d1bd645227579aa",
+      "fingerprint": "69556a4f03c20fd2d7e71ed7e01721b0c96eb67353525c7b9674c9d3851168dc",
       "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
       "reason": "With motion paused at 2.9 seconds lifetime, zero rate produced an empty isolated frame and 400 births per second gave 1160 sparks. Wind moved the upper trail farther than the new births. The vertex shader evaluates paths without collisions.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "8fa9c3d8e7ef3b39b4fe2c965d35a6a377a0a9ef5ad15c78bc07637266a7c71f",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With the beam retained, stage 3 adds short sparks moving out from the impact, separate from the moving jaw. Removing them clears the spray while the pedestal still glows. The GPU trajectories do not collide.",
       "version": 1,
-      "fingerprint": "fd7603c2ea7bf9df3bbd0496ede7352a8c9c20639dceb8c0f37c6a9816a85e31",
+      "fingerprint": "0fdb3e15097c4fa783c6ac60d2cc8427453a49bd733ecff0bb13d40dc6c42e2c",
       "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",
       "reason": "With emission isolated, the longer lifetime stretched the plume further downwind despite equal nominal population. Zero births cleared the spray.",
       "version": 1,
-      "fingerprint": "b860a177930bf559ca59fd2867433a92bd97a71ba1dbc0bff0cfcb5137f0190d",
+      "fingerprint": "718b89bc76b7dc55638bccc44f19eef9c561d2987cc7a254b75f6110d978d5b0",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At a fixed 240 births per second and 2.9 s life, the paused isolated stream leans sideways most at the top. The shader multiplies wind by age without collision handling.",
       "version": 1,
-      "fingerprint": "fb95f5ef8cac7acf4c440bf9bb2e8d0a8fee12a3f1b9214d2446878ae10aa6c6",
+      "fingerprint": "2df1adf7e6de3de110b2042ba1fe166a66d4dd2755f33096dfc1cc0330326428",
       "reviewed": "2026-12-29"
     }
   }

@@ -1,6 +1,6 @@
 {
   "id": 50,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "A single incoming ray meets one marked point. Longer pink paths leave the surface farther apart as the radius grows. The control image still returns the ray locally.",
       "version": 2,
-      "fingerprint": "ff9d6f987b4ffce58a22f5c82b3f097d15b886f716baf1d3d6031dcfb26c4d27",
+      "fingerprint": "5ce7cb030d0c5d1dabd05c87e7d54ae89f49bec12bdd24f2d477462aee0982a9",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Increasing scatter radius spreads the four exit points and the soft surface patch together. The incoming ray stays attached to the white entry throughout this section view.",
       "version": 1,
-      "fingerprint": "675916d8488a04425a6abd0fab262c84ae36cee7edee992222491d2906d95d7f",
+      "fingerprint": "ec91b918953abe286e317de0e5ae9168d5a2f5fdd9df8b526bc2578338a34e00",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At zero diffusion both wax discs carry the same narrow stripe. Raising radius spreads the right red component while a small highlight stays sharp and follows either light position. The profiles approximate surface diffusion.",
       "version": 2,
-      "fingerprint": "b3d031864a82d563cfcfbc82c5baa86d4d84efaba3ffed0ac71905e1d0a917f3",
+      "fingerprint": "1abd52358be422c7fb58bcfe1d28bb64f3fa059a0e5afbb0bd06774a30699e93",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The right diffuse stripe spreads and loses its narrow red peak. A small white reflection remains localized over the broad patch.",
       "version": 1,
-      "fingerprint": "fd6bef540495c0a09646c16ec9b1b3e9f625abbfccd69a7bdda9d4ea03b1ef6c",
+      "fingerprint": "90623a8fcd064adaccabe4c0fd38818a928e8d6f49ad5b8dfb79496adce01b9e",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The description distinguishes red spreading farther through wax from the sharp glint at a fixed light position. Keyboard at 320 and 1440 px · Diffusion radius 0% to 100%, Light position -100% to 100%.",
+      "version": 1,
+      "fingerprint": "75676600a51e0789be3988ccefc9329ffc44bab626b1be52cb7ae9b3c8daff98",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 226,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The source, image center and faint ghosts lie on a shared line. The farther ghosts shift opposite the source, making their optical relationship evident.",
       "version": 2,
-      "fingerprint": "456c2c0cd84965a6d9be4bb2f4528726c1f9545e16a09859cb060fd2f2e6204e",
+      "fingerprint": "cdb18da21016683f481400f413e3fa0c8ec4f6efe46ede6183f1e88f4821d525",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Sweeping the source past the center reverses the far ghost’s side. The center guide makes the simplified alignment predictable.",
       "version": 1,
-      "fingerprint": "cb45b4159c8079d2f2381722c386974d3af66057af455cac2724979f85a270e4",
+      "fingerprint": "65de41c87954bdf169be03f10a9e61e2fc3df34b7aa33354ecf97d1b8717375c",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At opposite sun positions the chain of disks crosses opposite lanes. Zero ghost strength leaves the source and near glow, while full strength reveals disks over the road. They are placed along an axis without tracing glass.",
       "version": 2,
-      "fingerprint": "4f6867e6229e10151423529635fda81a9807e4f9c73b56c424eb0e93b052ae18",
+      "fingerprint": "96c0ffa1327dc584fba55591ed5a82074e6d4b53e9830ac5b63235800be3edca",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "With the car centered, the lowest translucent disk switches from the right lane to the left as the sun moves right. The model uses a line through frame center.",
       "version": 1,
-      "fingerprint": "a8d0041312657239aa079d1906d5a45df905d87c670a4cd44def0928837f2282",
+      "fingerprint": "2fa108afcc932f4c2730081fa23874b89382329d0e7dfc4d899b20a0eba2ac4b",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The text describes seven ghosts on the sun-center axis moving opposite the source, so their distribution is available without the image. Keyboard at 320 and 1440 px · Sun position 0% to 100%, Ghost intensity 0% to 100%.",
+      "version": 1,
+      "fingerprint": "81df99668a1b48ed0c709c3a03093537e4e92c09231adc64a6d68ae3d4a3e893",
+      "reviewed": "2026-12-30"
     }
   }
 }

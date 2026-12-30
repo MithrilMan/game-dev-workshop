@@ -1592,5 +1592,30 @@
         "search": "Fisica Chaos"
       }
     ]
+  },
+  {
+    "name": "Audio & music",
+    "terms": [
+      {
+        "id": 290,
+        "name": "Audio Ducking",
+        "search": "sound design masking sidechain mixing attenuation"
+      },
+      {
+        "id": 291,
+        "name": "Music Trigger Quantization",
+        "search": "interactive music stinger downbeat quantisation scheduling"
+      },
+      {
+        "id": 292,
+        "name": "Sound Concurrency",
+        "search": "simultaneous voices priority voice budget stealing culling admission limit"
+      },
+      {
+        "id": 293,
+        "name": "Vertical Layering",
+        "search": "music stems adaptive score reorchestration percussion loops beat phase"
+      }
+    ]
   }
 ]

@@ -1,6 +1,6 @@
 {
   "id": 217,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The incident arrow supplies the forward direction. Equal outgoing spokes become longer ahead and weaker behind, a readable comparison of angular scattering patterns.",
       "version": 2,
-      "fingerprint": "9987637aee8cfab103cede25298f5ad54815bacb660d49c7b0e79fe274300ffe",
+      "fingerprint": "3383ad7be0079c3d1e8c1ae4042b628ea6071819762b871914fd95ae918dfb97",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Raising directionality shifts the strongest spoke toward the incoming beam’s heading. Resetting to zero restores equal spokes in this angular sketch.",
       "version": 1,
-      "fingerprint": "ace35f21573e2f7892d57b00ac914b9f378393ba3a92a826031761000b9e68b9",
+      "fingerprint": "8cf145401d82b40c5f7aa9d74ddeb0053d785e5c99a3f79d24f051a0e22f62be",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Negative anisotropy flips the main lobe against the incident direction. With positive 45% the observer reads 4.79 times isotropic at zero degrees and 0.26 at 180. Radius is normalized to the peak.",
       "version": 2,
-      "fingerprint": "c3c32f6526b1cad5b1d7e639ded4d9389f69a50292573e4831840d5b6f9badff",
+      "fingerprint": "a154a155cf13891e85bfb75a7f318836a9a0defaa6f8b91ca0b0d6b2b0ca943d",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "Turning from 10 to 90 degrees at fixed positive anisotropy drops the sampled response from 8.51 to 0.40 times isotropic. The shape itself is unchanged.",
       "version": 1,
-      "fingerprint": "823e23c54148babf563157b9320996f54c6eb5646ec46d975439ab5496ca99d7",
+      "fingerprint": "416401049787439a8567e1c9d496c0fb92d74a988e672aec431864822d78d479",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The observer angle reached 90° and the output states 0.40 times isotropic intensity, providing a numerical lobe comparison. Keyboard at 320 and 1440 px · Anisotropy -70% to 78%, Viewing angle 0° to 180°.",
+      "version": 1,
+      "fingerprint": "684eec5254ca7bc430843829f1747b6605da3d95fdc60baffeec29abb4b71e37",
+      "reviewed": "2026-12-30"
     }
   }
 }

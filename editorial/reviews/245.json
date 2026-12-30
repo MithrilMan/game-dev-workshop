@@ -1,6 +1,6 @@
 {
   "id": 245,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Seven ringed samples begin outside the triangle. Moving toward white puts three inside at 35% compression and all seven inside at 91%, with the rings and count in agreement.",
       "version": 2,
-      "fingerprint": "bc5d9904cd951927c31570a11283382e78f37f0c1422dadc5b1852c03d233cfb",
+      "fingerprint": "b8068f7752cd2dbd1629ab2f5e7d4cfa521c1323a39fa923de1f9fda02412c21",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Increasing compression brings successive points inside the triangle until the counter reads seven. The caption confines the exercise to uniform compression without luminance.",
       "version": 1,
-      "fingerprint": "6432e50baab702aa65f522ff1872a810069ffd99b5ec595b329548ba6992324c",
+      "fingerprint": "2a080141f22a8550e29f4d7c66f08a1defbdaaa542b25d442da26dfa74499dc1",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "The ordinary sunset grows intensely saturated as the boost reaches four times. Without fitting, the region around the sun becomes flat red. Full compression restores a pale gradient using an RGB bound.",
       "version": 2,
-      "fingerprint": "f0fb7eaa609107de64076458c23d1564dd3d6c981fabd9db3d15fec9a89cbfa6",
+      "fingerprint": "df9318d8a953b3f1270e5f07433a0ee7821c17406ce018755cabfb8ceb12e24a",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "The boosted sunset clips to a broad solid red area around a yellow sun. Full fitting replaces that patch with a gradient toward a pale center while the road stays aligned.",
       "version": 1,
-      "fingerprint": "6a4abd2dcb7e80e455a595d4f4800e68407f2faee92a9adb3cfb0450ac3b0def",
+      "fingerprint": "50858d03d5d32d61dfdc503fc2a3b8b089f863715b54f77e991c46e4c9c757e9",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The sunset comparison reports 3.76 times chroma before compression and distinguishes fitting colors from clipping channels. Keyboard at 320 and 1440 px · Chroma boost 0% to 100%, Compress to fit 0% to 100%.",
+      "version": 1,
+      "fingerprint": "7af1f6618c1c7c4a7bcde337f35766739ecd5dcb000d24793c48e3673c4c82a8",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 257,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "A cyan link follows a point on the moving surface. The newly exposed striped band widens to 62 px, separating reusable history from pixels with no previous view.",
       "version": 2,
-      "fingerprint": "145e691ed2b474c28f1be70c240462578f3f706063c8124946edf1f44e5fdb15",
+      "fingerprint": "7b50d0e3d60e247d157d15126913ae0304502a4646a4868a7a00357245ab8592",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "With no displacement there is no newly uncovered strip. Moving farther widens the striped area where carrying history forward would reuse the wrong surface.",
       "version": 1,
-      "fingerprint": "cf1854abb9f2981a7c3a127bd445cecc99b9b64a84f3c7ee70f0a01c72fbfc4b",
+      "fingerprint": "67d92bedf86c417f8782059f63bf473431bc0248732b53a83dc700d32ea92cfe",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Travel zero produces one car without a shift, and maximum travel widens the residual duplicate at partial correction. The uncorrected history shows two plates and full alignment merges them. No rejection stage is present.",
       "version": 2,
-      "fingerprint": "be40dca4ec8f4c6a21fb78819100cc526e922a5e0c7dc0cf2a150974c31252bf",
+      "fingerprint": "7e654a119dc813d315a4d1bd4e8d74ffde5d2fffd6b97d01bb2e277336ec16c7",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At 85% travel the two plates align when correction reaches 100%. The skyline is unchanged and no mask tests whether a road pixel has usable history.",
       "version": 1,
-      "fingerprint": "88ae541e31f28cc380f489dc88ad0d3e6d0f76ff3d11a39c54062b9529c34b74",
+      "fingerprint": "c1335c9c61cf74353d9f4f37d00b010c910d169b000400cc5d6914ee932f180f",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Reprojection aligns the old plate position and reports zero residual error as a fraction of frame width. Keyboard at 320 and 1440 px · Travel 0% to 100%, Motion correction 0% to 100%.",
+      "version": 1,
+      "fingerprint": "54b12bbaa8d95951125da9309319a1ba0daaf9a45beb6ba0fdffadf1762d77c5",
+      "reviewed": "2026-12-30"
     }
   }
 }

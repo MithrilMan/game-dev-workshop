@@ -1,6 +1,6 @@
 {
   "id": 6,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The towers touch at zero gap and hide the diamond completely. Separating them reveals the same beacon in a widening frame of sky.",
       "version": 2,
-      "fingerprint": "86ff8c89d944096ff9c86971d0165ec46147ca3096d9e47ff8db2e26a49c68df",
+      "fingerprint": "3af078a36df5daa410eb7d1f9d49a00a89b521a2d483b07843637a6aab229ccb",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Moving back from 80 px to zero lets the viewer find where the tower edges swallow the beacon. The gap measures space in the image only.",
       "version": 1,
-      "fingerprint": "5f336218caa9f091294a21b1f6bbfee8dfcdbcaba5ba876384e49126ecddbc92",
+      "fingerprint": "e36f33ee7b914116316f73a076aeb51e756b0243fa00ebceddea657b12a20ce8",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The towers close completely at zero. At a 166 cm opening the beacon goes from clear to partly obscured to hidden as the viewer shifts. Near and distant layers slide by different amounts to model parallax.",
       "version": 2,
-      "fingerprint": "f7951233ed132aa363972c5564e5236af82fbe642028343a18c628c7709ceda4",
+      "fingerprint": "f7bcf1e18651f09fa319e9919b9b03cc2417a987e4a911b6533d5f59515ff383",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Moving the foreground opening replaces the yellow marker with empty sky and the moon. Changing the view can lose a distant cue without changing the gap width.",
       "version": 1,
-      "fingerprint": "560472b46d37a5223f7ca2804880d420669b24fb300854115c04dea5e0e53e93",
+      "fingerprint": "0985f2e83205ff0a4b5e44967d252d5316b45aec59098e8fc2a8752f4a2dcb76",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The text reported a hidden beacon even with the opening still at 136 cm, separating alignment from width. Keyboard at 320 and 1440 px · Tower gap 0% to 100%, Viewer shift -100% to 100%.",
+      "version": 1,
+      "fingerprint": "d9ca65c9e311a83f2e82b7d0ca8f35f14c40c99393193eabc1b5add432a12319",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 97,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "Increasing detail swings individual cyan arrows away from gold references at the same white anchors. The underlying broad wave never changes height or outline.",
       "version": 2,
-      "fingerprint": "5b74d199fa46cc483870ddfc7733e4e9dcb0fd9856c8f64a8e5b1a2e65fbac5c",
+      "fingerprint": "dc305f2e950328350eccdc279474ccf35cbdeec81c4c8903875b851f0e4a7578",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Increasing detail progressively reveals the difference between paired arrows. Their shared origins trace the same broad contour, isolating a shading change.",
       "version": 1,
-      "fingerprint": "34a2a1cd9a71a0a8f1753f435d4fdf525f7ed1e92b3cda691da2a287683c4298",
+      "fingerprint": "7d14dd5b9f6f67fd51cc9a36aec7d9444bddced7a0b8c367bdfaf361883e5f1b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At zero fine slope both frequencies left the same broad highlight bands. Adding detail broke them into glints whose spacing tightened with frequency, inside the fixed rim. The model combines procedural slopes before normalization.",
       "version": 2,
-      "fingerprint": "5e34057bf7b977174942186a19bfac838b95e350ef329dd545a1f1edf91ecfe9",
+      "fingerprint": "29410ece456bf2fcfdfa5918301f061783b620f241f26bbda566e7b44c8d3d10",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At frequency 26, adding fine slope split broad diagonal highlights into glints inside the same border. The zero-gain question checks the neutral contribution of the second slope field.",
       "version": 1,
-      "fingerprint": "b7b92b111ecabdbd8cff3518d68be10c71063275ec56f3349cef2f8b233598b1",
+      "fingerprint": "c64482a47d5aa2428be40603fb8c1883ae3279909e4b56f66e2df2e40a668a64",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The fine slope gain reaches 0.24 while the broad diagonal lighting band remains the reference. Keyboard at 320 and 1440 px · Detail slope 0% to 100%, Detail frequency 5 to 70.",
+      "version": 1,
+      "fingerprint": "3f276e3c858508d2d3c7a38c0f97fff087e21e97717b26d2cdf577bbf628d478",
+      "reviewed": "2026-12-30"
     }
   }
 }

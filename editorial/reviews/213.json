@@ -1,6 +1,6 @@
 {
   "id": 213,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The obstacle cuts a darker wedge into the illuminated fog. Bright air on either side at the same height shows that the blocker changes illumination inside the volume.",
       "version": 2,
-      "fingerprint": "afa1c89bd4ed5f8340c32c861e1367c78e7fb209ad774fc35701a54d94a42eb2",
+      "fingerprint": "118294279e4a3c3682064b55dc64f79d33e1b8fb56f7f352497e7d5a6f54e3c1",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Adjusting shadow weight leaves fog density unchanged. Comparing equal heights inside and beside the blocked area reveals the difference in scattered light.",
       "version": 1,
-      "fingerprint": "a199cfd0d54726a29f7f1e537a8dc78f848173ad00a9aeeb740d8333bee44b85",
+      "fingerprint": "fc5296a9367350b36617c3f0ea5a2840c842e3575e57629de9c400d90d05e28c",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At 6 cells high the shadow is a few large square steps, at 78 it becomes a clear wedge. Zero shadow weight removes the wedge but leaves the block at the same location.",
       "version": 2,
-      "fingerprint": "9375e7c4acaa1b8a549b7d73a74eee2cbde6177f2b3334fa0cae25b40084d5d2",
+      "fingerprint": "822299c36b48f5c0855ff81a010e33bc7c2a99922faf23afaac2a4ac0dade817",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "Raising grid height from 7 to 70 resolves the diagonal shadow below the same blocker. The horizontal count also rises tenfold and there are still 24 depth slices.",
       "version": 1,
-      "fingerprint": "189131f75ee401d46236a5121ef9ed86515594a181794b740cfbe5588739fffa",
+      "fingerprint": "7dce7f5b8324cc8efb4fb852baa7d811b65d8e09b63cfcae526a770c1217af65",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The fine volume reports 140 by 70 by 24 cells. The caption identifies the diagonal shadow below the block as the grid reference. Keyboard at 320 and 1440 px · Grid cells high 6 to 78, Shadow weight 0% to 100%.",
+      "version": 1,
+      "fingerprint": "75fd561a863655239f9a13203b32692ebc6dbe751ea4f18896a1774365d72163",
+      "reviewed": "2026-12-30"
     }
   }
 }

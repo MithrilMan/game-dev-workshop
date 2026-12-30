@@ -1,6 +1,6 @@
 {
   "id": 279,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The same 200 pixels are served by 80 evaluations when the central full-rate strip is narrow and 200 when it spans the output. Larger peripheral blocks explain the saving.",
       "version": 2,
-      "fingerprint": "707c8868a648da81fa885f700102c8c88e93a934ae44560478b0403a206d2e19",
+      "fingerprint": "b46252c2d2a4c7ae990bf979cd1baf8729d993586ec0131a6534b3709a0681da",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Widening the center replaces each gray evaluation with four cyan evaluations. The display remains 200 pixels across all rate allocations.",
       "version": 1,
-      "fingerprint": "099a507252341c2756f2abe307941fb7772c1028cefd360cfb08f14edb393e77",
+      "fingerprint": "e0f1febd565b182ac45366ae7855948ce26ed087d699973a51795e46ab8891c5",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Outside the cyan bars, spacing one shows much finer road detail than spacing six. Moving the focus to either end leaves a sharp roadside strip while the car stays centered and coarse. The shader samples a finished image.",
       "version": 2,
-      "fingerprint": "6794e5575f440c6bb817718d34d47ef06e9fa7687a3652ae202475427007f893",
+      "fingerprint": "924c1d5d6752ab76c3dbf4c1644d5ea2c2265a2b8162fc9c6bcd9a45cde1e9d7",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "Moving the detail band left makes the plate blocky but restores sharp roadside stripes inside the band. The output remains fixed and no hardware shading-rate mode is requested.",
       "version": 1,
-      "fingerprint": "2f427e21ffc16a1a8cfc3066f9d1dbb2c817666a85da4b9b3338ad309b9239ad",
+      "fingerprint": "e1ec3e342cf793a442b58899d218ad8b197446ff6e297d99484d6e13deb62a10",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The band moves away from the plate. The text distinguishes full detail inside from fivefold coarser spacing outside. Keyboard at 320 and 1440 px · Peripheral rate 1 to 6, Focus position 0% to 100%.",
+      "version": 1,
+      "fingerprint": "69539d290c001b306f36c1e0c7e42b92c4705aa4621668cfa00de945d111a6d8",
+      "reviewed": "2026-12-30"
     }
   }
 }

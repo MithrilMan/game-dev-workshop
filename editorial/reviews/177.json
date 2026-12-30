@@ -1,6 +1,6 @@
 {
   "id": 177,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "With added octaves muted, the green ridge follows the white sampled profile. Increasing the fine component adds shorter ridges while the underlying broad valley remains visible.",
       "version": 2,
-      "fingerprint": "10364f5dccd883eada2f5ce830544c138be997806f4c0a1607fbdd71ebc81a37",
+      "fingerprint": "e034688b6fc4df03c2609e9cc3f858b003c79a88f15a18f01a7b4372be4e7ef9",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "At zero detail the trace returns to the broad profile. Scaling two shorter waves adds ridges against the dotted reference, demonstrating frequency layering in one dimension.",
       "version": 1,
-      "fingerprint": "33832f87d1e1f89d75205a2e0d3da2d79a91ad8480dd7690c52460d8ce6629ae",
+      "fingerprint": "cb7cef827188f62f4c8c0a97765e94f6bd27acdc29e122ce8dea6fc7ed26f5c5",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "With one octave both surfaces match. At six the right mesh contains much finer relief. At four octaves higher persistence sharpens the small ridges while the left stays fixed. The finite grid limits fine detail.",
       "version": 2,
-      "fingerprint": "85bdf1080365ec025182df26c004701d34bcd502dbfdebcd04dd44b87b918a83",
+      "fingerprint": "6a35b5e7c97f54b9dee06511cf44156bbb525fa738f449950952947a009f7ae0",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "The right terrain initially matches the left base. At six octaves and 65% persistence it gains sharp relief at a reported finest spacing of 0.025 units. Mesh resolution stays fixed.",
       "version": 1,
-      "fingerprint": "b9143a93e0c1dc666bf2a5b6c6377b703182271882d0e1efdcbbaec5f355c345",
+      "fingerprint": "7c48db95724b7383cd2be9f664cdfd764f2b9932783dd95587010e5e7bed3388",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The one-octave reference remains identified beside six layers and a finest lattice spacing of 0.025 units. Keyboard at 320 and 1440 px · Octaves 1 to 6, Persistence 12% to 72%.",
+      "version": 1,
+      "fingerprint": "e0daae82462b0ca25bcc7175fb160910987a754bced9e3eda5cf7184e716b420",
+      "reviewed": "2026-12-30"
     }
   }
 }

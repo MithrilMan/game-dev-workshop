@@ -1,6 +1,6 @@
 {
   "id": 284,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The paired views separate short-lived sparks from a slower plume. At 90% system age the burst has ended while smoke remains, revealing two emitter lifetimes.",
       "version": 2,
-      "fingerprint": "9699aa8e2a0fbb8b00c818bfbdd142ba43439422e8e20f691a44a420c9660d02",
+      "fingerprint": "48e70080223fc47585494ed47064da8598ad0bf46bd85985a66f192ade5dfdd5",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Scrubbing beyond the burst lifetime leaves smoke visible in the second view. The synchronized gold particles isolate the longer lifetime of the added emitter.",
       "version": 1,
-      "fingerprint": "66d64b1ff5528d71b5e9dc5385feec6516e25d27f1d9c2adc95bf7097ad476a5",
+      "fingerprint": "9ebb31ee1aa0cd5011a1009d614af5237a77e008214ddbc5a5442d8bb98cbae2",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The opening four bursts contain 132 particles. One and seven give 33 and 231. Early compact groups spread into a shower, with violet streaks descending below gold sparks by the last frame. Positions are analytic.",
       "version": 2,
-      "fingerprint": "b194a732e398d906cb6ca88afdcdfb3a014119c5710936c91508e276dae5526d",
+      "fingerprint": "efd051e26967dcc42a03b064c3446b64a71a1b81da43fb179764f8b7dff30870",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "Two compact spawn groups spread into a broad shower by frame 15. Violet trails separate from gold dots while the initial count stays at 66.",
       "version": 1,
-      "fingerprint": "cdc82cd18830fa36915100601ce16f7c7853edcd9b03274400eb6be034eb7db4",
+      "fingerprint": "ce309cc6f7316bacca71c68bc33007e2d819508c1c6d213f1c896ed480331133",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The phase comparison follows two named emitters and the output gives 66 initial particles across two bursts. Keyboard at 320 and 1440 px · Bursts 1 to 7, Frame 0 to 20.",
+      "version": 1,
+      "fingerprint": "c8342c3791e94b21afb41942c1473963254aa762696cd1b86aa34488b6c51295",
+      "reviewed": "2026-12-30"
     }
   }
 }

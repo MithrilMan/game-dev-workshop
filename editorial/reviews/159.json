@@ -1,6 +1,6 @@
 {
   "id": 159,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "After braking the gold tip sweeps below the white clasp and then to its right while the runner stays put. The arc makes the delayed motion legible without playback.",
       "version": 2,
-      "fingerprint": "e96a3a55d371c6fdecd92e151023e5f60beb740fa3de3038032a8a47e2d413fc",
+      "fingerprint": "f8582c68ca4f6a601edae6f49b5975a9ee2ef064f728a1266c29fa61f8567f7a",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Scrubbing the stop moves the scarf tip across the fixed clasp after the body has halted. The drawn arc identifies the sequence as a timing sketch.",
       "version": 1,
-      "fingerprint": "3c6eed096bd3d22db8122b48fa1138a9835093923cb9dcb1d605698257e6d029",
+      "fingerprint": "8429f1be2d7ddba94c3b7f95c9c65f45d1e81c460615379455c14d5bd9d7eb11",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The load starts under the carrier and at default damping is centered again by 1600 ms. At 640 ms the two damping limits leave the load on opposite sides of the stationary guide. The spring permits a changing strap length.",
       "version": 2,
-      "fingerprint": "920372ec977a328140b6673d5ac246c8c89b7ca44dbe0614a47c3178e13c6386",
+      "fingerprint": "aecde82e5069525e58f094c6865f1a3a759c95dc5732dbb126789d06e7dcbcd1",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At 1600 ms the carrier has stopped in both images. An oscillating trail and 101 cm offset at minimum damping give way to a centered load and zero offset at maximum.",
       "version": 1,
-      "fingerprint": "d9101b3d5d32dd800ac35b6e4c13bfd8e55e3260f15b7193382992d4f80adad3",
+      "fingerprint": "61ad316a6fa6844ec595d49a8d408a151afea9e0fa168417a3e94ab6cebf6637",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The stopped carrier and load are identified separately. The damped state reports zero offset from the vertical. Keyboard at 320 and 1440 px · After start 0 ms to 1600 ms, Damping 0% to 100%.",
+      "version": 1,
+      "fingerprint": "997efefa53a4c5bd40aeb1adfbfe4db29d9104cc2faf8a14c093867c0f5f474d",
+      "reviewed": "2026-12-30"
     }
   }
 }

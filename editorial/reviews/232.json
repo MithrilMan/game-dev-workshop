@@ -1,6 +1,6 @@
 {
   "id": 232,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The 1×, 2× and 4× input patches all clip to white in the reference. Compression gives each a distinct labeled output, revealing highlight detail the clamp discards.",
       "version": 2,
-      "fingerprint": "b9c86bdb2e591f436ff3aff29b8f5bc487b0c4a4d5270a9112eba71e538961a3",
+      "fingerprint": "f2df13cb89b026c6f1804f71dcaa392b45a2e4347d865d6054fc2a98be6d24f3",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "The compression control varies the output of a simple curve on identical input columns. A formerly clipped highlight becomes distinguishable at the expense of overall brightness.",
       "version": 1,
-      "fingerprint": "0300e586c912eb2ac535f98a0841c7a7abdbf2ee50b4a188d1fec310e2f9ecfd",
+      "fingerprint": "b09fdf95b3a00f783aef5e1233af39187aef4fd0d9d194b383c1b822ffe7f5d3",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "At +2 EV the left steps lost detail to white while the right retained edges at white point six. With compression at zero both sides clipped. Isolate still showed the same over-range input because it precedes the curve.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "87b4b1e4e1205e152f5f2738b2aa9d8ef3225e04af255a6f960145ccfa90537f",
       "reviewed": "2026-12-27"
     },
     "learning": {
       "status": "verified",
       "reason": "In the bright exposure preset the compressed side retained distinct patches on the masonry that clipped on the reference. The uncompressed preset removed this advantage.",
       "version": 1,
-      "fingerprint": "81459013a1bff532e0d35aedfa697a27358180843c6e6f580b7ceb1d506627fb",
+      "fingerprint": "64c37b67671750a89a3f936a8981bf818ea0478a54c4567de9003d1976071dad",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "With +2 EV fixed, white areas on the pedestal and steps recover visible edges at full compression. The source must retain values above one.",
       "version": 1,
-      "fingerprint": "6bce53d46dfe6a8c83e5034ea10afc0836455a1b57cb197f31368d524812371e",
+      "fingerprint": "c86d5150b0e69960600b1958cc94a286acdde759bf65c5b233d818a184f543ec",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The step-edge note compares clipping and compression at the same two-stop gain and explains why previously lost detail cannot return. Keyboard at 320 and 1440 px · Exposure -4 EV to 4 EV, White point 1 to 10, Compression 0 to 1.",
+      "version": 1,
+      "fingerprint": "173db3618db38d145f5147a3f8a44ca8f0145833bf4c0b5456f28124e42dcb81",
+      "reviewed": "2026-12-30"
     }
   }
 }

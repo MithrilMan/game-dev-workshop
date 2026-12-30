@@ -1,6 +1,6 @@
 {
   "id": 26,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At zero the two edges meet at a point. Widening the bevel visibly opens a diagonal strip facing the gold rays, while a cyan line preserves the original corner.",
       "version": 2,
-      "fingerprint": "489217b535a7bccbe76e74b5f52d97db933cb81c87fe5dea3709a6a656e0cce2",
+      "fingerprint": "f3fd07c5250f842a92181328d57c80aff47a765ea2ff64feadcb3070dcb9a69c",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "The right case rounds over while the left keeps its corner through the turn. The control is a fraction of the allowed radius and leaves the screw pattern fixed.",
       "version": 1,
-      "fingerprint": "aa4241f6ce767ff57052a21ce01f68cfb92f82725fe0c667e529aff3ff5c60ea",
+      "fingerprint": "2d9ec94939d8a694761f7bf14b8c5ad016894c903c808372c427736d94178da6",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "With width at zero the blue casings match. At full width a bright curved lip replaces the sharp corner only on the right, including on the rear view. Both keep the same outer size.",
       "version": 2,
-      "fingerprint": "527f7d3487852783e04a8c0935c9f3bbdbd3f1c4a010e7955edaf359d5b8edfd",
+      "fingerprint": "8ab75770dcd104af18da910708635d5e51aaa7902d2297845749f0662e5d8137",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Only the rounded right housing catches a thin bright strip along the new curved top edge. The left housing retains a hard corner.",
       "version": 1,
-      "fingerprint": "3ab72e257d8fae32e71245c842183a6ea89bef6c592d5d99f5337e231264bc5b",
+      "fingerprint": "94f80f5e6f1d5538fa8b96a0023e6ad97774aee241015f5cd4785c55b06ccf4a",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The rounded lip reached 68% of maximum radius and the description singles out the upper edge of the right housing. Keyboard at 320 and 1440 px · Bevel width 0% to 100%, View angle -180° to 180°.",
+      "version": 1,
+      "fingerprint": "758cfc0113aef9b3203e4c3ac4cf602c0348a5a49289c47124c3bd3d472e33a1",
+      "reviewed": "2026-12-30"
     }
   }
 }

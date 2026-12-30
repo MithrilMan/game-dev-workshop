@@ -1,6 +1,6 @@
 {
   "id": 223,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The white crosshair stays centered while the target moves. A cursor on the damped oscillation connects the initial offset and near-rest view to the same event.",
       "version": 2,
-      "fingerprint": "5b9a26ba533c07fda488eb82c20ebf40f7fec494675f9560888d983cd0788646",
+      "fingerprint": "59375674d80e5e03885c28eea46d89ae8306a538140c9e5a6729fb33bca75b8a",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "The time cursor lets the reader catch a zero crossing before the shake ends. At one second the horizontal disturbance settles back on the crosshair.",
       "version": 1,
-      "fingerprint": "8e6850c1e718f71047d435c5ad28e627ce019394cc7f58d6a8cfcc49d1376bc9",
+      "fingerprint": "114e7bee022762c2482687d13b881784131ab3cfee830f32ada47993a32a436a",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "The default tilted horizon straightens with zero impact and tilts farther at full strength. Advancing the hit reduces the reported envelope from 76% to 4.6%. The same crop transforms the road and car.",
       "version": 2,
-      "fingerprint": "0c7229f5ba8bb075e4d0f1255a96730e3c0f7d03a32c89c0ca52ebba44dce3a6",
+      "fingerprint": "19784173ba6ca9f646dcff5c73a2b1296d869425eda73cb11e540398aebb0961",
       "reviewed": "2026-12-29"
     },
     "evolution": {
       "status": "verified",
       "reason": "With the beam visible in stage 8 the horizon and horns jump together. Removal stabilizes the frame while scrubbing still moves the animated neck. This offset and crop cannot produce parallax.",
       "version": 1,
-      "fingerprint": "fd7603c2ea7bf9df3bbd0496ede7352a8c9c20639dceb8c0f37c6a9816a85e31",
+      "fingerprint": "0fdb3e15097c4fa783c6ac60d2cc8427453a49bd733ecff0bb13d40dc6c42e2c",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At 2% the left tall lamp leans and the car tilts. At 90% both settle together with the same impact strength, consistent with one transformed picture.",
       "version": 1,
-      "fingerprint": "4a1a369e7bbb6431a19e194d78ee980daabb24c3618459e66eeac9aa05ee65fe",
+      "fingerprint": "f0062f44a1701d00a7ef85db2ade17dd905af69ecbeedf3ceb204da64c446bb5",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The recovery reports 8% shake strength and the caption uses a lamp post against the frame edge to explain movement. Keyboard at 320 and 1440 px · Impact strength 0% to 100%, After impact 0% to 100%.",
+      "version": 1,
+      "fingerprint": "de0ab35a1f571ecf9082f0ab4f93667b4911c1500662a2f29d465d17ab48558f",
+      "reviewed": "2026-12-30"
     }
   }
 }

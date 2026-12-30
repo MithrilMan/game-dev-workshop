@@ -1,6 +1,6 @@
 {
   "id": 66,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The fourteen gold roots stay on the ground through the gust. Tips near the middle bend less than the ends, showing the correlated bend across neighboring blades at one instant.",
       "version": 2,
-      "fingerprint": "08398fb401c48085787f2317db2b21176d264e70b24b8c01d9161a18c2b8b5b6",
+      "fingerprint": "119dd15e5cf152358a1e9a556e5342728e28811d18ee652b9130649b92455f9b",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Wind strength moves blade tips progressively away from their roots. The controls compare amplitudes at a single gust instant, so uneven bends do not imply a playback sequence.",
       "version": 1,
-      "fingerprint": "0c0f4201aa4358cf85df4a3eab459370adc6a050820c592473015072d36013cd",
+      "fingerprint": "31b213c7c0ffa9cf5612c04814ac02f7565b6fb1e946f43b21977516f4c40128",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "Zero strength removes the wind arrows and the collective lean. At full strength sweeping phase changes which patches bend left or right while the blade roots stay put. Arrows sample the middle row of a sine field.",
       "version": 2,
-      "fingerprint": "4e938f55e82339380f5593d3e8615e61a0b61a5613034a3bd9031d8b94fe3c08",
+      "fingerprint": "f9bfc4349c61de73648d39730c09a96f4bc82aa03e9394c7ab9108d6066a69f4",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With the scattered plants present, stage 3 shifts frond tips beside the path relative to the stiff mushroom stems. Removal leaves the wing beats and portal motion independent. Only the plant vertices use the wind offset.",
       "version": 1,
-      "fingerprint": "06de4c6fbedaf7e833531f78f3b17299b806630a2dc5873f247a0c180557faea",
+      "fingerprint": "16a1e71cd76e4887c923d8061ce502174cddc864a647b373f588b39cbf5c1028",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At 95% bend the middle arrow reversed between 90° and 270° and reed tips leaned in patches over stationary roots. The question separates height weighting from a uniform shift.",
       "version": 1,
-      "fingerprint": "320450b1ea6e929fcca573f373e2e4ed4002bfdc497746659c3d64e12d628f5a",
+      "fingerprint": "fc381f47ede1680c3022925b689363405d4705ccc7e51e686b72ff4310fadefe",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The two named phases are half a cycle apart. The caption relates the central arrow reversal to the lean below it. Keyboard at 320 and 1440 px · Gust phase 0° to 300°, Bend strength 0% to 100%.",
+      "version": 1,
+      "fingerprint": "5273700783da89f5552e9cb53ba8ab70acb51c151116b5288fe700017e48926f",
+      "reviewed": "2026-12-30"
     }
   }
 }

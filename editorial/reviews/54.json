@@ -1,6 +1,6 @@
 {
   "id": 54,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The paint flakes and diffuse glint stay visible as a separate narrow white arc appears at the upper edge. The omitted attenuation is identified.",
       "version": 2,
-      "fingerprint": "ec77805bc84124363c9c1b004c6e679062d168eb9980639b0149f91a91585659",
+      "fingerprint": "dcab7dabb1d9df68e46d27a2934e9c43c722b1630a615e069ebf9abd528a3e00",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "At minimum both pieces are matte blue. The clear-coat slider adds a sharper reflected layer to the right alone, visible from both lighting extremes.",
       "version": 1,
-      "fingerprint": "29db3a748c31323d8322246b691fac434a2f58e2dcb23b447fbce3243d01f477",
+      "fingerprint": "70b9181a3ae6bd8b30c998d31cbc5b25636ef8f2b0c3ed12514543b637a0c788",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "The bare blue piece has a broad highlight. At full coat the right piece also picks up small sharp white reflections. Turning the light behind them emphasizes the added rim.",
       "version": 2,
-      "fingerprint": "49df61f95a11aa0df6c78ba7815c11e353bb42ae56c5b06a4022de92bf26c30e",
+      "fingerprint": "41f61e030b9115be4ec741649c7ca32ed14ed3cd58306bbf42a68ed8528cec87",
       "reviewed": "2026-12-27"
     },
     "learning": {
       "status": "verified",
       "reason": "The coat added a second compact glint to the painted badge. Reducing the base roughness changed both badges while the top highlight remained on the right.",
       "version": 1,
-      "fingerprint": "5e739e7cbfdf5761d0d7605a9cdc4c51676acef85c1298d61eaac37cf18b1c0b",
+      "fingerprint": "e12c877bdd719e863aa62da21401ab1f12e2d0dff6ea58ca0485bd07935009cb",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "A sharp extra reflection appears on the right head and stem over the broad blue base. The left finish remains matte.",
       "version": 1,
-      "fingerprint": "c6ae7c909ff3d1fc61262c5eae165747e271c526a6ffe3f9d667f5fe3592afbd",
+      "fingerprint": "29cba8a3db7c097ea6ca6bdeb84fca2b2908ed3ec8c80762046470e858d2829b",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The unchanged bare paint and the second sharp reflection above the broad highlight are distinguished in words. Keyboard at 320 and 1440 px · Clear coat 0% to 100%, Light angle -180° to 180°.",
+      "version": 1,
+      "fingerprint": "68706996ce7801129a86fb5834855e76ba5450f3f55f3036a4498a06f122fd7d",
+      "reviewed": "2026-12-30"
     }
   }
 }

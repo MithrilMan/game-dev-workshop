@@ -1,6 +1,6 @@
 {
   "id": 21,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The common hub and outer radius make the silhouette comparison legible. The gold vertices show why twelve samples leave a polygon while forty-eight describe twelve teeth.",
       "version": 2,
-      "fingerprint": "8dbdf8b671b9dca975a960cfed59a78d183de72571501eab63f6e85598c690a0",
+      "fingerprint": "12eca35fbd9b60cef9db6c7b0644d62d7cf2e51ad10ec17b940d3cc440cfe451",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Radial cuts change both copies together. Turning them exposes the back of the rim without altering the triangle count. Both ends of the angle range face the same direction.",
       "version": 1,
-      "fingerprint": "29c7d78a6eb55ef048741429b7ef259f61b01e9384f2e0e7e67b12df212a3c4b",
+      "fingerprint": "7d12c89bbec2240ef90ff5576c2a8ef80a1607e03af5cc77faf00da44a63e8ef",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At six cuts the collar is hexagonal. At 96 its wire copy is dense even where the brass rim looks smooth. The count rises from 156 to 2,496 triangles for one revolved piece, not an entire prop.",
       "version": 2,
-      "fingerprint": "f7c57f2e1fa095c138c4332bb4e7917a1136b04c015311927e7537bfb530e95c",
+      "fingerprint": "e1b6de7fbf4616c1699fd9a20ab60f1d45d7906074da25cb47e1a00a5f20fb25",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The lip rounds as six sides become 96. The wire view and count change from 156 to 2496 triangles per coupling without a taller profile.",
       "version": 1,
-      "fingerprint": "a36bcf6f5b41c8998e262ae124f38410a932fb9cb4ac63f6d4c3488cf06bae0c",
+      "fingerprint": "87bc3a0861f62f8350e9519c891c8a12e31cda479a6ff7979dc4a667b5bf9f57",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The coupling readout quantifies the denser top rim as 96 sides and 2,496 triangles. Keyboard at 320 and 1440 px · Radial cuts 6 to 96, View angle -180° to 180°.",
+      "version": 1,
+      "fingerprint": "23c49014323201f064523c1bb0c1a390a51fad6ce0d2bd02933e1409318a0c50",
+      "reviewed": "2026-12-30"
     }
   }
 }

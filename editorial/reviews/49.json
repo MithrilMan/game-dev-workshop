@@ -1,6 +1,6 @@
 {
   "id": 49,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "At zero the timber bands are straight. A stronger coordinate offset bows the inner lines around a knot while the outer ends remain close to the ordered pattern.",
       "version": 2,
-      "fingerprint": "5fbdf0fc715882d40d9e091cbce4891414270b27d53025f220fe580e4e143573",
+      "fingerprint": "974260af126debdd9f2e71cdbca577ffd74f966726ad972e354662a53e501860",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "At zero knot strength all grain lines run horizontally. Increasing the warp separates neighboring lines locally, leaving a stable reference along the outer edges.",
       "version": 1,
-      "fingerprint": "1040a386e16a3df7b9d9cc299efd7842ea0369862af5e00cff3fd50676d41ed8",
+      "fingerprint": "23f37b4a39300c93c580cd430c3443d098524f7e8b2ce1d4d17b69928ebf0854",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "With distortion off, nearly straight grain crosses the board. Full distortion bends it around a fixed knot. Raising growth bands from 3 to 22 tightens the spacing across the plank. A coordinate warp supplies the grain.",
       "version": 2,
-      "fingerprint": "99639ab64345d469aea63ebbfd8a8090c534d23d859f4ed39dc702d448a9d3cb",
+      "fingerprint": "97e03090270175769b1904dff1727f350b391f490eeefe37802362054bd47f0c",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "Stage 1 puts fine bands on the pale slope beside the dock. Removal smooths the exposed sand while the rock pattern stays. The bands are procedural color detail only.",
       "version": 1,
-      "fingerprint": "69c93fb0cfe74aa9ed701d275120a2bfddb7810156a6500b2afad9db025ad170",
+      "fingerprint": "68a8b9c92f1e13aa2d0db29b587c2e1e9e7009f4bdae7d2cbfcceb540d04cb99",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "Near-horizontal grain bends around a central knot as the coordinate warp increases. Farther from the knot the repeated bands stay recognizable.",
       "version": 1,
-      "fingerprint": "10224fba63bd65f7c1422fee665ad446df4dd4761394d91351ed0d44bb84b2e9",
+      "fingerprint": "5c69bbc00cea0f18b0d6e3775e8c6cfb691467cbba2679daeed9fec16d51370a",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Distortion reached 97% while the grain count stayed at eleven. The knot is the reference for the bend. Keyboard at 320 and 1440 px · Knot distortion 0% to 100%, Growth bands 3 to 22.",
+      "version": 1,
+      "fingerprint": "a512faa824350c8a204b00efe2e53012189b6aecf4ba5be4ab48aa8f4b64379c",
+      "reviewed": "2026-12-30"
     }
   }
 }

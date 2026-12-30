@@ -1,6 +1,6 @@
 {
   "id": 249,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "Five parallel incident rays hit facets that start level. Opposite tilts send the gold reflections in different directions, illustrating a rough surface through individual mirror reflections.",
       "version": 2,
-      "fingerprint": "14db0df48e3bdebdafbd3c13492c81dcca71a91ff84826935962c5cd56b2c77a",
+      "fingerprint": "bc3a29f8c21e7384adab508eb4a52a526b1ff88696572028dfb27dfbf9ba428a",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "The supplementary sample changes how the orange body reflects its environment. A full metallic response shows distinct room highlights, which move with light rotation. This view isolates material response from the larger scene.",
       "version": 1,
-      "fingerprint": "0bd4d662327480d7605a63d579556cb47c4355b4de0c4a36656dcf68bd72186e",
+      "fingerprint": "6e20da0828f2ff547056895e3f83737b172d55bacc4ff29fddf3d68b1bed82d7",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "With Metalness at one and Roughness at 0.03 the sphere reflected bright panels against dark room shapes. Orbiting shifted the panels. The guard responded to the same controls on its flatter faces. Both samples use the same local shading model.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "a7489b08d3dce4f310352d0bb1abea571bff3f789a13ec79a0fa7e764ff242f8",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The studio panels visible in the smooth sphere merge into a broad soft highlight at roughness 0.72. The guard changes with them while the room light stays fixed.",
       "version": 1,
-      "fingerprint": "1a30b73f2c90489c351c2e9a48c04fe92fa99bbcd5049912a28c37aae824f938",
+      "fingerprint": "87a5b3f10969b0f968be9e39a7c4bf0ebf0cdcaf9cb496d60861e96bbcbbebea",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The isolated description explains spreading panel reflections at constant full metalness and environment as roughness rises from 0.05 to 0.72. Keyboard at 320 and 1440 px · Metalness 0 to 1, Roughness 0.03 to 1, Environment 0× to 2×.",
+      "version": 1,
+      "fingerprint": "7d78660bb52413fa66f1da6bfa13f58ab71d23b87211db91f5514eda7e630476",
+      "reviewed": "2026-12-30"
     }
   }
 }

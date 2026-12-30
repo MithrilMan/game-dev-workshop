@@ -1,6 +1,6 @@
 {
   "id": 56,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The folds retain their alternating broad dark faces. Pink light strengthens in a narrow strip at each turn, so the response is localized to grazing regions.",
       "version": 2,
-      "fingerprint": "1f781a880069075079346b070e529211fa6eb60912c948f3bc28460e6c787e63",
+      "fingerprint": "4e5845209da3bcd44d89ec9fc5f0431dfd3fd34944a46dd226981817a5643c85",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "The sheen slider restores the uncoated appearance at zero. Changing light angle makes the extra pink response easiest to spot along the neck.",
       "version": 1,
-      "fingerprint": "48a5c1b72f91aad96ef553ec14a5da73495936affbd3e4fe98b72795a970ef37",
+      "fingerprint": "baf3ee3c9fb1249e339b2550ba323956f9f588d9b0fdc744a739e31287ea9556",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The right shoulder and base pick up soft pink grazing light as sheen rises. The bare purple reference stays darker, especially under backlight. No fiber geometry is added.",
       "version": 2,
-      "fingerprint": "0d0a0fbcba4271ce47310dcc1f7c518fecbac8f56a06b481efd0f802241e4b56",
+      "fingerprint": "a10603ed84326d10144d5ab915fff069aa6ca256a4d3f6f3125d1cc02b087c08",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Soft pink light appears at the shoulder and lower flare of the right pawn. No fibers extend beyond the silhouette.",
       "version": 1,
-      "fingerprint": "04b00ce67e9b9ff3801e63200bb57e15357f5b953a23a1e3d314e7c63e7df059",
+      "fingerprint": "5a81a1115c7308cec1719141698483f42d4399584099a9b17d513f9cd9b08f8e",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The shoulder and flare gain a grazing response without strands changing the outline. The lamp remained at −50°. Keyboard at 320 and 1440 px · Sheen 0% to 100%, Light angle -180° to 180°.",
+      "version": 1,
+      "fingerprint": "44c09a7418ab644c4a8684c931ebb342faeb91fef6640499e2237f318167a7ab",
+      "reviewed": "2026-12-30"
     }
   }
 }

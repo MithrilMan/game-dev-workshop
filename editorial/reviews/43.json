@@ -1,6 +1,6 @@
 {
   "id": 43,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The cyan rows and violet diagonal cuts fit the original triangular outline. At eight edge segments the 64 small faces explain why the cost grows faster than the edge count.",
       "version": 2,
-      "fingerprint": "68b8def36113e26dcc9282f5b99eccbd5772d42fe8614b13fc05836e83af418f",
+      "fingerprint": "39ebcf2e62d4129398c8bb79c14a31dc2771d39523219f58d3ad1ae2420b674b",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "The source remains fixed as grid divisions change the result from 18 to 9,800 triangles. View tilt reveals the ridges left between coarse samples.",
       "version": 1,
-      "fingerprint": "7d31cdfe37e64dac4cc886bb8781a730b6f0f8b59304d77b3308b197d74adea9",
+      "fingerprint": "69c680a557103a58db8e256b9095c40038bd8b0ae084c74fc25a8eba5692e75b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Three divisions miss almost the entire stamped motif. At 70 divisions the wire grid follows the fine rays. The side view reveals actual vertex heights on a CPU-built grid.",
       "version": 2,
-      "fingerprint": "85b85e6ba4e6eb04d115f4d4df18faefd8bf649e2ecf17154dd661da5c9e08a4",
+      "fingerprint": "8742d8e7513ba19d0e7921d8fedf79d4dcb857c60215ab00d2b73cec9036d1c5",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At 18 triangles the coarse surface misses the flower. The same displacement field resolves petals and concentric rims with 4608 triangles. This is a grid illustration.",
       "version": 1,
-      "fingerprint": "e8b5f5859de211e1286e5b0a3d4ac95a88a3eb46f8ddc7fb0d79f66dd4c8c643",
+      "fingerprint": "945ea6333ca80742239949d34ea7efd68a068ea30cd602d3f072590023ce5128",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The coarse and dense flower grids are distinguished by a triangle count reaching 4,608 and a ridge description. Keyboard at 320 and 1440 px · Grid divisions 3 to 70, View tilt 0° to 89°.",
+      "version": 1,
+      "fingerprint": "9330532198ddafd904c417b28a97e74b26d930a36501565b34c6d783377255d9",
+      "reviewed": "2026-12-30"
     }
   }
 }

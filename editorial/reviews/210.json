@@ -1,6 +1,6 @@
 {
   "id": 210,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "A sloping guide links the cloud to its offset patch of shade. Both shift over a fixed hillside while the light direction remains constant.",
       "version": 2,
-      "fingerprint": "066e9c2905b957f23ab82392879d7ab41656dee30bb2313f35400a2e199342e2",
+      "fingerprint": "f1a6b0f21d28311c7db242365c30a950187b979047230223673321dd921a01a8",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "The cloud position can be used to predict where the shadow lands by following the sunlight guide. The hill stays in place throughout.",
       "version": 1,
-      "fingerprint": "78a984f34b848953818cb5d8c71cccd667becfe047bd347d5af2c1871ef1498b",
+      "fingerprint": "f5cfed61e3e8566862c4e5ab85d766e109ad1c346865b156e8a31bde5851ca0d",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "Cloud travel moved the patch without changing the displayed level-ground offset. Reversing the extreme sun tilt reversed the estimate from 1.39 to −1.39 m. The rounded guide is not a simulated volume.",
       "version": 2,
-      "fingerprint": "05fbd9f72d7c3fe9ba2adfedf257be544e3ffb7f640043734fe764f3ed282df9",
+      "fingerprint": "9a779bd6ea01f8c1e60fc7bcba0baef21a970eb19a382c1c468e9d7bdc6bc21a",
       "reviewed": "2026-12-29"
     },
     "evolution": {
       "status": "verified",
       "reason": "With scattering retained, stage 5 shades the path and mushroom caps. Scrubbing Owl moves a cool patch over the feathers. Removal brightens the path without deleting the static depth shadows. Projected noise approximates cloud cover.",
       "version": 1,
-      "fingerprint": "06de4c6fbedaf7e833531f78f3b17299b806630a2dc5873f247a0c180557faea",
+      "fingerprint": "16a1e71cd76e4887c923d8061ce502174cddc864a647b373f588b39cbf5c1028",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "Reversing the tilt shifts the flat-ground estimate from +0.96 to −0.96 m under a stationary cloud. The patch also changes shape across the hills.",
       "version": 1,
-      "fingerprint": "16f7c00666787f2c7dac415b2d827f8fb66c4e9bf251e08a5302a59bb0bb6ddf",
+      "fingerprint": "02d1d0dc6eb4a9ab41fe3089c6def652c4adafbd6165815ddc750b553fb60329",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The cloud stays over the hill while tilt changes. A signed ground displacement of −0.96 m locates the offset from its center. Keyboard at 320 and 1440 px · Cloud travel -150 cm to 150 cm, Sun tilt -42° to 42°.",
+      "version": 1,
+      "fingerprint": "3d1a813473ac3c9dd007b40ccc7fc01eb2aa64380751a6dcb0b5207f7bc5116c",
+      "reviewed": "2026-12-30"
     }
   }
 }

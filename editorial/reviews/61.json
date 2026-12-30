@@ -1,6 +1,6 @@
 {
   "id": 61,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The amber pointer and door move together from the first bay to the fourth. All panel seams continue to meet the upper row, which makes the shared module width visible.",
       "version": 2,
-      "fingerprint": "316a8d817845d4f50eff94efad3302c5c9705e0c6a13f95c6632592df6b5daad",
+      "fingerprint": "daa7695a02d70d9685ab3d9f6dd736ddfeed661d60e701c385865a810eb0653b",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,29 +34,36 @@
       "status": "verified",
       "reason": "Stepping through entrance slots swaps a whole lower panel each time. The four allowed positions illustrate a grid constraint without implying arbitrary placement.",
       "version": 1,
-      "fingerprint": "94077c535d11858ae4952f05c8bd27d3a4bba3ef0648a83a3bde30d23d1ed049",
+      "fingerprint": "621775fdd8a43f0a63592833def03de75ac7e39dc0f7c50f48835f4afbb3aed4",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Three to seven bays keep both towers attached. The entrance snaps to either end, and positions 1 and 2 share the first bay on a three bay wall. The kit models a straight span with fixed sockets.",
       "version": 2,
-      "fingerprint": "14eb53b272749388ae98a34613f7aaafb5ae0a095c75127c93b16d3b85588a9c",
+      "fingerprint": "e8bec1a14b4596d0150b84de5739f3458105799b99a88fa63dcbac91c25d6048",
       "reviewed": "2026-12-27"
     },
     "learning": {
       "status": "verified",
       "reason": "The entrance snapped to the first of three bays in the first two presets, then to the second of three and the fourth of seven. The adjoining wall segments stayed aligned.",
       "version": 1,
-      "fingerprint": "e971f2ceee03ea35eac476c4c53ca85230aceb22086e8258e545c461a4e259c3",
+      "fingerprint": "98d3dcc385906ef73193fe07aefaebc33b953501217d752822d7ed10a890e2bd",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "With five bays, the arch and steps moved from bay 1 to 3 without disturbing the parapet or towers. The width question addresses the outer joints on this straight wall.",
       "version": 1,
-      "fingerprint": "84303b27288c74f8cb442af4e34e9662a4e3e30a79008e05185dfff15a70483a",
+      "fingerprint": "a5d6dcbf2eea288c0e269b75271e04256448368d9723dac7f19cea5a4f115cee",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The readout locates the entrance in bay three of five. The caption describes the arch and steps trading positions. Keyboard at 320 and 1440 px · Wall modules 3 to 7, Door position 1 to 7.",
+      "version": 1,
+      "fingerprint": "06bbc059a5272e15461ade878f4fcce5db9eacceb80df5f7f65bf0e46225125a",
+      "reviewed": "2026-12-30"
     }
   }
 }

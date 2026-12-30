@@ -1,6 +1,6 @@
 {
   "id": 250,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The box is the sole hit at either end of the sweep. As the sphere crosses the ray the diagram counts two candidate objects and ends the visible ray on the nearer sphere.",
       "version": 2,
-      "fingerprint": "1adf38677dcbd5b6c36bd05e63cd9c8bd2ea2bc5eeec2531fa30b442e347bfb1",
+      "fingerprint": "e3e7baff36cc3478a1fb1e0462bbc5405cc238af8fca05647cc6421fdb725989",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Moving the sphere through the middle of the sweep shortens the hit distance. At either extreme the ray reaches the same box, demonstrating nearest opaque selection.",
       "version": 1,
-      "fingerprint": "e94639e3f6535c5b0e95c96ff03d8c9a09c028ac4dfc05ac54810f185290267f",
+      "fingerprint": "cc1a9e85db1c27fe3cb1efcff3783bff7f860ae98cf87d48c32cc13104219466",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "The angular endpoints send the ray toward a low mirror and an upper mirror respectively. Zero extra bounces gives one intersection and six allow seven. The connected segments represent planar geometric queries only.",
       "version": 2,
-      "fingerprint": "201d01e12a3ed9219ad8f6f9877bb4053f2446785836ee6bfa7fef9a823f7986",
+      "fingerprint": "52ae1c1bddc66c7d40cfa82b22e54d3ba8986f7bb7b5be278c38171e40aa2eca",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "The first segment reaches the same central sphere at 9°. Four extra bounces extend it to five intersections including the left wall, with no radiance calculation.",
       "version": 1,
-      "fingerprint": "b59d76c3e863a6e0c301439cfe6cf03a0a838b9cb61ed4851851ccce532facab",
+      "fingerprint": "1bb5ee47f6481690d2bd82c2ae7c502f19db7cbb5130b31a3807632613b3f93b",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The continuing ray reports five intersections with path and normals labeled separately. The launch angle and first hit remain fixed. Keyboard at 320 and 1440 px · Ray angle -29° to 29°, Bounce limit 0 to 6.",
+      "version": 1,
+      "fingerprint": "b5c722180430a9d9aca36b44c79e528c21af1cc26c1603b91d620c71c613930c",
+      "reviewed": "2026-12-30"
     }
   }
 }

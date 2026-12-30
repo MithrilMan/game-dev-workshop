@@ -1,6 +1,6 @@
 {
   "id": 99,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "Beyond either box overlap the sphere uses a single probe. Inside the overlap at the default position, the displayed shares read 7% warm and 93% cool, consistent with the marker near the cool end.",
       "version": 2,
-      "fingerprint": "51452a6602c921a8660974784de574b7653cf8948f8369a52f997ea48a9e6120",
+      "fingerprint": "6b6b187e9dd4badb51be87eda51d2eeb5fe5887a54af712870fa3bd00569ca96",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "The halfway position reads 50% warm and 50% cool on mobile. Moving beyond either side of the overlap gives a single room color in this two-probe blend.",
       "version": 1,
-      "fingerprint": "5614cbdf4e2ece303805920e6b3efce6cf11d99f5216bedf4e8e460d938f6bca",
+      "fingerprint": "2d4400cdc704d61663c6eeefd2b75d65c4e7c4a3675bf1df81dd6ef59cb5b711",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Moving across a 10 cm overlap gave the blue room at −6 cm, both windows at the center and the copper room at +6 cm. Widening the blend let both appear farther from the doorway. Two environment samples are interpolated.",
       "version": 2,
-      "fingerprint": "8e6ece3c0793c6004b6f115203fb5e1528e6b990142b856f9436bc731061598a",
+      "fingerprint": "3b6544cc562661f620fa6732740b52058f4051d7acc0effe9e715143499f0d16",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "With the ball at −40 cm, widening overlap added a second window and raised copper weight from 0% to 35%. Blending two environments softens a switch without reconstructing depth.",
       "version": 1,
-      "fingerprint": "181308b7402eb1cf5a97a71a31beb158694e83a8bf6dc18fb5a9edb085840e97",
+      "fingerprint": "d7dbab37c4fbc87488f12244b4c10d8c176f49c1992e4fb6e4a29ba85b6fa45c",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The overlap control reports 35% copper-room influence at the same ball position inside the blue hall. Keyboard at 320 and 1440 px · Object position -200 cm to 200 cm, Blend distance 10 cm to 360 cm.",
+      "version": 1,
+      "fingerprint": "ee42012d581d45ce1b5660c84920fa4222db8e182a9152e34dc273a701d6bc3e",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 107,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "White flecks trace the same curved shore in both panels. The dark sand band widens only inland and grades back into the original dry color without shifting the coastline.",
       "version": 2,
-      "fingerprint": "c16512ff18eda548f6ec8141730bfc42a33b684b999e02e3ee503b9ec40a9dfb",
+      "fingerprint": "a0201e9478e22e1d942161ddbd2286ffb30c7498f44d2edad0060addbf423af8",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Changing the wet band extends the dark gradient landward. The fixed waterline makes this a surface blend and provides a stable origin for comparing widths.",
       "version": 1,
-      "fingerprint": "37ad7032bfabb71ef8a6d39d3ae8e9a2f2fb1325e26fcfebf51049f4390e6f0e",
+      "fingerprint": "87ddd2d80b826ff3020e67df4f566f68396eee973d1ce29d2647de39d209e321",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "Tide moved the irregular foam edge across the beach. At either tide extreme, widening the wet band darkened more sand without relocating that edge. The instantaneous height blend cannot leave a drying trail.",
       "version": 2,
-      "fingerprint": "96ffc094fdfa04811a2ef0bad974db7d548789f10ab6f7ae1ed0de89eec60d68",
+      "fingerprint": "6840813a194843b22caf41c83fdf9a83d373c81fe63dbeda6b994f63266e5f63",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With waves and absorption, stage 7 adds a narrow broken fringe along the islands and below the sailboat. Removing it clears the white band while leaving wave glints. The mask only knows the depth gap to visible geometry.",
       "version": 1,
-      "fingerprint": "69c93fb0cfe74aa9ed701d275120a2bfddb7810156a6500b2afad9db025ad170",
+      "fingerprint": "68a8b9c92f1e13aa2d0db29b587c2e1e9e7009f4bdae7d2cbfcceb540d04cb99",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At the same tide offset, widening the band from 3 to 95 cm darkened more sand beside the unchanged irregular foam edge. The exercise separates current height from wetness history.",
       "version": 1,
-      "fingerprint": "da38e184bbfde594764afec7d007bfad6b8b9181c1baf684b5d759a57b8575cf",
+      "fingerprint": "0218a7dd3174d81e26b13eaee4b78741431816c36e61be557658ba9bc3997ca1",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The damp strip widened to 95 cm without changing tide offset. The note distinguishes the fixed waterline from wet sand. Keyboard at 320 and 1440 px · Tide offset -110 cm to 110 cm, Wet band 3 cm to 95 cm.",
+      "version": 1,
+      "fingerprint": "73a2527a959474e658ed057ebc1ed98ab30ebc8250616fb92866ac9d1af14005",
+      "reviewed": "2026-12-30"
     }
   }
 }

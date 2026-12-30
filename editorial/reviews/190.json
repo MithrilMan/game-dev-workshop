@@ -1,6 +1,6 @@
 {
   "id": 190,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The four cuts meet at one junction in the assembled block. Opening the gaps keeps each colored face and its matching edges intact, making the pre-existing pieces identifiable.",
       "version": 2,
-      "fingerprint": "fc611c9210fbde1a290ba636ac7e3729bf5073ef3eac10c9be25a32fbecaa405",
+      "fingerprint": "dd33870d0eceb1384c3699c8cc345913ae566b7031422e803f7adf2faefb5557",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Separation opens existing seams and leaves the count at 24. Turning exposes the thickness of the pieces while retaining the same fracture pattern.",
       "version": 1,
-      "fingerprint": "654f3597afff7aee2037ff20446dd3ecfa89271c1819eefbd3d1436f50ae8255",
+      "fingerprint": "480bc928087884ea2c544bd2b69698c863be6dd1b8e3786422474a19f94af6b2",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The wall closes into one fitted surface at zero separation. At full separation the same 24 irregular pieces expose their matching edges, also from behind. No crack is computed at runtime.",
       "version": 2,
-      "fingerprint": "9d2692ae2a37a387c65dc0af4105f03db6809879b82d2f8d07f64d417691bfbc",
+      "fingerprint": "85c86ef3ccaccfd0d76d052bf5cb25e2f1c94d739342cd7553591fd7e591742d",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The angled wall opens along the same slanted edges while the count stays at 24 blocks. Exposed side faces belong to pre-cut pieces.",
       "version": 1,
-      "fingerprint": "165beb000ab33f3f50d35bbb1ea749c07d807df91554c4473d451925e351b49e",
+      "fingerprint": "ea05b54a0011c3834a8baf7a028a5392402170d0e7059705dfe7cbc8da982e2c",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The text identifies 24 blocks and the same fracture pattern. The opening seams expose more of the existing cuts. Keyboard at 320 and 1440 px · Separation 0% to 100%, View angle -180° to 180°.",
+      "version": 1,
+      "fingerprint": "d660ad375a7a6d35220d0e0b9744ce22da834d903edf80483952fdec86ed049d",
+      "reviewed": "2026-12-30"
     }
   }
 }

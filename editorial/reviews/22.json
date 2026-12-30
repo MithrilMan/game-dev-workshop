@@ -1,6 +1,6 @@
 {
   "id": 22,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The four-sided mesh leaves large gaps against the cyan circle. Increasing the side count to twenty closes most of each gap without changing the guide or the reference mesh.",
       "version": 2,
-      "fingerprint": "f7bffc923c3c89c45bde53899f9ea39d50ebd5258aec6507157656eff813d28d",
+      "fingerprint": "6a9f5e5f93035c4cdd262c439238996c2b6f47fa7168e2694ab6099855a5ddc8",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Sides runs from 3 to 24 and changes the count from 78 to 624 per coupling. View angle changes the visible facets independently.",
       "version": 1,
-      "fingerprint": "14a0c43b1b432605ca6182f5582d4e8aace1ed66c3d4ea43361a8e6f1d73e596",
+      "fingerprint": "6d315530fffbccf6106afa56fc09f97ddea3472808ddaaba4fe94594449e21a3",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The three-sided fitting has triangular lips and broad, flat highlights. At 24 sides the cage follows a much rounder outline. Turning it shows that the facets are part of the mesh.",
       "version": 2,
-      "fingerprint": "07d87504f8f1db2665a1db4e07218ef41c08e73b381c66984af2c54d8bce9fea",
+      "fingerprint": "e22b94367eff4788925984d3af12db259f5165b8c59e1234dc9d7d5a999ca15d",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "A triangular opening with 78 triangles becomes an octagonal one with 208. The changing rim silhouette is visible even without the wire view.",
       "version": 1,
-      "fingerprint": "768c093ef223053d34da202b07f75876c1317d8f2aea5328c2332ec325391b2f",
+      "fingerprint": "87b22774bf2703b83c3e75b4604f6acd44626bfff2a49157bbe47f2579d6ddd0",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The triangle and eight-sided opening are named. The second count gives 208 triangles while the profile stays fixed. Keyboard at 320 and 1440 px · Sides 3 to 24, View angle -180° to 180°.",
+      "version": 1,
+      "fingerprint": "f19fa7d56ad85dc3c0c5e4e92266ad24bad32f08e7ef91afc46eed7d48b564d0",
+      "reviewed": "2026-12-30"
     }
   }
 }

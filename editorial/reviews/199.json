@@ -1,6 +1,6 @@
 {
   "id": 199,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "Coincident scout disks reveal one disk of terrain, the thin overlapping lens gives just under two, and separated scouts give twice the area. The common fill counts the overlap once.",
       "version": 2,
-      "fingerprint": "796c1560e0272fcf8f5d49731c6aa03c30cdb04bace967750c14adb0b46f6901",
+      "fingerprint": "d4c0bae0c6a7a5830aa667a8b97f0b1386d756363ad2c860aa9f3668f5ad870b",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Separating the scouts grows the union until the circles stop overlapping. Removing an observer in the grid view reduces visible cells while the explored total remains.",
       "version": 1,
-      "fingerprint": "b004007c75943d5faa3c68c020517bb3e5152d18394656d3907c97177228f62c",
+      "fingerprint": "55ba24cccba753a793d4dffc07e27584ddcf00cad1ff2179ae71fcf92b2e5aa9",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,29 +41,36 @@
       "status": "verified",
       "reason": "At 158 cm range, shifting the amber scout between extremes changes shared coverage from 90 cells to none. At zero range the cyan footprint remains on its own. The union tracks no past visits.",
       "version": 2,
-      "fingerprint": "ee66ab09586253b43445e0834234a5ea60080415576b3c28877c43bf14cc1656",
+      "fingerprint": "bbf81272e945abf4dab2adefd1022e728b613421b7986b7a400bbef59b8962a7",
       "reviewed": "2026-12-29"
     },
     "evolution": {
       "status": "verified",
       "reason": "With teams, fog and wall tests, stage 4 reveals the red shield below the second scout. Removal hides the carrier and its contact patch while leaving the separate warning disk. The two sight masks combine instantly.",
       "version": 1,
-      "fingerprint": "9aa1ed6eabb391ea667dda896e4dd6bb4e1a8ff833778039c56cc63c2ae2826d",
+      "fingerprint": "23bcaacaf4bfccb86c944ba064bc8410ed4096d79a622e573bc155a5537f842c",
       "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",
       "reason": "The overlapping masks shared 138 cells. Separating them removed the white overlap. Reducing gold range to zero retained 162 cyan cells.",
       "version": 1,
-      "fingerprint": "a99b850ecbf7a0989422cd4809b4ed64c96b789cf312fccf2318dbdfb761323f",
+      "fingerprint": "1f92efb99a20896da7a441e13bd2f9441b19e25628fce94fb61c5a82cd206f3e",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At 158 cm range the amber scout crossing the wall cuts shared cells from 104 to three, while total visible cells rise from 193 to 294. The question distinguishes union and overlap.",
       "version": 1,
-      "fingerprint": "6204a497921b25627d9949220fefaac3e84468e693b4f13e2520c3159f9b9c05",
+      "fingerprint": "78fc12bf68b4ef8ac38b0b23172505c35525638a372c5139e7be361212169bd7",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The across-wall state reports 294 visible cells and three shared cells, distinguishing combined coverage from overlap. Keyboard at 320 and 1440 px · Scout X -230 cm to 230 cm, Scout range 0 cm to 240 cm.",
+      "version": 1,
+      "fingerprint": "d38519246cdf4b36e63bc10acec188f517afd5e210f1e7d87c5adff90a10ea7e",
+      "reviewed": "2026-12-30"
     }
   }
 }

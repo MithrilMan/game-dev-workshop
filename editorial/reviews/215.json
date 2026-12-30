@@ -1,6 +1,6 @@
 {
   "id": 215,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Light arrows above the cloud establish the direction of travel. Under the same silhouette, longer paths through the thick center darken the underside more than the thin edges.",
       "version": 2,
-      "fingerprint": "d6c34df0045aacc88cec37a6f15062dd945c80c9af3131b51cc8195f7c4dafca",
+      "fingerprint": "00f5fc78c4d72df4d9ce53780cae5d395c9407104206b820fe98d255ebab8251",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Self-shadow can be turned off to recover the bright cloud section. Restoring it shows greater attenuation beneath the longest columns of droplets.",
       "version": 1,
-      "fingerprint": "fd8e116eab2c579061021ced79af61e1661faef73dad05dd3f42f919bfef00e5",
+      "fingerprint": "2478c34f74a167ef30ef6ec81edcb2b61dedee4c06367a57378162144b85b62e",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Full erosion separates the silhouette into wisps. Removing self-shadow at the default erosion preserves the silhouette yet flattens the lit interior. Only three sun probes are taken per occupied step.",
       "version": 2,
-      "fingerprint": "079c9d72211c5775b5f487f70dbf8bd5357709104f7ba3ed52dc47814fd23a02",
+      "fingerprint": "2a4427ce0dcd983d3dcd3d377cd7fa1b5acab4a43d91d6dcb7d39a21496a6f4a",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "The underside of the white strip breaks into shaded lobes at high self-shadow. The cloud boundary stays put, distinguishing light sampling from erosion.",
       "version": 1,
-      "fingerprint": "0d4703aa25a3c43e8a6620fd0a4012a9e9ad65579a6fed6f9b506dea0950b6d4",
+      "fingerprint": "04a201e5f38fb6c7f10e9481683b4960ce9f2b608733744bb10ea19b6db810a8",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The contour reference separates internal shading from cloud shape. The output reports 28 view steps and three sun probes per occupied step. Keyboard at 320 and 1440 px · Edge erosion 0% to 100%, Self-shadow 0% to 100%.",
+      "version": 1,
+      "fingerprint": "a7056c8ca161a1e3f8001240f4facb8dc41c7f9baf3f9ebaa2d3e2797c480953",
+      "reviewed": "2026-12-30"
     }
   }
 }

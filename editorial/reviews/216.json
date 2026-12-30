@@ -1,6 +1,6 @@
 {
   "id": 216,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Blue light leaves the beam along side arrows. The remaining blue fraction drops to 9% on the longest illustrated path while red stays near 89%, explaining the warmer transmitted light.",
       "version": 2,
-      "fingerprint": "0e4d21fd4b7c90518bd0ae9c97eb833b442e9d61db40de15310e439d1ba2b63a",
+      "fingerprint": "40d81cd8ca027cbe6f7732df6602ef67b990fa5ec30c45f437df7e7286713c02",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Extra path length reduces each surviving channel by a different amount. The readouts let the reader compare relative losses and are explicitly illustrative.",
       "version": 1,
-      "fingerprint": "78c5d7f4620fa700e0d60297267100ce2a3b2eb44eeccfa90416a2ee51177819",
+      "fingerprint": "42f52319512f5edf304b0dc548bf6f2c4f5c076c512af7058633c26b03d80392",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Extending the direct path from 5 to 380 km reduced the blue readout from 83.9% to displayed 0.0%. Aerosols dimmed every channel at fixed distance. No sky radiance is added.",
       "version": 2,
-      "fingerprint": "7b528c994cef79dd4e01b84f87fc24385f88e054502f4364f329138f6d0ef20b",
+      "fingerprint": "cba593ca8bd1584c8f3b28a933a5295b7c54cf3c51ff5d3e7a8e349137b838d1",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At 8 km direct blue transmission is 75.9 percent. At 210 km it is 0.1 percent and the disk turns amber. No redirected skylight is included.",
       "version": 1,
-      "fingerprint": "227952a4377138caf2b7eef1850e3f64f332d1d249d29d33a28bb9cd8f765b0f",
+      "fingerprint": "e78f4cd261629ba43a9fce562d42f908f690d81c855d74957fc2f3c55b1f1401",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The long path gives explicit red, green and blue transmission percentages of 22.5, 4.5 and 0.1 for the direct beam. Keyboard at 320 and 1440 px · Air path 5 km to 380 km, Aerosols 0% to 100%.",
+      "version": 1,
+      "fingerprint": "e9d0390c78c495cbcc2cea9f017eb8c9f348541b0651dd27cdbbbbccf73b402a",
+      "reviewed": "2026-12-30"
     }
   }
 }

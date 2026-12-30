@@ -1,6 +1,6 @@
 {
   "id": 39,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The gold line stays straight. As the encoded normals diverge from the flat purple strip, arrows pointing into the incoming light line up with the lighter cyan segments above them.",
       "version": 2,
-      "fingerprint": "7feec373ef25110d869b625e523591968e89b231d8e53aa6a59361283f6d480c",
+      "fingerprint": "9631de1732c2e06e877a004d29c5fc2f31cfa993ddc8ab03ff0f49af86abea10",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Normal scale controls the embossed appearance of the right tile alone. Tilt now reaches a grazing view while the RGB source remains face on.",
       "version": 1,
-      "fingerprint": "750b341f648cb59814d6379a9d99e9ca053c6c70be1bb2e52f313e5fadec5ddf",
+      "fingerprint": "b7a8ec4ea4e1158cb697eb83df847df1ca34f5000047e64eb558ff70ceb7d065",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,29 +41,36 @@
       "status": "verified",
       "reason": "The purple direction map remains legible at 89 degrees while the lit star collapses to a straight line. Setting normal scale to zero removes its shading on the same two triangles.",
       "version": 2,
-      "fingerprint": "12b9eab5df778ffe4a0df0044752f874a36689dc91df589d760122d18aa26b32",
+      "fingerprint": "57c097424efa9e97a4397d71acd4c72f8fe27f02b1d59c186fa464ef424c3248",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "Stage 2 roughens the column shafts. In Lion tiny variations in shading appear on the carved base while its corners stay put. Removal smooths the columns and relief. Stone uses a procedural direction and the statue a tangent space texture.",
       "version": 1,
-      "fingerprint": "8aacaeb29f76cb6d905a3eab75663ff2ac04cff23bab9535cd9bbc94c578f07b",
+      "fingerprint": "9294ade17443b443827848ba228d665ebbb2a5957ebda7e432a82aa512af63ce",
       "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",
       "reason": "The blue face gained a relief pattern without moving its outer edge. At the oblique preset both profiles still aligned, unlike a change to the mesh.",
       "version": 1,
-      "fingerprint": "109acabf5f4b3f0c60ddb6dfac58ff38ef9d2eb62f968500efb3dc917231eaf8",
+      "fingerprint": "34c3b7eac4c78337c6ab6f6a024daa583ede9d93e95851ba97c2a1e70cb511f7",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "The encoded blue direction image stays the same while the right brass plane acquires a flower and ring. The receiver still has two triangles.",
       "version": 1,
-      "fingerprint": "3fbe2e373bffaab23dd306b6ff49d90fbda7a8fd33a7b5a8391cdcf406d00ec2",
+      "fingerprint": "909382deef5eb06e335ffca5e21076c017cc8f9acf3b385c4aec5f2a202bb1dc",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The normal scale control changes lighting direction while the readout keeps a flat two-triangle silhouette. Keyboard at 320 and 1440 px · Normal scale 0% to 100%, View tilt 0° to 89°.",
+      "version": 1,
+      "fingerprint": "e8369552f5161a22393297c58a669478f4d5892a911e11128b0c3d70128a05f0",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 156,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Both feet begin on level ground. Raising the step puts the uncorrected pink sole below its top, while the cyan sole reaches the level located by the gold probe.",
       "version": 2,
-      "fingerprint": "fc63cf495bef4273d973f14416763b185ece0e30cef90a74a799ba6b3c3b5a03",
+      "fingerprint": "119d35795a028a6b4f9d7a1d831a1037275ad9342d23d955d05d502b3df8ce82",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "The step rises from 0 to 45 cm beneath one foot. The probe follows its surface and the corrected leg folds, while the reference sole increasingly intersects the step.",
       "version": 1,
-      "fingerprint": "d7acca57ca5a8e3ff23c741cb960afd6c0dd91b7b3ceff5a495b514d2c4a2f72",
+      "fingerprint": "37ff771b38e3b3736fa733d713a53f9b412deb4c67ef986929de6e8a4fbad133",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "The dotted baseline stays level as the tread rises from 0 to 62 cm and the right knee folds. At 38 cm elevation each slope endpoint turns the sole and its perpendicular arrow together. The foot remains in stance.",
       "version": 2,
-      "fingerprint": "c2416ab0c9054982d0a0560be4d26ab5e02c3bc0bc91fb4f52140675956548cd",
+      "fingerprint": "e244b5238461c2bd4c70b3eee0859237b0fb425749c8b5dbe655c501d310e973",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "The sole tilts from −24° to +24° at a fixed 42 cm elevation. The short normal remains perpendicular to the tread, isolating the orientation part of stance placement.",
       "version": 1,
-      "fingerprint": "d49f6b114f8edcb68d0449cc758ef2085f67cfc581a740ed3fcb137202c435c7",
+      "fingerprint": "03db22eff64cb5e1295a1967688f8afff9b318d63ebc71b99a91d0c762aa5b00",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The uphill state reports both a 42 cm rise at right contact and a normal tilted 24°. Keyboard at 320 and 1440 px · Step height 0 cm to 62 cm, Slope -24° to 24°.",
+      "version": 1,
+      "fingerprint": "c36c0b079711219680c5d81a0413c077a548b5bce5430458129642cb6c1cd009",
+      "reviewed": "2026-12-30"
     }
   }
 }

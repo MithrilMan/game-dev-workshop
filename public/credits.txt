@@ -18,6 +18,19 @@ educational material delivered in HTML and JSON. This grant applies only
 to rights the contributors hold. It does not create rights over facts,
 public-domain material or elements that are not protected by copyright.
 
+The closing gate (entries 290 and 291) — Game Dev Workshop contributors.
+Original Sound recordings were trimmed, layered and sequenced for the
+latch, slam, pulse and musical reply. The motor is synthesized. The two
+gate illustrations were created with OpenAI ImageGen. The five audio
+samples and both illustrations are included under CC BY 4.0 above.
+
+The signal tower (entries 292 and 293) — Game Dev Workshop contributors.
+The winch, ratchet and strings reuse the closing gate samples. The alarm
+combines a latch transient with synthesized resonances. The frame drum
+uses original OpenAI Sound hits edited into one bar. Both new recordings
+and the two OpenAI ImageGen tower illustrations are included under
+CC BY 4.0 above.
+
 You may copy, adapt and redistribute this material, including commercially.
 Credit the creators, link to the source and license, indicate changes and
 retain supplied notices as required by the license. Credit other named

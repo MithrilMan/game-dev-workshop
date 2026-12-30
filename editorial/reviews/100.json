@@ -1,6 +1,6 @@
 {
   "id": 100,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The top-down ray starts at the negative X wall and ends at negative Z. The highlighted square and dot in the unfolded cube move with it, leaving the two vertical faces unused.",
       "version": 2,
-      "fingerprint": "d40cdfbbe144694600260160651004e4505dee55bfa53c6b4324abf16c5cf850",
+      "fingerprint": "403f17ec5741301443bb040256ae3afa3045196ab369a7936e1b95dcfe4ba0c9",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Sweeping the horizontal angle moves the lookup across side faces of the unfolded cube. The caption explains why the top and bottom cannot be reached with this control.",
       "version": 1,
-      "fingerprint": "227b0e10257b632865ed1d2f8753fadf6d015897dc0bf555d85790ba8389d718",
+      "fingerprint": "9aed9a6c35ac5ac8db8cf3d4039faa76546ff8000d15e466f36cd3e2bc70f453",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "At zero elevation, crossing 45° azimuth moved the lookup from the edge of +Z onto +X. Elevation extremes selected opposite Y faces. The square plots the remaining coordinates at the cube hit, before texture orientation or filtering.",
       "version": 2,
-      "fingerprint": "7d29aecd3a29527094a0b377ea2508d2e72eeeea9a2d7bebe7e6d018c7112168",
+      "fingerprint": "251615e52b7aa3e71ee3466d39b28ee75bdc22ffefff878b18ca43832e4ba0c9",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "With elevation zero the dot moved from the right edge region of +Z to the upper area of +X at 39° and 51°. The readout shows the face switch before texture orientation.",
       "version": 1,
-      "fingerprint": "d73f9b1cf849e26d81ae73129b736bd47103697f3a7575bf2c941c89e0688bb7",
+      "fingerprint": "82fa58eb41462962680a040ab544ce3108c6fe7f2237700ce71b5c7c22ca0691",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The face name and coordinates identify the positive X face after crossing the boundary with a horizontal ray. Keyboard at 320 and 1440 px · Azimuth -170° to 170°, Elevation -85° to 85°.",
+      "version": 1,
+      "fingerprint": "7a1c264efc817662a932fac17c25d5801a0bbebe45b40f04e9a75e096bd0d7f2",
+      "reviewed": "2026-12-30"
     }
   }
 }

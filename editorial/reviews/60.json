@@ -1,6 +1,6 @@
 {
   "id": 60,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Both sides change the number of levels. The right retains more apparent gradation through the visible dither pattern at two levels.",
       "version": 1,
-      "fingerprint": "5b1c741358a108c785a00c5bfa0880426d5aad9a0777720894863ab212039c4d",
+      "fingerprint": "acf878db2760641301353bed8c687bd455234431d1d0421b9313c07682e70ffb",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,15 +34,22 @@
       "status": "verified",
       "reason": "At zero dither both skies have the same bands. At two levels the right sky mixes the two colors in a repeating pattern and ten levels narrow the steps. Ordered thresholds trade bands for visible texture.",
       "version": 2,
-      "fingerprint": "78b7842b1a8c9ac9528d70d4ff86c730cc5ab2b69f7340d3bc94cea8328d6030",
+      "fingerprint": "437ab321eff4d1c96416b99e6617f815a67db24dc0d104d0caf2a0e54edb84dc",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Four hard color steps remain on the left. The right breaks the bands into an ordered mixture without additional output levels.",
       "version": 1,
-      "fingerprint": "aaf0d5e19b01db9bb2a42919672939fadf71d59fc0502ae78d3de328961a4c9c",
+      "fingerprint": "35a74a481f203b12c6d378f2f481e79691e9d98d86349f31531477f017f07870",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The gradient description distinguishes ordered dots from bands while both sides retain four output levels. Keyboard at 320 and 1440 px · Output levels 2 to 10, Dither amount 0% to 100%.",
+      "version": 1,
+      "fingerprint": "8fb4b9eadf6290d1315d69598a7e37a5b99da0cd3eb432a405519374958a43b0",
+      "reviewed": "2026-12-30"
     }
   }
 }

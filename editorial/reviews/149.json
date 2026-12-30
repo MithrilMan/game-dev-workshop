@@ -1,6 +1,6 @@
 {
   "id": 149,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The white corner vertices move upward while the center descends. The dark neutral dots stay in a straight line, making the local offsets readable independently of the face outline.",
       "version": 2,
-      "fingerprint": "8c3e177cc3013dc67115f00078c73d4a184a0f176c7eb20649496472969513b2",
+      "fingerprint": "84357b5eee7e02c5ce8cba3fcbcf8b470b364fa428c6845d1e1f36e12cbbff00",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "The smile weight moves the corners and center in different directions. Returning to zero puts each of the seven vertices back on its own rest point, a direct check of one morph target.",
       "version": 1,
-      "fingerprint": "a9d744ac0a5d0e287aa33a1646635e5017362912bb01d34c8c94de5765444809",
+      "fingerprint": "cd479ffb9cd5fc5970384fb92e11c7c1c5a7ef3b6ac3ffa5d734082c79386d0f",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The neutral mask never moves. Smile lifts the right mouth corners between the two extremes, while Blink takes the eyes through flattened ovals to closed lines without unwinding that smile. The blink approximates lid motion.",
       "version": 2,
-      "fingerprint": "8a65959ae28689f158bc5a8a4bb0247053098b9ff4dcd87a74e35a8445e9006d",
+      "fingerprint": "9e3c401ee5d30ca04f5a0c6bcef48f9c825443afb0cbc1080cce95239d0e28ff",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "The right mask retains raised mouth corners at full smile while its eyes flatten to lines. The neutral left mask stays open-eyed. Independent procedural targets explain the result.",
       "version": 1,
-      "fingerprint": "d89b6b5646ace1efa16c3a2ddbab57b204723fe85172cf2910776adb54db6aae",
+      "fingerprint": "4b35973a8ae45fd1b24b343432eef4ccb7897fc791ce23879cfb6af145cd9f49",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The blink reaches 100 while the smile stays at 100. The neutral reference and description distinguish flattened eyes from mouth movement. Keyboard at 320 and 1440 px · Smile 0% to 100%, Blink 0% to 100%.",
+      "version": 1,
+      "fingerprint": "4e4d4f767ba79b1d1bf5894e09e196a2991e1755d6398bb236c688941b4d705b",
+      "reviewed": "2026-12-30"
     }
   }
 }

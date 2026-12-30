@@ -1,6 +1,6 @@
 {
   "id": 13,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "In section the center normal faces the viewer, while the top and bottom normals turn aside. Increasing the rim exponent narrows the cyan glow to the corresponding silhouette.",
       "version": 2,
-      "fingerprint": "94c771177a2ca670de82cf60c0b04a6c2504151879fd4f500a3094d0265b9079",
+      "fingerprint": "75cd9c1f3aef3aec930e82344cc62f319ca09c53f274d2f69620984471f7a5e3",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Moving the exponent from 0.50 to 3.50 shrinks the bright area toward the perimeter. The sight lines stay still, separating the stylized falloff from a camera change.",
       "version": 1,
-      "fingerprint": "33b67efc54fd52e622af4b580330a8ee0441382f80e6d71281201424defd8116",
+      "fingerprint": "8b259d25a2b85ec94dd1094f2535fb95eb579883b60872227daaa6f3120eb683",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Higher Exponent narrowed the white mask inside the sample sphere, while the nearby faceted surfaces produced broken patches. With Rim strength at zero the cyan line disappeared from Scene and the mask survived.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "4c8a924ec7077891453d601bd574ce5daaa4d7f7ff977fd54828f6b88bdf0eaa",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Raising the exponent shrinks a broad white grazing region to a thin ring in the isolated mask. The center stays black.",
       "version": 1,
-      "fingerprint": "90e6bf1be05b57e5b7c4e330e80f3f6f00b246d02c0beb9dcbb93ef0605e251d",
+      "fingerprint": "0be3b7739319b9d84df72d38d5657d93f793e9400e785af4a59cdcc4accb4164",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Exponent rose from 0.5 to 4 at fixed cutoff. The mask description locates the surviving rim near the contour. Keyboard at 320 and 1440 px · Exponent 0.25 to 8, Cutoff 0 to 0.95, Rim strength 0× to 4×.",
+      "version": 1,
+      "fingerprint": "580ca7e4465d121f1524fa89da183233b65f0e93bd1d0f56bcc86bbf4df80556",
+      "reviewed": "2026-12-30"
     }
   }
 }

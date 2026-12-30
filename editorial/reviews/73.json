@@ -1,6 +1,6 @@
 {
   "id": 73,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Repeated green tufts gain broad straw-colored bands that cross several cells. The repeated three-leaf silhouette remains intact, exposing what tint variation cannot fix.",
       "version": 2,
-      "fingerprint": "047b1ffd6debf53766937545d22dbbf84cb9fcbfd3dfa9e456386af525d10ab6",
+      "fingerprint": "4094275180145ec05231286c6429efbc96b1df1167eb6d40faf36cfd853b8d12",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Variation broadens the color contrast over several tufts. The same small shapes remain easy to count at full strength, exposing the limit of color variation.",
       "version": 1,
-      "fingerprint": "8fe10916c6d5883d7eef841f33f7505416076fcc70f82a5e549878a85b08531a",
+      "fingerprint": "357dac5acb54861ea01ebb94dc9c9cbd37fec69593f09987b406e75c9a97725a",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "Zero tint leaves a green plot. Full tint reveals straw patches whose scale shrinks as frequency rises. The same 580 blades keep their positions and silhouettes. Only vertex color changes.",
       "version": 2,
-      "fingerprint": "9db2e9ba30c2489ec547592c52255277a2d8557b6f62f5f04b74ad0ad41a7f26",
+      "fingerprint": "1c9b80a0edf53941bca7773884fdb3fd1cfa7fbbb03dca79da10e9daa3658897",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "Stage 2 warms patches of stepping stones and plants together. Removal evens the green along the trail while the portal picture stays fixed. The variation is a low frequency tint.",
       "version": 1,
-      "fingerprint": "06de4c6fbedaf7e833531f78f3b17299b806630a2dc5873f247a0c180557faea",
+      "fingerprint": "16a1e71cd76e4887c923d8061ce502174cddc864a647b373f588b39cbf5c1028",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "Reducing frequency from 6 to 1 gathered straw-colored tips into a broad patch on the right. All 580 blades held their outlines. The flower question identifies repetition a tint field cannot remove.",
       "version": 1,
-      "fingerprint": "558974966174dd297dc20b0f4807c86277c838e36eba425508a4f82ca8da1614",
+      "fingerprint": "86e91a3ebc716e533055e96374452328b9ac85f1a47e6c22ab91e19d4990d9bc",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The patch-frequency description explains neighboring tips sharing color while the count stays at 580 blades. Keyboard at 320 and 1440 px · Tint variation 0% to 100%, Patch frequency 1× to 6×.",
+      "version": 1,
+      "fingerprint": "e841cb6bc9d93b9e522be726d1089e021cdad5ab18f60f5695d32474d90e8ae4",
+      "reviewed": "2026-12-30"
     }
   }
 }

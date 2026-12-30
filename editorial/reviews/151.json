@@ -1,6 +1,6 @@
 {
   "id": 151,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The gold eye controls descend from open eyes to slits. The smile on the blinking face persists with all three mouth controls unmoved, isolating two independent rig controls.",
       "version": 2,
-      "fingerprint": "8a88a25b6b0d0e1e565648050075917092f52e7e58c1731234be4b0ef3cf2a2b",
+      "fingerprint": "4b61633ea7f53a31390b59ca5ee7d5c76824e22fd4ea1afcfd423ea91159b626",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "The blink slider closes and reopens the eyes without shifting any smile handles. Independent gold control groups make the limited facial rig readable.",
       "version": 1,
-      "fingerprint": "38813076ce48e52806d4e373b707f7a69631ee732746ffe416fecd8d1fe707bd",
+      "fingerprint": "b668a42b3b29120cbac67b22eb53b61a268715d0209614407e9ee071835acf79",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Opening the jaw lowers the chin and exposes a wider dark gap. Curl changes both corners together even with the jaw already open. The left mask stays neutral and the rig cannot pose one corner separately.",
       "version": 2,
-      "fingerprint": "136e36d245e613d237829a27d07dbcff5caa86b373b8897384c6224ec0a39466",
+      "fingerprint": "6bea63a633a1aee73b8b67eb86b719262d5f9a483651a4d156ee136407adb26d",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At fixed 65% curl, opening the jaw lowers the chin and separates the lips while the eyes and neutral mask stay fixed. The question identifies the shared lower-face driver.",
       "version": 1,
-      "fingerprint": "0918b8b149a2d814b4b881f3ba35ce77b316bcef92cd53f19b85f381ae5644b6",
+      "fingerprint": "b79063d57c330756bc0be7110c798af8e0b0509870e947bfd61fb6011b86bc13",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The lower lip follows the jaw while curl stays at 65. The resting mask is identified as the reference. Keyboard at 320 and 1440 px · Jaw opening 0% to 100%, Lip curl 0% to 100%.",
+      "version": 1,
+      "fingerprint": "b7f7f3be94f022087bd03fa430a27b01ee4822794b57e5d3e1e25412cb846d05",
+      "reviewed": "2026-12-30"
     }
   }
 }

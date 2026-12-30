@@ -1,6 +1,6 @@
 {
   "id": 247,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Albedo, normal and depth images stay unchanged as the sphere brightens under the lamp. The arrows place lighting after the geometry pass.",
       "version": 2,
-      "fingerprint": "03bfbfe9b5167c130de45c06dfa1bae23077d5aaa3c0a4e241f6dbeab62f3a66",
+      "fingerprint": "9c1da735b3e63c5d57c96a6ad5b123c1b6919b0374429ca88f2ba52682f0c59d",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,29 +34,36 @@
       "status": "verified",
       "reason": "The final sphere goes dark at minimum intensity while all three geometry records stay readable. Turning the light back up reuses those same inputs.",
       "version": 1,
-      "fingerprint": "aa8d095838e7d7c0dd635a79e117fea6b46225ce831382623fa4687bdb071cd4",
+      "fingerprint": "3a8f1d1c5640357d2239eaf298c3793a5fc812a2079efa575c1b7b978685b3d8",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "A single light gives one red lobe, while six light contributions fill the hemisphere. The lamp offset rotates them without altering the view normals on the left. A shader loop reads one normal texture.",
       "version": 2,
-      "fingerprint": "280430d1d0e2d202731011ed6dc110ec46d1c847e2c29be76c9e340f2a87891d",
+      "fingerprint": "2f3883e8dd74ca0a015118e6caad0cae97f9ca42048e6d8813f2d8b6a1bbc2aa",
       "reviewed": "2026-12-29"
     },
     "learning": {
       "status": "verified",
       "reason": "The red patch moved from bottom to top while the reference normals stayed fixed. Six light contributions illuminated several sides of the sphere in the same shader.",
       "version": 1,
-      "fingerprint": "d250934451e9bb6200f0e80b86b9f0789adc1bfeaf1f8c9596f0707f3af2dae6",
+      "fingerprint": "d16784f12077442b56e97dbcdaded5829a1980eece298d1e1ea5d309ea116b7f",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "Moving one lamp shifts a red lobe from the bottom to the top of the right hemisphere. The left encodes the same orientations in both pictures.",
       "version": 1,
-      "fingerprint": "25846f6828e09defecda6978308b883ea37c973e582e80a1299862bbbbe354d5",
+      "fingerprint": "dd3c8d7d65ab0c9273bc449474099f82a291c4e04728197ac6331459d854df0d",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The readout distinguishes the normal buffer from one accumulated light. The text compares an unchanged direction encoding to a moving lit patch. Keyboard at 320 and 1440 px · Light passes 1 to 6, Lamp offset 0% to 100%.",
+      "version": 1,
+      "fingerprint": "1bd36d14785fe268011bdb394b81cf0db65799c8397754f44c4bc1ada5470549",
+      "reviewed": "2026-12-30"
     }
   }
 }

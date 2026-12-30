@@ -1,6 +1,6 @@
 {
   "id": 201,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "At intermediate coverage the player shows through holes in an otherwise solid grid. The intact screen and fully cleared view bracket the binary pixel pattern.",
       "version": 2,
-      "fingerprint": "df9067c5fe3f369e079e4b30cb6589d864e24a22a2a42767495820e39c74b463",
+      "fingerprint": "306f44fe2b439d651af074096cc6b38155caf90dc2a7017963091f8e4509baa3",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "At partial discard, looking at a single square reveals the threshold decision. Increasing the fraction removes whole squares until the figure is unobstructed.",
       "version": 1,
-      "fingerprint": "7ccc3c2a40aef33e7a499907ddaad546c02cb14a8f46ae7b0eeda913623afcee",
+      "fingerprint": "cc1f0fbb7303782c8ddc722588d373bbc495dde6fea3d7161e0c28c21acc86a3",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Coverage endpoints remove the barrier or hide both shields completely. At 46% coverage, enlarging the pattern makes holes obvious while seven of sixteen cells still survive. There is no temporal smoothing.",
       "version": 2,
-      "fingerprint": "e834008246dd5b0685e6d8eac23e7ab4e3464ccad4a202708a75a6ecd71de7e7",
+      "fingerprint": "a325339ce2c32623cb6d8a71d25becf3b8f324787b23a027a4f15e9f28e64543",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "The large barrier pattern resolves into holes at 14 px and visually blends at 1 px. Eight cells out of sixteen survive in both, preserving opaque coverage.",
       "version": 1,
-      "fingerprint": "ba2b81a39c86ff435f9dbd65e0bdc2b0b7f803d756ab37216ad2cb7733f5ba4a",
+      "fingerprint": "9c4d7d57e457c6d95f24c3c2b15f059a1a8766f54f98c6172a98079dca51c19b",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The finer screen still retains eight of 16 cells at one pixel per cell. Coverage and pattern scale are distinguished. Keyboard at 320 and 1440 px · Opaque coverage 0% to 100%, Cell size 1 px to 14 px.",
+      "version": 1,
+      "fingerprint": "b3b068bba7b6fb5ebfd71a902cc64494079c98da49c231a85baa08e4fe8b92fc",
+      "reviewed": "2026-12-30"
     }
   }
 }

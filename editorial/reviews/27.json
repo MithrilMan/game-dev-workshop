@@ -1,6 +1,6 @@
 {
   "id": 27,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "At both ends of the bevel the gold arrows lean closer to the broad panels’ cyan normals in the weighted view. The bevel and the housing geometry are unchanged.",
       "version": 2,
-      "fingerprint": "2247653f6e4d68062c59057b2eabe2d5b3811b8b95c32bcc550efbe7ab93b1f2",
+      "fingerprint": "dceff7474f97d0629b10bb677ea8ee274f2589943954419d5976e9f02c249a84",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Face weighting moves the reflection away from the face center without moving a bolt. The paired angle control allows the same comparison from behind.",
       "version": 1,
-      "fingerprint": "6057cbceeca3c628ffdae2028620e6b2dc2cfa57496707bf8117dc49fed8a501",
+      "fingerprint": "4ebe158d403497bca76916d2088d718e868224e4378f53b8ee2c01f0f42d5124",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Equal weights produce matching blue panels. Increasing the area weight flattens the highlight over the broad right face, especially when turned to the back. The silhouette stays fixed.",
       "version": 2,
-      "fingerprint": "6faf0ec0e85dbb1b2751cead51746dace18f9bf04bdbd80d20426e12d7e8fb2b",
+      "fingerprint": "1a51a51c3e6b33d71a7d328d8f8e3d3fef1769a8c888ecda82664c7692a6d08f",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At full area weighting the highlight on the right box aligns more evenly with the top edge. The already rounded geometry keeps its outline throughout.",
       "version": 1,
-      "fingerprint": "727a97aae00440fdf099d740b98f6574d15c0203d4cfb1a8355902bbf16d24f8",
+      "fingerprint": "783cc759f6fc262a2b1bea6a2848aa2f047036deeccb6f38366c99d890a0b1ca",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "At the same 25° angle the right face changed to area weighting. The description distinguishes flatter shading from a changed outline. Keyboard at 320 and 1440 px · Face weighting 0% to 100%, View angle -180° to 180°.",
+      "version": 1,
+      "fingerprint": "f04ebf5374d131f7797bff84f797822e8568d8badc097a3446640115bc4341e6",
+      "reviewed": "2026-12-30"
     }
   }
 }

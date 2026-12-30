@@ -1,6 +1,6 @@
 {
   "id": 115,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The sun ray stays intercepted by the same roof. At high sky intensity the exposed strip and sky-facing side of the sheltered sphere turn cyan, with separate incoming arrows from the open side.",
       "version": 2,
-      "fingerprint": "f72e584af2399a7e6a205b302b48f9146b7e961d432254cb8d2f84d3fd98e2e7",
+      "fingerprint": "1778d18cddd3d41c67615dca0dc4ed269ca0c0eaa480951e2b01ef65ad8b7010",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "As sky intensity returns from zero, the open floor and one side of the sheltered sphere brighten. The short sun arrow remains stopped at the roof, isolating sky fill.",
       "version": 1,
-      "fingerprint": "e430ca0626a238625e29f8d813255aae16da65538c012096421ae9ff2b8c0f8b",
+      "fingerprint": "02d7f3e8ed50a370ce6123c3fde7c8e46290a6b7598eea965bc261d0ea055847",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "With sun and sky both at zero the stone went black, leaving emission and background visible. Raising only Sky fill lit the upward-facing paving blue. The hemisphere has no shelter test or hidden room light.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "d90874284944b1e49d92d64348cac337829c9799d35f96be1b35ec7328495f73",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "The first reveal cools the sides of the launch, darkens the shop fronts and lights the horizon coral. The boat and floats keep moving through the wipe. Removal leaves the direct sun. The ambient term is a hemisphere gradient.",
       "version": 1,
-      "fingerprint": "299b396c15a8730aa3464204270a4261ad282f1f1d78de525a69e1562805c751",
+      "fingerprint": "48d3f38c4609e286695e4022aa7fbf947c69ecd8d549431a6f100a3a242008ed",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "With sun power zero, raising sky fill brought back cool paving and warmer upright stone faces while the gem stayed luminous. The shelter question targets the missing roof test in this hemisphere model.",
       "version": 1,
-      "fingerprint": "f872440d2f632e059d57c55b1ca60f659be4182fa594f32bbb01d5efbbe7af29",
+      "fingerprint": "13ffaf7c2248e231d8aae61bcf011af9ab89fb86fd09d3b2060dfd3a12f93704",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "With sun power zero the description distinguishes cool upward faces, warmer sides and persistent gem emission as fill increases. Keyboard at 320 and 1440 px · Sun power 0 to 7, Sky fill 0 to 3, Sun azimuth -125° to 125°.",
+      "version": 1,
+      "fingerprint": "f77d0a7815e0cd64383fd52c964584d56484027bb59636db910d4aeecaf521d5",
+      "reviewed": "2026-12-30"
     }
   }
 }

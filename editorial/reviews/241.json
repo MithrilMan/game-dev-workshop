@@ -1,6 +1,6 @@
 {
   "id": 241,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "A cold blue cast on the marble changes to warm yellow as the slider crosses neutral. The note disclaims Kelvin calibration.",
       "version": 1,
-      "fingerprint": "e2659f5cea4825a703edaba5037672a3661667c0bafbc1d9fbb3166a71e66908",
+      "fingerprint": "e2f8181c4a2cef2a854d45788f60eef3456c354276eb65162a21550528d46f11",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,15 +34,22 @@
       "status": "verified",
       "reason": "With saturation and contrast fixed at one, the same pale steps swung from blue through near neutral to amber as warmth moved from −1 to +1. The red and blue gain adjustment also changed the shaded leaves. It is not a calibrated temperature control.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "60c3c790c6e4361378716ef386e87648c9050d99e60e6cd0764be26b1f88dd68",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The pale steps and surrounding pillars shift together from cool blue to gold at unit saturation and contrast. The gains cannot separately neutralize two illuminants.",
       "version": 1,
-      "fingerprint": "07af6bdd554622927a3da2ef181a1001df9bd7fcde08f8664536840fe6fe6a5f",
+      "fingerprint": "37e1f67e5d39b321f9b0b979948f66087c062207346688deba4f2e1ec6b32b21",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Warmth moves from −0.8 to 0.8 with saturation and contrast at one. The caption names the opposing red and blue gains. Keyboard at 320 and 1440 px · Warmth -1 to 1, Saturation 0× to 2×, Contrast 0.5× to 2×.",
+      "version": 1,
+      "fingerprint": "09ebb6a960b51b20e2ae214cb7049d3fb5f058b9baeadebacb3e3f0613fa2299",
+      "reviewed": "2026-12-30"
     }
   }
 }

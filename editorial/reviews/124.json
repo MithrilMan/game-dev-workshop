@@ -1,6 +1,6 @@
 {
   "id": 124,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "Both parts of the gold window and the separate sky arc track their counterparts in the mirror ball through a 270 degree turn. The drawing explicitly omits mirror distortion.",
       "version": 2,
-      "fingerprint": "403375ac2c56ea45c2dcf90e2f5dcf83b887f1da1ba426df82d3ade2f0babfc8",
+      "fingerprint": "fec16c89a0a8a546c1495b08a2d6996355555897c342150345bb028e01c804b5",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Rotating by 270° carries the window from the top of the ring to its left side and shifts its reflection accordingly. The direction sketch explicitly leaves out mirror distortion.",
       "version": 1,
-      "fingerprint": "f0c69a4989c1e1f23c96cb6312aaf9c7ab65fa160f6f1a69fa1eb35c4f61fed5",
+      "fingerprint": "b57645cfd8a530f3b14ed5720c504a3565308abdd335651a173cbd215171a69f",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At Environment 2 the room lights remained recognizable as bright rectangles in Isolate. At zero they disappeared but the gem kept glowing. The reflected space is a prefiltered studio, so the surrounding arch cannot block those lights.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "4197fb83b192776ab9d8b5c6852d8ee8b07a7207460861ebf93dbc4a68ffc4ad",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At fixed metalness and roughness, Isolate revealed bright rectangles on the sphere and a glint on the guard as the room returned. The turquoise gem remained visible with the environment off.",
       "version": 1,
-      "fingerprint": "3d3af02395f7d028074166e4e81b33a793342defe7162262169126dbca051a50",
+      "fingerprint": "c13ab3d3588912eabd197f91b27596be2b5108b144987dbe743cf68cfa1d1d09",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Room lighting increased from zero to 1.6 with metalness and roughness fixed. The text distinguishes environmental reflections from gem emission. Keyboard at 320 and 1440 px · Metalness 0 to 1, Roughness 0.03 to 1, Environment 0× to 2×.",
+      "version": 1,
+      "fingerprint": "703088db73b713d64d366d43d76e1b0f95c99c368fb39421eb1ebf4e673cb851",
+      "reviewed": "2026-12-30"
     }
   }
 }

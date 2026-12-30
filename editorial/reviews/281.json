@@ -1,6 +1,6 @@
 {
   "id": 281,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Against uniform subdivision, the nearby cyan region refines before the farther purple one. The local contrast illustrates a detail budget applied to parts of a mesh.",
       "version": 2,
-      "fingerprint": "626a1331057e83ef45c6535ff196c765005da08864826cfe8df67bf5e8a614d0",
+      "fingerprint": "b8a85f1b8c9471867ada54ce2dbc0e95a7aa03e3c6669c6c0b3600fa46497c0b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,29 +34,36 @@
       "status": "verified",
       "reason": "Increasing demand refines the near side first and then the distant side. The caption limits the demonstration to local detail choice and excludes streaming and culling.",
       "version": 1,
-      "fingerprint": "3af8acbd97bef265d8f9e6e3cdb4e40e3e7ccf23e4e9c9aff8419a883cf60617",
+      "fingerprint": "e196078d4e5f7ab926f6ec265ef497c7778ab5c8cd7cf05db50d33969be5d0f6",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "The fine budget changes the cliff from 24 broad triangles to 1,176 small ones. Moving the center sends the seven default detailed patches to opposite ends without altering their count. A distance ranking substitutes for Nanite selection.",
       "version": 2,
-      "fingerprint": "029eae0ece7f7e7b22f8a783d9a5f1f5376fed3b9c456d1c3de8ec7ad2979fed",
+      "fingerprint": "fcd5012ac27c1700aca4f6e09b0fc0873887192b156bae132af82a5b28e56de8",
       "reviewed": "2026-12-29"
     },
     "learning": {
       "status": "verified",
       "reason": "Moving the three detailed strips across the cliff kept 312 triangles. All twelve detailed strips used 1176, against 24 for the coarse surface.",
       "version": 1,
-      "fingerprint": "af725ee278edd658a3e1b29f7684bdc7f4db8f496eca05796121205a6642b991",
+      "fingerprint": "57fd7fda3ad337c91a66248ce2046ab3aa8b19d382e358cf2b7c57fd6775b68c",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "Moving the marker from left to right transfers the fine facets between cliff ends. Both readouts show four detailed patches and 408 triangles. This ranking omits real streaming.",
       "version": 1,
-      "fingerprint": "c226443517e247eca4498034570764ebaa910c17b7596ed4e2fa6d71066ae586",
+      "fingerprint": "14663b1b781e1cdc94ede901db5a231162d74e9be71426fdcb43da43267abce5",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The priority marker moves between cliff sides while the budget readout gives four of twelve detailed patches and 408 triangles. Keyboard at 320 and 1440 px · Fine cluster budget 0 to 12, View center 0% to 100%.",
+      "version": 1,
+      "fingerprint": "3ae0f1114a2615f4ca0bfcbd63335a2b34d1cb9fde02b4ea8e11b5c4504a2b56",
+      "reviewed": "2026-12-30"
     }
   }
 }

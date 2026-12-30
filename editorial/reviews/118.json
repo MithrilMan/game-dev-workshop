@@ -1,6 +1,6 @@
 {
   "id": 118,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "A dark wall interrupts the violet return path while the direct patch remains amber. At high reflectance the same floor point receives the colored leg from the wall.",
       "version": 2,
-      "fingerprint": "ee17580c149849fcc8e5a93d9cb9423200a962d61b2409eee991341df955fa48",
+      "fingerprint": "57627b42c13b06cb8b43dd49c1864226dfafd0a823cd7d1c5417817e6d9a8aac",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,36 +34,43 @@
       "status": "verified",
       "reason": "Taking wall reflectance to zero removes the violet return and leaves the direct floor spot lit. The two routes isolate the contribution of one reflecting surface.",
       "version": 1,
-      "fingerprint": "1b5a795373f7b3912ced4e916efa1ab5945749b09de5286681a141c68d6c8089",
+      "fingerprint": "777ab8de896cf467887c5f1e4bdf5e9e5904b72ca8eb55d989ff69a01afdfeb3",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Bringing the lamp near the coral wall increased red spill onto the floor. Zero wall reflectance removed that spill while the white patch under the lamp remained. An analytic falloff represents one indirect contribution.",
       "version": 2,
-      "fingerprint": "25dc22d0dc1cff804a76d26717d9c511b3035bcd1b270f7aba08a84bd76e295a",
+      "fingerprint": "e224937033746f8817c7363ea7133e07dfd62f700a7912f5ec5e6e1e2a0e0f2a",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With albedo and occlusion, stage 8 warms the shaded risers and underside of the orb. Removal cools these recesses without changing the city. Height and orientation stand in for one bounce.",
       "version": 1,
-      "fingerprint": "8aacaeb29f76cb6d905a3eab75663ff2ac04cff23bab9535cd9bbc94c578f07b",
+      "fingerprint": "9294ade17443b443827848ba228d665ebbb2a5957ebda7e432a82aa512af63ce",
       "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",
       "reason": "The red bounce rose from 0 to 84 percent beside the white light pool. Moving the lamp away reduced it to 3 percent. This is a one-bounce estimate.",
       "version": 1,
-      "fingerprint": "8b6fe8944e647ed569be93c50e617217b001e774699d8f657bc45887fd2435f2",
+      "fingerprint": "96d2fe1677ce815c21f701d67d5c4f252bc419f0d38ab7f432a1b95e403e5531",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "Lamp position −125 cm kept the direct pool in place. Raising wall reflectance added a red floor wash and raised the return gain from 0% to 70%. The example models a single bounce.",
       "version": 1,
-      "fingerprint": "320081b84deeabbc47fcd6cfefe0589b40a7ea66553638163a282d9901209205",
+      "fingerprint": "2f8b3a4f63aba7ed3844af7620bcd923751294a6ea825ac33c2cd98c9b76c127",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The coral wall and white pool are named independently and the reflected red gain reaches 70%. Keyboard at 320 and 1440 px · Wall reflectance 0% to 100%, Lamp position -190 cm to 190 cm.",
+      "version": 1,
+      "fingerprint": "a5e00abe9c4aebaced159b6e53f9aedb5b546ae7bf01c139bd9ccaacf6d092b4",
+      "reviewed": "2026-12-30"
     }
   }
 }

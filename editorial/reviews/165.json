@@ -1,6 +1,6 @@
 {
   "id": 165,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The sword tips leave a gap in the approach. At contact the black silhouettes meet on a white field. Scaling the burst keeps its center on the same collision point.",
       "version": 2,
-      "fingerprint": "e56c87dd5be9273ed63383d266dd8f79401e3d143294fa6cd46147a1a0c1c7e1",
+      "fingerprint": "32daa10285afcc833091cebee445da48cc957829713d2f21981761e7164db3ae",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Burst size changes the emphasis at the blade contact point without advancing time. The frozen contact frame and approach reference keep this a styling comparison.",
       "version": 1,
-      "fingerprint": "6dbf7d8821413e25a01dee526aa14da59595b3ffaa8a0138d851412261adcf50",
+      "fingerprint": "ab461fba723d5375bc1b2f009337e187aa9f1fd2dfb4ee349d32045fae3c7965",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "The initial contact silhouette gives way to separated objects at −2 and a tilted crate at +2. At frame zero the burst grows from a small tip accent to a large radial mark. The single-step readouts identify one frame on either side.",
       "version": 2,
-      "fingerprint": "5da40ae5849acf4c620f1965596b1cb1f920c3701ab8be3934c2553536a08dfd",
+      "fingerprint": "9ec921ed8e34b75a4bf08d6217026d0384bbc465cad97b4ef22d2ce65f3a18d9",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At the same emphasis the blade closes the gap to the crate from frame −1 to zero. The black burst and palette switch occur on contact. Emphasis controls length within that frame.",
       "version": 1,
-      "fingerprint": "9e998b40f55e29d447eb8e134feeeece85f8ad0afa27fd34a71dc690f67582f0",
+      "fingerprint": "b40555604c6a0033fcbb9e2bc4723259ac68c87cf61fe15a8b5d3564156e7faf",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The last approach and contact presets can be stepped without playback. The result labels contact as a single graphic frame. Keyboard at 320 and 1440 px · Strike frame -2 to 2, Graphic emphasis 0% to 100%.",
+      "version": 1,
+      "fingerprint": "30d05b2eb44f261cfea490e417d26a3174dc5a9301c7b9dd55f8a22d314a0102",
+      "reviewed": "2026-12-30"
     }
   }
 }

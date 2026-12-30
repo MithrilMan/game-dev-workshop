@@ -1,6 +1,6 @@
 {
   "id": 91,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Scuffing widens and softens only the middle portion of the white strip. Sharp segments remain on both sides, so the shape of the source cannot explain the local blur.",
       "version": 2,
-      "fingerprint": "83ecbd32983d9825748318640dc79cf94434f931252ce8875f6949a2f9d4a9d4",
+      "fingerprint": "0df7ea8d40d607ee5126afdeac2ec7528207c8a1e3e87dfa82879f6f591aa1fd",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,29 +34,36 @@
       "status": "verified",
       "reason": "Raising scuff roughness spreads and dims the white reflection only inside one band. Its untouched ends preserve the reference width at every setting.",
       "version": 1,
-      "fingerprint": "93aba9514adfae8bbfe8fc0829bef35e135637e74b7e2491868415a98f4f6cb4",
+      "fingerprint": "fcc878a60e6f022dc579d118b137b46698cc6adccd85d8be8b9d1038838a4fac",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "A clean strip crossed the panel at zero scuff roughness. At higher roughness the same strip spread along individual scratches. Sweeping the strip left and right left those masks fixed. The highlight is analytic.",
       "version": 2,
-      "fingerprint": "9a7f136df82b7b1374449d167837ec2b8ab910ea59ac8387f0cd5cfe23b4b39c",
+      "fingerprint": "0099b1ec2ee938013f1c15ef1e40eecd89cc0568e239cc4852baed22c5bf665e",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "Holding wetness and reflections, stage 4 breaks the inverted panels into bands. In Coupe, removal sharpens the mirrored rim more than the real rim. The filter uses sparse screen samples.",
       "version": 1,
-      "fingerprint": "99deb072433bde947737b57d76a39d3cd7f85acb4dc26007ec7ae27205a31736",
+      "fingerprint": "c085ed6c1da606a22ebf0a3db17bd86b5e5b6239402030905b14373e62732e39",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "The light at −12° changed from a thin unbroken stripe to a ragged reflection spread along the scuffs. The question places roughness on the surface, separate from the analytic light.",
       "version": 1,
-      "fingerprint": "335a6223587681cf14ad1b19dee33a3736d290f7be26c692cff33f4b7abad35e",
+      "fingerprint": "0fbe3dfc81adb3c03f72446ecaba80b39183b92544eee1560bb151a01859ee63",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Rough scuffs are distinguished from the clean strip by a reported highlight spread up to seven times wider. Keyboard at 320 and 1440 px · Scuff roughness 0% to 100%, Strip light -65° to 65°.",
+      "version": 1,
+      "fingerprint": "b6384c3f3217b4e7e22911e9e99ea1d1563648b6025f9b8a05897d320f08801f",
+      "reviewed": "2026-12-30"
     }
   }
 }

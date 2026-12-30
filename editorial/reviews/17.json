@@ -1,6 +1,6 @@
 {
   "id": 17,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The unoccluded figures match at zero cover. With the raised wall the cyan fill aligns with the top row of bricks and still includes the forearms and feet. The visible head stays violet.",
       "version": 2,
-      "fingerprint": "2a908cb0c7c727d817f670f493924836505023ea6ebdd3c30192119a6028972e",
+      "fingerprint": "641e6f015be0b8e84d94dbc5b89a0fd464d8dc6ba6dd3c3b3fae0c0ede8702db",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,29 +34,36 @@
       "status": "verified",
       "reason": "Increasing cover from 0 to 79 px raises the cyan cutoff exactly with the wall. The exposed head retains its original color in this single-layer occlusion example.",
       "version": 1,
-      "fingerprint": "7faab9138e3a5d9dab19fa0846de88c6531c392dd5989c4caf4946c4776c29ae",
+      "fingerprint": "3ee270efe1d10643130768a768a5503b61a58fe2caf11d29500e32a687623db0",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
       "reason": "The planter hides most of the blade but leaves the pommel exposed. Only the hidden fragments turn white in Isolate. Orbiting right reduces that mask, an 8 m margin clears it, and changing stripe spacing affects the overlay alone.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "9be005b680335fcad8cd66d3ebddb551c2a83081ef01f57b49aea85a83c1a718",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With teams on, stage 7 restores the hidden legs and lower shield of the stepping scout in cyan. Removal exposes the wall again, leaving the visible helmet intact. The extra depth pass reuses only the first instance’s joint matrices.",
       "version": 1,
-      "fingerprint": "9aa1ed6eabb391ea667dda896e4dd6bb4e1a8ff833778039c56cc63c2ae2826d",
+      "fingerprint": "23bcaacaf4bfccb86c944ba064bc8410ed4096d79a622e573bc155a5537f842c",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "The cyan stripes expose the part of the blade behind foreground geometry. Increasing the required separation removes the hatch while the visible red cloth stays put.",
       "version": 1,
-      "fingerprint": "b80a934134ae16d7124b082e62185c5aaf161cbe7d7d007acb9c4f017788bc12",
+      "fingerprint": "d3667f96c0bb79e3ab3d5eba4532402dac679437894538fe06c574ed495f2a5d",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The margin control and occlusion description explain why a larger required gap suppresses hatching behind the leaves. Keyboard at 320 and 1440 px · Depth margin 0 m to 8 m, Stripe spacing 3 px to 35 px, Highlight 0 to 1.",
+      "version": 1,
+      "fingerprint": "64fb5b91b2e0a6cb0da08215f40772c6765e72cfca1e08f50ace955f2779a259",
+      "reviewed": "2026-12-30"
     }
   }
 }

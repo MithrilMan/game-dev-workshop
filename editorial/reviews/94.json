@@ -1,6 +1,6 @@
 {
   "id": 94,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The flat reference yields one continuous light level. The brightest cells in the second strip travel with normals tilted toward the upper left light even though every normal starts on a level surface.",
       "version": 2,
-      "fingerprint": "51e866fb27e8798579493b386c949aaab941c3d6fb67439faf33eebdbed2e1a6",
+      "fingerprint": "a09f5bd54db0df8e5e7b891db7f086b636a21d9521210360957f2e89546ebc82",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "At 135 degrees the brightest patches sit below arrows facing the light. Phase moves that pattern while the baseline stays level, separating shading from actual wave height.",
       "version": 1,
-      "fingerprint": "8de20b273cf94c74a0c5e9adea7bf110fa6ce4456ddda5a0b483c28f081a1b13",
+      "fingerprint": "c26f66edfffd9d3c6c1837c9d8d211dd36dc05d6c979b6e6b6763e8bfd584359",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "Phase moved the rings of glints without disturbing the brass border. With slope amplitude at zero, opposite phase settings showed the same flat pool. The shader changes lighting normals only.",
       "version": 2,
-      "fingerprint": "719f8e8e201d69dbd1009545e2ae38411ffaa1a43cb21fe52154d431c3293808",
+      "fingerprint": "f2b44e906c70713f60bb4df4738f4c209c8a5f18e017cbdbf52507a29ce02417",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With sky, emission and planar reflection retained, stage 7 breaks reflected lights into small bright fragments below the floating lamps. Removal restores smoother images of the buildings. The surface silhouette stays level.",
       "version": 1,
-      "fingerprint": "299b396c15a8730aa3464204270a4261ad282f1f1d78de525a69e1562805c751",
+      "fingerprint": "48d3f38c4609e286695e4022aa7fbf947c69ecd8d549431a6f100a3a242008ed",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At phase 88° the flat teal pool acquired concentric glints as normal tilt rose to 36°. The brass frame stayed straight. A cork needs displacement beyond this shading change.",
       "version": 1,
-      "fingerprint": "0433f17b9972decce61ae3027ae991d5ddcbf0cdde9ac11a3db2491f14459bd4",
+      "fingerprint": "04afb23c7238c55fbdeee0578c8f630c8f66b72bee6a5bd2fbe718e3a7ace495",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The normal tilt changed from zero to 36° on a flat mesh. The straight rim distinguishes moving glints from geometry movement. Keyboard at 320 and 1440 px · Wave phase 0° to 300°, Slope amplitude 0% to 100%.",
+      "version": 1,
+      "fingerprint": "53732b45924e5da32a7828df878ed55820a4aedf1f4be4cf825ccedce6499d02",
+      "reviewed": "2026-12-30"
     }
   }
 }

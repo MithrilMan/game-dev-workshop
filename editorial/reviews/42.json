@@ -1,6 +1,6 @@
 {
   "id": 42,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The straight ray lands below the entry. At the oblique limit the cyan bracket spans the offset from entry to the pink intersection. The reference lookup remains on the original column.",
       "version": 2,
-      "fingerprint": "7055137faa8ca9cb8f1be84a7cfc4422953199ea669d95a55d24b30227809f0f",
+      "fingerprint": "ecfe820d90eec1f6dd75dcda4ac5ff268ad378e00acf55cdeaf155c792ce56ab",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Home aligns the entry and hit horizontally. Increasing view angle lengthens the bracket continuously in the layered example while the reference lookup stays fixed.",
       "version": 1,
-      "fingerprint": "6c01f9a103973057b03302304a13ea05dd6bda540c3a26edc0070bb1533d4007",
+      "fingerprint": "f4323e439e091717bb6aad51ca6223202f6ee5a100d5ad96f82d40d1d51b01ff",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At zero tilt both probes reach the mortar. Opposite tilts move the right hit to opposite brick faces while the straight lookup stays put. Two layers can miss the edge at steep angles. Interpolated hits change UVs only.",
       "version": 2,
-      "fingerprint": "316a676808bd3b60833369066a680a9fdf7adf7c651f50eb2c2b1a7e31228f3a",
+      "fingerprint": "390117617a5ddebbb0c604fb10afd7211f78b2954c70698749ae111aac4f1c38",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At 62 degrees two depth layers produce conspicuous vertical seams beside the bricks. Forty refine the right-hand lookup while the front-facing sample on the left stays fixed.",
       "version": 1,
-      "fingerprint": "042a690657eb6da1fdd69c632abbfa3112c099866b4788d1585284cdcc07a7c2",
+      "fingerprint": "89a68efdda459d0366181c59e43537deb74d7e88e55ab23c38d49cb35573734d",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The ray comparison reports 40 depth layers against the straight lookup and explains how additional steps refine the hit. Keyboard at 320 and 1440 px · View tilt -72° to 72°, Depth samples 2 to 48.",
+      "version": 1,
+      "fingerprint": "5a822a3c68544d4835fcb4eff8e2b307daa832ea23d4eaf87d1db56c58614572",
+      "reviewed": "2026-12-30"
     }
   }
 }

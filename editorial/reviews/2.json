@@ -1,6 +1,6 @@
 {
   "id": 2,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At minimum the weapon tip almost merges with the helmet. At 35 px separation the shaft and tip read clearly through the gap beside the head, even in one color.",
       "version": 2,
-      "fingerprint": "58d1225aae92787d49bde2d7da7ae0e88b099321a2c41903e03215c139641fcf",
+      "fingerprint": "f0a289027a7b247366dfbaa67bb337e3a6e29cc14df31a0f59012250ff9231ea",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Moving the shaft from its starting pose to a 35 px offset gradually uncovers the helmet outline. The unlit figure tests readability from this single angle.",
       "version": 1,
-      "fingerprint": "53b206c8b11288c125cd85a3d663957acaeadbedeedf934c1a2eff5754df131d",
+      "fingerprint": "1d71cba3f881cb8b05efb6f4611ad79d4f1b764bd5edfed15f917e3bf44948ec",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "The extended spear clears the helmet at the front, merges with it around 50° and emerges on the opposite side at 90°. Short reach hides the shaft earlier. Solid ink tests only the outer contour.",
       "version": 2,
-      "fingerprint": "6619fac240e8df6caf4c97dc42ff43b151bb2bc94a4c6eabc000e9a76485792d",
+      "fingerprint": "8145bafbed1f1b3f25d59e1ce610f390d2efb88ed156c03f036eb4f8321c8603",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "A clear strip of yellow between lance and body nearly closes in profile. The arm is foreshortened rather than retracted.",
       "version": 1,
-      "fingerprint": "2cad58f7d0fecee9f02af6b3dd6e47de2edf5b6e2e23d5693d7bcda74323fe35",
+      "fingerprint": "5dbdb96bd9c2ad2d971bfbd2888b8e274d7e90813504e42d1b01b56b16cab7eb",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The sentry readout kept 165 cm reach at a 90° turn. The description explains why the lance can disappear. Keyboard at 320 and 1440 px · Arm extension 0% to 100%, Turn 0° to 90°.",
+      "version": 1,
+      "fingerprint": "82048884748ffe1e01609b90d7b2f517d48590bab2630935ba21bb3c50d79513",
+      "reviewed": "2026-12-30"
     }
   }
 }

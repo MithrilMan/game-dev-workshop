@@ -1,6 +1,6 @@
 {
   "id": 15,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The labeled brightness steps predict three edges at zero cutoff. At 76 points only the 90-point outside contour remains, and at 100 the image reports zero edges.",
       "version": 2,
-      "fingerprint": "024c43d5b849d503fa968a2bd5feb0c019116d710670fccf42ad3a327a02df66",
+      "fingerprint": "a62fe8c28e7de0efca206a2e315d61a55244d8f888c9743f569609930bf72111",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "The cutoff can be tested at 25, 60 and 90 points. Each crossing removes one contour, and the zero count explains the blank result at maximum.",
       "version": 1,
-      "fingerprint": "b9ee4afdf79c43da3993c24d4b5f4a02571b0f1b92a8bf8e79baef6954d63c96",
+      "fingerprint": "6e33795459b4f82672c87a8b858bec773078841f9ad0fdf7ae50201d12bb2607",
       "reviewed": "2026-12-27"
     },
     "engine": {
       "status": "verified",
       "reason": "With one-pixel spacing and a 0.25 relative threshold the isolated detector preserved the outline of the sword and pennant while suppressing most paving details. At low thresholds even sloped surfaces triggered the depth test.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "25a10c21e97529f28e97302562f7e8e9abe3e54738a623dc87635b3097c91057",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The less selective threshold adds short edge marks across the stairs and foliage to the strong depth breaks already visible around the sword.",
       "version": 1,
-      "fingerprint": "0f4c074c8a6d22f59f0b4a2c126f32b45c0e9278d6ad4ea96854e9ff5afc2542",
+      "fingerprint": "52805a780ba25065e5ab258e141fa7c4eb0bbd45ffda5d1344afed1a75b4e3e2",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The depth discontinuity view identifies neighboring depth steps as the source of additional strokes at higher sensitivity. Keyboard at 320 and 1440 px · Sample spacing 1 px to 6 px, Relative threshold 0.001 to 0.25, Ink opacity 0 to 1.",
+      "version": 1,
+      "fingerprint": "cfd2763dbf3ae814ed1c1b543a3b2c92653e1718b578e2fdff172c2f6884c6f7",
+      "reviewed": "2026-12-30"
     }
   }
 }

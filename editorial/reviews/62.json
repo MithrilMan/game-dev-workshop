@@ -1,6 +1,6 @@
 {
   "id": 62,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "With both lower vertices at zero, the ring halfway down reads 38% for a 76% top vertex and 50% for a fully painted top. The vertex view and interpolated face distinguish the stored and derived values.",
       "version": 2,
-      "fingerprint": "06df59bce06d41bae4367741acabdb2e4db0e7b056939c53c36289fd3f710b02",
+      "fingerprint": "3754c50c0a41efa21d1493f02affae4ddd09895be2cbdfe2c3c88944fd72d3f1",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "At 50% top weight the phone view shows 25.0% at the ring. Home and End take that sample from zero to half strength, isolating interpolation on a single triangle.",
       "version": 1,
-      "fingerprint": "e48930b28eb054d672ce2646263e338cd7fab1c4d2183acc98fb9ea33f3ea0a9",
+      "fingerprint": "f635d8dce9496e4bf411efaffa60bd4b6b4cb22e00596f6a3932147ff091298b",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "At minimum radius the gold circle misses all nine vertices of a 2 division grid and hits three on the dense grid. A larger brush paints more samples. The straight triangle edges expose vertex interpolation.",
       "version": 2,
-      "fingerprint": "6864764472e432c5fcf7ed33cd833a95705c22b2298c0d8787312a6ef73635ea",
+      "fingerprint": "23e721580faf69ab37745dcd98aa3a2268824963c74d3b16da56d55ef30952e8",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At minimum brush size the off-center ring covered 0 of 9 then 3 of 375 dots. Green spread across adjacent triangles only in the dense grid, matching the question about where color is stored.",
       "version": 1,
-      "fingerprint": "139400c9f98d951f734c64243f9f03a8d8b2004822ec91c115c25a9c74d1c8ad",
+      "fingerprint": "744d26b47d1f576fc2990f21d9620d4729bf5d70b97353244cc1300575bb2851",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "With the same minimum brush the dense grid reports three painted vertices among 375. The note explains a miss on a coarse grid. Keyboard at 320 and 1440 px · Grid divisions 2 to 24, Brush radius 0% to 100%.",
+      "version": 1,
+      "fingerprint": "30f74b1c2cea65c6197dda92833300aa4964bd4509f8817e7f1ce07c81580aa5",
+      "reviewed": "2026-12-30"
     }
   }
 }

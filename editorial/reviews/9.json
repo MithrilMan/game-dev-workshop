@@ -1,6 +1,6 @@
 {
   "id": 9,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Turning the light moves the large patch and shadow across the face. The two white dots remain attached to the cartoon eyes across the rotation.",
       "version": 2,
-      "fingerprint": "edb493a569cd7821e48b0afe6803a2764d45d12102c17d6624a6e8fc0ec9cd79",
+      "fingerprint": "ec840c884fea75435b8aefe776eabf0ae823dbd82e9f98eda073321780df4ed6",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,7 +34,7 @@
       "status": "verified",
       "reason": "Across the 125° light sweep both faces change shading. The fixed eye sparkles on the cartoon make it possible to spot a deliberate exception to the lighting cue.",
       "version": 1,
-      "fingerprint": "292d8226c1c86b59f6a73340883bf90c6436ecf1d8f74fa5207c1bd877b3b862",
+      "fingerprint": "4f6079da35ca6bca6601856d0275087a2fb5c0a8ff4e8303528332bd6cd567b2",
       "reviewed": "2026-12-27"
     },
     "engine": {
@@ -48,8 +48,15 @@
       "status": "verified",
       "reason": "Only the right fox gains paired white reflections. The fixed graphic accents read independently of the shape of the cheek shadow.",
       "version": 1,
-      "fingerprint": "19d1fd01189125e41d5b5f43eb35734f2739246dbd99511e6bc0f31939967119",
+      "fingerprint": "871603d7bc7b85e8d3d97ec886fcefc82d0a7322afd3da7f38b2cc66c4ed791e",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The glint comparison specifies two added flecks per eye on the drawn side, independent of the light slider. Keyboard at 320 and 1440 px · Light angle -75 to 75, Eye glints 0 to 100.",
+      "version": 1,
+      "fingerprint": "835807958fa45f393968cb41197a58b41fbbd5ff69b671ded4b77708011a11db",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 142,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "The filtered patch runs from black to white with the count of passing tests. At five white cells the exact quotient reads 0.3125 and the rounded percentage reads 31%, separating arithmetic from display rounding.",
       "version": 2,
-      "fingerprint": "cffde45fa4356e4a4c00c917a96fc483ff49ddeac070e6ae86db96c8fa83b9b0",
+      "fingerprint": "d1b7fbf5addab433f848ce9fd9470c471a780a8a4809fed2720ee1c39fbb8739",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "The wide filter softens the projected roof edge at fixed map size. The sun moves the shadow to the opposite side without resetting the chosen radius.",
       "version": 1,
-      "fingerprint": "de3d897fe1090542f6d24b882c3e918d1bdbc21b7bf7ad56c0611b25572ccd5f",
+      "fingerprint": "df0c839ac85d672118b969050600da82bd691b717939d7594186bc09788accfd",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "With a fixed 256 by 256 map the narrow sword shadow crossed the bronze dial at radius zero. At eight texels the tip faded and the isolated boundary became a speckled gradient. Five hardware-filtered comparisons cannot produce a clean wide penumbra.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "30a1320d54f049946bb6c6a50420d9eca045fd2b7b1b8f8686cb9023a192170c",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "With the same 256-square depth map, the white blade shadow across the dial in Isolate dissolves into a broad speckled transition at eight texels. The exercise distinguishes tap spacing from map detail.",
       "version": 1,
-      "fingerprint": "839e018caf0e4f911ea4537ebc98c9011efc0ad4eb8224d0aa3d52c94cdcc410",
+      "fingerprint": "e77ce5516b3ddc06144279e9cf882f53c45ea02b41a45754a56feb589031848d",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "Filter radius rose from zero to eight on the same shadow map. The explanation identifies dilution of the thin sword tip. Keyboard at 320 and 1440 px · Sun azimuth -125° to 125°, Map level 64 × 64 to 2048 × 2048, Filter radius 0 texels to 8 texels.",
+      "version": 1,
+      "fingerprint": "0eee8625cbde233d605a8cd2ba04c8b22412b84dfef6b320a34a8e54709c28db",
+      "reviewed": "2026-12-30"
     }
   }
 }

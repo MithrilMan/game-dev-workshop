@@ -1,6 +1,6 @@
 {
   "id": 266,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The single-frame branch has no path for previous data. On the temporal side the amber share of the blend shrinks as the cyan current sample gains influence.",
       "version": 2,
-      "fingerprint": "be4a71fcdd93b40bb6c99af06d8b07abc116e4bcaa63697f4ff2228444feefee",
+      "fingerprint": "a66f9790c3e90e1baedc51c1b91a144cb2a1f58ee91aa811f6395d95ede4d553",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "A stronger reactive mask trades retained history for current color. The unchanged spatial path and illustrative blend weights clarify which method can use that control.",
       "version": 1,
-      "fingerprint": "e981b97ad1f6f5890784f8feb4afd996f6dc5a1998118adbb20d280efb737552",
+      "fingerprint": "4016c9341aaaa0f3c7527a7a0727451ac32d7c520c2a233039a0ac79117eb7ac",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "Low source width turns exhaust into coarse blue squares. The mask at zero retains the earlier glow in both views. Maximum response favors the centered plume on the right without shifting the car. This isolates a temporal FSR input.",
       "version": 2,
-      "fingerprint": "10113311221bb30274ed788c29c0805af580caf9a9675ca4267fcf9c04357cd8",
+      "fingerprint": "0b31de1bc0912c1cf7a76b1ec93f02a1bdc7748556a8e89d9232803448ea930e",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At the same width, maximum reactivity removes the old cyan patch from the right and concentrates the plume under the bumper. The left retains the old position.",
       "version": 1,
-      "fingerprint": "29072c74140e145ee34234f167c672274321dfe44d1d4ad485a37f8322cb1f3e",
+      "fingerprint": "d0951b524fd7c64cfef3e5b75f68c7c99ac62700141dcf6d0c7944d4c73fe8ef",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The exhaust comparison identifies retained history on the left and complete rejection in plume cores on the right. Keyboard at 320 and 1440 px · Source width 24 to 150, Reactive mask 0% to 100%.",
+      "version": 1,
+      "fingerprint": "6f69f575bbbf60449eb4514a8b1275f3e601eb3a4eb04fc124ee150db24ead38",
+      "reviewed": "2026-12-30"
     }
   }
 }

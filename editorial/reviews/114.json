@@ -1,6 +1,6 @@
 {
   "id": 114,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The point gives one sharp transition per side. Widening the panel separates the rays skimming each blocker edge, and the partial shadow fills the distance between their floor intersections.",
       "version": 2,
-      "fingerprint": "f033d8191cd48921c3457f94f281e99d5112b584b3a2cc589784883a9bd6cad6",
+      "fingerprint": "b76cf3af8532cb748697793c90d9596121fb1a8943b578c13520868ca221406f",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Changing emitter width from 6% to 96% of the blocker spreads the two grazing rays apart at the floor. Their landing points bound the partial shadow in this cross-section.",
       "version": 1,
-      "fingerprint": "454a9f06f7ddac52a3d9129fd4cabc396124529b97697775541c2ad1e7411600",
+      "fingerprint": "231fa009e3aaddd89ca4208a89031378e278d4d561bad2f54f7a689d18cd110e",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "A point source left a crisp circular shadow on the plate. A disk of radius 1.6 m softened the edge at the same gap. Lifting the ball broadened the penumbra, and moving the light switched the shadow side. The 64 visibility tests affect the plate alone.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "8d35fb1c550f997942c2d1750064b42b655e22dee7e3931f5506d9d4d1dfcd4d",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "Stage 7 softens the transition across the floor inlay. In Lion, removal lifts the shade between the statue and the circular steps while the contact gradient remains. Only floor receivers use the approximate blockers.",
       "version": 1,
-      "fingerprint": "8aacaeb29f76cb6d905a3eab75663ff2ac04cff23bab9535cd9bbc94c578f07b",
+      "fingerprint": "9294ade17443b443827848ba228d665ebbb2a5957ebda7e432a82aa512af63ce",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "In Isolate at a 0.38 m gap, changing radius from zero to 1.6 m replaced a crisp disk with a gray transition on the plate. The question connects gray to partial visibility across 64 rays.",
       "version": 1,
-      "fingerprint": "d8f15c1bb7e609f158118a8c7c72c19690038b2590b23f6c38b851b05330ea30",
+      "fingerprint": "d842605e5abd959bd979555e660c433f61c5c73380ca6c40040b3f5fe1ae087e",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The plate description explains partial disk visibility as the gray transition. Only light radius changes at fixed ball gap. Keyboard at 320 and 1440 px · Light radius 0 m to 1.8 m, Gap below ball 0 m to 1.1 m, Light offset -2 m to 2 m.",
+      "version": 1,
+      "fingerprint": "c8fe344ec9d648b5b69691718fa7b65dfa2ad9501488f188e1d0bef031821686",
+      "reviewed": "2026-12-30"
     }
   }
 }

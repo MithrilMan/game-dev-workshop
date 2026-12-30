@@ -1,6 +1,6 @@
 {
   "id": 55,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The eye travels from the surface normal toward grazing. Only the coated strip changes hue and the caption distinguishes this illustrative palette from a spectral prediction.",
       "version": 2,
-      "fingerprint": "b9fb04396773de6c41df821565e9a2291449ab3478c8443373968f5ec837930d",
+      "fingerprint": "f1fa66ab6dbd961c177925b9246ccc3799f445258d2c43b49c4b1f065939a9c0",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Film strength now produces a visible color difference against bare lacquer. Rotating the shared room moves the glints over the colored band without changing thickness.",
       "version": 1,
-      "fingerprint": "b7785ae120eccacbf07aa02a09d52c874b6f142544456adf6011837536055562",
+      "fingerprint": "52dc8be45868d832d9cf5d0b020b039b2f4f01f312c21f407a8b8aa588f2edbc",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The uncoated pair matches at zero. The right pawn develops a lavender rim and a pink body at full film response, visible even with the key behind it. The film stays at 390 nm.",
       "version": 2,
-      "fingerprint": "2dc67fb2edb77c57c2d8d648de023db874d0de9af666c912a95912f78ed5dee3",
+      "fingerprint": "693dbaf5cd65b19915103080f9d6d154cbcf32e473ff491be37c095ca0352bf1",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "Increasing the film contribution at fixed 390 nm changes neutral lacquer to pink with a cooler edge. The left pawn and the light direction stay fixed.",
       "version": 1,
-      "fingerprint": "21c5b658513b4ed58cfa356e9fc3f9cf7693b90d589f482dad33a7bf5012951b",
+      "fingerprint": "94257f30402aebcfb66783b2394d5bd62ac7d93d39d5f95c53aa54ecbe4ecfbc",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The readout separates film contribution from its fixed 390 nm thickness and identifies the bare lacquer reference. Keyboard at 320 and 1440 px · Iridescence 0% to 100%, Light angle -180° to 180°.",
+      "version": 1,
+      "fingerprint": "5c9d7ccaa8e2c4e87cd0dfc722d594046a80f378f49bbfab328e219aaa98bdfe",
+      "reviewed": "2026-12-30"
     }
   }
 }

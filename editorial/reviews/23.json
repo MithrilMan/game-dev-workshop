@@ -1,6 +1,6 @@
 {
   "id": 23,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The gold row peaks at the same height under narrow and broad brushes. At the wide setting a much longer stretch of each neighboring row rises with the crest.",
       "version": 2,
-      "fingerprint": "31564a0345b53b2ccc534aee2e211bcc79e1b50f6429e5d6d032634a4567cc18",
+      "fingerprint": "90616c4ee7324f17f5752986f5e4cbc27c3ce33d45c0850504af7fee483806bb",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "The brush radius is defined at half height. Going from 8 to 27 px widens the gold profile while leaving its crest level, separating reach from stroke strength.",
       "version": 1,
-      "fingerprint": "61bd76445dc48f446817bab5558e1d4bcedca6b9f10378d88f58a41d1c814265",
+      "fingerprint": "84eeb48aa9e2da2ac888ee29cc329c7d663584a7924118cedd7efd822f2447c3",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Widening the turquoise ring from 23 to 170 mm bends more parallel lines. Reversing the stroke replaces the peak with a hollow and leaves distant lines straight. The tablet has fixed tessellation.",
       "version": 2,
-      "fingerprint": "bfe3c3f6316b8532612fbb065ff35dd282bdce2c0e9dd59f394204f8dc950ebe",
+      "fingerprint": "c5143b12302971d1fbad45113434dbf3f7e300baa29635e428140edcca07541f",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The turquoise footprint expands from 38 to 155 mm. With push held at 80 the same central lift becomes a much shallower slope over the larger patch.",
       "version": 1,
-      "fingerprint": "e0233c2f37f9e53a651d2f74bc758a7f2a071f0c606916c0f5646c9f4e5d6635",
+      "fingerprint": "5c61cc2d552949ec46e94e505889da8af8ea52c8c9b1448f5c96ac3fe78c4958",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The 155 mm brush radius is available in text and the comparison links a larger footprint to the slope of raised clay. Keyboard at 320 and 1440 px · Brush radius 0% to 100%, Push or pull -100% to 100%.",
+      "version": 1,
+      "fingerprint": "43456871dbb665ed640a6c0e11a0b327408a1250423af2ddfac698cf9b734254",
+      "reviewed": "2026-12-30"
     }
   }
 }

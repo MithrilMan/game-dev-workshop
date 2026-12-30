@@ -1,6 +1,6 @@
 {
   "id": 225,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "At 50° horizontal field of view the compositions match. At 100° more peripheral trees fit and the central character occupies less of the frame.",
       "version": 2,
-      "fingerprint": "d16314d1a6d93ad60551b12bcfc8a7acd7c37a019df6c0d543b12dab616e7bc9",
+      "fingerprint": "b900cae4bcad39d7793614dbcdebd2af965d48bee0d53c006a44ccad539b380e",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Widening the horizontal angle adds peripheral landmarks while reducing subject size. Returning to 50° matches the fixed view without moving the camera.",
       "version": 1,
-      "fingerprint": "c10cefc7994f450244890b6615a4830561f85f5b430469da78ce55baca3dadf4",
+      "fingerprint": "1a03b14c27903929738e79037593bf5d9ba573ca7ffa1432576d7444da56f041",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "The narrow end crops the rear lights. At the wide end peripheral lamps and both road edges return. At a 78° base, changing speed response moves the effective angle from 78° to 96° without introducing parallax.",
       "version": 2,
-      "fingerprint": "b46e7c4e05b9838c1db47b7328cde382f91b35d27a153b2f1f92ea3d533d2046",
+      "fingerprint": "83359ddec00ec90b7c0f26cb3776aec86cef9e3fb3a55848694a0a466934da2a",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At a 60° baseline the plate is below the crop. Full response fits the plate and rear lights while the road keeps the same vanishing point.",
       "version": 1,
-      "fingerprint": "0ff722855b4e822b0241809ccfc8927a1a348390366086599e7ecdbfe3611973",
+      "fingerprint": "84b7508eb8bbfb7e17cd872ed81e99471b0e17e11ad6a354a0112842a07c8a09",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The widened field reports 78° horizontally. The framing question identifies both taillights and the plate. Keyboard at 320 and 1440 px · Horizontal FOV 40° to 100°, Speed response 0% to 100%.",
+      "version": 1,
+      "fingerprint": "bcf2faa73a312ef63bb3ad457e86a2220de7eb305d0086b00fa69100b239d9ba",
+      "reviewed": "2026-12-30"
     }
   }
 }

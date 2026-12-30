@@ -1,6 +1,6 @@
 {
   "id": 235,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At negative three EV the structure sits in shadow. Positive three clips the pale marble, consistent with the stated display-image approximation.",
       "version": 1,
-      "fingerprint": "d7400cf2531d2cb903472766db82694c054b15c79fcb0371e016ff182396f243",
+      "fingerprint": "40692089bb250e3dd4c555dce50e6f1c0d0686dea55999a402c4296c31e31a6a",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,15 +34,22 @@
       "status": "verified",
       "reason": "At 0 EV few channels reached the limit around the plinth. At +1 the top lit up in the clipping mask, and +2 extended clipping across the paving. Both sides receive the same stop multiplier. No automatic meter runs here.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "359fe852d5dba9fa92517558101150d0b6db2cd5152d9fa0c8cdd2b3fffcfa56",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "With mapping controls fixed the top of the plinth changes from dark to white in the pre-curve mask at +1 EV. The stop doubles input without running a meter.",
       "version": 1,
-      "fingerprint": "358ac89ffb094df216d91f79458c20d2a7e2e07ce90ccc4c79ea90c14ee7c4d5",
+      "fingerprint": "289625496ea03755619c1865bf65cfd90eccdf3cf7f58ffdf23bead1982c5924",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "A one-stop offset doubles input before mapping. The named clipping mask distinguishes this from changing the white point. Keyboard at 320 and 1440 px · Exposure -4 EV to 4 EV, White point 1 to 10, Compression 0 to 1.",
+      "version": 1,
+      "fingerprint": "b5db3c262e21ca9866c71128abb9d3f4cc6c78aaec18b23133d4e114eca19c9c",
+      "reviewed": "2026-12-30"
     }
   }
 }

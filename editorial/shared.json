@@ -1,0 +1,208 @@
+{
+  "reader": {
+    "status": "baseline",
+    "files": {
+      "src/App.tsx": "0fa503d1f8006ed96f4f3f61d5d9ee9a534221aae42c85d7d2570108d8d83caa",
+      "src/Article.tsx": "625680c6a313d11ff3344e9672603b3528fd5a05616d718c607044ed3502e204",
+      "src/Listing.tsx": "6f1056189cbd7de435eaeb315f4d4e5a38ce1e19106c13693cbbee5f91727a78",
+      "src/Navigation.tsx": "02f36d7ea3d2f674b28ea987a9096e4480bfbcdb80af70ff081921026ff4acec",
+      "src/header.css": "4c777c393c9cafffc3cb6bdf927534b3efd31b85a0c91e93e86865f401875166",
+      "src/styles.css": "eac09b924dfcd1a938c949a9e504a335cab787c0a3eeae8e71d07c2b6282ff81",
+      "src/agents.css": "a2838a75fdf0d7858ac50b04d79af9bea97056970c4b49b965ae5851f1a8a9cf",
+      "src/Offline.tsx": "875dea6bf34c9fafcc7986922226d764d3bc2fe23865ec06147b0fda341af2bc",
+      "src/offline.css": "c89e96c87f1db1d72efde090bc186d21b70bf03acac7203a2bbea2b2cba075cf",
+      "src/main.tsx": "751b04794e68f9bf00bd622e6f2c30aef17870982297f53f99ece608459b6468"
+    }
+  },
+  "links": {
+    "status": "verified",
+    "reason": "Channel Packing restored the 4 degree camera with the default 58% stripe and the model-only 60% dots with a centered view. Compared fresh tabs, history and offline links in the article and phone studio. Invalid pairs left the previous state intact.",
+    "reviewed": "2026-12-30",
+    "files": {
+      "src/settings.ts": "46a4a8c11907afc0c9071dbb999c340c7ce733cfc9f95097774e3e6403bbc170"
+    }
+  },
+  "practice": {
+    "status": "verified",
+    "reason": "With the local server stopped, Chrome exposed the comparison note as the group description for every term at 320 and 1440 px. Tab moved between the first two presets. Their pressed states and values changed with Enter and Space, and both answer buttons produced feedback.",
+    "reviewed": "2026-12-30",
+    "files": {
+      "src/practice/Example.tsx": "ac56eda2a8376c56797da487160fc4a7ccf6850b7c86216f2db20e45282fc5f2",
+      "src/practice/practice.css": "f960ab0eebb89b5c07cd476f2798b6a4247bed817d90b79bc11aa474b27a7d7c",
+      "src/practice/modes.ts": "fb680c3a608a53a638e471ed65e87f4800c33f0cf022bdd248ddba65d82d3842",
+      "src/labs/StudioHome.tsx": "f8b4b00c37979466b4fd5e384face370cc86f143285821e23d2222f6a07aad65",
+      "src/labs/Bench.tsx": "57d68cee0e1bed38d27fb2565ddd62f1ff3a9a2b0dd56bd93eb22abde1f891c3",
+      "src/labs/studies.ts": "c253f7c5c7bad159092f9fd09f734005e5a2ab32d00039068f2f90f9bd8e74c0",
+      "src/labs/useLessonPanel.ts": "5ab0a948205108b4ee3927193c77956534ff1d35523ae9a8bd3be00e8854b433",
+      "src/labs/lessons.css": "fecb65deb39b04dd9851e31eab7c6fdbe4b99d523ea45300fb12e7da0c8dd352"
+    }
+  },
+  "learn": {
+    "status": "baseline",
+    "files": {
+      "src/Learn.tsx": "b81a9016ca940ec282301b4329674251e92fe3ebff7c51e5d4b9d805c6d925db",
+      "src/PathCards.tsx": "20a61d92083607bca3774cfb7dbb8d9cd113672e281d77b551625be0b1b85fcf",
+      "src/learn.css": "a458515d701e9e4dfad761419edb5356c2feade7c8e545fe81b23f479f0dceab",
+      "src/learn/workshop.css": "83576ffc972e8167dd891fee8093d0527e39259a3e50015a6ba049932fe4678c",
+      "src/learn/Finale.tsx": "199c9ae1c43e969948d99685808cc788d5b0409d3152c5b244cee5a0b403169c",
+      "src/learn/GuidedLab.tsx": "7f354fca2daca0b7549241234415acede62a05e2ae48f55573716ae043a2e0bc",
+      "src/learn/presets.ts": "77aba359aea6b27fb93c11b931e76e8cbed05017f84feb1a52f3882317a203cd"
+    }
+  },
+  "diagrams": {
+    "status": "baseline",
+    "files": {
+      "src/Diagram.tsx": "6f99dec106a59e2d3c75c51106955edd69b2ba1850ceef3ec9b8d48e69c5d540",
+      "src/illustrations/diagram.css": "fd40c5c20eaa31eaa6357098c5ffaadf20c1855683b5c2166e5a3e679f997dad",
+      "src/labs/Illustration.tsx": "dff9d66a5c5867a4073c5ac8effb60cd2befb5cd6249a448b3be6e0dc287b130"
+    }
+  },
+  "orbit": {
+    "status": "verified",
+    "reason": "In Channel Packing the zoom controls stayed below the full nine-dot mask in the phone studio. Keyboard zoom changed the camera from 100% to 110% and back. Checked enlargement, escape, reset and the illustrated fallback.",
+    "reviewed": "2026-12-30",
+    "files": {
+      "src/labs/OrbitBench.tsx": "2a5efcb326758103573e18f7f85ce9cb6c8919a7569c418f62ebe2b181489a65",
+      "src/labs/spatial.ts": "e0fab312274e6c585303ebd780fb240906bec26819fd1430157e66235ecf9be3"
+    }
+  },
+  "runtime": {
+    "status": "baseline",
+    "files": {
+      "src/labs/runtime.ts": "19271e714bde9932c0c70821257531f0e1d65f0b21d21d0bbdcbbb0896797d60",
+      "src/worlds/primitives.ts": "fd89fd98aeb713fe6b934b03c0bbf8ec149f7fcfb1876bd9bef11bcae52f5a0e"
+    }
+  },
+  "audio": {
+    "status": "baseline",
+    "files": {
+      "src/labs/audio/Gate.tsx": "e123417409fb1b52b6d86f2fe6ba432b744733e8c2ac96a0720814554429cb31",
+      "src/labs/audio/gate.css": "3a9cef213a50c775ab4c0a345048dd27580d7d8e69ef31d9027de0398add49a9",
+      "src/labs/audio/panels.ts": "0d1c49a58aba4fc894466a4de1cb596627d848b2f14bb2369bfe257321d87691",
+      "src/labs/audio/timing.ts": "35cf68f4e50e22d47faa3829124b9e81bb724cb475c9a1aad0d1bc5924dcdeda",
+      "src/labs/audio/tracks.ts": "8e0925dfb324e0a8351c1f110a89dbeae0c2f7f65edfe93b3a2c7f8afd2736cb",
+      "src/labs/audio/useTransport.ts": "b87a95b9898764ee17b71d4dcbdfe2e03ef2d0e8d193612e0644dddc18ceb024"
+    }
+  },
+  "effects": {
+    "status": "baseline",
+    "files": {
+      "src/Lab.tsx": "083d3cd012a83b138584541c9b208694b3289069c7282973fe19398757e26c99",
+      "src/filters.ts": "2958ee620b5e2643f012a705e83e79c1879722efa7d4878d5824663574a9d33e",
+      "src/simulation.ts": "1d726216137601f0dcdfc4417eb642aed7a53a51ade318e1e86d81d37c63220e"
+    }
+  },
+  "materials": {
+    "status": "baseline",
+    "files": {
+      "src/studio.ts": "6dccab28099bc20c77e8d9d0d48c4f2aca0cc4953ddf1e2e72d05fd4af7a7147",
+      "src/MaterialLab.tsx": "9b4817dc601cd636fbb912d5d63ee62070f959a1e38d3d8013ae60c644e7760a",
+      "src/worlds/stage.ts": "135f7deb2600afd20f440d9886674945963f1b367ffdb27842ce3bc4f6482f9d"
+    }
+  },
+  "temple": {
+    "status": "verified",
+    "reason": "Checked isolated signal descriptions for the guard and gem, pedestal seam, spark drift and scout memory in the article and studio at both widths offline. Scene removed each message and Isolate restored it. Negative wind reversed the drift and zero births removed it. The pass definitions and shaders newly watched here are unchanged.",
+    "reviewed": "2026-12-30",
+    "files": {
+      "src/temple/Divider.tsx": "cf9f03ce33f855d3deea2bd74bf9d3c9eeb4bebbbe13610566ade89a2b020cef",
+      "src/temple/Studio.tsx": "11f495b85120abdbdfdc8737e8df2afbf393d632120068afae1a2cc8a44fdc89",
+      "src/temple/comparisons.ts": "0983949d89af7709d6a0bac65b95af465875c83d508c7b341d39ab15c5d80d3c",
+      "src/temple/experiments.ts": "ddb12c4ba8ebfc9302fec91c914cf3ad0f39c7cd83e35c1fa4bd8ae24067648e",
+      "src/temple/optics.ts": "8dc524e7cda2f7cf61cba1b960f36c2de4cec465ee119891baf0ffc4bc8bbb06",
+      "src/temple/particles.ts": "e27e007556c6e8d2b101820c40763e788009eafd2c6a75dc5ee91404557488f5",
+      "src/temple/renderer.ts": "dc9864972f249b88dfb865c37564f0a80cbdaee39e3a2a6c218266853d305999",
+      "src/temple/shaders.ts": "3d4f39e5ef5d629e746e561ed90af3a1f0601b9c9be09ddb614cc3b46a0a8ae6",
+      "src/temple/signalDescription.ts": "8eb0e1dc19b56477b24217cd60840bb8a3a8172c96377a177516774cde99b095",
+      "src/temple/spatial.ts": "cf4979cdb0fe0820f1829767de144917c838fbc2dfaa3d6252ecd644d9d2e17e",
+      "src/temple/studio.css": "cfbb33eabb3900410e75216ba4279f731152ea9128d5187ee50f5b0704270fc7",
+      "src/temple/surfaces.ts": "b7ac5689429d5dfce6765915ebf70b8ac61cb2f2c56993742ae14cf0a50d502f",
+      "src/temple/useEngine.ts": "76eb856115c7fab7fb7f134673c7025e73c645e591a4743d71d81b6e00d4aa38"
+    }
+  },
+  "evolution": {
+    "status": "baseline",
+    "files": {
+      "src/evolution/comparison.ts": "b2c4aaf6a3d1fec8ebcaa6b07f2c82e279a4aa2a9ca14e0fdc8b37401248e6db",
+      "src/evolution/geometry.ts": "31c916c553871ea8911fdd4f6c31f944b6c7fa44f32b69ee71b80e33168d9191",
+      "src/evolution/models.ts": "2edad9f456a7cbca90529a3a0bf3390bb17bc3f4e2d9ac3a4512bba7bc96a049",
+      "src/evolution/shaders.ts": "bc5d34f87f32980163f28028dd9bf396749c7c6a53f8159a9d8b84a126bcde5e",
+      "src/evolution/sequence.ts": "dc3469733920fa4a8b1273f69505cc8ba4c90d1f16448ccf2e77a4b606ed7dff",
+      "src/evolution/load.ts": "33d0173350071bc9a9f53d626b47a57f32a6579b26f6ffa3ba45412d3bb93635",
+      "src/evolution/renderer.ts": "a584820361885d4cd524b5617929b0bb374adea8b000a948066fc6e2dad3dcbe",
+      "src/evolution/stage.ts": "fe43b4be965f20edb879d348f9f28191ef9aa6bb329e5e9e7232059dfff35232",
+      "src/evolution/actors.ts": "21ecfd765fc7d867724f6faec186ec9094d9977954c24603fbaef734d9c43334",
+      "src/evolution/Viewport.tsx": "08f3467de8541bb3f93948eb82852c3dd2c14ef95eaa7292d6f7500e52d0ed1a",
+      "src/evolution/CameraBar.tsx": "4b0093a71a2b247f2edbb516bdca4d68b65e4e8821b648a9aee103d1f44571ac",
+      "src/evolution/Evolution.tsx": "b37f84d1d79e1fb635a4b7b1f5097ddb4ce96535129b1d98d8b3e4b7286544cf",
+      "src/evolution/evolution.css": "1b9a901d1941ac27bcb6c6b2c682eb85ec8b60df13c6717f867bc49a3b19c64a"
+    }
+  },
+  "craft": {
+    "status": "baseline",
+    "files": {
+      "src/labs/craft/characters.ts": "74dc0fc4e38777ae7bb40549fd7bd06800cea6275c535099d7fbfe315c15899a",
+      "src/labs/craft/kit.ts": "701118d87b5b50aa667d4b24349f7ea5abe4bb752cc6f01a9b01cf2ac5fca42d",
+      "src/labs/craft/land.ts": "5b4d94adea518c1e98542649ba0eb2bfd0fc47056d8db16c37175495c09e5fb5",
+      "src/labs/craft/mapping.ts": "7960bbec383273877c3123fde79a8cd841f1b7eb60e4a6b5ee68039a6db3dcf8",
+      "src/labs/craft/models.ts": "5417b746a4709079a76df3f71cf90c2c93cc4a720a39a089ee9c7d2bad44e2d4",
+      "src/labs/craft/paints.ts": "5b9df0b338970c10ce2f25eb19677ffa16b0ffe1a3837fc0c2dcd5084796c743",
+      "src/labs/craft/plants.ts": "e16eca6cec46fabbadfb40d71ba34efae6c996f667aa1b98d7ace359c84a10d9",
+      "src/labs/craft/render.ts": "047aef3749113c466502c9d4281306acb008394e71d724da9a4f92b565da3398",
+      "src/labs/craft/subdivision.ts": "7ee2937b276a204e5dcf3d55a9576470c76a50e57664d21b2129c602ae2a64dc"
+    }
+  },
+  "light": {
+    "status": "baseline",
+    "files": {
+      "src/labs/light/kit.ts": "2372b4efa02c36e8648a27626cea683e01ccc08a19c937f31d4f0f3770a9559d",
+      "src/labs/light/ocean.ts": "48114bf442cacb92ac914fc9a97d2aa6c28b2469661866ffec1476c345d035ea",
+      "src/labs/light/optics.ts": "a3da1b3bcf6af20b7d55cd4c37215fcad822563af81f007feab6d211d944b4be",
+      "src/labs/light/radiance.ts": "bf6ce583ea6e7c9c008d6f0b40eddb55b8a1555ebbd9b90dde85f676546f0ee6",
+      "src/labs/light/render.ts": "869f1f50924c146c36f8c1e2f23f04d8c1674aa3597ab1545c893ba6baa61185",
+      "src/labs/light/surfaces.ts": "7dba33cf51c703a79cbe9d1933548581df037d66b9e9f97f5bdb3506ff43133e",
+      "src/labs/light/visibility.ts": "f05f308c263d253098e30cc54771c4478913bdeadeb234d68ffe0c240efc0e5a"
+    }
+  },
+  "motion": {
+    "status": "baseline",
+    "files": {
+      "src/labs/motion/action.ts": "5eb3b15677bf497303cc3a46f36a768062efb7cb51443f92296d48cb7c60ba87",
+      "src/labs/motion/atmosphere.ts": "bd4adf76e2a917ef580d043e55c741906a955dfa3729387c2eae2740f40e8cf0",
+      "src/labs/motion/axes.ts": "8d18468de58010e775257c64040f9b61db07c85fd417314ecb1bcdad2971eae3",
+      "src/labs/motion/dynamics.ts": "d48d0450fc51ce03f61c7a78601790fb022d46c219b4b4ecd78a7c11d297afd7",
+      "src/labs/motion/fibres.ts": "09f8bdb8c2d35335a8ae3a6c74794152e4bb2c588487f84d1f4e001f0b7164df",
+      "src/labs/motion/fluid.ts": "fa76d096930398e260aad0e5fa7f11f2702f93690ca763e4d723bd6bbd55b780",
+      "src/labs/motion/kit.ts": "1cc1cd2643a82c35f45066948f35fc1152296f8f9199f7afebe42a353da02a35",
+      "src/labs/motion/mapping.ts": "6d9a77330b6c0b5cb0043a1e36b8d804fdeeddca7ec186bd25c07aab18042128",
+      "src/labs/motion/mechanics.ts": "e946e55e5c1229de61433bab66c9ed57b2d0e3bed31206ad105a6898842b4772",
+      "src/labs/motion/noise.ts": "6997c2233097219c884337f6dad95699ff87ede93dc9666bf381156f14b4fe87",
+      "src/labs/motion/particles.ts": "1c497e386bcb9ff412598881c8ca073d7bd864357ba42dfa50766898aeb9ff98",
+      "src/labs/motion/pose.ts": "36df2f896ecd8c8c74e959c69a3ec6b1039b7f8331b28c7f7a4fd447a4b4bb56",
+      "src/labs/motion/render.ts": "ec7efacd765f59c7416e4e6cb61dd3ab7d0e4b4ef6f1e3c54677e5b09b664320",
+      "src/labs/motion/sampling.ts": "0a2867eeef7d52a3dca033f68ff065a115b3f43fe2850d7a5f875b00acb9b325",
+      "src/labs/motion/visibility.ts": "44930f46694b8a6bb9159b3df94c8ea64425a649c384e24843636f257f889d2a",
+      "src/labs/motion/volumes.ts": "384b884ca4a9f66022a81dec903307922029118610f258bc7168427b2966a37a",
+      "src/labs/motion/weather.ts": "1f12b10ed4ac2753ab413b27f5906c7bc72dc13699d75ffcdf8cd828324f5a73"
+    }
+  },
+  "pipeline": {
+    "status": "baseline",
+    "files": {
+      "src/labs/pipeline/render.ts": "20c6ee932893f11ae3e4e2bcd23a5f385f73643390a86a58baa438a3de09a9a8",
+      "src/labs/pipeline/screen.ts": "451a9370f94970ef2ea7d8bdf210b71be8022f84ed0fb5ac5af357ed0d20b6a3",
+      "src/labs/pipeline/space.ts": "fcc05bc10e690e06422d6f60ee3bdf590d6060839fb6dc9078bbdf1fce57d62b",
+      "src/labs/pipeline/streaming.ts": "4ddf277877a360f05c8b558105de018b949a76ffa2356dc269f8f4a2d2955284",
+      "src/labs/pipeline/track.ts": "90cbff8cbcf11323fc06731cb98e67aa6954dd0d346ce4306497c4107cf90258"
+    }
+  },
+  "foliage": {
+    "status": "baseline",
+    "files": {
+      "src/labs/foliage/FoliageBench.tsx": "cc1b6a21cb85cc51b0b07e5e9b016a8b4bf7332974ef06f3d7bde913d39452d4",
+      "src/labs/foliage/fern.ts": "7440e32a3f16095faccc5f1a6c0cfe577086cd612ebd38abe779e3ee18a2dee8",
+      "src/labs/foliage/foliage.css": "3343d1b1e2ac72406404ff2c6753f9f90b2518d8c1980c791cfd2e23baf8db9b",
+      "src/labs/foliage/gpu.ts": "c698e2c4d7484f1a38549bce35c290fe63cee9dc477a1213ca6685fc21632533"
+    }
+  }
+}

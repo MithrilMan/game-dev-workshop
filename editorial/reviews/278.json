@@ -1,6 +1,6 @@
 {
   "id": 278,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The same 64 triangles remain visible across the comparison. Increasing the group size joins adjacent triangles into larger colored patches while preserving their original edges.",
       "version": 2,
-      "fingerprint": "e1f0f407266c5992908063a9320f989da4cf809d7ee8c6a8acee9064a7904952",
+      "fingerprint": "55730e6135a0e1ea2452fa62f6a2875308bbded8833264b9ef25e14cad4d8b33",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "Larger meshlets join triangles into fewer colored units. Counting the unchanged triangles reveals why fewer groups also mean coarser rejection decisions.",
       "version": 1,
-      "fingerprint": "699fff4cdb55a4e48782be51963de66f2441c8fe88111a593ff68dbe9a66157f",
+      "fingerprint": "6d1237bdd6d264c64bca8c788db0cb77c40e3ae84623830878252df18a4c5f06",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "At 63% cut the default group keeps two triangles beyond the boundary while single-panel groups keep none. Both ends of the cut give zero or 60 triangles. At the halfway cut ten-panel groups retain five extra panels.",
       "version": 2,
-      "fingerprint": "f84ac5784469dda0c61980c465ef2cc419066a7b89ec55beb3ba9042278cc13c",
+      "fingerprint": "4d3928fe3007ffe2a401e972170eaa7a851a8e700f89631c26cf2d8457f71467",
       "reviewed": "2026-12-29"
     },
     "practice": {
       "status": "verified",
       "reason": "At a halfway cut, increasing group length from one to ten keeps 40 triangles instead of 30. The five gold panels account for ten triangles beyond the cut.",
       "version": 1,
-      "fingerprint": "822fb73aad1a9efa09785191a26484e8bd1c5c91f57aec8d084110b8b67148e1",
+      "fingerprint": "20bd0248d8eb1e280faa323c3f2f4b2ac19d450e5d50dec98c5d3a71d74bd554",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "With the cut fixed halfway the result separates 40 retained triangles from ten extending beyond the cut. Keyboard at 320 and 1440 px · Cluster length 1 to 10, Clip position 0% to 100%.",
+      "version": 1,
+      "fingerprint": "a313718a815530e2477cde7c30bd35cbf4724cf84ba45ca9d257c963d3e60d79",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 3,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "With two bands the pedestal merges into the brightest steps. Restoring nine recovers midtones without changing the source view.",
       "version": 1,
-      "fingerprint": "a66fb2943c08db7b22008ae9c1dfc4786cd4a2c364fbcdaa57a3fcac0a0e3b30",
+      "fingerprint": "8532509c26dadf122e2933bd6e942c03a34eae91f58a541841464e2afd11c919",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,15 +34,22 @@
       "status": "verified",
       "reason": "Zero separation sets all three planes to gray 128. The path can still stand out or nearly disappear against the foreground. At full separation the ridge and tower return without moving. Values are assigned.",
       "version": 2,
-      "fingerprint": "5637709ef72aec99ffd49e4c125a27911d5a0396654861e80b922ef918777f5b",
+      "fingerprint": "c65196dffd073cdbcdeb2db8374052855bd68477689a2ef9ef390be978068773",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At zero separation only the trail, disk and window are legible. The same trail becomes an organized route between trees and ridges when the planes separate.",
       "version": 1,
-      "fingerprint": "39b3d54377154789b0c2aaafec6e7bdd70bc184087a85872fc837411253863c0",
+      "fingerprint": "2854748055d37e32a62d6976edddbb724462d78d98fd83ad724a772d914682f4",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The four named gray values distinguish the changing horizon planes from the fixed winding path. Keyboard at 320 and 1440 px · Plane separation 0% to 100%, Path brightness 0% to 100%.",
+      "version": 1,
+      "fingerprint": "2254c7b76134ad166f139546e64a8ca553c46ccf6129055201b209e0ff2c7db1",
+      "reviewed": "2026-12-30"
     }
   }
 }

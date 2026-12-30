@@ -1,6 +1,6 @@
 {
   "id": 122,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,14 +13,14 @@
       "status": "verified",
       "reason": "At either endpoint the zero-weight probe loses its connecting line. The warm and cool bar, probe percentages and moving sphere agree on the transition, with a stated one-dimensional simplification.",
       "version": 2,
-      "fingerprint": "a812580c1af98b475a2aa1f2c41a327c0295fe0ced0453dce769a4ee5f7f51c2",
+      "fingerprint": "7daaa3edd1619269e0690d9f964de99548c702863a6f4b9ae4b7c8a97df80aa2",
       "reviewed": "2026-12-27"
     },
     "interaction": {
       "status": "verified",
       "reason": "Moving from one probe to the other reverses the two percentage weights. Reset restores a 24/76 mix on the bar and sphere. The blend explicitly ignores walls.",
       "version": 1,
-      "fingerprint": "51957a1a2d27af07fec79b2128bacfde982ea42bddfa085c29a07b43b2b8d160",
+      "fingerprint": "fd4def442070958f92cc5da772ce061ec10af93dbbf54cc7d997bac9c69b1eab",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "With probes 60 cm apart, the centered figure mixed both colors equally. At ±30 cm the unused link disappeared. Wider spacing stretched that transition over a longer walk. Each probe stores a single tint.",
       "version": 2,
-      "fingerprint": "ca190d234d6dc611bcb73d72e2c7aeb2af02711a61f5fd027f668ae8ed27e24d",
+      "fingerprint": "45bf865b9bd90111329958332bf4b59a97973438abb31f4399145363af2ac676",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At 200 cm probe spacing the bar moved from equal weights to 93% gold near the right probe. The links changed width while both probe colors stayed fixed. The receiver uses one tint.",
       "version": 1,
-      "fingerprint": "b4f8b4c1f018996a83024c2634aedac6cacac9c7fe494502b394814c1b28c748",
+      "fingerprint": "3680e716162f95b679552dcf6a086be7959e0ef85aad3aa68eb165f0ce62f2c0",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The two probe contributions were reported as 7% and 93%, giving the blend independently of link width. Keyboard at 320 and 1440 px · Receiver position -200 cm to 200 cm, Probe spacing 60 cm to 480 cm.",
+      "version": 1,
+      "fingerprint": "0dc90ca7d2780f73bed5f79db37df015f12894034b32b269f5d4bf9dd623ac6d",
+      "reviewed": "2026-12-30"
     }
   }
 }

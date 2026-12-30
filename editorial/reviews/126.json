@@ -1,6 +1,6 @@
 {
   "id": 126,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Widening the upper orange emitter lengthens the white reflection horizontally on the same glossy ball. The caption distinguishes the strip’s extent from a brightness calculation.",
       "version": 2,
-      "fingerprint": "e309cd931c044ec04a38ed6e8b93a570900ffc5e2afc919a2b5cf38d23b58f3c",
+      "fingerprint": "2d0abe7772d945b50c5094148e7a83d48babd5723547a218fab968c39cc405f9",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Panel width now starts at 24 px and reaches 138 px. Only the adjustable sphere develops a broad horizontal glint, an illustration of angular spread with no brightness calculation.",
       "version": 1,
-      "fingerprint": "37d0fd30c6cef37093b8ae0babcb0941756e5e08c34b3c02c66ab53e6475511e",
+      "fingerprint": "346f7e0d2405af6e0dbe169ea7dfce4e3b02c13a73c2cf723ff4c2a0d7b9e7c9",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Narrowing the panel produced a vertical sliver in the polished orb. Reducing height instead produced a shallow arc at fixed width. The reflection intersects a finite rectangle and excludes diffuse lighting and shadowing.",
       "version": 2,
-      "fingerprint": "49dbc0d1a18fcdd026c7b7fa0876e05579a507ba797123b1d8862b300e7fa750",
+      "fingerprint": "1f1380e502af985d0642ca96bce3b0b50f58ba1a6b368b8c1f37bf2c509ed53d",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The same orb reflected a thin vertical strip and then a wide curved patch as panel width rose from 26 to 310 cm. The finite source explains this change without roughening the surface or calculating shadows.",
       "version": 1,
-      "fingerprint": "bf54e2d0f041043994534ae6f84ae0d370df54c0ea86285721b4693121361c15",
+      "fingerprint": "1e790d0a9f1089e831514cce5abc7429931e9c02c1c8e418589dd38999dc3b5d",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The widened panel reports an emitter area of 4.34 square meters. The reflection on the orb is named as the comparison feature. Keyboard at 320 and 1440 px · Panel width 12 cm to 330 cm, Panel height 10 cm to 170 cm.",
+      "version": 1,
+      "fingerprint": "e0f3c10748ca64dc2179ccb3b949ed06c88f649b202547f147d02a491f0120ee",
+      "reviewed": "2026-12-30"
     }
   }
 }

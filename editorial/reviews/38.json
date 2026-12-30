@@ -1,6 +1,6 @@
 {
   "id": 38,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "Both compact lamps start alike. The longer tilted lamp and its corresponding streak grow along matching axes while the circular sample stays put.",
       "version": 2,
-      "fingerprint": "abca60afc8b6e595a3ae8c19fc20ae26e2237909351f81734c32c8495190df82",
+      "fingerprint": "cf85654c95e6da9e7235cc1f321b96853b5ed88a6d30e15d5efffe3103b6884f",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Lamp rotation moves both reflections. Specular weight can remove the right glint independently of the violet body color.",
       "version": 1,
-      "fingerprint": "2204411d8f6909640fd4289daa6a2bcc06dcb2e2e3b100e513d4701815bb81ac",
+      "fingerprint": "d240dff4695229c5deb3df0a84fd9a4d828721f0c59d4ae758110795b4b24bfa",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,15 +41,22 @@
       "status": "verified",
       "reason": "Zero specular weight gives matching dark purple pieces. At full weight only the right crown carries the room highlights. With the key behind it the rim still catches light.",
       "version": 2,
-      "fingerprint": "ea1218f410e74bca8ddfdce621c7af30a9bc5bf2c17c6d612860106e058ecf66",
+      "fingerprint": "6979c32a66a8938d9155b32de013931c2c74ac713ec2adbc3cd1d8771966cc38",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "At minimum both pawn heads read as matte purple. White highlights and a narrow reflection along the neck appear only on the right at full weight.",
       "version": 1,
-      "fingerprint": "6c74c47e9817959bc2a2549d49f3f86e86573aa400aebb9d2e153873fef716a1",
+      "fingerprint": "8caec8d5072e7aafb2549f069fa0c7b49e576fed33c04abd6503113dfa668d03",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The text assigns the white glint to the right pawn and distinguishes its weight from the purple body and fixed 30° light. Keyboard at 320 and 1440 px · Specular weight 0% to 100%, Light angle -180° to 180°.",
+      "version": 1,
+      "fingerprint": "75600a016db872fad2805f0d5b4194791473763ff7cca184210f4b0aef89a315",
+      "reviewed": "2026-12-30"
     }
   }
 }

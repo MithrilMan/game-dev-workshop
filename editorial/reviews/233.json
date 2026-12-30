@@ -1,6 +1,6 @@
 {
   "id": 233,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The right side turns the lit platform warm while shaded stone cools. At zero strength the seam is absent.",
       "version": 1,
-      "fingerprint": "d59db071da7b5c6aee8f0bb18b9c1ce167cab03c3aaf0a980f915142272edd6b",
+      "fingerprint": "e9d62657c5a06bf2c54ee727881b37de7f28cb0057e71a2bf687a625c8218322",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "At neutral warmth and unit saturation and contrast, Isolate went black. Setting warmth to −0.4 picked out the pale stones in the difference view and cooled them in Scene without changing their shadows or geometry.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "54fb9e7b3fe1095e3629977070025b56dfda422c5aafb19f5f902000bb1a4b54",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With sky, sun and emission, stage 11 shifts cool reflections toward blue against orange shop lights. Removal mutes this separation but leaves the reflection positions unchanged. The grade is global.",
       "version": 1,
-      "fingerprint": "299b396c15a8730aa3464204270a4261ad282f1f1d78de525a69e1562805c751",
+      "fingerprint": "48d3f38c4609e286695e4022aa7fbf947c69ecd8d549431a6f100a3a242008ed",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At neutral warmth and unit contrast the red cloth and green vines both lose color under reduced saturation. The stone keeps its shadow boundaries.",
       "version": 1,
-      "fingerprint": "45a5b7361a106d7b76b43c824ae3c172a402271a10446eeacbf25fb5c5b6bd4b",
+      "fingerprint": "d2918503e72cd690bd774c93a4efe79de76277e40d015ffdb1e13d93cd9c62ab",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The muted palette is explained using pennant and leaf color against pale stone, isolating saturation from the other grading controls. Keyboard at 320 and 1440 px · Warmth -1 to 1, Saturation 0× to 2×, Contrast 0.5× to 2×.",
+      "version": 1,
+      "fingerprint": "7d6d6b9f69c3aa12d993b80af493d780dd89015ba95f28f2edd63a567d4cb1de",
+      "reviewed": "2026-12-30"
     }
   }
 }

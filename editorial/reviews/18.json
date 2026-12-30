@@ -1,6 +1,6 @@
 {
   "id": 18,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At zero band width the triangle and diamond still distinguish squads against matching gray uniforms. The shoulder color expands without replacing either badge.",
       "version": 2,
-      "fingerprint": "dbc2fcbcffba9c8824e8fc37c1ea96bbf21c262ad49d6d2240cd2b47854436e0",
+      "fingerprint": "ed34c9b5dfebddee2c6c5f4dc802952d5d6bf6dec964a20aa71a0092a4c00b16",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -34,29 +34,36 @@
       "status": "verified",
       "reason": "Reducing band width from 48 px to zero removes the shoulder cue while preserving the two insignia. The comparison tests how much identity survives on the same small figures.",
       "version": 1,
-      "fingerprint": "8cb6f685b3eb86deb033dccc20aaff8bc786da66331703065db2ce856572dfaa",
+      "fingerprint": "d16858d07bbd75f0058a19ac3fcee4ec83813aaf7d917f065e8eb27b9efdd4e4",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "With paint removed, the center triangle still differs from the outer diamonds. At full paint only the outer shoulders track the hue slider. Near red they compete with the fixed rival color. This is a static identification exercise.",
       "version": 2,
-      "fingerprint": "65bdca04731fcc29eb5bc45d5c67384be6482f9391700b3f93159298201440e2",
+      "fingerprint": "2f61cfcc83d4a6d28182ea49d82b260aa5d4a8f6ffb89f658e6488b091e560ae",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "Stage 1 separates red and cyan plumes, shield fields and tabards. In Shield the embossed gold sun stays gold as the shield rises. Removal restores neutral cloth. The color mask can pick up warm trim.",
       "version": 1,
-      "fingerprint": "9aa1ed6eabb391ea667dda896e4dd6bb4e1a8ff833778039c56cc63c2ae2826d",
+      "fingerprint": "23bcaacaf4bfccb86c944ba064bc8410ed4096d79a622e573bc155a5537f842c",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "The diamond badges still identify the outer pair with paint disabled. Restoring shoulder color reinforces that distinction while the rival retains a triangular badge.",
       "version": 1,
-      "fingerprint": "f1cd0b49fea1430fbed9058efde6092499fb2be770df1f116acb5f8467e14843",
+      "fingerprint": "f0648228998435d87dd454c80842e1c898296e72eb1414f9a549cc620d28bccf",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The squad, rival, squad order and crest description identify the center opponent even with paint disabled. Keyboard at 320 and 1440 px · Team paint 0% to 100%, Squad hue 0° to 290°.",
+      "version": 1,
+      "fingerprint": "32c84fd3c749e8191c48f219a0196c79aa0298426f4402425af53284bc5e4934",
+      "reviewed": "2026-12-30"
     }
   }
 }

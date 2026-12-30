@@ -1,6 +1,6 @@
 {
   "id": 196,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The flare and dark elliptical mark follow the same impact location on the slab. Its level edge makes it clear that the remaining mark adds no crater geometry.",
       "version": 2,
-      "fingerprint": "159ea661abbd9eb80fe5508ba6ddf97a407810ed8f3013f762ff12009346033a",
+      "fingerprint": "5dffa2043d33d5c43bb56f46e3d4e2aae7737109f9c22be9a7b6211c07869d98",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "Blast radius moves the rim outwards while the annotated central offset stays 0.49 units. The far side shows the same deformation on the hillside.",
       "version": 1,
-      "fingerprint": "1bba07e3c2b5cc164d9e15ac970e574d780f5dd2d7e78be77da06c5c19d42b79",
+      "fingerprint": "f40ef30ddc4abdc2c8553390f0ee4e3f27cbe0e6e8a6d08e4adcffb99578a14f",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "A small dark pit broadens into a bowl with a raised lip as radius grows. Turning the terrain separates the rim from the shaded center. The depth profile is fixed, without debris simulation.",
       "version": 2,
-      "fingerprint": "00b0f58f68359d92fa93d316be1a32c709e5a3336b358936e7687ae2be100d52",
+      "fingerprint": "1350e2a9287981bfb0ad883630de53b881dc7cf9ea6cfe419bc62c1cd8f96a7e",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "Stage 7 darkens the rock at the foot of the pedestal and adds an uneven ember rim. Removal exposes the basalt inside the wider pulse. The patch stays in place as the head moves, with no accumulated damage.",
       "version": 1,
-      "fingerprint": "fd7603c2ea7bf9df3bbd0496ede7352a8c9c20639dceb8c0f37c6a9816a85e31",
+      "fingerprint": "0fdb3e15097c4fa783c6ac60d2cc8427453a49bd733ecff0bb13d40dc6c42e2c",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "At 50° the small dark pit broadens into the neighboring slopes. Rim radius changes from 0.24 to 0.92 and the center still drops by 0.49 units. The grid changes height as well as color.",
       "version": 1,
-      "fingerprint": "9ebe74b172942d117daebbff5d7ad9a0d9ba39f9e242679e059649be084688b2",
+      "fingerprint": "c3ab7b42ab2158985a8092fac87a370d2f3b46d85dd13adeb1424b62f4d71a6a",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The broad crater has a reported 0.92 rim radius and 0.49 units of center drop, making both dimensions available. Keyboard at 320 and 1440 px · Blast radius 0% to 100%, View angle -180° to 180°.",
+      "version": 1,
+      "fingerprint": "ebf5256e349f202aae47f85a97968462b0d80b2a84abe28c74606209a5ba898d",
+      "reviewed": "2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": 36,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "The moving cyan line registers the white mask with a gold reflection at the same coordinate. At either extreme the entire sheet is one material. The common base color removes the previous blue paint confound.",
       "version": 2,
-      "fingerprint": "0343a66c7166f260ac088af51618a0408eb0ef8b38b6e55bcd324b03148ddcb5",
+      "fingerprint": "ac144a5620a5ac5622da00c6f8e3b6182740db1230522fd406e09e10173e1a13",
       "reviewed": "2026-12-27"
     },
     "artwork": {
@@ -27,7 +27,7 @@
       "status": "verified",
       "reason": "On the secondary pair, metalness changes only the right piece from pale diffuse paint to gold reflection. Turning the lamp moves the glints over both pieces.",
       "version": 1,
-      "fingerprint": "2760cba74ec9712865dab41252aef76de3592c266a97c686dbf30c511b9d8a88",
+      "fingerprint": "4852d15ef5ec32dab7a325bf2eb4eef5274ca334ce761b8f3e34e2bdc5e665f9",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -41,22 +41,29 @@
       "status": "verified",
       "reason": "Setting Metalness to zero left a pale orange body under bright white squares. At one the dark room shapes returned around those squares and the guard darkened. The reference material and light stayed fixed during the change.",
       "version": 2,
-      "fingerprint": "a6ba60862022e09c3ce2b17c5cf32a404349dffbd8a9ddf19859d13228b51935",
+      "fingerprint": "17dd5e298c8c24f7d558cc80066ea4b5f48b403572ea7f7194b12b119882ea3d",
       "reviewed": "2026-12-27"
     },
     "evolution": {
       "status": "verified",
       "reason": "With color fixed, stage 3 darkens the lower orb and tints its reflection. Removal brings back diffuse yellow on the globe. A tag selects the relic and a warm color mask approximates the metal in the lions’ collars.",
       "version": 1,
-      "fingerprint": "8aacaeb29f76cb6d905a3eab75663ff2ac04cff23bab9535cd9bbc94c578f07b",
+      "fingerprint": "9294ade17443b443827848ba228d665ebbb2a5957ebda7e432a82aa512af63ce",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
       "reason": "The pale sphere darkens between bright tinted reflections at full metalness. It keeps its size and highlight placement, making the diffuse contribution easier to distinguish.",
       "version": 1,
-      "fingerprint": "6feb47dfdbc53c6e5e068293b0acf864d7d93d0474c2b04b6047ae63c8cf294e",
+      "fingerprint": "4520c0a515da4c74236ac240d47fd39a200a3a59ca7acdb3e7f341d2a75a69b8",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "At roughness 0.19 the explanation ties full metalness to losing the broad diffuse return in gaps between reflections. Keyboard at 320 and 1440 px · Metalness 0 to 1, Roughness 0.03 to 1, Environment 0× to 2×.",
+      "version": 1,
+      "fingerprint": "ef90cdbce3f8e7fb8b1a09dfb923e278d28eafd72b3f14a9cee7cefe7eaf62b0",
+      "reviewed": "2026-12-30"
     }
   }
 }

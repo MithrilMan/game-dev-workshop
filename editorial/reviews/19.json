@@ -1,6 +1,6 @@
 {
   "id": 19,
-  "schema": 1,
+  "schema": 2,
   "reviews": {
     "explanation": {
       "status": "verified",
@@ -13,7 +13,7 @@
       "status": "verified",
       "reason": "At maximum similarity both unmarked circles are orange. A ring and a cross still separate the second pair. The caption identifies the exercise as a redundancy check.",
       "version": 2,
-      "fingerprint": "22876a3afbf3b254c56e3eb21136cd2b313512a21bed2c0fc4f124456b517b8b",
+      "fingerprint": "1ce3d5cee40183a748a65b51b652c39016a802e804c350f6951bb5dc97aae575",
       "reviewed": "2026-12-27"
     },
     "sources": {
@@ -34,22 +34,29 @@
       "status": "verified",
       "reason": "As separation falls from 140° to 0°, the plain targets become identical. Symbol shape and lightness still work in the other pair. The caption rules out a vision simulation.",
       "version": 1,
-      "fingerprint": "b2ae1e7010efb23382258b4650cca372bd1b569f9ffa61966fca794ab6467c73",
+      "fingerprint": "c7a8d0fe19c3358f390d13461e96f1fb2616b137f2aee8a999780439c4f27f63",
       "reviewed": "2026-12-27"
     },
     "study": {
       "status": "verified",
       "reason": "At full overlap all six upper tiles match. Crosses and rings keep the lower row readable until their size reaches zero. The test removes a color distinction without simulating a vision condition.",
       "version": 2,
-      "fingerprint": "5a1c36c3ffc24ab5dd507ab164609b099c8d876adda66eefbdc1adea1425fec4",
+      "fingerprint": "6c7cf78225177fe47859c2d145a1669ae1964fa202068d8d6f2f2ecb53d812b9",
       "reviewed": "2026-12-27"
     },
     "practice": {
       "status": "verified",
       "reason": "The nearly identical red tokens become distinguishable by rings and crosses on the lower row. The plain upper row provides the control.",
       "version": 1,
-      "fingerprint": "146ebf2d8b22654432ebb483af30f5893f5f49b6b9ca3f492cc5654e6f764b2a",
+      "fingerprint": "983dc0143242704e9e1b8b1710b3f5d5422aa27d019eff6cdc8017f8906b1ed5",
       "reviewed": "2026-12-29"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The readout explicitly maps crosses to pickups and rings to hazards, with overlap held at 100. Keyboard at 320 and 1440 px · Color overlap 0% to 100%, Symbol size 0% to 100%.",
+      "version": 1,
+      "fingerprint": "d2ef7fc8540f0f4f9524246d97385edf293cf484525c673647c95fa047de0b3f",
+      "reviewed": "2026-12-30"
     }
   }
 }
