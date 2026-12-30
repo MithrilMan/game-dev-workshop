@@ -42,6 +42,7 @@ const evolutionCode = new Map(
     const names = [
       'comparison',
       'geometry',
+      'models',
       'shaders',
       'sequence',
       'load',
@@ -62,11 +63,11 @@ const evolutionCode = new Map(
     const files: Record<string, string[]> = {
       dragon: ['wyrm.glb', 'dragon.webp', 'terrain.webp'],
       tactical: ['guard.glb', 'terrain.webp'],
-      forest: ['terrain.webp', 'realms.webp'],
-      temple: ['terrain.webp', 'realms.webp'],
-      harbor: ['shops.webp'],
-      neon: ['shops.webp', 'signs.webp'],
-      coast: ['coast.webp'],
+      forest: ['owl.glb', 'terrain.webp', 'realms.webp'],
+      temple: ['lion.glb', 'terrain.webp', 'realms.webp'],
+      harbor: ['launch.glb', 'shops.webp'],
+      neon: ['coupe.glb', 'shops.webp', 'signs.webp'],
+      coast: ['sail.glb', 'coast.webp'],
     }
     const scenery = (files[place.key] ?? []).map((name) => sha(readFileSync('public/scenery/' + name)))
     return [

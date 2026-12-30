@@ -46,9 +46,9 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "With sky and emission held, stage 6 mirrors both banks and the gold lights next to the launch. Removal retains the lanterns but loses their images on the water. Reflection renders a second camera across a flat plane.",
+      "reason": "With skylight and emission, stage 6 mirrors both docks. Stern also shows an inverted red stripe below the launch. Removal loses the hull image but keeps the wake. A second camera assumes flat water.",
       "version": 1,
-      "fingerprint": "4e1a46e3a447cab22040fe74d92facf41a0e1dcc04626ce7b55c7b2982e3df31",
+      "fingerprint": "299b396c15a8730aa3464204270a4261ad282f1f1d78de525a69e1562805c751",
       "reviewed": "2026-12-30"
     },
     "practice": {

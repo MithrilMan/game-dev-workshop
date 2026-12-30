@@ -68,10 +68,10 @@ try {
     }
     await mkdir('public/scenes', { recursive: true })
     const covers = {
-      harbor: [0, 28],
+      harbor: [3, 16],
       forest: [0, 53],
       temple: [0, 34],
-      neon: [0, 36],
+      neon: [3, 36],
       coast: [0, 43],
       dragon: [2, 18],
       tactical: [3, 42],

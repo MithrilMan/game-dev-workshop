@@ -46,9 +46,9 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "With absorption retained, stage 8 adds bright concentric bands around the buoy. Removal keeps the moving skiff and glint but clears the bands. The rings modulate surface color without moving vertices.",
+      "reason": "With absorption retained, stage 8 adds rings expanding from the buoy. Removal clears the circles while the sailboat still rocks. The radial brightness pulses do not displace vertices.",
       "version": 1,
-      "fingerprint": "29a1e17f19c614ce689aa4b124c2bd2747a7f11a6c8f75032814d4765997681e",
+      "fingerprint": "69c93fb0cfe74aa9ed701d275120a2bfddb7810156a6500b2afad9db025ad170",
       "reviewed": "2026-12-30"
     },
     "practice": {

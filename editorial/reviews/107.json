@@ -46,9 +46,9 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "With waves and absorption, stage 7 adds white edging around the landing and the beach stones. Removal clears the fringe but preserves circular buoy accents. Depth gates a noisy foam mask.",
+      "reason": "With waves and absorption, stage 7 adds a narrow broken fringe along the islands and below the sailboat. Removing it clears the white band while leaving wave glints. The mask only knows the depth gap to visible geometry.",
       "version": 1,
-      "fingerprint": "29a1e17f19c614ce689aa4b124c2bd2747a7f11a6c8f75032814d4765997681e",
+      "fingerprint": "69c93fb0cfe74aa9ed701d275120a2bfddb7810156a6500b2afad9db025ad170",
       "reviewed": "2026-12-30"
     },
     "practice": {

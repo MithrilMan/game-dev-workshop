@@ -2,14 +2,25 @@ import { sequence } from './geometry'
 import { oval, hoop, type SetPiece, type P } from './stage'
 
 export const forest: SetPiece = {
+  scenery: { file: 'owl.glb', height: 2.33, placements: [{ position: [-2.18, -0.035, 1.04], angle: 1.12 }] },
   vista: 'realms',
   ground: 'terrain',
   sky: 0xfff0b5,
   sunlight: { direction: [0.54, 0.9, -0.6], span: 14, lastTag: 0 },
-  camera: (t, v) => [
-    [v === 1 ? 2.8 : v === 2 ? -3 : Math.sin(t * 5) * 1.3, v === 1 ? 1.1 : v === 2 ? 4 : 1.75, 9 - t * 5],
-    [0, 1.8, -2.8],
-  ],
+  camera: (t, v) =>
+    v === 3
+      ? [
+          [-0.45 + 0.6 * t, 1.74, 4.52],
+          [-1.85, 1.38, 0.83],
+        ]
+      : [
+          [
+            v === 1 ? 2.8 : v === 2 ? -3 : Math.sin(t * 5) * 1.3,
+            v === 1 ? 1.1 : v === 2 ? 4 : 1.75,
+            9 - t * 5,
+          ],
+          [0, 1.8, -2.8],
+        ],
   build(b) {
     const rand = sequence(169)
     b.box(0, -0.26, -9, 80, 0.5, 70, 0x244b45)
@@ -35,7 +46,9 @@ export const forest: SetPiece = {
       for (let i = 0; i < 23; i++) {
         const x = s * (2 + rand() * 3),
           z = 7 - i * 0.66
-        oval(b, [x, 0, z], [0.9, rand() * 0.71, 0.85], 0x23505b, 6, 4)
+        const h = rand() * 0.71
+        if (Math.hypot(x + 2.18, z - 1.04) < 1.38) continue
+        oval(b, [x, 0, z], [0.9, h, 0.85], 0x23505b, 6, 4)
       }
       b.pole(s * 2.1, 0, -3, 3.5, 0.46, 0x255768, 0.32)
       for (let j = 0; j < 6; j++) b.box(s * 2.1, 0.42 + j * 0.54, -3, 0.82, 0.055, 0.82, 0x8cbe83)
@@ -141,6 +154,7 @@ export const forest: SetPiece = {
       if (j % 9) continue
       b.tag = 2
       const h = 0.25 + rand() * 0.53
+      if (Math.hypot(x + 2.18, z - 1.04) < 1.19) continue
       b.pole(x, 0, z, h, h * 0.185, 0xffddb4, h * 0.14)
       oval(b, [x, h, z], [0.5 * h, 0.31 * h, 0.5 * h], j % 4 ? 0xfb3144 : 0xff8438, 16, 8)
       for (let k = 0; k < 7; k++)
@@ -183,7 +197,10 @@ export const forest: SetPiece = {
   vertex: `if(tag>=5.){
    float wing=sin(350.*t+tag)*1.12;
    p*=1.56;p.y+=abs(p.x)*sin(wing)-p.z*.65;p.x*=cos(wing);
-   p+=vec3(2.42*sin(tag*2.7+t*9.),1.38+1.06*sin(t*16.+tag)+.17*cos(t*41.+tag),-.1+1.94*cos(tag*1.9+t*8.));
+   vec3 center=vec3(2.42*sin(tag*2.7+t*9.),1.38+1.06*sin(t*16.+tag)+.17*cos(t*41.+tag),-.1+1.94*cos(tag*1.9+t*8.));
+   // Steer the entire moth around the statue, keeping both wings attached.
+   center.x+=1.3*(1.-smoothstep(.2,1.3,abs(center.z-1.04)))*(1.-smoothstep(-2.,-.8,center.x));
+   p+=center;
  }
  if(tag==1.&&on(4))p.x+=p.y*.64*sin(p.z*1.6+.6*p.x+26.*t);`,
   fragment: `
@@ -202,11 +219,20 @@ export const forest: SetPiece = {
  c*=.68+.32*smoothstep(-.05,.18,p.y);
  if(p.y<.2)c+=vec3(.11,.19,.04)*smoothstep(.42,.75,grain(p.xz*4.))*(.2+.8*sun);
  if(tag==2.)c+=tint*.3;
+ if(p.y<.3)c*=.52+.48*smoothstep(.55,1.03,length(p.xz-vec2(-2.18,1.04)));
 
+ if(tag<0.){
+   vec3 stone=painted;
+   c=stone*(.82+.81*sun*sat(.4+dot(N,L)));
+   c+=vec3(.09,.74,.72)*smoothstep(.14,.41,min(stone.g,stone.b)-stone.r);
+ }
  if(on(2))c*=mix(vec3(.48,.73,.97),vec3(1.45,1.23,.57),smoothstep(.23,.78,noise(p.xz*.58+p.y*.1)));
  if(on(8)&&tag==1.)c+=vec3(.52,.81,.19)*(.06+.94*max(dot(-N,L),0.))*(.6+.4*max(dot(V,-L),0.));
  if(on(16))c*=mix(vec3(.41,.5,.75),vec3(1.),smoothstep(.3,.67,noise(p.xz*.37+t*4.-p.y*.12)));
- if(on(64))c+=vec3(.36,.67,.46)*pow(1.-abs(dot(N,V)),3.)*sat(.4+dot(L,N));
+ if(on(64)){
+ float rimLight=pow(1.-sat(abs(dot(N,V))),tag<0.?2.1:3.);
+ c+=vec3(.36,.67,.46)*rimLight*sat(.4+dot(L,N));
+ }
  if(lit>.5)c=tint*(.81+.22*N.y); if(tag>=5.&&lit>.5)c=tint*1.52; if(tag==3.){
  vec2 q=vec2(p.x+p.z,p.y);
  float facets=pow(sat(dot(normalize(vec3(.55,.35,.72)),N)),12.);

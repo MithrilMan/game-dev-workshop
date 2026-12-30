@@ -1,13 +1,29 @@
 import { sequence } from './geometry'
 import { crag, oval, type SetPiece, type P } from './stage'
 export const coast: SetPiece = {
+  scenery: {
+    file: 'sail.glb',
+    height: 3.58,
+    moving: true,
+    placements: [{ position: [0, -0.49, 0], angle: 0 }],
+  },
   vista: 'coast',
   sky: 0x58c4fc,
   sunlight: { direction: [0.66, 1, -0.38], span: 14, lastTag: 1 },
-  camera: (t, v) => [
-    [v === 1 ? 4 : v === 2 ? -4 : 1.8 * Math.sin(t * 5), v === 1 ? 1.54 : v === 2 ? 6.6 : 3.06, 9 - 4 * t],
-    [0, 0.85, -3.6],
-  ],
+  camera: (t, v) =>
+    v === 3
+      ? [
+          [-0.35 + 1.6 * t, 1.65, -2.14],
+          [0.68, 1.39, -8.51],
+        ]
+      : [
+          [
+            v === 1 ? 4 : v === 2 ? -4 : 1.8 * Math.sin(t * 5),
+            v === 1 ? 1.54 : v === 2 ? 6.6 : 3.06,
+            9 - 4 * t,
+          ],
+          [0, 0.85, -3.6],
+        ],
   build(b) {
     const r = sequence(35)
     b.tag = 1
@@ -109,29 +125,6 @@ export const coast: SetPiece = {
           if (i > 0) b.tube([x, 0.739, z - 0.74], [x, 0.739, z], 0.016, 0xe89c61)
         }
     }
-    // Moored lateen skiff. Hull, boom and stitched sail rock as a unit.
-    b.tag = 3
-    oval(b, [0, 0, 0], [1.33, 0.32, 0.49], 0x10496a, 24, 8)
-    oval(b, [0, 0.15, 0], [1.35, 0.17, 0.5], 0xff9f40, 24, 8)
-    oval(b, [0, 0.24, 0], [1.26, 0.09, 0.46], 0xffedb5, 24, 8)
-    b.pole(-0.29, 0.21, 0, 2.38, 0.036, 0x512939)
-    b.tube([-0.96, 0.45, 0], [0.98, 1.37, 0], 0.029, 0x5d3540)
-    b.tube([-0.29, 2.5, 0], [1.18, 0.27, 0], 0.009, 0x542a24)
-    for (let i = 0; i < 9; i++) {
-      const point = (k: number, edge: number): P => {
-        const f = k / 9
-        return [-0.26 + edge * f * 1.25, 2.52 - f * (2.06 - 0.9 * edge), 0.19 * Math.sin(Math.PI * f)]
-      }
-      b.face(
-        i === 6 || i === 7 ? 0xe84032 : 0xfff0c7,
-        point(i, 0),
-        point(i + 1, 0),
-        point(i + 1, 1),
-        point(i, 1),
-      )
-    }
-    b.face(0xffdf83, [-0.34, 2.34, 0], [-0.34, 0.53, 0], [-1.11, 0.53, 0])
-    b.face(0xcd3029, [-0.29, 2.59, 0], [-0.29, 2.36, 0], [-0.84, 2.48, 0])
     b.tag = 4
     for (let i = 0; i < 6; i++) b.pole(0, 0.82 + i * 0.044, -1.4, 0.032, 0.2 - i * 0.014, 0x9a2725)
     b.pole(0, 1.08, -1.4, 0.15, 0.082, 0xffdb74)
@@ -160,7 +153,7 @@ export const coast: SetPiece = {
       }
   },
   vertex: `
- if(tag==3.){
+ if(tag<0.){
  float a=.083*sin(t*34.);mat2 rock=mat2(cos(a),sin(a),-sin(a),cos(a));
  p.xy=rock*p.xy;n.xy=rock*n.xy;
  p+=vec3(1.04+.22*sin(t*10.),.09+.085*sin(t*28.),-8.6+.23*cos(t*13.));
@@ -194,6 +187,7 @@ export const coast: SetPiece = {
  if(tag==1.&&on(1)){
  c*=.87+.14*noise(p.xz*36.)+.056*sin(26.*p.x+6.*grain(p.xz*1.5));
  }
+ if(tag<0.)c=painted*(.84+.5*sat(dot(N,normalize(vec3(.6,.81,.26)))));
  if(tag==2.)c=normalize(n)*.5+.5;`,
   post: `
  if(raw.a==1.&&texture2D(depth,uv).r==1.){
@@ -226,7 +220,8 @@ export const coast: SetPiece = {
  vec3 reflected=reflect(normalize(s-eye),N);
  vec3 sky=panorama(vec3(reflected.x,abs(reflected.y),reflected.z),1.68,.22);
  color=mix(color,sky,.08+.47*pow(1.-sat(dot(N,normalize(eye-s))),4.));
- color*=1.-.49*exp(-length((s.xz-vec2(1.04+.22*sin(t*10.),-8.6+.23*cos(t*13.)))*vec2(1.42,3.8)));
+ vec2 hull=s.xz-vec2(1.04+.22*sin(t*10.),-8.6+.23*cos(t*13.));
+ color*=1.-.69*exp(-length(vec2(max(0.,abs(hull.x)-1.12),hull.y)*vec2(2.4,3.8)));
  color*=1.-.45*exp(-4.*length(s.xz-vec2(0.,-1.4)));
 
  if(on(64)){

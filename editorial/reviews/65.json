@@ -46,9 +46,9 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "Stage 1 fills the moss banks with ferns while leaving the center stones exposed. Removal keeps the red mushrooms and tree inside the gate. The seed and path exclusion do not guarantee separation between plants.",
+      "reason": "Stage 1 adds ferns and grass along both edges of the path. Removal leaves the carved owl and the red caps in place. The seeded scatter reserves a winding corridor but does not resolve every overlap between plants.",
       "version": 1,
-      "fingerprint": "d2945960324b72af99c7619c48470815711646ffcd5651ba34c520d28c79fc30",
+      "fingerprint": "06de4c6fbedaf7e833531f78f3b17299b806630a2dc5873f247a0c180557faea",
       "reviewed": "2026-12-30"
     },
     "practice": {

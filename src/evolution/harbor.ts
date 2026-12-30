@@ -5,83 +5,6 @@ const timber = 0x663747,
   cream = 0xffce8a,
   red = 0xe14b31
 
-export function launch() {
-  const m = new Batch()
-  // Successive ribs give the launch a raked bow and a broad transom.
-  const stations = [
-    [1.63, 0.65],
-    [1.38, 0.84],
-    [-0.65, 0.85],
-    [-1.38, 0.56],
-    [-2.08, 0.04],
-  ]
-  for (const [lo, hi, c] of [
-    [-0.16, 0.21, iron],
-    [0.21, 0.31, cream],
-    [0.31, 0.67, red],
-    [0.67, 0.76, timber],
-    [0.76, 0.81, cream],
-  ]) {
-    const rib = (i: number, y: number, side: number): [number, number, number] => {
-      const [z, w] = stations[i]
-      return [side * w * (0.83 + 0.23 * y), y + (i === 4 ? 0.18 : 0), z]
-    }
-    for (let i = 0; i < stations.length - 1; i++) {
-      for (const s of [-1, 1]) m.face(c, rib(i, lo, s), rib(i + 1, lo, s), rib(i + 1, hi, s), rib(i, hi, s))
-      if (hi === 0.81) m.face(0xc87c44, rib(i, hi, -1), rib(i, hi, 1), rib(i + 1, hi, 1), rib(i + 1, hi, -1))
-    }
-    m.face(c, rib(0, lo, -1), rib(0, lo, 1), rib(0, hi, 1), rib(0, hi, -1))
-  }
-  for (const s of [-1, 1]) {
-    for (let j = 0; j < 6; j++) {
-      const x = s * (0.11 + 0.19 * j)
-      m.box(x, 1.1, 0.571, 0.135, 0.041, 0.039, 0xf3b568)
-      m.pole(s * 0.68, 1.93, -1.03 + j * 0.31, 0.098, 0.021, cream)
-    }
-    m.box(s * 0.68, 2.035, -0.25, 0.04, 0.034, 1.67, iron)
-    m.box(s * 0.312, 1.52, 0.555, 0.025, 0.46, 0.017, timber)
-    m.box(s * 0.312, 1.59, 0.555, 0.534, 0.03, 0.017, timber)
-    m.tube([s * 0.62, 1.94, 0.49], [0.22, 2.73, -0.53], 0.012, iron, 0.012, 4)
-  }
-  m.box(0, 1.04, -0.29, 1.33, 0.58, 1.67, 0x378a97)
-  m.box(0, 1.5, -0.29, 1.27, 0.55, 1.59, 0x214061)
-  for (const s of [-1, 1]) {
-    for (const z of [-1.08, -0.29, 0.5]) m.box(0.64 * s, 1.52, z, 0.07, 0.61, 0.07, cream)
-    m.box(s * 0.305, 1.52, 0.519, 0.53, 0.42, 0.045, '*ffac53')
-    m.box(s * 0.63, 0.96, 0.58, 0.07, 0.38, 0.07, cream)
-    m.box(s * 0.64, 1.5, -0.67, 0.045, 0.36, 0.67, '*ed8a38')
-    for (const z of [-0.85, 0.24, 1.18]) {
-      m.tube([s * 0.78, 0.83, z], [s * 0.88, 0.41, z], 0.086, 0x21314a)
-      m.box(s * 0.78, 0.95, z, 0.032, 0.31, 0.032, cream)
-    }
-    m.box(s * 0.78, 1.1, 0.16, 0.04, 0.04, 2.1, cream)
-  }
-  m.box(0, 1.84, -0.3, 1.58, 0.15, 1.9, 0xc5332a)
-  m.box(0, 1.91, -0.3, 1.61, 0.045, 1.93, cream)
-  for (let i = 0; i < 9; i++) m.box((i - 4) * 0.17, 1.937, -0.3, 0.16, 0.024, 1.88, 0xe8522b)
-  m.pole(-0.35, 1.94, -0.29, 0.51, 0.115, iron)
-  m.pole(-0.35, 2.37, -0.29, 0.12, 0.14, red)
-  m.pole(0.22, 1.94, -0.53, 1.03, 0.026, timber)
-  m.face(0xff5135, [0.22, 2.96, -0.53], [0.22, 2.73, -0.53], [0.84, 2.79, -0.3])
-  m.lamp(0.22, 2.17, -0.53, 0.125)
-  for (const x of [-0.47, 0.47]) {
-    m.box(x, 0.61, 1.65, 0.18, 0.1, 0.04, '*ff3c18')
-    m.box(x, 0.78, 1.48, 0.06, 0.33, 0.06, iron)
-  }
-  m.tube([-0.47, 0.95, 1.48], [0.47, 0.95, 1.48], 0.027, cream)
-  m.box(0, 0.92, 1.14, 0.91, 0.23, 0.51, timber)
-  for (let i = 0; i < 8; i++) m.box((i - 3.5) * 0.11, 1.05, 1.14, 0.102, 0.04, 0.51, 0xd78e50)
-  for (let i = 0; i < 20; i++) {
-    const p = (n: number): [number, number, number] => [
-      Math.cos((n * Math.PI) / 10) * 0.21,
-      0.62 + Math.sin((n * Math.PI) / 10) * 0.21,
-      1.68,
-    ]
-    m.tube(p(i), p(i + 1), 0.061, i % 5 < 2 ? cream : red)
-  }
-  return m
-}
-
 function tower(m: Batch, x: number, z: number) {
   m.pole(x, -0.1, z, 1.2, 3.8, iron, 3.1)
   for (let i = 0; i < 6; i++)
@@ -243,10 +166,10 @@ export function port() {
         )
       }
       if (i % 2 === 1) {
-        m.box(x - s * 1.6, 0.47, z + 2.33, 3.6, 0.27, 1.15, timber)
-        for (let j = 0; j < 12; j++) m.box(x - s * j * 0.29, 0.63, z + 2.33, 0.27, 0.078, 1.15, 0x9c5e40)
-        m.pole(x - s * 3.1, 0, z + 2.33, 1.1, 0.13, timber)
-        m.lamp(x - s * 3.1, 1.24, z + 2.33, 0.145)
+        m.box(x - s * 0.94, 0.47, z + 2.33, 2.08, 0.27, 1.15, timber)
+        for (let j = 0; j < 7; j++) m.box(x - s * j * 0.29, 0.63, z + 2.33, 0.27, 0.078, 1.15, 0x9c5e40)
+        m.pole(x - s * 1.74, 0, z + 2.33, 1.1, 0.13, timber)
+        m.lamp(x - s * 1.74, 1.24, z + 2.33, 0.145)
       }
     }
   }
@@ -271,7 +194,7 @@ export function port() {
   // Candle floats use one rigid offset per hull, including the reflected pass.
   for (let i = 0; i < 38; i++) {
     const side = i % 2 ? 1 : -1
-    const x = side * (1.64 + 0.96 * (0.5 + 0.5 * Math.sin(i * 18.7))),
+    const x = side * (2.12 + 0.77 * (0.5 + 0.5 * Math.sin(i * 18.7))),
       z = 2 - i * 1.08
     m.tag = 10 + i
     m.pole(x, 0.016, z, 0.068, 0.21, timber, 0.26, 6)

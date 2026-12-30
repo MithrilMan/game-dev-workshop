@@ -1,5 +1,5 @@
 import * as T from 'three'
-import { base } from '../catalog'
+import { disposePaint, readModel } from './models'
 import type { P } from './stage'
 
 export type Cast = {
@@ -31,14 +31,7 @@ mat4 actorMatrix(){
 `
 
 export async function loadActors(cast: Cast) {
-  const [{ GLTFLoader }, { MeshoptDecoder }] = await Promise.all([
-    import('three/addons/loaders/GLTFLoader.js'),
-    import('three/addons/libs/meshopt_decoder.module.js'),
-  ])
-  const { scene, animations } = await new GLTFLoader()
-    .setMeshoptDecoder(MeshoptDecoder)
-    .loadAsync(base + '/scenery/' + cast.file)
-  scene.updateMatrixWorld(true)
+  const { scene, animations } = await readModel(cast.file)
   const model = scene.getObjectByProperty('isSkinnedMesh', true) as T.SkinnedMesh<
     T.BufferGeometry,
     T.MeshStandardMaterial
@@ -118,11 +111,7 @@ export async function loadActors(cast: Cast) {
       geometry.dispose()
       skeleton.dispose()
       poses.dispose()
-      for (const texture of [color, normal]) {
-        if (typeof ImageBitmap !== 'undefined' && texture?.image instanceof ImageBitmap) texture.image.close()
-        texture?.dispose()
-      }
-      material.dispose()
+      disposePaint(material)
     },
   }
 }

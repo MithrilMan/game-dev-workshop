@@ -25,7 +25,7 @@ export function EvolutionFeature({ featured = false }: { featured?: boolean }) {
         src={gallery[0].poster}
         width="1360"
         height="765"
-        alt="A red launch sailing between lanterns toward a lighthouse at sunset"
+        alt={gallery[0].alt}
       />
       <div>
         <span className="evOver">

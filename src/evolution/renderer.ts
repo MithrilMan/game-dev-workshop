@@ -2,7 +2,8 @@ import { base } from '../catalog'
 import type { View } from './sequence'
 import { applyView, comparison } from './comparison'
 import * as T from 'three'
-import { launch, port } from './harbor'
+import { loadScenery } from './models'
+import { port } from './harbor'
 import { sequence } from './geometry'
 import * as shaders from './shaders'
 
@@ -13,7 +14,14 @@ export async function createHarbor(canvas: HTMLCanvasElement) {
     powerPreference: 'high-performance',
   })
   if (!context) throw new Error('WebGL 2 unavailable')
-  const shops = await new T.TextureLoader().loadAsync(base + '/scenery/shops.webp')
+  const [shops, launch] = await Promise.all([
+    new T.TextureLoader().loadAsync(base + '/scenery/shops.webp'),
+    loadScenery({
+      file: 'launch.glb',
+      height: 2.08,
+      placements: [{ position: [0, -0.55, -0.36], angle: 0 }],
+    }),
+  ])
   shops.anisotropy = 4
   const renderer = new T.WebGLRenderer({ canvas, context })
   const size = new T.Vector2(),
@@ -31,10 +39,11 @@ export async function createHarbor(canvas: HTMLCanvasElement) {
     vertexShader: shaders.vertex,
     fragmentShader: shaders.landscape,
     side: T.DoubleSide,
-    uniforms: { ...shared, shops: { value: shops }, mirror: { value: false } },
+    uniforms: { ...shared, shops: { value: shops }, hull: { value: launch.color }, mirror: { value: false } },
   })
   const docks = port().mesh(surface),
-    ship = launch().mesh(surface)
+    ship = new T.Group()
+  launch.place(ship, surface)
   const sky = new T.Mesh(
     new T.SphereGeometry(218, 32, 12),
     new T.ShaderMaterial({
@@ -117,8 +126,20 @@ export async function createHarbor(canvas: HTMLCanvasElement) {
     ship.position.set(x, 0.023 * Math.sin(52 * time), z)
     ship.rotation.set(0.013 * Math.cos(40 * time), -0.15 * Math.cos(time * 8), 0.025 * Math.sin(time * 21))
     const side = view === 1 ? 2.45 : view === 2 ? -2.8 : 0
-    camera.position.set(x + side, view === 1 ? 1.95 : view === 2 ? 5.8 : 3.26, z + (view === 1 ? 5.85 : 7.45))
-    camera.lookAt(x - side * 0.45, view === 1 ? 1.32 : view === 2 ? -0.4 : 1.04, z - (view === 1 ? 4.8 : 9.5))
+    camera.position.set(
+      x + side,
+      view === 1 ? 1.95 : view === 2 ? 6.42 : 3.26,
+      z + (view === 1 ? 5.85 : 7.45),
+    )
+    camera.lookAt(
+      x - side * 0.45,
+      view === 1 ? 1.32 : view === 2 ? -0.4 : 1.04,
+      z - (view === 1 ? 4.8 : view === 2 ? 4.25 : 9.5),
+    )
+    if (view === 3) {
+      camera.position.set(x - 3.56, 1.6, z + 3.89)
+      camera.lookAt(x, 0.76, z - 0.24)
+    }
     applyView(camera, free)
     const target = camera.getWorldDirection(new T.Vector3())
     target.y *= -1
@@ -174,7 +195,8 @@ export async function createHarbor(canvas: HTMLCanvasElement) {
       },
     ),
     dispose() {
-      for (const obj of [ship, docks, sky, sea, dust, quad]) obj.geometry.dispose()
+      launch.dispose()
+      for (const obj of [docks, sky, sea, dust, quad]) obj.geometry.dispose()
       for (const mat of [surface, sky.material, sea.material, dust.material, blur, finish, compare])
         mat.dispose()
       for (const target of targets) target.dispose()

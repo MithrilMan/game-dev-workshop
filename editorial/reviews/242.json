@@ -46,9 +46,9 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "With emission held, stage 10 spreads bright cabin panes and candle floats into the darker surround. Removal keeps the small emissive shapes with tighter boundaries. The blur is a reduced-resolution approximation.",
+      "reason": "With emission held, stage 10 softens the boundary between the cabin panes and the dark roof. Removal preserves the bright rectangles but contracts the halo around the floats. The two blur passes operate on reduced display values.",
       "version": 1,
-      "fingerprint": "4e1a46e3a447cab22040fe74d92facf41a0e1dcc04626ce7b55c7b2982e3df31",
+      "fingerprint": "299b396c15a8730aa3464204270a4261ad282f1f1d78de525a69e1562805c751",
       "reviewed": "2026-12-30"
     },
     "practice": {

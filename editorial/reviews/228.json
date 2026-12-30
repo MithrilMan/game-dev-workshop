@@ -41,7 +41,7 @@
       "status": "verified",
       "reason": "Stage 8 separates colors along the outer sign borders. Removing it preserves curvature but reduces the fringes. The filter shifts red and blue relative to green.",
       "version": 1,
-      "fingerprint": "52e16870cb575cb538df8c4eda068576aebcf61a27544d451a91e817a892a342",
+      "fingerprint": "99deb072433bde947737b57d76a39d3cd7f85acb4dc26007ec7ae27205a31736",
       "reviewed": "2026-12-30"
     },
     "practice": {

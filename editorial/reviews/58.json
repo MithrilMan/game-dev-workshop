@@ -46,9 +46,9 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "Stage 4 lights the paper floats, window panes and lamps along the docks. Removing emission darkens the floats while their hulls stay visible. A painted light source does not illuminate the surrounding timber.",
+      "reason": "Stage 4 lights the pier lanterns and the cabin panes. In Stern, disabling the pass darkens the squares under the roof while leaving the rope and red paint visible. The painted mask emits color without lighting nearby wood.",
       "version": 1,
-      "fingerprint": "4e1a46e3a447cab22040fe74d92facf41a0e1dcc04626ce7b55c7b2982e3df31",
+      "fingerprint": "299b396c15a8730aa3464204270a4261ad282f1f1d78de525a69e1562805c751",
       "reviewed": "2026-12-30"
     },
     "practice": {

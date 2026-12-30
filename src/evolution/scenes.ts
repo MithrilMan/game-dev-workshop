@@ -29,8 +29,8 @@ const layers = [
   layer(
     8,
     58,
-    'Look at the launch windows and the paper lanterns. They stay bright on the shaded bank.',
-    'Tagged surfaces output their own color. They do not cast light on the dock. Add bloom to see light spread across the image.',
+    'Watch the paper lanterns light up along the shaded bank. Try Stern to see the cabin windows brighten while the red hull stays dark.',
+    'A color mask picks out warm lights on the cabin. The paper lanterns have a separate emission tag. They do not cast light on the dock. Add bloom to see light spread across the image.',
     'Mark the windows and lanterns as emissive. Check them in shadow before adding glow.',
   ),
   layer(
@@ -105,8 +105,8 @@ export const gallery = [
     title: 'Lantern Harbor',
     summary:
       'Build a sunset harbor from flat colors. Isolate the reflections beneath a fishing boat and follow its wake.',
-    alt: 'A red launch sailing between lanterns toward a lighthouse at sunset',
-    shots: ['Chase', 'Waterline', 'Overhead'],
+    alt: 'A red launch with glowing cabin windows passes floating lanterns at sunset',
+    shots: ['Chase', 'Waterline', 'Overhead', 'Stern'],
     selected: 5,
     layers,
   },
@@ -116,8 +116,8 @@ export const gallery = [
     title: 'Enchanted Forest',
     summary:
       'Follow a stone path through moving leaves. Separate the light passing through foliage from the haze between the trees.',
-    alt: 'A circular woodland portal frames a luminous tree between two mint crystals',
-    shots: ['Path', 'Understory', 'Canopy'],
+    alt: 'An owl stands beside a woodland portal framing a luminous tree',
+    shots: ['Path', 'Understory', 'Canopy', 'Owl'],
     selected: 2,
     layers: [
       layer(
@@ -153,7 +153,7 @@ export const gallery = [
       layer(
         16,
         210,
-        'Track the cool pools of shade sliding across the path and mushroom caps.',
+        'Track the cool pools of shade sliding across the path and mushroom caps. In Owl, follow one shadow across the carved feathers.',
         'A moving noise mask is projected along a fixed light direction. There is no cloud geometry.',
         'Project broad cloud shadows across terrain and vegetation at a common speed.',
         1,
@@ -168,7 +168,7 @@ export const gallery = [
       layer(
         64,
         116,
-        'Look at the luminous slivers along mushroom caps and the arch near the dark trunks.',
+        'Look at the luminous slivers along mushroom caps. In Owl, compare the tips of the ears against the dark trunks.',
         'Grazing normals receive an extra highlight weighted toward the light. This rim term works independently of the static tree shadows.',
         'Bias edge lighting toward one light direction to separate overlapping silhouettes.',
         1,
@@ -189,8 +189,8 @@ export const gallery = [
     title: 'Forgotten Temple',
     summary:
       'Study a gold relic on a stone plinth. Find out which cues come from the surface and which depend on its surroundings.',
-    alt: 'A golden sphere and a sun wheel between stone columns and red banners',
-    shots: ['Aisle', 'Low angle', 'Gallery'],
+    alt: 'Two carved lions flank a golden sphere and a sun wheel in a colonnade',
+    shots: ['Aisle', 'Low angle', 'Gallery', 'Lion'],
     selected: 4,
     layers: [
       layer(
@@ -203,15 +203,15 @@ export const gallery = [
       layer(
         2,
         39,
-        'Inspect the flecks on the column shafts. Their outer edges stay straight.',
-        'A procedural direction is encoded and decoded in a local tangent frame. The lesson synthesizes the map in the shader and adds no geometry.',
+        'Inspect the column shafts, then try Lion and watch the carved relief. Shading changes inside the same silhouette.',
+        'The columns use a procedural normal pattern. The lion samples a tangent space normal map. Both change the direction used for lighting without adding triangles.',
         'Use normal detail on stone where the silhouette can stay smooth.',
       ),
       layer(
         4,
         36,
         'Follow the reflection bands across the relic. Gold now colors reflected light and the stone stays diffuse.',
-        'A binary mask removes diffuse light from metal and tints the specular response. The reflected columns are procedural and the distant city comes from a roughness-filtered painting.',
+        'A material tag on the relic and a color mask on the lions remove diffuse light from metal and tint the specular response. The reflected columns are procedural and the distant city comes from a roughness-filtered painting.',
         'Separate conductors from painted stone in the material mask.',
         1,
       ),
@@ -241,8 +241,8 @@ export const gallery = [
       layer(
         64,
         114,
-        'Follow the shadow next to a column. The edge spreads across several floor tiles.',
-        'Samples of simplified column and sphere blockers produce smooth projected masks on the floor. No shadow map is generated.',
+        'Switch to Lion and inspect the floor between the statue and the circular steps. The projected shadow fades across the inlay.',
+        'Samples of simplified column, lion and sphere blockers produce smooth projected masks on the floor. No shadow map is generated.',
         'Test penumbra width against blocker height on a fixed receiver.',
       ),
       layer(
@@ -261,8 +261,8 @@ export const gallery = [
     title: 'Neon District',
     summary:
       'Walk through a rainy arcade. Trace the signs into the pavement and separate reflections from glow and lens effects.',
-    alt: 'Pink and cyan shop signs mirrored in a wet street',
-    shots: ['Street', 'Curb', 'Balcony'],
+    alt: 'A sports coupe parked beneath neon signs reflected in the rain',
+    shots: ['Street', 'Curb', 'Balcony', 'Coupe'],
     selected: 2,
     layers: [
       layer(
@@ -283,7 +283,7 @@ export const gallery = [
       layer(
         4,
         96,
-        'Trace a lit sign down onto the street and step forward. Some reflected details vanish near the edge.',
+        'Trace a lit sign down onto the street. Switch to Coupe and follow the rear bumper into its reflection. Details disappear when the ray leaves the frame.',
         'Reflected rays march through camera depth and borrow visible colors at the first crossing. Missing samples fall back to a dark tint.',
         'Plan a fallback for reflections that leave screen space or hit hidden geometry.',
         2,
@@ -307,7 +307,7 @@ export const gallery = [
         32,
         171,
         'Inspect the pink air around a neon frame. The road markings stay crisp.',
-        'An emission mask selects bright signs and streaks for a sparse radial blur. Overlap is additive and uses display values.',
+        'An emission mask selects bright signs, tail lights and streaks for a sparse radial blur. Overlap is additive and uses display values.',
         'Select emitters explicitly and check that reflective pavement does not bloom twice.',
         1,
       ),
@@ -333,8 +333,8 @@ export const gallery = [
     title: 'Tropical Coast',
     summary:
       'Look through a moving sea. Follow the patterns on the sand, the bend in a buoy and the line where water meets land.',
-    alt: 'A red buoy floats between two palm islands above a turquoise seabed',
-    shots: ['Lagoon', 'Swimmer', 'Lookout'],
+    alt: 'A sailboat and a red buoy between palm islands in a turquoise lagoon',
+    shots: ['Lagoon', 'Swimmer', 'Lookout', 'Sail'],
     selected: 2,
     layers: [
       layer(
@@ -347,8 +347,8 @@ export const gallery = [
       layer(
         2,
         108,
-        'Scrub time. The water rises and slides sideways, cutting a moving edge into the islands.',
-        'Three directional Gerstner components displace a grid horizontally and vertically. The waves pass through the shore without breaking.',
+        'Scrub time. The water rises and slides sideways along the islands. Switch to Sail to see the waterline cut across the hull.',
+        'Three directional Gerstner components displace a grid horizontally and vertically. The waves pass through the shore without breaking. The boat rocks on a separate loop, without simulated buoyancy.',
         'Balance wave steepness and grid density against the shoreline silhouette.',
       ),
       layer(

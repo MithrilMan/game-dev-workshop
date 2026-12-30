@@ -47,12 +47,13 @@ the real-time temple.glb exported by tools/export-temple.py,
 the vector studies and the simulations were created for this project.
 Scene Evolution uses original geometry and shaders. The painted panoramas,
 portal, shop fronts, signage and surface textures in scenery/ were created
-with OpenAI ImageGen for this project. The dragon and knight started from
-original ImageGen references and were modeled and textured in AssetForge
+with OpenAI ImageGen for this project. The dragon, knight, harbor launch, owl,
+lion, coupe and sailboat started from original ImageGen references.
+All seven models were built and textured in AssetForge
 with VecShape and UltraTex. AssetForge fitted the dragon skeleton with
 TokenRig and the humanoid rig with Make-It-Animatable. The dragon combines
 idle and wingbeat motion. The knight uses a UniMate guard motion. Both
-have custom animation edits for this workshop. The skinned GLBs were
+have custom animation edits for this workshop. The seven GLBs were
 optimized with glTF Transform and meshoptimizer. Frames in harbor/ and scenes/ come from the
 same real-time scenes. The sky paintings are distant scenery, not simulated
 terrain. The portal shows a picture on a depth-tested disc.

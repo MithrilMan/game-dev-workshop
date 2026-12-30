@@ -2,13 +2,24 @@ import { sequence } from './geometry'
 import { hoop, type SetPiece } from './stage'
 
 export const neon: SetPiece = {
+  scenery: {
+    file: 'coupe.glb',
+    height: 1.55,
+    placements: [{ position: [-2.24, 0.014, -8.14], angle: 0.035 }],
+  },
   ground: 'shops',
   vista: 'signs',
   sky: 0x47166c,
-  camera: (t, v) => [
-    [v === 1 ? 1.8 : v === 2 ? -2 : 0, v === 1 ? 1.2 : v === 2 ? 3.7 : 1.75, 7 - 10 * t],
-    [0, 2.1, -13 - 10 * t],
-  ],
+  camera: (t, v) =>
+    v === 3
+      ? [
+          [0.42, 1.19, -3.69 - t * 0.7],
+          [-2.22, 0.93, -7.77],
+        ]
+      : [
+          [v === 1 ? 1.8 : v === 2 ? -2 : 0, v === 1 ? 1.2 : v === 2 ? 3.7 : 1.75, 7 - 10 * t],
+          [0, 2.1, -13 - 10 * t],
+        ],
   build(b) {
     const r = sequence(261)
     b.tag = 1
@@ -105,54 +116,6 @@ export const neon: SetPiece = {
             b.box(s * 3.913, 6.14 + j * 1.12 + k * 0.09, z, 0.045, 0.02, 0.71, 0x78667d)
         }
       }
-    // Parked courier coupe with a raked windshield and split rear light bar.
-    const x = -2.24,
-      z = -8.14
-    b.box(x, 0.56, z, 1.94, 0.61, 4.14, 0x141831)
-    b.box(x, 0.826, z, 2.01, 0.22, 4.26, 0x973359)
-    b.box(x, 0.435, z + 2.1, 2.01, 0.14, 0.24, 0x31304a)
-    b.box(x, 0.89, z + 2.144, 1.9, 0.18, 0.066, 0x0b0a1a)
-    for (const s of [-1, 1]) {
-      b.box(x + s * 0.52, 0.89, z + 2.19, 0.82, 0.055, 0.05, '*ff1849')
-      b.box(x + s * 0.73, 0.817, z + 2.19, 0.415, 0.046, 0.05, '*ff1849')
-      b.box(x + s * 0.87, 0.37, z, 0.065, 0.044, 3.95, '*ff2060')
-      for (const d of [-1, 1]) {
-        b.tube(
-          [x + s * 0.82, 0.373, z + d * 1.29],
-          [x + s * 1.06, 0.373, z + d * 1.29],
-          0.366,
-          0x0c0a19,
-          0.366,
-          24,
-        )
-        b.tube(
-          [x + s * 1.06, 0.373, z + d * 1.29],
-          [x + s * 1.084, 0.373, z + d * 1.29],
-          0.255,
-          0x777082,
-          0.255,
-          16,
-        )
-      }
-      b.face(
-        0x24426a,
-        [x + s * 0.94, 0.92, z + 1.38],
-        [x + s * 0.72, 1.39, z + 0.47],
-        [x + s * 0.72, 1.39, z - 0.62],
-        [x + s * 0.94, 0.92, z - 1.44],
-      )
-      b.tube([x + s * 0.94, 0.92, z + 1.38], [x + s * 0.72, 1.39, z + 0.47], 0.05, 0xc14361)
-      b.box(x + s * 0.79, 1.13, z + 1.77, 0.086, 0.36, 0.19, 0x2a233e)
-    }
-    b.face(
-      0x451638,
-      [x - 0.94, 0.92, z + 1.38],
-      [x - 0.72, 1.39, z + 0.47],
-      [x + 0.72, 1.39, z + 0.47],
-      [x + 0.94, 0.92, z + 1.38],
-    )
-    b.box(x, 1.39, z - 0.08, 1.5, 0.07, 1.16, 0x7d305d)
-    b.box(x, 1.274, z + 1.82, 2.12, 0.069, 0.29, 0x15112d)
     b.box(0, 5, -39, 15, 12, 2, 0x211438)
     hoop(b, 0, 4, -37.9, 2.8, 0.26, '*ff3581')
     // An elevated commuter line crosses the gap between the two blocks.
@@ -196,10 +159,21 @@ export const neon: SetPiece = {
   fragment: `
  a=0.;
  if(tag==2.&&!on(16))discard;
- if(tag==1.){
+ if(tag<0.){
+   vec3 lacquer=c;
+   float rear=smoothstep(-6.48,-6.19,p.z)*smoothstep(.62,.76,p.y);
+   float strip=rear*smoothstep(.09,.32,lacquer.r-lacquer.b)*smoothstep(.36,.6,lacquer.r);
+   c=1.28*lacquer+vec3(.12,.32,.52)*pow(1.-abs(dot(N,V)),2.);
+   c+=vec3(.84,.24,.63)*pow(sat(dot(normalize(V+vec3(-.72,.56,-.41)),N)),28.);
+   c+=vec3(.86,.06,.12)*strip;
+   // Keep the road mask (.31) distinct from emitters (1) at lamp edges.
+   a=step(.55,strip);
+   c*=.43+.57*smoothstep(0.,.36,p.y);
+ }else if(tag==1.){
  a=.31;
  vec2 q=p.xz;
  c*=.39+.29*grain(p.xz*21.);
+ c*=.22+.78*smoothstep(.67,1.4,length((p.xz+vec2(2.24,8.14))*vec2(.88,.47)));
  if(on(1)){
  float mark=max(1.-smoothstep(.05,.074,abs(abs(q.x)-3.58)),(1.-smoothstep(.08,.106,abs(q.x)))*step(.45,fract(q.y*.31)));
  c=mix(c,vec3(.99,.74,.31),mark*smoothstep(.22,.41,noise(q*22.)));
@@ -252,7 +226,6 @@ export const neon: SetPiece = {
  s+=.24+.089*s;
  }
  c=mix(c,refl,.76-rough*.23);
- c+=vec3(.53,.012,.099)*exp(-abs(p.x+2.24)*2.34-abs(p.z+5.)*.81);
  c*=.76+.41*noise(p.xz*vec2(9.,52.));
  }
  if(on(32)){
@@ -262,8 +235,6 @@ export const neon: SetPiece = {
  glow+=tap.rgb*step(.85,tap.a)*step(texture2D(depth,uv+vec2(.58*cos(a),sin(a))*(float(i)+1.)*.00245).r,.99999);
  }
  c+=glow*.042;
- vec2 lamp=uv-projectUV(vec3(-2.24,.86,-5.95));
- c+=vec3(.87,.014,.134)*exp(-14.*length(lamp*vec2(1.,3.)));
  }
  if(on(128)){
  vec2 offset=q*dot(q,q)*.024;

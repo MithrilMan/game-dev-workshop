@@ -1,4 +1,5 @@
 import * as T from 'three'
+import { loadScenery, type Scenery } from './models'
 import { base } from '../catalog'
 import { loadActors, skinning, type Cast } from './actors'
 import { Batch } from './geometry'
@@ -13,6 +14,9 @@ export type SetPiece = {
   vista?: string
   ground?: 'terrain' | 'shops'
   prop?: Cast
+  scenery?: Scenery
+  // Leave unset when surface detail is part of the scene at every step.
+  normalLayer?: number
   sky: number
   fragment: string
   vertex?: string
@@ -111,10 +115,11 @@ export async function createStage(canvas: HTMLCanvasElement, scene: SetPiece) {
   })
   if (!context) throw Error('WebGL 2 unavailable')
   const load = (name: string) => new T.TextureLoader().loadAsync(base + '/scenery/' + name + '.webp')
-  const [vista, ground, prop] = await Promise.all([
+  const [vista, ground, prop, scenery] = await Promise.all([
     scene.vista ? load(scene.vista) : null,
     scene.ground ? load(scene.ground) : null,
     scene.prop ? loadActors(scene.prop) : null,
+    scene.scenery ? loadScenery(scene.scenery) : null,
   ])
   if (vista) vista.wrapS = T.MirroredRepeatWrapping
   if (ground) ground.anisotropy = 4
@@ -137,8 +142,8 @@ export async function createStage(canvas: HTMLCanvasElement, scene: SetPiece) {
       })
     : null
   const uniforms = {
-    skin: { value: prop?.color ?? null },
-    skinDetail: { value: prop?.normal ?? null },
+    skin: { value: prop?.color ?? scenery?.color ?? null },
+    skinDetail: { value: prop?.normal ?? scenery?.normal ?? null },
     poses: { value: prop?.poses ?? null },
     mouth: { value: prop?.origin ?? null },
     vista: { value: vista },
@@ -167,6 +172,8 @@ export async function createStage(canvas: HTMLCanvasElement, scene: SetPiece) {
  #ifdef USE_INSTANCING
  isActor=1.;mat4 actor=actorMatrix();p=(actor*vec4(p,1.)).xyz;
  n=mat3(actor)*normal;lit=0.;
+ #else
+ if(kind<0.){p=(modelMatrix*vec4(p,1.)).xyz;n=mat3(modelMatrix)*normal;lit=0.;}
  #endif
  ` +
       (scene.vertex ?? '') +
@@ -206,8 +213,10 @@ vec3 tile(vec2 q,vec2 cell){
  return v*.125;
  }
  void main(){vec3 p=world,N=normalize(n)*(gl_FrontFacing?1.:-1.),V=normalize(eye-p);
-if(isActor>0.)N=detail(N);
- vec3 c=tint;float a=1.;
+ if(isActor>0.)N=detail(N);
+ vec3 painted=tag<0.?texture2D(skin,st).rgb:tint;
+ vec3 c=painted;float a=1.;
+ ${scenery?.normal ? `if(tag<0.${scene.normalLayer ? '&&on(' + scene.normalLayer + ')' : ''})N=detail(N);` : ''}
  ` +
       scene.fragment +
       `
@@ -225,6 +234,7 @@ if(isActor>0.)N=detail(N);
   const main = mesh(scene.build),
     second = scene.extra && mesh(scene.extra)
   terrain.add(main)
+  scenery?.place(terrain, material)
   if (prop && scene.prop) {
     prop.place(terrain, material, scene.prop.placements.length)
     if (scene.prop.isolateFirst) prop.place(extra, material, 1)
@@ -251,7 +261,7 @@ if(isActor>0.)N=detail(N);
  #ifdef USE_INSTANCING
  local=actorMatrix()*local;
  #endif
- gl_Position=kind>${sun.lastTag.toFixed(1)}?vec4(3.,3.,3.,1.):projectionMatrix*modelViewMatrix*local;}`,
+ gl_Position=kind< -1.||kind>${sun.lastTag.toFixed(1)}?vec4(3.,3.,3.,1.):projectionMatrix*modelViewMatrix*local;}`,
       fragmentShader: 'void main(){gl_FragColor=vec4(1.);}',
       side: T.DoubleSide,
     })
@@ -356,6 +366,7 @@ if(isActor>0.)N=detail(N);
     ),
     dispose() {
       prop?.dispose()
+      scenery?.dispose()
       shadowMaterial?.dispose()
       vista?.dispose()
       ground?.dispose()

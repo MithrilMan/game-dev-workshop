@@ -2,14 +2,14 @@ export const vertex = /* glsl */ `
 varying vec3 world, n, tint;
 varying float emission;
 uniform float time;
-attribute float kind;varying float store;
+attribute float kind;varying float store;varying vec2 paintedUV;
 attribute vec3 paint;
 attribute float lamp;
 void main(){
  world=(modelMatrix*vec4(position,1.)).xyz;
  n=mat3(modelMatrix)*normal;
  tint=paint;
- emission=lamp;store=kind;
+ emission=lamp;store=kind;paintedUV=uv;
  if(kind>=10.){
    world+=vec3(.18*sin(6.7*kind+time*12.),.032*sin(time*41.+kind*2.),.31*cos(kind+time*7.));
    store=0.;
@@ -65,16 +65,17 @@ export const landscape =
   /* glsl */ `
 varying vec3 n,tint;
 varying float emission;
-uniform bool mirror;varying float store;uniform sampler2D shops;
+uniform bool mirror;varying float store;uniform sampler2D shops,hull;varying vec2 paintedUV;
 void main(){
  if(mirror && world.y<0.)discard;
  vec3 N=normalize(n)*(gl_FrontFacing?1.:-1.);
- vec3 c=tint*(.73+.14*N.y+.05*N.x);
- if(enabled(1))c=tint*mix(vec3(.28,.22,.38),vec3(.73,.73,1.08),.5+.5*N.y)+vec3(.02,.035,.092);
+ vec3 pigment=store<0.?texture2D(hull,paintedUV).rgb:tint;
+ vec3 c=pigment*(.73+.14*N.y+.05*N.x);
+ if(enabled(1))c=pigment*mix(vec3(.28,.22,.38),vec3(.73,.73,1.08),.5+.5*N.y)+vec3(.02,.035,.092);
  if(enabled(2)){
   vec3 light=normalize(vec3(.5,.4,-.79));
   float direct=max(dot(N,light),0.);
-  c+=direct*(.46*tint+.25)*vec3(1.,.59,.23);
+  c+=direct*(.46*pigment+.25)*vec3(1.,.59,.23);
   float rim=pow(1.-abs(dot(N,normalize(cameraPosition-world))),3.);
   c+=vec3(.28,.115,.04)*rim*direct;
  }
@@ -83,6 +84,12 @@ void main(){
  c*=.81+.21*timber;
  if(abs(world.x)>5.15)c*=.64+.36*smoothstep(.15,1.81,world.y);
  if(emission>.5)c=enabled(8)?tint*vec3(1.23,1.07,1.02):vec3(.24,.21,.23);
+ if(store<0.){
+   float glass=smoothstep(.57,.84,pigment.r)*smoothstep(.42,.68,pigment.g)*smoothstep(.54,.8,world.y);
+   c+=.23*pigment+.16*pow(1.-abs(dot(N,normalize(cameraPosition-world))),3.);
+   c=mix(c,enabled(8)?vec3(1.48,1.02,.37):vec3(.23,.18,.24),glass);
+   c*=.64+.36*smoothstep(-.05,.26,world.y);
+ }
  if(store>.5){
  vec2 uv=vec2(.5+sign(world.x)*(mod(world.z-4.+3.225,6.45)-3.225)/4.99,(world.y-1.08)/2.32);
  vec3 front=texture2D(shops,(vec2(store-1.,0.)+.017+.966*clamp(uv,0.,1.))*.5).rgb;

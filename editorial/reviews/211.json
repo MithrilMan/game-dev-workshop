@@ -48,7 +48,7 @@
       "status": "verified",
       "reason": "Stage 9 adds sparse bright points in front of the wooden docks. Removing them leaves lamps attached to the shopfronts. The depth-tested points cast no light.",
       "version": 1,
-      "fingerprint": "4e1a46e3a447cab22040fe74d92facf41a0e1dcc04626ce7b55c7b2982e3df31",
+      "fingerprint": "299b396c15a8730aa3464204270a4261ad282f1f1d78de525a69e1562805c751",
       "reviewed": "2026-12-30"
     },
     "practice": {

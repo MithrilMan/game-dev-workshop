@@ -1,16 +1,31 @@
 import { oval, hoop, type SetPiece } from './stage'
 export const temple: SetPiece = {
+  scenery: {
+    file: 'lion.glb',
+    height: 2.32,
+    placements: [
+      { position: [-3.0, 0, 1.5], angle: 0.78 },
+      { position: [3.0, 0, 1.5], angle: -0.78 },
+    ],
+  },
+  normalLayer: 2,
   vista: 'realms',
   ground: 'terrain',
   sky: 0x84b7d1,
-  camera: (t, v) => [
-    [
-      v === 1 ? 3.5 : v === 2 ? -4 : 3 * Math.sin((t - 0.36) * 4),
-      v === 1 ? 1.5 : v === 2 ? 5 : 3.1,
-      v === 2 ? 6 : 9 - t * 3,
-    ],
-    [0, 2.1, 0],
-  ],
+  camera: (t, v) =>
+    v === 3
+      ? [
+          [-0.6 + 0.78 * t, 2.56, 4.74],
+          [-2.81, 1.15, 1.33],
+        ]
+      : [
+          [
+            v === 1 ? 3.5 : v === 2 ? -4 : 3 * Math.sin((t - 0.36) * 4),
+            v === 1 ? 1.5 : v === 2 ? 5 : 3.1,
+            v === 2 ? 6 : 9 - t * 3,
+          ],
+          [0, 2.1, 0],
+        ],
   build(b) {
     const stone = 0xceb798,
       dark = 0x3e4760,
@@ -137,7 +152,7 @@ export const temple: SetPiece = {
  }`,
   fragment: `
  if(tag==2.)N=normalize(p-vec3(0,2.85,0));
- vec3 base=on(1)?tint:vec3(.69,.66,.6);
+ vec3 base=on(1)?c:vec3(.69,.66,.6);
  vec3 L=normalize(vec3(-.64,.8,.42)),H=normalize(V+L);
  if(on(2)&&tag==0.){
  vec3 T=normalize(cross(N,abs(N.y)>.9?vec3(0,0,1):vec3(0,1,0))),B=cross(N,T);
@@ -160,7 +175,8 @@ export const temple: SetPiece = {
  base=mix(base,stitch*.93,gold)*(.68+.32*abs(sin(17.*p.x)));
  }
  }
- float metal=on(4)&&tag>0.?1.:0., rough=on(8)?(tag>0.?.24:.87):.52;
+ float trim=tag<0.?smoothstep(.24,.56,painted.r-painted.b):step(.5,tag);
+ float metal=on(4)?trim:0., rough=on(8)?mix(.87,.24,trim):.52;
  float nl=sat(dot(N,L)),nv=max(.01,dot(N,V)),nh=sat(dot(N,H));
  vec3 f0=mix(vec3(.045),base,metal),R=reflect(-V,N);
  vec3 env=mix(vec3(.19,.084,.085),vec3(.97,.8,.58),smoothstep(-rough,rough,R.y));
@@ -190,6 +206,7 @@ export const temple: SetPiece = {
  vec2 f=vec2(abs(p.x)-4.,mod(p.z+1.5,3.)-1.5);
  if(on(32)){
  float proximity=min(length(f)-.77,length(p.xz)-2.27);
+ proximity=min(proximity,length((vec2(abs(p.x),p.z)-vec2(3.0,1.5))*vec2(1.2,.9))-.68);
  ao-=.77*exp(-2.6*max(0.,proximity))*exp(-abs(p.y)*2.5);
  ao-=.42*exp(-6.*abs(p.y-1.56))*sat(1.7-length(p.xz));
  }
@@ -197,6 +214,7 @@ export const temple: SetPiece = {
  vec2 q=p.xz+L.xz*2.85/L.y;
  shadow= .22+.78*smoothstep(.82,1.76,length(q));
  for(int i=1;i<=6;i++){vec2 h=p.xz+L.xz*(float(i)/L.y);
+ if(i<=2)shadow=min(shadow,.22+.78*smoothstep(.31,.77,length(vec2(abs(h.x),h.y)-vec2(3.0,1.5))));
  h=vec2(abs(h.x)-4.,mod(h.y+1.5,3.)-1.5);
  shadow=min(shadow,.22+.78*smoothstep(.42,.62+.09*float(i),length(h)));}
  }

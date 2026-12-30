@@ -46,9 +46,9 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "With lane markings retained, stage 6 spreads light from the hanging signs and train windows. Removal leaves the luminous strips and narrow rear lights. The filter samples bright pixels around each fragment.",
+      "reason": "With road paint retained, stage 6 spreads color from bright sign edges. In Coupe the tail strip gains a small red halo. Removing bloom narrows that halo but keeps the lamp lit. Only masked display colors contribute.",
       "version": 1,
-      "fingerprint": "52e16870cb575cb538df8c4eda068576aebcf61a27544d451a91e817a892a342",
+      "fingerprint": "99deb072433bde947737b57d76a39d3cd7f85acb4dc26007ec7ae27205a31736",
       "reviewed": "2026-12-30"
     },
     "practice": {
