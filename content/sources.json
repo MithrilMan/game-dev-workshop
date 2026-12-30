@@ -144,6 +144,14 @@
     "guide": "Follow the boundary between the water and land, then identify which signal sets the foam width."
   },
   {
+    "title": "NOAA Ocean Exploration · Why are so many deep-sea animals red in color?",
+    "terms": [
+      103
+    ],
+    "url": "https://oceanexplorer.noaa.gov/ocean-fact/red-color/",
+    "guide": "What would a red animal look like if you switched off a submarine’s lights? Compare that with the red door in the lesson."
+  },
+  {
     "title": "Catlike Coding · Looking through water",
     "terms": [103, 95],
     "url": "https://catlikecoding.com/unity/tutorials/flow/looking-through-water/",
@@ -216,6 +224,20 @@
     "guide": "See how a production kit is planned so its pieces can work together."
   },
   {
+    "title": "Physically Based Rendering · Surface reflection",
+    "url": "https://pbr-book.org/4ed/Radiometry,_Spectra,_and_Color/Surface_Reflection",
+    "terms": [
+      34
+    ],
+    "guide": "Find the lamp and the viewer in Figure 4.10. Section 4.3.1 explains how a narrow peak can exceed one without creating any light."
+  },
+  {
+    "title": "Physically Based Rendering · Projected solid angle",
+    "url": "https://www.pbr-book.org/4ed/Radiometry,_Spectra,_and_Color/Working_with_Radiometric_Integrals",
+    "terms": [112],
+    "guide": "Figure 4.6 shows why a disk can tell you how much light the ball blocks. The projection gives less weight to directions near the horizon."
+  },
+  {
     "title": "GPU Gems · Ambient occlusion",
     "url": "https://developer.nvidia.com/gpugems/gpugems/part-iii-materials/chapter-17-ambient-occlusion",
     "terms": [112, 138],
@@ -236,7 +258,7 @@
   {
     "title": "Riot Games · Visual clarity in League",
     "url": "https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/",
-    "terms": [1, 2, 3, 5, 6, 18, 164],
+    "terms": [1, 2, 3, 5, 6, 18, 164, 167],
     "guide": "Study a busy fight. What needs to read first, and which details can safely disappear?"
   },
   {
@@ -324,6 +346,14 @@
     "guide": "Trace one light path and separate the local surface response from light arriving from elsewhere."
   },
   {
+    "title": "Epic Games · Capsule Shadows overview",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/capsule-shadows-overview-in-unreal-engine",
+    "terms": [
+      145
+    ],
+    "guide": "Compare the open area and the doorway. Notice how the direction of incoming light affects the soft shadow, then check the limits on direct shadows."
+  },
+  {
     "title": "Epic Games · Capsule Shadows setup",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/capsule-shadows-quick-start-in-unreal-engine?lang=en-US",
     "terms": [145],
@@ -354,6 +384,14 @@
     "guide": "Compare distance to the nearest seed with the identity of that seed."
   },
   {
+    "title": "Physically Based Rendering · Sampling and Integration",
+    "url": "https://pbr-book.org/4ed/Sampling_and_Reconstruction/Sampling_and_Integration",
+    "terms": [
+      179
+    ],
+    "guide": "See the power spectra in Figure 8.17. Compare the quiet region around the center with the higher frequencies farther out."
+  },
+  {
     "title": "NVIDIA · Spatiotemporal blue noise samples",
     "url": "https://github.com/NVIDIA-RTX/STBN/blob/main/README.md",
     "terms": [179],
@@ -378,16 +416,32 @@
     "guide": "Compare the color of the sky overhead with the longer path through air toward the horizon."
   },
   {
+    "title": "Xbox Accessibility Guideline 117 · Visual distractions and motion",
+    "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/117",
+    "terms": [
+      223
+    ],
+    "guide": "See the recommendations about turning off shake and the example of letting players adjust individual motion effects."
+  },
+  {
     "title": "Epic Games · Camera shakes",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/camera-shakes-in-unreal-engine",
     "terms": [223],
     "guide": "Separate the motion pattern from its intensity, duration and falloff."
   },
   {
+    "title": "Rory Driscoll · Frame rate independent damping using Lerp",
+    "url": "https://www.rorydriscoll.com/2016/03/07/frame-rate-independent-damping-using-lerp/",
+    "terms": [
+      224
+    ],
+    "guide": "Follow the example of a value halving over time. Driscoll shows how to get the same decay when the time between frames changes."
+  },
+  {
     "title": "Epic Games · Spring arm camera lag speed",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/GameFramework/USpringArmComponent/CameraLagSpeed?application_version=5.5",
     "terms": [224],
-    "guide": "Predict what happens after the target stops while a following camera is still catching up."
+    "guide": "Check which way to turn Camera Lag Speed in Unreal. Larger positive speeds make the camera catch up sooner."
   },
   {
     "title": "Unity · Camera field of view",
@@ -644,7 +698,7 @@
   {
     "title": "Epic Games · Foliage mode",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/foliage-mode-in-unreal-engine",
-    "terms": [65, 66, 67, 79, 80],
+    "terms": [65, 66, 67, 79],
     "guide": "Separate the rules controlling placement from the cost of drawing the resulting plants."
   },
   {
@@ -670,6 +724,22 @@
     "url": "https://dev.epicgames.com/documentation/unreal-engine/post-process-effects-in-unreal-engine",
     "terms": [96, 102, 130, 131, 133, 136, 171, 219, 220, 221, 222, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 238, 239, 240, 241, 242, 243],
     "guide": "Find the effect in the camera controls and identify the image property it changes."
+  },
+  {
+    "title": "Bartosz Ciechanowski · Cameras and Lenses",
+    "url": "https://ciechanow.ski/cameras-and-lenses/",
+    "terms": [
+      220
+    ],
+    "guide": "Follow a cone of rays through the opening and move the image plane to see why a single point can fill a disk."
+  },
+  {
+    "title": "Pixar RenderMan · Bokeh",
+    "url": "https://renderman.atlassian.net/wiki/spaces/REN28/pages/1390234294",
+    "terms": [
+      220
+    ],
+    "guide": "Compare Sides and Density. One changes the outline of a highlight and the other changes where the light falls inside it."
   },
   {
     "title": "Epic Games · Cinematic depth of field",
@@ -728,7 +798,7 @@
   {
     "title": "Epic Games · Virtual Shadow Maps",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/virtual-shadow-maps-in-unreal-engine",
-    "terms": [141, 143, 282],
+    "terms": [143, 282],
     "guide": "Examine which shadow pages can be kept and which changes invalidate them."
   },
   {
@@ -736,6 +806,30 @@
     "url": "https://dev.epicgames.com/documentation/unreal-engine/lumen-global-illumination-and-reflections-in-unreal-engine",
     "terms": [96, 102, 111, 119, 130, 131, 251, 283],
     "guide": "Trace the difference between a reflected view of a bright object and the light it contributes to a wall."
+  },
+  {
+    "title": "Academy · ACEScg specification",
+    "url": "https://docs.acescentral.com/encodings/acescg/",
+    "terms": [
+      237
+    ],
+    "guide": "Read the introduction for the difference between the space used for rendering and the one used to exchange files."
+  },
+  {
+    "title": "Academy · Output transforms",
+    "url": "https://docs.acescentral.com/system-components/output-transforms/",
+    "terms": [
+      237
+    ],
+    "guide": "Figure 1 separates rendering an image from encoding it for a display. The ACES 2 section goes into how bright, colorful objects are handled."
+  },
+  {
+    "title": "OpenColorIO · Computer graphics configuration for ACES",
+    "url": "https://opencolorio.readthedocs.io/en/stable/configurations/aces_cg.html",
+    "terms": [
+      237
+    ],
+    "guide": "The comparison uses CG configuration 4.0 with ACES 2.0. Look at how a texture color space differs from a display view."
   },
   {
     "title": "Academy · ACES documentation",
@@ -835,7 +929,7 @@
   },
   {
     "title": "Blender · Bump Node",
-    "url": "https://docs.blender.org/UATEST/manual/en/dev/render/shader_nodes/displacement/bump.html",
+    "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/displacement/bump.html",
     "terms": [40],
     "guide": "Track how neighboring height values change the normal sent to the shader."
   },
@@ -850,6 +944,12 @@
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-texture-masks-in-unreal-engine",
     "terms": [46, 58, 59, 68, 84, 88, 106],
     "guide": "Follow one grayscale channel all the way to the material property it controls."
+  },
+  {
+    "title": "W3C · CSS Color 4, sRGB conversion",
+    "url": "https://www.w3.org/TR/css-color-4/#color-conversion-code",
+    "terms": [35],
+    "guide": "Find lin_sRGB in the sample code. It shows how to turn the channel values you read with an eyedropper into values you can use in a lighting calculation."
   },
   {
     "title": "Blender · Render Baking",
@@ -985,9 +1085,9 @@
   },
   {
     "title": "Unity · Trees",
-    "url": "https://docs.unity3d.com/Manual/terrain-Trees.html",
+    "url": "https://docs.unity3d.com/2022.3/Documentation/Manual/terrain-Trees.html",
     "terms": [80],
-    "guide": "Check how the representation of the crown changes with viewing distance."
+    "guide": "Read why Unity uses billboards for distant trees in a dense forest."
   },
   {
     "title": "Blender · UV layout tools",
@@ -1000,6 +1100,14 @@
     "url": "https://docs.blender.org/manual/en/5.2/modeling/geometry_nodes/color/color_ramp.html",
     "terms": [10],
     "guide": "Change the spacing of two color stops and compare smooth and abrupt transitions."
+  },
+  {
+    "title": "Unity 2022.3 · Baked light mode",
+    "url": "https://docs.unity3d.com/2022.3/Documentation/Manual/LightMode-Baked.html",
+    "terms": [
+      120
+    ],
+    "guide": "Compare what a baked light contributes to a wall through a lightmap and to a moving character through light probes."
   },
   {
     "title": "Epic Games · Lightmass Basics",
@@ -1056,10 +1164,10 @@
     "guide": "Use the accumulated image as a reference and inspect which effects take longer to settle."
   },
   {
-    "title": "Epic Games · Shadowing",
-    "url": "https://dev.epicgames.com/documentation/unreal-engine/shadowing-in-unreal-engine?lang=en-US",
-    "terms": [113, 114, 140, 141],
-    "guide": "Compare the illumination of a receiver with the separate decision about what blocks the light."
+    "title": "Epic Games · Shadowing in Unreal Engine 5.6",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/shadowing-in-unreal-engine?application_version=5.6",
+    "terms": [113, 114, 140],
+    "guide": "Look at how the light source affects soft edges and where the engine adds short contact shadows using the scene depth."
   },
   {
     "title": "Epic Games · Distance Field Ambient Occlusion",
@@ -1084,6 +1192,14 @@
     "url": "https://learnopengl.com/Advanced-Lighting/Shadows/Shadow-Mapping",
     "terms": [140, 142],
     "guide": "Follow one surface point into light space and compare its depth with the stored value."
+  },
+  {
+    "title": "Epic Games · Dynamic scene shadows in Unreal Engine 4.27",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/dynamic-scene-shadows?application_version=4.27",
+    "terms": [
+      141
+    ],
+    "guide": "Compare the colored distance bands. The transition fraction controls how the game blends shadows near the seam between two bands."
   },
   {
     "title": "Microsoft · Cascaded Shadow Maps",
@@ -1126,6 +1242,12 @@
     "url": "https://dev.epicgames.com/documentation/unreal-engine/pose-warping-in-unreal-engine",
     "terms": [157],
     "guide": "Compare a change in stride length with a change in the direction the character faces."
+  },
+  {
+    "title": "Unity · Blend Trees",
+    "url": "https://docs.unity3d.com/2022.3/Documentation/Manual/class-BlendTree.html",
+    "terms": [158],
+    "guide": "See why a walk and a shorter run can share a timeline. The foot contact example explains what has to line up before you combine the clips."
   },
   {
     "title": "Epic Games · Blending Animations",
@@ -1233,7 +1355,7 @@
     "title": "Epic Games · Components, collision and camera lag",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/quick-start-guide-to-components-and-collision-in-unreal-engine-cpp",
     "terms": [224],
-    "guide": "Consider what the camera should do when an obstacle interrupts its smooth path."
+    "guide": "Look at how the example attaches a camera to the spring arm and enables lag before setting its speed."
   },
   {
     "title": "Epic Games · Field of view",
@@ -1252,6 +1374,14 @@
     "url": "https://dev.epicgames.com/documentation/unreal-engine/color-grading-and-the-filmic-tonemapper-in-unreal-engine?lang=en-US",
     "terms": [232, 233, 237, 238, 241],
     "guide": "Compare a change in the scene colors with a change in how the brightest values roll off."
+  },
+  {
+    "title": "Unity · Exposure in the High Definition Render Pipeline",
+    "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Override-Exposure.html",
+    "terms": [
+      239
+    ],
+    "guide": "Look at Histogram View. The yellow arrow marks the target exposure and the gray one shows where the camera has got to so far."
   },
   {
     "title": "Epic Games · Auto Exposure",
@@ -1404,10 +1534,18 @@
     "guide": "Match the age of a particle to the frame it selects from the sheet."
   },
   {
+    "title": "Epic Games · Impostor Baker Plugin",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/impostor-baker-plugin-in-unreal-engine",
+    "terms": [
+      80
+    ],
+    "guide": "Compare the capture directions for a tree and a floating object. See how the plugin blends three views on one plane."
+  },
+  {
     "title": "Unity · BillboardRenderer",
     "url": "https://docs.unity3d.com/ScriptReference/BillboardRenderer.html",
     "terms": [80],
-    "guide": "Inspect the point at which distant trees can trade their geometry for an image."
+    "guide": "Look for the axis a tree billboard can turn around. What happens if you fly over it?"
   },
   {
     "title": "Unity · Reconstruct world space positions from depth",
@@ -1544,7 +1682,7 @@
   {
     "title": "NVIDIA · Chapter 4. Next-Generation SpeedTree Rendering",
     "url": "https://developer.nvidia.com/gpugems/gpugems3/part-i-geometry/chapter-4-next-generation-speedtree-rendering",
-    "terms": [66, 79, 80],
+    "terms": [66, 79],
     "guide": "Look at how distant foliage retains its broad silhouette as individual branches become less expensive."
   },
   {
@@ -1712,7 +1850,7 @@
   {
     "title": "Epic Games · Motion Matching",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/motion-matching-in-unreal-engine",
-    "terms": [153],
+    "terms": [153, 156],
     "guide": "Look at the trajectory channel in the Pose Search Schema. Which samples describe where the character wants to go?"
   },
   {
@@ -1806,6 +1944,12 @@
     "guide": "Read Figure 10.18 and compare the ellipse axes with the mip level chosen for the short axis."
   },
   {
+    "title": "Physically Based Rendering · Area Lights",
+    "url": "https://pbr-book.org/4ed/Light_Sources/Area_Lights",
+    "terms": [126],
+    "guide": "Compare the tail shadows in Figure 12.15. What changes when a small disk of light grows larger?"
+  },
+  {
     "title": "Epic Games · Rectangular Area Lights",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/rectangular-area-lights-in-unreal-engine",
     "terms": [126],
@@ -1824,6 +1968,14 @@
       290
     ],
     "guide": "Look at how a class modifier can lower ambience when another sound plays."
+  },
+  {
+    "title": "Ableton · Live 12 Manual, Compressor sidechain parameters",
+    "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/#sidechain-parameters-1",
+    "terms": [
+      290
+    ],
+    "guide": "See how a compressor can listen to one track and turn down another. Compare that with scheduling a dip in advance."
   },
   {
     "title": "W3C · Web Audio API, GainNode",
@@ -1920,5 +2072,93 @@
     "terms": [293],
     "url": "https://www.w3.org/TR/2021/REC-webaudio-20210617/#AudioBufferSourceNode",
     "guide": "Check playback offsets and loop points. Starting partway into a loop can preserve a shared position without playing its first beat again."
+  },
+  {
+    "title": "Oakley and Tobin · Eyeline match",
+    "terms": [
+      294
+    ],
+    "url": "https://veratobin.org/pdfs/attention-blending-suspense.pdf#page=13",
+    "guide": "Pages 13 and 14 explain how a glance can connect two shots even when the second camera is somewhere other than the character’s eyes."
+  },
+  {
+    "title": "StudioBinder · What Is an Eyeline Match?",
+    "terms": [
+      294
+    ],
+    "url": "https://www.studiobinder.com/blog/what-is-an-eyeline-match/",
+    "guide": "See how the 180-degree rule helps you frame two people in conversation, then look at how high an actor should aim their eyes when the creature will be added later."
+  },
+  {
+    "title": "Box2D · Simulation and bullets",
+    "terms": [
+      174
+    ],
+    "url": "https://box2d.org/documentation/md_simulation.html#bullets",
+    "guide": "Read how continuous detection sweeps shapes between transforms to find the first time of impact. The point replay isolates that test."
+  },
+  {
+    "title": "IETF · UDP Usage Guidelines, §3.3",
+    "terms": [
+      174
+    ],
+    "url": "https://www.rfc-editor.org/rfc/rfc8085.html#section-3.3",
+    "guide": "Check why an application that needs ordered updates has to account for reordered datagrams. The two display policies are examples."
+  },
+  {
+    "title": "Kavan et al. · Geometric Skinning with Approximate Dual Quaternion Blending",
+    "terms": [
+      148
+    ],
+    "url": "https://dcgi.fel.cvut.cz/home/zara/papers/KavanEtAll-TOG08.pdf#page=4",
+    "guide": "Compare the weighted positions in equation 1 with the twisting example in Figure 4."
+  },
+  {
+    "title": "Jason Mitchell · Connecting Visuals to Gameplay at Valve",
+    "terms": [
+      148
+    ],
+    "url": "https://cdn.fastly.steamstatic.com/apps/valve/2008/MIGS08_ConnectingVisualsToGameplay.pdf#page=16",
+    "guide": "Pages 16–19 connect silhouette checks to character model sheets. Look for changes in outline before reading costume details."
+  },
+  {
+    "title": "Matt Dymott · Moving Platforms",
+    "terms": [
+      156
+    ],
+    "url": "https://mattdymott.github.io/2d-procedural-animation-course/lessons/0012-moving-platforms.html",
+    "guide": "Track the planted target relative to the moving support, then follow the handoff at lift."
+  },
+  {
+    "title": "Epic Games · Niagara ribbon renderer bindings",
+    "terms": [
+      167
+    ],
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/render-module-reference-for-niagara-effects-in-unreal-engine",
+    "guide": "Compare Ribbon ID with Ribbon Link Order. Membership and order answer different questions."
+  },
+  {
+    "title": "Unity · TrailRenderer.Clear",
+    "terms": [
+      167
+    ],
+    "url": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/trailrenderer/clear",
+    "guide": "Check what happens to existing points when a trail is cleared at a teleport."
+  },
+  {
+    "title": "Riot Games · Tactical counterplay",
+    "terms": [
+      164
+    ],
+    "url": "https://www.leagueoflegends.com/en-us/news/dev/quick-gameplay-thoughts-may-14/",
+    "guide": "Ask whether a threatened player still has a useful action available once the warning appears."
+  },
+  {
+    "title": "Xbox · Input timing and alternatives",
+    "terms": [
+      164
+    ],
+    "url": "https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-107-input",
+    "guide": "Consider an alternative to an input that has to be repeated or timed narrowly. The lab accepts one persistent request."
   }
 ]

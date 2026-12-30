@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The fixed-restitution arc isolates friction, including the missing slide at zero restitution. The Effect lab’s 78% tangential retention distinguishes it from the frictionless diagram.",
+      "reason": "The chapter separates the 9 ms geometric entry from the update reporting it, then holds simulation fixed to explain the rewind on the third arrival.",
       "version": 1,
-      "fingerprint": "8499769881219a808ce927415929512ad3ecb574e1b71be4207a9f7d5b37d8a2",
-      "reviewed": "2026-12-29"
+      "fingerprint": "afc1a21e62386f4c23ca3587a3845cde517cc660d011451ff18a439cb3da7e56",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
@@ -25,17 +25,17 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The component sketch reverses the normal velocity as restitution rises. The effect lab shows sparks returning farther above the floor at high bounce with the emitter unchanged.",
+      "reason": "The 20 and 8 ms checks missed overlap. The 10 ms run caught it. All reported entry at 9 ms. At arrival three the reordered displays showed 50 mm inside and 100 mm outside. Ordered delivery removed the difference.",
       "version": 1,
-      "fingerprint": "d07620c7276e9f721db5c68e853cf29c6620ee375f0c344eb119104f0adec77b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9efa1b67ff813f989b53dc03618c44120f373381659e559d9ea3b8b7c9a3c374",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Godot’s particle collision guidance addresses missed thin surfaces. Unity’s Collision module documents bounce and damping. The 78% sideways retention is a constant in the separate local spark simulation.",
+      "reason": "Box2D describes swept contact for fast bodies. RFC 8085 section 3.3 supports accounting for datagram reordering. The replay separates a local acceptance rule from the collision response described by the engine references.",
       "version": 1,
-      "fingerprint": "96ecfb4a5b4cc91253210c8d1a5624e5bc31bcfda6d552bbb2dce1621a34d4aa",
-      "reviewed": "2026-12-29"
+      "fingerprint": "7345c998a5d762ce90338917be569b1d23b1ca2686c9fd09701b1fe43f74907b",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
@@ -46,16 +46,16 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At 90% restitution the outgoing vertical speed remains 3.96 m/s while friction takes horizontal speed from 2 to 0 m/s. The cyan rebound becomes vertical.",
+      "reason": "At 90% restitution the original friction comparison still removed the horizontal 2 m/s arrow and preserved 3.96 m/s upward speed. The point replay deliberately omits this rebound.",
       "version": 1,
-      "fingerprint": "7bcc49982b98be59b650b07ee82640cadf9117cf36dbe409fc069f9eec52951b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "196c9d19c79947cd072016b5bdc7d8c3d98753d2672816135fa40732112cf93a",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The outgoing vector is reported by axis. Losing tangential motion left zero across and 3.96 m/s upward. Keyboard at 320 and 1440 px · Restitution 0% to 100%, Friction 0% to 100%.",
+      "reason": "At 320 and 1440 px without WebGL the sampled positions and applied times remained in text. Home and End reached the first and final arrivals. The reordered state restored in offline Studio.",
       "version": 1,
-      "fingerprint": "9ff96e24e20d84c0ae84252edbc5db2be0b9f5553b1ff9d5be83853e133f4047",
+      "fingerprint": "db5aa3f761d892d2896cdd2e26890185f02879ed41bddad4677a2daade31b606",
       "reviewed": "2026-12-30"
     }
   }

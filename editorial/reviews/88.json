@@ -46,9 +46,9 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "Holding road paint, stage 2 darkens uneven patches around the center dashes. Removal lightens the asphalt even where signs are reflected. A mask varies with time without a fluid model.",
+      "reason": "Over the same lane paint, stage 2 darkens the lower dashes unevenly and leaves two lighter patches. Removing wetness brightens the paint without deleting reflections. The isolated brief keeps material layering. This field does not simulate runoff.",
       "version": 1,
-      "fingerprint": "c085ed6c1da606a22ebf0a3db17bd86b5e5b6239402030905b14373e62732e39",
+      "fingerprint": "d64ca3408b3f058e9758f72011fa193d0164c9bb599d393a8958fb0d4c88c8c9",
       "reviewed": "2026-12-30"
     },
     "practice": {

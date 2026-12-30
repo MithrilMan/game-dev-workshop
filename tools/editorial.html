@@ -189,6 +189,7 @@
     <main></main>
     <script>
       const { rubric, rows, shared } = __WORKSHOP_INVENTORY__
+      rows.sort((a, b) => a.title.localeCompare(b.title, 'en'))
       const $ = (s) => document.querySelector(s)
       const create = (tag, text, cl) => {
         const el = document.createElement(tag)
@@ -232,6 +233,8 @@
       for (const st of ['unreviewed', 'needs-work', 'deferred', 'stale', 'migrate', 'verified', 'absent'])
         choice('#status', st)
       const formats = {
+        'Awaiting illustrated rewrite': (r) => !r.facts.diagramChapter,
+        'Illustrated rewrite': (r) => !!r.facts.diagramChapter,
         'Inline example': (r) => r.facts.embedded,
         'Three.js study': (r) => r.facts.study,
         'Learning path': (r) => r.facts.learning,
@@ -274,6 +277,8 @@
           ' of ' +
           rows.length +
           ' entries · ' +
+          found.filter((r) => r.facts.diagramChapter).length +
+          ' illustrated rewrites · ' +
           found.filter((r) => r.facts.interactive).length +
           ' interactive · ' +
           found.filter((r) => r.facts.imagegen).length +

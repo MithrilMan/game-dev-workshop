@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Riot's Silhouettes section links bulk, equipment and motion to expected play style. Valve's Silhouette section adds pose and directional readability. The guardian and scout are design exercises.",
+      "reason": "The newly shared Riot reference still supports the distinction between bulk, equipment and expected play style in its silhouette section. Its addition to the ribbon lesson did not change the text or direction here.",
       "version": 1,
-      "fingerprint": "04912ae38e88f5cfc9d543359513499c07190ab45c655a2107c3b63ed84e6e4c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "40efb27711429451df8c8f064dd6ed16f675eaf158ef34d4ef4e588eb27e610c",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",

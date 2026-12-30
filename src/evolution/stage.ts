@@ -291,7 +291,7 @@ vec3 tile(vec2 q,vec2 cell){
       `
  varying vec2 coord;uniform sampler2D image,depth,aux,auxZ;
  vec3 at(vec2 q){return unproject(q,texture2D(depth,q).r);}
- void main(){vec2 uv=coord;vec3 p=at(uv);vec4 raw=texture2D(image,uv);vec3 c=raw.rgb;
+ void main(){vec2 uv=coord;vec3 p=at(uv);vec4 raw=texture2D(image,uv);vec3 c=raw.rgb;float diagnostic=1.;
  ` +
       (scene.post ?? '') +
       `
@@ -300,7 +300,7 @@ vec3 tile(vec2 q,vec2 cell){
  vec3 shoulder=max(c-.77,0.);
  c=min(c,vec3(.77))+.23*(1.-exp(-shoulder/.23));
  c*=1.-.19*smoothstep(.22,.7,length(coord-.5));
- gl_FragColor=vec4(c,1.);}`,
+ gl_FragColor=vec4(c,diagnostic);}`,
   })
   const divider = new T.ShaderMaterial({
     vertexShader: screenVertex,
@@ -349,6 +349,17 @@ vec3 tile(vec2 q,vec2 cell){
   }
   const targets = [before, after, image, ...(scene.buffer ? [aux] : [])]
   return {
+    // The compare pass samples only RGB. Read the unused alpha byte on demand
+    // from the enabled pass, before edge filtering or the comparison wipe.
+    probe(point: P) {
+      const ndc = new T.Vector3(...point).project(camera)
+      const x = Math.floor((ndc.x + 1) * size.x * 0.5)
+      const y = Math.floor((ndc.y + 1) * size.y * 0.5)
+      if (x < 0 || y < 0 || x >= size.x || y >= size.y) return
+      const pixel = new Uint8Array(4)
+      renderer.readRenderTargetPixels(after, x, y, 1, 1, pixel)
+      return { x, y: size.y - y - 1, width: size.x, height: size.y, code: pixel[3] }
+    },
     ...comparison(
       canvas,
       renderer,

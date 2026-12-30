@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The chapter explains why tracking error can grow during travel even as a follower accelerates. The stopped target and halving example handle the separate decay case.",
+      "reason": "A red flag appearing too late gives a reason to compare the two camera positions. A cart alongside a runner explains the moving gap, then the stationary half-life and a fixed delay lead to a concrete decision about how far ahead to aim at the jump.",
       "version": 1,
-      "fingerprint": "353244485653cbefaa9ed99d1b803f2f3b6636f85968e4b08af2589b50e92bc3",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a35f302455b06ccee6b80da6a18e935ec785a61d1025e82b462c09eb00d3415d",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Quarter-second positions bunch near the gold target. The cyan camera center closes the gap gradually beside the immediate snap, showing how following slows near the destination.",
+      "reason": "The distance falls from 86 to 43 to 22 cm at 0, 200 and 400 ms and reads 3 cm after a second. The stationary dot stays put on the ruler while the camera arrow approaches. At 100 ms only stone is visible, at 200 ms part of the flag enters. Verified enlarged and phone frames.",
       "version": 2,
-      "fingerprint": "17f43ae595bfc79672e0416ce518de64d1b197564611b36d26a7fa6457d4c6b7",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0b55d163f7cf102e57b73a180530fa537ed693e13a8bc99567b81175bac2c484",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Stepping through equal time intervals reveals a large initial correction and a small final one. The instant view stays locked to the destination throughout.",
+      "reason": "Starting and stopping Play by keyboard held the running pose, the slider interrupted replay and the animation finished below a centimeter at four seconds. The diagram scrubs the first second after the stop in either direction and resets to 0 ms.",
       "version": 1,
-      "fingerprint": "5df385363b7c11812d8b89511b40b82d57fcca120e03d4436e9dec00c965f780",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6e6c4d17466c833386c4793d2cfe3d1d9c2e0af79ca6c24ae2d29dc0f644b496",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "CameraLagSpeed specifies the rate of reaching a target. Epic’s component example enables lag on a spring arm. The halving law is presented as an illustrative choice.",
+      "reason": "Driscoll derives exponential decay per unit time. Epic shows how to turn on spring arm lag and specifies that larger positive speed values follow faster, with zero instantaneous. The article distinguishes that setting from the custom Smoothing control.",
       "version": 1,
-      "fingerprint": "87fc2fe6af9874f577bd4dbcd8073a0e66404ddfb7a4723d1c6e4ef0fc6b6931",
-      "reviewed": "2026-12-29"
+      "fingerprint": "2916f404958cf75c9206f9efaab5200687eb4d50b5d2a60065edec01bdfc9519",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The crosshair, dotted segment and runner near the right border distinguish the camera center from its moving target.",
+      "reason": "At phone width the center cross, dotted horizontal line and runner near the right border establish the direction of travel. The offline still separately shows the new bridge from the live study.",
       "version": 1,
-      "fingerprint": "89b750e98f4f5e6df6561893ca2efbde17fc5ec9e33d72596aa14b2e83a88e1a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "fd3a30d7a23765b1c8f7974506ff338628a5c7cfd552746807ac1f7e6e9ba3ce",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "At the opening settings the plate sits 12.8% of a frame right of center. Zero smoothing or the beginning of the turn closes the gap. It grows as the turn proceeds under this constant-speed follower.",
+      "reason": "At two seconds the feet stop on the same gold strip with 0, 86 or 168 cm of lag for 0, 50 and 100% smoothing. Orbit and magnification change framing independently. Tested full playback and scrubbing, including the stationary two seconds. Numeric integration at 10 microsecond steps agreed with the analytical horizontal offset to within 0.000001 m for five smoothing values.",
       "version": 2,
-      "fingerprint": "e57f324347dc0e28f6748deedb5450b41a96042f2d4ed52e0296e12ff14c459d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "868978d7a75d3adff67291f70a599f045cd1ca35d88ea85dcfa6e9c0903de741",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "The registration plate starts on the frame midpoint and drifts right at high smoothing for the same turn progress. The stop is a prediction beyond this moving interval.",
+      "reason": "Both presets stop at the two-second mark. Locked camera shows the landing and red flag. Smooth follow hides them until the camera catches up. At 2.2 s the first part of the flag appears without the boots leaving their stone. Both answers refer to the unchanged footing.",
       "version": 1,
-      "fingerprint": "5bad6075808e4822ddff0faeef51382bf3adc024c1009d82f3e8e62f4b1c0950",
-      "reviewed": "2026-12-29"
+      "fingerprint": "5486124e43ce4eba1df75470b1fb244c812a8acad4d349a26c6fc36ca1a394b8",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The plate and midpoint provide a fixed comparison. The slow follow state reports lag as 15% of frame width. Keyboard at 320 and 1440 px · Smoothing 0% to 100%, Turn progress 0% to 100%.",
+      "reason": "Inspected both themes, reduced motion, keyboard play and stop, zoom and numeric gaps. Restored orbit and diagram offline at 1500, 390 and 320 px plus a separate 0%, 80% timeline link in the article and Studio. WebGL disabled showed the same stop as a captioned image.",
       "version": 1,
-      "fingerprint": "fc42e94e4e9d6453c9816a7fe4941269c41de1479f710d354e848cfdb4cb5b7a",
+      "fingerprint": "4ec57505777c3c478e7c1c7e8dd6a89a9f37732039b8aa9ac87986d0ecb04316",
       "reviewed": "2026-12-30"
     }
   }

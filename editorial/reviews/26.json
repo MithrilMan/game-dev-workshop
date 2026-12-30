@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A moving strip light distinguishes bevel width, profile and hardness. A close latch tests overlap and width against silhouette scale.",
+      "reason": "The chest strap leads to the missing width at a perfectly sharp corner. The cases show what a painted line would miss as the player walks past. Checked the scale example against the mesh, 0.44 / 1.95 of 20 cm is about 4.5 cm.",
       "version": 1,
-      "fingerprint": "a50d3ed65372b2371d6435f8b6ac698bcfa28ef3bdae0c46398f83b8db0234b6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e8b572ae5ee62bfaae5fcb9ac242d9a69cc1b53121775da532991858a49a604f",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero the two edges meet at a point. Widening the bevel visibly opens a diagonal strip facing the gold rays, while a cyan line preserves the original corner.",
+      "reason": "At one segment both cuts have one diagonal normal. At four and six the normals fan outward while the two cyan endpoints stay on the same dashed corner. Stepped through each count, reset to four and inspected enlarged and stacked phone views.",
       "version": 2,
-      "fingerprint": "f3fd07c5250f842a92181328d57c80aff47a765ea2ff64feadcb3070dcb9a69c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "679fe405eb501781082df1e274d816878be123ab4768cc75dc98d7c5ed71fc24",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Narrow illuminated bands run across the darker straps, with particularly clear changes of angle at the box corners at 320 px.",
+      "reason": "On the purple chest the golden line follows the curve over the lid next to a much darker area of the same strap. It gives the reader a particular rim to return to after rotating the cases.",
       "version": 1,
-      "fingerprint": "eb6fed69fb776caadd81e35abb2359957bdcbba58aaeef1ff816bfabaac04c34",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0b5c2733774af567e3b2a51212356d76e3d070c3cb26fb1bad40eb97e4089240",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The right case rounds over while the left keeps its corner through the turn. The control is a fraction of the allowed radius and leaves the screw pattern fixed.",
+      "reason": "Compared width 0, 40, 50, 68 and 100 percent, then back to zero. Rotating moves the white streak from the upper front toward the side. Pausing and editing the angle hold the cases still.",
       "version": 1,
-      "fingerprint": "2d9ec94939d8a694761f7bf14b8c5ad016894c903c808372c427736d94178da6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "068f41573311ca60f48fd2873563631eb1acddb0b0c3ac4ac96e8489c261b7ac",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender's Bevel Edges covers width, segments and Clamp Overlap. The Bevel modifier adds the profile and miter controls that determine how a cut turns a corner.",
+      "reason": "Read the Blender 4.5 Bevel edges and Bevel modifier manuals. The first explains cutting new faces, width and segments. The second covers profile and the Clamp Overlap constraint used in the latch example.",
       "version": 1,
-      "fingerprint": "db838ecf1838a1802f2329395a733ccd375f1e221f8468a8d19d1558b10e7f41",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d22efc50e02e243d9d8c0f9c93a674558632bba9bcae6da8d1f38761b7817aed",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "With width at zero the blue casings match. At full width a bright curved lip replaces the sharp corner only on the right, including on the rear view. Both keep the same outer size.",
+      "reason": "The sharp case stays as a reference. At maximum radius the other loses flat area near the four bolts and the line broadens over a visibly rounded outline. Both show the same back at opposite ends of the full turn. Tested article and Studio, reset, expanded view, offline restoration and fallback.",
       "version": 2,
-      "fingerprint": "8ab75770dcd104af18da910708635d5e51aaa7902d2297845749f0662e5d8137",
-      "reviewed": "2026-12-27"
+      "fingerprint": "fc4cd820d3e2b004911d58a61226ae3c439fa2aadc2efe875f1722f04683b859",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "Only the rounded right housing catches a thin bright strip along the new curved top edge. The left housing retains a hard corner.",
+      "reason": "At 25 degrees both sharp cases match. At 68 percent only the right case gains a line above the two front bolts. Checked the two exported scene pairs and both explanations against the fixed lighting.",
       "version": 1,
-      "fingerprint": "94f80f5e6f1d5538fa8b96a0023e6ad97774aee241015f5cd4785c55b06ccf4a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "624e50a5ea2b2e29254db12d5e035e4ac9f450212fc5a2964b6c3d0df30584bc",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The rounded lip reached 68% of maximum radius and the description singles out the upper edge of the right housing. Keyboard at 320 and 1440 px · Bevel width 0% to 100%, View angle -180° to 180°.",
+      "reason": "Used the keyboard to play, pause, adjust and reset. Checked enlarged and compact diagrams, both themes, reduced motion, 1500, 390 and 320 px layouts, saved settings offline and both WebGL-disabled views.",
       "version": 1,
-      "fingerprint": "758cfc0113aef9b3203e4c3ac4cf602c0348a5a49289c47124c3bd3d472e33a1",
+      "fingerprint": "dca8ef5163317d7d8dd7e2c168070f2cb7db719157bb72a35ac09240ed5c5cb5",
       "reviewed": "2026-12-30"
     }
   }

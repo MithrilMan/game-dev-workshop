@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Distance Field Soft Shadows links source radius to penumbra width and sharp contact. Its general lighting, light properties and shadowing guides give source and visibility context. The local demonstration uses disk rays.",
+      "reason": "Epic’s Distance Field Soft Shadows comparisons show how widening Source Radius spreads a penumbra away from contact. Checked the matching source controls against Light Properties and Shadowing in 5.6. Light a Scene covers the lighting setup.",
       "version": 1,
-      "fingerprint": "2c895451c460d3a9a7055de76dab7ed9e07cb88dca849f1763728feeaea07e7d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "754f1cb11d896442c699bf20afd6e4ea84d12d5354b3e7c92ccbef003a1efc6a",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",

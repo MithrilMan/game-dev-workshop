@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Virtual Shadow Maps guide describes pages and directional clipmaps. Movable Light Mobility relates the method to dynamic shadows and other available paths.",
+      "reason": "Epic’s Virtual Shadow Maps page describes sparse page allocation, cache reuse and invalidation from moving lights or geometry. Checked Movable Light Mobility for the separate conventional shadow bias controls.",
       "version": 1,
-      "fingerprint": "76517c60a182ff5eae1eb532e0247b97609555b2af6b7176e728c0eaf69d044b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "54cf3b4b0bf2f0811a8da2edd3b8ae19f9f6c8ae05278bdc776821917be811a9",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",

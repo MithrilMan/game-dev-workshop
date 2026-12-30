@@ -89,8 +89,6 @@
 .fernDots {
   display: grid;
   grid-template-rows: repeat(2, 10px);
-  grid-auto-columns: 10px;
-  grid-auto-flow: column;
   justify-content: center;
   align-content: center;
   gap: 4px;

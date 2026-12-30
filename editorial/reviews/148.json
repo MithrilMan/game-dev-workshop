@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Distinguishes the drawing’s gradual rotations from linear position blending, with a half-turn example that explains volume collapse.",
+      "reason": "The cuff separates loss of size from loss of circular proportions. Equal center weights explain the invariant when the transition widens, and the chapter separates raster size from mesh length.",
       "version": 1,
-      "fingerprint": "cc1908af048fdc314ba4d119e53d72fbfae18537fb734d4a7ae9534803da57f2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "cdcf9af0d871c1be50d1cf9fa6b0b108f2230c5013c0913a93cd565a04a06244",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
@@ -18,17 +18,17 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Bending the forearm progressively fans the middle ribs between two rigid regions. The color gradient identifies which vertices share the motion of the two bones.",
+      "reason": "At 90 degrees the bend retained 70.7% and 100% of opposing diameters, the twist 70.7% of both. Widening the blend preserved these lengths. The 12 px magnification retained actual raster samples.",
       "version": 1,
-      "fingerprint": "3327ca2fe08a4473f5a814dca18525adc5588829a64bc5f08d612d3862e95b62",
-      "reviewed": "2026-12-27"
+      "fingerprint": "cd0eaf4b92d026d2ee85d8b7a9ed167fdf7cef8967637e62b20767e0be59d6cf",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL covers bone influence on mesh vertices. Blender documents deformation parenting and automatic weights. GPU Gems chapter 4 shows character skinning alongside shape animation.",
+      "reason": "Kavan et al. section 2.2 and GPU Gems support averaging transformed positions. Valve pages 16–19 compare model and design silhouettes. The percentage readings come from the exercise mesh.",
       "version": 1,
-      "fingerprint": "52736a42814fbfe2383f5f6020b9e516daff6d2b85656c40b13aa3711a77f715",
-      "reviewed": "2026-12-27"
+      "fingerprint": "be776a416c33c5aa95ecf20f21a3e95245882a12752802be3e4d9a0753249ee3",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
@@ -46,16 +46,16 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "The gold transition widens from one to 23 mixed rings but center width stays at 63% with the 102° bend. The midpoint question isolates linear position averaging.",
+      "reason": "In the sleeve example the narrow and wide transitions still produced 1 and 23 mixed rings. The secondary test fixes one cross-section to examine rotation axis instead of blend width.",
       "version": 1,
-      "fingerprint": "aebd5d48d3c9ed38aaf26189a65ba6b8ca5ce7268355a119ce44eff9877f1a30",
-      "reviewed": "2026-12-29"
+      "fingerprint": "032f999f0fcf52804a10f7a29d0aeba30a8c023589b6cbed24bf6b81adc34f68",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The wider skinning blend reports 23 mixed rings and a center width of 63% of rest, making the loss of volume explicit. Keyboard at 320 and 1440 px · Bend 0° to 102°, Blend half-span 1 rings to 12 rings.",
+      "reason": "The angle keys, dashed rest outline and diameter table worked without WebGL. At 320 and 1440 px the saved slice reopened in offline Studio, including the magnified 12 px view.",
       "version": 1,
-      "fingerprint": "60e033d02b0a93f76c195b72fce760ef91d5b8323ee4ac02b77bd009ae9908ae",
+      "fingerprint": "95341451e49295ade616e42ea56eea93f14259c392ef45c39bca2c01c419721a",
       "reviewed": "2026-12-30"
     }
   }

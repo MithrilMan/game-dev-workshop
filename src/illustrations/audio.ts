@@ -1,4 +1,4 @@
-import { pic, loop, C, O, W, S } from './ink'
+import { pic, loop, rect, C, O, W, S } from './ink'
 const label = (x: number, y: number, t: string, fill = W) =>
   '<text x="' +
   x +
@@ -9,33 +9,37 @@ const label = (x: number, y: number, t: string, fill = W) =>
   '">' +
   t +
   '</text>'
+const cutDb = (p: number) => Number((p * 24).toFixed(1))
 export const audioPlates = {
   290: pic(
-    'A · Late cut',
-    'B · Early cut',
-    'The two strikes stay put. Only the early cut lowers the motor throughout the gold window. Time runs left to right from 400 to 1,000 ms.',
-    (early) => {
-      const x = early ? 43 : 113
+    'Lower the whole mix',
+    'Lower the motor alone',
+    'Compare the latch and motor from 500 to 580 ms. Each bar starts at −54 dBFS and ends at the measured level of one track. A longer bar means a stronger signal.',
+    (motorOnly, p) => {
+      // RMS of the unattenuated stems over samples [24000, 27840), before playback volume.
+      const cut = cutDb(p)
+      const latch = -26.1 - (motorOnly ? 0 : cut)
+      const motor = -19.3 - cut
+      const gap = latch - motor
+      const meter = (y: number, name: string, level: number, tint: string) =>
+        label(33, y, name, tint) +
+        label(182, y, level.toFixed(1) + ' dBFS') +
+        rect(14, y + 7, 212, 12, '#364057') +
+        rect(14, y + 7, ((level + 54) * 212) / 54, 12, tint)
       return (
-        '<rect width="240" height="140" fill="#121827"/><rect x="50" width="28" height="109" fill="#ffbf5526"/>' +
-        label(64, 18, 'Clicks', O) +
-        label(171, 18, 'Motor gain', C) +
-        '<path d="M50 25v79 M67.5 25v79" stroke="' +
-        O +
-        '" stroke-width="3"/><path d="M15 46H225 M15 94H225" stroke="' +
-        S +
-        '" stroke-dasharray="3 4"/>' +
-        '<path d="M15 46H' +
-        x +
-        'l7 48h35l42 -48H225" stroke="' +
-        C +
-        '" stroke-width="3" fill="none"/>' +
-        label(195, 40, '0 dB') +
-        label(195, 88, '−12 dB') +
-        label(64, 125, '500–580 ms', O) +
-        label(168, 125, early ? 'Inside dip' : 'Before dip')
+        rect(0, 0, 240, 140, '#121827') +
+        meter(22, 'Motor', motor, C) +
+        meter(68, 'Latch', latch, O) +
+        label(
+          120,
+          119,
+          'Latch ' + Math.abs(gap).toFixed(1) + ' dB ' + (gap > 0 ? 'above' : 'below') + ' motor',
+        )
       )
     },
+    'Cut during clicks',
+    (p) => cutDb(p) + ' dB',
+    50,
   ),
   291: pic(
     'A · Next beat',

@@ -72,9 +72,10 @@ const comparisons: Partial<Record<Key, string>> = {
   customDepth: 'Scene depth / Selected depth',
   emissive: 'No emission / Emission',
 }
-function describe({ key, view }: Setup) {
+function describe({ key, view, topic, knobs }: Setup) {
   switch (view) {
     case 'Scene':
+      if (key === 'mist' && topic === 205 && knobs[2] === 0) return knobs[0] ? 'Distance haze' : 'Clear air'
       return key === 'depth' ? 'Perspective depth' : experiment(key).title
     case 'Compare':
       return comparisons[key] ?? 'Off / On'
@@ -186,6 +187,7 @@ export function Studio({
   return (
     <div
       className={embedded ? 'studio inlineStudio' : 'studio'}
+      data-experiment={key}
       data-setting={embedded ? 'temple=' + encodeURIComponent(fragment(setup)) : undefined}
     >
       <div className="studioTitle">

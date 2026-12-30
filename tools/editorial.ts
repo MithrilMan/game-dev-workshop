@@ -1,6 +1,9 @@
+import openings from '../content/illustrated.json'
+import { recordedStudies } from '../src/labs/recorded'
+import { fields } from '../src/exercises/specs'
 import { readings } from '../src/readings'
 import { sceneAssets } from './scene-assets'
-import { exercises } from '../src/practice/catalog'
+import { exercises, restaurantReadings } from '../src/practice/catalog'
 import { sharedReport, sharedPath, type SharedLog } from './editorial-shared'
 import { experiment, findExperiment, initial } from '../src/temple/experiments'
 import { guidance } from '../src/temple/guidance'
@@ -83,6 +86,52 @@ function modelDigest(id: number) {
       audioFiles[id].map((name) => [name, sha(readFileSync('public/audio/' + name + '.wav'))]),
     ]
   }
+  const still = recordedStudies[id] && [
+    recordedStudies[id],
+    sha(readFileSync('public/comparisons/' + id + '.webp')),
+  ]
+  if (id === 237)
+    return [
+      study,
+      domain(id),
+      scriptDigest('labs/aces/view.ts'),
+      sha(readFileSync('tools/bake-aces.py', 'utf8').replaceAll('\r\n', '\n')),
+      ...['sunbird.webp', 'aces-sdr.bin'].map((f) => sha(readFileSync('public/comparisons/' + f))),
+      still,
+    ]
+  if (id === 166) return [study, domain(id), scriptDigest('labs/motion/lift.ts')]
+  if (id === 105) return [study, domain(id), scriptDigest('labs/light/pool.ts', 'labs/light/waterLens.ts'), still]
+  if (id === 141) return [study, domain(id), scriptDigest('labs/light/bridgeMaps.ts'), still]
+  if (id === 145)
+    return [study, domain(id), scriptDigest('labs/light/capsules.ts', 'labs/light/footprint.ts'), still]
+  if (id === 120) return [study, domain(id), scriptDigest('labs/light/gate.ts')]
+  if (id === 223)
+    return [
+      study,
+      domain(id),
+      scriptDigest('labs/pipeline/impact.ts', 'labs/pipeline/hall.ts', 'illustrations/jolt.ts'),
+      still,
+    ]
+  if (id === 224)
+    return [
+      study,
+      domain(id),
+      scriptDigest('labs/pipeline/followRunner.ts', 'labs/pipeline/viaduct.ts', 'illustrations/follow.ts'),
+      still,
+    ]
+  if (id === 239)
+    return [
+      study,
+      domain(id),
+      scriptDigest('labs/pipeline/exposure.ts', 'labs/pipeline/passArtwork.ts', 'labs/pipeline/tunnel.ts'),
+    ]
+  if (id === 179) return [study, domain(id), scriptDigest('labs/motion/grain.ts', 'illustrations/samplePattern.ts'), still]
+  if (id === 149) return [study, domain(id), scriptDigest('labs/motion/expressions.ts'), still]
+  if (id === 40) return [study, scriptDigest('worlds/workbench.ts'), still]
+  if (id === 34) return [study, domain(id), scriptDigest('labs/craft/redPaint.ts'), still]
+  if (id === 80) return [study, domain(id), scriptDigest('labs/craft/impostor.ts'), still]
+  if (id === 53) return [study, domain(id), scriptDigest('labs/dials.ts'), still]
+  if (id === 103) return [study, domain(id), scriptDigest('labs/light/absorption.ts'), still]
   return [study, domain(id), scenes[id] && scriptDigest('worlds/' + modules[scenes[id].theme] + '.ts')]
 }
 const pbrCode = scriptDigest('illustrations/PbrDiagram.tsx', 'illustrations/reflectance.ts')
@@ -94,6 +143,20 @@ const modules = {
   relief: 'workbench',
   forge: 'workbench',
 }
+const cutArt = ['looks', 'reveals'].map((name) => sha(readFileSync('public/eyeline/' + name + '.webp')))
+const cutEvidence = [scriptDigest('exercises/Cut.tsx', 'exercises/Cut.css'), ...cutArt]
+const fieldFiles: Record<number, string[]> = {
+  148: ['Cuff.tsx', 'motion/cuffView.ts', 'motion/poses.css'],
+  156: ['Tread.tsx', 'motion/stance.ts', 'motion/poses.css'],
+  164: ['Dodge.tsx', 'action/controls.css'],
+  167: ['Trail.tsx', 'action/swing.ts', 'action/controls.css'],
+  174: ['Spark.tsx'],
+  239: ['Meter.tsx', '../labs/pipeline/tunnel.ts', '../labs/pipeline/passArtwork.ts'],
+}
+const neonGuide = [
+  scriptDigest('evolution/ReflectionGuide.tsx', 'evolution/reflection.ts'),
+  ...['a', 'b', 'a-base', 'b-base'].map((s) => sha(readFileSync('public/scenes/neon-turn-' + s + '.webp'))),
+]
 const badgeCode = scriptDigest('learn/BadgeLab.tsx', 'learn/medallion.ts')
 function pathDigest(id: number) {
   return paths.flatMap(({ stages, ...course }) =>
@@ -176,7 +239,12 @@ function report(t: Term) {
     url,
     check: checks[url] ?? null,
   }))
+  const chapter = (openings as Partial<Record<number, number>>)[id]
+  if (chapter !== undefined) {
+    assert.ok(t.study && t.chapters[chapter - 1] && plates[id], 'Incomplete illustrated lesson ' + id)
+  }
   const facts = {
+    diagramChapter: chapter,
     ...coverage(t),
     checkedLinks: sourceLinks.filter((r) => r.check).length,
   }
@@ -186,11 +254,13 @@ function report(t: Term) {
   const diagram = p
     ? sha([
         ...(id === 33 ? [pbrCode] : []),
+        ...(p.studyBackdrop ? [image] : []),
         p.labels,
         p.caption,
         p.control,
+        ...(p.initial == null ? [] : [p.initial]),
         ...(p.readout ? [Array.from({ length: 101 }, (_, v) => p.readout!(v / 100))] : []),
-        [0, 25, 50, 76, 100].map((v) => [drawing(id, true, v), drawing(id, false, v)]),
+        [0, 25, 50, p.initial ?? 76, 100].map((v) => [drawing(id, true, v), drawing(id, false, v)]),
       ])
     : null
   const model = facts.study ? modelDigest(id) : null
@@ -203,23 +273,44 @@ function report(t: Term) {
       special[id]
         ? id === 35
           ? [badgeCode, lessonFor(35).cues, special[id], sha(readFileSync('public/learn/35.webp'))]
-          : [special[id], scriptDigest('practice/StyleStudy.tsx')]
+          : id === 294
+            ? [special[id], cutEvidence, image]
+            : [special[id], scriptDigest('practice/StyleStudy.tsx')]
         : (pass ?? model),
     ],
-    prose: [t.title, t.aliases, t.intro, t.guide, t.chapters, t.use, t.limit, t.related],
+    prose: [
+      t.title,
+      t.aliases,
+      t.intro,
+      t.guide,
+      t.chapters,
+      t.use,
+      t.limit,
+      t.related,
+      ...(id === 294 ? restaurantReadings : []),
+    ],
     references: [readings(t), video[id]],
     drawing: diagram,
     model,
     workshop: pass,
     pathLesson: facts.learning ? pathDigest(id) : null,
-    scene: facts.evolution ? evolutionCode.get(locationFor(id)!.key) : null,
+    scene:
+      id === 96
+        ? [evolutionCode.get(locationFor(id)!.key), neonGuide]
+        : facts.evolution
+          ? evolutionCode.get(locationFor(id)!.key)
+          : null,
     presentation: [facts.primaryExample, special[id], model, pass],
-    art: [image, t.study],
+    art: id === 294 ? [image, t.study, ...cutArt] : [image, t.study],
     behavior: facts.interactive
       ? [
           facts.primaryExample === 'audio' || domain(id) === 'foliage' ? model : null,
           p?.control ? diagram : null,
           facts.lab ? [demos[id], renders] : null,
+          ...(fields[id]
+            ? [fields[id], scriptDigest(...fieldFiles[id].map((name) => 'exercises/' + name))]
+            : []),
+          ...(id === 294 ? [cutEvidence, special[id]] : []),
           facts.materialLab ? surfaces[id] : null,
           scenes[id] ? modelDigest(id) : null,
         ]

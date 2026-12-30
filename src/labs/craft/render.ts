@@ -1,8 +1,16 @@
+import { redPaint } from './redPaint'
+import type { WebGLRenderer } from 'three'
+import { impostor } from './impostor'
 import type { Study } from '../../worlds/primitives'
 import { characters } from './characters'
 import { models } from './models'
 import { mapping } from './mapping'
 import { land } from './land'
+
+export function mount(root: Study['root'], id: number, renderer: WebGLRenderer) {
+  if (id === 34) return redPaint(root)
+  if (id === 80) return impostor(root, renderer)
+}
 
 export function draw(study: Study): string {
   if (study.id <= 20) return characters(study)

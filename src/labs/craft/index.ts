@@ -116,10 +116,10 @@ export const lessons: Record<number, Lesson> = {
     'Four procedural icons share a 256-pixel texture. A second mesh uses UVs from one cell. The dark gap shows reserved spacing only, without mip-safe edge extrusion.',
   ),
   34: lab(
-    angle('Incident direction', 36, 62),
-    percent('Roughness', 42),
-    'Move the golden incoming ray. The turquoise arrow peaks at the mirror angle across the dashed normal. Raise roughness to spread the response across more outgoing directions.',
-    'A polar plot shows a cross-section of a normalized cosine-power reflection model. The display compresses the peak to fit and omits the diffuse term.',
+    angle('Lamp angle', 36, 62),
+    percent('Right roughness', 65),
+    'Look at the white spot on the left ball. Can you make the other ball match it? Move the lamp and see if they still match.',
+    'A shader adds the red diffuse reflection to a white highlight using a modified Phong model. Each angle in the readout measures how far you can look away from the mirror direction before the glossy part drops by half. Both balls receive the same directional light and a faint fill. The slider sets the shape of the peak in this example. Engines can use different roughness scales.',
   ),
   42: lab(
     angle('View tilt', 48, 72),
@@ -271,12 +271,14 @@ export const lessons: Record<number, Lesson> = {
     'Keep the seed fixed and increase clearance. Watch pines beside the trail turn into crosses at rejected planting sites. Change the seed to test the same rule on a new grove.',
     'Each trunk needs a minimum distance from the sampled trail centerline. The rule tests planting points only. Branches may overhang the trail and neighboring crowns may overlap.',
   ),
-  80: lab(
-    angle('Viewing angle', -47, 65),
-    percent('Card alignment', 90),
-    'Turn both trees and track the gold ornaments. The mesh reveals new ones while the card repeats one front view. Reduce alignment to see the flat card narrow.',
-    'A local turntable simulates a viewer moving around the tree. The right mesh counter-rotates a single cutout. Its captured details cannot reveal new sides.',
-  ),
+  80: {
+    controls: [angle('Viewing angle', 65, 65), percent('Card alignment', 100)],
+    observation:
+      'Press Play and follow the gold ball. Then try Turn 65° again and lower Card alignment. How much of the picture can you still see?',
+    method:
+      'The left tree posed once for the picture on the right, with the same camera and lights. Each turntable rotates in place. At full alignment the card turns back by exactly the same angle. The width is measured from the front of the stage. Drag the whole stage to peek behind the card, then press Home on the view to return.',
+    cycle: { axis: 0, milliseconds: 5200, once: true },
+  },
   81: lab(
     ['Branch phase', 0, 300, 75, '°'],
     percent('Sway', 65),

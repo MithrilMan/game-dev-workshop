@@ -166,7 +166,7 @@ export function initial(key: Key, id?: number): Setup {
         : 'Scene'),
     split: 45,
     knobs: lab.axes.map((x, i) => guide?.knobs?.[i] ?? x[4]),
-    camera: [...(lab.camera ?? [14, 10, 7.3, 1.85])],
+    camera: [...(guide?.camera ?? lab.camera ?? [14, 10, 7.3, 1.85])],
   }
 }
 export const limits = [

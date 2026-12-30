@@ -1,3 +1,4 @@
+import { bevelProfile } from './bevelProfile'
 import {
   pic,
   loop,
@@ -522,30 +523,7 @@ export const art: Plates = {
     'Edge support',
     (p) => Math.round(43 - 34 * p) + ' px gap',
   ),
-  26: pic(
-    'Sharp corner',
-    'Beveled edge',
-    'Widen the diagonal face between the top and side panels. The new strip faces the gold light, while the cyan guide marks the original corner.',
-    (b, p) => {
-      const d = b ? p * 42 : 0
-      return (
-        bevel(d) +
-        path('M53 63H107M53 70H107M53 77H107', D, 3) +
-        loop(2, (i) => dot(55 + i * 113, 100, 5, D) + line(53 + i * 113, 102, 57 + i * 113, 98, W, 1)) +
-        (d
-          ? path(`M${185 - d} 45H185V${45 + d}`, C, 1.4) +
-            alpha(0.4, soft(4, line(185 - d, 45, 185, 45 + d, O, 10)))
-          : '') +
-        loop(3, (i) => {
-          const x = 185 - d / 2 + (i - 1) * 11,
-            y = 45 + d / 2 + (i - 1) * 11
-          return arrow(x + 19, y - 22, x + 4, y - 5, O, 1.8)
-        })
-      )
-    },
-    'Bevel width',
-    (p) => Math.round(42 * p * Math.SQRT2) + ' px',
-  ),
+  26: bevelProfile,
   27: pic(
     'Equal face weights',
     'Larger face wins',

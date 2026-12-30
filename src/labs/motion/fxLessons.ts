@@ -1,12 +1,15 @@
 import type { Lesson } from '../contract'
 import { exercise as lab, pct } from './axes'
 export const fx: Record<number, Lesson> = {
-  163: lab(
-    ['Throw frame', 0, 20, 7, ''],
-    ['Wind-up', 0, 90, 58, '°'],
-    'Scrub toward frame 8. The hand moves away from the target before the throw. Remove the wind-up and compare the distance available for acceleration.',
-    'A keyed throwing pose releases the ball on frame 13. The path after release is fixed for comparison. This illustrates timing and readability rather than calculating force.',
-  ),
+  163: {
+    controls: [
+      ['Throw frame', 0, 20, 7, ''],
+      ['Wind-up', 0, 90, 58, '°'],
+    ],
+    cycle: { axis: 0, milliseconds: 2000, once: true },
+    observation: 'Press Play to start at frame 0. Watch the ball before the arm swings forward. After release, try changing Wind-up while the ball is in the air.',
+    method: 'We play the throw slowly, ten frames per second. Wind-up adds up to 90 degrees to the turn of the upper arm at frame 8. Both versions use the same release pose at 13 and the same curved flight to the target. We set that path by hand so the speed of the arm can change without affecting the ball in flight.',
+  },
   164: lab(
     ['Elapsed', 0, 1000, 620, ' ms'],
     ['Player position', 0, 230, 102, ' cm'],
@@ -19,12 +22,14 @@ export const fx: Record<number, Lesson> = {
     'Step to contact at frame zero. Adjust the black burst at the point of contact and compare the frames immediately before and after the strike.',
     'The contact frame replaces the palette and draws a directional graphic for one frame only. Manual stepping avoids a looping flash.',
   ),
-  166: lab(
-    ['Target height', -100, 100, 43, ' cm'],
-    pct('Arc jitter', 49),
-    'Raise the receiver and increase jitter. The bright core bends while the ends remain attached to both sockets. At zero jitter its sampled length equals the straight gap.',
-    'Seeded offsets taper to zero at the source and target. Nested tubes form the core and halo of this frozen discharge. There is no electrical simulation.',
-  ),
+  166: {
+    controls: [['Target height', -100, 100, 80, ' cm'], pct('Arc jitter', 0)],
+    cycle: { axis: 0, milliseconds: 3800, once: true },
+    observation:
+      'Press Play to raise the lift. Watch where the beam meets the gold socket. Increase Arc jitter to bend the beam away from the straight line of gold dots.',
+    method:
+      'We connect 25 points with 24 short cylinders. Each interior point can move up or down and in depth. Its offset shrinks toward the ends. The same pattern repeats so you can compare lengths. Play takes the lift from one meter below the middle of the rail to one meter above it. This drawing has no collision detection or electrical simulation.',
+  },
   167: lab(
     ['Samples', 3, 29, 8, ''],
     ['Sweep', 30, 156, 122, '°'],

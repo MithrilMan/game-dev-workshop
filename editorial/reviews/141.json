@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Compares near and far texel scales numerically and uses forward and sideways motion to distinguish cascade seams from grid drift.",
+      "reason": "Followed one missing stripe from the view of a walker to a sun depth lookup and back. The two 80-column maps divide a 72 m road. The chapter distinguishes the simplified bridge from a fitted view slice, a boundary crossing from shimmer, and a blend from a fix for undersampling.",
       "version": 1,
-      "fingerprint": "e4e9be51e0d93c81326de7bb092afbe9ed20b3681d66eae685755d9835d9c346",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0a0a616b2e3c726ebeba66eca3db0c3dacd64a91cc32cf8527d1f015727f0df4",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The same six cyan columns expand from 3.0 to 7.5 m per column. The far band stays at 16.7 m per column, so the change in near-map detail can be read against a fixed scale.",
+      "reason": "At the 12 m split the near post contains two dots 15 cm apart while the far post fits between dots spaced 75 cm apart. The strips below show two and zero dark columns. At 58 m the counts reverse. Checked intermediate positions, enlarged view and stacked phone panels.",
       "version": 2,
-      "fingerprint": "3f4b03c962077042c392fefe5e3e49bec0513550268a4b33f5ef450daf5a2769",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1562061ceca20ed2698974f4681faf670085cd663aef83ab5e379df2d3f2931c",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Microsoft’s Partitioning the Frustum relates subfrusta and separate maps to perspective aliasing. Epic’s Virtual Shadow Maps provides a distinct approach to allocating shadow resolution.",
+      "reason": "Microsoft illustrates fitting a sun projection to each camera range, transitions and projection stability. Followed its related shadow depth guidance on texel increments. Epic’s 4.27 Dynamic Scene Shadows describes cascade distribution and the transition fraction. The dimensions are local to the example.",
       "version": 1,
-      "fingerprint": "249d4abf24f46841df533f019228d1f8af9f7d55fab3385139e4d039427338a1",
-      "reviewed": "2026-12-27"
+      "fingerprint": "14a28d49fdbf542fa2da72a6c3a635abef6f0a8ec7f69ba34d605feaaee1547a",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "All three zones read distinctly at phone width. Their ground grids show a clear change in world spacing down the bridge.",
+      "reason": "The camera faces a castle across cyan, purple and gold grids of increasing spacing. Checked that the text distinguishes these three ranges in perspective from the two equal-scale railing details.",
       "version": 1,
-      "fingerprint": "8e631fea61bcde83ec2bd551411de06a0693be20b58cff24082b907b2487ad5d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d70ee8cccf5691cbbdb937068f72555b388cb9841ff8c6c4c3753cbb0deabbe6",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving the nearest split from 18 to 45 m takes each of its six columns from 3 to 7.5 m. The distant scale holds at 16.7 m per column in this plan view.",
+      "reason": "Reversed both split and width with Home and End and checked intermediate grids. Reset restored the original look. Saved the 58 m comparison with a rotated view and also reopened a 12 m split at 142 columns offline in Studio.",
       "version": 1,
-      "fingerprint": "8c808f38c27ecef9f67aec084e640cf86186714ea3afdfe3e2fcabb2280f1569",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7d7813b730e055da0fb8226b52676beb19e209fe6e0c261da7a129675bec1a53",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "With ten cells per map, moving the first split from 12 to 58 m enlarged near depth cells from 1.2 to 5.8 m and compressed the middle band. More columns refined all bands. The grids precede light-space fitting.",
+      "reason": "Inspected the CPU light-depth grids and nearest lookup on paving under matching rails. At width 80 and split 27 m I see four near stripes and three far. At a 35 m split changing width from 4 to 176 recovers both sets of five. Checked the recorded default in article and Studio without WebGL.",
       "version": 2,
-      "fingerprint": "95c41ea9c00d89eb51d62f34bbb99d6d2529bb24c14d00ac3b273ff07da106ff",
-      "reviewed": "2026-12-27"
+      "fingerprint": "38cf23552614f5662f05809666dab9ddaf0871f045275cd75a982d9cf3975454",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "Ten rows persist in each band. Widening the near slice changes its cell depth from 1.20 to 5.80 m and compresses the middle cells from 6.00 to 1.40 m before projection.",
+      "reason": "At constant 80 columns, switching 12 to 58 m moves the detail to the far railing. Five narrow stripes and none become two thick stripes and five narrow ones. Both bars persist. Tried both answers about what can still be sampled.",
       "version": 1,
-      "fingerprint": "ee91fabb5264177208cfb65dde6c9fcf62daf6013c404550abd7dedcc5efcfde",
-      "reviewed": "2026-12-29"
+      "fingerprint": "bf1a1c789837ed27b255acadc296044d7982dcbcaf4f9b0d14605ff24788ef44",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The 58 m split reports 5.80 m near cells versus 1.40 m middle cells. The ten-row reference explains the redistribution. Keyboard at 320 and 1440 px · First split 12 m to 58 m, Map width 4 cells to 22 cells.",
+      "reason": "Used the keyboard to select the comparison, move the grids, rotate, enlarge and reset. Checked narrow layouts at 390 and 320 px as well as desktop, both themes, reduced motion and disabled WebGL. Spacing, dark column counts and post counts repeat the color cues.",
       "version": 1,
-      "fingerprint": "87be556e0f9db20b497fc8c5dea7cc33c9a034523a8ca985c32f80152bc31f25",
+      "fingerprint": "e55cc33bd0c360885055d0440f6ffd3d39e506f48cd5a2b5d1113c812ee95103",
       "reviewed": "2026-12-30"
     }
   }

@@ -1,3 +1,5 @@
+import { bundle } from '../labs/light/waterLens'
+import { billboardViews } from './billboardViews'
 import {
   pic,
   loop,
@@ -530,51 +532,7 @@ export const terrainPlates: Plates = {
     'Tree count',
     (p) => String(1 + Math.round(14 * p)),
   ),
-  80: pic(
-    'Branch geometry from above',
-    'Flat substitute from above',
-    'Orbit the camera at the bottom. The original crown stays fixed. The thin green card turns to keep its front perpendicular to the gold viewing ray.',
-    (b, p) => {
-      const a = (p - 0.5) * 1.95
-      const target = b
-        ? group(
-            0,
-            0,
-            rect(-41, -4, 82, 8, G, 2) + rect(-41, 1, 82, 3, C, 1) + line(-27, -9, 27, -9, S, 1),
-            1,
-            (-a * 180) / pi,
-          )
-        : loop(7, (i) =>
-            group(
-              0,
-              0,
-              line(0, 0, 0, -29, O, 2) +
-                oval(0, -27, 9, 16, i % 2 ? G : '#57ab80') +
-                line(0, -16, 0, -38, '#1d6b62', 1.5),
-              1,
-              (i * 360) / 7,
-            ),
-          ) + dot(0, 0, 7, '#cd7745')
-      return group(
-        120,
-        51,
-        plot(61, (i) => [74 * sin((i - 30) * 0.0325), 74 * cos((i - 30) * 0.0325)], S, 1.2) +
-          group(
-            0,
-            0,
-            solid('M0 73L-38 0H38Z', '#f4bd5120') +
-              arrow(0, 68, 0, 9, O, 2.3) +
-              rect(-10, 68, 20, 12, C, 2) +
-              solid('M-6 68L-9 61H9L6 68Z', S),
-            1,
-            (-a * 180) / pi,
-          ) +
-          target,
-      )
-    },
-    'Camera orbit',
-    (p) => Math.round(((p - 0.5) * 1.95 * 180) / pi) + '°',
-  ),
+  80: billboardViews,
   81: pic(
     'Four branch origins',
     'Rotate around each origin',
@@ -1114,29 +1072,38 @@ export const terrainPlates: Plates = {
     'Roughness',
   ),
   103: pic(
-    'After one meter',
-    'After a longer path',
-    'This example glass transmits 50% of red, 70% of green and 90% of blue per meter. Extend the path to 2 m. Red reaches one quarter of its starting value, while blue stays at 81%.',
-    (b, p) => {
-      const d = b ? 1 + 4 * p : 1
+    'At the lamp',
+    'At the camera',
+    'Start with 100 units of each color. For each meter, 50% of the remaining red, 70% of the green and 90% of the blue pass through. Follow the lamp as you lengthen the path.',
+    (adjusted, p) => {
+      const meters = adjusted ? 5 * p : 0
+      const light = [0.5, 0.7, 0.9].map((v) => v ** meters)
+      const lamp =
+        'rgb(' +
+        light
+          .map((v) => Math.round(255 * (v <= 0.0031308 ? v * 12.92 : 1.055 * v ** (1 / 2.4) - 0.055)))
+          .join(',') +
+        ')'
       return (
-        text(120, 16, d.toFixed(2) + ' m of glass', W, 11) +
+        rect(0, 0, 240, 140, '#101929', 0) +
+        dot(26, 22, 15, '#566778') +
+        dot(26, 22, 12, lamp) +
+        text(135, 26, meters === 0 ? 'Before the water' : Number(meters.toFixed(2)) + ' m of water', W, 13) +
         loop(3, (i) => {
-          const c = [R, G, '#76baff'][i],
-            y = 38 + i * 36,
-            amount = [0.5, 0.7, 0.9][i] ** d
+          const tint = ['#ff8282', '#74d99c', '#82c4ff'][i],
+            y = 56 + i * 32
           return (
-            text(21, y + 4, ['R', 'G', 'B'][i], c, 12) +
-            rect(35, y - 7, 141, 14, D, 2) +
-            rect(35, y - 7, 141 * amount, 14, c, 2) +
-            line(105.5, y - 10, 105.5, y + 10, '#ffffff8a', 1) +
-            text(205, y + 4, Math.round(amount * 100) + '%', c, 11)
+            text(27, y + 4, ['Red', 'Green', 'Blue'][i], tint, 12) +
+            rect(52, y - 7, 133, 14, '#2c3c50', 3) +
+            rect(52, y - 7, 133 * light[i], 14, tint, 2) +
+            text(212, y + 4, Math.round(100 * light[i]) + '%', W, 12)
           )
         })
       )
     },
-    'Path length',
-    (p) => (1 + 4 * p).toFixed(2) + ' m',
+    'Lamp distance',
+    (p) => Number((5 * p).toFixed(2)) + ' m',
+    40,
   ),
   104: pic(
     'Unscattered beam',
@@ -1166,25 +1133,34 @@ export const terrainPlates: Plates = {
     (p) => Math.round(p * 11) + ' particles',
   ),
   105: pic(
-    'Parallel light',
-    'Focused caustics',
-    'The first view ignores refraction. In the second, each crest acts like a lens. Steepen the waves and follow the rays to the bed. The same light now lands in smaller, brighter patches.',
-    (b, p) =>
-      loop(18, (i) => {
-        const x = 18 + i * 12,
-          y = 36 + 7 * p * cos((i * pi) / 3 + pi / 6),
-          target = 48 + 72 * Math.floor(i / 6)
-        return line(x, 11, x, y, O, 1) + line(x, y, b ? x + p * (target - x) : x, 116, O, 1)
-      }) +
-      plot(80, (i) => [18 + 2.65 * i, 36 + 7 * p * cos((i * 2.65 * pi) / 36 + pi / 6)], C) +
-      floor +
-      (b
-        ? alpha(
-            p * p,
-            loop(3, (i) => glow(48 + i * 72, 116, 20)),
+    'Shallow water',
+    'Move the floor',
+    'Count the rays that reach the gold strip. It covers the middle four centimeters of the floor. The drawing exaggerates the wave and stretches the width so you can see the rays cross. Both waves stay at 83% strength.',
+    (moving, p) => {
+      const depth = moving ? Math.round(25 + 155 * p) : 25
+      const { rays, count } = bundle(83, depth)
+      const y = 38 + depth * 0.34
+      const x = (v: number) => 120 + 520 * v
+      return (
+        text(120, 14, depth + ' cm deep', W, 12) +
+        rect(10, y, 220, 10, '#486584', 0) +
+        rect(x(-0.02), y, 20.8, 10, O, 0) +
+        loop(9, (i) => {
+          const ray = rays[i],
+            top = 38 - ray.height * 100
+          return (
+            line(x(ray.x), 20, x(ray.x), top, W, 1.3) +
+            line(x(ray.x), top, x(ray.end), y, W, 1.3) +
+            dot(x(ray.end), y + 5, 2.1, Math.abs(ray.end) <= 0.02 ? B : W)
           )
-        : ''),
-    'Wave steepness',
+        }) +
+        plot(81, (i) => [x((i - 40) / 200), 38 - 8.3 * cos((2 * pi * (i - 40)) / 200)], C, 2) +
+        text(120, 130, count + ' of 9 on the strip', O, 12)
+      )
+    },
+    'Pool depth',
+    (p) => Math.round(25 + 155 * p) + ' cm',
+    60,
   ),
   106: pic(
     'Wave crests',

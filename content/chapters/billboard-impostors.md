@@ -1,17 +1,37 @@
-## When a tree turns into a photograph
+## Which tree has something to hide?
 
-From across a valley, a tree may cover only a few dozen pixels. A camera-facing plane carrying an image of its canopy can preserve the outline at a fraction of the geometric detail. More elaborate impostors store several views and choose or blend between them as the camera moves.
+Choose Front view in the study. Look at the gold ball hanging from the lower branches of each tree. Even the little patch of light on the ball looks the same. That's because the tree on the left posed for the picture on the right.
 
-Circle the tree near the switch distance. A branch that suddenly changes sides or a crown that appears to rotate with you reveals the substitution. Match the size, lighting and viewing directions of the captured tree to the original before adjusting the transition.
+There's a second ornament on the back of the tree. Before you turn it, try to guess where the gold ball will end up. Now choose Turn 65°.
 
-## Two rotations have different jobs
+On the left, the ball has swung out to the right and you can see a red diamond peeking past the branches on the opposite side. On the right, the little mark on the base has moved the same distance. The ball hasn't budged.
 
-Move Camera orbit and watch the support for the tree. Turning the plane towards the viewer keeps its apparent width from collapsing as the camera passes beside it. That rotation says nothing about which side of the tree should be visible. A single picture of a broken branch on the left will keep showing the break there.
+Think about what the camera saw when it took that picture. For every spot where you might expect to find a bit of red, there was a green branch in the way. We could have taken a photograph big enough to print on the side of a building and we'd still have a lovely, detailed picture of those branches.
 
-A set of pictures taken around the original tree supplies that missing choice. The renderer estimates which way the camera is looking at the tree in the tree’s own coordinate frame. Rotating an individual instance of the tree changes the answer, even when all the cards face the same camera.
+## Why bother turning the card?
 
-## When a blended tree grows another branch
+Hold a postcard out in front of you. Turn it like a page in a book. The picture gets narrower until all you can see is the edge of the paper. Imagine that happening to an entire stand of pines as you drive past.
 
-Imagine two neighboring captures in which the same distinctive fork appears in different places. Switching images abruptly makes the fork jump. Blending between them can show two faint forks for a moment. More viewing directions reduce the change between neighboring images at the cost of additional texture data.
+Leave the trees at 65° and slide Card alignment down to zero. The picture now turns along with its stand, just like the postcard. Seen from the front of the stage, it's down to about 42 percent of its original width. The tree on the left still has branches sticking out in all directions.
 
-The missing information is depth within the canopy. Nearby leaves should move faster across the image than distant ones during an orbit. Some impostors store depth to help reposition the samples. For a simple card, try the switch at a distance where the remaining error occupies only a small fraction of a recognizable branch.
+Bring the slider back up. For every degree the stand turns, the card turns a degree the other way. This keeps the picture facing you. That's the billboard part of the trick. It solves the problem of the disappearing forest, but our gold ball is still stuck in the same place.
+
+In a game the trees would usually stay put while you moved. Here you can sit still and spin the stands to get the same change of viewing angle. Press Play to watch both trees go through the turn.
+
+## What if we took a few more pictures?
+
+Suppose a road winds around this pine. We can walk down the road before the game ever runs, taking a photo from the middle and one from each end of the bend. As the player drives along, we show whichever picture was taken closest to their current viewing direction.
+
+Try it below. The little arc is a map of the road seen from above. Move the camera to the middle, at 0°. Both cards show the front. Now creep toward 30°. Watch the ring around the selected photo in the second example. At 30° you're halfway between two photographs. Our example keeps the front view in a tie. Move one step farther.
+
+There's the diamond. The gold ball has jumped too. You moved the camera by about a degree, but the two pictures were taken 60 degrees apart. Once you know what to look for, you may spot a whole branch changing places like this in a distant forest.
+
+More photos give us smaller jumps and take up more texture memory. We can also ease from one image into the next. If the ball sits in two quite different places in those images, a simple fade gives us two faint balls for a moment. That can be just as conspicuous as the jump.
+
+## Where would you put the real tree back?
+
+Go back to the bridge. A pine on the opposite hillside might be twelve pixels tall. A small ornament could fall entirely within a single pixel. You'd be more likely to notice a sudden change in the outline of the treetops against the sky.
+
+Now take the path down to the valley floor. You pass close enough to walk around a trunk and look between the branches. If there's a collectible hanging on the back of that tree, the player needs to see it as soon as the branches clear. This is a good reason to bring back the 3D model well before the player reaches it.
+
+Games often keep several versions of a tree for different viewing distances. You'll hear each version called a level of detail, or LOD. To judge where a picture can take over, drive the actual road in both directions. Try keeping your eyes on one crooked branch against the sky. It's remarkable how easy it is to miss a bad switch when you're looking at the forest as a whole.

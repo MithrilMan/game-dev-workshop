@@ -1,17 +1,41 @@
-## Make the air reveal movement
+## You can try this with your thumb
 
-Floating dust becomes legible where a bright shaft crosses a dark room. Different distances produce different apparent sizes and speeds as the camera moves. That parallax can make empty space feel deep even when each mote is a very simple card.
+Hold your thumb up at arm’s length and line it up with a doorframe across the room. Close one eye. Keep your hand still and move your head a little to the right. Your thumb seems to slide to the left across the doorframe.
 
-A small particle region following the camera can maintain density without filling the whole level. Move quickly through it and check that newly introduced particles fade in at the boundary. If the entire cloud turns with the camera, the dust starts to resemble dirt fixed to a lens.
+Now bring your thumb halfway to your face and try again. The same small movement of your head carries your thumb much farther across the room in your view. That difference in apparent motion is called parallax.
 
-## Take one step sideways
+A grain of pollen can play exactly the same part as your thumb. You rarely know how big a grain in a game is supposed to be. See it move past another grain as you walk and you suddenly have a good clue about which one is closer.
 
-Choose two motes that line up with the same tree trunk, one just beyond the camera and one several meters away. Move sideways without turning. The near mote crosses the trunk quickly while the far one barely shifts. That difference in apparent motion gives a sense of the space between the viewer and the trees.
+## Which speck would you reach first?
 
-Keep the camera still and let the particles drift. A shared breeze can push the whole cloud in one direction while small variations let individual grains rise and settle. Comparing these two shots helps distinguish a depth cue produced by the observer from movement caused by the air.
+Choose Stand still. We’ve circled two grains so you can keep track of them. They line up vertically, one just above the middle of the picture and one below it. Pick the one you think you could reach first.
 
-## When pollen competes with a pickup
+Now choose Step right. The white ticks mark the starting positions. Both grains have shifted left across your view. Look at the lengths of those two little lines. The lower one has travelled four times as far across the picture as the upper one.
 
-Increase Particle count and look for the empty regions between specks. Imagine a small golden collectible floating in the same clearing. A few similarly colored motes passing in front of it could make the object difficult to recognize, especially when they match its apparent size and pulse at the same rate.
+The lower grain is one meter in front of the camera. The upper one is four meters away. To see why the numbers fit, imagine a picture frame wide enough to take in four meters of the clearing at the nearer distance. Four times as far away, the same view takes in sixteen meters. A sideways step of 72 centimeters takes up 18 percent of that first width and only 4.5 percent of the second.
 
-Try limiting the brightest specks to the sunlit part of the clearing. A particle can stay alive as it drifts into shade while becoming much harder to see. The resulting pattern both describes where the light falls and leaves quiet areas in which a player can recognize other signals.
+Press Play. The camera travels from a meter left of the starting point to a meter right of it. Watch the lines shrink to nothing as you pass through the center, then grow on the other side. There’s no breeze in this experiment. We’ve even pinned the distant forest in place so you can concentrate on the grains.
+
+## Did the sunlight just make more dust?
+
+Think of pulling open the curtains in a room you thought was clean. Suddenly there’s a whole crowd of specks hanging in the light. Close the curtains and the room looks clean again.
+
+It’s tempting to make that effect in a game by creating a lot of particles wherever a sunbeam falls. What happens when the light moves? Imagine a flashlight sweeping a dark attic. If the whole swarm follows the flashlight, it can look as if the flashlight is spraying dust.
+
+Try a different approach in the drawing. Move the light from one end to the other and keep your eye on the grain inside the white circle. Can you tell when the beam reaches it?
+
+## A grain can disappear without going anywhere
+
+All eighty grains stay in the drawing. A grain catches the light as the beam passes it, then falls back into shade. The counter keeps track of the ones we’ve made bright. It can drop to zero while every grain is still there.
+
+In a game you might give each speck a tiny flat image that faces the camera. Artists often call this a billboard. Let the image brighten when the speck is inside the beam and soften it as it comes very close to the lens. One inexpensive image can stand in for something the player will only ever see for a fraction of a second.
+
+You can also let a little breeze carry the specks through a stationary shaft of light. Now it’s the grains that move. The bright patch stays over the same fern. That difference can tell the player a surprising amount about the room or clearing they’ve just stepped into.
+
+## How much of the forest needs pollen?
+
+Probably very little of it. Once the specks are too small to pick out against the trees, you can often suggest distant air with a soft haze. Save the individual particles for the space the player is walking through.
+
+One way to do that is to keep a small region around the player where new particles can appear. As you walk forward, let new grains fade in ahead of you and retire the ones you’ve left behind. The subtle part is letting the region move while the grains you can already see keep their places in the world.
+
+Go back to photo mode and take that sideways step again. If every speck stays stuck to the same spot on the screen, you’ve made a rather convincing picture of a dusty lens.

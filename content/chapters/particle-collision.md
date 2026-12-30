@@ -17,3 +17,9 @@ In the live trajectory, raise Friction to 100% and leave Restitution high. The s
 Open the Effect lab and start with Bounce near zero. Watch where sparks stop rising after their first contact. Raise the control and follow the fastest ones. The lab keeps gravity fixed while changing how strongly each spark leaves the floor. Each impact in that shower keeps 78% of the sideways speed. The paired diagram assumes a frictionless floor.
 
 A useful engine test fires one particle vertically and another at a shallow angle onto the same plane. Compare the height after contact with the distance traveled along the floor. A particle that rebounds correctly but slides too far points to tangential damping as a separate decision.
+
+## Follow a spark through the floor
+
+A spark crosses the front of a plate at 9 ms. If you inspect its position every 10 ms you catch it inside. Try every 8 ms. One sample falls just short and the next is already past the plate. A swept test intersects the whole segment and reports that earlier entry when the update finishes. The replay deliberately lets the spark pass through so a bounce cannot disguise a missed detection.
+
+Now hold the simulation fixed and reorder two snapshots. At arrival three the older snapshot can put the spark back inside the plate. Rejecting that snapshot removes the rewind. The newer state still records that contact happened even though the display never showed it inside. When debugging, compare the first disagreement in simulation time and display time before checking the final position.

@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Warning elapsed now matches the timer control. The quarter-area observation makes the radial timing explicit before a three-meter escape example budgets reaction time.",
+      "reason": "Starting at 102 cm requires 47 complete steps and movement availability by 530 ms. The chapter separates input acknowledgment from actual travel.",
       "version": 1,
-      "fingerprint": "ec0dbbfb168b31a8d20a3d192a289187efdf645e69ee465867f783a7d174691d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "20889145c9ea77efbc896951e7459033c05752582cfc64f4e977c9fea301ec6e",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
@@ -25,17 +25,17 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Elapsed warning time grows the fill up to the Impact setting. The outside actor remains safe throughout because the rim already defines the final area.",
+      "reason": "The pending prompt showed 40 ms remaining at 500. Cancel reached 149 cm and finish reached 148. At 540 both failed. Starting at 103 cm with the earlier request cleared both.",
       "version": 1,
-      "fingerprint": "d1564008e6bc32bd5e69b04d10a3842b9c13ea85f8262a4f15126468cce66dbf",
-      "reviewed": "2026-12-27"
+      "fingerprint": "01c17ecd6ae0775a5fd2aa5d587536fa80c936aa9f7ea54d4f32e056d3b330fa",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Riot’s Clarity in League discusses reacting to spells and matching effects to hitboxes. Xbox guideline 102 addresses contrast. The timing and escape distances are worked examples of the local rules.",
+      "reason": "Riot describes tactical counterplay and Xbox guideline 107 addresses timed inputs and alternatives. Recovery times and the inclusive radius are explicitly exercise rules.",
       "version": 1,
-      "fingerprint": "9d9d5a08170185f80a88c1d453f091c44ab814786ad0e115ccc406abe6a4becd",
-      "reviewed": "2026-12-29"
+      "fingerprint": "c6a7e40a15bf280f8f31c2f4a40a0885ce40e67485f3b0fcfd098d31f5c5c5cf",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
@@ -60,16 +60,16 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "The player remains at 102 cm as the countdown changes from 500 ms remaining to impact. The outer boundary stays put and the inner ring reaches it only at the strike.",
+      "reason": "The warning still compares 500 and 1,000 ms at a fixed 102 cm center. The action replay separately varies recovery and preserves the inclusive hit boundary.",
       "version": 1,
-      "fingerprint": "7e1426f73f13f2856bff648c4efaa09ab90b249627a6166de235c7712b103ce5",
-      "reviewed": "2026-12-29"
+      "fingerprint": "01581f38626f00f4a567e470d36dfd33fd83ed206e86e05d81e88aba787d5a36",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The status identifies both time to impact and danger membership, reaching zero milliseconds while the player remains inside. Keyboard at 320 and 1440 px · Elapsed 0 ms to 1000 ms, Player position 0 cm to 230 cm.",
+      "reason": "Keyboard steps, event labels and result text distinguished a pending request and actual movement in both themes offline. Emulated touch at 375 px without WebGL reached both actions and the impact step.",
       "version": 1,
-      "fingerprint": "a2a2f37e7cfbca93c43eb6f833633f3cd8dc1ddbebcff4699303b761a9db20a3",
+      "fingerprint": "14b664c3affe8bbe869cb8adb06e044f06da932dbf5ce8b801b50c12dbf07c8b",
       "reviewed": "2026-12-30"
     }
   }

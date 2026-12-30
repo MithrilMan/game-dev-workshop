@@ -143,6 +143,7 @@ export function search(input: string) {
 }
 
 export const video: Record<number, [string, string, string]> = {
+  294: ['xtYaUd13BGA', 'Matching Eyeline Height and Angle', 'StudioBinder'],
   112: ['4P97Za7jHig', 'Easy Ambient Occlusion in Blender', 'Sina Sinaie'],
   219: ['5M8lkcSaVng', 'Cinematic Depth of Field · Tips & Tricks', 'Unreal Engine'],
   197: ['rQG9aUWarwE', 'Field of view visualisation (E01)', 'Sebastian Lague'],

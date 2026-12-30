@@ -1,3 +1,8 @@
+import { expressions } from './expressions'
+import { crystalLift } from './lift'
+import { pollen } from './pollen'
+import { throwing } from './throwing'
+import { gait } from './gait'
 import { atmosphere } from './atmosphere'
 import { weather } from './weather'
 import { volumeLight } from './volumes'
@@ -12,6 +17,13 @@ import type { Study } from '../../worlds/primitives'
 import { mechanics } from './mechanics'
 import { pose } from './pose'
 import { fibres } from './fibres'
+export function mount(root: Study['root'], id: number) {
+  if (id === 149) return expressions(root)
+  if (id === 211) return pollen(root)
+  if (id === 166) return crystalLift(root)
+  if (id === 163) return throwing(root)
+  return id === 158 ? gait(root) : undefined
+}
 export function draw(study: Study): string {
   const { id } = study
   if (id <= 151 || id === 154) return mechanics(study)
@@ -25,7 +37,7 @@ export function draw(study: Study): string {
   if (id <= 195) return dynamics(study)
   if (id <= 203) return visibility(study)
   if ([207, 208, 213, 218].includes(id)) return volumeLight(study)
-  if ([209, 210, 211, 215].includes(id)) return weather(study)
+  if ([209, 210, 215].includes(id)) return weather(study)
   if ([212, 216, 217].includes(id)) return atmosphere(study)
   throw Error('Missing motion lab ' + id)
 }

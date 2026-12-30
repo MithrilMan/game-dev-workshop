@@ -20,7 +20,12 @@ import type { Study } from '../worlds/primitives'
 import { domain } from './registry'
 
 type Draw = (input: Study) => string
-const modules = import.meta.glob<{ draw: Draw }>('./*/render.ts')
+type Mount = (
+  root: Group,
+  id: number,
+  renderer: WebGLRenderer,
+) => ((a: number, b: number) => string) | undefined
+const modules = import.meta.glob<{ draw: Draw; mount?: Mount }>('./*/render.ts')
 
 function clear(root: Group) {
   const meshes = new Set<BufferGeometry>(),
@@ -47,7 +52,7 @@ function clear(root: Group) {
   root.clear()
 }
 export async function makeView(canvas: HTMLCanvasElement, id: number) {
-  const { draw } = await modules['./' + domain(id) + '/render.ts']()
+  const { draw, mount } = await modules['./' + domain(id) + '/render.ts']()
   const renderer = new WebGLRenderer({ canvas, antialias: true, stencil: id === 203 })
   const scene = new Scene(),
     root = new Group(),
@@ -58,20 +63,25 @@ export async function makeView(canvas: HTMLCanvasElement, id: number) {
   rim.position.set(1, 2, -4)
   scene.background = new Color(0x101829)
   scene.add(root, sky, sun, rim)
+  sun.position.set(-4, 6, 4)
+  const animate = mount?.(root, id, renderer)
   let last = '',
     description = ''
   return {
     draw(a: number, b: number, yaw: number, tilt: number, zoom: number) {
       const stamp = [a, b].join()
       if (stamp !== last) {
-        clear(root)
-        root.rotation.set(0, 0, 0)
-        root.position.set(0, 0, 0)
-        root.scale.setScalar(1)
-        sun.position.set(-4, 6, 4)
-        sun.intensity = 3.5
-        sun.color.setHex(0xffe6c6)
-        description = draw({ root, sun, id, a, b })
+        if (animate) description = animate(a, b)
+        else {
+          clear(root)
+          root.rotation.set(0, 0, 0)
+          root.position.set(0, 0, 0)
+          root.scale.setScalar(1)
+          sun.position.set(-4, 6, 4)
+          sun.intensity = 3.5
+          sun.color.setHex(0xffe6c6)
+          description = draw({ root, sun, id, a, b })
+        }
         last = stamp
       }
       const width = Math.max(

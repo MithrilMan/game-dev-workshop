@@ -1,3 +1,4 @@
+import './exercises/fields.css'
 import './labs/audio/gate.css'
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import { App, screen } from './App'
@@ -14,6 +15,7 @@ import './offline.css'
 import './learn.css'
 import './learn/workshop.css'
 import './practice/practice.css'
+import './exercises/Cut.css'
 import './evolution/evolution.css'
 const root = document.getElementById('root')!
 const pathname = location.pathname.replace(/index\.html$/, '').replace(/\/?$/, '/')

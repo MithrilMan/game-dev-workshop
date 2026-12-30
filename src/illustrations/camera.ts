@@ -1,3 +1,11 @@
+import { roomOffset } from './jolt'
+import { followGap } from './follow'
+import { bokehRims } from './bokehRims'
+import { bloomPixels } from './bloomPixels'
+import { routes } from './routes'
+import { dust } from './dust'
+import { valley } from './valley'
+import gray from './aces-gray.json'
 import {
   pic,
   loop,
@@ -62,7 +70,6 @@ const precutPieces = [
   ['M55 84L108 65 130 118H55Z', -1, 1],
   ['M108 65L183 49V118H130Z', 1, 1],
 ] as const
-const blades = (p: number) => 3 + Math.round(6 * p)
 export const camera: Plates = {
   190: pic(
     'Intact stone',
@@ -311,36 +318,7 @@ export const camera: Plates = {
     'Selection position',
     (p) => ['Left', 'Middle', 'Right'][Math.round(2 * p)],
   ),
-  205: pic(
-    'Clear valley',
-    'With aerial perspective',
-    'Follow the tower on the far ridge as the air thickens. Its edges stay sharp but lose contrast much faster than the trees in front.',
-    (b, p) => {
-      const skyColor = '#b3d6fd',
-        haze = b ? p : 0
-      return (
-        rect(0, 0, 240, 140, skyColor) +
-        dot(55, 30, 16, '#fff6d8') +
-        alpha(
-          1 - haze,
-          solid('M0 83L72 30 104 57 161 40 185 40 240 72V140H0Z', '#475775') +
-            path('M165 42V23H181V42M165 23V19M173 23V19M181 23V19', '#475775', 4, '#475775'),
-        ) +
-        alpha(
-          1 - haze * 0.6,
-          hill(82, '#284b64', 2) + loop(4, (i) => tree(62 + i * 13, 91, 0.65, '#284b64')),
-        ) +
-        alpha(
-          1 - haze * 0.09,
-          hill(125, '#10293b', 1) +
-            tree(26, 133, 1.9, '#12273e') +
-            tree(199, 131, 1.45, '#12273e') +
-            tree(219, 133, 1.05, '#12273e'),
-        )
-      )
-    },
-    'Haze',
-  ),
+  205: valley,
   206: pic(
     'No fog',
     'Low fog bank',
@@ -413,20 +391,7 @@ export const camera: Plates = {
         : ''),
     'Cloud position',
   ),
-  211: pic(
-    'Still air',
-    'Pollen volume',
-    'Add pollen and compare the specks against the still trees. Different apparent sizes suggest depth without covering the view in uniform haze.',
-    (b, p) =>
-      ruins() +
-      (b
-        ? loop(Math.floor(85 * p), (i) =>
-            dot(10 + noise(i) * 220, 12 + noise(i + 68) * 112, 0.5 + noise(i + 9) * 1.6, O),
-          )
-        : ''),
-    'Particle count',
-    (p) => String(Math.floor(85 * p)),
-  ),
+  211: dust,
   212: pic(
     'High sun',
     'Sun descending',
@@ -515,31 +480,7 @@ export const camera: Plates = {
     },
     'Self-shadow',
   ),
-  216: pic(
-    'Short air path',
-    'Light left in the beam',
-    'Blue scatters out of the direct beam more readily than red. Lengthen the path and compare the surviving channels. The numbers are illustrative, not measured spectra.',
-    (b, p) => {
-      const t = b ? p : 0,
-        end = 98 + t * 107
-      const values = [0.12, 0.4, 2.4].map((k) => Math.exp(-k * t))
-      return (
-        lamp(23, 47) +
-        loop(3, (i) => alpha(values[i], line(38, 40 + 7 * i, end, 40 + 7 * i, [P, G, '#649fff'][i], 4))) +
-        loop(Math.round(t * 5), (i) => arrow(55 + i * 26, 54, 67 + i * 26, i % 2 ? 18 : 78, '#649fff')) +
-        dot(end + 8, 47, 14, 'rgb(' + values.map((v) => Math.round(255 * v)).join(',') + ')') +
-        loop(
-          3,
-          (i) =>
-            text(19, 95 + 16 * i, 'RGB'[i]) +
-            rect(35, 87 + 16 * i, 143, 8, D) +
-            rect(35, 87 + 16 * i, 143 * values[i], 8, [P, G, '#649fff'][i]) +
-            text(204, 95 + 16 * i, Math.round(100 * values[i]) + '%', W, 10),
-        )
-      )
-    },
-    'Extra path length',
-  ),
+  216: routes,
   217: pic(
     'Isotropic',
     'Forward scattering',
@@ -580,25 +521,7 @@ export const camera: Plates = {
       loop(4, (i) => clouds(40 + i * 53, 43, b ? 0.68 - p * 0.15 : 0.68, S)),
     'Gap width',
   ),
-  220: pic(
-    'Circular aperture',
-    'Straight aperture blades',
-    'Compare the opening with the bright spots. Each out-of-focus lamp takes the outline of that opening. Count its corners as you add blades. The blur approaches a disk.',
-    (b, p) => {
-      const sides = b ? blades(p) : 48
-      return (
-        dot(49, 60, 37, S) +
-        dot(49, 60, 34, D) +
-        poly(49, 60, 26, sides, W) +
-        text(49, 119, 'Aperture', W, 11) +
-        arrow(93, 60, 113, 60, C) +
-        alpha(0.75, poly(146, 41, 20, sides, C) + poly(193, 66, 29, sides, O) + poly(141, 84, 15, sides, V)) +
-        text(175, 119, 'Blurred lamps', W, 11)
-      )
-    },
-    'Blade count',
-    (p) => String(blades(p)),
-  ),
+  220: bokehRims,
   221: pic(
     'Instant exposure',
     'During a camera pan',
@@ -656,53 +579,84 @@ export const camera: Plates = {
     (p) => Math.round(102 * p) + ' px / exposure',
   ),
   223: pic(
-    'Fixed crosshair',
-    'Damped impulse',
-    'Scrub through one second after impact. The crosshair stays fixed as the target swings past it. The graph below tracks horizontal displacement, including the returns through zero.',
-    (b, p) => {
-      const delta = (t: number) => (b ? Math.cos(22 * t) * (1 - t) ** 2 : 0)
+    'One pillar in close-up',
+    'Movement over one second',
+    'Watch the gold diamond against the fixed cyan marks. The dot on the graph measures the same vertical shift as a percentage of the original frame height. Stop at 200 ms, then take one more step. Which way is the room moving?',
+    (chart, p) => {
+      const offset = roomOffset(p)
+      if (!chart)
+        return (
+          group(
+            0,
+            -510 * offset,
+            rect(91, -55, 58, 260, '#574359') +
+              loop(3, (i) => rect(106 + 13 * i, -55, 3, 260, '#c38b44')) +
+              rect(81, 66, 78, 8, '#ce9650') +
+              solid('M120 45l25 25 -25 25 -25 -25Z', '#291e3c') +
+              solid('M120 55l15 15 -15 15 -15 -15Z', '#ffcc54'),
+          ) +
+          line(32, 70, 94, 70, C, 4) +
+          line(146, 70, 208, 70, C, 4)
+        )
+      const x = 18 + 204 * p
+      const value =
+        offset === 0
+          ? 'Aligned'
+          : (offset > 0 ? 'Up ' : 'Down ') +
+            (Math.abs(offset) < 0.0005 ? 'under 0.1' : (Math.abs(offset) * 100).toFixed(1)) +
+            '%'
       return (
-        rect(4, 4, 232, 82, B) +
-        group(
-          40 * delta(p),
-          0,
-          loop(5, (i) => rect(46 + 36 * i, 17, 3, 56, D)) +
-            dot(120, 45, 24, O, 3) +
-            dot(120, 45, 14, O, 2) +
-            dot(120, 45, 5, O),
-        ) +
-        path('M107 45H133M120 32V58', W, 2) +
-        line(14, 112, 226, 112, S, 1) +
-        plot(107, (i) => [14 + 2 * i, 112 - 20 * delta(i / 106)], C, 2) +
-        line(14 + 212 * p, 89, 14 + 212 * p, 135, O, 1) +
-        dot(14 + 212 * p, 112 - 20 * delta(p), 4, W)
+        line(18, 70, 222, 70, S, 1.3) +
+        loop(6, (i) => line(18 + 40.8 * i, 66, 18 + 40.8 * i, 74, S, 1)) +
+        text(32, 126, '0 ms', W, 11) +
+        text(200, 126, '1000 ms', W, 11) +
+        plot(201, (i) => [18 + (204 * i) / 200, 70 - 510 * roomOffset(i / 200)], O, 2.4) +
+        line(x, 22, x, 111, C, 1.5) +
+        dot(x, 70 - 510 * offset, 4, W) +
+        text(120, 15, value, W, 12)
       )
     },
-    'Time after hit',
-    (p) => p.toFixed(2) + ' s',
+    'After impact',
+    (p) => Math.round(p * 1000) + ' ms',
+    10,
   ),
   224: pic(
-    'Snap to target',
-    'Gradual follow',
-    'The amber target jumps to its new position. The cyan view center closes a fraction of the remaining gap each moment. Compare how far it travels in the first and last quarter.',
-    (b, p) => {
-      const center = (t: number) => (b ? 189 - 145 * Math.exp(-3.2 * t) : 189)
-      const x = center(p)
+    'Positions along the bridge',
+    'Through the camera',
+    'The runner has stopped. Follow the cyan mark in each view for the next second. Along the bridge the camera catches up with the runner. On screen the center stays put and the bridge slides to the left. When can you see the red flag?',
+    (view, p) => {
+      // Same stationary decay as Smooth follow, starting after two seconds of travel.
+      const distance = followGap(50, 2 + p)
+      const camera = 186 - distance * 165
+      if (!view)
+        return (
+          line(25, 65, 215, 65, S, 2) +
+          loop(11, (i) => line(186 - 16.5 * i, 60, 186 - 16.5 * i, 70, S, 1)) +
+          line(camera, 65, 186, 65, C, 3) +
+          text(camera, 22, 'Camera', C, 12) +
+          arrow(camera, 30, camera, 56, C, 2) +
+          dot(186, 65, 5, O) +
+          text(186, 100, 'Runner', O, 12) +
+          line(186, 73, 186, 85, O, 1.5) +
+          text(120, 126, 'Gap   ' + Math.round(distance * 100) + ' cm', W, 14)
+        )
+      const x = 120 + (distance * 240) / 6.6
+      const far = x + (2.5 * 240) / 6.6
       return (
-        line(44, 55, 189, 55, D, 2) +
-        rect(x - 34, 20, 68, 70, '#56ded822') +
-        dot(x, 55, 25, C, 2) +
-        path('M' + (x - 10) + ' 55h20m-10 -10v20', C) +
-        dot(189, 55, 8, O) +
-        (b && 189 - x > 13 ? arrow(x + 4, 55, 180, 55, W) : '') +
-        loop(5, (i) => line(44 + 36.25 * i, 99, 44 + 36.25 * i, 113, S, 1)) +
-        line(44, 106, 189, 106, S, 1) +
-        loop(5, (i) => dot(center(i / 4), 106, 4, C)) +
-        text(120, 130, 'Center every 0.25 s', W, 10)
+        rect(0, 98, x + 14.55, 42, D, 0) +
+        rect(far, 98, 36, 42, D, 0) +
+        rect(x - 10, 98, 20, 5, O, 0) +
+        line(far + 9, 43, far + 9, 98, W, 2) +
+        rect(far + 9, 43, 12, 11, '#ff6165', 0) +
+        actor(x, 98, 0.85, O) +
+        line(120, 28, x, 28, C, 2) +
+        solid('M120 32l-5 -9h10Z', C) +
+        text(120, 15, 'Center', C, 11)
       )
     },
-    'Elapsed time',
-    (p) => p.toFixed(2) + ' s',
+    'After stopping',
+    (p) => Math.round(p * 1000) + ' ms',
+    0,
   ),
   225: pic(
     'Fixed 50° horizontal view',
@@ -830,25 +784,41 @@ export const camera: Plates = {
     (p) => (1 + 3 * p).toFixed(2) + '× white',
   ),
   237: pic(
-    'Encoded values',
-    'Common scene value',
-    'Set a midtone. The same patch has different log and linear readings. Input transforms bring them to one working value. This toy curve illustrates only the input stage of ACES.',
-    (b, p) => {
-      const log = Math.log10(1 + 9 * p)
-      const linear = b ? (10 ** log - 1) / 9 : log
-      return loop(2, (i) => {
-        const v = i ? p : linear
-        const y = 18 + 57 * i
-        return (
-          text(28, y + 20, i ? 'Linear' : 'Log', W, 13) +
-          (b ? arrow(55, y + 15, 78, y + 15, O) : '') +
-          rect(82, y, 140, 31, D) +
-          rect(82, y, 140 * v, 31, i ? C : V) +
-          text(152, y + 47, v.toFixed(2))
-        )
-      })
+    'Read as sRGB',
+    'Mistaken for linear light',
+    'Both artists start with the same gray paint and add one stop of exposure. Follow the numbers down to see where the two pictures first disagree. The last square shows the ACES 2.0 result on an sRGB screen.',
+    (wrong, p) => {
+      const i = Math.round(p * 100)
+      const row = gray[i],
+        light = row[wrong ? 2 : 0],
+        output = row[wrong ? 3 : 1]
+      const patch = (n: number) =>
+        'rgb(' +
+        Array(3)
+          .fill(Math.round(255 * n))
+          .join(',') +
+        ')'
+      const tint = wrong ? O : C
+      return (
+        rect(0, 0, 240, 140, '#101929', 0) +
+        loop(4, (k) => {
+          const y = 19 + 34 * k
+          const label = ['Texture code', 'ACEScg light', 'One stop up', 'Screen code'][k]
+          const v = [p, light, 2 * light, output][k]
+          return (
+            text(64, y + 4, label, k === 1 ? tint : W, 12) +
+            text(157, y + 4, v.toFixed(3), k === 1 ? tint : W, 13) +
+            (k === 0 || k === 3
+              ? rect(195, y - 12, 32, 24, '#74859a', 4) + rect(196, y - 11, 30, 22, patch(v), 3)
+              : '') +
+            (k < 3 ? arrow(157, y + 10, 157, y + 21, S) : '')
+          )
+        })
+      )
     },
-    'Patch brightness',
+    'Texture code',
+    (p) => p.toFixed(2),
+    50,
   ),
   238: pic(
     'Linear clipping',
@@ -875,15 +845,37 @@ export const camera: Plates = {
     'Curve slope',
   ),
   239: pic(
-    'Just entered',
-    'Adapted to darkness',
-    'Step into a dark room. The camera gradually increases gain across the whole image. Watch the crate emerge and the bright tree wash out against the window.',
-    (b, p) => {
-      const gain = b ? 1 + 2.2 * (1 - Math.exp(-4 * p)) : 1
-      return windowScene(gain, gain)
+    'Fixed exposure',
+    'Automatic exposure',
+    'The stone and snow stay in the same light. Give the snow more say in the meter and watch the stone darken. The numbers show linear brightness after exposure. This display stops at 1.',
+    (auto, p) => {
+      const meter = 0.02 + 0.32 * p
+      const gain = auto ? 0.18 / meter : 1
+      const sample = (x: number, name: string, v: number) => {
+        const value = Math.min(1, v * gain)
+        const shade = Math.round(255 * (1.055 * value ** (1 / 2.4) - 0.055))
+        return (
+          text(x, 18, name, W, 13) +
+          rect(x - 48, 26, 96, 46, 'rgb(' + [shade, shade, shade] + ')', 4) +
+          text(x, 90, value.toFixed(2) + (v * gain > 1 ? ' · clipped' : ''), W, 12)
+        )
+      }
+      return (
+        rect(0, 0, 240, 140, '#101623') +
+        sample(63, 'Stone', 0.02) +
+        sample(177, 'Snow', 0.34) +
+        text(
+          120,
+          119,
+          auto ? '0.18 ÷ ' + meter.toFixed(3) + ' ≈ ' + gain.toFixed(2) + '×' : 'Exposure stays at 1×',
+          C,
+          13,
+        )
+      )
     },
-    'Adaptation time',
-    (p) => p.toFixed(2) + ' s',
+    'Snow weight',
+    (p) => Math.round(p * 100) + '%',
+    10,
   ),
   240: pic(
     'Global exposure',
@@ -893,18 +885,7 @@ export const camera: Plates = {
     'Interior gain',
     (p) => (1 + 2 * p).toFixed(2) + '×',
   ),
-  242: pic(
-    'Emissive rune',
-    'Soft bloom',
-    'Increase the blur radius. The bright rune feeds a soft glow into nearby dark pixels while its thin, sharp center stroke stays in place.',
-    (b, p) => {
-      const rune = (w: number) => path('M120 21L154 68 120 117 86 68Z M120 36V95', C, w)
-      return (
-        (b && p ? alpha(Math.min(1, 5 * p), soft(3 + 12 * p, rune(11)) + soft(4, rune(5))) : '') + rune(5)
-      )
-    },
-    'Spread',
-  ),
+  242: bloomPixels,
   243: pic(
     'Point light',
     'Star glare',

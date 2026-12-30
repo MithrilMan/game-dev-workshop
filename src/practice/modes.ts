@@ -4,8 +4,17 @@ import { findExperiment, initial, fragment } from '../temple/experiments'
 import type { Cue } from '../learn/curriculum'
 import type { Axis } from '../worlds/lessons'
 
-type Special = { axes: readonly Axis[]; note: string; key: 'badge' | 'paint' }
+type Special = { axes: readonly Axis[]; note: string; key: 'badge' | 'paint' | 'cut' }
 export const special: Partial<Record<number, Special>> = {
+  294: {
+    key: 'cut',
+    axes: [
+      ['Second shot', 0, 3, 0, '0 ferry, 1 stranger, 2 sea serpent, 3 key'],
+      ['Where she looks', 0, 2, 0, '0 ahead, 1 up, 2 down'],
+      ['Frame', 0, 1, 0, '0 sailor, 1 subject'],
+    ],
+    note: 'Two illustrated shots play in sequence. Change the second shot to see how you interpret the same glance, or change the direction of the glance and keep the subject still. The scene leaves the interpretation to you.',
+  },
   35: { ...samples[35]!, key: 'badge' },
   5: {
     key: 'paint',

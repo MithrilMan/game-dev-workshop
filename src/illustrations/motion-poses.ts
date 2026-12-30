@@ -1,3 +1,5 @@
+import { mouthCorner } from './mouthCorner'
+import { stride } from '../labs/motion/gaitPose'
 import {
   pic,
   loop,
@@ -245,6 +247,38 @@ function facing(angle: number) {
     text(200, 121, 'Travel', C, 12)
   )
 }
+// Same lower-body rotations as the animated couriers, with the hips fixed to compare angles.
+function gaitSketch(x: number, weight: number, offset: number, title: string) {
+  const leg = (near: boolean) => {
+    const { thigh, knee } = stride(near ? 0.25 : 0.75, weight, offset)
+    const a = (thigh * pi) / 180,
+      b = ((thigh - knee) * pi) / 180
+    const u = 27 * sin(a),
+      v = 27 * cos(a)
+    const dx = u + 25 * sin(b),
+      dy = v + 25 * cos(b)
+    const color = near ? C : V
+    return (
+      line(0, 0, u, v, color, 10) +
+      line(u, v, dx, dy, color, 7) +
+      line(dx - 3, dy, dx + 8, dy, color, 6) +
+      dot(u, v, 3, B) +
+      dot(u, v, 1.3, W)
+    )
+  }
+  const angle = Math.round(stride(0.25, weight, offset).thigh)
+  return group(
+    x,
+    42,
+    text(0, -24, title, W, 13) +
+      line(0, -9, 0, 60, S, 1.4) +
+      leg(false) +
+      leg(true) +
+      dot(0, 0, 7, W) +
+      dot(0, 0, 4, B) +
+      text(0, 83, angle + '°', C, 15),
+  )
+}
 function runner(x: number, t: number, c: string) {
   const width = 12 + t * 19
   const spine = 6 + 10 * t
@@ -319,13 +353,7 @@ export const poses: Plates = {
     'Elbow bend',
     (p) => Math.round(p * 67) + '°',
   ),
-  149: pic(
-    'Rest vertices',
-    'Smile target',
-    'The seven white vertices slide from the neutral mouth to the smile. Set the weight to 50% to put each vertex halfway between its dark rest dot and its final position.',
-    (b, p) => face(b ? p : 0, 0, false),
-    'Smile weight',
-  ),
+  149: mouthCorner,
   150: pic(
     'Pinched sleeve',
     'Corrective shape',
@@ -363,11 +391,16 @@ export const poses: Plates = {
     (p) => Math.round(85 * p) + '°',
   ),
   158: pic(
-    'Walk and run',
-    'Blended stride',
-    'At the same gait phase, compare the walking and running poses. At 50% run weight the bracket under the blended pose spans exactly halfway between the two source widths.',
-    (b, p) => line(10, 112, 230, 112, D, 2) + (b ? runner(120, p, V) : runner(60, 0, S) + runner(168, 1, C)),
-    'Run weight',
+    'Change the timing of the run',
+    'Equal weight',
+    'Follow the turquoise thigh. Both clips start with this leg forward. Advance only the run by half a stride. What happens when the two poses disagree about which foot goes first?',
+    (right, p) =>
+      right
+        ? gaitSketch(120, 0.5, p / 2, 'Blend')
+        : gaitSketch(56, 0, 0, 'Walk') + gaitSketch(178, 1, p / 2, 'Run'),
+    'Run offset',
+    (p) => (p * 50).toFixed(1) + '% of stride',
+    0,
   ),
   159: pic(
     'Moving right',

@@ -5,12 +5,12 @@ export const comparisons = {
     title: 'Bokeh',
     group: 'Camera',
     terms: [220],
-    signal: 'Aperture footprints',
-    question: 'Where do the corners on a blurred light come from?',
+    signal: 'Near 4 m · Far 12 m',
+    question: 'Can a round lamp turn into a triangle?',
     tryIt:
-      'In Isolate, set Blades to three. Focus at 4 m to shrink the amber lights to dots. Focus at 12 m and the blue ones shrink instead. Close the aperture to hide the shape in both rows.',
+      'Choose three blades and focus at 6 m. Which way do the triangles point in each row? Move focus from 4 to 12 m and watch each row shrink to dots in turn.',
     method:
-      'Two rows of virtual point lights sit at 4 and 12 m in camera space. Each footprint is a regular polygon whose radius scales with aperture and inverse depth error. Compare keeps pinpoints on the left. The backdrop uses a 32-tap depth blur. Its radius is capped to limit undersampling. These test lights ignore occlusion and use illustrative brightness rather than a calibrated lens response.',
+      'These test lamps move with the camera. Their distance from the focus plane determines which way the aperture appears. The radius follows the difference between the reciprocals of lamp and focus distance, scaled by the opening. The left of Compare keeps pinpoints. The scenery uses 32 samples and a smaller blur limit. The lamps ignore obstructions and their brightness is set for visibility.',
     axes: [
       ['Focus distance', 4, 12, 0.1, 4, ' m'],
       ['Aperture', 0, 100, 1, 80, '%'],
@@ -61,7 +61,8 @@ export const comparisonShaders: Record<keyof typeof comparisons, string> = {
   bokeh: /* glsl */ `
     // Fit a regular aperture in each cell even on portrait screens.
     vec2 scale=vec2(pixel.y/pixel.x,1.);
-    float span=min(1.,scale.x);
+    // Reserve space for the label and zoom buttons in a narrow article.
+    float span=min(1.,scale.x*.63);
     vec3 points=vec3(0.), discs=vec3(0.);
     float sector=6.2831853/p.z;
     for(int row=0; row<2; ++row){
@@ -69,9 +70,10 @@ export const comparisonShaders: Record<keyof typeof comparisons, string> = {
       vec3 tint=row==0 ? vec3(1.,.42,.065) : vec3(.07,.55,1.);
       float radius=max(.009,p.y*.009*abs(1./depth-1./p.x));
       for(int i=-1; i<=1; ++i){
-        vec2 delta=(v-.5)*scale/span-vec2(float(i)*.314,row==0 ? -.182 : .182);
+        vec2 delta=(v-.5)*scale/span-vec2(float(i)*.314*min(1.22,1./span),row==0 ? -.182 : .182);
         float dist=length(delta);
-        float theta=mod(atan(delta.y,delta.x+1e-8)+.5*sector,sector)-.5*sector;
+        vec2 pupil=depth<p.x ? -delta : delta;
+        float theta=mod(atan(pupil.y,pupil.x+1e-8)+.5*sector,sector)-.5*sector;
         float edge=dist*cos(theta)/cos(.5*sector);
         float aa=pixel.y/span;
         points+=tint*6.*(1.-smoothstep(.009-aa,.009+aa,dist));
@@ -85,7 +87,8 @@ export const comparisonShaders: Record<keyof typeof comparisons, string> = {
     for(int i=0;i<32;i++){
       vec2 offset=disk(i,32.);
       float phi=mod(atan(offset.y,offset.x)+.5*sector,sector)-.5*sector;
-      offset*=cos(.5*sector)/cos(phi);
+      // Gather in the opposite direction to the point projection.
+      offset*=(z<p.x ? 1. : -1.)*cos(.5*sector)/cos(phi);
       background+=texture2D(lit,v+offset*blur*span/scale).rgb;
     }
     color=.045*background/32.+discs;

@@ -1,3 +1,4 @@
+import { sunset } from './sunset'
 import type { Study } from '../../worlds/primitives'
 import * as T from 'three'
 import {
@@ -8,9 +9,7 @@ import {
   v,
   sphere,
   ring,
-  cuboid,
   glow,
-  range,
   cos,
   deg,
   gpu,
@@ -61,33 +60,6 @@ const sunlight = /* glsl */ `
     c=vec3(.043,.079,.13)+.12*sin(elevation);
   gl_FragColor=vec4(c,1.);
  }`
-function direct({ root, a, b }: Study) {
-  const factors = [0.0058, 0.0135, 0.0331]
-  const trans = (coefficient: number, t: number) => Math.exp(-t * (coefficient + b * 0.000087))
-  const disk = new T.Color(...(factors.map((c) => trans(c, a)) as [number, number, number]))
-  const material = new T.MeshBasicMaterial({ color: disk })
-  sphere(root, v(2.31), 0.713, material)
-  ring(root, v(2.31), 0.759, 0.021, glow(0x5782ae))
-  for (let i = 0; i < 3; i++) {
-    const y = 0.73 - 0.73 * i
-    const channel = [0xff302e, 0x33f263, 0x368cff][i]
-    const color = new T.Color(channel)
-    sphere(root, v(-2.87, y), 0.194, glow(channel))
-    const geometry = new T.PlaneGeometry(3.96, 0.29, 72, 1)
-    const pos = geometry.attributes.position
-    const rgb = range(pos.count).flatMap((j) =>
-      color
-        .clone()
-        .multiplyScalar(trans(factors[i], a * (0.5 + pos.getX(j) / 3.96)))
-        .toArray(),
-    )
-    geometry.setAttribute('color', new T.Float32BufferAttribute(rgb, 3))
-    const band = new T.MeshBasicMaterial({ vertexColors: true, side: T.DoubleSide })
-    cuboid(root, v(-0.63, y, -0.083), 4.09, 0.39, 0.09, 0x192640)
-    mesh(root, geometry, v(-0.63, y), band)
-  }
-  return 'Direct RGB transmission · ' + factors.map((c) => (100 * trans(c, a)).toFixed(1) + '%').join(' / ')
-}
 function phase({ root, a, b }: Study) {
   const g = a * 0.01
   const value = (mu: number) => (1 - g * g) / (1 + g * g - 2 * g * mu) ** 1.5
@@ -134,7 +106,7 @@ function phase({ root, a, b }: Study) {
   return 'Observer at ' + b + '° · ' + value(cos(b * deg)).toFixed(2) + '× isotropic intensity'
 }
 export function atmosphere(s: Study) {
-  if (s.id === 216) return direct(s)
+  if (s.id === 216) return sunset(s)
   if (s.id === 217) return phase(s)
   gpu(s.root, sunlight, { elevation: { value: s.a * deg }, aerosol: { value: s.b * 0.01 } })
   return s.a + '° sun elevation · 14 view steps × 6 sun samples'

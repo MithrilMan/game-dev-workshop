@@ -4,38 +4,38 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The compass sample stays fixed during relighting until Painted shadow changes the map. All three lesson cues are available in the article. The conversion of sRGB code 128 to about 0.216 linear separates an encoded sample from light energy.",
+      "reason": "The gate shadow appears twice when a lit photo goes into Base Color. The painted arrow crosses the same joints but travels with a loose stone. The tile example explains diffuse reflectance before introducing RGB, sRGB and exposed metal. Checked 128/255 through the sRGB transfer function.",
       "version": 1,
-      "fingerprint": "abcfe69fda72e768bdf6048a5d5a9a0fb6bd85cf4d8c73243bf1a8b822c0107e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "e82fc5fdd084ff2c9b55291c3c82b0e5beaefc74e6ef8516a4d2aa50887d64e9",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The diagonal shadow darkens the photographed corner while the corresponding purple brick in the base map keeps the same value. At zero shadow both walls match.",
+      "reason": "Followed one orange stone on the actual pavement. A dark bar crosses the ring, the arrow stays painted across the joints and both images match at full opening. Checked the enlarged view, the halfway position and the stacked phone version.",
       "version": 2,
-      "fingerprint": "21f2fb6f70897b639d83b01400dce3ba1c83b6f0fd401107fbd129b46bff1f24",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ef5386155f1c4b83802d47481125630649e4c359d5cedff97986c9822472ac71",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL excludes baked lighting from albedo. Epic defines Base Color for different materials and Blender’s diffuse color bake can exclude direct and indirect lighting, supporting the extraction example.",
+      "reason": "LearnOpenGL explains separating lighting from albedo. Epic distinguishes metallic reflectance and nonmetal base color. Blender’s Influence section confirms a color-only Diffuse bake and W3C CSS Color 4 §19 gives the sRGB decoding function.",
       "version": 1,
-      "fingerprint": "4a49b2d8a8fe7f9d1671b3ec66d30e1a692428bd90331140c4d6b4a32ccf497b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "fdeac81fb404e925d68e008d587733642f7d2bf9594fa12c75675fc6d02ef58f",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The overhead sample preserves the varied stone colors without a dominant lighting direction at 320 px. It illustrates the intent of a base color map.",
+      "reason": "The rust and gray stones in the original Workshop ImageGen paving remain distinct at 320 px. The opening and diagram use the same local image. The marked patch is inside the orange stone even in the offline preview.",
       "version": 1,
-      "fingerprint": "fae2cd2bf4fc157b8aade5c092d8d9b05f00593f84ad0e9071d9e67b4171728f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ea8a0d80880890e34e9e50453d03436c22c43449a819dd8d827d67f946ab2106",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Home removes the shadow and End covers the same upper-left bricks. Comparing a single brick at both endpoints exposes why a baked shadow does not belong in albedo.",
+      "reason": "Reversed the gate slider and reset to the original shadow across the orange patch. A halfway gate and the painted compass shadow returned together offline. Moved hue through green and both red endpoints, lamp to ±80° and baked shading from 0 to 100 and back.",
       "version": 1,
-      "fingerprint": "be9f2479e0d9e585ba8dc2352d5dc8d1a0e6faf37775fe19526f9f9fab89d9f0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0d36e46cd91318914dacb966f86e8fdfc43123745a570a8b814a4b9d0ba7962a",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
@@ -60,16 +60,16 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "The compass texture stayed #247EB2 at both lamp angles while the lit sample changed from #5991B6 to #2B6489. The source and lit views let the reader distinguish reflectance from illumination.",
+      "reason": "The compass uses the same domed geometry and sRGB texture, with an unlit material on the left. Light left and Light right held #247EB2 while the lit sample went from #5991B6 to #2B6489. Painted shadow changed the map to #102E49 even after moving the light back. Checked the shield question and both explanations.",
       "version": 1,
-      "fingerprint": "1d7423e37bf0ff353eacfcdd10dfa726248de8292b4857df982c2eb53011a7f4",
-      "reviewed": "2026-12-29"
+      "fingerprint": "957499f26f2fb99af302ebd3f9b9babac516be70bd85c5ad2c982dc9d49bc725",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At lamp angles −64° and 64° the unlit and lit readings had separate named color outputs. The observation distinguishes light from a shadow painted into the map. Keyboard at 320 and 1440 px · Paint hue 0 to 360, Light angle -80 to 80, Baked shadow 0 to 100.",
+      "reason": "Keyboard-operated the three presets, controls, diagram, enlargement, answers and reset in Chrome. At 320 px the third preset sits below the lamp pair alongside the Studio link. Offline shared settings returned in both views under the Pages subpath. With WebGL disabled the recorded shadow view and adjustable gate were available.",
       "version": 1,
-      "fingerprint": "4fe766c6220be780e59e3d5755f802a981e692e47ed1ea5056f7ace1684966c8",
+      "fingerprint": "c8366e002917deafe80a6d58bee0a2c26875c03da82e8c84f4d249596ef125a4",
       "reviewed": "2026-12-30"
     }
   }

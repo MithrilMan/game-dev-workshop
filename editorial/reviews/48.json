@@ -46,9 +46,9 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "Stage 1 adds worn dashed paint down the road between the illustrated storefronts. Removal drops those lines without changing signs. Only paint color is layered.",
+      "reason": "At 36% on Street the first stage and isolated pair add chipped yellow dashes and two edge lines. Removing the paint clears the center dashes under the reflected signs. The road shape stays fixed. The brief requests only the color layer.",
       "version": 1,
-      "fingerprint": "c085ed6c1da606a22ebf0a3db17bd86b5e5b6239402030905b14373e62732e39",
+      "fingerprint": "d64ca3408b3f058e9758f72011fa193d0164c9bb599d393a8958fb0d4c88c8c9",
       "reviewed": "2026-12-30"
     },
     "practice": {

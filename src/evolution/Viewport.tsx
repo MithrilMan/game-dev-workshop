@@ -6,6 +6,8 @@ import type { Location } from './scenes'
 import { Divider } from '../temple/Divider'
 import { sequenceFor, type Setup } from './sequence'
 import type { createScene } from './load'
+import { pavement, turnFor, type Turn } from './reflection'
+import { ReflectionGuide, TraceMarker } from './ReflectionGuide'
 
 type Engine = Awaited<ReturnType<typeof createScene>>
 export type Status = 'loading' | 'ready' | 'stills'
@@ -37,6 +39,12 @@ export function Viewport({ place, setup, status, setStatus, change, playing, pla
   const loading = status === 'loading'
   const ready = status === 'ready'
   const stills = status === 'stills'
+  const guiding = place.layers[setup.selected].id === 96 && !tour
+  const turn = guiding && !playing ? turnFor(setup) : undefined
+  const [revealed, reveal] = useState(false)
+  const [probe, sample] = useState<{ turn: Turn; point?: Turn['recorded'] }>()
+  const hidden = compare && split === 100
+  const point = stills ? turn?.recorded : turn && probe?.turn === turn && !hidden ? probe.point : undefined
   const onTime = useRef(change)
   onTime.current = change
   const move = useRef<(() => void) | undefined>(undefined)
@@ -124,6 +132,17 @@ export function Viewport({ place, setup, status, setStatus, change, playing, pla
     }
     schedule.current()
   }, [left, right, compare, split, time, shot, playing, free, tour, step, place])
+  // The draw callback above runs first. Sample once per pose or resolution,
+  // never during playback, free flight or a swipe of the divider.
+  useEffect(() => {
+    if (!turn) reveal(false)
+    if (!turn || !ready || !revealed || hidden) return
+    const frame = requestAnimationFrame(() => {
+      const current = engine.current
+      if (current && 'probe' in current) sample({ turn, point: current.probe(pavement) })
+    })
+    return () => cancelAnimationFrame(frame)
+  }, [turn, ready, revealed, hidden, revision])
   const latest = useRef(setup)
   latest.current = setup
   // One clock for the actors, the camera and both sides of each reveal.
@@ -214,16 +233,17 @@ export function Viewport({ place, setup, status, setStatus, change, playing, pla
         )}
         {stills && (
           <>
-            <img src={still(step)} alt={place.alt} />
+            <img src={turn?.still ?? still(step)} alt={turn?.description ?? place.alt} />
             {compare && (
               <img
-                src={still(0)}
-                alt="Base scene without effects"
+                src={turn?.without ?? still(0)}
+                alt={turn ? 'Wet road with reflections disabled' : 'Base scene without effects'}
                 style={{ clipPath: 'inset(0 ' + (100 - split) + '% 0 0)' }}
               />
             )}
           </>
         )}
+        {revealed && point && <TraceMarker point={point} />}
         {tour && step > 0 && (
           <>
             {stills && (
@@ -242,14 +262,30 @@ export function Viewport({ place, setup, status, setStatus, change, playing, pla
         )}
         {stills && (
           <span role="status" className="stillNote">
-            Recorded frames · WebGL 2 unavailable
+            {turn ? 'Recorded · ' + turn.label : 'Recorded frames · WebGL 2 unavailable'}
           </span>
         )}
       </div>
+      {guiding && !loading && (
+        <ReflectionGuide
+          turn={turn}
+          point={point}
+          split={compare ? split : 0}
+          recorded={stills}
+          revealed={revealed}
+          reveal={reveal}
+          choose={(view) => {
+            play(false)
+            change(view.setup)
+          }}
+        />
+      )}
       {stills ? (
         <p className="evHint">
-          Recorded stages use the first camera. Custom mixes open at the selected lesson. Live effects,
-          movement and timing need WebGL 2.
+          {turn
+            ? 'Recorded camera pair. '
+            : 'Recorded stages use the first camera. Custom mixes open at the selected lesson. '}
+          Live effects, movement and timing need WebGL 2.
         </p>
       ) : (
         <>

@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Extends the crate exercise to baked color spill and separates a permanent museum plinth from its movable exhibit.",
+      "reason": "A monastery gate goes from scenery to a door the player can unlock. The floor keeps a lighting result, which explains how rebaking it open creates the opposite error. The last section separates the fixed posts, moving ironwork and probe-lit character.",
       "version": 1,
-      "fingerprint": "fd862261dfa0d0e0baca72193ed535a9035218fd8f506a85baeeb2bd6ab12161",
-      "reviewed": "2026-12-27"
+      "fingerprint": "cc5d1b65df781af165627f9e85000d107268c20519e6c25bd6559f7379cea973",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Moving the crate leaves a conspicuous dark patch at its starting point. The reference keeps the crate aligned with the baked lighting through the whole comparison.",
+      "reason": "The center of the diamond was sunny on both the monochrome map and warm tiles. The ring crossed shade, daylight and the next bar at steps 1, 3 and 12. Both ends sit on shaded outer rails. Inspected the enlarged pair and the narrow article.",
       "version": 2,
-      "fingerprint": "361f882ced8dd3edbde090acc85d84fc9be1ea2f2c4833f421f8164d973e06b5",
-      "reviewed": "2026-12-27"
+      "fingerprint": "941b8cd85272b7107be0319ec4fceb93b23733b8660099f18b9dbfed52209d90",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "A 112 px crate offset exposes the entire baked patch. Returning to zero brings object and shadow back together without updating the ground lighting.",
+      "reason": "Tried both sliders through ±205 cm and the center. Opposite endpoints gave a 410 cm separation. Reuniting the sliders lined up the shadow again. Moving the camera left the pattern attached to the same tiles.",
       "version": 1,
-      "fingerprint": "eb408b603f1b97ee5d4df9cf2f6872c6f862885f19631c33339ccf1d881d635c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8eb468f4fa3ba3c94b49a0ee66e4bfe253b2bee4e075fed52447aa6ee595bdb5",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender’s Render Baking introduction explains storing lighting in textures for games. Epic’s Lightmass Basics identifies which stationary and static contributions are precomputed.",
+      "reason": "Read Blender Render Baking on lightmaps, shadow and lighting passes. Checked Epic Lightmass Basics on indirect lighting and Unity baked mode on lightmaps versus probes for moving objects. The single-direction gate projection is identified as a local teaching model.",
       "version": 1,
-      "fingerprint": "c024c06310596624ae5a774aa8ba29419aa46a6496c07e61a8caa5b74a4eafc3",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c85c429cd88f3baded7fd835565e4beb8d1f60a684c2b22cd8932705f4ffe2c6",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "A distinct grille silhouette on the floor gives a concrete test for stale lighting when the gate moves.",
+      "reason": "The original ImageGen courtyard shows the repeating iron bars and long shadows crossing tile joints in the phone and desktop openings. The question follows the shadows into the simpler moving gate model.",
       "version": 1,
-      "fingerprint": "0136663771fe544f348633e81e2339377b654c23e40e85a5555ec275caa123a9",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c21d3f5ef5b732caa3f324719c50658425ff16fd47543991c2f4775e7e10c6d3",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "Matching the two positions put the crate over its footprint. Moving only the crate exposed the old shadow, and moving the bake changed the patch without moving the crate. A stored floor mask stands in for precomputed lighting.",
+      "reason": "The gate and floor are separate Three.js surfaces. With the gate open the paving pixels stayed identical. Reprojecting the gate into the stored 768 × 384 visibility map changed the floor while the ironwork stayed fixed. The map only supplies direct sun visibility with a constant shade color.",
       "version": 2,
-      "fingerprint": "31a6eb67e464ab1fef39f436f5247353020bcc2ef14b5f1ae95e3eef0d48184a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a098ebeeb6eb0d3e7494c3fa3b2f55fbb0755f5747834b0a2acccb8f3ca59344",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "Moving the crate 240 cm from its baked position exposed the stationary dark footprint. A higher resolution bake would preserve that mismatch. The answer addresses dynamic casting.",
+      "reason": "The presets move the brass diamond 205 cm left while its shadow stays between the posts. Returning the gate after an open bake left sunlight in the passage. Both answer explanations distinguish a live caster from a sharper but stale map.",
       "version": 1,
-      "fingerprint": "028f53294276f8cbad7c2aef702b484cf379180d34292129dc99bf51714b7956",
-      "reviewed": "2026-12-29"
+      "fingerprint": "06730e6367cffbbb7693c68aeffac2f5430952b4925036fa7d59fc3c5eb3531c",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The readout separates current from baked position by 240 cm and the text locates the lighting mismatch on the floor. Keyboard at 320 and 1440 px · Crate position -205 cm to 205 cm, Baked position -205 cm to 205 cm.",
+      "reason": "Keyboard operation, enlargement, two themes, reduced motion and offline restoration worked in the article and Studio at 1500, 390 and 320 px. The text reports the gate offset and which side it moved to. Without WebGL the stored-light diagram still marked sun and shade.",
       "version": 1,
-      "fingerprint": "51c70e982453c8f7771b2049aaa69f1aa8a8eefe6a08d735f37edb2f96425566",
+      "fingerprint": "426af934600a60efd0ccfb9e7387dd3c2cef810bb912ef2d0b371a89e4a9ba3e",
       "reviewed": "2026-12-30"
     }
   }

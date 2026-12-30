@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL’s Shadow Mapping walks through the light-space depth pass and receiver comparison. GPU Gems chapter 11 explains why finite samples produce jagged boundaries.",
+      "reason": "Read the light-space depth comparison and bias example in LearnOpenGL alongside Epic’s 5.6 shadow resolution discussion. GPU Gems chapter 11 filters the results of several comparisons, which explains why a softened edge can retain depth errors.",
       "version": 1,
-      "fingerprint": "127b70c81578b35e6da8e0d4d74a8b691da49adfa9b2b281f50754174ec40abb",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0590e3633d45b4931cb0557b4e6f3a0e1db8ac5518007e815d6a0bf363b86f88",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",

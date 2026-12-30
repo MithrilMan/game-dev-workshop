@@ -3,8 +3,8 @@ export const effect = [
   lesson(
     163,
     'Could you predict the throw from a single pose?',
-    'Watch the space between the throwing hand and the body at frame 8. Pulling the hand back separates its silhouette from the torso and sets up a reversal. The viewer can start following the hand before the fast part of the movement. That preparation is anticipation. A louder flash at release would come too late to do the same job.',
-    'Compare both preparations, then scrub through frame 13. The ball leaves at the same instant and follows the same path. The larger wind-up compresses more travel into the same few frames. To give someone more time to react, move the first readable pose earlier or release later. Test the change from the actual gameplay camera.',
+    'Stop the throw on frame 8. In one version the ball is still in front of the helmet. In the other you can see daylight between the ball and the back of the helmet. Even if you missed the first few frames, that pose gives you a clue about what the thrower will do next. Animators call that preparation anticipation.',
+    'Play each throw, then stop on frame 13 and change Wind-up. The ball stays put. The arm has covered more ground in the same five frames since the pose you compared. If you need to give the player time to dodge, check how early they can recognize the throw from the camera they actually use.',
     [
       ['No pullback', [8, 0]],
       ['Load the arm', [8, 86]],

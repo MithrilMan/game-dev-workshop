@@ -1,23 +1,41 @@
-## Two edges on the same leaf
+## Where does the fern end?
 
-Imagine a fern painted on a transparent rectangle. Zoom in until a single tip fills the screen. The rectangle extends well past the end of the green paint. At the tip, all four samples in a 4× MSAA pixel can land inside the rectangle, even when most of that pixel should show sky. The rasterizer sees the edges of triangles. The texture describes the much finer outline inside them.
+Suppose you had to build that fern out of triangles. How many would you need to follow every little tooth along the edge of a leaf? Now imagine filling a hillside with them.
 
-The texture stores an alpha value of one inside the leaf and zero in empty space. Filtering near the boundary mixes neighboring values. With a cutoff of 0.5, a filtered alpha of 0.49 removes the whole fragment. Move the camera a fraction of a pixel and the new value might be 0.51. Suddenly the entire pixel turns green. Repeat this across a hedge and you see a crawling fringe.
+A much cheaper way to build the hillside is to put a picture of a fern on a rectangle made of two triangles. Artists often call this a card. Alongside the color of each little square in the texture we store an extra number called alpha. Give the green parts an alpha of one and the empty spaces an alpha of zero. The game can use those numbers to decide where to draw the fern.
 
-## Freeze the fern
+Now the fern has two outlines. There’s the straight edge of the card, which the graphics hardware knows about as soon as it draws the triangles. Then there’s the intricate outline of the plant, tucked away inside the texture. You could be looking straight through a gap between two leaves and still be well inside a triangle.
 
-Press Play, watch the enlarged tips and pause halfway through the movement. Both views use the same texture and slide it by at most one pixel. Look for an intermediate shade on the right where the left jumps straight from sky to leaf. Step through the shift with the arrow keys to catch the transition.
+## How far does a leaf have to move to gain a pixel?
 
-In the sample model, half alpha selects two of four samples. On the interior of the card all four are eligible, so the two selected samples can receive leaf color. The other two retain the sky. Averaging the four colors gives a half-covered edge, even with color blending disabled. Each surviving sample can also write depth.
+Look at the gold square in the left magnifier. As the tip creeps across it, the renderer samples the texture between a patch of leaf and a patch of empty space. Filtering gives it a value somewhere between zero and one. What should it do with, say, 0.49?
 
-## Why two masks matter
+The left view makes a perfectly reasonable decision. Less than half? Leave the sky alone. Half or more? Draw the leaf. The trouble comes when the tip moves just far enough to change 0.49 to 0.51. A tiny movement replaces a whole square of bright sky with a much darker green. With hundreds of tips doing this at different moments, the hillside seems to sparkle.
 
-Now try the diagram with the triangle covering only three locations. One of the locations chosen by alpha lies outside the triangle. Predict the result before moving the slider. Only the positions shared by both masks survive. Multiplying the two coverage percentages loses the information about which positions overlap.
+Switch between Shift 0.46 px and Shift 0.60 px. The fern moves less than a sixth of a pixel. At the left you can watch the tip grow by a whole square. On the right, look for a square that’s partway between the two colors. Try Play to see what those little differences look like in motion.
 
-Switch from 2× to 8× in the study. Two samples give just three possible counts, including zero. Eight give nine. More levels can make a moving edge steadier, at the cost of more sample storage and bandwidth. The diagram uses a fixed order to make counting easy. Real hardware can choose a different mask at each pixel.
+## How do you draw half a leaf pixel?
 
-## Where the trick breaks down
+With four-sample multisample anti-aliasing (4× MSAA), a pixel has four places where the renderer can keep track of what’s visible. Imagine four little windows looking out at the sky. A triangle that covers two windows can change the color behind those two and leave the other two alone. Combining the four colors into one for the screen is called a resolve.
 
-A2C works well when the material is solid and alpha represents how much of a pixel it occupies. Try picturing two half-covered leaves at different depths. If both select the same samples, the front leaf can hide the back leaf completely while half the sky remains visible. Tinted glass needs a different treatment because light from both layers should contribute along the same line of sight.
+That explains why the wall looks smooth. Along its outline, some of the windows see wall and some see sky. At the fern tip, all four windows look through the card. If the shader makes a single yes or no decision for the whole group, four windows give you exactly the same result as one.
 
-Check the actual render target before enabling A2C. A single-sample pass followed by a full-screen smoothing filter has no extra samples for the mask to select. Also check the distant mip levels of the leaf texture. If filtering has already reduced a thin stem to zero alpha, extra samples cannot bring it back.
+Alpha-to-Coverage gives the texture a say in which windows the leaf can use. At about half alpha, it might pick two. Now we have two samples of green and two of sky. Each sample still holds one solid color. It’s when we average the four that the intermediate color appears.
+
+What if the leaf runs right up to the edge of a triangle? In the diagram, the triangle covers positions 1, 3 and 4. Set alpha to 50%. Our example picks positions 1 and 2. How many can the leaf actually use?
+
+## The missing second spot
+
+Only position 1 passes both tests. Try moving alpha between 25% and 50%. The extra spot lights up in the Alpha box, but the pixel color stays put. Spot 2 is outside the triangle. Move to 75% and spot 3 joins in. Now the leaf gets half the pixel.
+
+That set of yes or no answers is called a coverage mask. We’ve numbered the positions to make it easy to follow one possible mask. Graphics hardware has some freedom to choose the pattern, even from one pixel to the next.
+
+In the fern experiment you’re back inside the card. The dots predict one way the samples could be divided up. If the readout says WebGL resolve, the percentages above the dots come from rendering the two views. At 8×, try the second position again. You might get five samples of leaf where simple rounding predicts four. Even if the counts agree, the dots can’t tell you which positions the browser used. Simulated resolve means the requested setup was unavailable and we used the dot model to draw the image too.
+
+## Would you use this for a window?
+
+Imagine looking through two overlapping leaves. Both happen to pick the same two samples. The nearer leaf can hide the farther one completely, leaving the other two samples showing sky. Pick different samples and the two leaves could hide all the sky between them.
+
+That’s a useful way to think about solid leaves with gaps between them. A pane of green glass does something quite different. It can tint the light coming from a tree directly behind it, even where the glass covers every bit of the pixel. For that you’ll need a way to combine light along the same line of sight.
+
+For the hillside, try changing 2× to 4× and then 8×. With two samples your choices are no leaf, half leaf or all leaf. With eight, you can gain or lose an eighth at a time. The question for your game is whether those smaller jumps still catch your eye when you’re walking past the fern at normal speed.

@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems chapter 7 drives upper vertices using time and position. Epic’s World Position Offset and Pivot Painter explain vertex displacement and parent transforms. SpeedTree discusses canopy motion and shadow changes.",
+      "reason": "GPU Gems 7 varies motion with time and position. Epic defines the material offset of a vertex and Pivot Painter describes traversing the hierarchy. The SpeedTree chapter discusses moving leaves and their shadows. The same links remain after narrowing the tree comparison bibliography.",
       "version": 1,
-      "fingerprint": "d6463a6b50b52bae301de168a959e83fd4da715f9fa4522e227e8b6089a8eab8",
-      "reviewed": "2026-12-29"
+      "fingerprint": "22fa87bf12ca2624a16283f57ef544a6863fe2ea60f4936a0fe2a017b543cfbd",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",

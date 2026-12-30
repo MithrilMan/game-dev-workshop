@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Valve's Silhouette guidance calls for a recognizable weapon and facing direction. Riot separates primary features from secondary ones when discussing skins, supporting the lance comparison.",
+      "reason": "Riot distinguishes signature shapes and secondary details, and names facing direction as a silhouette cue. The linked Valve and Riot readings remain about the lance and pose comparison.",
       "version": 1,
-      "fingerprint": "412d5f7790c8600e5cd6ff61b6c745b084d17b09ee4fa8a2ba357ec1555e920e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a23a63e11f89683d18b7b506db065b912ac5957bd15760460f1f0f9b1d36ea29",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",

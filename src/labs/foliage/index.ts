@@ -7,8 +7,8 @@ export const lessons: Record<number, Lesson> = {
       ['MSAA level', 1, 3, 2, ''],
     ],
     observation:
-      'Watch the center of each magnifier. Pause and move the leaf with the arrow keys. Can the tip cover part of the pixel while the cutoff still shows sky?',
+      'Try Play, then pause and move Leaf shift a step at a time with the arrow keys. Watch what happens as alpha crosses 0.5.',
     method:
-      'A single fern texture moves over a fully covered pixel. Three.js renders white over black on a multisample target with blending off. The left side discards alpha below 0.5 and writes solid white. The right uses alpha-to-coverage. The resolved brightness determines the leaf and sky mix in each magnifier. For unsupported counts the model rounds alpha times the sample count. The dots illustrate that model. Link levels 1, 2 and 3 select 2×, 4× and 8× respectively.',
+      'Both views slide the same texture by up to one pixel over a rectangle. All sample positions are inside it. The left side discards fragments below 0.5 and treats the rest as opaque. The right uses alpha-to-coverage. We render white over black with color blending and depth writes off. WebGL averages the samples. We use that brightness to mix leaf and sky for display. Alpha is estimated from the two neighboring texture values. The dot model rounds alpha times the sample count. If the requested count is unavailable, the model also supplies the image.',
   },
 }

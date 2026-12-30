@@ -1,0 +1,55 @@
+{
+  "id": 294,
+  "schema": 2,
+  "reviews": {
+    "practice": {
+      "status": "verified",
+      "reason": "After moving the opening styles, compared the three gazes and four subjects again. The same key follows looks up or down. The ferry and stranger change only the second image. Both answers to the guard question still explain the direction.",
+      "version": 1,
+      "fingerprint": "6be013ac751289dd84c3f6ebfb54424918a81e8134b69c30b9ef5d64bd98fd8c",
+      "reviewed": "2026-12-30"
+    },
+    "explanation": {
+      "status": "verified",
+      "reason": "Reader feedback accepted the restaurant opening and the revised English explanation. The harbor separates following a gaze from seeing through the character’s eyes, and the temple shows why a landmark still matters when control returns.",
+      "version": 1,
+      "fingerprint": "0d9371b419dadea68daa3297688a83f5b25bab261cb7bce9ac52a52cb80a72ba",
+      "reviewed": "2026-12-30"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "In the inline, enlarged and 320 px side views, the white dotted sightline ends at the same brass key. The blue camera moves down that line and sees a much shorter stretch of pier. The drawing illustrates position and framing without claiming a calibrated lens.",
+      "version": 2,
+      "fingerprint": "0d8097e0578e8a98c41e4233c035d03b6a27f9e905138135b9603b3e5864efa7",
+      "reviewed": "2026-12-30"
+    },
+    "artwork": {
+      "status": "verified",
+      "reason": "The original ImageGen pair shows the seated man looking up and right and the arriving woman looking back to the left. Only her half reverses. At 320 px the cap, tilt of the head, brass key and high serpent remain visible in their individual shots. Checked both harbor sheets and the offline restaurant preview. See credits.txt.",
+      "version": 1,
+      "fingerprint": "bc929e9d37d8fe3e4a32b028d7fc06453792f9b79147d466720c8dbb122a8ce9",
+      "reviewed": "2026-12-30"
+    },
+    "interaction": {
+      "status": "verified",
+      "reason": "Rechecked Flip her shot and the timed sequence after sharing the opening layout. Restored a flipped opening with Down and Key, then changed the fragment and returned. Stopping, stepping and resetting worked independently.",
+      "version": 1,
+      "fingerprint": "71f352d75f3faaca3ea73197d333524ac4fec774c8928c0f2af9eeab0d67e893",
+      "reviewed": "2026-12-30"
+    },
+    "sources": {
+      "status": "verified",
+      "reason": "Oakley and Tobin, PDF pages 13 and 14, distinguish the inferred view from a camera at the character’s eyes. StudioBinder illustrates screen direction, the 180-degree rule and vertical eyelines. Checked the video title and channel, opt-in and direct link. The harbor and temple are original examples.",
+      "version": 1,
+      "fingerprint": "ea3a3490b49ebfe0255f9484acfa0473f95cb09c855d85b068d1bca8c2d1349d",
+      "reviewed": "2026-12-30"
+    },
+    "accessibility": {
+      "status": "verified",
+      "reason": "The revised opening still stacks with the visible button and readable reaction at 320 px. Replayed both stills and the manual shot controls by keyboard with reduced motion, offline and WebGL disabled in article and Studio.",
+      "version": 1,
+      "fingerprint": "993a9505ea03e52230cce38e7fbcf40010ba037b5b81c48fc1da9ceea77e0565",
+      "reviewed": "2026-12-30"
+    }
+  }
+}

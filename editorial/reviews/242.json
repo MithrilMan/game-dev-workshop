@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The gem isolates source selection and gain while the rune illustrates spread. A passing hand shows why image-space spill cannot establish illumination of a surface.",
+      "reason": "A crescent lock and a gem in a dark setting lead to a single black neighbor gaining 0.4. The example distinguishes the original picture, selected excess, blurred image and final sum. It returns to the lock leaving the screen and explains what could still light the hand.",
       "version": 1,
-      "fingerprint": "d86bcb6d80f443d436f6ad58a25fd0ea9ec7a0868d11449bb69070a27eca8c76",
-      "reviewed": "2026-12-29"
+      "fingerprint": "560ad5578497fce877f9188117e508916cbf09cc9d72698d7b9e9f5f113a0038",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "A narrow rune stays crisp at the center as its soft halo expands. At zero the two views coincide, establishing the source of the spread.",
+      "reason": "Tracked the first black pixel to the right of center through the two stacked panels, the enlarged pair and both ends. The restored phone example at threshold 1.96 has 2.04 to spread. That neighbor gains 0.408 while the source stays four in the original.",
       "version": 2,
-      "fingerprint": "92ee6fede29a4965e4c1c6158ef9fa741a793ff58dfdc2806d57c247a56942cc",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a628443120c200611bc4f3df046027602d9b2685bca0f6b660c348083a029110",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The white core of the crescent remains narrow. A diffuse cyan fringe extends into visibly textured stone on both sides. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "reason": "Both fine tips remain visible at 320 px. White ends at the sloping crescent edge while blue continues over the rough surface and cracks. The illustration motivates a question about that glow without claiming how this artwork was lit.",
       "version": 1,
-      "fingerprint": "e2e9afd2616ec7cb09b098d806f5073cef8166b619971d992b049b25dc407779",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a979c7dc97d4a4823a661e2f5ce63e8d3c3bd0cc3aac1880a3164e877bd7428c",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Spread changes the radius of the glow around an unchanged stroke. Taking it back to zero demonstrates the contribution of the blurred layer alone.",
+      "reason": "At a cutoff of two the center contributes two and its neighbor receives 0.4. At four all five blur values go to zero. At zero the adjacent pixel receives 0.8. The original center remains four through the full sweep and reset.",
       "version": 1,
-      "fingerprint": "d585666a3481bfdfbaaa2acc63e18911706981a9051f3064eba91b830e925319",
-      "reviewed": "2026-12-27"
+      "fingerprint": "54ef84ce53dd50061c4b390afad5fd38f537835d068eb90c5374656a8931fd33",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL describes extracting bright regions, blurring and adding them to the image. Epic separates bloom from dirt masks and lens flares.",
+      "reason": "LearnOpenGL shows extracting highlights, separable blur and adding the result to the original HDR image. Epic distinguishes bloom from flare and lens masks. The study explains its local per-channel cutoff and the five-pixel example uses simpler weights.",
       "version": 1,
-      "fingerprint": "e27b5af10e6b3fb7c75bb45c200b4cbdd2e362187331e7378da908f65c2e54cc",
-      "reviewed": "2026-12-29"
+      "fingerprint": "5863571a6e0f84e89fdb2f8305475ece05bccdb3722e5d5797bd84f46fb21f70",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
-      "reason": "At zero threshold the full temple fed the glow. At 1.1 the masonry vanished from Isolate while the cyan gem remained. With gain at zero the halo disappeared but the gem stayed bright. Spread changed the halo footprint.",
+      "reason": "Read the row and column shaders and checked 1 to 32 px spread, 0 to 4 threshold and 0 to 9 gain. Isolate was invariant under spread and gain. With gain zero changing the other controls produced identical canvas captures. Repeated in Chrome WebGL2 HDR and with float targets disabled. The latter turns black in Isolate at threshold four.",
       "version": 2,
-      "fingerprint": "a721e0e70e6af8704e94b064ef7054b35217a663bef025c0e63b6250a9358768",
-      "reviewed": "2026-12-27"
+      "fingerprint": "223e48aeeae1380649df384404f7b92ea92852f227cb34f10a85e9039b20fbd3",
+      "reviewed": "2026-12-30"
     },
     "evolution": {
       "status": "verified",
@@ -53,16 +53,16 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At threshold 1.1 the gem remains bright with no added glow. Gain six spreads cyan over its border and along the blade at the same radius.",
+      "reason": "The presets differ only in gain, zero versus two at threshold 0.8 and spread 22 px. The turquoise diamond retains its bright center while the dark seam fills in. Checked both explanations and the exported setup values in the article and Studio.",
       "version": 1,
-      "fingerprint": "d5234f77c337fd242cb3870eca52f9e5ff34f9e87089e1f62165323b53322736",
-      "reviewed": "2026-12-29"
+      "fingerprint": "7094d3666579c3b641ee522f776ab4969e418a0f87138f8086b97f73a050be1d",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The caption separates persistent gem emission from halo gain rising to six at unchanged threshold and spread. Keyboard at 320 and 1440 px · Threshold 0 to 4, Spread 1 px to 32 px, Gain 0× to 9×.",
+      "reason": "Tested both keyboard and pointer on the divider, camera and zoom, reset, enlarged view and saved offline settings at 1500 and 320 px in the article and both Studio URLs. The raised handle clears the central diamond. Disabled WebGL leaves the labeled crescent and adjustable diagram. Minimum text contrast across the pixel cells exceeded 4.59 to 1.",
       "version": 1,
-      "fingerprint": "394764238dca7ee7a95f5bf5c87392e15f58e2a54d00321773e17a7896dcfee9",
+      "fingerprint": "c61e588a9c9103552dae4b08725c0bb6797ad9e4b390c074fe51f3a8cf0301a0",
       "reviewed": "2026-12-30"
     }
   }

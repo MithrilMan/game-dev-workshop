@@ -1,3 +1,4 @@
+import { fields } from './exercises/specs'
 import { audioStudies } from './practice/audio'
 import { readings } from './readings'
 import { paths } from './learning'
@@ -15,15 +16,18 @@ export function coverage(t: Term) {
     p = plates[id],
     sources = readings(t)
   return {
-    primaryExample: audioStudies[id]
-      ? 'audio'
-      : special[id]?.key === 'badge'
-        ? 'compass'
-        : special[id]
-          ? 'drawing'
-          : findExperiment(id)
-            ? 'temple'
-            : 'study',
+    primaryExample:
+      id === 294
+        ? 'storyboard'
+        : audioStudies[id]
+          ? 'audio'
+          : special[id]?.key === 'badge'
+            ? 'compass'
+            : special[id]
+              ? 'drawing'
+              : findExperiment(id)
+                ? 'temple'
+                : 'study',
     diagram: !!p,
     slider: !!p?.control,
     lab: !!demos[id],
@@ -37,7 +41,15 @@ export function coverage(t: Term) {
     embedded: !!(special[id] || findExperiment(id) || compactStudy(id)),
     art: !!t.study,
     video: !!video[id],
-    interactive: !!(audioStudies[id] || p?.control || demos[id] || surfaces[id] || scenes[id]),
+    interactive: !!(
+      id === 294 ||
+      fields[id] ||
+      audioStudies[id] ||
+      p?.control ||
+      demos[id] ||
+      surfaces[id] ||
+      scenes[id]
+    ),
     imagegen: !!t.study,
     comparisons: comparisons.filter((c) => c.ids.includes(id) || c.overview === id).map((c) => c.slug),
     guidedSources: sources.filter((s) => s.guide).length,

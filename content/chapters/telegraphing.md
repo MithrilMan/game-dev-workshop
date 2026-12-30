@@ -15,3 +15,11 @@ The fill percentage is meaningful only if the encounter teaches a reliable relat
 Suppose the player must travel three meters to leave the center and can move at six meters per second. Even with immediate full speed, the trip takes half a second. A warning lasting exactly that long leaves no allowance for seeing it, deciding to move or recovering from another action.
 
 Try the encounter from the center, the edge and behind the caster. Some attacks deliberately require an earlier cue, such as a raised staff before the marker appears. Check which cue actually gives players time to act and make that one visible from the cameras they commonly use.
+
+## Can you finish one more attack?
+
+In the Effect lab, ask to move at 500 ms. Your character is 102 cm from the strike center. The damage test includes the rim at 148 cm, so you need 47 full steps of one centimeter. Each takes 10 ms. Count back from impact at 1,000 ms and you get 530 ms. By then the game must have both your request and permission to move.
+
+Canceling the attack unlocks movement at precisely that instant. The first step lands at 540 ms and the last at impact, just before the hit test. Finishing the attack instead delays the unlock by 10 ms. You reach the rim and take the hit. Even pressing earlier would leave you waiting for the same recovery to end.
+
+Freeze the second choice at the request. What did “Move now” promise? The game can acknowledge your input while the character is still locked in place. Showing the pending request and the time of release lets you distinguish that wait from a missed input. Switch prompts without advancing the clock, then try requesting at 540 ms or starting one centimeter farther out. Which change buys a step, and which costs one?

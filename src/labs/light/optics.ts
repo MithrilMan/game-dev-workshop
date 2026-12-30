@@ -16,6 +16,7 @@ import {
   pct,
   type Point,
 } from './kit'
+import { absorption } from './absorption'
 import { ocean } from './ocean'
 const mirrorBall = /* glsl */ `
 vec3 room(vec3 d,float side){
@@ -128,47 +129,6 @@ function glider({ root, a, b }: Study) {
   return 'Mirror separation ' + 2 * a + ' cm at the center'
 }
 
-function lens(s: Study) {
-  const { root, a, b } = s
-  const top = 1.23,
-    floor = top - b * 0.01
-  const sample = (x: number) => top + 0.001 * a * Math.sin(6 * x)
-  const trace = (x: number) => {
-    const t = Math.atan(0.006 * a * Math.cos(x * 6))
-    const out = t - Math.asin(Math.sin(t) / 1.33)
-    return x + Math.tan(out) * (sample(x) - floor)
-  }
-  const bins = 96,
-    counts = Array<number>(bins).fill(0)
-  for (let i = 0; i < 2200; i++) {
-    const end = trace(-2.95 + (5.9 * i) / 2199)
-    const bin = Math.floor(((end + 3) * bins) / 6)
-    if (bin >= 0 && bin < bins) counts[bin]++
-  }
-  for (let i = 0; i < 60; i++) {
-    const x = -2.95 + (5.9 * i) / 59
-    const p: Point = [x, sample(x), 0]
-    if (i) bar(root, [x - 5.9 / 59, sample(x - 5.9 / 59), 0], p, 0.014, mint)
-    bar(root, p, [trace(x), floor, 0], 0.007, sunGold)
-  }
-  const offset = floor - 0.11
-  const mean = counts.reduce((sum, n) => sum + n, 0) / bins
-  for (let i = 0; i < bins; i++) {
-    const power = counts[i] / mean
-    const tile = shape(
-      root,
-      new T.BoxGeometry(6 / bins, 1.48 + offset, 0.12),
-      ((i + 0.5) / bins - 0.5) * 6,
-      (offset - 1.48) / 2,
-      0,
-      mint,
-      false,
-    )
-    tile.material.color.setRGB(0.018 + 0.28 * power, 0.11 + 0.27 * power, 0.22 + 0.18 * power)
-  }
-  return 'Peak intensity ' + (Math.max(...counts) / mean).toFixed(1) + '× the mean'
-}
-
 export function optics(s: Study) {
   const { a, b, id } = s
   switch (id) {
@@ -233,18 +193,7 @@ export function optics(s: Study) {
       )
       return '18 secondary rays · spread up to ' + Math.round(Math.atan(a * 0.009) / rad) + '°'
     case 103:
-      panel(
-        s,
-        `
-   float d=st.x*a*.01;
-   vec3 energy=exp(-d*vec3(b*.025,.48,.12));
-   vec3 stripes=p.y>.45?vec3(1.,.07,.02):p.y<-.45?vec3(.07,.31,1.):vec3(.19,1.,.23);
-   float pattern=step(.49,fract(p.x*1.34+.25*p.y));
-   rgb=energy*mix(stripes,foam,pattern*.84);
-   rgb*=1.-.7*ridge(abs(p.y)-.45,.014);
-  `,
-      )
-      return 'Far edge · red ' + pct(Math.exp(-a * 0.00025 * b)) + ' · blue ' + pct(Math.exp(-a * 0.0012))
+      return absorption(s)
     case 104:
       panel(
         s,
@@ -260,8 +209,6 @@ export function optics(s: Study) {
   `,
       )
       return 'Direct light after 4 m · ' + pct(Math.exp(-a * 0.028))
-    case 105:
-      return lens(s)
     case 106:
       panel(
         s,

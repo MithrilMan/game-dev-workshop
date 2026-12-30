@@ -1,6 +1,14 @@
-export type Axis = readonly [label: string, min: number, max: number, initial: number, unit: string]
+export type Axis = readonly [
+  label: string,
+  min: number,
+  max: number,
+  initial: number,
+  unit: string,
+  choices?: readonly string[],
+]
 type Theme = 'forge' | 'relief' | 'island' | 'waves' | 'shadows' | 'ruins'
-type Experiment = { theme: Theme; controls: readonly [Axis, Axis]; observation: string; method: string }
+export type Cycle = { axis: 0 | 1; milliseconds: number; once?: boolean }
+type Experiment = { theme: Theme; controls: readonly [Axis, Axis]; observation: string; method: string; cycle?: Cycle }
 const orbit: Axis = ['View angle', -180, 180, 25, '°']
 const tilt: Axis = ['View tilt', 0, 89, 34, '°']
 const sun: Axis = ['Sun angle', -130, 130, 38, '°']
@@ -23,13 +31,13 @@ export const scenes: Record<number, Experiment> = {
     'Reduce the side count and watch the flat facets cross the highlight. Compare the outer edge with the wire cage.',
     'Flat shading exposes each face of a low-resolution mechanical part.',
   ),
-  26: scene(
-    'forge',
-    percent('Bevel width', 40),
-    orbit,
-    'Follow the bright lip on the right casing as its bevel grows. Its outer dimensions stay fixed.',
-    'The left housing has sharp edges. The right uses rounded geometry with the same base paint.',
-  ),
+  26: {
+    theme: 'forge',
+    controls: [percent('Bevel width', 40), orbit],
+    cycle: { axis: 1, milliseconds: 9000 },
+    observation: 'Press Play and watch the reflection along the top of the right case. Pause at a corner and reduce Bevel width to zero. What happens to the white streak?',
+    method: 'These cases have the same outer dimensions, paint, bolts and lights. Only the right one gets a rounded edge. Bevel width sets the radius as a percentage of the largest radius in this example. At 100% the radius is about 23% of the case width. The view control turns both models together under fixed lights.',
+  },
   27: scene(
     'forge',
     percent('Face weighting'),
@@ -51,13 +59,13 @@ export const scenes: Record<number, Experiment> = {
     'The colors on the left encode directions. Tilt the brass tile on the right almost edge-on. The embossed sun catches the light but the edge stays flat.',
     'A generated tangent-space normal map perturbs shading on a two-triangle plane.',
   ),
-  40: scene(
-    'relief',
-    percent('Bump scale'),
-    tilt,
-    'White on the left means high. Increase the strength on the right and compare the slopes beside the rays of the sun with their flat centers.',
-    'The shader estimates slope from a sampled height texture. The mesh remains flat.',
-  ),
+  40: {
+    theme: 'relief',
+    controls: [['Bump scale', -100, 100, 80, '%'], ['Tile tilt', 0, 89, 15, '°']],
+    cycle: { axis: 1, milliseconds: 3100, once: true },
+    observation: 'Slide Bump scale slowly through zero. What happens to the bright side of the outer ring? Press Play to tip the tile until you can barely see its face.',
+    method: 'On the left, white marks the highest parts of a sun stamped into a tile. The Three.js bump shader compares a height with two nearby samples. A negative scale reverses the slopes. The tile turns under fixed lights and keeps the same two triangles throughout.',
+  },
   41: scene(
     'relief',
     percent('Relief height'),

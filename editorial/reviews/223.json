@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The target wave separates frequency from damping. The car and road remain aligned through a kick, distinguishing an image shift from a translated viewpoint.",
+      "reason": "A fallen boulder looks as if it bounces until the reader checks the floor. The pillars give away the camera motion. Following the same diamond through a reversal introduces amplitude, frequency and decay before considering aim and an option to remove shake.",
       "version": 1,
-      "fingerprint": "1fcfc7058d5b5942e8c6666ad00b02b9a6d5f4de31cb24f254adc06c8bcba1e4",
-      "reviewed": "2026-12-29"
+      "fingerprint": "9a1370441ba6055c35e50c55bc11b708b075936ccebc61280c3b997973a9f476",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The white crosshair stays centered while the target moves. A cursor on the damped oscillation connects the initial offset and near-rest view to the same event.",
+      "reason": "The gold diamond follows the graph relative to fixed sights. Both endpoints align. At 200 ms the line passes through center, at 210 ms it is 1% down, and at 300 ms it is 4.9% down. Checked reversal and enlarged and mobile views against the 3D study.",
       "version": 2,
-      "fingerprint": "59375674d80e5e03885c28eea46d89ae8306a538140c9e5a6729fb33bca75b8a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "618133a9d434a949d85f1bbb7f9a3e31dc47eeb1863293f0102a21f780eec66f",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The time cursor lets the reader catch a zero crossing before the shake ends. At one second the horizontal disturbance settles back on the crosshair.",
+      "reason": "Five right-arrow steps from With shake move the timeline to alignment and another five move the pillars below center. Full Play, Stop and manual scrubbing work with and without shake. Diagram reset returns to 100 ms.",
       "version": 1,
-      "fingerprint": "114e7bee022762c2482687d13b881784131ab3cfee830f32ada47993a32a436a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6ed2191b5fa88210755c02d5085a41714d3afb24198941c52065fc44a5a99270",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Camera Shakes documents location, rotation and noise controls. The Fortnite camera shake effect explains the amplitude and frequency of a wave oscillator.",
+      "reason": "Epic documents location and rotation axes, amplitude and frequency, with a timed wave in the Fortnite guide. Xbox guideline 117 supports offering a zero setting. The timed vertical pulse here is an illustrative function.",
       "version": 1,
-      "fingerprint": "73d55daa359ff13f05d8ef8f8f0f7ac9ed99787d3b85807876051ca14db23ece",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0e12a5966a257532eb76fa84be7812b2adc1a2f894b16081279bcd718ad48f24",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Repeated edges on the foreground column and the impact ring are visible on mobile. This still suggests a displaced view and leaves the timing to the control.",
+      "reason": "The illustrated impact retains flying chips, window and pillars at 320 px. The alternative text describes that instant. The separate WebGL fallback shows both reference marks from the working study.",
       "version": 1,
-      "fingerprint": "0b81d909a54bced5268806ccd1568b8d7f962fef9411336aabe1870d2439263b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5d1fa9516b72b2b5151e3d2f46aa4255d2d07fbcc605f653e45dc15471d9ed54",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "The default tilted horizon straightens with zero impact and tilts farther at full strength. Advancing the hit reduces the reported envelope from 76% to 4.6%. The same crop transforms the road and car.",
+      "reason": "Measured both gold centers against stationary cyan bars in the rendered image. At 100 ms they move up about 8.2% of height, half strength about 4.2%, then at full strength 0% at 200 ms and 4.8% down at 300 ms. The orthographic room translates together and leaves the guides fixed. Start, end and zero shake are aligned.",
       "version": 2,
-      "fingerprint": "19784173ba6ca9f646dcff5c73a2b1296d869425eda73cb11e540398aebb0961",
-      "reviewed": "2026-12-29"
+      "fingerprint": "5a18183a9a7127f1b2dc82ee4307d5f4c9495abc11840b7d8ebb81742bb15ec8",
+      "reviewed": "2026-12-30"
     },
     "evolution": {
       "status": "verified",
@@ -53,16 +53,16 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At 2% the left tall lamp leans and the car tilts. At 90% both settle together with the same impact strength, consistent with one transformed picture.",
+      "reason": "Both presets show the boulder resting on the same tile and the same spray of chips at 100 ms. Only the vertical offset changes. Followed both answers past alignment to the negative swing and a smaller positive swing at 500 ms.",
       "version": 1,
-      "fingerprint": "f0062f44a1701d00a7ef85db2ade17dd905af69ecbeedf3ceb204da64c446bb5",
-      "reviewed": "2026-12-29"
+      "fingerprint": "8431f65a8f826d4120bad2d80eb679f601b66e958ad8ff8949db27fe0a8ef3ee",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The recovery reports 8% shake strength and the caption uses a lamp post against the frame edge to explain movement. Keyboard at 320 and 1440 px · Impact strength 0% to 100%, After impact 0% to 100%.",
+      "reason": "Keyboard stepping and the labeled still avoid requiring playback. Both light and dark views retain numeric offsets. Verified the saved camera, 500 ms diagram and a separate zero-shake timeline offline on the article and Studio, including 320 px and disabled WebGL.",
       "version": 1,
-      "fingerprint": "de0ab35a1f571ecf9082f0ab4f93667b4911c1500662a2f29d465d17ab48558f",
+      "fingerprint": "87beda01c488b2cd79defbf43d163276eab90b7f0a2fe3a50b36b896beb064db",
       "reviewed": "2026-12-30"
     }
   }

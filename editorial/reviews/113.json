@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Shadowing section on Contact Shadows describes additional per-light screen traces. Light Properties ties their reach to the short-range detail missing from the primary shadow.",
+      "reason": "Rechecked the 5.6 Shadowing page. Its Contact Shadows section describes per-light tracing in screen depth, which cannot supply offscreen blockers. Light Properties gives the length control and zero setting. Light a Scene gives placement context.",
       "version": 1,
-      "fingerprint": "ca1a7b42c436fd12502c685dd95647f66bc40364ca4b19f53d9cde3d86b28c1f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6bb405008bf6564506e6610eb1e51300d037c18672adb10dc3f1c1df1ac2d811",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",

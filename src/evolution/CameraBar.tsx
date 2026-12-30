@@ -151,7 +151,8 @@ export function CameraBar({
       },
       { ...opts, passive: false },
     )
-    el.focus({ preventScroll: true })
+    // Let keyboard users switch the named views and reveal the trace in sequence.
+    if (!document.activeElement?.closest('.evTrace')) el.focus({ preventScroll: true })
     return () => {
       stop()
       abort.abort()

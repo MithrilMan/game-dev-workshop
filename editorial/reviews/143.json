@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems 3 chapter 8 describes the PCSS blocker search, penumbra estimate and filtering. Epic’s Distance Field Soft Shadows connects source radius to contact softness. The study instead counts 64 lamp positions.",
+      "reason": "Revisited GPU Gems 3 chapter 8 for blocker search, penumbra estimation and filtering, and GPU Gems chapter 11 for PCF. Epic’s distance field example shows the edge near contact. Its virtual maps are another implementation, distinct from the 64 disk samples here.",
       "version": 1,
-      "fingerprint": "9b53924276f774ad6b1ea038b5f0f922891144300e5b6558a36ffee4769525b7",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a3c61ddbcc7a2831fad663e024a4b01326e1309c1a0c6c0117f31fc961818f5b",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",

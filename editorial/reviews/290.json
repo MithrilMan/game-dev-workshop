@@ -4,58 +4,58 @@
   "reviews": {
     "practice": {
       "status": "verified",
-      "reason": "At 680 ms the gain stayed at zero dB for both warning marks. At 480 ms the flat −12 dB section covered both. The deeper late-cut answer still misses the interval as explained in the feedback.",
+      "reason": "A and B use 12 dB at 680 and 480 ms respectively. The former misses both gold marks, the latter spans both. Checked both answer branches and the late 24 dB counterexample against the rendered tracks.",
       "version": 1,
-      "fingerprint": "f8613063cc445b8078d3f2880e1dbf2a9a65d1ab4163d7a2ab576e44c7cdf4d6",
+      "fingerprint": "ca9ebfb69f80ac53c2bb72d6170f02f19b8879b494851b278f004259a8b5a7c9",
       "reviewed": "2026-12-30"
     },
     "explanation": {
       "status": "verified",
-      "reason": "The opening now asks for an unaided count in the mix before the solo comparison. The chapter distinguishes the machinery bus from the master and places the entire 3,840-frame measurement window inside the early hold.",
+      "reason": "A missed roll at the gate leads to a blind count, a solo comparison and a reason to route the catches separately. The 520 ms test explains why the first click and the second get different help. A live microphone illustrates when the advance schedule is unavailable.",
       "version": 1,
-      "fingerprint": "ab55797a6bd6fbcaf578b4f5041043c36330b6049d6b9fa0e1dd78b1ed4f70d7",
+      "fingerprint": "b3ca647b684fa68a45b0ad7b8b3d430f587363f5730678027b3ed03fb4641f8c",
       "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At phone and desktop sizes and enlarged, the two gold marks stayed inside the same 500–580 ms band. A places the trough after both strikes. B places both on the −12 dB plateau. The live chart also shows the fixed slam.",
+      "reason": "At zero the meters coincide. As the cut passes 6.8 dB the latch overtakes the motor only in the second pair. At 24 dB the latch sits 17.2 dB above the motor there and 6.8 below in the master pair. Checked both readouts inline, enlarged and on a phone layout.",
       "version": 2,
-      "fingerprint": "7576592b691462748b2cc8a5b66fe80198f29a17858960a66e9508614580aeee",
+      "fingerprint": "8f8f27280d97809d4570415831d0f9f7737ea3df7e5c08a83543a6fd66d9a16c",
       "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The original ImageGen close-up keeps both lit brass catches distinct from the rotating drive even at 320 px. The caption separates their roles and the public credits identify the source.",
+      "reason": "The brass catches throwing sparks stay distinct from the spinning gears and raised gate on the 320 px opening. The new alternative text describes the visible machinery. The gate artwork is attributed in credits.txt.",
       "version": 1,
-      "fingerprint": "b15d9e98ca6bd6a06924e2cdfa2ac6a91e1881dde4a547dd0c93d819b0d02bb7",
+      "fingerprint": "09b71f5bce70a7ff4b955e850fe79ef4936b363ac0cbd82b9af23abef62104e7",
       "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Keyboard depth changes removed the fall, hold and recovery rows at zero and restored them at 24 dB. The saved 480 ms setup opened silently offline in both views. The hidden round included a no-click trial.",
+      "reason": "Keyboard solo, mute, replay, stop, volume, reset and blind trials worked offline in Studio and the article. The no-click trial concealed the chart. The saved 480 ms mix and independent illustration setting returned after hydration without starting playback.",
       "version": 1,
-      "fingerprint": "e43c85795d434585e9af783c1d30cda2553ffc12151f164b36acab58904fe9bc",
+      "fingerprint": "d18909917db7ed5771ff7270a67b9dd65ecfd00489df67834fdb8137fd4552b5",
       "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "The measured click-to-motor ratio rose from −6.79 to +5.21 dB while latch and impact buffers matched. The late 24 dB cut left the original ratio intact. At zero depth both mixes matched and the table showed constant gain. Both start limits were exercised.",
+      "reason": "Inspected the browser mixes and compared channels sample by sample at 48 kHz. The ratio rose from −6.79 to +5.21 dB while clicks and slam stayed identical. Both start limits, zero and 24 dB were exercised. At 520 ms the new event table showed 0 then −12 dB, consistent with the partial loss and the measured −3.00 dB ratio.",
       "version": 2,
-      "fingerprint": "e6e20f67c39d13c223029b6bd6628b9ee63ffac3b94afa6c779c2cb4175b39f3",
+      "fingerprint": "3ec83ce4f6feb376274510b5b6531400db0a2f8800e2bd69545dc708b137f210",
       "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic Sound Mixes describes ducking by class. W3C GainNode specifies per-sample multiplication and OfflineAudioContext provides a rendered buffer. The zero-depth null result and the exact envelope are properties of the local setup.",
+      "reason": "Checked the class modifier example at Epic, per-sample gain and offline rendering in the Web Audio recommendation, the Ableton compressor input discussion and complementary cues in Xbox guideline 103. The exact timing and levels come from the local gate tracks.",
       "version": 1,
-      "fingerprint": "7e6061d6294f4c69dc1c93641fd4ed70ac081e0c63b2cc80396b316633718762",
+      "fingerprint": "a0e2c40182068226ddfa4c99b938db641670af172d5cf249d7ef083512dfc90a",
       "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "At 320 and 1440 px the transport, solo choices, blind round and event table were keyboard reachable with reduced motion. The silent fallback reported the gain plateau. Physical listening comparisons on headphones and a small speaker remain open.",
+      "reason": "Checked the keyboard, silent start, event table, both themes, reduced motion and 320 px layout. With Web Audio disabled the timing and gain information remained available. Reviewed the rendered pair digitally. Separate listening trials on headphones and a small physical speaker are still outstanding.",
       "version": 1,
-      "fingerprint": "00fdec24b7b6f4614a465130dba9d1547db217fb81eaca8dca4f352fcc066430",
+      "fingerprint": "8358fcbb121a0c0c2bd9590ceb4a5fca67502f757f7c7796a3f2a7f869f58de5",
       "reviewed": "2026-12-30"
     }
   }

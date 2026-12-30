@@ -8,7 +8,15 @@ import sharp from 'sharp'
 export async function publishWorker(prefix: string, ids: number[]) {
   const core = [
     '/offline.html',
-    ...readdirSync('dist/audio').sort().map(f => '/audio/' + f),
+    ...readdirSync('dist/comparisons')
+      .filter((f) => f.endsWith('.webp') || f.endsWith('.bin'))
+      .sort()
+      .map((f) => '/comparisons/' + f),
+    '/eyeline/looks.webp',
+    '/eyeline/reveals.webp',
+    ...readdirSync('dist/audio')
+      .sort()
+      .map((f) => '/audio/' + f),
     '/mark.svg',
     '/mithril.webp',
     '/api/paths.json',
@@ -61,8 +69,9 @@ export async function publishWorker(prefix: string, ids: number[]) {
     const images = await Promise.all(
       batch.map((id) =>
         sharp('dist/studies/' + id + '.webp')
-          .resize({ width: 240, withoutEnlargement: true })
-          .webp({ quality: 55 })
+          // Preserve both faces in the two-shot opening illustration.
+          .resize({ width: id === 294 ? 900 : 240, withoutEnlargement: true })
+          .webp({ quality: id === 294 ? 84 : 55 })
           .toBuffer(),
       ),
     )

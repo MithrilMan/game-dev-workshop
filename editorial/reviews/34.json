@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A fixed incident direction and a moving observer locate the glossy peak in the drawing. The live plot shows outgoing directions together and compresses the radius. The explanation separates the diffuse response from the incoming cosine factor.",
+      "reason": "A digit hidden from one player on a red pool ball introduces two viewing directions. The tiny mirror and tilted paper separate directional reflection from incident irradiance before the return to scuffed paint and the limit of local reflection.",
       "version": 1,
-      "fingerprint": "8654ab768126f6ec2b48a634f106eaca47f7319207c05fd441b9c2b754812d67",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ff47cbfb369dac6a8f911ce00afbffe7f69c76ecf6b16b931597b7f7ff4e0385",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The eye sweeps from −80° to +80° under one fixed gold incident direction. The white intercept on the semicircle holds at 0.38, while the glossy response approaches its peak at +45°.",
+      "reason": "The fixed lamp sits 45° left of the normal. From −75° to +75° the matte response stays at 0.20. Glossy reads 0.20 overhead, 1.00 at +45° and 0.23 at +75°. Enlarged and phone views keep the eye clear of the white intercept at the peak.",
       "version": 2,
-      "fingerprint": "a117543dcfad776cf699bd6d2a7735033cc453fae91e907b5562a43d46fbc07c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a6e4d40525a1049733329b63ce52f4eff39c27699591a9022d14f10a18f020c4",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The eye and measured intercept move together on both lobes. Near the mirror direction the glossy value reads 0.98 at reset, then falls to 0.16 at the positive limit. The diffuse response remains constant.",
+      "reason": "Eye angle retraces the two response curves from either extreme and resets to +45°. Reloading the saved overhead view offline restored equal bars while the balls retained different finishes.",
       "version": 1,
-      "fingerprint": "6386d9a66bde3683f20aae284c76c83453be936b5f7008d4105ee800c01b8c02",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a2465d3cea41da70f760defa9720fad8b3c40c414346c1ba1ce28ffb57028e22",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL’s PBR theory distinguishes the directional reflectance function from the cosine term in the lighting integral. Blender’s Principled BSDF gives a material example with diffuse and specular components.",
+      "reason": "Read PBRT 4e §4.3.1 for the radiance to irradiance ratio and the distinction from transport between points. LearnOpenGL separates the incoming cosine from the BRDF and Blender documents Principled roughness. The exercise identifies its own Phong convention.",
       "version": 1,
-      "fingerprint": "2a3a4cd378560351f0fbe5948c9d88a3e9cd1bb726f0d9f90194c66db43b0285",
-      "reviewed": "2026-12-29"
+      "fingerprint": "499963d7542f8b6919c1c2d54f658be03eb118c1b9d25e3a88fc73523166e312",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The pin-sized white reflection on the left remains distinct from the soft red highlight on the right at phone width.",
+      "reason": "The credited red ball study shows a crisp white rectangle on the left against a soft patch on the right, distinguishable at 320 px. The separate fallback uses the actual live shader.",
       "version": 1,
-      "fingerprint": "f60d2602b0e7392ffa43e78e5a32de555758cbb5eaaf3f23dcca8bd79f319857",
-      "reviewed": "2026-12-27"
+      "fingerprint": "93a832a5475e3448a5abfc12c8a5f0f8fbd19e5e2970fbe4bb2fe53b377bb0d1",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "The gold ray and turquoise peak swap sides across the normal at ±62°. Roughening broadens the lobe and lowers its peak along the same mirror direction. The polar plot compresses a specular cosine power model.",
+      "reason": "In the modified Phong shader both highlights moved across the red balls from −62° to +62°. Right roughness at 0, 65 and 100% spread the patch through half angles of 3.8°, 18.8° and 23.5°, consistent with acos(0.5^(1/n)). The left stayed at 4.3°. Tested zoom, orbit and the still in both views without WebGL.",
       "version": 2,
-      "fingerprint": "a2c744c6d6d603ab3f1f09a6e187e2fa5718ee3f7899e7036dee549f3811f916",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8bc0dca41960f437e9054cc944d219b36302d244199dd7ae99b094119843258c",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "The lobe exponent falls from 40.8 to 1.9 while its axis remains at minus 36 degrees. The lobe spreads across the dashed normal, away from the unchanged gold incident ray.",
+      "reason": "Matching paint places equally sharp white glints at upper right. Scuffed paint changes only the second finish from 6 to 86%, widening and dimming that glint. Both answers explain why a larger shared lamp would change both. Checked exported values in the reader and Studio.",
       "version": 1,
-      "fingerprint": "c5a03c167895e4f32ac27be44765c84aaccc2b903df7da948702f714d3f62b94",
-      "reviewed": "2026-12-29"
+      "fingerprint": "80c8fb1aaf2dd017587ead228380d29bfad495d09c008f5dc35bdee74e50a6ca",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The caption distinguishes the surface normal from the reflection axis. The readout names the −36° axis and the broader lobe at exponent 1.9. Keyboard at 320 and 1440 px · Incident direction -62° to 62°, Roughness 0% to 100%.",
+      "reason": "Used keyboard presets, expansion, reset and numeric readings under reduced motion in both themes. Restored −62° and 80% offline in article and Studio. At 320 px the caption and recorded view preserve the location and spread of the spots without WebGL.",
       "version": 1,
-      "fingerprint": "3d8808d8f43a8a5f817053ebba92b892c5e2e2c9c83a620f45d215a768756882",
+      "fingerprint": "6a4fd38b0f04a2026e5ad8de8104d37b9fd22fcc11b9f28e3f4bec62d2ebad10",
       "reviewed": "2026-12-30"
     }
   }

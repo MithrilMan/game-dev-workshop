@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The swept-ball model explains the proxy, and the bench pose distinguishes limb grounding from crisp silhouette fidelity.",
+      "reason": "A guard crossing a doorway loses the boot contact cue. The chapter builds a capsule from a moving ball, tests a single point on the floor, then explains the unexpected extra obstruction when a fixed leg length lowers the hips. A sword and cloak illustrate what the simple shapes miss.",
       "version": 1,
-      "fingerprint": "45b9bb465b40f504ba48e3642f42a57aef4ae959b65e468dc9a96ce3fca5c3b4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "fbd68eb6c873012c38deec151cab3249f2693b5375919a93ba4f2faab9bcd575",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The feet stay on the ground as the capsule legs spread. A single merged patch becomes two separate shadows below them. The caption identifies the simplified footprint model.",
+      "reason": "A fixed floor dot loses 17 of 17 directions at 16 cm, 9 at 48 cm and 5 at 80 cm, confirmed independently against a rounded segment. The first pair clears between 27 and 28 cm. The bracket grows from 87 to 215 cm as the central shadow weakens. Checked enlarged and phone labels.",
       "version": 2,
-      "fingerprint": "9fe24dbd1d6c422de2e494b49c512a61a46228b4ed5d107a8ac81c7c81fe6bb0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "10cc3e2e1b4077a84c7aa321f7ead349f4f2eb8bc1a8ff24d62118196c47615d",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Capsule Shadows distinguishes direct and indirect character grounding. Its Quick Start shows how a separate Physics Asset supplies the simplified limb volumes.",
+      "reason": "Read Epic’s Capsule Shadows overview, setup guide and current feature page. They connect the capsules to skeletal bones, explain indirect lighting at a doorway and specify conventional shadow maps for direct capsule shadows. The directional sampling exercise is independent.",
       "version": 1,
-      "fingerprint": "a76737529da0b75d8f739a1ab119b0e859814897a9ff83c69fd588d2a1fe81e0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "98934703e68fd296870e66f8058b0f48f5c23034c91fea4e54b04ee9ae4a8fb3",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Capsules fit the limbs and torso, while the cloak remains outside the proxy. The feet and dark patch stay distinguishable at phone width.",
+      "reason": "The opening image visibly fits separate gold volumes to upper and lower limbs, leaving the trailing cloak uncovered. At 320 px the rounded ends, dark floor patch and boots remain distinct.",
       "version": 1,
-      "fingerprint": "6292a55cb8f3dd92e8e801923426ae9af77d166d781490ac2f84a4df44393fab",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6aed9f94f3c990acc33b7fb73d4e4a4546298694e87069d8865ea12972d28e4a",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Raising foot spacing from 16 to 68 px separates the dark patches beneath the feet. The movement follows the leg proxies and the caption limits it to approximate grounding.",
+      "reason": "Moving the light from −65° to +65° mirrors the upper shadow. Both contacts stay against the feet. At 168 cm separation the two extremes both block 69 directions, a useful case where the number alone hides the change. Restored a separate 18 cm offset and 39° lamp setting offline.",
       "version": 1,
-      "fingerprint": "d2f815a30d5e4297080d943650c08a8e69c0ef0bc75e7e70a6b1f7019a18cf9d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d86885b1d7588bf7d34df767ce9da1fd245631f5edc3c001c84c97eb2b35f06c",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "Spreading the feet separated the contact patches. Raising the arms weakened the shadow under the wrist guides while foot positions stayed fixed. The grounding mask samples limb segments and uses a wider torso footprint, omitting the head.",
+      "reason": "Tracked the fixed-length capsules and the floor from above. Center obstruction fell from 72/128 to 38/128 then rose to 50/128 with the lowest hips. An independent ray-to-segment distance check matched those counts and the 66/128 result at the widest stance and ±65°. Only five shapes contribute. The helmet is excluded.",
       "version": 2,
-      "fingerprint": "a887914fa7c15f82892cdfed07baefb17227b026c056a19d5015c3df18e1849a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "39ff8d4e210e0cae0e0170bede04b2fc22b5d55e1f9dfecef5f599d267ac5ecd",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "At a constant arm angle the merged shadow below the narrow stance separates into two local dark patches directly below the wide stance. The lower strip models leg and torso footprints without head detail.",
+      "reason": "Narrow and wide stance keep the lamp overhead. Two close dark centers separate under the feet while the floor between them brightens. Checked exported values in both readers and both answer explanations against the fixed dot.",
       "version": 1,
-      "fingerprint": "35fa75c6162ac0d72fa9b2092201e3277c236987e819ebb944a457677ed2df8e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "8beeb4e71c23c11260c0136fbfdc097fc987c90f7310c3bbd440c5554bbb210f",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The wide stance reports 212 cm separation with five proxies and describes the contact shadow splitting under the feet. Keyboard at 320 and 1440 px · Foot offset 18 cm to 106 cm, Arm elevation -65° to 65°.",
+      "reason": "With keyboard controls and reduced motion, checked numeric counts, orbit, enlargement and reset. The overhead view keeps both dark centers visible at 320 px. Restored lamp, foot offset and saved diagram in both themes and checked the captioned fallback in reader and Studio.",
       "version": 1,
-      "fingerprint": "f542fd62df9ad94071a4bc313468c269d01621e4ea3a7ab76ea6ea54845ba4e4",
+      "fingerprint": "87947735c8e520ace6f1eff68d2f631afcc4512c052eb1bf8e91ce274b2b7005",
       "reviewed": "2026-12-30"
     }
   }

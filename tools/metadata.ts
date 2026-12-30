@@ -1,11 +1,13 @@
+import { fields, fieldKey } from '../src/exercises/specs'
 import { readings } from '../src/readings'
 import { articleHash, articleTemple, special } from '../src/practice/modes'
-import { exercises } from '../src/practice/catalog'
+import { exercises, restaurantReadings } from '../src/practice/catalog'
 import { lessonFor, detailedStage } from '../src/learn/lessons'
 import { samples } from '../src/learn/samples'
 import { presetHash } from '../src/learn/presets'
-import type { Lesson } from '../src/learn/curriculum'
+import type { Lesson, Cue } from '../src/learn/curriculum'
 import { isolatedScene } from '../src/evolution/sequence'
+import { turnGuide } from '../src/evolution/reflection'
 import { gallery } from '../src/evolution/scenes'
 import { paths } from '../src/learning'
 import assert from 'node:assert/strict'
@@ -26,7 +28,8 @@ function experimentData(stage: Pick<Lesson, 'id' | 'cues'>, url: string, article
     key = article ? articleTemple(id) : findExperiment(id)
   const axes = sample?.axes ?? primaryStudy(id)?.controls
   const controls = axes
-    ? axes.map(([label, min, max, start, unit]) => ({
+    ? axes.map(([label, min, max, start, unit, choices]) => ({
+        choices,
         label,
         min,
         max,
@@ -116,11 +119,31 @@ export function exportCatalog(origin: string) {
     for (const [, min, max, initial] of study?.controls ?? [])
       assert.ok(min < max && min <= initial && initial <= max, t.title)
     const [reference, change, watch, question, correct, alternative, reason] = exercises[t.id]
-    const cues = t.id === 35 ? lessonFor(35).cues : [reference, change]
+    const cues: Cue[] = t.id === 35 ? [...lessonFor(35).cues] : [reference, change]
+    if (t.id === 294)
+      cues.push(
+        ['Look up at the sea serpent', [2, 1, 0]],
+        ['Look down at the key', [3, 2, 0]],
+        ['Look up before the key', [3, 1, 0]],
+      )
+    if (t.id === 237) cues.push(['Wrong input', [1, 1]], ['Match ACES', [1, 2]])
     const practice = experimentData({ id: t.id, cues }, origin + t.path, true)
     const entry = {
       practice: {
         ...practice,
+        ...(t.id === 294 && {
+          mode: 'storyboard',
+          opening: {
+            original: restaurantReadings[0],
+            flipped: restaurantReadings[1],
+            flipUrl: origin + t.path + '#reverse=1',
+          },
+          linkKey: 'cut',
+          steps: ['The sailor looks off screen', 'The camera cuts to the chosen subject'],
+          autoplay: false,
+          frames: { looks: site + '/eyeline/looks.webp', subjects: site + '/eyeline/reveals.webp' },
+          feedback: reason,
+        }),
         ...(study?.linkKey === 'audio' && {
           mode: 'audio',
           observation: watch,
@@ -133,7 +156,8 @@ export function exportCatalog(origin: string) {
       },
       study: study && {
         ...study,
-        controls: study.controls.map(([name, min, max, initial, unit]) => ({
+        controls: study.controls.map(([name, min, max, initial, unit, choices]) => ({
+          choices,
           name,
           min,
           max,
@@ -161,7 +185,7 @@ export function exportCatalog(origin: string) {
           })),
         },
       ...summary(t),
-      explanation: t.guide,
+      explanation: t.id === 294 ? t.guide + ' ' + restaurantReadings[0] : t.guide,
       sections: t.chapters,
       example: t.use,
       limitation: t.limit,
@@ -169,6 +193,11 @@ export function exportCatalog(origin: string) {
         compare: p.labels,
         observation: p.caption,
         adjust: p.control,
+      },
+      fieldStudy: fields[t.id] && {
+        ...fields[t.id],
+        linkKey: fieldKey(t.id),
+        url: origin + t.path + '#field-study',
       },
       lab: d && {
         observation: d.hint,
@@ -263,6 +292,7 @@ export function exportCatalog(origin: string) {
               method,
               task,
               compare: origin + isolatedScene(id),
+              guide: id === 96 ? turnGuide(origin, path) : undefined,
               referenceIds: layers.filter((l) => l.bit & support).map((l) => l.id),
               lesson: origin + t.path,
               json: origin + termJSON(t),

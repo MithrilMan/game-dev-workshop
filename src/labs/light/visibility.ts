@@ -15,7 +15,6 @@ import {
   type Point,
   arrow,
   arc,
-  guide,
 } from './kit'
 
 const ground = -1.21
@@ -89,7 +88,13 @@ function hemisphere({ id, a, b, root }: Study) {
   const o = new T.Vector3(0, ground, 0)
   const sum = new T.Vector3()
   floor(root)
-  ball(root, obs.clone().add(o).toArray(), r, slate)
+  const stone = ball(root, obs.clone().add(o).toArray(), r, slate)
+  if (!ambient) {
+    // Leave the average direction visible even if it runs inside the stone.
+    stone.material.transparent = true
+    stone.material.opacity = 0.72
+    stone.material.depthWrite = false
+  }
   let open = 0
   for (let i = 0; i < count; i++) {
     // Pair opposite azimuths so a clear hemisphere has exactly zero lateral bend.
@@ -114,14 +119,14 @@ function hemisphere({ id, a, b, root }: Study) {
     bar(root, o.toArray(), [0, ground + 2.55, 0], 0.017, paper)
     const bent = sum.normalize()
     arrow(root, o.toArray(), bent.clone().multiplyScalar(2.53).add(o).toArray(), sunGold)
+    const degrees = Math.round(Math.acos(Math.min(1, bent.y)) / rad)
+    const side = Math.abs(bent.x) < 1e-6 ? '' : bent.x > 0 ? ' right' : ' left'
+    const along = obs.dot(bent)
+    const blocked = along > 0 && obs.lengthSq() - along * along < r * r
     return (
-      'Bent ' +
-      Math.round(Math.acos(Math.min(1, bent.y)) / rad) +
-      '° from vertical · ' +
-      open +
-      ' / ' +
-      count +
-      ' clear rays'
+      open + ' of ' + count + ' clear · ' +
+      (degrees === 0 ? 'Upright' : degrees + '° tilt' + side) +
+      (blocked ? ' · Average hits stone' : ' · Average misses stone')
     )
   }
   return 'Blocked rays ' + (count - open) + ' / ' + count + ' · ' + pct(1 - open / count) + ' occlusion'
@@ -158,25 +163,6 @@ function overhang({ root, a, b }: Study) {
   return close + ' / 6 probes limited by surface clearance'
 }
 
-function cascades({ root, a, b }: Study) {
-  const parts = [0, a / 100, 0.72, 1],
-    colors = [mint, 0x87a5ff, sunGold]
-  const to = (d: number, u: number): Point => [(0.32 + 2.52 * d) * u, -1.31 + 2.62 * d, 0.18]
-  for (let i = 0; i < 3; i++) {
-    const near = parts[i],
-      far = parts[i + 1],
-      color = colors[i]
-    for (let n = 0; n <= b; n++) {
-      const k = n / b,
-        depth = near + (far - near) * k
-      bar(root, to(near, k * 2 - 1), to(far, k * 2 - 1), 0.006, color)
-      bar(root, to(depth, -1), to(depth, 1), n === 0 || n === b ? 0.024 : 0.006, color)
-    }
-    for (const sign of [-1, 1]) bar(root, to(near, sign), to(far, sign), 0.017, color)
-  }
-  shape(root, new T.ConeGeometry(0.18, 0.25, 3), 0, -1.46, 0, paper, false)
-  return (a / b).toFixed(2) + ' m per near depth cell · ' + ((72 - a) / b).toFixed(2) + ' m per middle cell'
-}
 function cast(s: Study) {
   const { id, a, b, root } = s,
     soft = id === 143
@@ -308,52 +294,6 @@ function march({ root, a, b }: Study) {
     (distance >= max ? 'Lamp reached' : i === 48 ? 'Step budget exhausted' : 'Blocked') + ' · ' + i + ' steps'
   )
 }
-function capsule(s: Study) {
-  const { a, b, root } = s
-  const x = a * 0.01,
-    theta = b * rad
-  panel(
-    s,
-    `
-   if(p.y<-.76){
-    vec2 q=vec2(p.x,(p.y+1.13)*2.35);
-    // Use one torso footprint and distributed samples down the arms and legs.
-    float shadow=.34*exp(-sq(length(q)/.61));
-    for(int i=-1;i<=1;i+=2){
-     float signX=float(i);
-     float angle=radians(b);
-     for(int j=0;j<14;j++){
-      float t=float(j)/13.;
-      float r=.17+.36*t;
-      float d=distance(q,vec2(signX*mix(a*.01,.19,t),0.));
-      shadow+=.102*exp(-sq(d/r))/(1.+1.8*t);
-      float arm=signX*(.43+.75*t*cos(angle));
-      float height=1.64+.75*t*sin(angle);
-      shadow+=.12*exp(-sq(distance(q,vec2(arm,.03))/(.12+.205*height)))/sq(height);
-     }
-    }
-    rgb=vec3(.14,.28,.36)*(1.-min(.94,shadow));
-   }
-  `,
-  )
-  const limb = (p: Point, q: Point, r: number, c: number) => {
-    bar(root, p, q, r, c, true)
-    ball(root, p, r, c)
-    ball(root, q, r, c)
-  }
-  for (const sign of [-1, 1]) {
-    const foot: Point = [sign * x, -1.08, 0.24]
-    limb([sign * 0.19, -0.17, 0.23], foot, 0.133, slate)
-    const wrist = sign * (0.43 + 0.75 * Math.cos(theta)),
-      level = 0.56 + 0.75 * Math.sin(theta)
-    limb([sign * 0.43, 0.56, 0.27], [wrist, level, 0.27], 0.11, mint)
-    guide(root, [wrist, level, 0.12], [wrist, -1.11, 0.12], mint)
-  }
-  limb([0, -0.12, 0.24], [0, 0.54, 0.24], 0.31, 0xb27550)
-  ball(root, [0, 1.07, 0.27], 0.29, sunGold)
-  return 'Foot spacing ' + 2 * a + ' cm · five proxy capsules'
-}
-
 export function visibility(s: Study) {
   switch (s.id) {
     case 134:
@@ -385,14 +325,12 @@ export function visibility(s: Study) {
   `,
       )
       return 'Nominal groove width ' + s.a + ' mm'
-    case 141:
-      return cascades(s)
     case 143:
     case 146:
       return cast(s)
     case 144:
       return march(s)
     default:
-      return capsule(s)
+      throw Error('Missing visibility study')
   }
 }

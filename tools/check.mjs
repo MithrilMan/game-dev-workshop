@@ -121,7 +121,7 @@ for (const { path } of [
         data.sections.length === data.coverage.sections,
       path,
     )
-    if (html.includes('class="lab"')) labs.push(path)
+    if (data.lab) labs.push(path)
   }
   for (const [, href] of html.matchAll(/(?:href|src)="(\/[^"]*)"/g)) {
     const url = href.split(/[?#]/)[0]
@@ -339,6 +339,11 @@ try {
   for (const path of labs) {
     await go(path)
     await button('Effect lab').click()
+    if ((await p.locator('#field-study').count()) && !(await p.locator('figure.lab').count())) {
+      await p.locator('#field-study button:enabled').first().waitFor()
+      assert.equal(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, path)
+      continue
+    }
     const control = p.locator('.lab .control input').first()
     await control.focus()
     await key('Home')

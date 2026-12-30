@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The two rows connect the iris outline to defocus. A portrait against foliage then distinguishes outline from brightness within each highlight.",
+      "reason": "A faceted jewel and the lamps behind it motivate the opening, how a ray crosses the axis and why a triangle reveals the reversal. Checked 1/4 − 1/6 and 1/6 − 1/12 both equal 1/12. The second experiment holds diameter fixed while changing rim brightness.",
       "version": 1,
-      "fingerprint": "941d74ad34f489615c89322bc73b224ab073f6f520adad98a54e95b8725ddffc",
-      "reviewed": "2026-12-29"
+      "fingerprint": "5ea73cf7150885b0a8ea06335285b1ef3f64559b54d8bd35039a953a3a7cb389",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The aperture and three defocused lamps share the same blade count. Five and seven blades produce matching pentagons and heptagons alongside the circular reference.",
+      "reason": "Tracked the overlapping lamps above the unchanged gemstone. The two illustrations matched at zero rim emphasis. At 50% the disks were uniform and at 100% their rims were brighter than their centers. Inspected enlargement and narrow stacking.",
       "version": 2,
-      "fingerprint": "12e493d8b5266b9dee87aced3493eb1f4d78635797329afbf326b4a1bf534db3",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9811cf6de093c6a185c157ed208a9b2554369f260b0cfada1d441c4c95b9b94e",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The sharp jewel contrasts with overlapping golden polygons. The revised caption and lesson no longer imply that every highlight has six sides.",
+      "reason": "The turquoise facets and sharp lower edge contrast with the broad, nearly polygonal amber highlights above them. This distinction remains clear at 320 px. No blade count is inferred from the illustration.",
       "version": 1,
-      "fingerprint": "ae7f0ca3344e78f85de700185ba7bb0425d899e32c9365233a29b90fadd70c4e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4d6fe62f9b1d5561c9d7f88545927b0b4bc9d1f0d21b69d6e7196f14ff6ae8e4",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Blade count advances an integer at a time. Counting the edges of one lamp against the opening works from the triangle to the nearly circular nine-sided aperture.",
+      "reason": "Swept emphasis in both directions. The amber background changed while the jewel edges and the eight lamp centers and radii stayed fixed. Reset returned to the soft reference and 95% rim comparison.",
       "version": 1,
-      "fingerprint": "911a9bcd9213b758623da661c53eba568bd8ecb275ed87893ab8129e16c5c309",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ae82d7164c5ac14e8e20749ed5ecc92a5279cc69e397c7f6a544b3e8735bc6d6",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s post-process overview explains defocus. The diaphragm and blade discussion in Cinematic Depth of Field grounds the aperture shape comparison.",
+      "reason": "Epic documents blades, curvature and focus separately. Ciechanowski shows a sensor slicing the light cone on either side of focus. RenderMan distinguishes highlight shape from the brightness distribution inside a disk. Three blades are a geometric demonstration, outside the stated Unreal control range.",
       "version": 1,
-      "fingerprint": "bb754a683a673364751be5829a0d959964fa6386067f65d7c3f8195ed50e2b5c",
-      "reviewed": "2026-12-29"
+      "fingerprint": "86b4e2e05f7434f9f4b1b3081e8685821727bb8c15ba1c83dd44ce5261c20cb7",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
-      "reason": "Moving focus from 4 to 12 meters exchanged blue and amber footprints. At constant aperture three blades made triangles and twelve made nearly round disks. Closing the aperture returned both rows to points. The test lights are placed in camera space.",
+      "reason": "With three blades and focus at 6 m, the two rows had equal-size triangles pointing opposite ways. Five and six sides exposed the difference between odd and even openings. Focus at 4 and 12 m switched which row shrank to dots. Zero aperture left six points. Compared the 32-sample backdrop to the separate camera-space lamp signal.",
       "version": 2,
-      "fingerprint": "cb8ad0a8a89faa6f51046a58db346e8a38b536e95fe5bc543da6196732e89d21",
-      "reviewed": "2026-12-27"
+      "fingerprint": "bec71a298d1725257a3d08b3bbae6a9af8f8d6a564c8b02cac054d385a40d435",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 4 m focus three blue triangles become nearly circular twelve-sided shapes. The lower amber points remain small in both isolated views.",
+      "reason": "At 4 m focus and aperture 90%, three and twelve blades change only the outline of each upper highlight while the lower row stays sharp. Both answers were exercised and the transfer to 12 m checked by moving focus.",
       "version": 1,
-      "fingerprint": "22ba421829c18832b723177fc8194a85b6ed5ab1b63bb421d874fbb344d7b5f3",
-      "reviewed": "2026-12-29"
+      "fingerprint": "3ffb9d12948b26b3dda33e57d76f804cbdd2d19c25d61807254a99e27f8ea35a",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At four meters the lower lights stay pinpoints. The description links three versus twelve blades to the polygon on the upper lights. Keyboard at 320 and 1440 px · Focus distance 4 m to 12 m, Aperture 0% to 100%, Blades 3 to 12.",
+      "reason": "Checked the changing Isolate description against the visible lights at 6 m, 12 m and zero aperture. At 320 px both rows clear the label and zoom buttons even at maximum aperture. Tested keyboard, pointer split, reset, orbit, enlargement, two themes, offline article, both Studio links and disabled WebGL.",
       "version": 1,
-      "fingerprint": "57d3311a89a67320f8039c1f823a075a15fe26ad7bfb73beedd7c58584f9ffc9",
+      "fingerprint": "bdf8ad638fec381153e9258f568159551683631ecf795374f09df52408eb71c9",
       "reviewed": "2026-12-30"
     }
   }

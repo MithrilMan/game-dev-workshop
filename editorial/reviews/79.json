@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's Foliage Types explicitly distinguishes batched static mesh instances from actors. The culling discussion covers cluster visibility, supporting the trade between fewer submissions and coarse rejection.",
+      "reason": "Foliage Mode still documents grouped static mesh instances and cluster culling, including abrupt disappearance at the distance limit. Read the Draw Calls section of Epic’s rendering guidelines and checked the separate grass and SpeedTree material for the plant geometry context.",
       "version": 1,
-      "fingerprint": "d1565054b4685ad0679cdbfde3d53d5cdc341c7f36cfb9b79a1f355328e7316d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5c3f39cca2959d2193555765de19e6f7444f19d2947487a2ee5ecdf83bcf0539",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",

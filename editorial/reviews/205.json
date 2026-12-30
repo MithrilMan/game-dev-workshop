@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The ridge exercise isolates contrast loss from focus blur. Planning the silhouette of a distant destination shows how atmospheric color can alter navigation.",
+      "reason": "The dark doorway gives the reader a reason to ask where extra light comes from. Verified the three successive halves and the distinction between illumination of the air and loss from the stone. The return walk explains why painting a permanently pale distant mountain would fail.",
       "version": 1,
-      "fingerprint": "6b2c4b1b1612d006d4197c234ed9f8d3337003b83ae6c1951653b5dea591f26a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3fafd0bcdc5d7c6ce7f4b8939dc9b17762295dc1053d8b2c83b3cb230b0fdda8",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The distant tower loses contrast against the sky faster than the foreground trees. Its sharp outline distinguishes a change in atmospheric color from lost focus.",
+      "reason": "The two doorways match in clear air. At half loss per ten meters the near opening retains 50% of its light difference and the smaller one 12.5%. The crenellations stay sharp. At complete loss both dissolve into the same peach background. Inspected enlargement and stacked phone panels.",
       "version": 2,
-      "fingerprint": "2a329067a39e7bc5924c34dccf1a2595473f81e6c494503d15a9d6c3b56dbd12",
-      "reviewed": "2026-12-27"
+      "fingerprint": "295a26a47ca856f3f005abd67df7955e68b422e74c11178c5cefb3c80fb5e03a",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Dark foreground crystals and the near tower give way to progressively paler lavender silhouettes behind the bridge. The ridges stay separable. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "reason": "The dark foreground cliff, gold arches and pink succession of ridges in the Workshop illustration remain recognizable at 320 px. The text uses the shadows and the lights to establish a route through the painting.",
       "version": 1,
-      "fingerprint": "2eb01f86ee782a8a785208bdbb4e51e271ee4d1a56e3fce541de8c183c69e252",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f606c2a0cb3e38849523baa9c6c836fc4417a6de0ee7b93e75cd163b3dd62115",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing haze washes out the distant ridge before the near trees. Watching a single tower edge isolates distance-dependent contrast loss in this layered scene.",
+      "reason": "Moved the ten-meter loss through zero and full loss and reversed it. Reset recovered 50%. The offline link at 49% restored a near reading of 51% and a far reading of 13.3%. The unaltered left tower pair gives a fixed comparison.",
       "version": 1,
-      "fingerprint": "3170c4fb770551de455c86a53f5bf40bf3955067613cf5733ed59e081d2a3aa5",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c079bdd164362959a932ad0f00a38f46a0e8bd4d3a7730d20be461678044be6f",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems 2 chapter 16 explains scattering along the view path. Epic’s aerial perspective and height fog controls give practical context for distance-dependent color and contrast changes.",
+      "reason": "Read GPU Gems 2 §16.2.4 on sunlight redirected toward the viewer, Epic’s aerial perspective view distance scale and its height fog falloff description. The fixed tint and short ten-meter half-distance are teaching choices.",
       "version": 1,
-      "fingerprint": "73336a3f84ab72e231a1d828c794512b9b23e5a253fb5b3f786ad6e77ccdcdc4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "495540609ba0b6c9843dc36a3c033fba49be5f5ba14a5150586ed4282d9773d2",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
-      "reason": "At zero falloff the distant arch faded toward blue more than the nearby blade. Removing density restored the paving. Maximum density nearly erased the entire scene. This is path attenuation with a fixed sky color.",
+      "reason": "Chrome WebGL 2 with software rendering. At 0.1 per meter the sword is pale and distant pines darker in Isolate. Zero density gives white throughout. Maximum density nearly removes the sword in Scene. Moving layer height alone has no effect until falloff increases. Tested camera, divider, expanded view, reset, offline Studio and unavailable WebGL.",
       "version": 2,
-      "fingerprint": "6cdbfec057d6c2f2a57ae6453f3c77bd74004ed878b7440f8b0683b44db9ef9e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f4bc9ee0707ec8baa5896b27620304e9295bc465bff9adcf42c7ecbc0bfcf751",
+      "reviewed": "2026-12-30"
     },
     "evolution": {
       "status": "verified",
@@ -53,16 +53,16 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "With falloff at zero the arch loses internal contrast and even the near steps become pale. The haze depends on distance without introducing a height gradient.",
+      "reason": "At one camera and zero falloff, changing density from 0 to 0.025 per meter weakens the dark shapes between pines while ribbon folds are still distinct. Reproduced both presets from the article and Studio. Both answers explain why approaching a snowy branch restores contrast.",
       "version": 1,
-      "fingerprint": "76265fa26d58af34e1626cc81d90e930c93ad7c1a1e86e1f23c5d106e5504542",
-      "reviewed": "2026-12-29"
+      "fingerprint": "4b9fb7be81e2a007d2d27ede464e3b4f58b658fa2b673f6be8142623b191185b",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Density rose from zero at zero falloff. The description contrasts the far arch and near plinth in air of uniform density. Keyboard at 320 and 1440 px · Density 0 /m to 0.45 /m, Layer height -2 m to 5 m, Falloff 0 /m to 2 /m.",
+      "reason": "In both themes at 320 and 1500 CSS pixels checked keyboard presets and answers, diagram focus, reset, divider by keyboard and pointer, and the camera with reduced motion. A saved 60% comparison survived offline reload. With WebGL disabled the picture is labeled and the two-tower diagram still responds.",
       "version": 1,
-      "fingerprint": "c50656349e8d76824a1b922452b546ced1dd4623f1974d2a0a6c319d6b45946c",
+      "fingerprint": "73e4937cfba4d14c9a246aa2b19041dcc131f9547d5fc34ec0e4e302adc58989",
       "reviewed": "2026-12-30"
     }
   }

@@ -39,9 +39,9 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "Stage 8 separates colors along the outer sign borders. Removing it preserves curvature but reduces the fringes. The filter shifts red and blue relative to green.",
+      "reason": "The last recorded stage and the isolated view separate edge colors at the upper poster borders. Removing only fringing keeps the warped edges and loses the fine red and cyan outlines. The brief has no supporting layer. This models lateral channel displacement.",
       "version": 1,
-      "fingerprint": "c085ed6c1da606a22ebf0a3db17bd86b5e5b6239402030905b14373e62732e39",
+      "fingerprint": "d64ca3408b3f058e9758f72011fa193d0164c9bb599d393a8958fb0d4c88c8c9",
       "reviewed": "2026-12-30"
     },
     "practice": {

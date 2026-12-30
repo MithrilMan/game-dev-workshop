@@ -215,11 +215,15 @@ export const neon: SetPiece = {
  ray.xz+=rough*vec2(noise(p.xz*32.)-.5,noise(p.zx*27.)-.5)*.24;
  vec3 refl=vec3(.065,.04,.12);
  float s=.12;
+ // Encode the actual exit and number of probes in the unused post-pass alpha byte.
+ // Bits 0–5 count attempts. The high bits identify a hit, frame exit or step limit.
+ diagnostic=(128.+38.)/255.;
  for(int i=0;i<38;i++){
  vec3 cur=p+s*ray;vec2 hit=projectUV(cur);
- if(any(greaterThan(abs(hit-.5),vec2(.5))))break;
+ if(any(greaterThan(abs(hit-.5),vec2(.5)))){diagnostic=(65.+float(i))/255.;break;}
  vec3 front=at(hit);
  if(length(cur-eye)>length(front-eye)&&front.y>.04){
+ diagnostic=(1.+float(i))/255.;
  vec2 spread=vec2(.011,.019)*rough;
  refl=(texture2D(image,hit).rgb*2.+texture2D(image,hit+spread).rgb+texture2D(image,hit-spread).rgb)*.25;break;
  }

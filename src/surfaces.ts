@@ -19,7 +19,8 @@ export const surfaces: Record<number, { label: string; observation: string; meth
   },
   53: {
     label: 'Anisotropy',
-    observation: 'Watch the highlights stretch along a preferred direction on the brushed surface.',
+    observation: 'Use the small marks around the rim like a clock. Turn Light angle and follow the glow on the right through the center of the dial. What happens on the opposite side?',
+    method: 'Both dials have the same shallow curve and the same painted rings. A single moving light shines on them against a soft blue fill. On the right, the Three.js material can spread the reflection more across the rings than along them. The shader models many tiny grooves together.',
   },
   54: {
     label: 'Clear coat',

@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Separates visibility magnitude from direction and uses a rotating sky to explain why an open direction is independent of the light source.",
+      "reason": "The coin on the dome separates surface orientation from visibility. The umbrella and knot explain equal direction weights. Centering the stone exposes an obstructed mean. Shrinking it to 16 cm distinguishes the sampling gap from the loss of information in a single average.",
       "version": 1,
-      "fingerprint": "7b4d107e3ecb4d416cef0b9441bd0f20b72efd979f625e8f18eef4706b57e5ac",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e53ec047dbfc7dc85e022be4579090d1260f28c7bb53f4b0b8bda6ca41ee7d80",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both arrows start vertical when the wall is out of range. Bringing it near removes the rightmost directions, so only the average of open directions tilts left.",
+      "reason": "Six rays reach each sky and three stop on the wall. Both arrows point 30 degrees from vertical in opposite directions. The stone colors trade places at opposite sky settings and match halfway. Checked reversal, reset, enlarged and saved phone states.",
       "version": 2,
-      "fingerprint": "a367dcac1cd8271fea0ffc62e5b84316d02fff8bcacb7e00740fd1c35cc433a6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "bb375a56246aeca875bfb64403f7be55f676ef89751362fb65b2be37aa2d1370",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems chapter 17 separates the accessible fraction from the average unoccluded direction. Epic’s DFAO section describes using that bent normal for diffuse sky illumination.",
+      "reason": "GPU Gems chapter 17 explicitly describes the accessible fraction, average visible direction and the risk of that direction being occluded. Epic explains diffuse skylight use and Intel documents its optional directional component. The 78 equal samples are local.",
       "version": 1,
-      "fingerprint": "36c92ee112c45f18e8f8db98fc136cb8bf08186228121c9df767880e61846f92",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1ddf22be18574a9816c7dab6c2fcd9a82423d3b9ce44aeb01ab818f7115c8688",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The two arrows share an origin at the dome crown and diverge visibly at 320 px. The cliff clearly occupies one side.",
+      "reason": "The dome crown, white upright reference, orange arrow and cliff are distinct even at phone width. The opening describes the orientation and the alternative text locates both arrows on the credited image.",
       "version": 1,
-      "fingerprint": "aa9952e38622e8e4f43f4cc1118eba4e8b866d88e4497db6e5d447fb30e75ade",
-      "reviewed": "2026-12-27"
+      "fingerprint": "87cde4b560fecddab3a22bf1898fb36358abcd6d597f27899e43b0fca65a0552",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The displayed gap falls from 76 to 8 px as proximity increases. Losing right-hand directions pulls the average left while the geometric normal stays upright on the same flat floor.",
+      "reason": "The keyboard sweep changed both the signed direction and open count while preserving the ground. The translucent blocker left the overhead arrow traceable. Independent sky controls exchanged the two sample colors without altering the visibility geometry.",
       "version": 1,
-      "fingerprint": "9d05e4c0cbd7122e59eb829c12a115f9ac3acd397bc78c46aa7879d45f8f5099",
-      "reviewed": "2026-12-27"
+      "fingerprint": "de828c47f7930446ca34b8e8a3fcd9ddcf3eb2364da2d53d8fb18a50fbd28f93",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "With an 86 cm radius, moving the blocker between −75 and +75 cm reversed the 15° bend. Centering the blocker returned the arrow to vertical even with 22 blocked rays. The normalized direction summarizes the openings, independently of their count.",
+      "reason": "At ±170 cm the stone left 70 rays clear and the tilt mirrored at 10°. At zero position the separate intersection test reported a blocked vertical average with 56 clear directions. Shrinking the centered stone left all 78 sampled rays clear but the average still intersected it. Rotating the view revealed near and far rays.",
       "version": 2,
-      "fingerprint": "776f690cd2a8dee9d9b1e16044dbd7cd9cb85e0cf6cb36f6bd326e3b1ce96aad",
-      "reviewed": "2026-12-27"
+      "fingerprint": "48bf096163941c17884bbd0e625dc068ad00d3cd9c0cea64d85f4c8fc23fafdc",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "With the same 86 cm blocker mirrored, the gold arrow leans 15° in opposite directions and both counters show 63 of 78 rays clear. The vertical normal stays fixed.",
+      "reason": "Both placements at ±75 cm with 86 cm radius gave 63 clear rays and a 15° tilt. The direction reversed while the white upright reference stayed fixed. Both answer branches explain why an unchanged count cannot identify the open side.",
       "version": 1,
-      "fingerprint": "2ca7accce3d3adcd2043d612e40677dd18f21fb041096087736ad059b5db6cf0",
-      "reviewed": "2026-12-29"
+      "fingerprint": "f4cd67fea0c68afdacc91cf5a73bd5f589a96733afc2de89e690d235c0b07c72",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The mirrored blocker is paired with a vertical reference. The result names a 15° bend and 63 clear rays out of 78. Keyboard at 320 and 1440 px · Blocker X -170 cm to 170 cm, Blocker radius 16 cm to 86 cm.",
+      "reason": "The result spells out left or right tilt, count and the independent collision test. Verified keyboard movement, reset, reduced motion and both themes, plus offline article and Studio at 1500, 390 and 320 px. WebGL disabled left the labeled stone and sky comparison active.",
       "version": 1,
-      "fingerprint": "c7981996d6a4d5dac13393accd7ebb3326dbc23006de2df0d27b903754bfdcf8",
+      "fingerprint": "8b8f9ecda7b7a8ead255a4d4c4d30335bbfd1ca5fad5e02e48f4254db8844906",
       "reviewed": "2026-12-30"
     }
   }

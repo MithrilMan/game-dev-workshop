@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Motion Matching schema separates trajectory and pose channels. The Game Animation Sample documents the captured traversal library. The five-candidate foot penalty is specific to this example.",
+      "reason": "Epic’s Motion Matching Node describes the search interval independently of blending. The same source still documents trajectory channels here. Candidate costs and bias remain local examples.",
       "version": 1,
-      "fingerprint": "86a8b32a180e1b27bcf304c82bcab6216512bb807f6cf3a7584a5d5eb3b14934",
-      "reviewed": "2026-12-29"
+      "fingerprint": "72c19014d7a32327d52ae36fc1953bca1f4d079a40a4e706c0b403308392b689",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",

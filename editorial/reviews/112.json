@@ -4,52 +4,52 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The lesson separates live camera-depth sampling, the isolated mask and the two pre-rendered radii in Effect lab. The pedestal joint and moving sun distinguish local occlusion from directional shadows.",
+      "reason": "The fingertip test motivates the ant’s view of the floor. A uniform sky and a ball with no bounce lead to a projected disk. Checked the quarter-area calculation at a gap of one radius and the distinction between local visibility, moving lamp shadows and a screen-space approximation.",
       "version": 1,
-      "fingerprint": "542649d25143837503a2ab8c76fb2a7c7e235616dad2ae6c6f974d1d9ebb0b18",
-      "reviewed": "2026-12-29"
+      "fingerprint": "581dd46a2da81dd48b0d5bc32c858a6d2404d1359adfc8e99be36b9b34ae7196",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The floor strip darkens as orange squares replace open endpoints. At full proximity seven rays hit the pillar and the eight clear paths give 53% open under the equal-weight slice model.",
+      "reason": "The fixed floor point sees no sky at contact, 75% of the projected area at a 25 cm gap and about 89% at 50 cm. Checked the disk and fading contact patch together at the endpoints, on return, in the enlarged view and on a phone. Ball shading itself is illustrative.",
       "version": 2,
-      "fingerprint": "ee53960727dd18e6af55cf561a640ea07ba4130d85a4d36fc67ef7d4ab9aa475",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c873fde9ceedee017484db5e990b378abdb2e73cf4b8adcf093287f2e2c581c3",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The step junctions and contact patch beneath the sphere remain visible on a phone. The caption separates this generated image from the interactive render.",
+      "reason": "The small dark patch under the ball and softer strip at the back of each stair remain visible at 320 px. This Workshop ImageGen painting motivates two observations and is labeled as an illustration in the fallback.",
       "version": 1,
-      "fingerprint": "cdc7578bbc478e44c32ddcd73480a020da8e106484e3fea8dc298327ae3000b0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "247d597f748af0a9851da9981eec2fa1f7cc6564b5e2593466919790a31d018d",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The count of open paths falls as the pillar approaches. Increasing AO strength deepens contact around the pedestal on the enabled side of the image comparison. The ray sketch is a slice with equal weights.",
+      "reason": "The gap control restores the 25 cm example after both extremes. The independent Effect lab compares original Cycles images. At full strength the 150 cm render broadens the shading near the side pillars relative to 36 cm. Checked its split, strength, expansion, reset and offline phone view.",
       "version": 1,
-      "fingerprint": "e5d264e8b4b8a7efcff1811e866028095c365e60597545fe2dcfbf865d65e7f8",
-      "reviewed": "2026-12-27"
+      "fingerprint": "07bd889b33fae2a4411c396c082381ecda3f34a7581386b1869881aeab368e0e",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems chapter 17 describes accessibility. LearnOpenGL’s SSAO uses projected samples and a radius. Blender’s Ambient Occlusion node defines Distance and Samples for the separate ray-based renders.",
+      "reason": "PBRT §4.2 Fig. 4.6 supplies the projected disk construction. GPU Gems 17 discusses accessibility. LearnOpenGL treats depth samples and radius. Blender’s 4.5 manual defines the AO ray distance and sample count. Verified Sina Sinaie’s Blender tutorial title and channel via YouTube metadata.",
       "version": 1,
-      "fingerprint": "3ff5a4e8a0561e22b4c8e438dd549d2456c3c07bf3de5ee30e09a5775c91ec2c",
-      "reviewed": "2026-12-29"
+      "fingerprint": "f44406e83c1b365fffe9e1e8ee6ccf18bf9cd58f0c358ccdb29d3c28b0de6fb9",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At strength zero the isolated mask described a white joint. At strength three the accessible canvas description locates darkening where pedestal meets paving, with 20 samples and a 0.65 m radius. Keyboard at 320 and 1440 px · Sample radius 0.05 m to 2 m, Strength 0× to 4×, Samples 4 to 32.",
+      "reason": "Keyboard-operated the ball, two scene setups, both checks, camera, divider, enlarged view and Effect lab. At 320 and 1500 px the offline link restored the 60% comparison and 24.5 cm gap. Confirmed light and dark views with reduced motion and a usable diagram when WebGL was disabled.",
       "version": 1,
-      "fingerprint": "7db6d2ab769bf14433a3f601e5f8f97e156535dc7e3e9b2c126426405a61c03d",
+      "fingerprint": "07e00783cd4e8da6595b60340461a7206c2712971c2a9e3534b8a9b2ebcfcc7e",
       "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
-      "reason": "At fixed view the stone rings and the seam where the pedestal meets the paving darkened as strength rose. At zero the isolated mask went white. The pass applies screen-space visibility to the combined image, including direct light.",
+      "reason": "Chrome WebGL 2 with software rendering. The isolated mask goes solid white at zero strength. At 4 samples the paving is mottled and at 32 the rim is smoother. At fixed strength 2 m reaches farther into the paving than 0.05 m. Checked the live divider, moving camera, enlarged scene, Studio and the labeled still with WebGL disabled. The shader multiplies combined light.",
       "version": 2,
-      "fingerprint": "ba3ab7e8a59d45c57beb1a321d09fd58c4ef9fa4c8a4caae7546c557386cf53a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "aabb525ff212c7477a3febe2ca144514216ceca1502f4a4df252f281e28ea7f1",
+      "reviewed": "2026-12-30"
     },
     "evolution": {
       "status": "verified",
@@ -60,17 +60,17 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "The larger radius broadened the dark pedestal seams in the occlusion mask. Restoring the lit comparison retained the same camera. Screen depth only describes visible surfaces.",
+      "reason": "In Light a Scene the 0.2 m and 1.7 m presets use 24 samples and identical camera settings. The second spreads contact into the surrounding floor. On the stone restores the split. Checked the strength checkpoint, offline phone view and the doorway challenge’s separation of surface lighting from air and lens effects.",
       "version": 1,
-      "fingerprint": "51c35588c8aba75fee367ef530774b40beac15e4482f19c4eb18bd4945457a0f",
+      "fingerprint": "563d616964fa5b4c8253aad9955af2b97c47128a0bac0a6dbb363ae4d0c55deb",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "Isolate at 0.65 m and 20 samples went from white to dark seams at the pedestal base and between stones. Strength alters the depth-based mask and the prompt distinguishes it from a sun shadow.",
+      "reason": "Both presets now show the lit pedestal. With radius 0.65 m and 20 samples fixed, switching strength from 0 to 3 adds a dark band along the lower rim and between the rings. Repeated in Studio. The two lamp answers distinguish moving cast shadows from geometry-dependent occlusion.",
       "version": 1,
-      "fingerprint": "af3945d29c3bef7601a164f0b25439c163525ccd5943e127c37b97396b7d24ea",
-      "reviewed": "2026-12-29"
+      "fingerprint": "bff9566ed5fdcd26ff7930966991b03e24fa618b8208f31bce8a22d0271243de",
+      "reviewed": "2026-12-30"
     }
   }
 }

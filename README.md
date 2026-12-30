@@ -17,13 +17,13 @@ Already know the effect you want? Send your agent the lesson and tell it what to
 
 > The props in my game look like they're floating. Use https://mithrilman.github.io/game-dev-workshop/ to compare possible fixes for my renderer. Recommend one, explain why and link me to the demo so I can try it before we change the game.
 
-**293 entries across 26 topics** each have a live comparison, a question with feedback, an illustration and at least two references. Try [Audio & music](https://mithrilman.github.io/game-dev-workshop/topics/audio-music/) to compare ducking, voice limits, musical timing and layers. Or start with [Albedo](https://mithrilman.github.io/game-dev-workshop/terms/albedo/#playground). Move the lamp, watch the two color readings, then paint a shadow into the texture.
+**294 entries across 26 topics** each have a live comparison, a question with feedback, an illustration and at least two references. Try [Audio & music](https://mithrilman.github.io/game-dev-workshop/topics/audio-music/) to compare ducking, voice limits, musical timing and layers. Or start with [Albedo](https://mithrilman.github.io/game-dev-workshop/terms/albedo/#playground). Move the lamp, watch the two color readings, then paint a shadow into the texture.
 
-The main examples include 234 focused Three.js studies, 50 lessons sharing 32 temple experiments, four drawn art studies, the material compass and four Web Audio studies. Explore 277 visual breakdowns (269 adjustable), 21 effect labs and 316 sources.
+The main examples include 234 focused Three.js studies, 50 lessons sharing 32 temple experiments, four drawn art studies, the material compass, one interactive storyboard and four Web Audio studies. Explore 278 visual breakdowns (270 adjustable), 23 effect labs and 347 sources.
 
 ## Contribute
 
-[Suggest a topic](https://github.com/MithrilMan/game-dev-workshop/issues/new?template=topic.yml), [recommend a source](https://github.com/MithrilMan/game-dev-workshop/issues/new?template=source.yml) or [report a correction](https://github.com/MithrilMan/game-dev-workshop/issues/new?template=correction.yml). Check [existing issues](https://github.com/MithrilMan/game-dev-workshop/issues?q=is%3Aissue) first. Focused pull requests are welcome. See [Contributing](CONTRIBUTING.md) and the [editorial workflow](docs/maintaining.md#editorial-inventory).
+[Suggest a topic](https://github.com/MithrilMan/game-dev-workshop/issues/new?template=topic.yml), [recommend a source](https://github.com/MithrilMan/game-dev-workshop/issues/new?template=source.yml) or [report a correction](https://github.com/MithrilMan/game-dev-workshop/issues/new?template=correction.yml). Check [existing issues](https://github.com/MithrilMan/game-dev-workshop/issues?q=is%3Aissue) first. Focused pull requests are welcome. See [Contributing](CONTRIBUTING.md) and the [editorial workflow](docs/maintaining.md#editorial-inventory). Track proposed studies in the [proposal register](editorial/proposals.json).
 
 ## Run locally
 

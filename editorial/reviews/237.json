@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The sRGB midpoint calculation exposes the input mistake and names the unchanged primaries. The roughness example explains why numeric parameters bypass color transforms.",
+      "reason": "Reader accepted the revised sailboat lesson. The two failure cases separate a misread texture from clipped output. The closing example explains when a trailer editor needs scene values.",
       "version": 1,
-      "fingerprint": "9ea3ad2cf7f2b56cf21215cda76b0acefaf057ebca9165b2a017cea5d57828c5",
-      "reviewed": "2026-12-29"
+      "fingerprint": "4ad24a2b095f62ae5d62ef76dd0e0c659113bef125d81b930a981155d52350b9",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At the default, the linear and log inputs have different numbers but converge to 0.76 after decoding. The endpoints also agree. This isolates an encoding step within a color pipeline.",
+      "reason": "At code 0.500 the two paths diverge at import, reach 0.428 and 1.000 under the same exposure and finish at screen codes 0.532 and 0.707. Both black and white endpoints agree. Checked the enlarged view, phone and keyboard reset to 0.50. The patches use the full OCIO processor.",
       "version": 2,
-      "fingerprint": "0e8edfe5797842425372e0f521877cc2f4d29c229fc4eee68d05229dae246494",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8cff4bbdba21a00873258babc75b605c366aa3389ea7328eb2b8fd1bd771dafb",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "The Academy’s Input Transforms documentation explains conversion to relative exposure values. Epic’s filmic guide places the engine treatment within the wider color workflow.",
+      "reason": "Read the Academy ACEScg specification, the output transform overview and the OCIO CG config notes. The baked data names the display, view and working space. The Epic guide illustrates a game tonemapper and is not the reference for the numerical transform.",
       "version": 1,
-      "fingerprint": "a442c67cef593bc24f27183a81e5d217da13d8370b2b58e1f5a31b0757d98daf",
-      "reviewed": "2026-12-29"
+      "fingerprint": "df1547a6e107ac261eb69409ec37db9fc1f163b61123837061148f949db49bb6",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The same distinctive ship and small calibration chart support a color-management example without claiming measured calibration. Checked at 320 px on the ImageGen study.",
+      "reason": "The opening uses the existing ImageGen studio illustration as context. The new red ship texture in the comparison has visible seams and dark hull shadows at phone width. Inspected both variants. The studio screens are illustrative, not reference measurements. Attribution in credits.txt.",
       "version": 1,
-      "fingerprint": "05eaa4b39f40958cd17ade988f4a8efcb3036920905371dff099fb230d5ab05d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3e2ffda41dff2d5931533a99c8ad237eb9b7fdd2869aeae56c846d2282ed2dce",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Selecting a midtone exposes different encoded readings that decode to one value. The caption bounds the toy transformation to the ACES input stage.",
+      "reason": "Changed exposure from minus three to plus four, panned and zoomed both views, and reset. The right-hand view isolates a missing display step, a mistaken input and a matching output. Loaded saved configurations offline in the article and in Studio. Tested the independent gray slider at black, gray and white.",
       "version": 1,
-      "fingerprint": "a37ca1f5b451020672957a4967420354fdf64db5e32e5ae67b1d6ef7fbf19a15",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b5242b4cb7c640f8c64b05cfb1a71cccc05eecebdba58aa8c89bb066154c710e",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "At −3 EV the decoded ramp is darker than its untreated partner. At +4 EV more left chips clip. The common shoulder softens clipping on both sides, isolating an sRGB input decision without ACES output rendering.",
+      "reason": "Sampled 400 matching pixel positions per case from WebGL 2 and compared with OpenColorIO 2.5.2 CG 4.0, ACES 2.0 SDR 100 nits, sRGB display. Maximum difference was two 8-bit codes across four exposures and the incorrect input case. Both sides agreed at all sampled points in Match ACES. The 65-cube lookup approximates that specific view and texture, not arbitrary ACES data.",
       "version": 2,
-      "fingerprint": "d3011ae5264ce839c36391d264851a6750123946f8a2a151dfbbc68be46e2383",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d6e268ca79b87fddabc51df8c9ff3427ca43ff35cd5055342dceb9f3fc5ec76d",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "The fourth chip on the left reaches white at +1 EV with the shoulder disabled. The right chip stays gray after decoding the same code. No ACES rendering transform runs.",
+      "reason": "With the input fixed, one stop up clips the bright folds in the direct view. Match ACES restores them at that exposure. Wrong input lifts the darker hull paint even though both views now use the same output. Both answers to the gray-patch question refer to where the mismatch first occurs.",
       "version": 1,
-      "fingerprint": "911cf84623059f4c743ed02c51cfbf328ddaebd7244fb10f2369733f6f26b2f6",
-      "reviewed": "2026-12-29"
+      "fingerprint": "c1902944ca82df34a0d5a1e621a0227adb6a71b1c7d72893b640b19f38412d9b",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The middle chip is reported numerically as 0.500 untreated versus 0.214 linear before exposure, identifying the decoding step. Keyboard at 320 and 1440 px · Exposure -3 EV to 4 EV, Display shoulder 0% to 100%.",
+      "reason": "Used the exposure slider, the three named views, keyboard zoom and pan, both quiz choices and diagram reset. Checked narrow and desktop sizes, both themes and reduced motion. The recorded still and alternative text identify the missing sail folds with WebGL disabled. The gray patch values remain available independently.",
       "version": 1,
-      "fingerprint": "71acfd894df348fc4300478e23d3445d65ec094d46607acae320ccd68c0829b2",
+      "fingerprint": "af2722b6fa02a6a9e685b16ce98b024e1a274b1dc3f10edd39d7f4ff8750b6f9",
       "reviewed": "2026-12-30"
     }
   }

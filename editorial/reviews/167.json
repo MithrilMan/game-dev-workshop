@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The two swept radii explain chord error, while age marks and tick spacing distinguish sampling gaps from strip orientation.",
+      "reason": "Breaking the strip at an authored interruption preserves the fading tail. The continuous replay with identical spacing shows why a gap threshold alone fails.",
       "version": 1,
-      "fingerprint": "9fc5d4804672aa3196261b6b875f98dec54fca20d88460ff7c50c9e4081691c0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "34d5462195d4bd81ea7e52daaaff87cad1042dc8f10f455885c1ca957c98fb66",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
@@ -25,17 +25,17 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Going from three recorded poses to twenty-one reduces the polygonal bends along both edges. Identical endpoints isolate how sample density affects a joined ribbon.",
+      "reason": "At 750 ms crossbars 9 and 10 add two triangles under Join and none under Split on teleport. The left tail survives. At 712 ms continuous travel crosses the path and both policies retain the join at 750.",
       "version": 1,
-      "fingerprint": "9acea3619898e727cfeafe91bd853fd03a3437905d273f3a07adb2716b7b2da5",
-      "reviewed": "2026-12-27"
+      "fingerprint": "92d4ef73d9dd27bdac96cffb08e08c0494cf07c3f041a21d84cbb80fe3fdfd80",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "VFXDoc’s Ribbon entry describes stored position history and connected particles. Epic’s Niagara tutorial shows how a continuous ribbon replaces individual trail sprites.",
+      "reason": "Niagara separates Ribbon ID and Link Order. Unity Clear removes every point. The rebuilt reading list includes Riot on visual hierarchy. The two triangles are a property of the teaching strip.",
       "version": 1,
-      "fingerprint": "9bd1d215ee052d3512992c8bb93799f347f455cb0d372e2ae7d4e7dfde41dc71",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f67d480980517c6624475d41d2c0ba613736be9952304b6a31851e83da3fb9b0",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
@@ -60,16 +60,16 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At a 156° sweep the two 78° chords cut well inside the dotted arc. With 29 samples the 5.6° segments follow it closely. This tests uninterrupted history.",
+      "reason": "At 156 degrees the original 3 and 29 samples still yielded 4 and 56 triangles. The additional replay holds samples fixed to isolate stroke identity.",
       "version": 1,
-      "fingerprint": "33c73ce118cd6e313ce7aaebdd0c0e12d677ade3d2ad1f240b25d20e8604d0aa",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1b0dd37d342f535149156880e64e178699b6e736aa9583f48a2fbaa2ae340bb6",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The same blade sweep now reports 56 triangles and 5.6° per step, distinguishing sampling from the arc itself. Keyboard at 320 and 1440 px · Samples 3 to 29, Sweep 30° to 156°.",
+      "reason": "Keyboard play, pause, back, step, blind answers and the stroke log worked offline on narrow light and wide dark layouts. Touch emulation without WebGL supported stepping and motion selection.",
       "version": 1,
-      "fingerprint": "7f7b857fed9af7a86f4e54d9c1274e46887fafb6656cd67786dd075ca5669ce0",
+      "fingerprint": "33d42a6b490aa665030c4fbccc5c992c84fbb0cd886c8c3b3bbf748d44d43f6b",
       "reviewed": "2026-12-30"
     }
   }

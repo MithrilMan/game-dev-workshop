@@ -7,10 +7,6 @@ import {
   mesh,
   sphere,
   glow,
-  ring,
-  stick,
-  min,
-  max,
   rand,
   deg,
   gpu,
@@ -132,45 +128,6 @@ function cloudShade({ root, sun, a, b }: Study) {
   }
   return 'Flat-ground shift · ' + (-Math.tan(b * deg) * 1.54).toFixed(2) + ' m from cloud center'
 }
-function pollen({ root, a, b }: Study) {
-  const shader = /*glsl*/ `
- uniform sampler2D trees;
- void main(){
-  float mask=texture2D(trees,st).r;
-  float edge=abs(st.x-.48-st.y*.29);
-  float beam=1.-smoothstep(.03,.24,edge);
-  vec3 field=mix(vec3(.019,.084,.109),vec3(.04,.31,.33),st.y);
-  field+=beam*vec3(.23,.17,.03)*(.44+.56*st.y);
-  gl_FragColor=vec4(field+mask*vec3(.24,.23,.09),1.);
- }`
-  gpu(root, shader, { trees: { value: treeMask() } }, 6.6, 3.3, v(0, 0, -1.7))
-  const base = new T.IcosahedronGeometry(1, 1)
-  const motes = new T.InstancedMesh(base, glow(snow), a)
-  for (let i = 0; i < a; i++) {
-    const tracked = i < 2
-    const z = tracked ? 1 + 3 * i : 1 + 3.1 * rand(i * 0.53)
-    const home = tracked ? 0.5 : (rand(i * 3.86) - 0.5) * 7.4
-    const x = home - (b * 0.01) / z
-    const y = tracked ? -0.52 + i * 0.86 : (rand(i * 2.7) - 0.5) * 3.11
-    if (tracked) {
-      const current = v(x, y, 1.22 - z * 0.59)
-      const origin = current.clone().setX(home)
-      ring(root, current, 0.105, 0.012, glow(snow))
-      if (b) stick(root, origin, current, 0.009, glow(gold))
-    }
-    const distance = Math.abs(x / 6.6 + 0.02 - (y / 3.3 + 0.5) * 0.29)
-    const edge = max(0, min(1, (3.25 - Math.abs(x)) * 2.3))
-    const radius = (edge * (tracked ? 0.055 : 0.013 + 0.033 * rand(i * 4.54))) / z
-    const m = new T.Matrix4().makeScale(radius, radius, radius).setPosition(x, y, 1.22 - z * 0.59)
-    motes.setMatrixAt(i, m)
-    motes.setColorAt(
-      i,
-      new T.Color(distance < 0.18 ? gold : 0x5caea8).multiplyScalar(distance < 0.13 ? 1.46 : 0.62),
-    )
-  }
-  root.add(motes)
-  return a + ' suspended motes · ' + b + ' cm camera shift'
-}
 const clouds = /*glsl*/ `
  precision highp sampler3D;
  uniform sampler3D lookup;
@@ -231,8 +188,6 @@ export function weather(s: Study) {
       return '32 radial samples · ' + s.b + '% shaft gain'
     case 210:
       return cloudShade(s)
-    case 211:
-      return pollen(s)
     default:
       return cloudLayer(s)
   }

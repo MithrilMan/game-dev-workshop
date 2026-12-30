@@ -6,8 +6,8 @@ export const gateExercises: Record<number, Exercise> = {
   290: [
     ['A · 680 ms', [680, 12]],
     ['B · 480 ms', [480, 12]],
-    'Play each mix. Count the clicks before the slam, then solo the latch. Only the machinery gain moves.',
-    'The dip starts at 680 ms. What would bring out the warning?',
+    'Press Play in Full mix. How many clicks do you hear before the slam? Compare A and B at the same volume, then try Latch and Motor separately.',
+    'Both clicks are hard to hear. The motor dips at 680 ms. What would you try first?',
     'Begin the dip at 480 ms',
     'Double its depth at 680 ms',
     'The clicks end by 580 ms. A deeper dip at 680 ms still misses them. Starting at 480 ms gives the gain 20 ms to fall before the first strike.',
@@ -32,7 +32,7 @@ export const audioStudies: Partial<Record<number, Lesson & { linkKey: 'audio' }>
     ],
     observation: gateExercises[290][2],
     method:
-      'An event at 400 ms schedules a linear gain ramp on machinery only. At zero depth the motor stays unchanged. Otherwise the gain falls for 20 ms, holds for 100 ms and recovers over 120 ms. No detector or lookahead.',
+      'When the gate moves at 400 ms, the game schedules a change to the motor volume. The level falls for 20 ms, stays low for 100 ms and rises for 120 ms. The fades are linear in amplitude, which makes them look curved on a decibel scale. At zero depth the motor stays unchanged.',
   },
   291: {
     linkKey: 'audio',

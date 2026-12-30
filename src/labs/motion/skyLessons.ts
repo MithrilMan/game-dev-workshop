@@ -26,12 +26,15 @@ export const skyLessons: Record<number, Lesson> = {
     'The dotted line traces a ray blocked by the cloud. Follow it to the dark patch on the hills. At zero sun tilt the shadow sits directly below the cloud.',
     'Each hillside fragment projects toward a flat cloud mask that attenuates direct light. The rounded cloud is a visual guide. The readout assumes level ground and the soft edge is authored.',
   ),
-  211: lab(
-    ['Motes', 20, 460, 148, ''],
-    ['Camera travel', -100, 100, 28, ' cm'],
-    'Move the camera and compare the two circled motes. The lower one is four times closer and its trail grows four times as long. Motes brighten inside the sunbeam.',
-    'Seeded particles use an explicit perspective divide and edge fade on a fixed forest view. Only the particles receive parallax. No wind or fluid solver moves them.',
-  ),
+  211: {
+    controls: [
+      ['Motes', 20, 460, 148, ''],
+      ['Camera travel', -100, 100, 28, ' cm'],
+    ],
+    cycle: { axis: 1, milliseconds: 4000, once: true },
+    observation: 'Press Play to move from left to right. Watch the two circles. Each line measures how far a grain has shifted from the centered view. Which one moves farther?',
+    method: 'We freeze the pollen in space. A perspective calculation places the lower grain one meter away and the upper one four meters away. The trees are a fixed backdrop. Percentages refer to the full picture seen straight on. Drag to inspect the layers from the side. The count includes grains outside the view.',
+  },
   212: lab(
     ['Sun elevation', 0, 52, 9, '°'],
     ['Aerosol load', 0, 100, 38, '%'],
@@ -51,10 +54,10 @@ export const skyLessons: Record<number, Lesson> = {
     'A shader marches through a seeded 3D noise field and integrates opacity. Three extra density lookups toward the sun approximate internal shadow. The light model omits multiple scattering.',
   ),
   216: lab(
-    ['Air path', 5, 380, 155, ' km'],
+    ['Air path', 5, 380, 65, ' km'],
     pct('Aerosols', 22),
-    'Compare the three colored test beams at the source and far end. Watch blue weaken first as the path grows. The changing disk shows the recombined direct beam.',
-    'Three representative wavelengths have different molecular extinction coefficients. Aerosol extinction is gray in this example. The model measures direct transmission and leaves redirected light out of the disk.',
+    'Watch the disk and the sky above it separately. The percentages measure the red, green and blue light that reaches you directly from the sun.',
+    'Longer paths put the sun lower in a uniform layer of air five kilometers deep. We calculate light redirected once by molecules and by particles that scatter mainly forward. We enlarge the disk and boost color contrast for display. The readings give the direct component before those adjustments. The shoreline and reflected ripples are drawn for context. The model omits absorption, multiple scattering and the curvature of Earth.',
   ),
   217: lab(
     ['Anisotropy', -70, 78, 45, '%'],

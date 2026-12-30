@@ -4,6 +4,19 @@ import type { Setup } from './experiments'
 export function signalDescription({ key, view, knobs: [a, b, c] }: Setup) {
   if (view !== 'Isolate') return
   switch (key) {
+    case 'bokeh': {
+      const row = (depth: number) =>
+        b * Math.abs(1 / depth - 1 / a) <= 1
+          ? 'dots'
+          : c + '-sided lights' + (c === 3 ? (depth < a ? ' pointing right' : ' pointing left') : '')
+      return 'Upper row at 12 m shows ' + row(12) + '. Lower row at 4 m shows ' + row(4) + '.'
+    }
+    case 'bloom':
+      return a === 0
+        ? 'Every lit pixel can contribute. Raise Threshold to leave the darker surfaces out of the glow.'
+        : 'Only the part of each color above ' +
+            a +
+            ' remains. Spread and Gain leave this source image unchanged.'
     case 'metal':
       return c === 0
         ? 'The guard has no panel light to reflect. The gem still emits its own light in the dark room.'

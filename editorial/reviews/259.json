@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A sixteen-by-two texel footprint explains directional sampling. A lane stripe and a thin curb separate texture filtering from geometric edge coverage.",
+      "reason": "A small frame above the pavement explains the projected area. Comparing the same two gold lines with the checker rows shows why useful averaging and visible blur can occur together. Looking down distinguishes a missing texture level from filtering at an angle.",
       "version": 1,
-      "fingerprint": "0fe5d8e463dded57d5099229ae33090f4c46eea911077ec76330982beff6db19",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9ddc3d1d63d39ec19cbfbf3029242730cdfd37d1b4c33aec3250a91139cca7e4",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "A widening round footprint crosses the texture stripes. The seven taps in the narrow alternative spread along the long axis instead, showing how an oblique footprint preserves detail.",
+      "reason": "At two texels both swatches are gold. At ten the square takes in eight columns of stone and reads 20% gold. At sixteen the eight marked two by two areas stay on the stripe. Checked narrow and expanded views.",
       "version": 2,
-      "fingerprint": "74ef06cc055628ec76a759cc6bda7310806e6dfe7749dba9c08d6b9f332aea37",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0d9f9910846e0e6852826d06e28f5e9b9c94be899a3da0bc5dc7dd68fe8381ea",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Tilting spreads the taps along the projected strip. Comparing the round footprint across stripes explains the directional sampling tradeoff without simulating a texture unit.",
+      "reason": "Keyboard steps show all eight even lengths from 2 through 16 texels, then Home restores matching areas. Reset and the saved value work with WebGL off and offline respectively.",
       "version": 1,
-      "fingerprint": "5ef9ac98c99e33af5035f0c29cfba786ac3c794f94aaf57dc2cb58683b1ed42a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "679fb71404ac10c94594262202f2cbdde80907e030446471e8208928570a4099",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "PBRT Figure 10.18 illustrates the elliptical sample footprint and the use of its short axis for mip selection. Godot and GPU Gems explain why grazing angles merit anisotropy despite its cost.",
+      "reason": "PBRT Image Texture, figure 10.18 and the EWA discussion support selecting a level by the minor axis. Godot names anisotropic mip filters. GPU Gems 28 gives the bandwidth context. The boxes and lookup count belong to this model.",
       "version": 1,
-      "fingerprint": "9a2e5e55acfb21123029076d49cb6e5760a4be21780504b1ff0d86702a45b69c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a39866ac3098ccba9286687e2cdef0d4e6edae13433cdf0234bdfb36b415355f",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The receding checks illustrate a long, narrow sampling footprint and stay distinct from the surrounding red paving. Checked at 320 px on the ImageGen study.",
+      "reason": "Individual cream checks become a pale band in the distance. The strip stays visible among the bricks in the 320 px opening. The stripe calculation is in the illustration below.",
       "version": 1,
-      "fingerprint": "40d02d86fb69cc78c3674bbe02d3c70e0570e1e23c13f5f6557bd72a53222b2e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "351365817c12f49c7fab37d7b697bfb410c3bb486d3c96a0a71b12b6658165df",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "Low tilt keeps the triangle motifs readable throughout. Steep tilt crowds distant rows. One tap leaves broken bands near the horizon and twelve taps soften them along the estimated long axis. The sampler footprint is illustrative.",
+      "reason": "Shader samples one mip chain along a projected derivative. At full tilt the gold lines separate farther up with twelve lookups than with one. Six shows partial recovery. At zero tilt the two limit settings produce identical canvas pixels. Checked the oblique and enlarged views.",
       "version": 2,
-      "fingerprint": "06c715476347c065940ad812f753c5ddcb5e9d852e2c5abfe65e14c4d7c510f2",
-      "reviewed": "2026-12-29"
+      "fingerprint": "3c7991c4dddc67444208f178da6125fb7b98c0cd9aa1e23306f008a9944d792d",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "At fixed steep tilt a single tap leaves sharp waviness in the upper rows. Twelve taps soften that interference while the near triangle centers remain distinct.",
+      "reason": "Both presets hold tilt at 94%. In the same mosaic, switching from one lookup to twelve keeps the edge inlays distinct even as the far rows merge. Tested the exported settings in the article and Studio and read both responses.",
       "version": 1,
-      "fingerprint": "7ae5b3ad2a5d61460c3fe9a198503eaf3afba20e0b96cd43bbdea81d0d5845a8",
-      "reviewed": "2026-12-29"
+      "fingerprint": "06f7c6cf26f31bb5f124a81bed39b5580e2d3939aa1dde94d5524c7cb282c09d",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The elongated footprint is identified by 12 samples along the ground projection rather than one center lookup. Keyboard at 320 and 1440 px · Long-axis taps 1 to 12, Surface tilt 0% to 100%.",
+      "reason": "Used the controls, enlargement, reset, keyboard orbit and saved links with reduced motion. Inspected both themes. Restored the article and Studio offline at 1500, 390 and 320 px. Without WebGL the shader controls disable and the texel comparison still works.",
       "version": 1,
-      "fingerprint": "f524697d39065abf65838077982f46b04518d9fd52d6986dda047fb4715e7e25",
+      "fingerprint": "63cfb47e52d05b1b71e3a09e399559fa6ddcdfe18966e8c4f9e7823a92b3053b",
       "reviewed": "2026-12-30"
     }
   }

@@ -1,3 +1,4 @@
+import { inlay } from './inlay'
 import {
   pic,
   loop,
@@ -11,7 +12,6 @@ import {
   line,
   rect,
   dot,
-  oval,
   text,
   arrow,
   poly,
@@ -113,54 +113,48 @@ function coveragePixel(samples: number[][], left: number, right: number, unit: '
 const scaledRows = (p: number) => 5 + Math.round(p * 17)
 export const rendering: Plates = {
   289: pic(
-    'Triangle and alpha',
-    'Surviving samples and resolve',
-    'Match the four positions. A sample survives only if the triangle covers it in white and alpha selects it in gold. Even at full alpha the upper right point lies outside the triangle. This model fixes the sample order.',
+    'Two tests for the same pixel',
+    'What reaches the screen',
+    'Follow the numbers. A filled spot passes a test. Only numbers filled in both boxes get leaf color. The triangle always misses spot 2. Try raising alpha from 25% to 50%.',
     (right, p) => {
       const positions = [
-        [26, 22],
-        [76, 17],
-        [56, 76],
-        [19, 61],
+        [23, 23],
+        [73, 23],
+        [23, 73],
+        [73, 73],
       ]
       const count = Math.round(p * 4)
       const hits = count - Number(count >= 2)
-      const sky = '#ade5ff',
-        leaf = '#15765d'
       const square = (x: number, kind: 'triangle' | 'alpha' | 'result') =>
         group(
           x,
           12,
           rect(0, 0, 96, 96, B, 7) +
-            (kind === 'triangle' ? solid('M0 0H40L96 74V96H0Z', '#36467b') : '') +
+            (kind === 'triangle' ? solid('M0 0H30L96 64V96H0Z', '#36467b') : '') +
             positions
               .map(([u, v], i) => {
                 const on = (kind === 'alpha' || i !== 1) && (kind === 'triangle' || i < count)
-                return dot(
-                  u,
-                  v,
-                  10,
-                  on ? (kind === 'alpha' ? O : kind === 'triangle' ? W : G) : S,
-                  on ? 0 : 2,
-                )
+                const c = kind === 'alpha' ? O : kind === 'triangle' ? W : G
+                return dot(u, v, 16, on ? c : S, on ? 0 : 1.5) + text(u, v + 5, i + 1, on ? B : '#c9cde0', 15)
               })
               .join(''),
         )
       return right
         ? square(10, 'result') +
             arrow(110, 60, 130, 60) +
-            rect(134, 12, 96, 96, sky, 7) +
-            alpha(hits / 4, rect(134, 12, 96, 96, leaf, 7)) +
+            rect(134, 12, 96, 96, '#ade5ff', 7) +
+            alpha(hits / 4, rect(134, 12, 96, 96, '#15765d', 7)) +
             text(58, 128, hits + ' of 4', G, 13) +
             text(182, 128, 'Pixel color', W, 13)
         : square(10, 'triangle') +
-            text(120, 66, '∩', W, 20) +
+            text(120, 65, '∩', W, 19) +
             square(134, 'alpha') +
             text(58, 128, 'Triangle', W, 13) +
             text(182, 128, 'Alpha', O, 13)
     },
-    'Filtered alpha',
+    'Alpha',
     (p) => Math.round(p * 100) + '% · ' + (Math.round(p * 4) - Number(Math.round(p * 4) >= 2)) + '/4 kept',
+    50,
   ),
   246: pic(
     'Local light assignment',
@@ -458,16 +452,7 @@ export const rendering: Plates = {
     'Filter radius',
     (p) => Math.round(p * 4) + ' px',
   ),
-  259: pic(
-    'Isotropic footprint',
-    'Anisotropic footprint',
-    'Tilt the view. A round filter grows across several stripes. The elongated filter instead places cyan taps along the projected strip, keeping the width across stripes small. These shapes illustrate the sampling trade-off.',
-    (b, p) =>
-      loop(12, (i) => line(25, 18 + i * 9, 215, 18 + i * 9, S, 1)) +
-      oval(120, 70, b ? 16 + 73 * p : 16 + 39 * p, b ? 16 : 16 + 39 * p, O, 3) +
-      loop(b ? 7 : 1, (i) => dot(120 + (b ? (i - 3) * 24 * p : 0), 70, 4, C)),
-    'Viewing angle',
-  ),
+  259: inlay,
   260: pic(
     'One center test',
     '4× MSAA',

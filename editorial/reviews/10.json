@@ -46,10 +46,10 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "Increasing the red interval replaces yellow and blue on the mapped sphere. The left shading and grayscale strip stay fixed, isolating the lookup.",
+      "reason": "With the lamp at 40 degrees the 52% band made the right sphere red across a larger area than the 6% band. The smooth left sphere stayed fixed as the strip widened.",
       "version": 1,
-      "fingerprint": "f53ef9f76430aa712d03ef427ab01b374b1b57e213c87c2a282390b920a38622",
-      "reviewed": "2026-12-29"
+      "fingerprint": "7544768eac9026f44e8f52d2864a7fd7ce954c28f3063516eef264113bffff93",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",

@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A sideways camera move distinguishes parallax from wind. The amber pickup exercise shows why particle size and contrast matter independently of count.",
+      "reason": "A thumb against a doorframe makes parallax reproducible. The frozen forest separates camera travel from wind. Dust in a patch of moving light then explains why visible particles can come and go without being regenerated.",
       "version": 1,
-      "fingerprint": "4951d0338f1df6c9f10943df664296c84c7e57ff328ec5045059e3b0de71a733",
-      "reviewed": "2026-12-27"
+      "fingerprint": "70d9e688d09e3412daf9ab69a425db3800c0de79dbac9f7ffb9e4b3740d81178",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Individual pollen specks of several sizes accumulate in front of the same crate and pines. The underlying scene keeps its contrast between specks.",
+      "reason": "Two fixed sets of 80 matching grains remain in the same positions. With the light centered, 22 brighten on the right, including the ringed grain. With the light at either end neither side has bright grains. Inspected both narrow and enlarged output.",
       "version": 2,
-      "fingerprint": "5afbdbf5f6b724d466762e1db65c24d1fc587dbdfa08a4c5d8fd0b5b0f8ca242",
-      "reviewed": "2026-12-27"
+      "fingerprint": "81ef0137f1fe8c00e407db6bbfe8f9d63a46a426b25288fa9f93242018ea6a7c",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Gold flecks remain individually visible in the central pool of light, well separated against dark trunks on either side. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "reason": "The fern and dark trunks make individual flecks legible within the pool of sunlight. The 320 px crop still suggests both isolated grains and a bright patch of air.",
       "version": 1,
-      "fingerprint": "db19cbba8c37a0f5ae8708a9a0b72b265e84bfeb9868cfba2b043e571cbd1f35",
-      "reviewed": "2026-12-27"
+      "fingerprint": "2cd12f27f4f86c024fa121cee2d9c50ff3346d41f8f18f49bf9b832a0e89581f",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Particle count goes from a clear scene to distinct specks at several scales. The still background exposes the depth cue from apparent size alone.",
+      "reason": "At 40% the marked grain falls into shade but the lit group to its left is visible. Verified that position in a saved offline link. Reset returns the bright beam to the ring.",
       "version": 1,
-      "fingerprint": "0b4ce6e587e1300003a3a8c8d1571cf1528d767cc27a2ca57eceb25ba1273b60",
-      "reviewed": "2026-12-27"
+      "fingerprint": "18d87122a23481ea56c4b6f8d0e82209436f9ff1cb66f3255bceac96a319766f",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Godot’s particles and emitters overview complements the Niagara emitter lifecycle and VFXDoc’s camera-fading topics. The collectible and pollen comparison is an application of those controls.",
+      "reason": "VFXDoc describes camera facing particles and fading near the lens. Godot discusses the shape of the emitter with room dust as an example. Epic explains emitter and particle updates. The distances and lateral offsets are specific to this projection.",
       "version": 1,
-      "fingerprint": "034fe9350dd731de9c6cc7e43d1751c71b148c62253f23d803eebec298563e61",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9d971029f48fcf7e9af54f36ac282471853006fd01d699a4ba7875f5660b0b97",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "Raising count from 20 to 460 populated the fixed forest with glints. Reversing camera shift reversed both trails with a longer path on the near marker. No wind is modeled.",
+      "reason": "Played the full sweep and interrupted a replay from the keyboard. At the two ends the trails point opposite ways and the readout gives 25% and 6.25%. At center both disappear. Changing the cloud from 20 to 460 keeps both circles in place. Checked orbit, enlargement and fixed background.",
       "version": 2,
-      "fingerprint": "865dc19a701f877a820b6b594c9ff1ee95d8a847c4f59ba5ae68aacdc5a7e644",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d93bcde93bc2e920ccabae17ab27556a4ee6a1f7efce1cdb9adc9cfb881e2113",
+      "reviewed": "2026-12-30"
     },
     "evolution": {
       "status": "verified",
@@ -53,16 +53,16 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "A 72 cm camera shift gives the larger marked mote a longer trail than the smaller one. All 205 motes use the same positions and only their projection changes.",
+      "reason": "At 205 motes both circles align at rest. At 72 cm the lower one shifts 18% of the width and the upper one 4.5% in the front view. Tried both setups in the reader and Studio and checked the two responses about screen space dust.",
       "version": 1,
-      "fingerprint": "80138eb19ad613524ab90c6e656377a86f37b31eeb7ef836f2e9dc30c4814abd",
-      "reviewed": "2026-12-29"
+      "fingerprint": "194f7938e847de46039d32a13da4085dfacc6e4e8cb6f2cb0bcc8ab373c8b9d9",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At 72 cm of camera shift the readout keeps 205 suspended motes and the prompt identifies a near and far comparison. Keyboard at 320 and 1440 px · Motes 20 to 460, Camera travel -100 cm to 100 cm.",
+      "reason": "Used the controls with reduced motion, both themes, keyboard orbit, enlargement and reset. Restored the saved study offline at 1500, 390 and 320 px. At 320 the percentages remain legible. With WebGL off, the drawing and its control still work.",
       "version": 1,
-      "fingerprint": "e39a1056d15c44d74343d45a84eecc8ff423f190d4392f9f8869acb7f5f256a4",
+      "fingerprint": "e2a13cc13f822e15181d5c61b40db8c8b37b0eadf4a8b225b84f8984e6f2ba07",
       "reviewed": "2026-12-30"
     }
   }

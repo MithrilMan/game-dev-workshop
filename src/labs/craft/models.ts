@@ -14,7 +14,6 @@ import {
   flat,
   rod,
   orb,
-  line,
   cyan,
   coral,
   gold,
@@ -251,39 +250,6 @@ function atlas(root: T.Group, selection: number, pad: number) {
   }
   return 'Cell ' + selection + ' · ' + (128 - 2 * pad) + ' px usable width'
 }
-function reflect(root: T.Group, angle: number, rough: number) {
-  const g = nest(root, 0, -1.14, 0)
-  box(g, 0x325574, 0, 0, -0.45, 5.6, 0.18, 1.13, 0.052).rotation.x = 0.17
-  const d = angle * turn
-  const tip = [2.45 * sin(d), 2.45 * cos(d), 0.48]
-  rod(g, flat(gold), 0.023, [0, 0, 0.48], tip)
-  disc(g, flat(gold), 0.61 * sin(d), 0.61 * cos(d), 0.5, 0.118, 3).rotation.z = -PI / 2 - d
-  orb(g, flat(gold), tip[0], tip[1], tip[2], 0.109)
-  for (let j = 0; j < 12; j++) box(g, flat(milk), 0, 0.1 + j * 0.21, 0.43, 0.021, 0.113, 0.02)
-  const n = 1 + 45 * (1 - rough) ** 2
-  const path: number[][] = []
-  const area = new T.Shape()
-  area.moveTo(0, 0)
-  for (let j = 0; j <= 90; j++) {
-    const t = -PI * 0.5 + (PI * j) / 90
-    const f = ((n + 2) / (2 * PI)) * Math.pow(Math.max(0, cos(t + d)), n)
-    const r = (2.58 * f) / (f + 0.66)
-    const x = r * sin(t),
-      y = r * cos(t)
-    if (r > 0.015) {
-      path.push([x, y, 0.27])
-      area.lineTo(x, y)
-    }
-  }
-  shape(g, new T.ShapeGeometry(area), flat(petrol), 0, 0, 0.18)
-  line(g, flat(cyan), 0.024, path)
-  for (const end of [path[0], path[path.length - 1]]) rod(g, flat(cyan), 0.021, [0, 0, 0.27], end)
-  const peak = (2.58 * (n + 2)) / (n + 2 + 0.66 * 2 * PI)
-  rod(g, flat(cyan), 0.017, [0, 0, 0.36], [-peak * sin(d), peak * cos(d), 0.36])
-  disc(g, flat(cyan), -peak * sin(d), peak * cos(d), 0.37, 0.108, 3).rotation.z = PI / 2 + d
-  orb(g, flat(milk), 0, 0, 0.5, 0.083)
-  return 'Reflection axis ' + -angle + '° · Lobe exponent ' + n.toFixed(1)
-}
 export function models({ id, a, b, root }: Study) {
   switch (id) {
     case 23:
@@ -300,8 +266,6 @@ export function models({ id, a, b, root }: Study) {
       return trims(root, a, b)
     case 32:
       return atlas(root, a, b)
-    case 34:
-      return reflect(root, a, b / 100)
     default:
       throw Error('Missing model example')
   }

@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A three-sample profile explains slope sign and scale. The label test distinguishes height derivatives, lighting directions and actual surface displacement.",
+      "reason": "A guard carrying a hammered shield past the fire exposes painted highlights. A single stamped ring explains how height samples give a slope and a lighting direction, then the shield returns to separate the modeled rim from the dents.",
       "version": 1,
-      "fingerprint": "46a8baa4c1ca3b3cc22619c5f4e0aa429636dc6c4e582f0bd50d747a9c665e95",
-      "reviewed": "2026-12-27"
+      "fingerprint": "188aaeffb725a4bbf576baa7b55b9b95836f2be06ba5bf9d7d55dcd2cbcf3907",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero height all three arrows point up. As the sampled bump grows, the two side arrows lean apart and the peak normal stays vertical. The caption identifies the bars as height data.",
+      "reason": "Changing the signed height moves the curve and copies its normals onto an unchanged straight line. The lamp side reads 92% at maximum height and 13% at the deepest cut. All three patches read 60% at zero. Checked the enlarged stripe and labeled phone view.",
       "version": 2,
-      "fingerprint": "a8d43bd97e8864277bf8f7434e08608c69f2b6e0065176dc8169634d1eb5f620",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b14d79c23c883bb9bad3d1ee143b59d0dd7089569af3795af3abe5a690df6ae2",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Bump scale restores or removes the slope highlights. Tilting the result leaves the grayscale input in place, making it possible to trace each edge back to its source.",
+      "reason": "Keyboard Play rotates only the brass sheet against the fixed grayscale reference. Stop holds the current angle, changing tilt interrupts, replay reaches 89° and stops. Tested crossing zero one step into engraving and restoring the −100%, 71° link offline.",
       "version": 1,
-      "fingerprint": "c50803fb18defc4e79e75f6a80c6a15c3533fb6e74a797a11a5002770a972b56",
-      "reviewed": "2026-12-27"
+      "fingerprint": "08635a49e2960f7ed7d3362e7bbc05e277f54147505ed42bff692decf1489b8c",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender's Bump node directly connects sampled heights, filter width and the perturbed normal. LearnOpenGL supplies the comparison with tangent-space vectors stored in a texture.",
+      "reason": "Replaced a test documentation URL with the current Blender Bump Node page. It describes the two nearby samples, inverted slopes and the normal output. Checked the Three.js shader against this description and LearnOpenGL for the distinction from stored tangent-space normals.",
       "version": 1,
-      "fingerprint": "a40a734bd0375af4545d0ed936a656b1fcc6324e04f8d7aea5cfd1d0cfeff5f4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "520d1ceb0d553c254e43e54ce3f41df0e18d3f0e56de1464d1c3a864bb00e2a8",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "At phone width the dimple pattern reads through local light changes while the outside curve stays unbroken.",
+      "reason": "The phone crop retains the bright left crescent and dark side of individual hammer marks below the continuous rim. The separate recorded example is a direct capture of the brass tile.",
       "version": 1,
-      "fingerprint": "8ad6f9b32fe6a1feeed79d4dcef44274edcf312fec53e05fe1effa87b27032e7",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6162fbb0f49774aa312195838fe19387b2b203c9d29646bdb4886d8efc1c16c7",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "The white rays on black supply heights. Strength brings out the boundaries rather than the flat center. At grazing incidence the brass plane still has a straight edge.",
+      "reason": "Checked the Three.js height sampling and flat plane. At 15° tilt the outside of the left rim is brighter than the inside at +80%, with the order reversed at −80% in the rendered pixels. Zero removes the emblem. At ±100% and with Play through 89° the edge still follows the plane.",
       "version": 2,
-      "fingerprint": "27888551ddd9ed16e23c62a17eedf8c2ccfab0500195328e12320c0124421657",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1770128a3d7afd7c172a03261d1bd541787f5208b5ba74db0dfc084d9e1f0e77",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "Only the changing heights around petals and rings catch the oblique light. The grayscale map stays fixed and the two-triangle plane keeps a flat edge.",
+      "reason": "Both presets use the same height image, 15° tilt and lamp. Reversing the sign alone changes the light and dark edges near nine o’clock. Tested both explanations and the prediction against the straight edge at the end of Play.",
       "version": 1,
-      "fingerprint": "b8399cd597c88db26b05ea7a626064d45aef3f366ddbd6b3ab3b86004a11a457",
-      "reviewed": "2026-12-29"
+      "fingerprint": "45dfb3fecb782b41b126345b69b5c67aec7c6968b05bdb72fca6e5a148d6fdda",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The height-field description follows a petal slope. The readout explicitly keeps the surface flat with two triangles. Keyboard at 320 and 1440 px · Bump scale 0% to 100%, View tilt 0° to 89°.",
+      "reason": "Checked both themes, keyboard setup, diagram and expanded view. A saved negative scale retained the Engraved sun readout on offline reload in the article and Studio at 320, 390 and 1500 px. At 320 px with WebGL off, the captured rings and their text remain available.",
       "version": 1,
-      "fingerprint": "a45564224b821a29ca67c0203b4f500b15f797aaa03ae129984cc03f34bfca72",
+      "fingerprint": "6681e9f763e570980de37cefd5c914cf3a33f01cb3c5a255b20486a60fb40ee8",
       "reviewed": "2026-12-30"
     }
   }

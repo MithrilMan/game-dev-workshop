@@ -18,6 +18,19 @@ educational material delivered in HTML and JSON. This grant applies only
 to rights the contributors hold. It does not create rights over facts,
 public-domain material or elements that are not protected by copyright.
 
+The recorded comparisons for entries 103 and 237 show the original procedural
+diving helmet and the painted ship rendered by the Workshop. The ship texture
+(comparisons/sunbird.webp) was created for the Workshop using OpenAI ImageGen.
+These images are included under CC BY 4.0. The ACES comparison and gray patches
+use numerical samples generated with OpenColorIO 2.5.2, CG config 4.0.0,
+ACES 2.0 SDR 100 nits (Rec.709) for an sRGB display.
+https://opencolorio.readthedocs.io/en/stable/configurations/aces_cg.html
+https://docs.acescentral.com/system-components/output-transforms/
+
+The restaurant diptych and both harbor storyboard sheets (entry 294)
+were created for Game Dev Workshop with OpenAI ImageGen and are
+included under CC BY 4.0 above.
+
 The closing gate (entries 290 and 291) — Game Dev Workshop contributors.
 Original Sound recordings were trimmed, layered and sequenced for the
 latch, slam, pulse and musical reply. The motor is synthesized. The two

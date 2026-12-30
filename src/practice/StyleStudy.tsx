@@ -21,7 +21,7 @@ function glow(g: G, x: number, y: number, size: number, amount: number) {
   g.fillStyle = a
   g.fillRect(x - size, y - size, size * 2, size * 2)
 }
-function courtyard(g: G, arch: number, sides: number) {
+export function courtyard(g: G, arch: number, sides: number) {
   g.fillStyle = '#19273b'
   g.fillRect(0, 0, 720, 360)
   shape(g, 'M0 0L245 83H475L720 0V360H0Z', '#395470')

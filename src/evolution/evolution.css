@@ -264,6 +264,79 @@
   top: 14px;
   right: 14px;
 }
+.evTraceMark {
+  position: absolute;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  width: 7%;
+  aspect-ratio: 1;
+  border: 2px solid white;
+  box-shadow: inset 0 0 0 1px #161225, 0 0 0 1px #161225;
+  border-radius: 50%;
+}
+.evTrace {
+  padding: 14px;
+  font-size: 14px;
+  line-height: 1.5;
+  border-bottom: 1px solid var(--line);
+}
+.evTrace strong {
+  font-size: 17px;
+}
+.evTrace p {
+  margin: 6px 0;
+  color: var(--body);
+}
+.evTraceButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0;
+}
+.evTraceButtons button {
+  background: var(--tile);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  flex: 1 1 auto;
+}
+.evTraceButtons button[aria-pressed='true'],
+.evTraceButtons button[aria-expanded='true'] {
+  background: var(--dim);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.evTraceResult {
+  margin-block: 10px;
+  padding: 10px;
+  background: var(--dim);
+  border-radius: 8px;
+  font-variant-numeric: tabular-nums;
+}
+.evTraceResult span {
+  display: block;
+  font-size: 13px;
+}
+.evTraceStrip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  max-width: 560px;
+}
+.evTraceStrip figure {
+  margin: 0;
+  text-align: center;
+  font-size: 12px;
+}
+.evTraceStrip figure div {
+  aspect-ratio: 1;
+  background-size: 1000% auto;
+  border-radius: 8px;
+  margin-bottom: 4px;
+}
+.evTrace a {
+  color: var(--accent);
+  font-weight: 600;
+}
 .stillNote {
   bottom: 8px;
   left: 8px;

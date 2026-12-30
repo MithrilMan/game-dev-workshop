@@ -15,6 +15,7 @@ import {
 import { galleryPath, gallery, type Location } from './scenes'
 import { term } from '../catalog'
 import { Viewport, type Status } from './Viewport'
+import { turnFor } from './reflection'
 import { modes, sequenceFor, encode, type Setup } from './sequence'
 
 export function EvolutionFeature({ featured = false }: { featured?: boolean }) {
@@ -82,6 +83,7 @@ function Player({ place, notify }: { place: Location; notify: (s: string) => voi
   const { layers } = place
   const { initial, pair, buildTo, decode, makeBrief } = sequenceFor(place)
   function asStages(s: Setup): Setup {
+    if (place.key === 'neon' && turnFor(s)) return s
     const stage = layers.findIndex((_, i) => buildTo(i + 1) === s.mask)
     const n = s.mode !== 'Build' ? s.selected + 1 : s.mask === 0 ? 0 : stage < 0 ? s.selected + 1 : stage + 1
     return { ...initial, mask: buildTo(n), selected: Math.max(n - 1, 0), compare: s.compare, split: s.split }
@@ -96,6 +98,9 @@ function Player({ place, notify }: { place: Location; notify: (s: string) => voi
   const [tour, run] = useState(false)
   const [manual, show] = useState('')
   const stills = status === 'stills'
+  // Keep the reflection lesson and its dedicated stills reachable on entry and reset.
+  const startView =
+    stills && place.key === 'neon' ? { ...initial, mask: buildTo(initial.selected + 1) } : initial
   useEffect(() => {
     function read() {
       if (location.hash === '#content') return
@@ -104,7 +109,7 @@ function Player({ place, notify }: { place: Location; notify: (s: string) => voi
       )
       run(false)
       const saved = decode(location.hash)
-      set(stills ? asStages(saved) : saved)
+      set(!location.hash ? startView : stills ? asStages(saved) : saved)
     }
     read()
     window.addEventListener('hashchange', read)
@@ -149,7 +154,7 @@ function Player({ place, notify }: { place: Location; notify: (s: string) => voi
     change({ mode: 'Build', mask: buildTo(n), selected: Math.max(n - 1, 0) })
   }
   function focus(i: number) {
-    change({ selected: i, ...(stills ? { mask: buildTo(i + 1) } : {}) })
+    change({ selected: i, ...(stills ? { mask: buildTo(i + 1), mode: 'Build', free: undefined } : {}) })
   }
   async function copy(brief: boolean) {
     play(false)
@@ -181,7 +186,7 @@ function Player({ place, notify }: { place: Location; notify: (s: string) => voi
           <button
             onClick={() => {
               play(false)
-              change(initial)
+              change(startView)
             }}
           >
             <RotateCcw />

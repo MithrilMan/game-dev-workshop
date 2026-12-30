@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "An orbit isolates card orientation from view selection. A forked branch demonstrates interpolation artifacts and why distant scale alone cannot solve parallax.",
+      "reason": "A bridge and a descending road motivate the difference between orienting a card and supplying the missing view. The 65° turn gives cos(65°) ≈ 42% of the width with no correction. The close collectible and overhead flight show why distance alone is insufficient.",
       "version": 1,
-      "fingerprint": "0ae3ba971bde73880fb3ba876f5463e9892cc455e82c918fc64f6aa8a8280b10",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a7ef1f0bd0aa8b96679e57180e0995979f94cffe2284265c57f4ea95739f4a6e",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The camera crosses the bottom arc. The green card rotates with it and stays perpendicular to the gold sightline, unlike the stationary overhead branch pattern.",
+      "reason": "Viewed both arc endpoints, center and enlarged pair. At ±30° both panels keep the center photo. Stepping to ±31° moves the ring only on the three-view panel and reveals the red diamond at opposite edges for opposite angles.",
       "version": 2,
-      "fingerprint": "b7c9781464ff0110789da9b20ab829defe4501714108b093a37b629e5b5ad502",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4cf73633c25dc8964ce6c635a43e5a22e5759def66967e6f258f9302bb4796ba",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Orbiting through the signed angles rotates the edge of the card with respect to the stationary crown. The overhead view makes the right angle to the sightline testable.",
+      "reason": "At a 65° turn, alignment 0, 50 and 100 gave 42%, 84% and 100% projected width at the centered view. The gold ball stayed painted on the same needles. Play went from −65° to 65°, stopped and could be paused earlier.",
       "version": 1,
-      "fingerprint": "3a9b588b7656e69de15ebf540e4a7f5c0c84c4fd87404015bd7b42f3817b9469",
-      "reviewed": "2026-12-27"
+      "fingerprint": "38ddbcad3c5d9d87a41f4abeb679b204029b49f78dc9a98b56d88fc10a8d5874",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity's Trees manual explains replacing distant geometry with billboards. BillboardRenderer documents the shared asset and upright orientation. SpeedTree's silhouette discussion supplies a comparison with retaining geometric detail.",
+      "reason": "Read the Unity 2022.3 Trees page on distant forests and BillboardRenderer on vertical-axis rotation. Epic Impostor Baker distinguishes fixed cards from a blended single sprite and describes three nearest frames. The illustration deliberately selects only the nearest.",
       "version": 1,
-      "fingerprint": "bb468a0c45fadff7d375f27df2b908f691c36a20e54daf25b1052ffc0bcdf4bf",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0659027101e9b064106ead516a0deee654f5608a32c31942691a01c066220c3f",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "At phone size the edge of the card and two stone plinths separate a volumetric fir from its pictured substitute.",
+      "reason": "On the paired plinths the angled panel visibly has a thin edge and a rectangular backing. The real tree extends beyond its trunk on both sides. Both survive at 320 px.",
       "version": 1,
-      "fingerprint": "79e8d6c4e5ecccc23fc70741a793f657cc9dd0955dc4064b9cc1486684b796cb",
-      "reviewed": "2026-12-27"
+      "fingerprint": "46a36e7600bd00e495818906ece2965a39b2bb8b867d96a919e8fb2d260c02d0",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "The front views share two visible ornaments. Turning the mesh reveals other ornaments while the aligned card keeps the original pair. At 65° removing alignment narrows the card. Only one painted view is available.",
+      "reason": "Inspected the orthographic render to texture of the original mesh under the same cloned lights. Front view matches down to the highlights. Both turns expose the far diamond on the left tree only. Dragging the stage exposes the plane. Checked the recorded 65° view separately without WebGL.",
       "version": 2,
-      "fingerprint": "296a95fceeccefaa50e3af6882f984c8f49adea85085b014bdb131833f93e8e9",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1b9b76d6009011aab1f836c6f6edb82068e726c67a2eeea58148bcb7639f3e72",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 65° the left tree showed a changed ornament layout while the card kept the front pair at 0° alignment error. The missing side motivates multiple captures.",
+      "reason": "Front view and Turn 65° change only the stand angle at full compensation. The gold ball moves to the edge of the volume while the photo repeats its original position. Tested both feedback choices about higher resolution versus a different capture.",
       "version": 1,
-      "fingerprint": "34e351986061a9ab37605abce3318946b6712a247f641a36fee1213dc4083bd7",
-      "reviewed": "2026-12-29"
+      "fingerprint": "bdb71b358dde53b1af115229598fda3e1829e162c0ac9e68120d8196c622d87a",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At a 65° turn the text explains the mesh revealing new ornaments while the aligned card repeats its painted pair. Keyboard at 320 and 1440 px · Viewing angle -65° to 65°, Card alignment 0% to 100%.",
+      "reason": "Inspected 320, 390 and 1500 px layouts, both themes, keyboard turn, alignment, orbit, play, zoom, reset and the enlarged diagram. Reloaded saved article and Studio offline. With WebGL disabled the recorded frame describes both ornaments and the diagram remains adjustable.",
       "version": 1,
-      "fingerprint": "2901890b30b7542688c666dc2ce43b5c1389d3d3ff0189b8c73835583d91f20c",
+      "fingerprint": "6dbe78f5e0ff937463baeb0afe98c46aec40c0ed1c6d8c8fad2f084568041afb",
       "reviewed": "2026-12-30"
     }
   }

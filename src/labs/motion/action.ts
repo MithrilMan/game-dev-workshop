@@ -17,13 +17,10 @@ import {
   stick,
   ring,
   cuboid,
-  line,
   batch,
-  tag,
   glow,
   polar,
   range,
-  min,
   max,
   cos,
   sin,
@@ -31,57 +28,10 @@ import {
   tau,
   abs,
   deg,
-  mix,
   rand,
-  randomCurve,
   strips,
   plane,
 } from './kit'
-import type { Holder } from './kit'
-import { arm, hinge } from './mechanics'
-
-function thrower({ root, a, b }: Study) {
-  const shoulder = v(-1.61, 0.3)
-  const wind = b * deg
-  const pose = a < 8 ? mix(1.26, 1.26 + wind, a / 8) : mix(1.26 + wind, -0.37, min(1, (a - 8) / 5))
-  const wrist = (angle: number) => shoulder.clone().add(polar(angle, 0.89))
-  const release = wrist(-0.37)
-  const arc = (t: number) => release.clone().add(v(3.43 * t, 2.38 * t - 2.7 * t * t))
-  const elbow = shoulder.clone().add(polar(pose - 0.43, 0.47))
-  const ball = a <= 13 ? wrist(pose) : arc((a - 13) / 7)
-  const hip = v(-1.8, -0.4)
-  for (const s of [-1, 1]) {
-    const knee = hip.clone().add(v(s * 0.33 + 0.14, -0.38))
-    const foot = hip.clone().add(v(s * 0.46, -0.85))
-    arm(root, hip, knee, 0.108, ocean)
-    arm(root, knee, foot, 0.085, amber)
-    cuboid(root, foot, 0.34, 0.15, 0.25, ocean)
-  }
-  stick(root, hip, shoulder, 0.16, ocean)
-  arm(root, hip, shoulder, 0.22, ocean)
-  sphere(root, shoulder.clone().add(v(0.14, 0.28, -0.35)), 0.19, amber)
-  arm(root, shoulder, elbow, 0.092, aqua)
-  arm(root, elbow, wrist(pose), 0.076, snow)
-  hinge(root, shoulder, 0.1)
-  sphere(root, ball, 0.155, glow(gold))
-  batch(
-    root,
-    range(20).map((i) => arc(i / 19).add(v(0, 0, -0.45))),
-    0.018,
-    snow,
-  )
-  tag(root, arc(1), coral)
-  const path = range(16).map((i) => wrist(mix(1.26 + wind, -0.37, i / 15)).add(v(0, 0, -0.45)))
-  line(root, path, 0.014, glow(aqua))
-  cuboid(root, v(-1.8, -1.34), 2, 0.05, 0.4, ocean)
-  return a <= 8
-    ? 'Wind-up · frame ' + a
-    : a < 13
-      ? 'Forward swing · frame ' + a
-      : a === 13
-        ? 'Release · frame 13'
-        : 'In flight · frame ' + a
-}
 function warning({ root, a, b }: Study) {
   const arena = group(root, v(-0.58, -0.16))
   arena.rotation.x = 0.58
@@ -154,50 +104,6 @@ function strike({ root, a, b }: Study) {
   const frames = abs(a) === 1 ? '1 frame' : abs(a) + ' frames'
   return a < 0 ? 'Approach · ' + frames + ' to contact' : 'Recoil · ' + frames + ' after contact'
 }
-function socket(root: Holder, x: number, y: number, color: number) {
-  const at = group(root, v(x, y))
-  const sign = Math.sign(x)
-  cuboid(at, v(sign * 0.28), 0.48, 0.85, 0.72, ocean)
-  stick(at, v(sign * 0.55), v(), 0.31, amber, 0.22)
-  stick(at, v(sign * 0.21), v(sign * 0.08), 0.29, glow(color))
-  sphere(at, v(), 0.167, glow(snow))
-  return at
-}
-function beam({ root, a, b }: Study) {
-  const left = socket(root, -2.36, -0.49, aqua),
-    right = socket(root, 2.36, a * 0.01, gold)
-  const pts = range(25).map((i) => {
-    const u = i / 24
-    const spread = sin(PI * u) * 0.008 * b
-    return left.position
-      .clone()
-      .lerp(right.position, u)
-      .add(v(0, (rand(i) - 0.5) * spread, (rand(19 * i) - 0.5) * spread))
-  })
-  randomCurve(root, pts, 0.052, aqua)
-  line(
-    root,
-    pts.map((p) => p.clone().add(v(0, 0, 0.04))),
-    0.015,
-    glow(snow),
-  )
-  for (const s of [1, -1])
-    line(
-      root,
-      pts.map((p, i) => p.clone().add(v(0, s * b * 0.00155 * sin(7 * i) * sin((i * PI) / 24), 0))),
-      0.011,
-      glow(s === 1 ? violet : skyTone, 0.8),
-    )
-  const length = pts.slice(1).reduce((sum, p, i) => sum + p.distanceTo(pts[i]), 0)
-  return (
-    'Socket gap ' +
-    left.position.distanceTo(right.position).toFixed(2) +
-    ' m · sampled path ' +
-    length.toFixed(2) +
-    ' m'
-  )
-}
-const skyTone = 0x5ca7ff
 function ribbon({ root, a, b }: Study) {
   const handle = v(0, -0.97)
   const pos = (u: number, r: number) =>
@@ -233,14 +139,10 @@ function ribbon({ root, a, b }: Study) {
 }
 export function action(study: Study) {
   switch (study.id) {
-    case 163:
-      return thrower(study)
     case 164:
       return warning(study)
     case 165:
       return strike(study)
-    case 166:
-      return beam(study)
     default:
       return ribbon(study)
   }

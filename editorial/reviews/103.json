@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Works through two independent wavelength losses, then isolates camera path length with a self-lit target.",
+      "reason": "Reader accepted the revised flooded-stair lesson. The red enamel and white lamp make loss with distance visible. The return to the stairs distinguishes a shorter view from a new light source.",
       "version": 1,
-      "fingerprint": "c64e5c5cfee97dce0122222cc0c14dcdaa89e5f635ddd012838c4c998d36a436",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d0ecc4663e77fd726f54dc577be2087f71597e4397baf2a8b58f8ec6ee774a11",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The one-meter reference and the variable glass are identical at minimum. After five meters red is down to 3% whereas blue still transmits 59%, exposing unequal exponential attenuation.",
+      "reason": "The white source stays at 100 in each channel. Moving the camera from zero to five meters lowers red to 3%, green to 17% and blue to 59%. Reset returns to the two-meter example. Compared the lamp color, bars and labels in the phone view and enlarged drawing.",
       "version": 2,
-      "fingerprint": "391883dfc33ce978e84eaa0d60c9b75a3ac5f0f3651fef45c09cf53bd54612a6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "54f5b116d5695563dbf0ff53e3d8995bd16ac43f772a5ef24c78bb7982363b50",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The nearest stair glows gold while the receding steps lose warmth and finally disappear into blue. The sequence survives at phone width.",
+      "reason": "The existing ImageGen staircase is now the opening problem. The gold near steps and distant blue ones remain distinct at phone width. The chapter treats the shafts as evidence of scattering in the illustration, separate from the controlled test.",
       "version": 1,
-      "fingerprint": "37d1889c887d0ab1afbfa4b57c56581704590f59bfd2ddac8cb8a901c94f5ca8",
-      "reviewed": "2026-12-27"
+      "fingerprint": "23317f2ff8c1d9003fd3b6e866f6e4b9b5acd3244dce8ad0ee327e663844de0f",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Path length changes the glass transmission in meters. The supplied per-meter fractions let readers predict the stronger loss of red and compare against a fixed one-meter path.",
+      "reason": "Tried both ends of each slider, rotated, zoomed, expanded and reset. The left reference stayed unchanged when adjusting water. The independent lamp diagram uses the example loss rates. Article and Studio restored one meter with a rotated view after an offline reload.",
       "version": 1,
-      "fingerprint": "bfd8646a3d3a958806ec76e93a90d855acd131605b66d1744fbbc62a93f5add8",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c7ad9810d5ea0958e8e81e65d71c4d49343184d7c0208105357447abd396103a",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "PBRT’s absorption and homogeneous transmittance sections explain the exponential loss used in the two-meter example. Catlike Coding’s underwater fog example supplies the camera view.",
+      "reason": "PBRT 11.1.1 and equation 11.7 cover energy loss per distance and Beer’s law. NOAA Ocean Exploration explains the absence of red illumination at depth. Catlike Coding illustrates the separate problem of finding the submerged path and adding fog.",
       "version": 1,
-      "fingerprint": "f329802eb5c7248684570f33f037c10e13c4aa5d471a25c4da103e8035ea3708",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3ebe9b0070f6427c45831f17cf95a659c0711a5a62008b8683846c10d423c5b0",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "Zero path length restored all stripes. At the default length the far blue channel stayed at 77% while reducing red absorption restored red from 2% to 100%. The wedge isolates exponential transmission without added light.",
+      "reason": "Rendered the twin procedural helmets in Chrome with WebGL 2. The white lamp measured 255,255,255 on the left and 137,186,232 on the right at two meters. Decoding sRGB gives 25%, 49%, 81% in linear light. At zero path the helmets matched. Full red loss removed red alone, even at an oblique angle. This is a uniform outgoing path, not two-way underwater lighting.",
       "version": 2,
-      "fingerprint": "cdf6ad858f4faccea2cb9f28ed7f6066d0b14336c8dc27f48a2f2ca783bd295a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "debcbb7e21982f3f17cb21869e4dfeeefd1e5d8b2b094b7c0c312316d57f6d3c",
+      "reviewed": "2026-12-30"
     },
     "evolution": {
       "status": "verified",
@@ -53,16 +53,16 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At 215 cm the far red transmission fell from 100% to 2% while blue stayed at 77%. The wedge demonstrates cumulative loss without a scattered-light term.",
+      "reason": "The two presets keep red loss at 50% per meter. The lamp changes from 50% red at one meter to 25% at two, while the reference stays white. Tried both door answers. The explanation distinguishes light arriving at the paint from the part travelling to the player.",
       "version": 1,
-      "fingerprint": "273a0e06fe9dce55c9a184fd90254e2002f51fe249212b4e4db568bfda256c99",
-      "reviewed": "2026-12-29"
+      "fingerprint": "8f889135a6b3b6c0a9f159e971d89c4049fcf9374348265fb6bf511eed02024b",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Separate far-edge transmission readings of 2% red and 77% blue convey the wedge result without identifying stripe colors visually. Keyboard at 320 and 1440 px · Path length 0 cm to 450 cm, Red absorption 0% to 100%.",
+      "reason": "Checked desktop, 390 and 320 px layouts, both themes, reduced motion and keyboard controls. Named readouts distinguish channel losses without color. With WebGL disabled the recorded helmet pair is labeled, the diagram is still adjustable and the text explains the measurement.",
       "version": 1,
-      "fingerprint": "207cd52b7345cd9c89113845c87b2f660067b337358b5935c1d9b75748efd69f",
+      "fingerprint": "e7adbf8adfaefefccbf55a1cfcc806e0ce1bc0f2d3b122e2887d351ef6f0491f",
       "reviewed": "2026-12-30"
     }
   }

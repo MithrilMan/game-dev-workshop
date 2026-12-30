@@ -1,4 +1,4 @@
-import { boundary, frame } from './timing'
+import { boundary, db, frame, gainAt } from './timing'
 import { allocate, alarmTime, pattern } from './towerPlan'
 import type { Solo } from './tracks'
 type Panel = {
@@ -82,7 +82,8 @@ export function eventTable(
   rule: number,
 ): { prediction: string; rows: string[][] } {
   switch (id) {
-    case 290:
+    case 290: {
+      const motorAt = (ms: number) => db(gainAt(ms, value, rule)).toFixed(1) + ' dB'
       return {
         prediction: rule
           ? 'Predicted hold · ' + (value + 20) + '–' + (value + 120) + ' ms'
@@ -96,11 +97,13 @@ export function eventTable(
                 ['Recovery', value + 120 + '–' + (value + 240) + ' ms'],
               ]
             : [['Motor gain', 'Unchanged · 0 dB throughout']]),
-          ['Click onsets', '500, 550 ms'],
+          ['Motor at first click · 500 ms', motorAt(500)],
+          ['Motor at second click · 550 ms', motorAt(550)],
           ['RMS window', '500–580 ms'],
           ['Gate slam', '1,000 ms'],
         ],
       }
+    }
     case 291: {
       const reply = boundary(value, rule),
         wait = reply - value

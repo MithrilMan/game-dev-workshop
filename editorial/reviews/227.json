@@ -46,9 +46,9 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "Stage 7 bends vertical poster frames near both corners while the central ring stays nearly fixed. Removing distortion straightens the margins without changing the camera. One radial function warps the view.",
+      "reason": "Street stage 7 tilts the side posters through a radial warp. The distant central hoop stays centered. Removal straightens the panels and preserves the glow. No supporting pass was required in isolation or in the brief.",
       "version": 1,
-      "fingerprint": "c085ed6c1da606a22ebf0a3db17bd86b5e5b6239402030905b14373e62732e39",
+      "fingerprint": "d64ca3408b3f058e9758f72011fa193d0164c9bb599d393a8958fb0d4c88c8c9",
       "reviewed": "2026-12-30"
     },
     "practice": {

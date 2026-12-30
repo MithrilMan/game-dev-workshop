@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The eight-millimeter corner example predicts a half-weight position. The profile test identifies a failure of linear eyelid travel that the flat mask cannot reveal.",
+      "reason": "A low offer leads from the first hint of a smile to a controllable grin. Matched offsets explain a half-weight position, then a shared lower eyelid illustrates addition. The shopkeeper needs another target to lift one corner alone.",
       "version": 1,
-      "fingerprint": "952fd372b90610b0f0efa84ead4d6f337dcf6593bfcff76f22ea44301756b7c0",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1cc3eef66a8f831123bfe288edb9c2bc3e799f1232a041ff556e646dd0843b51",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The white corner vertices move upward while the center descends. The dark neutral dots stay in a straight line, making the local offsets readable independently of the face outline.",
+      "reason": "The neutral lip is straight. At 50% the magnified corner is two squares across and four up, at 100% it reaches the ring four across and eight up. Checked the enlarged view and stacked phone layout, including the 40% shared setting.",
       "version": 2,
-      "fingerprint": "84357b5eee7e02c5ce8cba3fcbcf8b470b364fa428c6845d1e1f36e12cbbff00",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ad5db3b27cae5269715b15ad222bcce50b0788809180584acbd62729766fe2ef",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The mouth, cheeks and eyelids change across three aligned faces. The closed eyes and widening smile remain easy to compare at 320 px.",
+      "reason": "The same green merchant moves from pressed lips to a small smile to a toothy laugh. Covering the mouth leaves visible changes around the eyes and cheeks even at phone width.",
       "version": 1,
-      "fingerprint": "ae959387f4f3d273895542e86dfd952505213110c25821be176f434465cac993",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9019d1bc4fbee7198424c07531782ffcea875f24ac98fd43d12e4a94bbbd76f8",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The smile weight moves the corners and center in different directions. Returning to zero puts each of the seven vertices back on its own rest point, a direct check of one morph target.",
+      "reason": "Checked the neutral pair, a half smile held through Play and the full grin with lids open, halfway and shut. The upper lid passes over the highlights and iris while the mouth corners stay at the selected height.",
       "version": 1,
-      "fingerprint": "cd479ffb9cd5fc5970384fb92e11c7c1c5a7ef3b6ac3ffa5d734082c79386d0f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a8627a53e54b55fdb05df603bf9a3baaac01d989ea54773401ce73d07de7612d",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender’s Relative Shape Keys covers facial target mixing. GPU Gems chapter 4 discusses combined facial modifiers. The lid profile is a geometric test beyond the simplified procedural mask.",
+      "reason": "Read Blender 5.0 on relative keys and cumulative offsets. GPU Gems chapter 4 describes copies of a neutral head and smaller modifiers combined with expressions. The millimeter values come from the local portrait.",
       "version": 1,
-      "fingerprint": "cc45b4b92fa3d6bbe8db8edc1d2d90e18c330e0951777083f002f571a90bec3b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "36a9281f6cbf8602fbd984f164540e4a14feae4fac551122dc0e6c09aa23f123",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "The neutral mask never moves. Smile lifts the right mouth corners between the two extremes, while Blink takes the eyes through flattened ovals to closed lines without unwinding that smile. The blink approximates lid motion.",
+      "reason": "Inspected the relative position attributes on the lip and lid strips. Read actual Three.js vertex positions at five smile weights and three blink weights. At half smile the corner rose 4 mm and spread 2 mm while the center rose 1.1 mm, independent of Blink. Lids cover flat eyes.",
       "version": 2,
-      "fingerprint": "9e3c401ee5d30ca04f5a0c6bcef48f9c825443afb0cbc1080cce95239d0e28ff",
-      "reviewed": "2026-12-29"
+      "fingerprint": "366894ef2ff7997c8a5d58004aed7f951297b280292fd770f1d721b780e85688",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "The right mask retains raised mouth corners at full smile while its eyes flatten to lines. The neutral left mask stays open-eyed. Independent procedural targets explain the result.",
+      "reason": "Both presets hold Smile at 100%. The upper lid hides the pupil in the second while the white teeth and raised mouth corners retain their shape. Checked both explanations and the 50% counterexample.",
       "version": 1,
-      "fingerprint": "4b35973a8ae45fd1b24b343432eef4ccb7897fc791ce23879cfb6af145cd9f49",
-      "reviewed": "2026-12-29"
+      "fingerprint": "df84b782cdf9d67949fde2b43124670b678838ec8be4f02edcde6fa4aeebd19f",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The blink reaches 100 while the smile stays at 100. The neutral reference and description distinguish flattened eyes from mouth movement. Keyboard at 320 and 1440 px · Smile 0% to 100%, Blink 0% to 100%.",
+      "reason": "Keyboard playback, both sliders, reset, orbit, zoom and enlargement worked. Verified saved model and camera values in article and Studio offline at 1500, 390 and 320 px. Checked both themes and the recorded portrait with WebGL disabled.",
       "version": 1,
-      "fingerprint": "4e4d4f767ba79b1d1bf5894e09e196a2991e1755d6398bb236c688941b4d705b",
+      "fingerprint": "1b5bc4416cddc0b57f8c493d3e5f58d32c0e479e3fda52788d5737c4dd1bfd23",
       "reviewed": "2026-12-30"
     }
   }

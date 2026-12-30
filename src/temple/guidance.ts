@@ -4,6 +4,7 @@ type Guidance = {
   question: string
   tryIt: string
   view?: View
+  camera?: [number, number, number, number]
   knobs?: [number, number, number]
 }
 
@@ -64,6 +65,12 @@ export const guidance: Partial<Record<number, Guidance>> = {
       'Keep Metalness at one. Drag Roughness down and back up while watching the panels reflected on the sphere. Their outlines spread into a wider, softer patch. Check the same change along the blade.',
     knobs: [1, 0.62, 0.9],
   },
+  112: {
+    question: 'Where does the stone meet the floor?',
+    tryIt:
+      'Choose Isolate. Dark areas show where the effect removes the most light. Change Sample radius to see how far the band reaches. At zero Strength the mask turns completely white.',
+    view: 'Scene',
+  },
   115: {
     question: 'What lights a step that the sun cannot reach?',
     tryIt:
@@ -111,11 +118,12 @@ export const guidance: Partial<Record<number, Guidance>> = {
     view: 'Compare',
   },
   205: {
-    question: 'Why does the distant arch lose contrast before the sword?',
+    question: 'Can you still pick out individual pines beyond the sword?',
     tryIt:
-      'At zero Falloff, density is uniform and Layer height has no effect. Increase Density and compare the near steps with the distant arch. In Isolate the longer paths transmit less light. The sky tint is fixed in this model.',
-    knobs: [0.055, 1.2, 0],
-    view: 'Compare',
+      'Look past the red ribbon to the trees on the left. Pick Isolate to see how much light reaches you directly from each surface. Pale means more gets through. With Falloff at zero, Layer height has no effect.',
+    knobs: [0.025, 1.2, 0],
+    camera: [-14, 3, 6.1, 1.9],
+    view: 'Scene',
   },
   214: {
     question: 'How quickly does the air clear with height?',

@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The illustration rejects nearby dots, while the live candidate search can still accept a close pair. The shadow example and spectral caveat explain why spacing alone cannot certify blue noise.",
+      "reason": "A cluster of fireflies leaves a bright patch after defocus. The chapter moves from choosing one more position to low spatial frequencies and a noisy railing shadow. The chart and study share the exact 120-dot presets. A separate time axis and grid artifacts are discussed.",
       "version": 1,
-      "fingerprint": "b053785cafddb7a8b13c606b5807cb143dff3b7f3a4bbf998f94ad54a60413a9",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a1d5aa344fd5b727c7b458220a031a0265929ff4623a58294750b413df903d41",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero spacing the clusters coincide across views. With the largest gap, close pairs are removed without aligning the points to rows. The point count stayed at 88 for all 101 input values.",
+      "reason": "Traversed all twelve bands, reset and enlarged. A separate pairwise calculation on the actual point positions recovered the first band at 1.15 versus 0.06 and the ninth at 0.75 versus 1.45. Both axes and the dashed random expectation stayed fixed.",
       "version": 2,
-      "fingerprint": "542a7af111d3f601be577941ef129e28f3814d69b3c914e21fcfbe0e2fe9bd26",
-      "reviewed": "2026-12-27"
+      "fingerprint": "aafd218371e60763a05830e6ee9dc17b6f7ed4fece86ed64eb9b2573a8eeb8bb",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "NVIDIA’s spatiotemporal blue noise discussion separates frequency content in space and time. The linked sample project discusses distance metrics. The tile’s periodic best-candidate rule was checked in the local renderer.",
+      "reason": "Read Physically Based Rendering on low-frequency power, spectral peaks and perceived error. NVIDIA’s spatiotemporal article and repository distinguish spatial filtering from temporal behavior. The two measured fields and spectra use local samples.",
       "version": 1,
-      "fingerprint": "08fedd9f9266c8a2c165a40ed3c3a9f6ec118191dd37fb64621d3b6e7e158554",
-      "reviewed": "2026-12-29"
+      "fingerprint": "085348e0babeb4aa56224a1e078df6d9770c93882b9cfc1094c6e7d23c08e166",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Visible isolated gold points cover the frame without large clumps. The caption leaves spectral verification to an actual sample set.",
+      "reason": "The gold flecks remain discernible at 320 px. Their irregular distribution sets up the firefly question. The measurements belong to the generated points below, never the painted field.",
       "version": 1,
-      "fingerprint": "8e29947aa68e1e7b877050d5f9fb3791306a1fd2c02dad4fed4917df9075d943",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4ee094434c61b7e62e7ee8a885502242ee5e293c7394566ffae06f144148ae83",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing the minimum separation removes near-touching pairs without changing the population. The caption limits the example to spacing, one property of blue noise.",
+      "reason": "At 24 samples the blurred tiles retain visible bright islands even at 42 choices. At 240 the broad dark regions fade on both sides. One candidate restores the same pattern and density on each side. Checked the intermediate setting too.",
       "version": 1,
-      "fingerprint": "77f7a4b06c62e9a93ac861802cd77c3bcb8e613599c24be4aca12e95843b7aca",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9b55d06f1250cf6c56503c3093ef9c7dda19dc2758a30f569d204f2effb3334e",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "At the default candidate count, increasing density from 24 to 240 points shrinks the marked gap on the right from 13.11% to 3.68%. At one candidate the tiles match. This is a wrap-aware spacing comparison without spectral measurement.",
+      "reason": "The CPU places points on a repeating tile and samples Gaussian density on a 128 by 64 grid for the Three.js planes. An independent direct distance sum confirmed 43.0% and 13.5% density variation at 120 dots. This measures density, not error in a rendered shadow.",
       "version": 2,
-      "fingerprint": "53210b44c1d140d4ede12c5574023d58fac394dd4f681d01c614b2233abbb300",
-      "reviewed": "2026-12-29"
+      "fingerprint": "21c3755a6905d5128752e301e05a4d297205b6c2a5c28ff7784f943e5284db28",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "With 24 points one candidate duplicates the random tile. At 42 candidates the marked pair spans the wrap and the gap rises from 2.74% to 15.74%. No spectrum was measured.",
+      "reason": "Both setups keep 120 dots and the same blur. At one candidate the bright knot near the top right of the random tile repeats on the other side. With 42 the matching pool dissipates. Checked the prompt, both feedback states and exported preset values.",
       "version": 1,
-      "fingerprint": "1a1b6b5923efa85b884085daccae08de24d48cb2302dd938a5552ff6a960d96a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "b95d23d68bfa36110b2b5f89408d1bc86f77f7dedf5f1e22f234873ebf43ecf3",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The closest-pair reading increases from 2.74% to 15.74% of tile width, making spacing comparable without seeing the circles. Keyboard at 320 and 1440 px · Sample count 24 to 240, Candidates 1 to 42.",
+      "reason": "Checked diagram and live views at desktop and phone widths, both themes, keyboard sliders and zoom, enlargement, reset, no-WebGL still and offline restoration. At 360 px the additional 24-dot, 34-candidate link restored 96.6% and 54.9% in both article and Studio.",
       "version": 1,
-      "fingerprint": "fe622680d0452d0050eb2592569dbcc05623a91e6b02909558b17885998ab39b",
+      "fingerprint": "dc39ad0a794482b81772c81aba9e08a2de138d6a4c01f0bee5e4537cfe114d8a",
       "reviewed": "2026-12-30"
     }
   }

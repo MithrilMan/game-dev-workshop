@@ -1,3 +1,5 @@
+import { FieldStudy } from '../exercises/FieldStudy'
+import { fields } from '../exercises/specs'
 import { useState, useEffect } from 'react'
 import { ArrowUpRight, ChevronLeft, ChevronRight } from 'lucide-react'
 import { groups, entries, term } from '../catalog'
@@ -62,6 +64,7 @@ export function StudioHome({ notify }: { notify: (s: string) => void }) {
             Read the lesson <ArrowUpRight />
           </a>
           <Example id={id} notify={notify} studio />
+          {fields[id] && <FieldStudy id={id} studio />}
         </div>
       )}
     </>

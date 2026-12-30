@@ -1207,6 +1207,7 @@
     "name": "Camera & optics",
     "legacy": "/argomenti/camera-e-ottica/",
     "terms": [
+      { "id": 294, "name": "Eyeline Match", "search": "film editing cutscene camera angles screen direction shot reverse shot eye line point of view POV continuity editing" },
       {
         "id": 219,
         "name": "Depth of Field",

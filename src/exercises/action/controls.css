@@ -1,0 +1,71 @@
+.fieldStudy .actionRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-block: 10px;
+}
+.fieldStudy .actionRow button {
+  flex: 1 1 auto;
+  min-height: 40px;
+  font: inherit;
+  font-size: 14px;
+  border-radius: 8px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  background: var(--tile);
+}
+.fieldStudy .actionRow button:is(:hover, [aria-pressed='true']) {
+  color: var(--accent);
+  border-color: currentColor;
+  background: var(--dim);
+}
+.fieldStudy .actionRow button[aria-disabled='true'] {
+  color: var(--muted);
+  cursor: default;
+}
+.fieldStudy .actionScene {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  background: #101a2e;
+}
+.fieldStudy .actionNote {
+  border-inline-start: 3px solid var(--accent);
+  padding: 8px 12px;
+  font-size: 14px;
+  color: var(--ink);
+  background: var(--dim);
+}
+.fieldStudy .actionRow input[type='range'] {
+  width: 100%;
+  height: 28px;
+  accent-color: var(--accent);
+}
+.fieldStudy .actionRow label {
+  flex: 1 1 152px;
+  min-width: 0;
+  font-size: 14px;
+}
+.fieldStudy .actionRow select {
+  display: block;
+  margin-top: 4px;
+  width: 100%;
+  min-height: 40px;
+  background: var(--tile);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 6px;
+  color: var(--ink);
+  font: inherit;
+}
+.fieldStudy .actionLog tr[data-now='true'] {
+  background: var(--dim);
+  color: var(--accent);
+}
+.fieldStudy .actionLog td,
+.fieldStudy .actionLog th {
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}

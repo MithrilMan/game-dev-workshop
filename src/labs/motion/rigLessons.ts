@@ -14,12 +14,14 @@ export const rigs: Record<number, Lesson> = {
     'Look at the gold region around the sleeve’s center. A wider blend shares the bend with more neighbors. The center stays evenly weighted. Bend the elbow to see it pinch.',
     'The CPU blends two transformed positions per vertex. Color shows the transition in bone weights. Dark seams mark every third mesh ring. This example uses a planar bend and linear skinning.',
   ),
-  149: lab(
-    pct('Smile', 76),
-    pct('Blink', 28),
-    'Compare the neutral mask on the left with its twin. Mix the smile with a blink and follow the mouth corners and the eyelid rim separately.',
-    'The lips and eyelids interpolate between procedural shapes. The eyes flatten to simulate a closing lid. The simplified controls affect separate regions and have no collision checks.',
-  ),
+  149: {
+    controls: [pct('Smile', 76), pct('Blink', 28)],
+    observation:
+      'Set Smile to 50%. Press Play to close the eyes slowly. Check the height of the mouth corners before and after the blink.',
+    method:
+      'The left portrait stays still. On the right, Three.js moves matching vertices on the mouth, brows and lids toward their sculpted positions. The eyelids slide over flat eyes. Each feature responds to one weight here. At this scale one model unit represents 40 mm.',
+    cycle: { axis: 1, milliseconds: 1900, once: true },
+  },
   150: lab(
     ['Bend', 0, 108, 88, '°'],
     pct('Correction', 82),
@@ -68,12 +70,14 @@ export const rigs: Record<number, Lesson> = {
     'Turn the amber footprints away from the straight guide. The cyan aim arrow reveals how counterrotation in the torso preserves a target direction.',
     'This overhead pose rotates a hip frame and compensates at the spine. It shows orientation warping on one pose without foot locking.',
   ),
-  158: lab(
-    pct('Run weight', 62),
-    ['Phase', 0, 90, 35, '%'],
-    'The outer figures walk and run. Scrub the phase, then adjust the center figure between them. Check the arcs of the hands and feet.',
-    'Local joint angles interpolate between two analytic cycles at the same phase. The demo has no ground solver, so a foot can slide even with aligned cycles.',
-  ),
+  158: {
+    controls: [pct('Run weight', 50), pct('Phase', 25)],
+    cycle: { axis: 1, milliseconds: 2000 },
+    observation:
+      'Follow the turquoise thigh on each courier. At 25% of the stride it points forward. Press Play to watch all three, or move Phase to pause at a particular pose.',
+    method:
+      'The left courier walks and the right one runs in place. The middle one blends their joint angles. All three use a slow two-second stride for comparison. Each cycle has eight key poses per side. We adjust the height of the hips to keep the boots above the floor and add a short airborne interval for the run. The boots can still slide. The angles measure the turquoise thigh from vertical, positive toward the right.',
+  },
   159: lab(
     ['After start', 0, 1600, 640, ' ms'],
     pct('Damping', 26),

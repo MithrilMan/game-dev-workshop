@@ -69,7 +69,19 @@ export function workshop(canvas: HTMLCanvasElement, id: number) {
     camera.zoom = id === 113 ? 1.16 : 0.86
     camera.updateProjectionMatrix()
   }
-  let previous = -1,
+  // Keep the sampled height field resident while the reader changes its influence.
+  function prepareBumpTile() {
+    relief({ id, root, sun, a: 100, b: 0 })
+    const tile = root.children[0]
+    if (!(tile instanceof Mesh) || !tile.material.bumpMap) throw Error('Bump tile requires a height map')
+    const maximum = tile.material.bumpScale
+    return (scale: number) => {
+      tile.material.bumpScale = maximum * (scale / 100)
+      return (scale === 0 ? 'Smooth face' : scale < 0 ? 'Engraved sun' : 'Raised sun') + ' · 2 flat triangles'
+    }
+  }
+  const shadeTile = id === 40 ? prepareBumpTile() : undefined
+  let previous = NaN,
     description = ''
   return {
     draw(a: number, b: number) {
@@ -92,7 +104,8 @@ export function workshop(canvas: HTMLCanvasElement, id: number) {
       )
       camera.lookAt(0, 0, 0)
       if (id === 113) camera.position.y += a * 0.0035
-      if (a !== previous || theme === 'waves' || theme === 'shadows') {
+      if (shadeTile) description = shadeTile(a)
+      else if (a !== previous || theme === 'waves' || theme === 'shadows') {
         release(root)
         description = themes[theme]({ id, root, sun, a, b })
         previous = a

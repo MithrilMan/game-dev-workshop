@@ -1,9 +1,11 @@
 {
   "reader": {
-    "status": "baseline",
+    "status": "verified",
+    "reason": "Inspected the illustrated opening and in-chapter diagram on phone and desktop in both themes. Verified all 294 mobile articles after scrolling to the actual live view, including keyboard access to the first source.",
+    "reviewed": "2026-12-30",
     "files": {
       "src/App.tsx": "0fa503d1f8006ed96f4f3f61d5d9ee9a534221aae42c85d7d2570108d8d83caa",
-      "src/Article.tsx": "625680c6a313d11ff3344e9672603b3528fd5a05616d718c607044ed3502e204",
+      "src/Article.tsx": "1b717538bdcb2164dc93813d3401bc685a3c1ab4f3990a9b6a5fa4fa1ef2c98b",
       "src/Listing.tsx": "6f1056189cbd7de435eaeb315f4d4e5a38ce1e19106c13693cbbee5f91727a78",
       "src/Navigation.tsx": "02f36d7ea3d2f674b28ea987a9096e4480bfbcdb80af70ff081921026ff4acec",
       "src/header.css": "4c777c393c9cafffc3cb6bdf927534b3efd31b85a0c91e93e86865f401875166",
@@ -11,7 +13,7 @@
       "src/agents.css": "a2838a75fdf0d7858ac50b04d79af9bea97056970c4b49b965ae5851f1a8a9cf",
       "src/Offline.tsx": "875dea6bf34c9fafcc7986922226d764d3bc2fe23865ec06147b0fda341af2bc",
       "src/offline.css": "c89e96c87f1db1d72efde090bc186d21b70bf03acac7203a2bbea2b2cba075cf",
-      "src/main.tsx": "751b04794e68f9bf00bd622e6f2c30aef17870982297f53f99ece608459b6468"
+      "src/main.tsx": "d58550c0312d70fb4bfa814bf15b132f2ffc7d753acfbef764f17bdea1be97b8"
     }
   },
   "links": {
@@ -24,17 +26,17 @@
   },
   "practice": {
     "status": "verified",
-    "reason": "With the local server stopped, Chrome exposed the comparison note as the group description for every term at 320 and 1440 px. Tab moved between the first two presets. Their pressed states and values changed with Enter and Space, and both answer buttons produced feedback.",
+    "reason": "The lamp pair now shares the first row at 320 px with Painted shadow below and the Studio link beside both. Tested the three setups in the reader, in Studio and in the recorded version. The browser check still reaches the controls of all 294 entries.",
     "reviewed": "2026-12-30",
     "files": {
-      "src/practice/Example.tsx": "ac56eda2a8376c56797da487160fc4a7ccf6850b7c86216f2db20e45282fc5f2",
+      "src/practice/Example.tsx": "cf5bf1f967e77ce874bfdea37a0918077d231dd8fb01940bf076576f6147e3e3",
       "src/practice/practice.css": "f960ab0eebb89b5c07cd476f2798b6a4247bed817d90b79bc11aa474b27a7d7c",
-      "src/practice/modes.ts": "fb680c3a608a53a638e471ed65e87f4800c33f0cf022bdd248ddba65d82d3842",
-      "src/labs/StudioHome.tsx": "f8b4b00c37979466b4fd5e384face370cc86f143285821e23d2222f6a07aad65",
+      "src/practice/modes.ts": "20c06181012f5072c695017e318a755532bb025514d386aaa4759fe67bfb85de",
+      "src/labs/StudioHome.tsx": "550c335658ec616cc98c6335eabd718b0c35ac609cff7ecc1369a463f4fd02a0",
       "src/labs/Bench.tsx": "57d68cee0e1bed38d27fb2565ddd62f1ff3a9a2b0dd56bd93eb22abde1f891c3",
       "src/labs/studies.ts": "c253f7c5c7bad159092f9fd09f734005e5a2ab32d00039068f2f90f9bd8e74c0",
       "src/labs/useLessonPanel.ts": "5ab0a948205108b4ee3927193c77956534ff1d35523ae9a8bd3be00e8854b433",
-      "src/labs/lessons.css": "fecb65deb39b04dd9851e31eab7c6fdbe4b99d523ea45300fb12e7da0c8dd352"
+      "src/labs/lessons.css": "0d1902f51df66da1b7877de77993548424f6a976c094487e4e643ae11ed677cc"
     }
   },
   "learn": {
@@ -50,35 +52,41 @@
     }
   },
   "diagrams": {
-    "status": "baseline",
+    "status": "verified",
+    "reason": "Inspected the opt-in paving image under its moving SVG gate in both themes, enlarged and stacked at 320 px, and on an offline subpath reload. All 294 pages passed the mobile reader run. The same geometry layer draws over an empty background for diagrams without images.",
+    "reviewed": "2026-12-30",
     "files": {
-      "src/Diagram.tsx": "6f99dec106a59e2d3c75c51106955edd69b2ba1850ceef3ec9b8d48e69c5d540",
+      "src/Diagram.tsx": "8cdf0b6bff01573181dd29f4ccc0f594b488812d52867e01c9c46fc5799cd9bc",
       "src/illustrations/diagram.css": "fd40c5c20eaa31eaa6357098c5ffaadf20c1855683b5c2166e5a3e679f997dad",
       "src/labs/Illustration.tsx": "dff9d66a5c5867a4073c5ac8effb60cd2befb5cd6249a448b3be6e0dc287b130"
     }
   },
   "orbit": {
     "status": "verified",
-    "reason": "In Channel Packing the zoom controls stayed below the full nine-dot mask in the phone studio. Keyboard zoom changed the camera from 100% to 110% and back. Checked enlargement, escape, reset and the illustrated fallback.",
+    "reason": "Ran the continuous case turn in #26 and single traversal in #166. Play advances the chosen control and a preset stops it. Checked the ordinary two-control surface #53 and model #138 also stay manually adjustable without a Play button. Compared wide and 320 px Studio and article layouts, keyboard and offline restores.",
     "reviewed": "2026-12-30",
     "files": {
-      "src/labs/OrbitBench.tsx": "2a5efcb326758103573e18f7f85ce9cb6c8919a7569c418f62ebe2b181489a65",
+      "src/labs/OrbitBench.tsx": "aa167bb0da20f9a8abfd92c578232c900d9cd02ae403a9adc5cfef856d488e08",
       "src/labs/spatial.ts": "e0fab312274e6c585303ebd780fb240906bec26819fd1430157e66235ecf9be3"
     }
   },
   "runtime": {
-    "status": "baseline",
+    "status": "verified",
+    "reason": "Passed the current renderer to the optional study mount. Checked the new #80 capture as well as a zigzag beam in #166, the tunnel rising from 1 to 11.80 times exposure in #239, mirrored rays in #138 and both highlight shapes in #53. Switching lessons preserved the navy background and working controls.",
+    "reviewed": "2026-12-30",
     "files": {
-      "src/labs/runtime.ts": "19271e714bde9932c0c70821257531f0e1d65f0b21d21d0bbdcbbb0896797d60",
+      "src/labs/runtime.ts": "27304436b0a24eb2244a6100392a65cd53434f2e85b52aad04e5590d5c21bc31",
       "src/worlds/primitives.ts": "fd89fd98aeb713fe6b934b03c0bbf8ec149f7fcfb1876bd9bef11bcae52f5a0e"
     }
   },
   "audio": {
-    "status": "baseline",
+    "status": "verified",
+    "reason": "The event table uses the same gain envelope as the timeline. Compared 0 and 12 dB and a 520 ms partial overlap in the article. In Studio the silent saved mix and the blind round still worked. Checked the other three schedule branches for bar, bell and drum predictions.",
+    "reviewed": "2026-12-30",
     "files": {
       "src/labs/audio/Gate.tsx": "e123417409fb1b52b6d86f2fe6ba432b744733e8c2ac96a0720814554429cb31",
       "src/labs/audio/gate.css": "3a9cef213a50c775ab4c0a345048dd27580d7d8e69ef31d9027de0398add49a9",
-      "src/labs/audio/panels.ts": "0d1c49a58aba4fc894466a4de1cb596627d848b2f14bb2369bfe257321d87691",
+      "src/labs/audio/panels.ts": "b2aee163a00d36009d6f1f5f80839b3c004646badb6eb668e43c27efa57587f7",
       "src/labs/audio/timing.ts": "35cf68f4e50e22d47faa3829124b9e81bb724cb475c9a1aad0d1bc5924dcdeda",
       "src/labs/audio/tracks.ts": "8e0925dfb324e0a8351c1f110a89dbeae0c2f7f65edfe93b3a2c7f8afd2736cb",
       "src/labs/audio/useTransport.ts": "b87a95b9898764ee17b71d4dcbdfe2e03ef2d0e8d193612e0644dddc18ceb024"
@@ -93,116 +101,169 @@
     }
   },
   "materials": {
-    "status": "baseline",
+    "status": "verified",
+    "reason": "The bump example reuses one sampled texture as its scale changes. In Studio the adjacent RGB normal tile stayed flat, displacement raised the sun above the rim, and tessellation changed 18 triangles to 4608. Verified bevel highlights, separated contact shadow, terrain mesh density and the wave marker in the other scene paths.",
+    "reviewed": "2026-12-30",
     "files": {
-      "src/studio.ts": "6dccab28099bc20c77e8d9d0d48c4f2aca0cc4953ddf1e2e72d05fd4af7a7147",
+      "src/studio.ts": "c8b008b0213df1e10b94818dfabc68ef4a8a5cbd4a593ca2399547661493c639",
       "src/MaterialLab.tsx": "9b4817dc601cd636fbb912d5d63ee62070f959a1e38d3d8013ae60c644e7760a",
-      "src/worlds/stage.ts": "135f7deb2600afd20f440d9886674945963f1b367ffdb27842ce3bc4f6482f9d"
+      "src/worlds/stage.ts": "7c23b4a7b06e3a48b70be16d918821729923ca031a5874733d969df1e1a92e8d"
     }
   },
   "temple": {
     "status": "verified",
-    "reason": "Checked isolated signal descriptions for the guard and gem, pedestal seam, spark drift and scout memory in the article and studio at both widths offline. Scene removed each message and Isolate restored it. Negative wind reversed the drift and zero births removed it. The pass definitions and shaders newly watched here are unchanged.",
+    "reason": "Checked the signed aperture projection and its changing row descriptions in #220. After switching Studio through penumbra, prepass and bloom, each isolated signal still showed its distinct mask and the returned bokeh view accurately described the five upper sides and lower dots.",
     "reviewed": "2026-12-30",
     "files": {
       "src/temple/Divider.tsx": "cf9f03ce33f855d3deea2bd74bf9d3c9eeb4bebbbe13610566ade89a2b020cef",
-      "src/temple/Studio.tsx": "11f495b85120abdbdfdc8737e8df2afbf393d632120068afae1a2cc8a44fdc89",
-      "src/temple/comparisons.ts": "0983949d89af7709d6a0bac65b95af465875c83d508c7b341d39ab15c5d80d3c",
-      "src/temple/experiments.ts": "ddb12c4ba8ebfc9302fec91c914cf3ad0f39c7cd83e35c1fa4bd8ae24067648e",
-      "src/temple/optics.ts": "8dc524e7cda2f7cf61cba1b960f36c2de4cec465ee119891baf0ffc4bc8bbb06",
+      "src/temple/Studio.tsx": "6b580e2a697217bede36d8dab1e3eaa13468d246b27c0c5a9c4f87379d1ccb75",
+      "src/temple/bloom.ts": "75e72ef5bd6be8067761ec53a6c24c7f08b8f437620ead5d9a21f46b11d5eb7a",
+      "src/temple/comparisons.ts": "2dd03bc2db5b2145e88fc00e8703010efd7132e283b8151f8c1d68c7c6a8c43b",
+      "src/temple/experiments.ts": "c59add3b05d296a1dd0a514ba9996f021510c560cee476b2fe42601145fdab02",
+      "src/temple/optics.ts": "cad1b34c26b51016686a1bd5e7f3805ffb416ede08993361e3ac96626aa842b2",
       "src/temple/particles.ts": "e27e007556c6e8d2b101820c40763e788009eafd2c6a75dc5ee91404557488f5",
-      "src/temple/renderer.ts": "dc9864972f249b88dfb865c37564f0a80cbdaee39e3a2a6c218266853d305999",
+      "src/temple/renderer.ts": "ed44a1c2821d0ea8e98d8c6de0c80252a8a77ca566032cc363fedcb9ddbde0e6",
       "src/temple/shaders.ts": "3d4f39e5ef5d629e746e561ed90af3a1f0601b9c9be09ddb614cc3b46a0a8ae6",
-      "src/temple/signalDescription.ts": "8eb0e1dc19b56477b24217cd60840bb8a3a8172c96377a177516774cde99b095",
+      "src/temple/signalDescription.ts": "90dee5d37421e453313d37053ae98a9784a1135a7911210d291112c01da87b5e",
       "src/temple/spatial.ts": "cf4979cdb0fe0820f1829767de144917c838fbc2dfaa3d6252ecd644d9d2e17e",
-      "src/temple/studio.css": "cfbb33eabb3900410e75216ba4279f731152ea9128d5187ee50f5b0704270fc7",
+      "src/temple/studio.css": "d5e488e4729c8210e3eec820bdfdfaf4cc006b602e3238f6862cd5d752bf24d6",
       "src/temple/surfaces.ts": "b7ac5689429d5dfce6765915ebf70b8ac61cb2f2c56993742ae14cf0a50d502f",
       "src/temple/useEngine.ts": "76eb856115c7fab7fb7f134673c7025e73c645e591a4743d71d81b6e00d4aa38"
     }
   },
   "evolution": {
-    "status": "baseline",
+    "status": "verified",
+    "reason": "On Neon District, keyboard and pointer wipes, copied camera settings, narrow and desktop layouts, both themes, reduced motion and offline reloads worked. With WebGL disabled the named poses used their own recorded pair. Checked all eight isolated cues, removal, captures and copied brief links. The shared stage writes diagnostic alpha while the comparison still samples RGB only.",
+    "reviewed": "2026-12-30",
     "files": {
       "src/evolution/comparison.ts": "b2c4aaf6a3d1fec8ebcaa6b07f2c82e279a4aa2a9ca14e0fdc8b37401248e6db",
       "src/evolution/geometry.ts": "31c916c553871ea8911fdd4f6c31f944b6c7fa44f32b69ee71b80e33168d9191",
       "src/evolution/models.ts": "2edad9f456a7cbca90529a3a0bf3390bb17bc3f4e2d9ac3a4512bba7bc96a049",
       "src/evolution/shaders.ts": "bc5d34f87f32980163f28028dd9bf396749c7c6a53f8159a9d8b84a126bcde5e",
       "src/evolution/sequence.ts": "dc3469733920fa4a8b1273f69505cc8ba4c90d1f16448ccf2e77a4b606ed7dff",
-      "src/evolution/load.ts": "33d0173350071bc9a9f53d626b47a57f32a6579b26f6ffa3ba45412d3bb93635",
+      "src/evolution/load.ts": "2a830d14d8cca227b20957897ae9d500c9f87f04995332322d82061424d571a5",
       "src/evolution/renderer.ts": "a584820361885d4cd524b5617929b0bb374adea8b000a948066fc6e2dad3dcbe",
-      "src/evolution/stage.ts": "fe43b4be965f20edb879d348f9f28191ef9aa6bb329e5e9e7232059dfff35232",
+      "src/evolution/stage.ts": "ed45bb88e4626e0290afc0dcc02016da464a7d40c39dd297fec36e297ffc2d7c",
       "src/evolution/actors.ts": "21ecfd765fc7d867724f6faec186ec9094d9977954c24603fbaef734d9c43334",
-      "src/evolution/Viewport.tsx": "08f3467de8541bb3f93948eb82852c3dd2c14ef95eaa7292d6f7500e52d0ed1a",
-      "src/evolution/CameraBar.tsx": "4b0093a71a2b247f2edbb516bdca4d68b65e4e8821b648a9aee103d1f44571ac",
-      "src/evolution/Evolution.tsx": "b37f84d1d79e1fb635a4b7b1f5097ddb4ce96535129b1d98d8b3e4b7286544cf",
-      "src/evolution/evolution.css": "1b9a901d1941ac27bcb6c6b2c682eb85ec8b60df13c6717f867bc49a3b19c64a"
+      "src/evolution/Viewport.tsx": "d6dfd3c1cd43feba7930b7beed85286251691f61670371a7a8e2cfc838d15a81",
+      "src/evolution/CameraBar.tsx": "ba1b1db915ad0a1bdafdf06b44cda1e42ac0c3a1318fc35f54540f2b5657e60c",
+      "src/evolution/Evolution.tsx": "228c4790436696ca71367c4237a5f1c90a6428108fc1b920a7fc26c50bd87cdd",
+      "src/evolution/evolution.css": "d12ba434d221fb4757493c9b0fbb413c4406f8ad91c7d6a21a350621ccfbe738"
     }
   },
   "craft": {
-    "status": "baseline",
+    "status": "verified",
+    "reason": "Compared the new BRDF shader with the existing atlas, trim and impostor studies in Studio. Atlas padding shrinks usable width from 128 to 88 pixels, trim changes diamonds to crosses and the rotating pine reveals the red diamond beside the flat capture. The dedicated BRDF mount leaves the earlier model and capture paths intact.",
+    "reviewed": "2026-12-30",
     "files": {
       "src/labs/craft/characters.ts": "74dc0fc4e38777ae7bb40549fd7bd06800cea6275c535099d7fbfe315c15899a",
+      "src/labs/craft/impostor.ts": "31cbfb25b1b20a3629bf41f517348ac8fd29df418b70002cffc0d0f35fbf1183",
       "src/labs/craft/kit.ts": "701118d87b5b50aa667d4b24349f7ea5abe4bb752cc6f01a9b01cf2ac5fca42d",
-      "src/labs/craft/land.ts": "5b4d94adea518c1e98542649ba0eb2bfd0fc47056d8db16c37175495c09e5fb5",
+      "src/labs/craft/land.ts": "789579a28a99933ad957732bd12fe3cc8a7dcbeb70cb1c398ff69371b729ee43",
       "src/labs/craft/mapping.ts": "7960bbec383273877c3123fde79a8cd841f1b7eb60e4a6b5ee68039a6db3dcf8",
-      "src/labs/craft/models.ts": "5417b746a4709079a76df3f71cf90c2c93cc4a720a39a089ee9c7d2bad44e2d4",
+      "src/labs/craft/models.ts": "c763c4a57e6c9a6b954c9bfbc301f552292b1437653b9bf0f762d3637480aafa",
       "src/labs/craft/paints.ts": "5b9df0b338970c10ce2f25eb19677ffa16b0ffe1a3837fc0c2dcd5084796c743",
-      "src/labs/craft/plants.ts": "e16eca6cec46fabbadfb40d71ba34efae6c996f667aa1b98d7ace359c84a10d9",
-      "src/labs/craft/render.ts": "047aef3749113c466502c9d4281306acb008394e71d724da9a4f92b565da3398",
+      "src/labs/craft/plants.ts": "83193bad12dd9073719726fe181c2324c480023c036d7ab8badc302f6fc6b3be",
+      "src/labs/craft/redPaint.ts": "df3f947e5dc9abddcd47f2b0ca6563fc63c518add999b3a910dfee3306ca45c4",
+      "src/labs/craft/render.ts": "f4d6b8c8e041d888a58dd44b575c5ace03642eadca7ccbdca211fa5101d6ff86",
       "src/labs/craft/subdivision.ts": "7ee2937b276a204e5dcf3d55a9576470c76a50e57664d21b2129c602ae2a64dc"
     }
   },
   "light": {
-    "status": "baseline",
+    "status": "verified",
+    "reason": "Checked the new persistent pool renderer and neighboring optics presets. The red helmet lamp went from 50% to 25% red, the torch dimmed from 68% to 8%, foam contracted at 80%, and the two bridge splits still exchanged near and far shadow detail in Studio.",
+    "reviewed": "2026-12-30",
     "files": {
+      "src/labs/light/bridgeMaps.ts": "b35ab0af17ef403128c9fc0929cc8147806d8dbdc4c611805419c6017b24fc65",
+      "src/labs/light/capsules.ts": "472c172df488125ed8e7cc4c8ff551c5be141964aebd09a0db9a455b12882ce7",
+      "src/labs/light/footprint.ts": "0a489f9003d87910e63cfb1815abce1ff373e5122dec306ce63aa9758725d85f",
+      "src/labs/light/gate.ts": "e304b68a8109aa72e79c8de4777b7f746a6f48100b8af22c497edc8a4e01f1e4",
       "src/labs/light/kit.ts": "2372b4efa02c36e8648a27626cea683e01ccc08a19c937f31d4f0f3770a9559d",
       "src/labs/light/ocean.ts": "48114bf442cacb92ac914fc9a97d2aa6c28b2469661866ffec1476c345d035ea",
-      "src/labs/light/optics.ts": "a3da1b3bcf6af20b7d55cd4c37215fcad822563af81f007feab6d211d944b4be",
-      "src/labs/light/radiance.ts": "bf6ce583ea6e7c9c008d6f0b40eddb55b8a1555ebbd9b90dde85f676546f0ee6",
-      "src/labs/light/render.ts": "869f1f50924c146c36f8c1e2f23f04d8c1674aa3597ab1545c893ba6baa61185",
+      "src/labs/light/optics.ts": "c3ee1470bf7902cc92f038955edd459417b64a4331349e2f71d23d7a9b311948",
+      "src/labs/light/pool.ts": "58f23dfc1927af5626656fa85a11cf5f7230151995bfcba3fc70951c3f3a2a73",
+      "src/labs/light/radiance.ts": "21ae2d53efb7767951d1d1d40ec66fe5d90ca618b86c1c14036bd7c924860fa8",
+      "src/labs/light/render.ts": "e4d45a06821336c04e55d2b0b9d278756286d7f134f643ff94a8936518bb20d3",
+      "src/labs/light/softbox.ts": "24efeb6577bb29ed4045c802a90992b1ab72a6dad2d3f8c0f83b8c36f0917a08",
       "src/labs/light/surfaces.ts": "7dba33cf51c703a79cbe9d1933548581df037d66b9e9f97f5bdb3506ff43133e",
-      "src/labs/light/visibility.ts": "f05f308c263d253098e30cc54771c4478913bdeadeb234d68ffe0c240efc0e5a"
+      "src/labs/light/visibility.ts": "0493b0651fec6ee9e22568c3d7edf2af401c93b66e335f759f99e9075f36704d",
+      "src/labs/light/waterLens.ts": "c6a6dd69b5c55ab7f8489f4d0f7ddd8f0b87fdac021ec3f90c6cf942ebd599b3"
     }
   },
   "motion": {
-    "status": "baseline",
+    "status": "verified",
+    "reason": "Changed only the sample comparison dispatch and its new density renderer. Checked both setups in #179 and its neighboring #178 and #189 studies. The thin Voronoi boundaries move with their sites, and the two volume endpoints show the small high ring and the larger low ring on opposite faces.",
+    "reviewed": "2026-12-30",
     "files": {
-      "src/labs/motion/action.ts": "5eb3b15677bf497303cc3a46f36a768062efb7cb51443f92296d48cb7c60ba87",
-      "src/labs/motion/atmosphere.ts": "bd4adf76e2a917ef580d043e55c741906a955dfa3729387c2eae2740f40e8cf0",
+      "src/labs/motion/action.ts": "40793cb8b2afbc1584148dad990099290d5ace9462b3bc8398e0980f40ea6a88",
+      "src/labs/motion/atmosphere.ts": "c4c6ab4c3ccd4009e343b3b6eb6742bf7dbb176894a1ed5fc4889f413ec388c6",
       "src/labs/motion/axes.ts": "8d18468de58010e775257c64040f9b61db07c85fd417314ecb1bcdad2971eae3",
+      "src/labs/motion/beam.ts": "cab9f6009e962c541f49dcbf6d566f0d9070e1318a79a3cfa9cea1fa92f2044c",
       "src/labs/motion/dynamics.ts": "d48d0450fc51ce03f61c7a78601790fb022d46c219b4b4ecd78a7c11d297afd7",
+      "src/labs/motion/expressions.ts": "76de6a78c8e07d0241120e6fbb685c0c715508b1f9b3cdb38a6899234b356610",
       "src/labs/motion/fibres.ts": "09f8bdb8c2d35335a8ae3a6c74794152e4bb2c588487f84d1f4e001f0b7164df",
       "src/labs/motion/fluid.ts": "fa76d096930398e260aad0e5fa7f11f2702f93690ca763e4d723bd6bbd55b780",
+      "src/labs/motion/gait.ts": "5988b22f9a9bf79ea60e5b780dc5ba4483afc675fbc1fd9551bc3a5ad190c26a",
+      "src/labs/motion/gaitPose.ts": "1cd03b76fbe38a55260fc3b557e3f13ba994afbd97b5fd48639fa00c9e33ddff",
+      "src/labs/motion/glade.ts": "5f41edf8040c41d44700ee9a19d00e13931b04adc7aaeaf8ce791481049db2af",
+      "src/labs/motion/grain.ts": "9e95bd096df6d2b3775d17ae37dddf6b6c8524698d2b241509050efdc3b9126e",
+      "src/labs/motion/kinematics.ts": "bf498d584c993fc38eca693f30c095158811baeebb8726d5a4ff0ff7ac9e2824",
       "src/labs/motion/kit.ts": "1cc1cd2643a82c35f45066948f35fc1152296f8f9199f7afebe42a353da02a35",
+      "src/labs/motion/lift.ts": "ef774e98562af149d57e8f0d72d7e2dc219c5ff0a6b2d54fff9fb13103e93f8f",
       "src/labs/motion/mapping.ts": "6d9a77330b6c0b5cb0043a1e36b8d804fdeeddca7ec186bd25c07aab18042128",
-      "src/labs/motion/mechanics.ts": "e946e55e5c1229de61433bab66c9ed57b2d0e3bed31206ad105a6898842b4772",
+      "src/labs/motion/mechanics.ts": "38fe10f6e6e6055deb9c69688248346a645eb3a98d854e4e6fa3762feb748750",
       "src/labs/motion/noise.ts": "6997c2233097219c884337f6dad95699ff87ede93dc9666bf381156f14b4fe87",
       "src/labs/motion/particles.ts": "1c497e386bcb9ff412598881c8ca073d7bd864357ba42dfa50766898aeb9ff98",
-      "src/labs/motion/pose.ts": "36df2f896ecd8c8c74e959c69a3ec6b1039b7f8331b28c7f7a4fd447a4b4bb56",
-      "src/labs/motion/render.ts": "ec7efacd765f59c7416e4e6cb61dd3ab7d0e4b4ef6f1e3c54677e5b09b664320",
-      "src/labs/motion/sampling.ts": "0a2867eeef7d52a3dca033f68ff065a115b3f43fe2850d7a5f875b00acb9b325",
+      "src/labs/motion/pollen.ts": "2c7b99acf993b49789bc699d5108ee55999e0c31e8b741c3aa6ce99df90c7837",
+      "src/labs/motion/pose.ts": "c83b8ad8ed8416bd853b3b765863868549338057f8285d8042a0227c3190becf",
+      "src/labs/motion/render.ts": "461ed26068cfd1b200021092d43826d080db735f663f7f420d8161955a725e80",
+      "src/labs/motion/sampling.ts": "e1bb153d569aafc34537834776304ab16187cb0bf181fa748d1a287a54fbeed4",
+      "src/labs/motion/sunset.ts": "05aaa53000766fea0b06516416c825614797f2dc9ca5a325b6a9d8a18202669b",
+      "src/labs/motion/throwPose.ts": "61538a8382aabbebef520c6a0e343dede38d52fcd733719aa4737cdf34f97fdb",
+      "src/labs/motion/throwing.ts": "5f0db6fa9cc849c561a32208bc4ba278298ee5eb70461ff75b96c7ce420f1e5d",
       "src/labs/motion/visibility.ts": "44930f46694b8a6bb9159b3df94c8ea64425a649c384e24843636f257f889d2a",
       "src/labs/motion/volumes.ts": "384b884ca4a9f66022a81dec903307922029118610f258bc7168427b2966a37a",
-      "src/labs/motion/weather.ts": "1f12b10ed4ac2753ab413b27f5906c7bc72dc13699d75ffcdf8cd828324f5a73"
+      "src/labs/motion/weather.ts": "fac544220d5f61fdd0a923b390d5c8bd261611945bdb7fea71d8aa9fac377c0f"
     }
   },
   "pipeline": {
-    "status": "baseline",
+    "status": "verified",
+    "reason": "The new palace study isolates shake from the shared driving shader. In Studio the bridge still reveals the red flag in locked follow only at the stop, the narrower field of view crops the car and object motion blur leaves the skyline still.",
+    "reviewed": "2026-12-30",
     "files": {
-      "src/labs/pipeline/render.ts": "20c6ee932893f11ae3e4e2bcd23a5f385f73643390a86a58baa438a3de09a9a8",
-      "src/labs/pipeline/screen.ts": "451a9370f94970ef2ea7d8bdf210b71be8022f84ed0fb5ac5af357ed0d20b6a3",
+      "src/labs/pipeline/exposure.ts": "77a3c310f4ebf60f07aeaa7b1d22462acba0ef820abe03b8cabc11a1993cefa8",
+      "src/labs/pipeline/followRunner.ts": "7651ce5fbb690c2641392be01d2c7fdda9ae6698bd716abb4418a331f82e385b",
+      "src/labs/pipeline/hall.ts": "9ff799b8cb122a8e2f89271f9e207556b088883c0029fce0c0eb202fbd9d5c11",
+      "src/labs/pipeline/impact.ts": "105cbc17c6df50c7a0a7810846e8817cff6b07ed12ad6792acb92c281de82fe4",
+      "src/labs/pipeline/mosaic.ts": "bca3e5e9e0f4f5d1a6f90fb6bfc675dd7cb1596a6e4b601866afd01fd9d2720d",
+      "src/labs/pipeline/passArtwork.ts": "edecea24558885ba0bac337f135b9752f989e02789c6ddd70fb4f8eefb6b6d7e",
+      "src/labs/pipeline/render.ts": "09cc0067d915087ac40a48892fcc15b278fda8c5e279409b3d0addb074553136",
+      "src/labs/pipeline/screen.ts": "d3ee036dfde9e015e63a621f614ab41a5ee670f5861aefcf9981a1a2233146b1",
       "src/labs/pipeline/space.ts": "fcc05bc10e690e06422d6f60ee3bdf590d6060839fb6dc9078bbdf1fce57d62b",
       "src/labs/pipeline/streaming.ts": "4ddf277877a360f05c8b558105de018b949a76ffa2356dc269f8f4a2d2955284",
-      "src/labs/pipeline/track.ts": "90cbff8cbcf11323fc06731cb98e67aa6954dd0d346ce4306497c4107cf90258"
+      "src/labs/pipeline/track.ts": "90cbff8cbcf11323fc06731cb98e67aa6954dd0d346ce4306497c4107cf90258",
+      "src/labs/pipeline/tunnel.ts": "067914e9f9eb201d57c40323329b82bc257e6f6e3f87ad6f1977915017fd4d06",
+      "src/labs/pipeline/viaduct.ts": "a8a97fd876ece9c65874cbcf4ebafd0d3c137e45272dbb2d02541daa9b1b10cd"
     }
   },
   "foliage": {
-    "status": "baseline",
+    "status": "verified",
+    "reason": "Verified pausing on preset changes, the more precise threshold value and distinct predicted and resolved sample counts. The eight-sample diagram fits the 320 px reader and the disabled WebGL version labels its predicted coverage.",
+    "reviewed": "2026-12-30",
     "files": {
-      "src/labs/foliage/FoliageBench.tsx": "cc1b6a21cb85cc51b0b07e5e9b016a8b4bf7332974ef06f3d7bde913d39452d4",
+      "src/labs/foliage/FoliageBench.tsx": "7939cbf45a5865e6d919464334799a62ed6e22047c2da5e411dea3cc207c550a",
       "src/labs/foliage/fern.ts": "7440e32a3f16095faccc5f1a6c0cfe577086cd612ebd38abe779e3ee18a2dee8",
-      "src/labs/foliage/foliage.css": "3343d1b1e2ac72406404ff2c6753f9f90b2518d8c1980c791cfd2e23baf8db9b",
+      "src/labs/foliage/foliage.css": "e2b11faa48d58c8588994b7c8078701e2915049ab83cc1b186b0b60a7539c841",
       "src/labs/foliage/gpu.ts": "c698e2c4d7484f1a38549bce35c290fe63cee9dc477a1213ca6685fc21632533"
+    }
+  },
+  "fieldStudies": {
+    "status": "verified",
+    "reason": "After separating storyboard styles, checked the six extra exercises at 320 and 1440 px. Their controls and Reset study remained in the panel. Changed settings or stepped the trail and reset each. No horizontal overflow in any exercise.",
+    "reviewed": "2026-12-30",
+    "files": {
+      "src/exercises/FieldStudy.tsx": "5187292fd80206fec6db988787b83ed66c0822c97a0947a4a88beab5e1070a7d",
+      "src/exercises/fields.css": "1fd2d1eedae3125cfc35b942e6d22980d6e15488a99ed9f0b43eb482147cd2c2"
     }
   }
 }

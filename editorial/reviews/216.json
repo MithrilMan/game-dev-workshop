@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The two-observer thought experiment tracks blue light removed from a direct beam and added to skylight. Aerosol haze and multiple scattering are separated.",
+      "reason": "A sunset over water motivates looking at empty sky as well as the disk. Two routes explain how the direct beam can lose blue and a patch above it can receive blue. Separates the simplified aerosol model and single turn from multiple scattering.",
       "version": 1,
-      "fingerprint": "d6119df1c5bb5dbc49678d108ef1c1ef630005fa0f2b8bbc38c405860ed8279b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8cab395afe01e3bfd39633e16bcadcef446d3bbd873411d30f9d866f64949917",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Blue light leaves the beam along side arrows. The remaining blue fraction drops to 9% on the longest illustrated path while red stays near 89%, explaining the warmer transmitted light.",
+      "reason": "The direct camera sees red and blue transmission go from 94.5% and 75.9% to 54.7% and 5.4%. A second camera points at a bend in a separate path. Checked the entering arrow at each end, mobile layout and enlarged diagram.",
       "version": 2,
-      "fingerprint": "40d81cd8ca027cbe6f7732df6602ef67b990fa5ec30c45f437df7e7286713c02",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e6bee6609e8b037cfe39684b9f1e7623e584f831af4b3736c12cc2f9b37e5322",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The uninterrupted transition from blue at the top to orange above the sea is clearly visible between the silhouetted trees and sunset. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "reason": "The warm band near the sea and blue overhead remain distinct. The image retains the reflection, disk and silhouetted headland in the narrow opening.",
       "version": 1,
-      "fingerprint": "ce5ed830af309b7cd741e46eae797a214ae5f569a663bd078c8d083a8a11790f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ce833916f85fb2999f9b7174a7cbec2e0169e269b3f37b1a6d1abad606a52382",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems 2 section 16.2.1 distinguishes Rayleigh and Mie terms and the later wavelength discussion explains spectral differences. Epic exposes corresponding controls for a practical sky model.",
+      "reason": "GPU Gems 2 chapter 16 describes wavelength dependence and contributions along the view ray. Epic documents Rayleigh and Mie controls. The slab depth, color contrast and enlarged disk are identified as study choices.",
       "version": 1,
-      "fingerprint": "8be41b7f94e53fda442114c0c10246f26010b08a028c44ab9b359a0819727041",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8964bb4d613f7fbd50b6e8196a8dc938ad14a63a87952c22fb954ca281c8a03b",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Extra path length reduces each surviving channel by a different amount. The readouts let the reader compare relative losses and are explicitly illustrative.",
+      "reason": "Keyboard adjustment, reversal and reset change the direct bars and the illustrated detour. The saved 47 km view returns offline with 19.8% direct blue. The diagram uses the preset aerosol setting.",
       "version": 1,
-      "fingerprint": "42f52319512f5edf304b0dc548bf6f2c4f5c076c512af7058633c26b03d80392",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0bd066bf6c3e7fd2d1042cc78564e355ab83c1ae331e10fd7ebf27e286c1c700",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "Extending the direct path from 5 to 380 km reduced the blue readout from 83.9% to displayed 0.0%. Aerosols dimmed every channel at fixed distance. No sky radiance is added.",
+      "reason": "Inspected 5 to 380 km and the full haze range. The disk descends and warms. With the high sun, aerosols spread a pale glow into nearby sky while direct blue falls. At the longest path the remaining blue reads below 0.05%. Checked the slab integral against a numerical sum in five cases including equal path lengths. This panel has no multiple scattering.",
       "version": 2,
-      "fingerprint": "cba593ca8bd1584c8f3b28a933a5295b7c54cf3c51ff5d3e7a8e349137b838d1",
-      "reviewed": "2026-12-29"
+      "fingerprint": "c455daa2b148a7c7c8bafca89d8231ba376358bf4b89527b87b28be90b9ff09e",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 8 km direct blue transmission is 75.9 percent. At 210 km it is 0.1 percent and the disk turns amber. No redirected skylight is included.",
+      "reason": "At 15% aerosols, the 8 and 85 km settings show a high white sun then a warm band on the water. Overhead sky retains a cool cast. Tested article and Studio settings and both responses about what the percentages measure.",
       "version": 1,
-      "fingerprint": "e78f4cd261629ba43a9fce562d42f908f690d81c855d74957fc2f3c55b1f1401",
-      "reviewed": "2026-12-29"
+      "fingerprint": "563edc78dd9989a3718e968b892e618b6f80259a0c3ae72db8020491e7526abf",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The long path gives explicit red, green and blue transmission percentages of 22.5, 4.5 and 0.1 for the direct beam. Keyboard at 320 and 1440 px · Air path 5 km to 380 km, Aerosols 0% to 100%.",
+      "reason": "Checked the keyed controls, readouts, camera, enlarged view and resets with reduced motion and both themes. Reopened the article and Studio offline at 1500, 390 and 320 px. With WebGL disabled the camera diagram still shows the two paths and the labeled percentages.",
       "version": 1,
-      "fingerprint": "e9d0390c78c495cbcc2cea9f017eb8c9f348541b0651dd27cdbbbbccf73b402a",
+      "fingerprint": "87830a6b16b8e773b9b2289ffa67cba3ebfe22ea63d49cb8413b02b3576aca02",
       "reviewed": "2026-12-30"
     }
   }

@@ -1,3 +1,4 @@
+import { dials } from './labs/dials'
 import {
   Scene,
   OrthographicCamera,
@@ -61,11 +62,6 @@ function surface(id: number, value: number) {
       m.color.set(0x291948)
       m.specularIntensity = value
       break
-    case 53:
-      m.metalness = 1
-      m.anisotropy = value
-      m.roughness = 0.32
-      break
     case 54:
       m.color.set(0x21599d)
       m.roughness = 0.67
@@ -102,6 +98,7 @@ export function studio(canvas: HTMLCanvasElement, id: number) {
   renderer.toneMapping = ACESFilmicToneMapping
   const scene = new Scene(),
     camera = new OrthographicCamera(-2.6, 2.6, 1.3, -1.3, 0.01, 20)
+  if (id === 53) return dials(renderer, scene, camera)
   scene.background = new Color(0x171628)
   camera.position.set(0, 1.5, 8)
   camera.lookAt(0, 0, 0)

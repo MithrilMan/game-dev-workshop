@@ -3,10 +3,8 @@ import { random } from '../../worlds/primitives'
 import {
   PI,
   turn,
-  cos,
   sin,
   box,
-  surface,
   shape,
   tube,
   disc,
@@ -19,8 +17,6 @@ import {
   gold,
   ink,
   milk,
-  canvas,
-  material,
   line,
 } from './kit'
 const smooth = (t: number) => t * t * (3 - 2 * t)
@@ -172,57 +168,6 @@ export function forest(root: T.Group, seed: number, gap: number) {
     tube(gate, ink, 0, 0.17, 0, 0.04, 0.05, 0.33)
   }
   return placed + ' pines · ' + (121 - placed) + ' rejected positions'
-}
-export function impostor(root: T.Group, angle: number, amount: number) {
-  const ornaments = Array.from({ length: 4 }, (_, i) => {
-    const t = PI * i * 0.5 + 0.74
-    return { x: 0.37 * sin(t), y: 0.89 + 0.12 * i, z: 0.37 * cos(t) }
-  })
-  const card = canvas(
-    (ctx) => {
-      // Draw the same dimensions and visible ornaments from a fixed front view.
-      ctx.setTransform(224, 0, 0, -224, 160, 512)
-      ctx.fillStyle = '#885239'
-      ctx.fillRect(-0.15, 0, 0.3, 0.71)
-      for (let i = 0; i < 3; i++) {
-        const y = (0.185 + 0.29 * i) * 1.37
-        const width = (0.48 - 0.075 * i) * 1.37
-        for (const s of [-1, 1]) {
-          ctx.beginPath()
-          ctx.moveTo(0, y)
-          ctx.lineTo(s * width, y)
-          ctx.lineTo(0, y + 0.75 * 1.37)
-          ctx.closePath()
-          ctx.fillStyle = s < 0 ? ['#0b5b67', '#068675', '#20a772'][i] : ['#0e4547', '#005354', '#078469'][i]
-          ctx.fill()
-        }
-      }
-      for (const { x, y, z } of ornaments) {
-        if (z < 0) continue
-        ctx.fillStyle = '#ffc15d'
-        ctx.beginPath()
-        ctx.arc(x, y, 0.089, 0, 2 * PI)
-        ctx.fill()
-      }
-    },
-    320,
-    512,
-  )
-  for (const s of [-1, 1]) {
-    const slot = nest(root, s * 1.46, -1.15)
-    const spin = nest(slot)
-    spin.rotation.y = angle * turn
-    tube(slot, 0x314969, 0, -0.08, 0, 0.93, 1.05, 0.19, 32)
-    if (s < 0) {
-      pine(spin, 0, 0, 1.37)
-      for (const { x, y, z } of ornaments) orb(spin, gold, x, y, z, 0.089)
-    } else {
-      surface(spin, material(card, 0.45), 0, 256 / 224, 0, 320 / 224, 512 / 224).rotation.y =
-        -angle * amount * turn
-    }
-    rod(spin, flat(coral), 0.041, [0, -0.075, 0], [0, -0.075, 1.21])
-  }
-  return 'Faceted mesh · ' + Math.round(Math.abs(angle) * (1 - amount)) + '° card error'
 }
 export function pivots(root: T.Group, phase: number, strength: number) {
   const tree = nest(root, 0, 0.05)

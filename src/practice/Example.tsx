@@ -1,3 +1,4 @@
+import { Cut } from '../exercises/Cut'
 import { useEffect, useState, useRef } from 'react'
 import { ArrowUpRight } from 'lucide-react'
 import { useLessonPanel } from '../labs/useLessonPanel'
@@ -18,7 +19,10 @@ type Props = {
   notify: (message: string) => void
   studio?: boolean
 }
-export function Example({ id, notify, studio = false }: Props) {
+export function Example(props: Props) {
+  return props.id === 294 ? <Cut studio={props.studio} /> : <Comparison {...props} />
+}
+function Comparison({ id, notify, studio = false }: Props) {
   const temple = articleTemple(id)
   const study = !temple && !special[id] ? compactStudy(id) : undefined
   const model = study?.linkKey === 'model' ? study : undefined
@@ -104,7 +108,9 @@ export function Example({ id, notify, studio = false }: Props) {
       </div>
       <div
         ref={root}
-        onInput={() => select('')}
+        // Model highlights already follow data-setting. Rendering between a native
+        // select's input and change events would restore its previous value.
+        onInput={model ? undefined : () => select('')}
         onClick={(e) => {
           if ((e.target as Element).closest('button')) select('')
         }}

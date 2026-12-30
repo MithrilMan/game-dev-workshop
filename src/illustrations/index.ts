@@ -1,3 +1,4 @@
+import {eyeline} from './eyeline'
 import { towerPlates } from './tower'
 import { audioPlates } from './audio'
 import { art } from './art'
@@ -9,6 +10,7 @@ import { camera } from './camera'
 import { rendering } from './rendering'
 import type { Plates } from './ink'
 export const plates: Plates = {
+  294:eyeline,
   ...art,
   ...materials,
   ...terrainPlates,

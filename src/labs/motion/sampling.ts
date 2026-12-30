@@ -1,3 +1,4 @@
+import { grain } from './grain'
 import type { Study } from '../../worlds/primitives'
 import * as T from 'three'
 import {
@@ -5,15 +6,11 @@ import {
   amber,
   gold,
   ink,
-  ocean,
   snow,
-  violet,
   v,
   mesh,
   sphere,
-  ring,
   stick,
-  cuboid,
   line,
   batch,
   glow,
@@ -27,7 +24,6 @@ import {
   arrow,
   mix,
   gpu,
-  plane,
 } from './kit'
 function perlin(x: number, y: number) {
   const i = Math.floor(x),
@@ -184,54 +180,6 @@ function voronoi({ root, a, b }: Study) {
   })
   return '12 sites · F₂ − F₁ near zero along each shared edge'
 }
-function points({ root, a, b }: Study) {
-  const gaps: string[] = []
-  for (const side of [-1, 1]) {
-    const samples: T.Vector2[] = []
-    let gap = Infinity
-    let closest: T.Vector2[] = []
-    for (let i = 0; i < a; i++) {
-      let best = -1,
-        point = new T.Vector2(),
-        neighbor = point
-      for (let j = 0; j < (side < 0 ? 1 : b); j++) {
-        const seed = 13.37 * i + 27.1 * j
-        const x = rand(seed + 0.223),
-          y = rand(seed + 1.03)
-        let nearest = 2
-        let nearestPoint = point
-        for (const s of samples) {
-          const u = Math.abs(x - s.x),
-            w = Math.abs(y - s.y)
-          const distance = min(u, 1 - u) ** 2 + min(w, 1 - w) ** 2
-          if (distance < nearest) {
-            nearest = distance
-            nearestPoint = s
-          }
-          if (nearest <= best) break
-        }
-        if (nearest > best) {
-          best = nearest
-          point = new T.Vector2(x, y)
-          neighbor = nearestPoint
-        }
-      }
-      if (i && best < gap) {
-        gap = best
-        closest = [point, neighbor]
-      }
-      samples.push(point)
-    }
-    gaps.push((100 * Math.sqrt(gap)).toFixed(2) + '%')
-    const pos = v(side * 1.54)
-    cuboid(root, v(pos.x, 0, -0.14), 2.85, 2.85, 0.13, side < 0 ? ocean : violet)
-    plane(root, v(pos.x, 0, -0.054), 2.78, 2.78, glow(ink))
-    const marker = (p: T.Vector2) => v(pos.x + p.x * 2.7 - 1.35, p.y * 2.7 - 1.35)
-    for (const p of closest) ring(root, marker(p).setZ(0.06), 0.074, 0.012, glow(snow))
-    batch(root, samples.map(marker), 0.039, side < 0 ? amber : aqua)
-  }
-  return 'Closest pair · ' + gaps.join(' → ') + ' of tile width'
-}
 function volume({ root, a, b }: Study) {
   const n = 32,
     bytes = new Uint8Array(n ** 3)
@@ -291,7 +239,7 @@ export function sampling(s: Study) {
     case 178:
       return voronoi(s)
     case 179:
-      return points(s)
+      return grain(s)
     default:
       return volume(s)
   }

@@ -46,6 +46,21 @@ try {
       const { initial, buildTo } = sequenceFor(place)
       const canvas = document.querySelector('canvas')
       const engine = await createScene(canvas, key)
+      if (key === 'neon') {
+        const { turns, pavement } = await import('/src/evolution/reflection.ts')
+        window.captureTurn = (index, enabled) => {
+          const { setup, recorded, still, without } = turns[index]
+          const width = canvas.style.width
+          canvas.style.width = recorded.width / 1.25 + 'px'
+          engine.draw(2, 6, enabled ? 0 : 100, setup.time / 100, setup.shot, setup.free)
+          const image = canvas.toDataURL('image/png').split(',')[1]
+          const hit = engine.probe(pavement)
+          canvas.style.width = width
+          if (enabled && Object.keys(recorded).some((k) => hit[k] !== recorded[k]))
+            throw Error('Review recorded neon trace ' + JSON.stringify(hit))
+          return { image, path: enabled ? still : without }
+        }
+      }
       window.captureStage = (i, shot = initial.shot, time = initial.time) => {
         engine.draw(0, buildTo(i), 0, time / 100, shot)
         const result = canvas.toDataURL('image/png').split(',')[1]
@@ -67,6 +82,16 @@ try {
       )
     }
     await mkdir('public/scenes', { recursive: true })
+    if (key === 'neon') {
+      for (const index of [0, 1]) {
+        for (const enabled of [true, false]) {
+          const { image, path } = await page.evaluate((args) => window.captureTurn(...args), [index, enabled])
+          await sharp(Buffer.from(image, 'base64'))
+            .webp({ quality: 86 })
+            .toFile('public' + path)
+        }
+      }
+    }
     const covers = {
       harbor: [3, 16],
       forest: [0, 53],

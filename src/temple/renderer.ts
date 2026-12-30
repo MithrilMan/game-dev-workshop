@@ -1,3 +1,4 @@
+import { bloomRows } from './bloom'
 import * as T from 'three'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'
@@ -168,6 +169,7 @@ export async function createRenderer(canvas: HTMLCanvasElement, url: string) {
     })
   }
   const estimate = shader(occlusionShader)
+  const blurRows = shader(bloomRows)
   const programs = new Map<string, T.ShaderMaterial>()
   const quad = new FullScreenQuad(estimate)
   const caster = new T.Raycaster()
@@ -272,6 +274,13 @@ export async function createRenderer(canvas: HTMLCanvasElement, url: string) {
         sample.material.roughness = key === 'metal' ? 0.27 : 0.75
         sample.material.color.setHex(key === 'rim' ? 0x502e36 : 0xffffff)
       }
+      if (!wire && key === 'bloom') {
+        // Keep the surroundings dark enough to see the halo even on a small screen.
+        scene.background = dimSky.copy(sky.color).multiplyScalar(0.12)
+        sun.intensity *= 0.12
+        sky.intensity *= 0.12
+        scene.environmentIntensity *= 0.12
+      }
       if (!wire && key === 'emissive') {
         scene.background = dimSky.copy(sky.color).multiplyScalar(b)
         sun.intensity *= b
@@ -371,6 +380,13 @@ export async function createRenderer(canvas: HTMLCanvasElement, url: string) {
       renderer.setRenderTarget(mask)
       quad.render(renderer)
     }
+    if (key === 'bloom' && c > 0 && (view === 'Scene' || view === 'Compare')) {
+      // The metal and shadow passes are inactive, so their linear target can hold the first blur.
+      indirect.setSize(w, h)
+      quad.material = blurRows
+      renderer.setRenderTarget(indirect)
+      quad.render(renderer)
+    }
     if (!programs.has(key)) programs.set(key, shader(composite(key)))
     quad.material = programs.get(key)!
     renderer.setRenderTarget(null)
@@ -391,6 +407,7 @@ export async function createRenderer(canvas: HTMLCanvasElement, url: string) {
     programs.forEach((program) => program.dispose())
     quad.dispose()
     estimate.dispose()
+    blurRows.dispose()
     sparks.dispose()
     for (const m of meshes) {
       m.geometry.dispose()

@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The plate shows across-grain spread. A rotating studio light and an overturned pan distinguish orientation-dependent reflection from an elongated lamp image.",
+      "reason": "A safe dial leads from a second glint under one lamp to tiny mirrors on the walls of parallel furrows. Comparing twelve and three explains the opposite fans. Turning the numbers under a fixed light distinguishes a painted highlight from the response of circular grain.",
       "version": 1,
-      "fingerprint": "c0e34bbf81526115dcaed7b5aa1717446ebc58ac23aee3fd6c8397b591190d9b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e8421d461343069a566ad21479b0d2b107b745fb2a51f6ee68841c613c3fea20",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "With a round source held fixed, the circular spot widens across newly visible vertical brush lines. At the minimum both spots coincide in shape.",
+      "reason": "The patches start with identical vertical lines and horizontal glints. At 45 and 90 degrees the streak stays across the rotating grain while the left patch stays fixed. Checked enlarged and phone views.",
       "version": 2,
-      "fingerprint": "320c78882bd8113971d5c18d8574265b8ec5f93e3da2e02ded8416f32a1631f0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "134117ca3eb3b2e05de4a117f0d27a08ac61786a5d8c94ca5bf90af51826fe84",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The circular brush marks remain visible inside two warm wedges that meet at the center of the disc, with cooler wedges on the other diagonal at 320 px.",
+      "reason": "The circular machining marks cross the two warm fans in the photographed style of the original illustration. Both fans meet at the center in the narrow opening too.",
       "version": 1,
-      "fingerprint": "af785807f7c743eb7aab098fe8a5f3dea37d90a0c0f8267c67c3d5da20ae169a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b1394d571915e032fa699ed766fc246ef90b037c8296240ef93dcc57bc1dca84",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing anisotropy spreads the highlights in a band around the right crown. Light rotation moves the bright parts of the room while leaving the geometry unchanged.",
+      "reason": "Rotated the grain from 0 to 90 and back, reset and restored 45 offline. The separate light control turns the fans around the circular dials without turning the engraved marks.",
       "version": 1,
-      "fingerprint": "c58940667365c825bb415051ebbbfcf5f47a1eb62161caec6b46a38a1e5f8274",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5f0560e43a5eea9ea569e3264e6002243c287013154d7c07775b40e033185a8e",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Filament's anisotropy amount and direction specify the tangent frame. Blender's Anisotropic Rotation and Godot's spatial shader outputs illustrate how orientation and strength are controlled separately.",
+      "reason": "Filament describes the direction parameter in tangent space. Godot names ANISOTROPY_FLOW. Checked the Blender manual directly for the quarter turn between shader conventions.",
       "version": 1,
-      "fingerprint": "f726d685be0b4b0f4ecc681945ad377cd774d4188f0b902b60719fb69713a3f6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "725de50bb0009cc5bd9b2655d1d6b90e6097d57a6507e1b6e5f7ccbc05ed23c4",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "At zero anisotropy the gold pawns match. The right crown develops an elongated band instead of separate small room highlights. The direction is tied to this turned surface.",
+      "reason": "The two Three.js domes share the ring texture and lighting. At 0% both show one spot. At 50% the second fan appears, at 100% it reaches the rim. A light at 0 degrees produces a vertical pair, 90 a horizontal pair. Both endpoints at plus and minus 180 put the left spot at six. Inspected expanded and narrow live output and the recorded fallback.",
       "version": 2,
-      "fingerprint": "dfba1cf05daa15dc0ff8027d999c1e4bef448a5b07747fcc3c82a58a2f83f14a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "64ad5bf62b01c26b98feffe61820d1e2d053c8896c3bd42dfc899945fc750529",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "Separate white highlights on the round gold head become a directional band on the right. The other pawn retains its round reflections.",
+      "reason": "At the same minus 45 degree light, only the right spot extends toward four o’clock when moving from 0 to 95%. Both versions show engraved rings. Used both exported presets in Studio and the article and checked both answers.",
       "version": 1,
-      "fingerprint": "53416b46dab6d2c97e5505ab96301be3a03699cbec886b83ad4109cc052d2b4e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "58b3d2a133878e4fe3a3a0f56bc929942a0597f0da37e94c3d716ade2d408010",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The reflected highlight stretches along a preferred direction. The fixed −45° light separates surface anisotropy from moving the lamp. Keyboard at 320 and 1440 px · Anisotropy 0% to 100%, Light angle -180° to 180°.",
+      "reason": "Keyboard operated the angle, strength, expansion, dialog exit, diagram and reset. Checked light and dark with reduced motion. Reopened the saved pair offline at 1500, 390 and 320 px in the reader and Studio. The recorded still with its text loads with WebGL disabled in both.",
       "version": 1,
-      "fingerprint": "a14902b72370b89971f934ddb919950ee06a6f7d7af04644e857d141b1c99991",
+      "fingerprint": "850300081b1ae34d6d5ca9da658ca231d1adafd0ebcadbfa703b1a8617cd84de",
       "reviewed": "2026-12-30"
     }
   }

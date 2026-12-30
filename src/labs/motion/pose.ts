@@ -25,14 +25,13 @@ import {
   cos,
   sin,
   PI,
-  tau,
   abs,
   deg,
-  mix,
   arrow,
 } from './kit'
 import type { Holder } from './kit'
 import { arm, hinge, solve } from './mechanics'
+import { legPose, selectClip } from './kinematics'
 import type { Vector3 } from 'three'
 
 function head(root: Holder, p: Vector3, r: number) {
@@ -53,7 +52,7 @@ function puppet(root: Holder, hip: Vector3) {
   return shoulder
 }
 function leg(root: Holder, hip: Vector3, ankle: Vector3, angle: number, sign: number) {
-  const { elbow: knee } = solve(hip, ankle, 0.77, 0.71, sign)
+  const { elbow: knee } = legPose(hip, ankle, sign)
   arm(root, hip, knee, 0.104, sign > 0 ? aqua : violet)
   arm(root, knee, ankle, 0.078, snow)
   hinge(root, knee, 0.1)
@@ -99,11 +98,7 @@ function capture({ root, a, b }: Study) {
   )
 }
 function matching({ a, b, root }: Study) {
-  const candidate = [-58, -28, 0, 29, 60].map((turn, i) => ({
-    turn,
-    cost: ((turn - a) / 65) ** 2 + (((i % 2 === 0 ? -1 : 1) * 100 - b) / 170) ** 2,
-  }))
-  const winner = candidate.reduce((best, c) => (best.cost < c.cost ? best : c))
+  const { candidate, winner } = selectClip(a, b)
   function path(angle: number) {
     return range(17).map((i) => {
       const u = i / 16
@@ -238,36 +233,6 @@ function warp({ root, a, b }: Study) {
   arrow(spine, v(0, 0.36, 0.33), v(0, 1.49, 0.33), aqua, 0.036)
   return 'Aim drifts ' + Math.round(abs(a) * (1 - b * 0.01)) + '° from the straight guide'
 }
-function gait({ root, a, b }: Study) {
-  const cycle = tau * b * 0.01
-  for (const i of [-1, 0, 1]) {
-    const g = group(root, v(i * 1.99, 0.04))
-    const w = i === 0 ? a * 0.01 : i > 0 ? 1 : 0
-    g.scale.setScalar(0.87)
-    const hip = v(0, -0.035 + 0.08 * cos(cycle * 2))
-    const top = puppet(g, hip)
-    for (const s of [-1, 1]) {
-      const swing = sin(cycle) * s
-      const lift = max(0, -s * cos(cycle))
-      const thigh = mix(0.34, 0.81, w) * swing
-      const shin = thigh - 0.16 - lift * mix(0.35, 1.23, w)
-      const knee = hip.clone().add(polar(thigh - PI / 2, 0.67))
-      knee.z = s * 0.16
-      const foot = knee.clone().add(polar(shin - PI / 2, 0.58))
-      const elbow = top.clone().add(polar(-thigh - PI / 2, 0.46))
-      elbow.z = s * 0.27
-      const hand = elbow.clone().add(polar(-thigh - 1.17 + w * 0.91, 0.42))
-      const color = s === 1 ? aqua : violet
-      arm(g, hip, knee, 0.108, color)
-      arm(g, knee, foot, 0.085, snow)
-      arm(g, top, elbow, 0.09, color)
-      arm(g, elbow, hand, 0.074, amber)
-      cuboid(g, foot, 0.28, 0.12, 0.17, color)
-    }
-    cuboid(g, v(0, -1.48), 1.68, 0.035, 0.15, glow(i === 0 ? aqua : ocean))
-  }
-  return 'Walk → blend (' + a + '% run) → run · phase ' + b + '%'
-}
 function swing({ root, a, b }: Study) {
   const x = (t: number) => -2.23 + 2.65 * (1 - cos(min(1, t / 0.45) * PI)) * 0.5
   const positions = [x(0)]
@@ -316,8 +281,6 @@ export function pose(study: Study) {
       return plant(study)
     case 157:
       return warp(study)
-    case 158:
-      return gait(study)
     case 159:
       return swing(study)
     default:

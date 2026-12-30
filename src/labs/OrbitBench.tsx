@@ -1,9 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
-import { Minus, Plus, RotateCcw, Expand, Shrink, Box } from 'lucide-react'
+import { Pause, Play, Square, Minus, Plus, RotateCcw, Expand, Shrink, Box } from 'lucide-react'
 import { scenes } from '../worlds/lessons'
 import { surfaces } from '../surfaces'
 import { useSettings } from '../settings'
 import { compactStudy } from './studies'
+import { recordedStudies } from './recorded'
 import { base } from '../catalog'
 import { clamp } from '../temple/experiments'
 
@@ -12,14 +13,17 @@ type View = {
   dispose: () => void
 }
 async function create(el: HTMLCanvasElement, id: number): Promise<View> {
+  if (id === 237) return (await import('./aces/view')).makeView(el)
   if (scenes[id]) return (await import('../worlds/stage')).workshop(el, id)
   if (surfaces[id]) return (await import('../studio')).studio(el, id)
   return (await import('./runtime')).makeView(el, id)
 }
 export function Bench({ id }: { id: number }) {
-  const { observation, controls: axes, method, linkKey } = compactStudy(id)!
+  const { observation, controls: axes, method, linkKey, cycle } = compactStudy(id)!
+  const [playing, play] = useState(false)
   const custom = linkKey === 'model'
-  const model = axes.map(([, min, max, start]) => [min, max, start] as const)
+  // A retired ACES control used the full 0–100 range. Old links still restore exposure and camera.
+  const model = axes.map(([, min, max, start], i) => [min, id === 237 && i === 1 ? 100 : max, start] as const)
   const orbitRanges: [number, number, number][] = [
     [-52, 52, 0],
     [-45, 45, 0],
@@ -30,10 +34,36 @@ export function Bench({ id }: { id: number }) {
     model,
     custom ? { key: 'orbit', ranges: orbitRanges } : undefined,
   )
+  useEffect(() => {
+    if (id === 237 && values[1] > axes[1][2]) update(1, axes[1][3])
+  }, [id, values, axes])
   const camera = useSettings('orbit', orbitRanges, custom ? { key: linkKey, ranges: model } : undefined)
   const [x, y, zoom] = camera.values
   const [result, setResult] = useState('')
   const [status, setStatus] = useState<'ready' | 'loading' | 'unavailable'>('loading')
+  const still = status === 'unavailable' ? recordedStudies[id] : undefined
+  useEffect(() => {
+    if (!playing || !cycle || status !== 'ready') return
+    const index = cycle.axis
+    const [, first, last] = axes[index]
+    let phase = cycle.once ? first : values[index]
+    if (cycle.once) update(index, first)
+    const stop = () => play(false)
+    const timer = window.setInterval(() => {
+      if (document.hidden) return
+      phase++
+      if (phase >= last) {
+        if (cycle.once) stop()
+        else phase = first
+      }
+      update(index, phase)
+    }, cycle.milliseconds / (last - first))
+    window.addEventListener('hashchange', stop)
+    return () => {
+      window.removeEventListener('hashchange', stop)
+      clearInterval(timer)
+    }
+  }, [cycle, playing, status])
   const [large, expand] = useState(false)
   const canvas = useRef<HTMLCanvasElement>(null)
   const box = useRef<HTMLDivElement>(null)
@@ -106,11 +136,19 @@ export function Bench({ id }: { id: number }) {
     >
       <div className="benchInner" ref={box}>
         <div className="benchHead">
-          <span>
-            <Box /> Interactive study
-          </span>
+          {cycle ? (
+            <button disabled={status !== 'ready'} onClick={() => play(!playing)}>
+              {!playing ? <Play /> : cycle.once ? <Square /> : <Pause />}
+              {!playing ? 'Play' : cycle.once ? 'Stop' : 'Pause'}
+            </button>
+          ) : (
+            <span>
+              <Box /> Interactive study
+            </span>
+          )}
           <button
             onClick={() => {
+              play(false)
               reset()
               camera.reset()
             }}
@@ -129,7 +167,11 @@ export function Bench({ id }: { id: number }) {
           <canvas
             ref={canvas}
             aria-label={
-              custom ? `Interactive study · Horizontal ${x}°, vertical ${y}°, zoom ${zoom}%` : observation
+              id === 237
+                ? `Pan both pictures · Horizontal ${x}, vertical ${y}, zoom ${zoom}%`
+                : custom
+                  ? `Interactive study · Horizontal ${x}°, vertical ${y}°, zoom ${zoom}%`
+                  : observation
             }
             aria-describedby="studyHelp"
             tabIndex={custom && status === 'ready' ? 0 : -1}
@@ -180,7 +222,8 @@ export function Bench({ id }: { id: number }) {
               e.preventDefault()
             }}
           />
-          {status !== 'ready' && (
+          {still && <img className="recordedStudy" src={base + '/comparisons/' + id + '.webp'} alt={still} />}
+          {!still && status !== 'ready' && (
             <div
               role="status"
               style={
@@ -203,9 +246,11 @@ export function Bench({ id }: { id: number }) {
           )}
         </div>
         <div className="benchBar">
-          <div className="benchReadout" role="status">
+          <div className="benchReadout" role="status" aria-live={playing ? 'off' : 'polite'}>
             {status === 'unavailable'
-              ? 'Illustration · Controls unavailable'
+              ? still
+                ? 'Recorded example · WebGL 2 unavailable'
+                : 'Illustration · Controls unavailable'
               : result ||
                 (linkKey === 'surface'
                   ? 'Left at minimum · Right adjusted'
@@ -224,8 +269,25 @@ export function Bench({ id }: { id: number }) {
             </div>
           )}
         </div>
-        <fieldset disabled={status !== 'ready'}>
-          {axes.map(([label, min, max, , unit], i) => {
+        <fieldset hidden={!!still} disabled={status !== 'ready'}>
+          {axes.map(([label, min, max, , unit, choices], i) => {
+            if (choices)
+              return (
+                <label key={label}>
+                  <span>{label}</span>
+                  <select
+                    aria-label={label}
+                    value={values[i]}
+                    onChange={(e) => update(i, Number(e.target.value))}
+                  >
+                    {choices.map((option, k) => (
+                      <option key={option} value={min + k}>
+                        {option}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+              )
             const value = id === 57 && !i ? 100 + values[i] * 8 + ' nm' : values[i] + unit
             return (
               <label key={label}>
@@ -240,19 +302,23 @@ export function Bench({ id }: { id: number }) {
                   max={max}
                   value={values[i]}
                   aria-valuetext={value}
-                  onChange={(e) => update(i, e.currentTarget.valueAsNumber)}
+                  onChange={(e) => {
+                    if (cycle?.axis === i) play(false)
+                    update(i, e.currentTarget.valueAsNumber)
+                  }}
                 />
               </label>
             )
           })}
         </fieldset>
-        <p id="studyHelp">{observation}</p>
+        <p id="studyHelp">{still ?? observation}</p>
         <details className="behind">
           <summary>How this study works</summary>
           <p>{method}</p>
-          {custom && (
+          {custom && status === 'ready' && (
             <p>
-              Drag the view or use the arrow keys to orbit. Press + or − to zoom and Home to center the view.
+              Drag the view or use the arrow keys to {id === 237 ? 'pan both pictures' : 'orbit'}. Press + or
+              − to zoom and Home to center the view.
             </p>
           )}
         </details>

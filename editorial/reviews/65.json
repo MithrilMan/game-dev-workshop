@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s PCG Overview identifies transforms, bounds, density and seed on points. Foliage Mode describes filtering target surfaces and placing instances. The island and path use explicit illustrative rules.",
+      "reason": "Rechecked the unchanged article references after removing a different reader from Foliage Mode. Epic PCG points carry seed, bounds and density. Foliage filters select eligible surfaces. The path radius test is the article’s example.",
       "version": 1,
-      "fingerprint": "022a545ce9b81036d41b33c5a1077b11c7808d3fd0c3e526dedd74a8fe4e356a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "c38edd936b9cacacd7f8a17f58e09f21dd2e598922b211356fc0e85fc0d3647d",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",

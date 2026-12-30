@@ -1,3 +1,7 @@
+import { skyDirection } from './skyDirection'
+import { gateMap } from './gateMap'
+import { penumbra } from './penumbra'
+import { ball } from './ball'
 import {
   pic,
   loop,
@@ -19,7 +23,6 @@ import {
   poly,
   soft,
   glow,
-  box,
   actor,
   lamp,
   solid,
@@ -35,8 +38,6 @@ import {
   S,
   type Plates,
 } from './ink'
-const patch = (blur: number, w = 57, x = 124) => soft(blur, oval(x, 110, w, 7, '#040510'))
-const base = rect(7, 87, 226, 41, D, 6)
 const probe = (x: number, y: number, c = C) => dot(x, y, 8, c, 1) + dot(x, y, 3, c)
 const inner = rect(15, 13, 210, 115, '#292744', 5)
 const sun = lamp(120, 20, 7)
@@ -99,42 +100,7 @@ export const lighting: Plates = {
     },
     'Shutter opening',
   ),
-  112: pic(
-    'Open sky · 15 clear paths',
-    'Pillar within reach?',
-    'Bring the pillar closer. Orange squares mark blocked paths from the white floor point. The strip below the point darkens as paths close. This slice estimates ambient light by giving all fifteen directions equal weight.',
-    (b, p) => {
-      const gap = 96 - 80 * p
-      let hits = 0
-      const paths = loop(15, (i) => {
-        const angle = ((i + 0.5) * pi) / 15,
-          hit = b && cos(angle) * 89 > gap
-        const reach = hit ? gap / cos(angle) : 89
-        const x = 112 + cos(angle) * reach,
-          y = 115 - sin(angle) * reach
-        if (hit) hits++
-        return (
-          line(112, 115, x, y, hit ? O : '#8dbeec', 1.25) +
-          (hit ? rect(x - 2, y - 2, 4, 4, O, 0.4) : dot(x, y, 2, C))
-        )
-      })
-      return (
-        rect(9, 115, 222, 10, '#465579', 2) +
-        (b ? rect(112 + gap, 22, 23, 93, '#67558d', 1) + rect(112 + gap, 22, 3, 93, V, 1) : '') +
-        paths +
-        dot(112, 115, 5, B) +
-        dot(112, 115, 3.2, W) +
-        rect(80, 119, 64, 5, color(1 - hits / 15), 0) +
-        text(112, 136, Math.round((1 - hits / 15) * 100) + '% open', W, 10) +
-        text(41, 15, 15 - hits + ' clear', C, 10) +
-        text(194, 15, hits + ' blocked', hits ? O : W, 10)
-      )
-    },
-    'Pillar proximity',
-    (p) =>
-      Array.from({ length: 15 }, (_, i) => cos(((i + 0.5) * pi) / 15) * 89).filter((x) => x > 96 - 80 * p)
-        .length + ' hits',
-  ),
+  112: ball,
   113: pic(
     'Missing contact',
     'Near-field shadow',
@@ -269,14 +235,7 @@ export const lighting: Plates = {
     'Bounces',
     (p) => String(Math.round(3 * p)),
   ),
-  120: pic(
-    'Light baked here',
-    'Object moved later',
-    'Slide the crate away from its starting point. The dark patch stays behind because the ground stores the shadow baked before the crate moved.',
-    (b, p) => base + patch(4, 44, 73) + box(66 + (b ? 112 * p : 0), 79, 1.37),
-    'Crate offset',
-    (p) => Math.round(112 * p) + ' px',
-  ),
+  120: gateMap,
   121: pic(
     'Two UV islands',
     'Baked illumination',
@@ -387,17 +346,7 @@ export const lighting: Plates = {
     'Exposure',
     (p) => (4 * p - 4).toFixed(1) + ' EV',
   ),
-  126: pic(
-    'Small source',
-    'Wide panel',
-    'Widen the orange panel. The white highlight spreads sideways on the same glossy ball because the surface now reflects light arriving from more directions. The strip sketches the spread without calculating brightness.',
-    (b, p) =>
-      source(b ? 24 + p * 114 : 9) +
-      sphere(120, 86, 42, S, 0.01) +
-      rect(120 - (b ? 4 + p * 21 : 3), 58, b ? 8 + p * 42 : 6, 8, W),
-    'Panel width',
-    (p) => Math.round(24 + p * 114) + ' px',
-  ),
+  126: penumbra,
   127: pic(
     'Unfiltered spotlight',
     'Moving light function',
@@ -729,32 +678,7 @@ export const lighting: Plates = {
     'Roof reach',
     (p) => Math.round(18 + 137 * p) + ' px',
   ),
-  138: pic(
-    'Geometric normal',
-    'Bent normal',
-    'Bring the wall closer. As it removes open directions, their average tilts away from the wall. The geometric normal stays vertical.',
-    (b, p) => {
-      const gap = 76 - 68 * p
-      let dx = 0,
-        dy = 0
-      const rays = loop(22, (i) => {
-        const a = ((i + 0.5) * pi) / 22
-        if (75 * cos(a) > gap) return ''
-        dx += cos(a)
-        dy -= sin(a)
-        return line(112, 115, 112 + 75 * cos(a), 115 - 75 * sin(a), V, 1.4)
-      })
-      const scale = 91 / Math.hypot(dx, dy)
-      return (
-        floor +
-        rect(112 + gap, 16, 36, 100, S) +
-        rays +
-        arrow(112, 115, b ? 112 + dx * scale : 112, b ? 115 + dy * scale : 24, O, 4)
-      )
-    },
-    'Wall proximity',
-    (p) => Math.round(76 - 68 * p) + ' px gap',
-  ),
+  138: skyDirection,
   139: pic(
     'Engraved surface',
     'Cavity mask',
@@ -819,39 +743,43 @@ export const lighting: Plates = {
     (p) => (p < 19 / 36 ? 'B lit' : 'B blocked'),
   ),
   141: pic(
-    'One shadow map',
-    'Three cascades',
-    'Look down the camera’s view from left to right. Each cascade has six columns. Extend the cyan one and watch each cell cover more ground near the camera, reducing shadow detail there.',
-    (b, p) =>
-      poly(19, 70, 10, 3, W, 90) +
-      text(34, 48, 'Camera', W, 10) +
-      text(
-        74,
-        22,
-        b ? 'Near ' + ((18 + 27 * p) / 6).toFixed(1) + ' m per column' : 'Uniform spacing',
-        b ? C : W,
-        11,
-      ) +
-      (b ? text(85, 125, 'Far 16.7 m per column', O, 11) : text(85, 125, '10.6 m per column', W, 11)) +
-      path('M32 68L222 12V128L32 72Z', S, 1) +
-      loop(18, (i) => {
-        const band = Math.floor(i / 6),
-          near = 18 + p * 27,
-          w = b ? [near / 6, (90 - near) / 6, 100 / 6][band] : 190 / 18,
-          x = b ? [32, 32 + near, 122][band] + w * (i % 6) : 32 + w * i,
-          h = (x + w - 32) * 0.29,
-          c = b ? [C, V, O][band] : S
-        return (
-          line(x + w, 70 - h, x + w, 70 + h, c, 1.4) +
-          loop(Math.floor(h / w + 0.5), (j) => {
-            const y = (j + 0.5) * w,
-              start = Math.max(x, 32 + y / 0.29)
-            return line(start, 70 - y, x + w, 70 - y, c, 1) + line(start, 70 + y, x + w, 70 + y, c, 1)
-          })
+    'Middle post at 6 m',
+    'Middle post at 66 m',
+    'Both gold posts are 28 cm wide. Each dot marks the center of one column in an 80-column map. When a dot hits the post, that whole column turns dark below it. Move the split and see when the rays miss.',
+    (far, p) => {
+      const split = Math.round(12 + 46 * p)
+      const start = far ? split : 0
+      const center = far ? 66 : 6
+      const pitch = ((far ? 72 : split) - start) / 80
+      const samples = Array.from({ length: 80 }, (_, i) => start + (i + 0.5) * pitch - center)
+      const hits = samples.filter((d) => Math.abs(d) <= 0.14).length
+      return (
+        text(120, 16, 'Spacing  ' + Number((pitch * 100).toFixed(2)) + ' cm', W, 12) +
+        rect(0, 79, 240, 30, '#f2cd96', 0) +
+        rect(106, 45, 28, 25, O, 2) +
+        loop(80, (i) => {
+          const x = 120 + 100 * samples[i]
+          if (x < -38 || x > 278) return ''
+          const hit = Math.abs(samples[i]) <= 0.14
+          return (
+            (hit ? rect(x - 50 * pitch, 79, 100 * pitch + 0.2, 30, B, 0) : '') +
+            line(x, 30, x, hit ? 43 : 77, hit ? C : S, 1.3) +
+            dot(x, 56, 3.8, hit ? B : W) +
+            line(x - 50 * pitch, 79, x - 50 * pitch, 109, '#6b5548', 0.8)
+          )
+        }) +
+        text(
+          120,
+          130,
+          hits === 0 ? 'No shadow' : hits === 1 ? '1 column in shadow' : hits + ' columns in shadow',
+          hits ? C : W,
+          12,
         )
-      }),
-    'Near cascade reach',
-    (p) => Math.round(18 + 27 * p) + ' m',
+      )
+    },
+    'First split',
+    (p) => Math.round(12 + 46 * p) + ' m',
+    0,
   ),
   142: pic(
     '1 · Test 16 depths',
@@ -950,29 +878,64 @@ export const lighting: Plates = {
     (p) => (Math.round(-3 + 10 * p) <= 0 ? 'Blocked' : 4 * Math.round(-3 + 10 * p) + ' px'),
   ),
   145: pic(
-    'Limb proxies',
-    'Diffuse grounding',
-    'Widen the stance. As the leg proxies separate, the two soft grounding shadows overlap less. The soft patches under the feet illustrate this effect without tracing the entire body.',
-    (b, p) => {
-      const spread = 8 + 26 * p,
-        hip = 107 - Math.sqrt(41 ** 2 - (spread - 6) ** 2)
-      return (
-        base +
-        (b ? patch(6, 22, 120 - spread) + patch(6, 22, 120 + spread) : '') +
-        group(
-          120,
-          hip,
-          dot(0, -48, 11, C) +
-            line(0, -30, 0, -4, V, b ? 19 : 14) +
-            loop(2, (i) => {
-              const s = i ? 1 : -1
-              return line(11 * s, -27, 24 * s, -3, V, 10) + line(6 * s, 0, spread * s, 107 - hip, V, 11)
-            }),
+    'Light reaching the dot',
+    'Shadow across the floor',
+    'Lift one capsule. The dot stays on the floor. Gold lines can reach the light, while the short pink ones hit the capsule. The strip repeats that test across the floor with more samples. The bracket includes even the faintest edges. Compare the width and darkness of the shadow at both ends of the slider.',
+    (floorView, p) => {
+      const h = Math.round(16 + 64 * p)
+      const halfSpan = h + 16 + 8 * Math.SQRT2
+      const blocked = (x: number, k: number) => Math.abs(x + h * k) <= 16 + 8 * Math.hypot(1, k)
+      const hits = (x: number, count: number) => {
+        let n = 0
+        for (let i = 0; i < count; i++) if (blocked(x, (2 * i) / (count - 1) - 1)) n++
+        return n
+      }
+      if (floorView)
+        return (
+          rect(8, 31, 224, 69, '#d7e3ef', 3) +
+          loop(112, (i) =>
+            rect(
+              8 + 2 * i,
+              31,
+              i === 111 ? 2 : 3.3,
+              69,
+              color(0.92 - (0.8 * hits(2 * i - 111, 129)) / 129),
+              0,
+            ),
+          ) +
+          text(120, 16, 'Shadow width   ' + Math.round(2 * halfSpan) + ' cm', W, 12) +
+          line(120 - halfSpan, 24, 120 + halfSpan, 24, C, 1.4) +
+          line(120 - halfSpan, 20, 120 - halfSpan, 29, C, 1.4) +
+          line(120 + halfSpan, 20, 120 + halfSpan, 29, C, 1.4) +
+          line(120, 28, 120, 104, '#0a142a', 1) +
+          dot(120, 65, 6, B) +
+          dot(120, 65, 4, C) +
+          text(120, 124, 'Dot under the center', W, 11)
         )
+      return (
+        rect(17, 7, 206, 6, O, 2) +
+        loop(17, (i) => {
+          const k = (i - 8) / 8
+          const cut = blocked(0, k)
+          const near = h - 8
+          const a = Math.abs(k)
+          const d = !cut
+            ? 100
+            : a * near <= 16
+              ? near
+              : (16 * a + h - Math.sqrt(Math.max(0, 64 * (1 + a * a) - (h * a - 16) ** 2))) / (1 + a * a)
+          return line(120, 113, 120 + d * k, 113 - d, cut ? P : O, 1.35)
+        }) +
+        line(104, 113 - h, 136, 113 - h, B, 18) +
+        line(104, 113 - h, 136, 113 - h, V, 16) +
+        line(15, 113, 225, 113, S, 2) +
+        dot(120, 113, 5, C) +
+        text(120, 134, hits(0, 17) + ' of 17 blocked', W, 12)
       )
     },
-    'Foot spacing',
-    (p) => Math.round(16 + 52 * p) + ' px',
+    'Capsule height',
+    (p) => Math.round(16 + 64 * p) + ' cm',
+    50,
   ),
   146: pic(
     'Single center ray',

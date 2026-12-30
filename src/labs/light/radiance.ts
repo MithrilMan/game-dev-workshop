@@ -1,3 +1,4 @@
+import { softbox } from './softbox'
 import type { Study } from '../../worlds/primitives'
 import { T, panel, shape, bar, ball, mint, sunGold, slate, pct, type Point } from './kit'
 const room = /* glsl */ `
@@ -7,30 +8,6 @@ const room = /* glsl */ `
  vec3 base=stone*(1.-.4*grid(floorUV*vec2(1.7,2.4),.024));
  rgb=mix(vec3(.019,.032,.066),base*.45,floorPixel);
 `
-function crate(s: Study) {
-  panel(
-    s,
-    room +
-      `
-  rgb+=.14*gold*exp(-.26*sq(p.x+1.5)-sq(p.y-.38));
-  vec2 q=p-vec2(b*.01,-.65);
-  q.x+=q.y*.63;
-  rgb*=1.-.91*rect(q,vec2(.55,.41));
- `,
-  )
-  const center = new T.Group()
-  s.root.add(center)
-  center.position.set(s.a * 0.01, -0.21, 0.57)
-  center.rotation.set(0.3, -0.24, 0)
-  shape(center, new T.BoxGeometry(1.04, 1.04, 0.98), 0, 0, 0, 0x985230)
-  for (const x of [-0.47, 0.47]) {
-    shape(center, new T.BoxGeometry(0.115, 1.14, 1.08), x, 0, 0, 0xe49e51)
-    shape(center, new T.BoxGeometry(1.08, 0.115, 1.08), 0, x, 0, 0xe49e51)
-  }
-  shape(center, new T.BoxGeometry(1.17, 0.102, 0.056), 0, 0, 0.52, 0xe49e51).rotation.z = Math.PI / 4
-  return Math.abs(s.a - s.b) + ' cm between current and baked positions'
-}
-
 function probes({ root, a, b, id }: Study) {
   if (id === 122) {
     const t = Math.max(0, Math.min(1, 0.5 + a / b))
@@ -197,8 +174,6 @@ export function lights(s: Study) {
   `,
       )
       return 'Energy retained after ' + a + (a === 1 ? ' hop · ' : ' hops · ') + pct((b * 0.009) ** a)
-    case 120:
-      return crate(s)
     case 121:
       panel(
         s,
@@ -245,21 +220,7 @@ export function lights(s: Study) {
         'Lamp red before display clamp · left ' + (2 ** a).toFixed(2) + ' · right ' + (b * 2 ** a).toFixed(2)
       )
     case 126:
-      panel(
-        s,
-        `
-   vec2 q=p+vec2(.0,.32);
-   float r=length(q);
-   vec3 n=vec3(q,sqrt(max(.0,1.22-r*r)))/1.1045;
-   vec3 reflected=reflect(vec3(0.,0.,-1.),n);
-   float dz=max(.00001,reflected.z);
-   vec2 hit=q+reflected.xy*(1.55-n.z*1.1045)/dz;
-   float light=rect(hit-vec2(.0,1.18),vec2(a,b)*.005)*step(0.,reflected.z);
-   float fixture=rect(vec2(p.x,p.y-1.2),vec2(a*.005,b*.0018));
-   rgb=mix(ink+gold*fixture,sky(reflected)*.4+light*gold*1.6,step(r,1.1045));
-  `,
-      )
-      return 'Emitter area ' + (a * b * 0.0001).toFixed(2) + ' m²'
+      return softbox(s)
     case 127:
       panel(
         s,

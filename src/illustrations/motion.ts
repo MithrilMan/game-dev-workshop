@@ -1,3 +1,5 @@
+import { grainSpectrum } from './grainSpectrum'
+import { throws } from './throw'
 import { poses } from './motion-poses'
 import {
   pic,
@@ -205,31 +207,7 @@ export const motion: Plates = {
     'Strands per card',
     (p) => String(2 + Math.round(10 * p)),
   ),
-  163: pic(
-    'Pull back',
-    'Swing through',
-    'The cyan fist first moves behind the shoulder, opposite the throw. Scrub the release to follow its arc forward. This change of direction makes the coming throw easier to predict.',
-    (b, p) => {
-      const start = 193,
-        end = 357
-      const pos = (a: number) => [115 + 52 * cos((a * pi) / 180), 71 + 52 * sin((a * pi) / 180)]
-      const sweep = b ? start + (end - start) * p : start
-      return (
-        dot(108, 47, 13, V) +
-        rect(108, 43, 13, 6, B) +
-        rect(96, 61, 25, 32, V, 7) +
-        path('M101 68L83 84 92 95M104 88L87 117M115 88L132 117', V, 9) +
-        loop(15, (i) => {
-          const [x, y] = pos(b ? start + (i * (end - start)) / 14 : 105 + (i * (start - 105)) / 14)
-          return dot(x, y, 1.8, b ? S : W)
-        }) +
-        (b ? arrow(148, 22, 171, 44, C) : arrow(72, 113, 54, 79, C)) +
-        group(115, 71, line(0, 0, 52, 0, O, 8) + dot(52, 0, 7, C), 1, sweep) +
-        dot(115, 71, 3, W)
-      )
-    },
-    'Release phase',
-  ),
+  163: throws,
   164: pic(
     'Warning begins',
     'Approaching impact',
@@ -270,44 +248,34 @@ export const motion: Plates = {
     'Burst size',
   ),
   166: pic(
-    'Source and target',
-    'Connected beam',
-    'Raise the gold target along the rail. The muzzle pivots around its fixed pin, keeping the bright core on the target centre.',
-    (firing, p) => {
-      const y = 114 - p * 88
-      const angle = (Math.atan2(y - 78, 156) * 180) / pi
-      const length = Math.hypot(y - 78, 156)
+    'Aim once',
+    'Follow the lift',
+    'Start with the lift at the bottom. Raise it and watch the gold ring. The first beam keeps the original destination. The second uses the current position of the socket.',
+    (follow, p) => {
+      const y = 110 - p * 80
+      const end = follow ? y : 110
       return (
-        rect(189, 15, 12, 110, D) +
-        loop(11, (i) => line(202, 20 + i * 10, 210 + (i % 5 === 0 ? 8 : 0), 20 + i * 10, S, 2)) +
-        path('M17 117H62M25 117L39 78 53 117', S, 7) +
-        group(
-          39,
-          78,
-          rect(-12, -13, 36, 26, V, 5) +
-            rect(18, -10, 17, 20, S, 3) +
-            rect(29, -12, 7, 24, C, 2) +
-            dot(0, 0, 9, D) +
-            dot(0, 0, 4, W),
-          1,
-          angle,
-        ) +
-        (firing
-          ? group(
-              39,
-              78,
-              soft(4, line(35, 0, length, 0, C, 10)) +
-                line(35, 0, length, 0, C, 6) +
-                line(35, 0, length, 0, W, 2),
-              1,
-              angle,
-            )
-          : loop(12, (i) => dot(39 + ((i + 4) * 156) / 16, 78 + ((i + 4) * (y - 78)) / 16, 1.5, S))) +
-        target(195, y) +
-        (firing ? glow(195, y, 24, O) + star(195, y, 1.5, W) : '')
+        rect(0, 0, 240, 140, '#101722') +
+        rect(194, 8, 24, 124, D) +
+        loop(11, (i) => line(195, 110 - i * 8, i % 5 === 0 ? 217 : 210, 110 - i * 8, S, 2)) +
+        path('M33 59L51 89 33 120 15 89Z', C, 2, '#0f79a6') +
+        path('M33 59L40 89 33 120 26 89Z', W, 1, C) +
+        line(20, 79, 46, 79, O, 3) +
+        line(20, 99, 46, 99, O, 3) +
+        rect(180, y - 12, 44, 24, '#526788', 4) +
+        rect(176, y - 16, 52, 5, O, 1) +
+        soft(4, line(49, 89, 181, end, C, 9)) +
+        line(49, 89, 181, end, C, 5) +
+        line(49, 89, 181, end, W, 2) +
+        glow(49, 89, 17, C) +
+        target(181, y) +
+        (end === y ? star(181, y, 0.78, W) : '') +
+        text(73, 24, end === y ? 'Centered' : 'Off center', end === y ? C : P, 14)
       )
     },
-    'Target height',
+    'Lift height',
+    (p) => Math.round(p * 200 - 100) + ' cm',
+    90,
   ),
   167: pic(
     'Sparse samples',
@@ -540,14 +508,7 @@ export const motion: Plates = {
     },
     'Seed position',
   ),
-  179: pic(
-    'White noise',
-    'Minimum spacing',
-    'Look for pairs that nearly touch. Rejecting close neighbors spreads the same 88 points more evenly without forming rows. Minimum spacing illustrates one property of blue noise.',
-    (b, p) => dots(b ? p * 11 : 0),
-    'Minimum gap',
-    (p) => (11 * p).toFixed(1) + ' units',
-  ),
+  179: grainSpectrum,
   181: pic(
     'Cartesian grid',
     'Radius and angle',
@@ -765,16 +726,4 @@ function perlin(x: number) {
     u = x - i,
     f = u ** 3 * (u * (6 * u - 15) + 10)
   return 2 * ((1 - f) * u * (noise(i) * 2 - 1) + f * (u - 1) * (noise(i + 1) * 2 - 1))
-}
-function dots(gap: number) {
-  const pts: number[][] = []
-  let s = ''
-  for (let i = 0; pts.length < 88 && i < 600; i++) {
-    const x = 20 + 200 * noise(i),
-      y = 14 + 112 * noise(i + 701)
-    if (gap && pts.some(([a, b]) => Math.hypot(a - x, b - y) < gap)) continue
-    pts.push([x, y])
-    s += dot(x, y, 2.4, C)
-  }
-  return s
 }

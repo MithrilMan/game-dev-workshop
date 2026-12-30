@@ -1,17 +1,37 @@
-## Why the pool floor has moving bright threads
+## A swimming pool in a patch of sun
 
-Each patch of a rippling surface bends sunlight in a slightly different direction. In some places several neighboring paths converge on a small patch of pool floor. Elsewhere they spread apart. The shifting concentration draws the familiar moving network of bright lines.
+Look at the blue flower in the live example and choose Flat water. You can make out eight petals, two rings and the seams between the tiles. Imagine spending all afternoon laying that mosaic, then filling the pool and finding bright white loops all over your work.
 
-A looping projected texture can sell this cue in a shallow pool. Compare it with the moving waves and the shadow from a diving board. Bright threads that continue unchanged into shadow or climb a dry wall reveal that the projection has lost contact with the lighting.
+Choose Rippling water. One of those loops cuts right across the middle of the flower. The seams are still where you put them. So are the petals. You could replace the mosaic with plain concrete and you’d still get the loop. It’s a pattern in the light falling on the floor.
 
-## Where the extra brightness comes from
+Where did all that extra light come from? Look in the space between the curves. Parts of the flower that were easy to see a moment ago have gone dark. The same sunlight now has a very uneven distribution.
 
-Picture a set of equally spaced rays approaching a still pool from the sun. A flat patch presents the same normal to each ray. They stay parallel after refraction, so equal strips of a level floor receive equal numbers of rays. Give the surface a shallow curve and each ray encounters a slightly different normal. Their paths can now crowd together or fan apart.
+## Follow nine rays underwater
 
-Follow a bundle in the illustration and compare the width it occupies at the surface with its width on the floor. Delivering similar energy into a smaller patch increases the light received per unit area. The bright thread is paid for in part by the dimmer regions beside it.
+The two gold arrows point to a line across the pool. Imagine cutting straight down through the water along that line and looking at the cut from the side. That’s the view on the left. The sun is directly overhead. Each line coming down from the top shows the path of a little of its light.
 
-## Move the receiver instead of the waves
+Go back to Flat water. The light arrives straight on and continues straight down. Nine of the paths are marked in gold. They enter the water four centimeters apart and land four centimeters apart. Only one reaches the narrow strip right in the middle.
 
-Hold a wave shape fixed and raise a pale stone slab towards it. A bundle that comes to a narrow focus at the old pool floor may still be widely spread at the slab. The pattern on the slab should therefore have a different sharpness, and its bright lines can move.
+Now look at a single ripple. The water slopes uphill on one side of the crest and downhill on the other. When light enters water at an angle it changes direction. This is called refraction. You may have seen its effect when a straw in a glass of water looks bent at the surface.
 
-This is a demanding test for a texture projected downwards through the scene. The projection can convey dancing light across several objects, yet it needs additional information about the receivers to vary the focus with depth.
+The important part here is which way the light bends. Picture a little stick sticking straight out of the water at right angles to the surface. Extend it down into the pool. On the left shoulder of the ripple the underwater end points a little to the right. On the right shoulder it points a little to the left. The incoming rays turn toward those directions as they enter the water. Follow them down and you’ll see them draw together.
+
+Choose Rippling water again. At the same depth of 118 centimeters, seven of the nine rays now reach the middle four centimeters. That’s quite a change for such a small ripple.
+
+## Can the floor be too deep?
+
+Leave Ripple strength at 83% and press Play. We’ve frozen the wave so you can watch what happens as the floor drops away from it. At first the rays have barely started to come together. Around 135 centimeters deep, all nine reach the narrow strip. Keep watching until the floor stops.
+
+At 180 centimeters we’re back to one. How can that happen when the water above hasn’t changed? Look closely at the lines in the enlarged diagram. Some of the rays have crossed each other and are spreading out again. A stone shelf near the surface and a staircase descending into the pool can both catch sunlight from the same ripples, yet show quite different patterns.
+
+The count tells you about nine paths in one slice. For the view from above we send light through the whole surface. Rays from either side of our slice can land on the flower too. The ripples curve in more than one direction, so the places where the light gathers can stretch into winding lines. Let the ripples travel and the lines will dance across the floor.
+
+## How much does a game have to work out?
+
+Suppose the courtyard is across a gorge and you only glimpse it from a bridge. An artist could animate a picture of bright threads and project it onto the stone like a slide. A little movement over the still carving might be all it takes to tell you there’s water over it.
+
+Now imagine the player can wade in, disturb the surface and pick up a broken piece of the carving. That simple projection would keep drawing the same line across the fragment as you lifted it toward the surface. You’ve just seen why its width and position might change.
+
+One way to get that response is to work forward from the light, much as we did with the pool. A game can look up the slope of the disturbed water, follow the bent paths until they hit the scene and use those hits to light the stone. The fragment gets to intercept the rays before they reach the sand.
+
+You can even find moving threads of light on the underside of a bridge, above the water. This time sunlight bounces off the ripples and the reflected paths gather overhead. If you’re trying to recreate the effect, start by asking where the sunlight went after it hit the water. That will tell you which part of the scene ought to light up.

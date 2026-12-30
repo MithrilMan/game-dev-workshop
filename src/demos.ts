@@ -1,3 +1,4 @@
+import { fields } from './exercises/specs'
 export type Parameter = [
   label: string,
   min: number,
@@ -35,6 +36,8 @@ const sparks: Demo = {
   ],
 }
 export const demos: Record<number, Demo> = {
+  164: fields[164]!,
+  167: fields[167]!,
   112: {
     compare: ['AO off', 'AO on'],
     hint: 'Inspect the base of the pedestal and the corners of the pillars. Drag the divider to compare contact shading.',

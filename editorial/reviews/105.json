@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Flat water keeps incoming parallel rays parallel. The curved surface changes their landing density. Moving a slab through a focus tests the limitation of a projected pattern.",
+      "reason": "A thread crossing a submerged face becomes the light across an eight-petal mosaic. The tilted stick explains the direction of refraction before the reader lowers the receiver past the focus. The return to a lifted carving distinguishes a projection from paths that hit objects at different depths.",
       "version": 1,
-      "fingerprint": "0049675c1def4309fc93a9e65e67d6422bae878933c0c25962251e707e1fb90d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "b292765cc02f3e85d48082b85259a986db9558b22f48281784439e9bab4ebd84",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The straight control rays stay parallel as the surface changes. In the idealized lens view three groups of six rays converge at three bright spots on the bed.",
+      "reason": "One of nine rays lands within the middle four centimeters at 25 cm depth. In the moving view seven arrive at 118 cm, all nine at 135 cm, then only one at 180 cm as the lines visibly cross. Checked intermediate positions, enlarged pair and stacked phone layout.",
       "version": 2,
-      "fingerprint": "cf6fd9030ee4b5155f4988ca401dce22a0cb4ab3327334d2056e6e844f96c7d2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "206c6eef69ccf421cb04e6229a2fdc284c26a5f919d152c659893d826ea7415d",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The same bright network runs across the sand, face and carved wing. At phone size the pattern still cuts across the relief.",
+      "reason": "Bright curves carry across feather relief, face and sand. Their changing substrate is the first clue that the pattern belongs to the illumination. Verified the full image and narrow opening.",
       "version": 1,
-      "fingerprint": "a3a88643e9ae2a569318798502d073077b40fae845db5649e5f10889a266e94e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8b7647e2566ccf633bf0a0a14d045c74dedd3092c56e4379d03796799744e301",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "NVIDIA’s ray-traced caustics article describes photon footprints and caustic mesh reconstruction. GPU Gems chapter 2 covers the water and light geometry. The one-dimensional arrival count is illustrative.",
+      "reason": "GPU Gems chapter 2 explains refraction and distinguishes its artistic approximation. NVIDIA’s ray-guided water example records normals from the light, traces hits and reconstructs their footprints. The equal-weight ray grid and nine highlighted paths here are a separate teaching model.",
       "version": 1,
-      "fingerprint": "e3ab85d9575ed8a3725e8f38a5d632b870ef578ad8bdbcd35e0b2a5b3c1875bc",
-      "reviewed": "2026-12-29"
+      "fingerprint": "b10620b2cdc3b48b7d6723597d2e59c7c6db2f02f0523b027e4b4b9d91850c01",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Steepness brings the bent rays closer on the bed while the parallel comparison stays spread out. The crest-as-lens explanation accounts for the idealized spots.",
+      "reason": "Played the floor drop to 180 cm, stopped midway, interrupted with the depth slider and reset. Checked both axes at minimum, middle and maximum and reloaded a saved flat pool at 150 cm in the offline article and Studio.",
       "version": 1,
-      "fingerprint": "53f7feb447dcaef37c0d9b70f9361e4373a23df52d1078918f9099863738bf6b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9bccc058d069881312ba8334e7bf21cf4f649974733bafcf71ecb9c6dae6dafd",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "Flat water produced parallel rays and a peak of 1.0 times the floor mean. At fixed curvature, deepening the pool brought the bright bands under converging bundles. The floor histogram counts arrivals in one refracted slice.",
+      "reason": "Replaced the single strip with the refracted field on a tiled floor and the matching central section. Compared slope derivatives against finite differences and the deflection against Snell angles at 9,393 points, with errors below 1e-7. The count covers only nine rays. Inspected full depth traversal, recorded fallback and the separately illuminated areas away from the section.",
       "version": 2,
-      "fingerprint": "adbdb326b13872c537b687e253800efcbce9545931bc74625d180975481ca17b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4f31cdf7164240cc796bd05e2519b1e549d07269c27116e14b1e246e7261023e",
+      "reviewed": "2026-12-30"
     },
     "evolution": {
       "status": "verified",
@@ -53,16 +53,16 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At 118 cm depth, parallel rays gave a uniform floor. Curvature produced narrow bands under converging bundles and a 4.8× peak relative to the mean. The model counts arrivals in one slice.",
+      "reason": "At 118 cm the grid and petals stay fixed. Going from flat to 83% brings a white loop across the flower while the count rises from one to seven. Checked both explanations against the shallow receiver and changed depth with the surface held fixed.",
       "version": 1,
-      "fingerprint": "a125b09cffa4037133772b73ed93be2a915abd39b09cd4161c5fc245c6de4a8b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ca1f38627a7bfd0e3a6767eaa41e49b6abd6bf512432b02454aee6ca067cebf9",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The ray convergence comparison gives a numerical peak of 4.8 times mean intensity for curved water. Keyboard at 320 and 1440 px · Surface curvature 0% to 100%, Pool depth 25 cm to 180 cm.",
+      "reason": "At 320 and 390 px the two views, arrowheads and text count remain visible. Tested presets, stop, keyboard controls, reset, rotation and enlargement under reduced motion in both themes. The diagram and still with a numerical description work without WebGL.",
       "version": 1,
-      "fingerprint": "1e97b9e1f7afac01dc54e56595e345f3d9b2da5d7a01ad189503131678feeac1",
+      "fingerprint": "dd0db16659aa9eacb2a8789b062203cac20cb19dc1b9240745dd2727ce7bc0ef",
       "reviewed": "2026-12-30"
     }
   }

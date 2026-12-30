@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Uses a moving endpoint to distinguish fractional and physical pulse speed and explains the strip’s end-on viewing problem.",
+      "reason": "A tower, a powered lift and a moving hull give the reader a reason to choose the two attachment points. The vertical trail counterexample depends on past positions. The spark separates gameplay timing from the drawn connection.",
       "version": 1,
-      "fingerprint": "2d0a4fbf77ab929a3aeb54479be8a3278a3ad52b0727b302ae6b12613a8831ff",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c6fe9f85df756b53cfa8bb88dfb0a5974f84762d90108ba34cd69e97a27aa81a",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both the dotted sightline and the beam aim at the ring across its full vertical travel. The bright core starts at the rotated muzzle and ends at the target, with no slide at the pin.",
+      "reason": "Both beams centered on the ring at the bottom. At zero height and at the top the first ended in empty space where the lift started. The tracking beam stayed centered. Checked the inline pair, enlarged view, endpoints, reversal and saved height.",
       "version": 2,
-      "fingerprint": "b1fab14b9aec32a24f63210324c407638933b5bf73d69344c38229148d7fa56f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7e6664bde53b7da9e2afdc7e33388b14b90bcbe86b639330f5e413342d307898",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The cyan beam runs continuously from the crystal to the tower. The bright spray picks out its destination even at phone width.",
+      "reason": "The credited crystal illustration keeps the source, contact on the tower and spray of debris visible against the valley on desktop and at 320 px. The opening question asks how that hit would track a moving hull.",
       "version": 1,
-      "fingerprint": "cb82862a13b303b2807e59fb4d12731c4e39fa56eba9ce515f38c90a8518261a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a9cdacd9903ee22c30823ea8ae92cf4f60569a86dcfd995b3cdc8074ff16894d",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving the target up the rail changes beam angle and muzzle direction together. The pin stays fixed and the core reaches the ring center across the sweep.",
+      "reason": "Play ran the full rail in both configurations. Stop held the current height. A keyboard adjustment during playback stopped the sweep and manual changes retained both contacts. Reset and replay worked, and the separate diagram could still demonstrate a missed target.",
       "version": 1,
-      "fingerprint": "dd1925908696c9e4bc94e4603df362d14b4346575365d5a480c87d17d81fc1ff",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b646dec49a1aeaa6b1735652c20b950877dcd20ab1361edea99f0f3c80a9c22a",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Beam Emitter Setup identifies start and end coordinates and the ribbon renderer. The lesson extends those endpoints to a moving target and discusses end-on visibility.",
+      "reason": "VFXDoc distinguishes a beam from a recorded trail. Epic covers Niagara emitters, the Beam Start and End inputs, tangents and ribbon rendering. The tube segments and repeatable offsets are local choices.",
       "version": 1,
-      "fingerprint": "c506ae495f49b6c9923a13bfe22e53fb5576b9afbe30240b6f4f83f2d08b920a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4a5f4b71a430d261148b0f97f4caaed01aa947a4832c828dd469762be23f3a44",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "At both target heights the core rests on the sockets. At the default height the straight path matches the 4.81 m gap and the irregular one grows to 8.14 m. This frozen shape does not simulate electricity.",
+      "reason": "The renderer measures the actual 24 straight segments between 25 fixed-seed points. A half-strength bend gave 5.95 m at the same 4.89 m separation. The animated socket stayed attached from −100 to +100 cm. Looking obliquely revealed the depth offsets. The model tests no collisions.",
       "version": 2,
-      "fingerprint": "3a1dff860805e3a3f91eb19571946326a1bd71a32e4d609253d36edf242551f1",
-      "reviewed": "2026-12-29"
+      "fingerprint": "7a1c9def3a39d78562b907c319fff461c8c7dc41f21b2140add4f6567da67cee",
+      "reviewed": "2026-12-30"
     },
     "evolution": {
       "status": "verified",
@@ -53,16 +53,16 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "Both sockets remain attached at the same 4.89 m gap. Full jitter bends the measured path to 8.20 m. The seeded interior offsets taper at the ends.",
+      "reason": "At 80 cm the contacts remain 4.89 m apart. The measured blue path goes from 4.89 to 8.20 m as it leaves the dotted guide. The two feedback branches explain how moving interior points preserves both contacts.",
       "version": 1,
-      "fingerprint": "709667cf4d32e0dd3237b06bed3714374a1e980f09d1e9dd78481eb792c222dd",
-      "reviewed": "2026-12-29"
+      "fingerprint": "555926267cdde8fb9865257604c91274dcb8a6b4a858944ca5bacc06c5ed06d4",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Separate lengths of 4.89 m between sockets and 8.20 m along the arc explain the detour without following the glow. Keyboard at 320 and 1440 px · Target height -100 cm to 100 cm, Arc jitter 0% to 100%.",
+      "reason": "Both themes, reduced motion, keyboard height, jitter, zoom, enlargement and reset checked. Studio and article reopened offline at 1500, 390 and 320 px with the saved configuration. WebGL disabled left the labeled tracking comparison available.",
       "version": 1,
-      "fingerprint": "148f95a8ef61f35a95b438feef3f9405ac86d6497a12cc5c8efd28c737166c5a",
+      "fingerprint": "45c89879311e35466b87c851d3669540337e8a41c923685bf518ab1f7c1bbeee",
       "reviewed": "2026-12-30"
     }
   }

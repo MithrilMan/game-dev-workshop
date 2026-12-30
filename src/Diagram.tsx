@@ -1,3 +1,4 @@
+import { base } from './catalog'
 import { useSettings } from './settings'
 import { RotateCcw } from 'lucide-react'
 import { plates, drawing } from './illustrations'
@@ -16,7 +17,7 @@ function PairedDiagram({ id }: { id: number }) {
     update,
     reset,
     share,
-  } = useSettings('diagram', [[0, 100, 76]])
+  } = useSettings('diagram', [[0, 100, plate?.initial ?? 76]])
   if (!plate) return null
   const readout = plate.readout?.(value / 100) ?? value + '%'
   return (
@@ -27,11 +28,17 @@ function PairedDiagram({ id }: { id: number }) {
         {plate.labels.map((label, i) => (
           <div key={i}>
             {label}
-            <svg
-              viewBox="0 0 240 140"
-              aria-hidden="true"
-              dangerouslySetInnerHTML={{ __html: drawing(id, !!i, value) }}
-            />
+            <svg viewBox="0 0 240 140" aria-hidden="true">
+              {plate.studyBackdrop && (
+                <image
+                  href={base + '/studies/' + id + '.webp'}
+                  width="240"
+                  height="140"
+                  preserveAspectRatio="xMidYMid slice"
+                />
+              )}
+              <g dangerouslySetInnerHTML={{ __html: drawing(id, !!i, value) }} />
+            </svg>
           </div>
         ))}
       </section>

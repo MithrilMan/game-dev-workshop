@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The 24-location tunnel meter and changing road visibility separate the exposure target from the time to reach it. Histogram and mask alternatives explain sensitivity to a small exit.",
+      "reason": "The opening invites the reader to look outside the arch. The tunnel separates a bad target from a slow response. Returning to the stones tests the prediction in the other direction. The histogram example is kept distinct from the 24 samples in this lesson.",
       "version": 1,
-      "fingerprint": "4ed1e3cdcc81d9051e47d51437b057bf1d25c021453e9a3fa000861b613b06c2",
-      "reviewed": "2026-12-29"
+      "fingerprint": "01b1e47d049d635f2556b50f68e8e01a7bebbfcdb5c82978c1b2055876be43c4",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The room and window share the same gain. As the crate emerges from shadow, the outdoor tree disappears into white, making the global exposure tradeoff visible.",
+      "reason": "At zero snow weight the stone reaches 0.18 and the snow clips. At half weight both pairs agree. At full weight the snow reads 0.18 and the stone darkens. Checked the reference, weighted division and slider reset on desktop, enlarged and phone views.",
       "version": 2,
-      "fingerprint": "f8762549be94b77ae0d19a25691d57ed1790df9c75dc4fe9a723d96e0d2dd452",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4916d7de0a7ad79ab44f3547a8f6e1adce3d40004c62ae805c7517af713a838c",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Scrubbing adaptation time from entry to the adjusted view trades outdoor contrast for indoor visibility. The same gain applies throughout the scene.",
+      "reason": "With the lamp off the last two circles became diamonds at 89% and squares at 90%. The measured mean stayed at 0.0123 through 98%. Center weighting gave lamp increments of 0.0625 at the edge and 0.1875 near the center. The circled stripe fell from 5% to 3%. The linked meter reopened offline with WebGL disabled in both views.",
       "version": 1,
-      "fingerprint": "7f8f9a7945b1a9f18ef6b46f8220fcdfd4939a781a4d695fa1f7147fa1e1e928",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3c80c4f2084174f8b5c9f2d8b23ab2ee45625cfa765e3cf9e600f4ad5363835e",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Auto Exposure metering modes compare average luminance and histogram estimation. The post-process overview supplies the camera adaptation context.",
+      "reason": "Read the Epic camera overview and the metering, adaptation and mask details in Auto Exposure. Unity HDRP confirms the distinction between current and target exposure, histogram percentiles and separate speeds. The arithmetic mean and timing are choices of this study.",
       "version": 1,
-      "fingerprint": "1351f379c80a658008573b3db7480882313b8c82227f063736f4d50bfa97865b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "2ed75d5f70b2fddfbc12857bdedbdf48dd5cd7367cf651cbd373261ebdcd4f64",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The bright empty arch contrasts with readable interior masonry. The instruction clearly describes a possible next moment. Checked at 320 px on the ImageGen study.",
+      "reason": "The credited ImageGen arch keeps the block joints and torch visible on a phone. The bright opening hides exterior detail, matching the first question and the return to that same view.",
       "version": 1,
-      "fingerprint": "fb76153d322781b933b757179e74db78a9a31e38677b36fcebc97c4c3713ef02",
-      "reviewed": "2026-12-27"
+      "fingerprint": "cb0f3887d28480421e570cbca3cfc85fb27fd8c6ce8220551d9162d56ca7f742",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "More cover shrinks the opening. The initial adaptation shows a washed-out exit, while zero time preserves its color but hides road detail. Full time applies about 98% of the bounded correction to the whole frame.",
+      "reason": "The linear-light shader showed 1.00× at entry, 10.51× halfway and 11.80× after the full second, where Play stopped. With full daylight the meter requested 0.54×. The fixed grid and exposure bounds are visible in the secondary view. Camera, zoom, reset and the one-shot animation worked in the article.",
       "version": 2,
-      "fingerprint": "cb34d03d10ea16361c68feedbc6e1bff704c37cea39e72ff9d23d248ceb8d38f",
-      "reviewed": "2026-12-29"
+      "fingerprint": "631c9d5e7c1c84259dd363a5368ef7e98fe2ce494c1170931574af94c5dc34ab",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "With the small exit fixed, adaptation lifts the dark road stripes while the exit washes out. The same gain reaches both regions.",
+      "reason": "Compared both answers and presets at 90% cover. The same barrier spans the right lane and the lights stay put. After one second the stripes show clearly and the snowy summit disappears into white. The target stays at 12×.",
       "version": 1,
-      "fingerprint": "271bb69f9931e36bd6fc65f362218882e14aedaf0fe66cbb6ec3f4f702b69a1e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "385285e515826c8cb788752ca88437b5826de43c54887836836a8c4639c2ba3f",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At the same tunnel opening the adapted state reports 98% of the whole-frame exposure adjustment applied. Keyboard at 320 and 1440 px · Tunnel cover 0% to 100%, Adaptation time 0% to 100%.",
+      "reason": "Tested both themes and reduced motion, article and Studio at 1500, 390 and 320 px. Keyboard controls played and stopped the transition and restored the saved second, camera and snow weighting. Without WebGL the primary controls disabled and the interactive grid, diagram and numerical feedback still worked.",
       "version": 1,
-      "fingerprint": "490e2116c54b4e20626afb7b4969f92ed444c0088480bf3f5fa35635ef110047",
+      "fingerprint": "49b672a90cbd4a3b9cb3d24aa20b401ce4aafc7c792cfd29c9b9529549cf2c54",
       "reviewed": "2026-12-30"
     }
   }

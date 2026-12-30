@@ -23,6 +23,7 @@ export function FoliageBench({ lesson }: { lesson: Lesson }) {
   const canvas = useRef<HTMLCanvasElement>(null)
   const samples = 2 ** level
   const kept = Math.round((result?.alpha ?? 0) * samples)
+  const resolvedCount = Math.round((result?.coverage ?? 0) * samples)
   useEffect(() => {
     let instance: View | undefined,
       alive = true
@@ -55,7 +56,13 @@ export function FoliageBench({ lesson }: { lesson: Lesson }) {
       position += direction
       update(0, position)
     }, 36)
-    return () => clearInterval(timer)
+    // A selected preset must stay put even when the previous view was playing.
+    const stop = () => play(false)
+    window.addEventListener('hashchange', stop)
+    return () => {
+      clearInterval(timer)
+      window.removeEventListener('hashchange', stop)
+    }
   }, [playing])
   return (
     <div className="bench fern" data-setting={share}>
@@ -96,8 +103,8 @@ export function FoliageBench({ lesson }: { lesson: Lesson }) {
         <div className="benchReadout" role="status" aria-live={playing ? 'off' : 'polite'}>
           {result ? (
             <>
-              {result.gpu ? 'GPU resolve' : 'Simulated resolve'} · {samples}× MSAA · Gold pixel α{' '}
-              {result.alpha.toFixed(2)}
+              {result.gpu ? 'WebGL resolve' : 'Simulated resolve'} · {samples}× MSAA · Alpha{' '}
+              {result.alpha.toFixed(3)}
             </>
           ) : failed ? (
             'Study unavailable. Try the sample diagram in the lesson.'
@@ -134,12 +141,15 @@ export function FoliageBench({ lesson }: { lesson: Lesson }) {
         {result && (
           <div className="fernMasks">
             <strong>
-              Sample model · {kept} of {samples} kept
+              Prediction · {kept} of {samples} samples
             </strong>
             <div aria-hidden="true">
-              {['Triangle', 'Alpha', 'Survive'].map((name, i) => (
+              {['Triangle', 'Alpha', 'Leaf'].map((name, i) => (
                 <div className="fernMask" key={name}>
-                  <div className="fernDots">
+                  <div
+                    className="fernDots"
+                    style={{ gridTemplateColumns: 'repeat(' + samples / 2 + ', 10px)' }}
+                  >
                     {Array.from({ length: samples }, (_, k) => (
                       <span key={k} className={i === 0 || k < kept ? 'filled' : ''} />
                     ))}
@@ -150,8 +160,14 @@ export function FoliageBench({ lesson }: { lesson: Lesson }) {
             </div>
             <span className="fernExplain">
               {result.gpu
-                ? 'Dots predict coverage. The GPU can choose a different mask.'
-                : 'This sample count is unavailable on the GPU. Both views use the model.'}
+                ? resolvedCount === kept
+                  ? 'WebGL gives the same count. The dots show one possible pattern.'
+                  : 'WebGL gives about ' +
+                    resolvedCount +
+                    ' of ' +
+                    samples +
+                    ' here. The dots use simple rounding.'
+                : 'WebGL could not render this sample count. Both views use the prediction.'}
             </span>
           </div>
         )}

@@ -1,3 +1,4 @@
+import { fields } from '../src/exercises/specs'
 import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
 import { readFileSync, readdirSync } from 'node:fs'
@@ -85,6 +86,11 @@ const scopes: Record<string, Scope> = {
     ),
     applies: (r) => r.facts.primaryExample === 'audio',
   },
+  fieldStudies: {
+    title: 'Secondary exercise layout',
+    files: ['exercises/FieldStudy.tsx', 'exercises/fields.css'],
+    applies: (r) => !!fields[r.id],
+  },
   effects: {
     title: 'Effect labs',
     files: ['Lab.tsx', 'filters.ts', 'simulation.ts'],
@@ -116,7 +122,9 @@ const scopes: Record<string, Scope> = {
 for (const group of ['craft', 'light', 'motion', 'pipeline', 'foliage']) {
   scopes[group] = {
     title: group[0].toUpperCase() + group.slice(1) + ' study renderer',
-    files: filesIn('labs/' + group).filter((p) => !p.endsWith('/index.ts') && !p.endsWith('Lessons.ts')),
+    files: filesIn('labs/' + group).filter(
+      (p) => !p.endsWith('/index.ts') && !p.endsWith('Lessons.ts') && p !== 'labs/light/absorption.ts',
+    ),
     applies: (r) => domain(r.id) === group,
   }
 }

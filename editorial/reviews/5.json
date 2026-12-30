@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The locked door and lever call for different priorities as the task changes. Emphasis belongs to the drawing, while Arch light and Side lanterns compete over a fixed courtyard path in the study.",
+      "reason": "The guard creates a reason to shift emphasis back to the exit. The lever example explains how a visually dominant arch could lead a player past a needed action.",
       "version": 1,
-      "fingerprint": "b8ebe3ab1733afa7495a6a476296c188192299f96464146a014dd5082cfb88e0",
-      "reviewed": "2026-12-29"
+      "fingerprint": "6ec144f6fb2f0b505ceb003967e4b27de7ad4cc31a6cb7340383b1abdb07a0ac",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Riot ties emphasis to gameplay importance, Valve uses value contrast to guide attention and Xbox guideline 102 addresses contrast against the background. The courtyard illustrates those choices without assigning a universal threshold.",
+      "reason": "Riot’s hierarchy in a fight supports changing visual priorities. The newly related trail gives a motion example without presenting a measurement of attention.",
       "version": 1,
-      "fingerprint": "75585a5a03076bf909decb008a051f73144a76036b86937903321828391fabb8",
-      "reviewed": "2026-12-29"
+      "fingerprint": "dbb3ab2a81d5fc2acc5ee6539c8b57f2ba982ee83a5bc560c15484df1d3a9801",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
@@ -46,16 +46,16 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "Extinguishing the two competing doorways leaves one bright destination directly above the same walkway. No gaze measurement is implied.",
+      "reason": "In the article and offline Studio the side openings darkened from 95 to 8. The center stayed lit at 80, with the same stairs and silhouette. The new moving example uses the same courtyard.",
       "version": 1,
-      "fingerprint": "19b38a5d51ecfc7ead0538a5755afba152c945772f56ebce6b9078c06f8a562d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "b9fb75ad7ffa64663c86121041ec0d4cf16ab4173af45ac7c0c0af94ccdd6c12",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The arch stayed at 80 as the lanterns fell from 95 to 8. The comparison asks which light draws attention. Keyboard at 320 and 1440 px · Arch light 0 to 100, Side lanterns 0 to 100.",
+      "reason": "Keyboard presets and both range endpoints worked in the article and narrow Studio. Arch light and side lanterns have separate labels and numeric outputs. The observation identifies the fixed central arch.",
       "version": 1,
-      "fingerprint": "a7b1d70fd19bb7d284a7b875c3bab940d81100dc380db48ff14c86934075698f",
+      "fingerprint": "0f3b9f1044e0970a76aaef27153c1317414f617d7aba8bdfba305597fa95b059",
       "reviewed": "2026-12-30"
     }
   }

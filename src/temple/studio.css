@@ -272,6 +272,10 @@
     0 2px 14px #0009,
     0 0 0 2px #15162c88;
 }
+/* Keep the centered gem visible while the divider crosses the guard. */
+.studio[data-experiment="bloom"] .splitKnob {
+  top: max(48px, 23%);
+}
 .splitKnob svg {
   width: 26px;
   height: 26px;

@@ -120,10 +120,10 @@ export const lessons: Record<number, Lesson> = {
     'The shader traces a fan of secondary rays against an analytic emitter and samples the sky on a miss. A small fixed ray budget exposes noise at high roughness.',
   ),
   103: study(
-    ['Path length', 0, 450, 215, ' cm'],
-    pct('Red absorption', 74),
-    'Watch the striped marker disappear through a wedge of water that gets deeper to the right. Compare the red and blue bands.',
-    'Each color channel decays exponentially with path length. This transmission-only model has no light scattered into the view.',
+    ['Water path', 0, 450, 200, ' cm'],
+    pct('Red lost per meter', 50),
+    'The left helmet is the reference. On the right, the readout tells you how much light reaches the camera through the water.',
+    'Both views use the same 3D helmet, lights and camera. The right view multiplies the shaded result in linear light by the fraction left after each meter, raised to the distance in meters. Green loses 30% and blue loses 10% per meter. The path is uniform across the image. No scattering, bending of rays or change to the incoming light is included.',
   ),
   104: study(
     pct('Silt density', 50),
@@ -131,12 +131,15 @@ export const lessons: Record<number, Lesson> = {
     'Rotate the torch through suspended sediment. Raising density reveals more of the beam near its source but dims the far end.',
     'A single-scatter approximation multiplies local density by attenuation along a conical beam. The particles are illustrative samples.',
   ),
-  105: study(
-    pct('Surface curvature', 83),
-    ['Pool depth', 25, 180, 118, ' cm'],
-    'Follow the bundles of rays to the floor. Start shallow and increase depth through a focus. Compare the bright bands with the even wash under a flat surface.',
-    'Parallel rays refract through a sinusoidal surface using Snell’s law. A histogram of landing positions colors the floor. Rays travel in a single vertical slice.',
-  ),
+  105: {
+    ...study(
+      pct('Ripple strength', 83),
+      ['Pool depth', 25, 180, 118, ' cm'],
+      'The two arrows mark the slice you see on the left. Watch the nine gold rays near the middle. Press Play to lower the floor through the same patch of sunlight.',
+      'An overhead sun sends 512 × 512 equally spaced rays through a repeating two-meter square. Snell’s law bends them into water with refractive index 1.33. Nearby hits brighten the tiles. The side view traces a selection along the centerline. The count follows just nine rays. The display compresses bright peaks and omits reflection, shadow and absorption.',
+    ),
+    cycle: { axis: 1, milliseconds: 6200, once: true },
+  },
   106: study(
     pct('Crest threshold', 72),
     phase,
@@ -174,10 +177,10 @@ export const lessons: Record<number, Lesson> = {
     'Each illustrated hop passes 90% of the reflected energy to the next patch. This fixed transfer factor stands in for geometry and mutual visibility.',
   ),
   120: study(
-    ['Crate position', -205, 205, 108, ' cm'],
-    ['Baked position', -205, 205, -50, ' cm'],
-    'Match the crate to its baked shadow. Now move only the crate and watch the old patch stay behind.',
-    'A stored shadow footprint on the floor is independent of the current transform. Moving the bake control represents recomputing that footprint.',
+    ['Gate now', -205, 205, 0, ' cm'],
+    ['Gate at bake', -205, 205, 0, ' cm'],
+    'Slide Gate now all the way left. Find the diamond in the paving. Move Gate at bake to the same position to calculate the floor lighting again.',
+    'The second slider projects the ironwork and posts along a fixed sun direction into a 768 × 384 texture. The shader uses that map to shade the tiles. Moving the gate during play leaves the texture untouched. The bake treats the bars as thin, approximates the posts as boxes and uses a constant fill color in shadow. It skips bounced light and live shadows.',
   ),
   121: study(
     ['Map width', 4, 64, 16, ' texels'],
@@ -206,8 +209,8 @@ export const lessons: Record<number, Lesson> = {
   126: study(
     ['Panel width', 12, 330, 180, ' cm'],
     ['Panel height', 10, 170, 110, ' cm'],
-    'Change one dimension of the gold panel at a time. Follow its reflection in the orb below. Compare a tall strip with a wide, shallow panel of similar area.',
-    'Reflection rays intersect a rectangular emitter. Its diagram above the orb is compressed vertically to fit. The model isolates the highlight and omits diffuse light and shadows.',
+    'The stand shows the panel from the front. Look for its reflection on the red paint. Try a tall strip and a long, low strip. Can you tell which is which just from the paint?',
+    'On the right, a shader follows mirror reflections from the sphere to a rectangle in front of it. Drag to move the camera. The stand on the left shows the size and shape of that rectangle, separately from its position. We hold the background lighting fixed and leave shadows to the diagram in the article.',
   ),
   127: study(
     ['Pattern offset', -125, 125, 24, ' cm'],
@@ -270,10 +273,10 @@ export const lessons: Record<number, Lesson> = {
     'A signed box-distance query gives the safe radius at each point. These clearance probes expose a signal used in distance-field occlusion, without a complete cone integral.',
   ),
   138: study(
-    ['Blocker X', -170, 170, -75, ' cm'],
-    ['Blocker radius', 16, 86, 75, ' cm'],
-    'Shift the stone to the opposite side. Compare the long golden arrow with the straight surface normal and inspect the uncovered rays.',
-    'The arrow is the normalized sum of unblocked hemisphere directions against a spherical blocker. One direction cannot describe several separate openings.',
+    ['Stone position', -170, 170, -75, ' cm'],
+    ['Stone radius', 16, 86, 86, ' cm'],
+    'The white line stands straight up from the floor. The gold arrow averages the directions that end in small green dots. Try putting the stone directly overhead at 0 cm.',
+    'We test 78 equally weighted directions above one floor point. Each ray stops at the stone or at 2.33 meters. Pink marks show hits. We add the unit directions of the clear rays and scale the result to draw the gold arrow. Its tilt is measured from vertical in 3D. A separate test checks whether the arrow itself points through the stone. The stone is translucent here so you can see the lines behind it.',
   ),
   139: study(
     ['Groove width', 2, 25, 9, ' mm'],
@@ -283,9 +286,9 @@ export const lessons: Record<number, Lesson> = {
   ),
   141: study(
     ['First split', 12, 58, 27, ' m'],
-    ['Map width', 4, 22, 10, ' cells'],
-    'Move the cyan boundary away from the camera. The near band gets larger cells even though its map still holds the same number of columns.',
-    'Three frustum slices share a fixed sample count per map. The visible grids illustrate coverage along the view, before fitting a light-space projection.',
+    ['Map width', 4, 176, 80, ' px'],
+    'Look for five dark stripes running from the posts toward the shadow of the top rail. Move First split slowly. Can the shadow of a post disappear and come back while the post itself stays still?',
+    'Two equal close-ups show identical railings 6 and 66 meters down a straight bridge. The sun shines across it. Each square depth map covers one length of the bridge and the same eight meters across it. We sample the boxes at texel centers and use the closest texel for each point on the floor, without filtering or blending. The count tells you how many posts a map detects.',
   ),
   143: study(
     ['Blocker height', 0, 143, 78, ' cm'],
@@ -301,9 +304,9 @@ export const lessons: Record<number, Lesson> = {
   ),
   145: study(
     ['Foot offset', 18, 106, 65, ' cm'],
-    angle('Arm elevation', -32),
-    'Spread the feet to separate the contact patches. Follow the dashed lines from the wrists. As the arms rise, their shadows weaken and spread while the foot shadows stay put.',
-    'Samples along the arms and legs cast soft footprints that weaken with height. A single wider footprint represents the torso. This proxy mask skips the head and fine mesh detail.',
+    angle('Light angle', 0),
+    'The grid on the right shows the same floor from above, with the figure hidden. Spread the feet. Does the spot halfway between them get brighter? Move the light to the right. Which parts of the shadow travel farthest to the left?',
+    'Five capsules stand in for the limbs and torso. The helmet casts no shadow. The study projects the capsules onto the floor along 128 directions from a broad light and counts each blocked direction once. The dot marks the measuring point. The grid shows an estimate of shadow coverage. Unreal Engine uses its own lighting model.',
   ),
   146: study(
     ['Source samples', 1, 36, 9, ''],

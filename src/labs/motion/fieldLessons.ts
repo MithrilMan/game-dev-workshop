@@ -26,10 +26,10 @@ export const fieldLessons: Record<number, Lesson> = {
     'A fragment shader searches a fixed set of twelve sites, tracks the nearest two distances and shades their difference. Seam width in this metric varies with direction.',
   ),
   179: lab(
-    ['Sample count', 24, 240, 111, ''],
-    ['Candidates', 1, 42, 18, ''],
-    'Compare random points on the left with the same count on the right. With one candidate the tiles match. Try more and inspect the closest pair, circled in white. Opposite edges touch when tiled.',
-    'Best-candidate sampling prefers positions far from their nearest neighbor, including across tile edges. It illustrates the spacing sought in blue noise without proving the frequency spectrum.',
+    ['Sample count', 24, 240, 120, ''],
+    ['Candidates', 1, 42, 42, ''],
+    'Look at the blue patches below each set of dots. They show the density after the same blur. Drop Candidates to one and watch the two sides match.',
+    'For each new dot on the right, we try several random positions and keep the one farthest from its nearest neighbor. The tile wraps. A Gaussian blur with a standard deviation of 8% of the tile height gives the local density. The percentage measures its standard deviation relative to the mean, before coloring.',
   ),
   181: lab(
     ['Spokes', 3, 28, 12, ''],

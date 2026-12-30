@@ -26,18 +26,18 @@ export const lessons: Record<number, Lesson> = {
     'Keep an eye on the sharp lane markers while the moving car spreads over them.',
     'Integrate 16 car positions over the same stationary background. Separate layers preserve the newly visible road, which a single velocity buffer cannot always recover.',
   ),
-  223: lab(
-    pct('Impact strength', 76),
-    pct('After impact', 19),
-    'Scrub forward after the hit. The horizon rolls and slides, then settles as the impulse decays.',
-    'Combine damped translation and roll with different frequencies. A small crop reserves overscan. This models image motion without any camera collision.',
-  ),
-  224: lab(
-    pct('Smoothing', 83),
-    pct('Turn progress', 72),
-    'Watch the car drift right while the camera catches up. At zero smoothing the car stays centered throughout the move.',
-    'Evaluate a first-order follower for a target moving at constant speed across the frame. The growing gap is the tracking error during that move.',
-  ),
+  223: {
+    controls: [pct('Shake strength', 100), pct('Timeline', 25)],
+    cycle: { axis: 1, milliseconds: 2000, once: true },
+    observation: 'The cyan marks stay still. Watch the gold diamond between them as the boulder hits. Use the timeline to step through the impact without playing the animation.',
+    method: 'A single vertical wave moves the room relative to the camera. It starts at contact, changes direction and fades out over one second. The readout uses the original frame height before zoom. The stone and chips follow scripted paths. This example leaves out camera roll, collisions and changes in aim.',
+  },
+  224: {
+    controls: [pct('Smoothing', 50), pct('Timeline', 50)],
+    cycle: { axis: 1, milliseconds: 4000, once: true },
+    observation: 'Press Play and watch the runner’s boots. When they stop, does the bridge stop moving across your screen? The cyan diamond marks the center. The black tick above the runner shows how far ahead they are.',
+    method: 'A runner travels six meters in two seconds, then stops for two seconds. The camera moves faster when the gap is larger. Each point of Smoothing adds 4 milliseconds to the time it takes to halve a stationary gap. Zero locks the camera to the runner. The readout measures world distance. Use Reset to restore the original framing before checking the far ledge.',
+  },
   225: lab(
     ['Horizontal FOV', 40, 100, 78, '°'],
     pct('Speed response', 70),
@@ -64,9 +64,9 @@ export const lessons: Record<number, Lesson> = {
   ),
   237: lab(
     exposure,
-    pct('Display shoulder', 86),
-    'Compare the middle gray patches under the car. The left treats sRGB codes as light. The right decodes first. Set the shoulder to zero, then raise exposure until each patch clips.',
-    'This isolates one decision in an ACES workflow. A known sRGB texture needs decoding before linear operations. Both panels apply the same exposure, illustrative shoulder and sRGB encoding. The example stays in sRGB primaries and omits the ACES gamut and output transforms.',
+    ['Right image', 0, 2, 0, '', ['Direct sRGB', 'Wrong input', 'Match ACES']],
+    'The left uses the ACES 2.0 display view. On the right, compare a direct conversion to the screen, a misread texture and the matching view. Zoom in on the folds in the sails.',
+    'A painted sRGB texture stands in for a uniformly lit surface. Exposure doubles the light per stop. A 65 × 65 × 65 table sampled from OpenColorIO converts linear sRGB through ACEScg to the ACES 2.0 SDR 100 nits view on an sRGB display. Interpolation and 8-bit storage introduce small errors. Direct sRGB clips the exposed linear values and encodes them for the display. Wrong input skips sRGB decoding but uses the same ACES view.',
   ),
   238: lab(
     pct('Shadow toe', 50),
@@ -74,12 +74,12 @@ export const lessons: Record<number, Lesson> = {
     'Compare the darkest bumper trim and brightest sky as you adjust opposite ends of the curve.',
     'A custom rational curve compresses the upper range. A separate low-end factor darkens deep tones. Neither represents a measured film stock.',
   ),
-  239: lab(
-    pct('Tunnel cover', 63),
-    pct('Adaptation time', 64),
-    'Cover the sky with the tunnel and wait by scrubbing the second control. The shaded road becomes readable and the exit gets brighter.',
-    'A fixed grid estimates average scene luminance after the tunnel mask. A single exposure scale approaches a middle-gray target over time. Metering has a bounded range.',
-  ),
+  239: {
+    controls: [pct('Tunnel cover', 90), pct('First second', 0)],
+    cycle: { axis: 1, milliseconds: 2000, once: true },
+    observation: 'Press Play and watch the striped barrier on the right. Replay the same second looking at the snowy peak in the opening.',
+    method: 'A moving mask reveals two paintings of the same road. The meter averages linear luminance at 24 points. It divides 0.18 by that average and limits the result to 0.5× through 12×. Starting at 1×, the camera closes about 63% of the remaining gap every quarter second. Play runs at half speed. Colors above the display limit clip. The model has no histogram or memory of earlier viewpoints.',
+  },
   240: lab(
     pct('Local correction', 78),
     pct('Meter radius', 31),
@@ -159,10 +159,10 @@ export const lessons: Record<number, Lesson> = {
     'A small bilateral kernel gives less weight to neighbors with a different color. It reduces synthetic noise in one frame without a temporal history.',
   ),
   259: lab(
-    count('Long-axis taps', 1, 12, 6),
-    pct('Surface tilt', 72),
-    'Watch the receding runway marks. More samples along the elongated footprint reduce distant interference while retaining cross-lane detail.',
-    'Sample a perspective checker texture repeatedly along its foreshortened direction. The footprint is estimated from the projection rather than the hardware sampler.',
+    count('Lookup limit', 1, 12, 8),
+    pct('Surface tilt', 92),
+    'Follow the three lines beside the checks. How far up the path can you still pick out the turquoise line between the gold ones? Try a flat view at 0% tilt as well.',
+    'A shader estimates the patch under each pixel from changes in texture coordinates. It takes up to the selected number of filtered samples along the longer direction. Both settings use the same mipmaps. Tilt controls perspective on the panel. This model does not measure a hardware sampler.',
   ),
   260: lab(
     count('Coverage samples', 1, 8, 4),

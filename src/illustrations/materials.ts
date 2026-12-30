@@ -1,3 +1,4 @@
+import { grain } from './grain'
 import {
   pic,
   loop,
@@ -62,22 +63,27 @@ function lightPaths(metal: boolean, p: number) {
 
 // A slice through two illustrative BRDFs. Radius is response, not distance in space.
 function lobes(glossy: boolean, p: number) {
-  const angle = (2 * p - 1) * 80
-  const response = (a: number) => (glossy ? 0.1 + 0.9 * Math.max(0, cos(((a - 45) * pi) / 180)) ** 14 : 0.38)
+  const angle = (2 * p - 1) * 75
+  const response = (a: number) => (glossy ? 0.2 + 0.8 * Math.max(0, cos(((a - 45) * pi) / 180)) ** 24 : 0.2)
   const point = (a: number, r: number) => [120 + r * sin((a * pi) / 180), 110 - r * cos((a * pi) / 180)]
-  const [x, y] = point(angle, 100)
-  const [hitX, hitY] = point(angle, 90 * response(angle))
+  const [x, y] = point(angle, 92)
+  const [hitX, hitY] = point(angle, 76 * response(angle))
   return (
     line(12, 110, 228, 110, S, 1.5) +
     line(120, 110, 120, 9, S, 1) +
-    plot(181, (i) => point(i - 90, 90 * response(i - 90)), V, 2, '#ac8dff40') +
-    arrow(52, 42, 120, 110, O, 2.4) +
+    plot(181, (i) => point(i - 90, 76 * response(i - 90)), V, 2, '#ac8dff40') +
+    text(32, 18, 'Lamp', O, 12) +
+    dot(42, 32, 6, O) +
+    arrow(42, 32, 120, 110, O, 2.4) +
     line(120, 110, x, y, C, 1.2) +
     line(120, 110, hitX, hitY, C, 4) +
     dot(hitX, hitY, 4, W) +
+    oval(x, y, 10, 7, B) +
     oval(x, y, 8, 5, C) +
     dot(x, y, 3, B) +
-    text(120, 133, 'Relative response  ' + response(angle).toFixed(2), W, 12)
+    rect(10, 118, 220, 18, D) +
+    rect(10, 118, 220 * response(angle), 18, '#347078') +
+    text(120, 132, 'Response  ' + response(angle).toFixed(2), W, 12)
   )
 }
 const relief = (h: number) => plot(81, (i) => [20 + i * 2.5, 83 - h * cos((i * pi) / 10)], V, 3)
@@ -85,14 +91,26 @@ const encodedNormal = (slope: number) => {
   const scale = 127.5 / Math.hypot(slope, 1)
   return `rgb(${Math.round(127.5 + slope * scale)},128,${Math.round(127.5 + scale)})`
 }
-const brick = (x: number, y: number, c: string) =>
-  rect(x, y, 36, 19, c, 2) + path('M' + (x + 2) + ' ' + (y + 17) + 'v-15h31', '#ffffff44', 1.5)
-const bricks = (k: number) =>
-  grid(5, 5, (x, y) => brick(16 + x * 38 + (y % 2) * 14, 17 + y * 21, [V, S, '#8370c8'][(x + y) % 3])) +
-  alpha(
-    k,
-    loop(40, (i) => dot(30 + noise(i) * 177, 20 + noise(i + 31) * 99, 1 + noise(i * 8) * 5, '#64452a')),
+function gateShadow(baseColor: boolean, open: number) {
+  // The painted route marker crosses the stones. Only the shadow slides off to the right.
+  const mark = solid('M124 97L161 84L157 76L184 81L165 103L164 94L127 107Z', '#fff1cacc')
+  const gate = group(
+    103 + 280 * open,
+    50,
+    loop(6, (i) => rect(40 * i - 89, -132, 18, 275, '#090d2b', 0)) +
+      rect(-129, 31, 276, 12, '#090d2b', 0) +
+      rect(-129, -45, 276, 8, '#090d2b', 0),
+    1,
+    23,
   )
+  return (
+    mark +
+    (baseColor ? '' : alpha(0.7, gate)) +
+    dot(103, 50, 6, '#251637', 3.5) +
+    dot(103, 50, 6, '#ffffff', 1.8)
+  )
+}
+
 export const materials: Plates = {
   33: pic(
     'Orange paint',
@@ -102,20 +120,26 @@ export const materials: Plates = {
     'Key light angle and roughness',
   ),
   34: pic(
-    'Diffuse · constant response',
-    'Glossy · strongest at +45°',
-    'Move the cyan eye. The gold beam stays fixed. Read the thick cyan segment from the surface to the white dot on each violet curve. A longer segment means a stronger response in that direction. These are relative values for two idealized materials.',
+    'Matte paint',
+    'Same paint with a glossy coat',
+    'You’re looking at a single speck of paint. Move the eye from directly above it (0°) toward the right. The white dot tells you how much light comes your way. Watch the bar below each drawing as you pass +45°. The scale is relative to the brightest reflection.',
     lobes,
-    'View from normal',
-    (p) => Math.round((2 * p - 1) * 80) + '°',
+    'Eye angle',
+    (p) => ((2 * p - 1) * 75).toFixed(1) + '°',
+    80,
   ),
-  35: pic(
-    'Photographed wall',
-    'Base color only',
-    'Darken the cast shadow on the photograph. The corresponding bricks in the base color map keep their values.',
-    (b, p) => bricks(0) + (b ? '' : alpha(p, solid('M16 17H219L16 118Z', '#111326dd'))),
-    'Shadow strength',
-  ),
+  35: {
+    ...pic(
+      'Light on the paving',
+      'Base color',
+      'Follow the orange stone inside the ring as you open the gate. Watch the painted arrow too. Which marks belong in the texture?',
+      gateShadow,
+      'Gate open',
+      undefined,
+      0,
+    ),
+    studyBackdrop: true,
+  },
   36: pic(
     'Metalness mask · white is metal',
     'Shading · one base color',
@@ -189,31 +213,43 @@ export const materials: Plates = {
     'Normal strength',
   ),
   40: pic(
-    'Height samples',
-    'Slope changes direction',
-    'The bars are texture heights, not displaced vertices. Raise the bump. The cyan normals tilt away from the rising and falling slopes while the normal at the peak stays vertical.',
-    (b, p) => {
-      const y = (i: number) => 98 - 62 * p * Math.exp(-((i - 6) ** 2) / 9)
-      const x = (i: number) => 24 + i * 16
+    'Across one ring',
+    'Lighting on the flat tile',
+    'Imagine slicing across the ring at nine o’clock. The curve shows the heights the picture suggests. The arrows show which way the surface would face. Copy those arrows onto a flat tile and shine a lamp from the left. Reverse the height and watch the bright stripe change sides.',
+    (tile, p) => {
+      const height = 36 * (2 * p - 1)
+      const phase = (x: number) => ((x - 120) * pi) / 100
+      const y = (x: number) => 68 - (height * (1 + cos(phase(x)))) / 2
+      const tilt = (x: number) => (height * pi * sin(phase(x))) / 200
+      const light = (x: number) => Math.max(0, (0.6 - 0.8 * tilt(x)) / Math.hypot(1, tilt(x)))
       return (
-        loop(13, (i) =>
-          rect(x(i) - 7, y(i), 14, 113 - y(i), b ? '#39395b' : color(0.15 + (0.81 * (107 - y(i))) / 78), 2),
-        ) +
-        plot(13, (i) => [x(i), y(i)], V, 2) +
-        line(16, 115, 224, 115, S, 3) +
-        loop(3, (j) => {
-          const i = 3 + 3 * j,
-            k = (y(i + 1) - y(i - 1)) / 32,
-            l = Math.hypot(1, k)
+        (tile
+          ? arrow(16, 11, 48, 35, O, 2.5) +
+            text(80, 23, 'Light', O, 13) +
+            loop(100, (i) => {
+              const x = 20 + i * 2
+              const t = light(x + 1)
+              const brass = [43 + t * 210, 26 + t * 167, 21 + t * 85].map(Math.round)
+              return rect(x, 80, i === 99 ? 2 : 3.2, 28, 'rgb(' + brass.join(',') + ')', 0)
+            }) +
+            line(20, 80, 220, 80, W, 2)
+          : line(20, 68, 220, 68, S, 1) + plot(101, (i) => [20 + i * 2, y(20 + i * 2)], V, 3)) +
+        loop(3, (i) => {
+          const x = 70 + 50 * i
+          const v = tile ? 80 : y(x)
+          const k = tilt(x)
+          const len = (tile ? 36 : 22) / Math.hypot(1, k)
           return (
-            (b ? arrow(x(i), y(i), x(i) + (31 * k) / l, y(i) - 31 / l, C, 3) : '') +
-            dot(x(i), y(i), 4, O) +
-            text(x(i), 132, ['Rise', 'Peak', 'Fall'][j], W, 11)
+            arrow(x, v, x + k * len, v - len, C, 2.4) +
+            dot(x, v, 3.4, W) +
+            text(x, 128, tile ? Math.round(light(x) * 100) + '%' : ['Outer', 'Center', 'Inner'][i], W, 12)
           )
         })
       )
     },
-    'Bump height',
+    'Bump scale',
+    (p) => Math.round(200 * p - 100) + '%',
+    90,
   ),
   41: pic(
     'Flat mesh',
@@ -490,20 +526,7 @@ export const materials: Plates = {
       rect(28, 9, 184, 122, '#8de1ff25', 7),
     'Frost',
   ),
-  53: pic(
-    'Isotropic',
-    'Brushed metal',
-    'The source stays round. Increase the difference in roughness across and along the vertical grooves. The reflection spreads sideways, even though the lamp has not changed shape.',
-    (b, p) =>
-      dot(120, 70, 53, S) +
-      dot(120, 70, 53, 'url(#shade)') +
-      alpha(
-        b ? p * 0.45 : 0,
-        loop(15, (i) => line(85 + i * 5, 39, 85 + i * 5, 101, D, 0.8)),
-      ) +
-      soft(4, oval(120, 65, b ? 12 + 34 * p : 12, b ? 12 - 7 * p : 12, W)),
-    'Anisotropy',
-  ),
+  53: grain,
   54: pic(
     'Flake layer',
     'Clear top coat',

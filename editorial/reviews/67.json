@@ -32,10 +32,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's Pivot Painter examples 1.10 and 1.11 explicitly cover movement away from a player and locking pivots. Material Parameter Collections describes feeding position into grass. Persistent trails require additional stored state.",
+      "reason": "Checked the proximity example against Epic Pivot Painter 1.10 and 1.11 and the player position fed to foliage in Using Material Parameter Collections. The chapter distinguishes the extra memory needed for a persistent trail. Foliage Mode remains placement context.",
       "version": 1,
-      "fingerprint": "266ca5243dcaae93c3f3043985242aa0724ebdf295c0272bed4d114c12a17b5f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "230ef4789024fa9879fb64705f1fbd627d5e079b955a56b8e66a8553e1833573",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",

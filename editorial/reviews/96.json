@@ -46,9 +46,9 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "With wetness on, stage 3 reflects shop signs in the road. In Coupe the rear tire and bumper repeat below the car. Removal clears both images but leaves the wheel and signs visible. Rays only find surfaces in camera depth.",
+      "reason": "With wetness fixed, the recorded stage and isolated Street view repeat the bumper and shop signs below the road. Removal clears these copies. The named camera pair tracked the same road point offline. At 320 and 1440 px the cat reflection appeared in A (crossing 21), vanished in B (frame exit 15), then returned in A. Recorded views agreed without WebGL. A crossing does not identify an object or establish recognition.",
       "version": 1,
-      "fingerprint": "c085ed6c1da606a22ebf0a3db17bd86b5e5b6239402030905b14373e62732e39",
+      "fingerprint": "ebb14c3b6c3650a0b194cf05e270be74f60aa2c96369d7f3aaa669d51a48fb9a",
       "reviewed": "2026-12-30"
     },
     "practice": {

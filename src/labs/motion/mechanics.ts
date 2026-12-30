@@ -21,17 +21,15 @@ import {
   glow,
   buffer,
   polar,
-  sat,
   range,
-  min,
-  max,
   cos,
   sin,
-  PI,
   deg,
 } from './kit'
 import type { Holder } from './kit'
 import type { Study } from '../../worlds/primitives'
+import { midRing, sides, sleeveRing, solve } from './kinematics'
+export { solve } from './kinematics'
 
 export function hinge(root: Holder, point: T.Vector3, r: number, color = aqua) {
   const axis = v(0, 0, r * 0.75)
@@ -43,16 +41,6 @@ export function arm(root: Holder, start: T.Vector3, end: T.Vector3, r: number, c
   stick(root, start, end, r * 0.59, ink)
   stick(root, start.clone().lerp(end, 0.13), start.clone().lerp(end, 0.86), r * 1.07, col, r * 0.8)
   stick(root, start.clone().lerp(end, 0.72), start.clone().lerp(end, 0.77), r * 0.92, glow(snow))
-}
-export function solve(start: T.Vector3, goal: T.Vector3, l: number, k = l, sign = -1) {
-  const delta = goal.clone().sub(start)
-  const d = max(Math.abs(l - k) + 0.0001, min(delta.length(), l + k))
-  const direction = delta.length() > 0.00001 ? delta.normalize() : v(1)
-  const elbow = direction.clone().multiplyScalar(l)
-  elbow
-    .applyAxisAngle(v(0, 0, 1), sign * Math.acos(Math.max(-1, min(1, (l * l + d * d - k * k) / (2 * l * d)))))
-    .add(start)
-  return { elbow, hand: start.clone().addScaledVector(direction, d) }
 }
 function claws(root: Holder, point: T.Vector3, angle: number) {
   const mount = group(root, point)
@@ -71,26 +59,13 @@ function sleeve(
   weighted: boolean,
   corrected: boolean,
 ) {
-  const sides = 24,
-    count = 37
   const colors: number[] = [],
     faces: number[] = [],
     points: T.Vector3[] = []
-  const axis = v(0, 0, 1)
-  for (let i = 0; i < count; i++) {
-    const t = (i - 18) / 18
-    const w = sat(0.5 + (i - 18) / (span * 2))
+  for (let i = 0; i <= 2 * midRing; i++) {
+    const { vertices, w, bell } = sleeveRing(i, angle, span, false, correction)
     for (let j = 0; j < sides; j++) {
-      const radial = polar(tauUnit(j), 0.25)
-      const p = v(t, radial.x, radial.y)
-      const transformed = p.clone().applyAxisAngle(axis, angle)
-      const newP = p.lerp(transformed, w)
-      const bell = 4 * w * (1 - w)
-      newP.addScaledVector(
-        v(0, radial.x, radial.y).applyAxisAngle(axis, angle * w),
-        correction * bell * (1 - cos(angle * 0.5)),
-      )
-      points.push(newP)
+      points.push(vertices[j])
       const color = weighted
         ? new T.Color(aqua).lerp(new T.Color(violet), w)
         : new T.Color(corrected ? aqua : coral)
@@ -104,9 +79,6 @@ function sleeve(
     }
     if (i % 3 === 0)
       line(root, [...points.slice(-sides), points[points.length - sides]], 0.006, glow(ink), 36)
-  }
-  function tauUnit(j: number) {
-    return (PI * 2 * j) / sides
   }
   const geo = buffer(points, faces)
   geo.setAttribute('color', new T.Float32BufferAttribute(colors, 3))
@@ -217,10 +189,10 @@ export function mechanics({ id, root, a, b }: Study) {
           Math.round((cos(angle / 2) + ((1 - cos(angle / 2)) * b) / 100) * 100) +
           '% of rest'
   }
-  if (id === 149 || id === 151) {
+  if (id === 151) {
     face(root, -1.44, 0, 0, 0)
-    face(root, 1.44, (id === 149 ? a : b) / 100, id === 149 ? b / 100 : 0, id === 151 ? a / 100 : 0)
-    return 'Neutral → ' + (id === 149 ? 'combined vertex targets' : 'jaw and lip pose')
+    face(root, 1.44, b / 100, 0, a / 100)
+    return 'Neutral → jaw and lip pose'
   }
   if (id === 154) {
     const base = v(-1.94, 0.14)

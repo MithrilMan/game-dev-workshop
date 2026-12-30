@@ -22,7 +22,7 @@ import {
   canvas,
   material,
 } from './kit'
-import { meadow, pivots, forest, impostor } from './plants'
+import { meadow, pivots, forest } from './plants'
 
 function palace(root: T.Group, count: number, slot: number) {
   const g = nest(root)
@@ -310,8 +310,6 @@ export function land({ root, id, a, b }: Study) {
       return road(root, a / 100, b / 100)
     case 78:
       return forest(root, a, b / 100)
-    case 80:
-      return impostor(root, a, b / 100)
     case 81:
       return pivots(root, a, b / 100)
     default:

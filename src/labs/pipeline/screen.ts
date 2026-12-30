@@ -13,12 +13,6 @@ import type { Study } from '../../worlds/primitives'
 const shaders: Record<number, string> = {
   221: `for(int i=0;i<16;i++)col+=race(uv+vec2(.26*A*B*(float(i)/15.-.5),0.),.5)/16.;`,
   222: `for(int i=0;i<16;i++)col+=race(uv,.5+.51*A*B*(float(i)/15.-.5))/16.;`,
-  223: `float s=A*exp(-2.8*B),r=.19*s*sin(35.*B+1.);
- vec2 q=mat2(cos(r),-sin(r),sin(r),cos(r))*(uv-.5)*.81;
- col=race(q+.5+s*vec2(.08*sin(41.*B),.1*cos(28.*B)),.5);`,
-  224: `float gap=.20*A*(1.-exp(-B/max(.001,A)));
- float shift=.19*(B-.5)-gap*.4;
- col=race(.75*(uv-.5)+.5+vec2(shift,0.),.5+gap,.5+shift);`,
   225: `float ratio=tan(radians(a*.5+9.*B))/tan(radians(59.));
  col=race(.5+(uv-.5)*ratio,.5);`,
   226: `col=race(uv,.5);
@@ -37,19 +31,9 @@ const shaders: Record<number, string> = {
   col+=B*vec3(1.,.74,.35)*dust*hash(cell+2.)*exp(-2.8*length((uv-source)*aspect-n*.009));
  }`,
   234: `col=race(uv,.5);col=mix(col,texture(lut,(clamp(col,0.,1.)*(a-1.)+.5)/a).rgb,B);`,
-  237: `vec2 p=vec2(fract(uv.x*2.),uv.y);
- vec3 code=clamp(race(vec2(.25+.5*p.x,p.y),.5),0.,1.);
- if(p.y<.14)code=vec3((floor(p.x*7.)+.5)/7.);
- vec3 decoded=mix(code/12.92,pow((code+.055)/1.055,vec3(2.4)),step(.04045,code));
- vec3 lit=(uv.x<.5?code:decoded)*exp2(a);
- vec3 mapped=mix(lit,lit/(1.+lit),B);
- col=mix(12.92*mapped,1.055*pow(mapped,vec3(1./2.4))-.055,step(.0031308,mapped));`,
   238: `col=pow(race(uv,.5),vec3(2.2))*2.;
  col=col*(1.+.13*col)/(.74+col*(.25+1.5*B));col*=mix(vec3(1.),smoothstep(vec3(.02),vec3(.53),col),A);
  col=pow(col,vec3(.4545));`,
-  239: `float lum=0.;
- for(int i=0;i<24;i++)lum+=L(tunnel((vec2(mod(float(i),6.),floor(float(i)/6.))+.5)/vec2(6.,4.),A))/24.;
- col=tunnel(uv,A)*mix(1.,clamp(.42/max(.01,lum),.55,3.8),1.-exp(-4.*B));`,
   240: `float sum=0.;
  for(int x=-1;x<=1;x++)for(int y=-1;y<=1;y++)sum+=L(tunnel(uv+vec2(float(x),float(y))*(.005+B*.2),.68))/9.;
  col=tunnel(uv,.68)*mix(1.,clamp(.4/max(.02,sum),.6,4.),A);`,
@@ -149,24 +133,14 @@ float edge(vec3 c){return dot(c,vec3(.2126,.7152,.0722));}
 `
 const samplingCases: Record<number, string> = {
   ...Object.fromEntries(
-    [259, 270, 271].map((id) => [
+    [270, 271].map((id) => [
       id,
       `
   float tilt=${id === 271 ? '.42' : 'B'};
   vec2 q=(uv-.5)*vec2(2.,1.);
   float z=1./max(.014,1.-(uv.y)*(.24+.74*tilt));
   vec2 p=q*z*${id === 271 ? '(.95-.86*B)' : '1.4'};
-  ${
-    id === 259
-      ? `
-  for(int i=0;i<12;i++){
-   if(float(i)>=a)break;
-   float t=(float(i)+.5)/a-.5;
-   col+=textureLod(field,p+vec2(q.x*.008,.012)*z*z*t,clamp(log2(z),0.,5.)).rgb/a;
-  }`
-      : `col=textureLod(field,p,${id === 270 ? 'a' : '7.-a'}).rgb;`
-  }
- `,
+  col=textureLod(field,p,${id === 270 ? 'a' : '7.-a'}).rgb;`,
     ]),
   ),
   260: `vec2 q=vec2(fract(uv.x*2.),uv.y), res=vec2(27.,27.);
@@ -236,7 +210,7 @@ export function screen({ root, id, a, b }: Study) {
   const uniforms: Record<string, IUniform> = { a: { value: a }, b: { value: b } }
   if (road) Object.assign(uniforms, track())
   if (id === 234) uniforms.lut = { value: palette(a) }
-  if ([259, 270, 271].includes(id)) {
+  if ([270, 271].includes(id)) {
     const tex = tiles()
     tex.wrapS = tex.wrapT = RepeatWrapping
     uniforms.field = { value: tex }
@@ -259,7 +233,7 @@ export function screen({ root, id, a, b }: Study) {
  ${road ? 'source=vec2(' + ([226, 231].includes(id) ? '.15+.7*A' : '.64') + ',.718);' : ''}
  vec3 col=vec3(0.);
  ${shaders[id] ?? samplingCases[id]}
- ${[237, 256, 260, 261, 262, 263, 264, 265, 266, 267].includes(id) ? 'if(abs(uv.x-.5)<.002)col=vec3(1.);' : ''}
+ ${[256, 260, 261, 262, 263, 264, 265, 266, 267].includes(id) ? 'if(abs(uv.x-.5)<.002)col=vec3(1.);' : ''}
  gl_FragColor=vec4(clamp(col,0.,1.),1.);
  }`,
   })
@@ -276,12 +250,10 @@ export function screen({ root, id, a, b }: Study) {
   if (id === 267) return 'Gold sample / Gold + cyan · ' + (b * 0.0065).toFixed(2) + ' px horizontal offset'
   if (id === 234) return (a ** 3).toLocaleString('en-US') + ' RGB table entries'
   if (id === 271) return 'Finest resident level · ' + (7 - a)
-  if (id === 259) return 'Samples along the ground projection × ' + a
   if (id === 255)
     return (
       'Car ' + ((36 * a - 27 * b) / 100).toFixed(1) + '% · Background ' + (-0.27 * b).toFixed(1) + '% of width'
     )
-  if (id === 237) return 'Middle patch before exposure · Untreated 0.500 / Linear 0.214'
   if (id === 221 || id === 222)
     return (
       (id === 221 ? 'Whole frame' : 'Car only') +
@@ -289,19 +261,10 @@ export function screen({ root, id, a, b }: Study) {
       (((id === 221 ? 0.26 : 0.51) * a * b) / 100).toFixed(1) +
       '% of frame during exposure'
     )
-  if (id === 223) return 'Shake envelope · ' + (a * Math.exp(-0.028 * b)).toFixed(1) + '% of full strength'
-  if (id === 224)
-    return (
-      'Camera lag · ' +
-      ((0.2 * a * (1 - Math.exp(-b / Math.max(0.1, a)))) / 0.75).toFixed(1) +
-      '% of frame width'
-    )
   if (id === 225) return 'Horizontal field of view · ' + (a + 0.18 * b).toFixed(1) + '°'
   if (id === 226) return 'Seven ghost images along the sun–center axis'
   if (id === 231) return 'Dust stays on the lens · Light moves with the sun'
   if (id === 238) return 'Toe → dark bumper · Shoulder → bright sky'
-  if (id === 239)
-    return 'Whole frame · ' + Math.round(100 * (1 - Math.exp(-0.04 * b))) + '% of exposure change applied'
   if (id === 240) return 'Nine local samples · ' + (0.5 + 0.2 * b).toFixed(1) + '% of frame height apart'
   if (id === 243) return a + ' rays · ' + (360 / a).toFixed(1) + '° apart'
   if (id === 245) return 'Chroma ×' + (1 + 0.03 * a).toFixed(2) + ' before compression'

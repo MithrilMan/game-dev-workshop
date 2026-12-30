@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Shows why matched landing phases still leave different contact intervals and tests an upper-body mask through a radio-to-ear contact.",
+      "reason": "The courier hitches when switching clips. At a quarter stride the lesson blends 22° and 52° to get 37°. Moving the run ahead by half a stride changes 52° to −20° and collapses the average to 1°. The waving arm then motivates a bone mask and the bridge exposes sliding.",
       "version": 1,
-      "fingerprint": "393b0d3cc8a30821001b842236f927d310d12b54e6b51b141772af7c2a21f649",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7ae721c9a58e69c97bdda322ac59b32b75d543461d36b8d2007e1b5d0069e661",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The moving bracket starts as short as the walk stance and ends as wide as the run stance. The intermediate pose changes both stride and forward lean at one gait phase.",
+      "reason": "Checked the turquoise thigh against the vertical guide in the enlarged and phone versions. At zero offset the 50% blend points 37° forward. At maximum offset it hangs at 1°. The walk stays at 22°. Returning the run to its original position restores the stride.",
       "version": 2,
-      "fingerprint": "adebb107fa64300a807bc0ca30e305f0e52eeafde8b9c237d51af96266a00b31",
-      "reviewed": "2026-12-27"
+      "fingerprint": "85de08d0cd594a046a908d89df21a0c8428bfc3013f7375f2da622414a8d86e3",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The run-weight endpoints reproduce the two source stride widths. The half-weight bracket provides a measurable intermediate prediction at the same gait phase.",
+      "reason": "Play advanced the synchronized source cycles and Pause held the selected phase. Moving Phase and choosing a preset both stopped playback. The diagram independently changes run timing at equal weight. Its offset and the 3D pose restored together offline.",
       "version": 1,
-      "fingerprint": "cc60907f4da727a74775f86f8a3687ce58c9daca876912e040a0bdaa80cfe9c0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b982d2c350b1fe0180b75f8f4062b43af16418a5eb07beb52a5a5715b3a923dc",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Blending Animations describes transitions between motion sources. The Game Animation Sample connects blend profiles to leg pinning, a concrete case where contact needs separate attention.",
+      "reason": "Unity’s Blend Trees manual shows foot contact alignment in normalized time despite unequal clip lengths. Epic describes poses contributing through the animation graph and blend time in the Game Animation Sample. The angle arithmetic is specific to the planar joints in this lesson.",
       "version": 1,
-      "fingerprint": "7897a7a52e3b8cc1978b157e8c93a04ae6f705c5c1166d755752e2a1a3d29f59",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7075d9e9c73afd71e3e774bbfd713e5e093f45479a2fe867bb436492028fb953",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Stride and forward lean increase across the three poses. The shared path makes the middle gait easy to compare.",
+      "reason": "At phone width the three clockwork figures retain progressively wider steps and a forward lean. The original Workshop painting provides the courier, bridge and poses. The live jointed models keep the helmet, scarf and bag recognizable.",
       "version": 1,
-      "fingerprint": "d7d60758a7d35b1c191ee351c2d5cfb47773c0e7a75254751af7c1498094545f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f736264d12e14fb1325ec4df9b6e66c49ecef2cf5be44280fe702caec887e249",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "At 35% phase the center matches the walk or run at the two weight endpoints. The phase limits change leg swing on all three figures together. The mid-weight pose blends angles without holding a foot against the floor.",
+      "reason": "The Three.js couriers reuse their joint hierarchies. Tested 0, 50 and 100% weight at quarter phase, swapped the leading foot at 75% and confirmed 0 and 100% phase close the same cycle. The hip height correction avoids penetration without locking a foot to the ground. Checked expansion, orbit, zoom and disabled WebGL.",
       "version": 2,
-      "fingerprint": "27971dbe0d4cd1746bdb63f908ab825ba6f93da3c820f0374268d6a117e6c2e1",
-      "reviewed": "2026-12-29"
+      "fingerprint": "26fd3786abfcb5820352e66f360a10702f2835910ca05556bd24dc4bf1f9cce0",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "At quarter phase the middle stride changes from the short left walk to the wide right run. Both reference poses remain in place. The question keeps phase separate from weight.",
+      "reason": "All walk and All run held phase at 25%. The middle thigh exactly matched each reference at 22° and 52° while the other two couriers stayed fixed. Repeated from Studio. Both answer paths distinguish blending joint poses from deciding how far to move across the bridge.",
       "version": 1,
-      "fingerprint": "f8f15b7aa5480de3aa54ff1a58901cebbc1a9ab6b7d458c14ee03bac2890b065",
-      "reviewed": "2026-12-29"
+      "fingerprint": "27efef3e82e7fa8cb1f76b795edc5b05179dbb74993c4c2f7da5957368a614e1",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At quarter phase the middle pose reports 100% run and the description compares stride and arm swing to both endpoints. Keyboard at 320 and 1440 px · Run weight 0% to 100%, Phase 0% to 90%.",
+      "reason": "Keyboard-operated Play, pause by phase change, reset, endpoints, camera and both enlargements. Verified offline pose, orbit and offset at 1500, 390 and 320 px with reduced motion. In the disabled WebGL state the static picture is labeled and the angle diagram still works.",
       "version": 1,
-      "fingerprint": "e0bf69acf6c8bdde73dde73c6cbccc3a30359b4e7101fe931f0ea767c83b97df",
+      "fingerprint": "0c4ca8df3ca98d41df8012bc2267543810e0f2f1ea7372cf18e4a4c09365292c",
       "reviewed": "2026-12-30"
     }
   }

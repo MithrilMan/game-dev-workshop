@@ -4,65 +4,65 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Separates pose, timing and player confirmation with a scrubbed punch arc, a feint and a cancelable wind-up.",
+      "reason": "A raised hammer invites a prediction. A controlled throw separates apparent effort from flight speed. The bridge encounter then considers what a player can actually see in time and what changes when the player controls the hammer.",
       "version": 1,
-      "fingerprint": "0d69eaf479b0dd8d79b2bca37f0bcc8379b76ef8fdae2811b62eb17eb27a0e08",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a8b41a0ae61d115470c1067f2a08e7faff342c3baf9f8ddb575e1a415302f994",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The dotted pullback arc points behind the shoulder before the second arc passes over the head. The fist then extends forward with the same planted stance.",
+      "reason": "Both arms begin in the same pose. At frame 8 only the deep throw leaves a trail behind the helmet. At 13 both release at the same spot, and the dots thereafter coincide. The target stays inside the view on mobile and enlarged.",
       "version": 2,
-      "fingerprint": "bb0496d91dbc5eaa09723e13e71293fc39a28616dcc3d4efb02f95f66a66a1ae",
-      "reviewed": "2026-12-27"
+      "fingerprint": "952b1dc78e6a475de26ed6ca78ac8ee4b1de4c8353b226c7e437fbef3e76bbb5",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Bent legs, a planted stance and the raised hammer make the preparation for a downward blow readable at phone width.",
+      "reason": "Both hands are above the helmet and both boots planted apart. The narrow opening keeps the full hammer and the space for the downward swing in view.",
       "version": 1,
-      "fingerprint": "8ffceb473475df712bced9ac8568e3cda8a8a245b923ae830795be29098a6f65",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5fed92aca74f5f8e13e61a04d88e453b4a8f3f6d21b530351f9824616451b706",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The release scrub starts with the fist pulled back and ends fully forward. The earlier, oppositely directed preparation remains visible for comparing the two phases.",
+      "reason": "Moved through frames 0, 8, 10, 13 and 20. Prior hand positions remain legible as the ball moves away, Home clears both trails and reset returns to frame 8. Saved frame 10 restored offline.",
       "version": 1,
-      "fingerprint": "3afa403216556ee8f9cea4641e395f18675976dc0e9b4ac0634ea5526e10a9b5",
-      "reviewed": "2026-12-27"
+      "fingerprint": "322078c967b96c1e79a95ca09917e03f76aa647c24b9971d71d1c11c6593118d",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Animation Mentor’s Anticipation lesson connects a preparatory crouch with stored energy, timing and the following action. The interactive wind-up applies that principle to a swing.",
+      "reason": "Animation Mentor discusses preparation, attention and the risk of making the action too quick to read. The indexed Valve guide supports evaluating the silhouette and facing from the gameplay view. The frame counts are specific to this exercise.",
       "version": 1,
-      "fingerprint": "b4d84e6e114fd664bdf9388b348a7da7f1edd025ce8b013bdee822429d4cf711",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6e9a17b394d981d781cb7c5f51d629072d6eadc88f40ea85aedfa3ee354de80e",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "The ball starts above the shoulder and ends at the far target. At the default frame seven the wind-up limits move the ball from above the head to behind it while the dotted arc stays fixed. The release trajectory is prescribed.",
+      "reason": "Played both settings through to frame 20. At frame 10 the hand is still behind the head for the deep throw. Canvas pixels match for both wind-up extremes at release and frame 16. The trajectory is animated separately from the arm. Checked intermediate wind-up, orbit, zoom and expansion.",
       "version": 2,
-      "fingerprint": "669b07850d76f395d622547cbd5d9edb0dc7894a25920a5eae1bf5711a4d5a41",
-      "reviewed": "2026-12-29"
+      "fingerprint": "817fd58678bf2121e9645d72db72c2323c5d25fd67ed21012f08e8336a296def",
+      "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",
-      "reason": "At frame 8 the second wind-up pulled the hand farther back. Release remained at 13, with the ball following the marked trajectory at 18.",
+      "reason": "Rebuilt and inspected the four Learn views. The 86 degree preparation takes the ball behind the helmet. Release at 13 and follow through at 18 match the live pose and flight. Tried both checkpoint responses and the timeline challenge. The recorded controls still selected all four frames at 320 px without WebGL and restored the last one offline.",
       "version": 1,
-      "fingerprint": "aaf70635b4171edf852bdf593a87630c3c6e49d808b96201d38073534702038d",
+      "fingerprint": "587a22b87d6250e73ddd7af0ee08cecf70339146fc6ca36cdf072596824827ab",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "On frame eight the deep wind-up carries the ball behind the shoulder. The dotted path still ends at the same target because the release and flight are keyed separately.",
+      "reason": "Compared the live frame 8 with 0 and 90 degrees in both the article and Studio. The ball passes from ahead of the helmet to behind it. Tested both answers about giving a player more time. Increasing the angle alone left release time fixed.",
       "version": 1,
-      "fingerprint": "d1c0ce2e1e038fc72dfd8acbeac22375ff930d20cdb6fdb4ab248540a35019ce",
-      "reviewed": "2026-12-29"
+      "fingerprint": "c21aace26f57b40d02c383a45a94ddf44b0d7f4050bd7a296528e6ea7575ffdf",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Frame eight stays fixed as the hand draws farther from the target. The text identifies the flight path as unchanged. Keyboard at 320 and 1440 px · Throw frame 0 to 20, Wind-up 0° to 90°.",
+      "reason": "Used the keyboard to play, stop, adjust each control, expand and reset with reduced motion. Tested light and dark. Confirmed the saved setup and camera offline at 1500, 390 and 320 px in the article and Studio. Without WebGL the live controls disable and the paired throw drawing remains interactive.",
       "version": 1,
-      "fingerprint": "a63c4370d90d92ca7eed68d77f6c9bcd3c9b188cb3212c888410eb27dce60cb8",
+      "fingerprint": "939480146339f6eb913938968ca12938bece555dd96d3769a6796d860dcb35a0",
       "reviewed": "2026-12-30"
     }
   }

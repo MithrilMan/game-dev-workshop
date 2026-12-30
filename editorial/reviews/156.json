@@ -4,10 +4,10 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The boot offset and split-level stair probes explain why ground height alone cannot determine a believable shoe target.",
+      "reason": "The returning tread hides drift at the endpoints. The chapter distinguishes support locking from selecting a turn and explains why a brief request can be missed.",
       "version": 1,
-      "fingerprint": "69333071d17b747a868076ca0f855776cd8f1dbbdc9d0dd807dd418a38aa403e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d6bff69eb2f787adc0d261e2e68436c047f87cd74e052d214adec9e4a2cff86c",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
@@ -25,17 +25,17 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s IK Setups shows feet planted on small obstacles. The Game Animation Sample’s Leg IK node explains pinning the feet after pose changes, with solver details in IK Rig.",
+      "reason": "Epic distinguishes Search Throttle Time from Blend Time. Moving Platforms carries a target in support space until liftoff. Checked the rebuilt references for both Foot Placement and Motion Matching.",
       "version": 1,
-      "fingerprint": "76c93582e7fab11945ed6fda18f965161d8ee5e56af8c715f528a945db6df58b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4e5571e3dc312e0c8ed00fe35cddf3c7b335b75758edef326964044281466e0a",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The step rises from 0 to 45 cm beneath one foot. The probe follows its surface and the corrected leg folds, while the reference sole increasingly intersects the step.",
+      "reason": "Tick 6 showed 12 cm world-anchor slip and zero relative slip. The stationary control removed the difference. Only the every-tick search caught the short request at ticks 1–4.",
       "version": 1,
-      "fingerprint": "37ff771b38e3b3736fa733d713a53f9b412deb4c67ef986929de6e8a4fbad133",
-      "reviewed": "2026-12-27"
+      "fingerprint": "527e746974b2b284c62a870f90d0042ab1715b58776e8e804f4abd7029cce016",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
@@ -46,16 +46,16 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "The sole tilts from −24° to +24° at a fixed 42 cm elevation. The short normal remains perpendicular to the tread, isolating the orientation part of stance placement.",
+      "reason": "The original stance still changes the sole normal between −24 and +24 degrees with the height fixed at 42 cm. The new step isolates a different failure with both soles level.",
       "version": 1,
-      "fingerprint": "03db22eff64cb5e1295a1967688f8afff9b318d63ebc71b99a91d0c762aa5b00",
-      "reviewed": "2026-12-29"
+      "fingerprint": "f2d22629846fd6a6f0e76d005a0a5184dcfce7c848d759d3fbe77deed818c2c4",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The uphill state reports both a 42 cm rise at right contact and a normal tilted 24°. Keyboard at 320 and 1440 px · Step height 0 cm to 62 cm, Slope -24° to 24°.",
+      "reason": "Shape markers and a 19-row table followed keyboard steps. The saved free swing with a brief request reopened and reset in offline Studio, both themes, 320 and 1440 px, with and without WebGL.",
       "version": 1,
-      "fingerprint": "c36c0b079711219680c5d81a0413c077a548b5bce5430458129642cb6c1cd009",
+      "fingerprint": "1bac5633aad01a15b3ab11b3ecb66f644a31308ea3193ceacccfd1e24ad66798",
       "reviewed": "2026-12-30"
     }
   }

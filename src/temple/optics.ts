@@ -1,3 +1,4 @@
+import { bloomResult } from './bloom'
 import type { Experiment } from './experiments'
 export const optics = {
   emissive: {
@@ -21,18 +22,18 @@ export const optics = {
     title: 'Bloom',
     group: 'Light',
     terms: [242],
-    signal: 'Bright pass',
-    question: 'Why does a tiny gem seem to light the air?',
+    signal: 'Light above the threshold',
+    question: 'Where does the blue haze over the gold come from?',
     tryIt:
-      'Start at Threshold zero. In Isolate, raise it until the stone goes black but the turquoise gem remains. Return to Scene and vary Spread. At zero Gain the gem stays bright without a halo.',
+      'Look at the gold frame around the central gem. Turn Gain down to zero and back up. Switch to Isolate to see which parts of the picture supply the glow.',
     method:
-      'Keep the excess above the threshold in each linear color channel. Average 48 samples over a weighted disk and add the glow before tone mapping. Large radii can reveal individual samples. An 8-bit target loses highlights above one, so lower the threshold if Isolate looks black.',
+      'For each red, green and blue value the shader keeps the amount above Threshold. It blurs that image horizontally and vertically with a Gaussian filter. Spread sets the radius in render pixels. Gain scales the blurred light before the shader adds it to the original and maps the result to the display. An 8-bit buffer clips inputs at one.',
     axes: [
-      ['Threshold', 0, 4, 0.02, 1.12, ''],
-      ['Spread', 1, 32, 1, 16, ' px'],
-      ['Gain', 0, 9, 0.1, 4.6, '×'],
+      ['Threshold', 0, 4, 0.02, 0.8, ''],
+      ['Spread', 1, 32, 1, 22, ' px'],
+      ['Gain', 0, 9, 0.1, 2, '×'],
     ],
-    camera: [-12, 9, 3.8, 2.4],
+    camera: [-12, 9, 2.8, 2.3],
   },
   selective: {
     title: 'Selective bloom',
@@ -165,7 +166,7 @@ export const optics = {
     camera: [-12, 8, 3.8, 1.8],
   },
 } satisfies Record<string, Experiment>
-function glow(source: 'emissive' | 'bloom' | 'selective') {
+function glow(source: 'emissive' | 'selective') {
   const emission = source === 'emissive'
   function extract(uv: string) {
     const threshold = emission ? `texture2D(reference,${uv}).rgb` : 'vec3(p.x)'
@@ -190,7 +191,7 @@ function glow(source: 'emissive' | 'bloom' | 'selective') {
 }
 export const opticsShaders: Record<keyof typeof optics, string> = {
   emissive: glow('emissive'),
-  bloom: glow('bloom'),
+  bloom: bloomResult,
   selective: glow('selective'),
   exposure: /* glsl */ `
  before=color*exp2(p.x);

@@ -1,0 +1,241 @@
+.cutStudy {
+  max-width: 790px;
+  margin-inline: auto;
+  color: var(--ink);
+  container-type: inline-size;
+}
+.cutHead,
+.cutHead a,
+.cutTransport,
+.cutTransport button,
+.cutTransport [role='group'] {
+  display: flex;
+  align-items: center;
+}
+.cutHead {
+  justify-content: space-between;
+}
+.cutHead h2 {
+  margin: 0;
+  font:
+    bold clamp(22px, 4.6cqw, 29px)/1.22 Space,
+    sans-serif;
+  letter-spacing: -0.03em;
+}
+.cutHead a {
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  color: var(--accent);
+  border-radius: 8px;
+}
+.cutHead a:hover {
+  background: var(--hover);
+}
+.cutStudy p {
+  font-size: clamp(15px, 2.4cqw, 16px);
+  line-height: 1.52;
+  color: var(--body);
+  margin: 7px 0 14px;
+}
+.cutMonitor {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  aspect-ratio: 16/9;
+  background: #0d141b;
+  isolation: isolate;
+}
+.cutMonitor > div[hidden] {
+  display: none;
+}
+.cutStudy .shot {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16/9;
+  width: 100%;
+}
+.cutStudy .shot img {
+  width: 202%;
+  height: 202%;
+  max-width: none;
+  position: absolute;
+  display: block;
+  object-fit: fill;
+}
+.cutMonitor canvas {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  pointer-events: none;
+}
+.cutCount {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: #0b0d12d9;
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+  font-variant-numeric: tabular-nums;
+}
+.cutProgress {
+  position: absolute;
+  inset: auto 0 0;
+  height: 4px;
+  background: #ffca76;
+  transform-origin: left;
+  animation: cutProgress linear forwards;
+}
+@keyframes cutProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cutProgress {
+    display: none;
+  }
+}
+.cutStudy:not(:has([role='alert'])) .cutDescription {
+  position: absolute;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.cutTransport {
+  gap: 8px;
+  margin: 10px 0 14px;
+}
+.cutTransport [role='group'] {
+  gap: 4px;
+}
+.cutTransport button,
+.cutStudy .tryPair button {
+  border-radius: 9px;
+  justify-content: center;
+  min-height: 42px;
+  padding: 5px 12px;
+  color: var(--ink);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.cutTransport button {
+  gap: 7px;
+}
+.cutTransport svg {
+  width: 17px;
+  height: 17px;
+}
+.cutTransport button:hover,
+.cutStudy .tryPair button:hover {
+  border-color: var(--accent);
+}
+.cutTransport .cutPlay {
+  flex: 1;
+  background: var(--ink);
+  color: var(--bg);
+  border: 0;
+}
+.cutTransport .cutPlay:hover {
+  background: var(--accent);
+}
+.cutPlay:disabled {
+  opacity: 0.55;
+}
+.cutStudy button[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: var(--dim);
+  color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+.cutStudy fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.cutStudy legend {
+  font-size: 14px;
+  font-weight: 600;
+  padding: 0;
+  margin-bottom: 6px;
+}
+.cutStudy fieldset + fieldset {
+  margin-top: 12px;
+}
+.cutLooks,
+.cutSubjects {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+}
+.cutSubjects {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.cutStudy .cutSubjects button {
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 3px 3px 6px;
+  gap: 6px;
+  text-align: center;
+  font-size: clamp(12px, 2.7cqw, 14px);
+}
+.cutSubjects .shot {
+  border-radius: 6px;
+}
+.cutStudy .cutReading {
+  min-height: 4.56em;
+  margin: 12px 0 0;
+}
+@container (max-width:425px) {
+  .cutTransport {
+    gap: 5px;
+  }
+  .cutTransport button {
+    padding: 4px 7px;
+    font-size: 13px;
+    gap: 4px;
+    min-height: 44px;
+  }
+  .cutTransport button:last-child {
+    min-width: 38px;
+  }
+  .cutTransport [role='group'] {
+    gap: 3px;
+  }
+  .cutSubjects,
+  .cutLooks {
+    gap: 4px;
+  }
+  .cutStudy .cutSubjects button {
+    justify-content: space-between;
+  }
+  .cutSubjects button span:last-child {
+    margin: auto 0;
+  }
+  .cutCount {
+    font-size: 11px;
+    right: 6px;
+    bottom: 6px;
+  }
+}
+@container (max-width:300px) {
+  .cutTransport .cutPlay svg {
+    display: none;
+  }
+  .cutTransport button {
+    padding-inline: 4px;
+  }
+}

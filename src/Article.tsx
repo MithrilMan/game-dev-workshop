@@ -1,3 +1,6 @@
+import { RestaurantOpening } from './exercises/Cut'
+import { FieldStudy } from './exercises/FieldStudy'
+import { fields, fieldKey } from './exercises/specs'
 import { readings } from './readings'
 import { locationFor } from './evolution/scenes'
 import { isolatedScene } from './evolution/sequence'
@@ -29,6 +32,9 @@ import { entries, indexPath, base, repo, term, video, type Term, type Page } fro
 import { demos } from './demos'
 import { Lab } from './Lab'
 import { Illustration } from './labs/Illustration'
+import openings from '../content/illustrated.json'
+
+const diagramChapter: Partial<Record<number, number>> = openings
 
 type ArticleProps = {
   current: Page
@@ -41,11 +47,12 @@ export function Article({ current, item: t, saved, notify, toggle }: ArticleProp
   const [copied, mark] = useState(false)
   const [section, choose] = useState(0)
   const temple = articleTemple(t.id)
+  const illustratedOpening = diagramChapter[t.id]
   const secondary = temple && (surfaces[t.id] || scenes[t.id])
   useEffect(() => {
     const restore = () => {
       const hash = new URLSearchParams(location.hash.slice(1))
-      if (demos[t.id] && hash.has('lab')) choose(1)
+      if (demos[t.id] && fieldKey(t.id) !== 'lab' && hash.has('lab')) choose(1)
     }
     restore()
     window.addEventListener('hashchange', restore)
@@ -122,7 +129,12 @@ export function Article({ current, item: t, saved, notify, toggle }: ArticleProp
           </>
         )}
       </h1>
-      <p className="intro">{t.intro}</p>
+      {illustratedOpening ? <IllustratedOpening item={t} /> : <p className="intro">{t.intro}</p>}
+      {fields[t.id] && (
+        <a className="fieldJump" href="#field-study">
+          Try the extra study · {fields[t.id]!.title} ↓
+        </a>
+      )}
       <div className="lessonGrid">
         <Example id={t.id} key={t.id} notify={notify} />
         <div className="reading">
@@ -132,8 +144,12 @@ export function Article({ current, item: t, saved, notify, toggle }: ArticleProp
                 <button
                   key={title}
                   aria-pressed={i === section}
-                  aria-controls={'part' + i}
+                  aria-controls={i === 1 && fieldKey(t.id) === 'lab' ? 'field-study' : 'part' + i}
                   onClick={(e) => {
+                    if (i === 1 && fieldKey(t.id) === 'lab') {
+                      document.getElementById('field-study')?.focus()
+                      return
+                    }
                     choose(i)
                     const bar = e.currentTarget.parentElement!
                     if (
@@ -156,42 +172,35 @@ export function Article({ current, item: t, saved, notify, toggle }: ArticleProp
             onClick={(e) => {
               e.preventDefault()
               document.getElementById('playground')?.scrollIntoView()
-              document.querySelector<HTMLCanvasElement>('#playground canvas')?.focus({ preventScroll: true })
+              document
+                .querySelector<HTMLElement>('#playground .cutPlay, #playground canvas')
+                ?.focus({ preventScroll: true })
             }}
           >
             ↑ Back to demo
           </a>
           <div className="prose" id="part0" hidden={section !== 0}>
-            <h2>How it works</h2>
-            <p>{t.guide}</p>
-            <Illustration id={t.id} />
+            {!illustratedOpening && (
+              <>
+                <h2>How it works</h2>
+                <p>{t.guide}</p>
+                <Illustration id={t.id} />
+              </>
+            )}
             {isolatedScene(t.id) && (
               <a className="evRelated" href={isolatedScene(t.id)}>
                 Compare {t.title} in {locationFor(t.id)?.title} ↗
               </a>
             )}
             {secondary && <MaterialLab id={t.id} />}
-            {t.study && (
-              <figure className="study">
-                <img
-                  loading="lazy"
-                  src={base + '/studies/' + t.id + '.webp'}
-                  width="744"
-                  height="496"
-                  alt={t.study}
-                />
-                <figcaption>
-                  <span className="overline">Concept art · ImageGen</span>
-                  <span aria-hidden="true">{t.study}</span>
-                </figcaption>
-              </figure>
-            )}
-            {t.chapters.map(({ heading, paragraphs }) => (
+            {t.study && !illustratedOpening && <StudyArt item={t} />}
+            {t.chapters.map(({ heading, paragraphs }, i) => (
               <section key={heading}>
                 <h2>{heading}</h2>
                 {paragraphs.map((p) => (
                   <p key={p}>{p}</p>
                 ))}
+                {illustratedOpening === i + 1 && <Illustration id={t.id} />}
               </section>
             ))}
             <PracticeCheck id={t.id} />
@@ -230,7 +239,7 @@ export function Article({ current, item: t, saved, notify, toggle }: ArticleProp
               Explore {readings(t).length} {readings(t).length === 1 ? 'source' : 'sources'}
             </button>
           </div>
-          {demos[t.id] && (
+          {demos[t.id] && fieldKey(t.id) !== 'lab' && (
             <div className="prose" id="part1" hidden={section !== 1}>
               {demos[t.id] && (
                 <>
@@ -271,6 +280,7 @@ export function Article({ current, item: t, saved, notify, toggle }: ArticleProp
           </div>
         </div>
       </div>
+      {fields[t.id] && <FieldStudy key={t.id} id={t.id} />}
       <div className="contribute">
         <h2>
           <Github />
@@ -352,5 +362,30 @@ function Movie({ data: [id, title, author], active }: { data: string[]; active: 
         </>
       )}
     </>
+  )
+}
+
+function IllustratedOpening({ item }: { item: Term }) {
+  if (item.id === 294) return <RestaurantOpening item={item} />
+  return (
+    <div className="illustratedOpening">
+      <p className="intro">{item.guide}</p>
+      <figure className="study">
+        <img src={base + '/studies/' + item.id + '.webp'} alt={item.study} width="744" height="496" />
+      </figure>
+      <p>{item.intro}</p>
+    </div>
+  )
+}
+
+function StudyArt({ item: t }: { item: Term }) {
+  return (
+    <figure className="study">
+      <img loading="lazy" src={base + '/studies/' + t.id + '.webp'} width="744" height="496" alt={t.study} />
+      <figcaption>
+        <span className="overline">Concept art · ImageGen</span>
+        <span aria-hidden="true">{t.study}</span>
+      </figcaption>
+    </figure>
   )
 }

@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The glossy ball is explicitly tied to a curved car hood. A side mirror partially hides a panel from the floor, separating highlight extent from the visibility calculation behind soft shadows.",
+      "reason": "A red hood illustrates a reflection that follows a curve. The camera ray explains its sharp edges. A floor observation under the lift then separates partial visibility of a panel from the lighting level and from the engine shadow method.",
       "version": 1,
-      "fingerprint": "3923001b38afbb8649e16adacec31ab2e9e580dd7e6927efe5ad57542bc8289d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d72b8e3f356123d2820f0cbcf2de1f9d9e9290ae0ee150c2252ceca67c917954",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Widening the upper orange emitter lengthens the white reflection horizontally on the same glossy ball. The caption distinguishes the strip’s extent from a brightness calculation.",
+      "reason": "The 35 cm bar halfway up hides the entire 20 cm panel and 70 cm of the 120 cm panel at center. The latter shows 42% visible. At 35 cm both show half. At 100 cm both are fully visible. Checked the floor bands in expanded and mobile views.",
       "version": 2,
-      "fingerprint": "2d0abe7772d945b50c5094148e7a83d48babd5723547a218fab968c39cc405f9",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d1c4c54b6e5da23b46783c835f6fab4144f9c570adced178bec14cd38a3c79ed",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The white strips visibly curve across the red hood. Their width and sharp edges remain clear at small size.",
+      "reason": "The two white ribbons turn across the red hood with distinct edges. Both remain visible above the grille and headlight in the phone opening.",
       "version": 1,
-      "fingerprint": "724d2a233620b61bd042d733fc4bcce4bac7638c4d69d7cd7ff11a0383aa6def",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a5d4116893ba695a9aaf26a372cc47758f624240fdc804e7c6bb31af8492d98d",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Panel width now starts at 24 px and reaches 138 px. Only the adjustable sphere develops a broad horizontal glint, an illustration of angular spread with no brightness calculation.",
+      "reason": "Moved the floor marker out and back with the keyboard. At 50 cm the small panel was clear while the large one read 63%. Reset restored the centered rays. The saved position reloaded offline.",
       "version": 1,
-      "fingerprint": "346f7e0d2405af6e0dbe169ea7dfce4e3b02c13a73c2cf723ff4c2a0d7b9e7c9",
-      "reviewed": "2026-12-27"
+      "fingerprint": "fcf5cd5a3f9eb6351fdf85ee023a625ad8c5090c46c65870e24213fc46f0b5d4",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Rectangular Area Lights distinguishes the width and height in reflection from the method used to compute shadows. Light Properties and the lighting overview explain source shape controls.",
+      "reason": "Checked the Epic overview and source dimension settings. Rectangular Area Lights distinguishes reflection, shadow method and the intensity convention. PBRT 12.4 figure 12.15 shows the larger penumbra as a disk grows.",
       "version": 1,
-      "fingerprint": "b3a4212a60219eff3ec8f7c5091b1f6ddc142050d1e6c00a781451e5bdd1ace0",
-      "reviewed": "2026-12-29"
+      "fingerprint": "20eb6122ff4371d25ccee8c625dedd17284f43372bb2e00af6540a09ef689a12",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "Narrowing the panel produced a vertical sliver in the polished orb. Reducing height instead produced a shallow arc at fixed width. The reflection intersects a finite rectangle and excludes diffuse lighting and shadowing.",
+      "reason": "Three.js draws the box to scale and computes reflected ray hits on a separate rectangle in front of the sphere. The 12 cm wide strip became a broad patch at 330 cm. At 10 cm high the patch narrowed into a thin bent line. At 170 it grew deeper. Checked enlarged, moved camera and mobile views. There is no shadow calculation on the sphere.",
       "version": 2,
-      "fingerprint": "1f1380e502af985d0642ca96bce3b0b50f58ba1a6b368b8c1f37bf2c509ed53d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "310328da44944719597ba606548dc37b7bb6d2066800c413490fe2545438f797",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "The same orb reflected a thin vertical strip and then a wide curved patch as panel width rose from 26 to 310 cm. The finite source explains this change without roughening the surface or calculating shadows.",
+      "reason": "At fixed 140 cm height the 26 and 310 cm panels give a sliver and a curved band with sharp edges on unchanged paint. The wide preset reads 4.34 square meters. Exercised both exported pairs in Studio and the article and checked both explanations.",
       "version": 1,
-      "fingerprint": "1e790d0a9f1089e831514cce5abc7429931e9c02c1c8e418589dd38999dc3b5d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "294df446d40b70192df68a48a5f1704cb7b105fedd795069ee4ef891b7a0a17b",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The widened panel reports an emitter area of 4.34 square meters. The reflection on the orb is named as the comparison feature. Keyboard at 320 and 1440 px · Panel width 12 cm to 330 cm, Panel height 10 cm to 170 cm.",
+      "reason": "Used the keys for both dimensions, camera, enlargement, reset and the visibility diagram. Checked reduced motion and both themes. Restored at 1500, 390 and 320 px offline in the article and Studio. The floor experiment stays usable when WebGL is disabled.",
       "version": 1,
-      "fingerprint": "e0f3c10748ca64dc2179ccb3b949ed06c88f649b202547f147d02a491f0120ee",
+      "fingerprint": "fd6d32d7d942762f2c36d01fe626b953a3315c042cbca488e2299ea799eea6fa",
       "reviewed": "2026-12-30"
     }
   }

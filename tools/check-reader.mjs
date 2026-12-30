@@ -21,16 +21,28 @@ export async function checkReader(context, origin, entries) {
         await page.goto(origin + path)
         await page.evaluate(() => document.fonts.ready)
         const article = page.getByRole('article')
+        // WebGL draws on intersection. An illustrated opening can fill the phone screen.
+        await article.locator('#playground').scrollIntoViewIfNeeded()
         await article
           .locator(
-            audio.has(id)
-              ? '.gateLab [data-ready=true]'
-              : '.monitorLabel, .benchInner fieldset:enabled input, .badgeLab fieldset:enabled input',
+            id === 294
+              ? '.cutStudy .shot'
+              : audio.has(id)
+                ? '.gateLab [data-ready=true]'
+                : '.monitorLabel, .benchInner fieldset:enabled input, .badgeLab fieldset:enabled input',
           )
           .first()
           .waitFor({ timeout: 20000 })
         assert.ok(
-          await article.locator(audio.has(id) ? '#playground .gateScore' : '#playground canvas').isVisible(),
+          await article
+            .locator(
+              id === 294
+                ? '#playground .cutMonitor > div:not([hidden]) .shot img'
+                : audio.has(id)
+                  ? '#playground .gateScore'
+                  : '#playground canvas',
+            )
+            .isVisible(),
           path + ' inline demo',
         )
         const headings = article
