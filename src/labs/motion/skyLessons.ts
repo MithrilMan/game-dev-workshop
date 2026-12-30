@@ -20,12 +20,15 @@ export const skyLessons: Record<number, Lesson> = {
     'Move the sun behind the comb of treetops. Increase the shaft gain to see streaks radiate through openings. Watch for light smeared over foreground details.',
     'A 32-tap radial blur samples a generated screen mask toward the light. The rays come from the image and have no independent depth.',
   ),
-  210: lab(
-    ['Cloud travel', -150, 150, 22, ' cm'],
-    ['Sun tilt', -42, 42, 18, '°'],
-    'The dotted line traces a ray blocked by the cloud. Follow it to the dark patch on the hills. At zero sun tilt the shadow sits directly below the cloud.',
-    'Each hillside fragment projects toward a flat cloud mask that attenuates direct light. The rounded cloud is a visual guide. The readout assumes level ground and the soft edge is authored.',
-  ),
+  210: {
+    controls:[
+      ['Cloud travel', -150, 150, 22, ' cm'],
+      ['Sun tilt', -42, 42, 18, '°'],
+    ],
+    cycle:{axis:0,milliseconds:7000,once:true},
+    observation:'Press Play to sweep the cloud past the farms. At zero tilt its shadow travels straight underneath. Try again with the sun on the right at +32°.',
+    method:'The little landscape uses meters. A shader looks from each point on the roofs, trees and ground toward the sun. It checks a flat pattern 1.54 m above the reference field. The white puffs show its shape. The model dims direct sun, keeps a constant sky light and omits shadows cast by the buildings themselves.',
+  },
   211: {
     controls: [
       ['Motes', 20, 460, 148, ''],

@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Frame zero identifies released blocks before travel. The chapter distinguishes the prescribed paths from the separate engine test for impacts and collision shapes.",
+      "reason": "A tower sheds an intact piece of masonry. The winged plaque separates losing a mounting from breaking two joints. The return to the tower connects prepared pieces, nested clusters and support. The scores, paths and landing rule are explicitly local to this example.",
       "version": 1,
-      "fingerprint": "a3ae28520839e20a1b126cbe9fe956714ca31b82551aa1f677b1cb01e0e321af",
-      "reviewed": "2026-12-29"
+      "fingerprint": "214a5e6ca25e4da3ed3422ae661a53e86b38ce2d31a7765363f1393c9278cf33",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At 30% impact the wall remains a locked grid. At 31% the pieces begin to separate and turn, exposing the release threshold without implying a full contact simulation.",
+      "reason": "At 30 the plaque hangs and at 31 it falls. At 50 the score reaches exactly 70 and both wings stay joined. At 51 they part on landing. Checked 70 and 71 for the shift to an immediate break, the two extrema, enlargement and narrow layout.",
       "version": 2,
-      "fingerprint": "9a6ed0ee0f860ff419e44b16ecf1784cb1001521a75064e44198c65f84584221",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a88fe3db894b05dd2b1fb40e1475e9ebf0bc7568684b42ae1af4ce52f82903f1",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving from 30% to 31% releases the cluster. Further increases spread the fragments in a posed breakup whose caption explicitly excludes simulated contacts.",
+      "reason": "Checked the release boundaries on each side of 30, 50 and 70 in the live view. Played, stopped, resumed from the start, interrupted with the keyboard and reset. Restored a zero hit at frame 16 offline and verified camera links across the article and Studio.",
       "version": 1,
-      "fingerprint": "ced7df6ee2152e0298c0116d4cb2d2482b37d30963732f5d5c96fd1f6765ab12",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ee56290d7f634b20d18797fea8bd47d7bb849b593bd1455ffdf08913a9b2c946",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Destruction Overview describes pre-fractured geometry and rigid constraints. Its clustering guide explains grouping pieces before successive release.",
+      "reason": "Epic’s Physics overview places destruction among the Chaos systems. Destruction Overview covers rigid groups and the connection graph. The Clustering guide describes successive hierarchy levels. None of the three supplies the numerical rules in the gate exercise.",
       "version": 1,
-      "fingerprint": "7ed3ba805d617fe917cdc92a6637b4bcaa8ebdfc775fd3e7f033a2da5d71be50",
-      "reviewed": "2026-12-29"
+      "fingerprint": "7fde5aff0a0ce92ebbaa9930cf3aee79e55cd239d2108fffcfb1f3f167496f0f",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The impact, outgoing masonry and surviving tower are distinct. Local failure is visible alongside larger intact sections. Checked at 320 px on the ImageGen study.",
+      "reason": "A curved piece has separated from the struck tower, retaining rows of blocks. Small flying stones and the surviving upper structure show the different scales even in the narrow opening.",
       "version": 1,
-      "fingerprint": "a474932884a741ade7b58d18985d0d5245de505be329f597b1be4ca3329d612a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "db5a9b1574180aa4998de87f7a3020edced87cdc79ed026392c81b420539af23",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "At zero impulse all 55 blocks stay in place and at full impulse all are released. Frame zero identifies the default 31 affected blocks before motion. At the final frame they settle below the remaining border without contact solving.",
+      "reason": "Inspected the Three.js gate and scripted transforms. Both falls keep the same transforms through frame 11. At frame 12 the wing spacing grows from 1.84 to about 2.22 scene units only for the stronger hit. At 71 the gap is already visible at frame 6. This is a staged cluster model with no collision solver.",
       "version": 2,
-      "fingerprint": "5d85a287262123a903a7474db213673598a7f2653e4bff13965cacfb56697fce",
-      "reviewed": "2026-12-29"
+      "fingerprint": "5f13df84db94f80560bb222bd5599944cf1cb1e2e2e14f217e0148f5a9150fdd",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "At frame 12 the opening expands from nine released blocks to 41. The outer border narrows while the same prescribed trajectories govern motion.",
+      "reason": "Compared 45 and 60 at frame 17, then rewound to 10 and compared decoded pixels. The two images match in the air. Contact occurs at 11 and only the stronger case opens on frame 12. Tried both answers about what the first hit released.",
       "version": 1,
-      "fingerprint": "e7ae46594a085f183cbfcd75b474162746335017631ee0a465cec68169cbad69",
-      "reviewed": "2026-12-29"
+      "fingerprint": "e3f5de6a9e562f9e076de74c48d8ddbf63be4d30795fbcdf165f75d8268d96c3",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The stronger impact reports 41 released blocks and 14 intact ones. The comparison holds frame time fixed for the remaining border. Keyboard at 320 and 1440 px · Impulse 0% to 100%, Frame 0 to 20.",
+      "reason": "Checked the sun and wings, phases and numeric readout at phone and desktop sizes, keyboard expansion, single-frame adjustment and explicit play under reduced motion. In both themes the final split is visible by spacing. Inspected both disabled-WebGL routes with the labeled default still.",
       "version": 1,
-      "fingerprint": "351d3bd8a4a4cbeb31a163507692d9f40c245b4094bbcd5c1382b4a257c1a230",
+      "fingerprint": "b18ee27e4a271eb4b598dfeed656a7eab420fbae6cc10f452e590ce0d7474d5e",
       "reviewed": "2026-12-30"
     }
   }

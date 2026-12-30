@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The coat control isolates a second reflection on rough paint. The varnish experiment distinguishes layer weight, roughness, energy sharing and damage.",
+      "reason": "A stripe baked into car paint survives a trip into a tunnel. The same example motivates two scales of reflection, distinguishes a scuffed finish from reduced weight, and returns to a moving source with a finite light budget.",
       "version": 1,
-      "fingerprint": "742cf88b31fcb50873180e5a1d1f97d2162937d97ee69d9b6d8d39b55a8a7138",
-      "reviewed": "2026-12-27"
+      "fingerprint": "34869e2d105b2a304cef5b93e6a56b60aadeae60583a1cc4da50e104559952de",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The paint flakes and diffuse glint stay visible as a separate narrow white arc appears at the upper edge. The omitted attenuation is identified.",
+      "reason": "The incoming ray meets the same two layers in each panel. At zero roughness only one direction is visible above the coat. At 0.5 and 1 the fan opens while the five paths from the paint stay fixed. Verified the return to zero, phone labels, zoom and saved 0.5.",
       "version": 2,
-      "fingerprint": "dcab7dabb1d9df68e46d27a2934e9c43c722b1630a615e069ebf9abd528a3e00",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c420ca1d138ed873dbc7ae3f8191a6020b308fd8b405baa236ceb2caad486b7d",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Tiny flecks remain visible beside a continuous white reflection that follows the fender, illustrating the smooth coat over a granular base at phone width.",
+      "reason": "The original fender study keeps the dots of metallic paint and the curved strip of reflected light visible above the front wheel on the phone and desktop.",
       "version": 1,
-      "fingerprint": "ac6ecffe51ae830248c982f7f8fde04ef73b792c9e3f0a1b914c6836b9e8b235",
-      "reviewed": "2026-12-27"
+      "fingerprint": "860eb60870fd82412439745c8d996c7194008903195208f95627be50ff5a007b",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At minimum both pieces are matte blue. The clear-coat slider adds a sharper reflected layer to the right alone, visible from both lighting extremes.",
+      "reason": "Stepped the weight and angle through both limits and back. The white rectangles travel across the right head as both pawns turn relative to the light. Checked enlargement, reset, and offline links for both full coat at −40° and zero at 108°.",
       "version": 1,
-      "fingerprint": "70b9181a3ae6bd8b30c998d31cbc5b25636ef8f2b0c3ed12514543b637a0c788",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e4af03c96ccc7b5fcf1e7fd920d6afb342d881b530475a76029e6bd3225428a8",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Filament documents clearCoat, clearCoatRoughness and clearCoatNormal separately. Blender's Coat section places these controls above the base layers, supporting the second reflection.",
+      "reason": "Filament separates strength from coat roughness and discusses added specular cost. Blender explains a smooth finish on a rough base. Epic describes how roughness changes the spread. Checked the reduction of base light in the Three.js physical shader.",
       "version": 1,
-      "fingerprint": "175f88b251415ec9a008f935ed083a692815ae86e736402f65c723dc003200d7",
-      "reviewed": "2026-12-27"
+      "fingerprint": "df5cd5117c2d5e6d94f036ac41fa1a4b3c13bb40253ffea13fdf996125e1e5b0",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "The bare blue piece has a broad highlight. At full coat the right piece also picks up small sharp white reflections. Turning the light behind them emphasizes the added rim.",
+      "reason": "The Three.js finish uses roughness 0.67 and 0.08. At 0 both blue heads have the same soft patch. At 50 and 100 the right adds dim then bright rectangular lamps. Turning to either end of the lighting range produced the same backlit rim. The still shows the default glints on both article and Studio fallback.",
       "version": 2,
-      "fingerprint": "41f61e030b9115be4ec741649c7ca32ed14ed3cd58306bbf42a68ed8528cec87",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6d164f5b8573e2b04614c088ddac1bea0f2ce182a2c45704247f4d34b05ef14d",
+      "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",
@@ -53,16 +53,16 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "A sharp extra reflection appears on the right head and stem over the broad blue base. The left finish remains matte.",
+      "reason": "Both presets use −40°. The reflected panels can be counted only on the coated pawn while the broad blue patch remains. The two answers distinguish scuffing the upper finish from changing the paint below.",
       "version": 1,
-      "fingerprint": "29cba8a3db7c097ea6ca6bdeb84fca2b2908ed3ec8c80762046470e858d2829b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "5421382e99f58b6745823febbb140af77d3ae6db41de3845f0f7aa6748bdbe46",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The unchanged bare paint and the second sharp reflection above the broad highlight are distinguished in words. Keyboard at 320 and 1440 px · Clear coat 0% to 100%, Light angle -180° to 180°.",
+      "reason": "Used the keyboard in both themes with reduced motion. The paint and coat are named and separated by depth as well as color. Checked page and Studio at 320, 390 and 1500 px offline and the recorded comparison at 320 px with WebGL disabled.",
       "version": 1,
-      "fingerprint": "68706996ce7801129a86fb5834855e76ba5450f3f55f3036a4498a06f122fd7d",
+      "fingerprint": "69753b662c5f6f51076372fa0f9672472dba002dbd0cb516fb2d0acf35d31a74",
       "reviewed": "2026-12-30"
     }
   }

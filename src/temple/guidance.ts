@@ -23,6 +23,13 @@ export const guidance: Partial<Record<number, Guidance>> = {
       'Look at the sphere. Start with two bands and sweep Light angle. The right side describes the same volume with two flat tones. More bands bring back the gradual turn. This is one stylization choice among many.',
     knobs: [2, 0, -47],
   },
+  8: {
+    question: 'Where does the edge on the orange ball come from?',
+    tryIt:
+      'Choose Two tones. Drag Light angle until the dark patch crosses the ball. Now try Isolate. If someone had painted that patch onto the ball, you would still see it here.',
+    knobs: [2, 0, 80],
+    view: 'Scene',
+  },
   9: {
     question: 'Can the shadow tint give a cartoon its palette?',
     tryIt:
@@ -140,9 +147,15 @@ export const guidance: Partial<Record<number, Guidance>> = {
   228: {
     question: 'Why does a white line develop red and blue borders?',
     tryIt:
-      'Keep Curvature at zero. In Isolate, increase Fringe and compare the center line with the corners. The color channels separate farther from the axis. Find the same colored edges on the pillars in Scene.',
+      'In Isolate, set Fringe to zero. Then raise it slowly with Curvature at zero. Follow a vertical line on the right. Look for its red edge toward the center. In Scene, check the stone against the leaves.',
     view: 'Isolate',
     knobs: [0, 0.045, 1.06],
+  },
+  233: {
+    question: 'Could this courtyard belong to a memory?',
+    tryIt: 'Start with Neutral grade. Choose Muted palette, then move Warmth to −0.5. Watch the grip of the sword and the white blocks around it. Which changes could a painter make without moving a single shadow?',
+    knobs: [-0.65, 0.68, 1.23],
+    view: 'Scene',
   },
   235: {
     question: 'What does one stop of exposure buy you?',
@@ -165,9 +178,9 @@ export const guidance: Partial<Record<number, Guidance>> = {
     view: 'Compare',
   },
   244: {
-    question: 'Would the red cloth still stand out in gray?',
+    question: 'Where does the red pennant end?',
     tryIt:
-      'Drag the divider across the pennant. At zero Saturation only brightness separates it from the leaves. Restore color without touching Contrast. Notice which edges become easier to follow.',
+      'In Compare, move the divider back and forth across the pennant. In Grayscale, raise Contrast and see which edges you can recover. This is a visual check. It cannot certify the readability of an interface.',
     knobs: [0, 0, 1],
     view: 'Compare',
   },

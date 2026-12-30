@@ -1,17 +1,37 @@
-## Plan the sequence, then pick the colors
+## How much of the story can you tell with three pictures?
 
-A warm inn has a different emotional effect after a cold mountain pass than after a blazing furnace. A color script puts those moments side by side as small painted frames, so the artist can design the transition while lighting, materials and even architecture are still cheap to change.
+Cover the last two pictures of the windmill with your hand. Imagine this is the first glimpse you get of the hill in a game. Somebody has left a light on. Perhaps the miller is still awake. If you hold that thought and look straight at the last picture, you could easily imagine a quiet night passing on the way up the hill.
 
-For a branching level, lay out the approach from both routes. If the inn loses its welcome on the furnace route, a short blue courtyard might restore the contrast. Mark persistent gameplay colors separately so a mood change never turns a friendly signal into a warning.
+Now put the middle picture back. What do you think happened on that walk?
 
-## Find the smallest change that carries a beat
+With a little red paint and some heavy clouds we’ve made room in your imagination for a storm, perhaps even a fire. The morning could be the first chance you’ve had to catch your breath. We’ve done that without drawing a single thing that happened to you.
 
-In the paired illustration, move Palette shift across its range. The horizon and trees give you fixed landmarks, so you can judge what happens to the mood independently of staging. Pick a version for the last quiet moment before a confrontation. Now choose a version for the first sign of danger. How far apart do they need to be?
+That’s why an artist might make a color script while the team is still working out the story. You can put a whole evening’s play on one sheet of paper, stand back and see where a change of color might help tell it. Each little painting is often called a color key. You can get a lot out of just a few patches of paint, especially if you pay attention to how much of the picture each one fills.
 
-An abrupt change can suggest an event such as a flare going up. A gradual change along the same route can suggest evening arriving. A strip of thumbnails records the destinations. Adding a note about the length of the walk between them gives the lighting artist a way to judge the pace.
+## Is anybody home?
 
-## Translate a thumbnail into a playable space
+Here’s a choice that might come up while you’re working on that sheet. This time the mill is dark when you first see it, and there’ll be light in the window by the time you get there. When should it come on?
 
-In the inn sequence, decide exactly where the warmth begins. A line of orange light leaking under the door can promise safety before entry. Keeping the room cold until the player lights a hearth makes that warmth a consequence of an action. Both versions could end on the same painted frame.
+Take the walk below from the very beginning. In the first version you reach the pine tree and a warm patch appears on the road ahead. Someone inside might have heard you coming. In the second version you have to walk all the way up to a switch beside the door. Imagine pulling the lever yourself and seeing the light come on.
 
-Build the transition with rough lights in an unadorned room. Walk through it quickly, then linger in the doorway where both palettes share the screen. If the invitation depends on a single camera angle, a repeated patch of warm light on the path can carry it around the corner.
+Stop halfway. This is the picture I’d keep in the color script if I wanted to explain the difference to the rest of the team. The first and last pictures are identical in both versions. By the time you reach the door, the only way to tell who might have turned the light on is to remember the walk.
+
+## A morning that costs you a landmark
+
+Try Back to night in the interactive study. See how quickly you can find the window in the picture on the right. Now try Daybreak. Where does your eye go first?
+
+The paint in the window is exactly the same in all three pictures and in both endings. At night, that little patch of amber has most of the hillside to itself. Come morning the entire sky is full of oranges and yellows. There’s even a big bright disc competing for your attention. You could easily lose sight of the very thing that drew you up the hill.
+
+Whether that matters depends on what you’ll be doing next. If you’ve already delivered a letter to the miller and you’re heading home, it might be lovely to see the sun take over. If you still need to find the right building in a village of windmills, perhaps the sun could wait until you step inside.
+
+One more experiment. Leave Daybreak selected and take Midpoint darkness all the way down. The storm clears and the opening picture repeats. Bring the storm back slowly, keeping an eye on the morning. Does it feel any different to arrive after the darkest part of the storm, even though the last painting hasn’t changed?
+
+## What if I come up the other side?
+
+A film director can be fairly sure what you saw just before the sun came up. In a game you might have taken a shortcut through a brightly lit quarry. Put a picture of that quarry beside the morning at the mill. You may find that the sunrise you spent all afternoon getting right barely registers.
+
+I’d try drawing the mouth of a tunnel between the two pictures. Just a few strokes of dark rock with a sliver of gold at the far end. Now I’d want to play that walk. Can I see the sunrise from the quarry? How long am I in the dark? Can I turn around halfway through and watch the sun go down again by accident?
+
+That last question is one a lighting artist and a level designer can settle together. If the sunrise marks the end of the storm for good, the game needs to remember that it happened. The colors on the sheet give the team something to aim for. They might get there by changing the sky, turning on a lamp or adjusting the colors of the finished picture through color grading.
+
+I’d keep one rather unremarkable painting pinned up beside the sunrise. It’s the one halfway up the hill, with just enough light to find the door.

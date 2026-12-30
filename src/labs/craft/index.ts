@@ -28,8 +28,8 @@ export const lessons: Record<number, Lesson> = {
   4: lab(
     percent('Warm arrival', 88),
     percent('Midpoint darkness', 65),
-    'Read the three frames from left to right. How dark must the middle beat become for the last clearing to feel like relief?',
-    'Three miniature landscapes reuse a composition. Separate sky, sun and ground palettes script the transition without simulating light.',
+    'Look at the last window. Which ending makes its light easier to pick out? Keep that ending and take the storm away with Midpoint darkness.',
+    'These are three painted plans for a level. Each slider blends colors in a single panel. The window has the same amber paint throughout. The sky and hillside change together, without a lighting simulation.',
   ),
   6: lab(
     percent('Tower gap', 54),
@@ -142,8 +142,8 @@ export const lessons: Record<number, Lesson> = {
   46: lab(
     ['Mask channel', 1, 3, 2, ''],
     percent('Feature size', 58),
-    'Switch channels without changing the packed image. Find the dark ring in red, the diagonal stripe in green and the nine dots in blue. Grow all three features and inspect one at a time.',
-    'The shader packs three masks in RGB and extracts one before display conversion. This example assigns red to occlusion, green to roughness and blue to metalness. Channel order varies by project.',
+    'Choose Metalness. Follow the center dot as you shrink Feature size. Why does it change color on the left while staying white on the right? Try channel 2 to find out.',
+    'We write three masks into one 255 × 255 data texture. Each panel reads it once per pixel. The right view copies just one channel into all three display colors. Feature size rebuilds the texture. Changing Mask channel only changes the readout. The texture is uncompressed.',
   ),
   47: lab(
     ['Bake size', 4, 96, 48, ' px'],

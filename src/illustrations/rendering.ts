@@ -199,36 +199,37 @@ export const rendering: Plates = {
     'Light intensity',
   ),
   248: pic(
-    'Light volumes in side view',
-    'Lights for the violet cell',
-    'Move deeper along one viewing direction. Circles show lamp reach in a slice through the clusters. Only lights touching the violet cell enter its list. Objects there can skip the dimmed lamps.',
-    (b, p) => {
-      const x = 17 + 26 * Math.round(7 * p)
+    'All five lamps',
+    'Lamps to check',
+    'Look down on a street. Each circle shows how far a lamp reaches. Slide the violet cell from the near end toward the far end. Which circles touch any part of it?',
+    (filtered, p) => {
+      const x = 16 + 26 * Math.round(7 * p)
       const list: number[] = []
-      const circles = loop(5, (i) => {
-        const cx = 35 + i * 42,
-          cy = i % 2 ? 74 : 39
+      const lamps = loop(5, (i) => {
+        const cx = 34 + 42 * i,
+          cy = i % 2 ? 88 : 37,
+          tint = i % 2 ? O : C
         const reach =
-          Math.hypot(Math.max(0, Math.abs(cx - x - 12.5) - 12.5), Math.max(0, Math.abs(cy - 59.5) - 12.5)) <=
-          30
+          Math.hypot(Math.max(0, Math.abs(cx - x - 13) - 13), Math.max(0, Math.abs(cy - 63) - 11)) <= 26
         if (reach) list.push(i + 1)
         return alpha(
-          !b || reach ? 1 : 0.19,
-          dot(cx, cy, 30, i % 2 ? O : C, 2) + text(cx, cy + (i % 2 ? 10 : 4), i + 1, W, 12),
+          !filtered || reach ? 1 : 0.18,
+          alpha(0.12, dot(cx, cy, 26, tint)) +
+            dot(cx, cy, 26, tint, 2) +
+            dot(cx, cy, 10, B) +
+            text(cx, cy + 4, i + 1, W, 13),
         )
       })
       return (
-        grid(8, 3, (i, j) => rect(17 + i * 26, 21 + j * 26, 25, 25, D, 0)) +
-        rect(x, 47, 25, 25, V, 0) +
-        circles +
-        text(38, 114, 'Near', W, 10) +
-        arrow(62, 110, 174, 110, W, 1.3) +
-        text(200, 114, 'Far', W, 10) +
-        text(120, 132, b ? 'Lights ' + list.join('  ·  ') : '5 candidate lights', W)
+        loop(8, (i) => rect(16 + 26 * i, 52, 25, 22, D, 1)) +
+        rect(x, 52, 26, 22, V, 1) +
+        lamps +
+        text(120, 132, filtered ? 'Check ' + list.join(' and ') : 'Near to far   →', W, 14)
       )
     },
     'Cluster depth',
-    (p) => 'Slice ' + (Math.round(7 * p) + 1) + ' of 8',
+    (p) => 'Cell ' + (1 + Math.round(7 * p)) + ' of 8',
+    56,
   ),
   249: pic(
     'A smooth surface',
@@ -1020,23 +1021,63 @@ export const rendering: Plates = {
     (p) => String(Math.round(p * 9)),
   ),
   288: pic(
-    'Cluster held together',
-    'Constraint failure',
-    'Below 30% the cluster stays locked. Exceed that threshold and the blocks separate. This illustrative pose represents a stronger breakup, without simulating contacts.',
-    (b, p) =>
-      floor +
-      grid(4, 4, (x, y) => {
-        const t = b ? Math.max(0, (p - 0.3) / 0.7) : 0
-        const drift = (x - 1.5) * (37 - 8 * y) * t
-        return group(
-          79 + x * 27 + drift,
-          26 + 24 * y + (44 - 14 * y + 3 * (x % 2)) * t * t,
-          rect(-13, -10, 25, 20, x % 2 ? V : S) + (t > 0 ? path('M-13 -10H12V10H-13Z', B, 1) : ''),
-          1,
-          37 * t * (x - 1.5),
+    'After the hit',
+    'After the fall',
+    'Above 30 the plaque comes loose. Above 70 the joints split. A plaque that lands in one piece takes another 20 points. Try 50 and 51. These scores belong to our gate example.',
+    (after, p) => {
+      const strength = Math.round(p * 100)
+      const falls = strength > 30
+      const add = after && falls && strength <= 70
+      const points = strength + (add ? 20 : 0)
+      const split = points > 70
+      const y = falls ? (after ? 65 : 48) : 31
+      return (
+        rect(19, 5, 202, 9, S, 1) +
+        (falls ? '' : line(82, 12, 82, 30, S, 4) + line(158, 12, 158, 30, S, 4)) +
+        loop(3, (i) => {
+          const x = 120 + (i - 1) * (split ? 69 : 44)
+          return group(
+            x,
+            y,
+            rect(-21, -15, 42, 30, '#126073', 2) +
+              (i === 1
+                ? dot(0, 0, 6, O) + loop(8, (j) => group(0, 0, line(0, 8, 0, 11, O, 2), 1, 45 * j))
+                : loop(3, (j) => line(-15, 7 * j - 7, 15, 7 * j - 7, O, 3))),
+            1,
+            split && !after ? (i - 1) * 10 : 0,
+          )
+        }) +
+        line(12, 82, 228, 82, S, 2) +
+        text(
+          120,
+          101,
+          !falls
+            ? 'Still attached'
+            : !split
+              ? 'One cluster'
+              : strength > 70
+                ? 'Split on hit'
+                : 'Split on landing',
+          W,
+          12,
+        ) +
+        text(
+          120,
+          125,
+          add
+            ? strength + ' + 20 = ' + points + (split ? ' > 70' : ' ≤ 70')
+            : after
+              ? falls
+                ? 'Already apart'
+                : 'No fall'
+              : 'Hit score ' + strength,
+          O,
+          13,
         )
-      }),
-    'Impact strength',
-    (p) => Math.round(p * 100) + '% · ' + (p > 0.3 ? 'released' : 'locked'),
+      )
+    },
+    'Hit strength',
+    (p) => String(Math.round(p * 100)),
+    60,
   ),
 }

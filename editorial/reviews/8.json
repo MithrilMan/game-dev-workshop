@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The sphere example works through a numerical threshold and explains why a cast shadow or second lamp can break the intended two-tone design.",
+      "reason": "The opening separates the armor’s curved shading from the shadow cast by a chin. The same question returns after the ball and bracer. The example uses a threshold on the adjusted lighting value and explains why different angles need not expose all available tones.",
       "version": 1,
-      "fingerprint": "8e1149bcf34ef2e3ca6f80c2f3234870fa5c92809380dc034dfbbe5d17c973ca",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3240fa9c70f4b2984027ee36466824095b81a5a8d364a2f111e4874d5f0a0f3a",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The same upper-left lighting pattern is sampled smoothly and in discrete tones. The two-tone boundary divides the ball clearly, and at eight tones the transitions form smaller steps.",
+      "reason": "Checked the bracer at 0°, 76°, 77° and 100°. With a front-facing normal on the cylinder, 0.38 + 0.52 cos(angle) goes from 0.506 to 0.497 across the one-degree step. The marked square switches gold to brown only on the two-tone side. Checked enlarged and phone views.",
       "version": 2,
-      "fingerprint": "47140785c363034c67b8550bf9f86f3401bfa2f837e899319d5fa62178692cb7",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ae73bda995f1a72ec8c7b3859d160e34ac16d7d20bb0237aae2e900197851c55",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "At 320 px a single dark wedge follows the jaw across the neck with a distinct hard edge, separating the two planes.",
+      "reason": "The wedge under the jaw and the two large color regions on the round shoulder remain distinct at phone size. The text separates the causes of the two edges.",
       "version": 1,
-      "fingerprint": "c69c5f719c59028db6815314d4a487997d71d78084f21944dd6c5950ef062fd0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a174fe607f5871bfbfa69df8750eeda89f44e4f02012d659ae8a9169f7aab01f",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender's Shader to RGB example takes diffuse shading through a ramp for toon rendering. Godot names separate toon diffuse and specular modes, supporting the distinction between bands and glints.",
+      "reason": "Roystan shows the diffuse step, ramp and a short smoothing interval. Blender’s Shader to RGB example passes diffuse shading through a color ramp. Godot names separate toon options for diffuse and specular. The bracer numbers are from the local ramp.",
       "version": 1,
-      "fingerprint": "8546a324a855322fe12cccf7a0c9550cf7a437eaf4d1e09526c759ac60cc85d8",
-      "reviewed": "2026-12-27"
+      "fingerprint": "2536b2b2a47e1a3fafdd853c78eb7e8158102d008f482077d80ba5aea2da03ae",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The reader can count a single transition at two tones and several at eight. The smooth reference stays put while the discrete gradient changes resolution.",
+      "reason": "Tested both directions for two to nine bands, ±0.45 shift and ±100° light, plus divider keys, drag, orbit, zoom and expansion. Reset recovered two bands at 80°. Saved camera and split reopened offline in the article and Studio.",
       "version": 1,
-      "fingerprint": "6568edd45eb7b5d7142d1cdccbfd63e08c23e0d88b18861fdd3adcbf4ba74071",
-      "reviewed": "2026-12-27"
+      "fingerprint": "923d691610b311aed30cc48a29201f2fd07250ea0a557279c8e8fb09e0fcc7ba",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
-      "reason": "The sphere changed from a single sharp divide at two bands to a stack of narrow transitions at nine. In Isolate it stayed a single orange color, ruling out painted stripes.",
+      "reason": "Inspected the normal-based light ramp and floor operation in the cel pass. Compare split the smooth sphere from the hard edge. At two tones, raising shift to 0.45 left a sliver of light. Sweeping the angle moved the edge but left the unlit orange Isolate unchanged. This pass cannot cast the chin shadow.",
       "version": 2,
-      "fingerprint": "2430c6b326a077726d476ad81760f22dc6a0e3e432d4bea7525ca8f3183eba91",
-      "reviewed": "2026-12-27"
+      "fingerprint": "823efb95b97d21ae23af4ec1481016ef840bdf0c31f0bc9ccd1d75805abec6ec",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "The orange test ball resolves a single hard transition at two levels and several distinct arcs at six. The stepped response is also visible on the temple stone.",
+      "reason": "Both setups fix the lamp at 80° and shift at zero. Measured exactly two and six distinct RGB values inside the rendered sphere. At the previous angle the darkest stripe nearly vanished at the rim. Tested both feedback paths on a painted scar versus moving shade.",
       "version": 1,
-      "fingerprint": "30b4685db381690167149d260d069ce9f04be2d618206f223daf2a524733b33f",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ae99443056fea7ee1308a4d6fbf528a50639a7b47ed552723304935ea0286e4e",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The band control exposed two versus six tones with the same threshold and lamp angle. The hint locates the stepped response on the sphere. Keyboard at 320 and 1440 px · Bands 2 to 9, Threshold shift -0.45 to 0.45, Light angle -100° to 100°.",
+      "reason": "Used the controls with a keyboard in both themes and with reduced motion. In the 320 px layout the two-tone and six-tone setups remain legible. Checked the saved diagram and both Studio URLs offline, then the labeled illustration fallback with WebGL disabled.",
       "version": 1,
-      "fingerprint": "55fd16e39c521073eb818d44fa7c73a2757e888e05bbb29b1500fbcd1ed4ed38",
+      "fingerprint": "54f9c2bf1ba82ad9ee2e33c6c16a6752b350fef491bef5e12fd201c5a918ad3b",
       "reviewed": "2026-12-30"
     }
   }

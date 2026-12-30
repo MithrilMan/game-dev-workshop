@@ -378,18 +378,44 @@ export const camera: Plates = {
     'Shaft intensity',
   ),
   210: pic(
-    'Sunlit hillside',
-    'Projected shadow',
-    'Move the cloud across the hill. It blocks direct sunlight, so the soft shadow travels with it. The gold guide follows the sunlight direction to the shadow center.',
-    (b, p) =>
-      hill(93, G) +
-      tree(54, 121, 1.08) +
-      clouds(43 + 113 * p, 42, 1) +
-      (b
-        ? line(47 + 113 * p, 54, 69 + 113 * p, 121, O, 1.8) +
-          alpha(0.52, soft(4, oval(69 + 113 * p, 121, 43, 7, D)))
-        : ''),
-    'Cloud position',
+    'Low field',
+    'High field',
+    'The white ticks mark the ground directly below each cloud. The gold line follows the sunlight. Change Sun tilt and compare how far the center of the shadow travels from the white mark.',
+    (high, p) => {
+      const tilt = Math.round(84 * p) - 42
+      const drop = high ? 38.5 : 77,
+        y = 22 + drop
+      const offset = -Math.tan((tilt * pi) / 180) * drop,
+        end = 120 + offset
+      return (
+        rect(6, y, 228, 133 - y, '#284448') +
+        line(6, y, 234, y, G, 3) +
+        loop(14, (i) => line(12 + 16 * i, y + 4, 15 + 16 * i, y + 11, '#518262', 2)) +
+        rect(end - 18, y - 2, 36, 13, B, 3) +
+        loop(high ? 4 : 9, (i) => line(120, 33 + i * 7, 120, 36 + i * 7, W, 1.3)) +
+        line(120, 22, end, y, O, 2.1) +
+        clouds(120, 22, 0.68) +
+        dot(120, 22, 3, B) +
+        dot(end, y, 4, O) +
+        line(120, y + 4, 120, y + 14, W, 2) +
+        text(
+          120,
+          127,
+          tilt
+            ? (Math.abs(offset) / 50).toFixed(2) + ' m ' + (offset < 0 ? 'left' : 'right')
+            : 'Directly below',
+          W,
+          14,
+        ) +
+        line(13, 22, 13, y, C, 1.3) +
+        line(9, 22, 17, 22, C, 1.8) +
+        line(9, y, 17, y, C, 1.8) +
+        text(41, 26 + drop / 2, high ? '0.77 m' : '1.54 m', C, 12)
+      )
+    },
+    'Sun tilt',
+    (p) => Math.round(84 * p) - 42 + '°',
+    88,
   ),
   211: dust,
   212: pic(
@@ -711,6 +737,37 @@ export const camera: Plates = {
     },
     'Lens distortion',
   ),
+  228: pic(
+    'White bar on black',
+    'Black bar on white',
+    'These enlarged bars are both eight pixels wide. Red slides left and blue slides right. Add the three rows in each column to get the bottom strip. Watch the left edge of each bar.',
+    (dark, p) => {
+      const shift = Math.round(p * 4)
+      const channels = ['#ff433e', '#4bf473', '#508aff']
+      const labels = ['R', 'G', 'B', 'RGB']
+      return (
+        loop(4, (i) => {
+          const top = i === 3 ? 91 : 8 + 24 * i
+          return (
+            text(20, top + (i === 3 ? 23 : 14), labels[i], i === 3 ? W : channels[i], 12) +
+            grid(24, 1, (x) => {
+              const bits = [-shift, 0, shift].map((d) => Number((x >= 8 + d && x < 16 + d) !== dark))
+              const fill =
+                i < 3
+                  ? bits[i]
+                    ? channels[i]
+                    : '#060814'
+                  : 'rgb(' + bits.map((n) => 255 * n).join(',') + ')'
+              return rect(40 + 8 * x, top, 7.8, i === 3 ? 36 : 20, fill, 0)
+            })
+          )
+        }) + loop(2, (i) => line(104 + i * 64, 81, 104 + i * 64, 88, W, 1.8))
+      )
+    },
+    'Shift per channel',
+    (p) => Math.round(p * 4) + ' px',
+    50,
+  ),
   231: pic(
     'Clean glass',
     'Illuminated dust',
@@ -748,6 +805,60 @@ export const camera: Plates = {
       }) +
       text(120, 129, 'Display output', C, 10),
     'Compression',
+  ),
+  233: pic(
+    'Warm the whole picture',
+    'Warm lights and cool shadows',
+    'Start at zero. Both canals use the same three grays. Follow the three swatches below each view as you raise the strength. Which one stays gray in the second picture?',
+    (split, p) => {
+      const grade = (value: number) => {
+        const shift = p * (split ? (value - 117) * 0.5 : 42)
+        return 'rgb(' + [Math.round(value + shift), value, Math.round(value - shift)].join(',') + ')'
+      }
+      const dark = grade(49),
+        stone = grade(117),
+        light = grade(201)
+      const tower = (x: number, y: number) =>
+        group(
+          x,
+          y,
+          rect(-10, 0, 20, 61 - y, dark, 0) +
+            dot(0, 0, 10, dark) +
+            line(0, -8, 0, -15, dark, 2) +
+            rect(-3, 1, 6, 11, light, 2),
+        )
+      return (
+        rect(0, 0, 240, 96, stone, 0) +
+        dot(143, 26, 18, light) +
+        rect(0, 64, 240, 35, dark, 0) +
+        rect(13, 40, 65, 26, dark) +
+        rect(189, 47, 51, 20, dark) +
+        tower(31, 28) +
+        tower(70, 34) +
+        tower(204, 29) +
+        loop(5, (i) => rect(15 + i * 14, 50, 5, 10, light, 1)) +
+        path('M60 66Q127 32 196 66', dark, 12) +
+        path('M60 58Q127 24 196 58', dark, 2) +
+        loop(8, (i) => rect(80 + 13 * i, 54 + Math.abs(4 - i) * 2, 4, 14, dark, 0)) +
+        rect(73, 62, 107, 6, dark, 0) +
+        loop(6, (i) =>
+          line(
+            112 + noise(i) * 8,
+            67 + i * 5,
+            163 - noise(i + 1) * 18,
+            67 + i * 5,
+            i % 2 ? stone : light,
+            2.4,
+          ),
+        ) +
+        loop(3, (i) => line(24 + i * 4, 71 + i * 7, 46 + i * 3, 71 + i * 7, light, 2.5)) +
+        line(185, 80, 219, 80, stone, 2) +
+        loop(3, (i) => rect(3 + 79 * i, 104, 75, 31, [dark, stone, light][i], 3))
+      )
+    },
+    'Grade strength',
+    undefined,
+    90,
   ),
   234: pic(
     'Input color grid',
@@ -898,6 +1009,47 @@ export const camera: Plates = {
           )
         : ''),
     'Streak length',
+  ),
+  244: pic(
+    'Dark blue stone',
+    'Bright blue ice',
+    'The keys are identical. Lower Color remaining and follow the teeth of each key. Bring the color back to check whether the key moved.',
+    (ice, p) => {
+      // Mix in linear light. Both the gold and the ice round to sRGB gray 181.
+      const surface = (r: number, g: number, b: number) => {
+        const channels = [r, g, b].map((n) => (n <= 10 ? n / 3294.6 : ((n / 255 + 0.055) / 1.055) ** 2.4))
+        const y = 0.2126 * channels[0] + 0.7152 * channels[1] + 0.0722 * channels[2]
+        return (
+          'rgb(' +
+          channels
+            .map((c) => {
+              const l = y + (c - y) * p
+              return Math.round(255 * (l <= 0.0031308 ? l * 12.92 : 1.055 * l ** (1 / 2.4) - 0.055))
+            })
+            .join(',') +
+          ')'
+        )
+      }
+      const gold = surface(249, 163, 39)
+      const blue = ice ? surface(36, 197, 238) : surface(24, 44, 86)
+      return (
+        rect(4, 4, 232, 132, blue, 8) +
+        group(
+          120,
+          70,
+          rect(-81, -7, 123, 14, gold, 2) +
+            rect(-80, 3, 14, 24, gold, 1) +
+            rect(-57, 4, 13, 16, gold, 1) +
+            dot(54, 0, 33, gold) +
+            dot(54, 0, 19, blue),
+          1,
+          -16,
+        )
+      )
+    },
+    'Color remaining',
+    undefined,
+    100,
   ),
   245: pic(
     'Outside the display gamut',

@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The per-pixel example decodes a packed material and tests a swapped channel. The tiled weave example distinguishes shared storage from shared sampling.",
+      "reason": "A recolorable lion shield introduces three independent masks. Following the pink and blue studs explains why both can select metal. The chapter distinguishes the ORM convention from team-specific layouts and asks when repeating detail would force a second lookup.",
       "version": 1,
-      "fingerprint": "0d9ac91a2806f29dc21fa6478cb0b6ab7ca92cb112266fc8d146f4f613b5cd8c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d8e53b3d7c5608e0c0c34d6d3cddd87ab3aa49e44baae8b912079265c09d0fec",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The middle grayscale tile changes only on its left. The packed image there moves from red to yellow in its lower interior and from magenta to white above, consistent with adding green alone.",
+      "reason": "The middle stud begins at 255 in all three masks. Roughness 50% changes only green to 128. At zero the swatch is magenta and the illustrated gold reflection contracts. Visually checked the intermediate and enlarged views against the printed bytes.",
       "version": 2,
-      "fingerprint": "4f1d32d8e4155412893ad27a1cc1e20d7070f98e23756ad238615a5ac21a992f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ee0603edfa125eca466ea05ef0720d4891360f8c19c296b26ee8cbda65f3fdea",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's Using Texture Masks shows the individual grayscale channels and their packed image. Filament defines the properties used in the example. Channel order is explicitly a convention.",
+      "reason": "Checked the glTF 2.0 occlusion and metallic-roughness fields for linear R and G/B sampling, the single-image mask example and disabled sRGB setting in Epic’s guide, and material inputs in Filament. The shield example uses a separate artist-defined convention.",
       "version": 1,
-      "fingerprint": "efe8bee34da000fae5184aacbc9e2b450bab1eb12ecc3f0295ace15cf50181e6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "780261d8a078f0dee9d2f3c1c8b2c005a7824fe71d5994f4d19546cd758b78bd",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "All three white-on-black regions can be identified in the colored reference at phone width. The colored shield is a design reference, not a reconstruction of the channel data.",
+      "reason": "The small panels pick out the border, lion and corner ornaments individually even at 320 px. The article distinguishes player coloring in the large shield from the packed data square in the experiment.",
       "version": 1,
-      "fingerprint": "dd0680c2265883255e33982d4e4ca2663212a3b977473be40080b9a2811f7a00",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6551d7f6ae61d849f95f07491e3314f83df83cfc280319f7ca26ffc3cf41850a",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving left patch roughness from zero to full changed the left green samples and their packed colors while the right patch stayed fixed. A keyboard adjustment from 40 to 41 survived selecting Occlusion. The diagram and the 3D feature-size control change different data.",
+      "reason": "Exercised all three channels and both size limits. Offline, the orbit-only URL restored 4° and the default 58% stripe. Model-only restored the front view at 60% and selected Metalness. Compared image, pressed state and camera label on reload, fragment changes, Back and Forward.",
       "version": 1,
-      "fingerprint": "68456e199f67ac3cbd5e70d30fa07bf1fbc4f9ba0cb0d8ada9e01341c40401c5",
+      "fingerprint": "8c799d528c1d5539dbbf5b7aa7b1406ac24ca4e9e825f7eb7eb06667b60bc461",
       "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "In the article and phone studio, increasing feature size enlarged the same nine disks on the packed and blue tiles. The camera-only link restored the default 58% diagonal stripe at 4°. The model-only link restored 60% dots at 0°. Fresh, history and offline renders agreed. The shader constructs scalar masks, without texture compression.",
+      "reason": "Inspected the linear 255-square RGBA data texture and single lookup in each panel. Compared captured pixels when extracting green then blue. The packed half stayed identical. At minimum and maximum size the center of the packed image read (255,0,255) then (255,255,255) while the blue extraction stayed white. No compression is simulated.",
       "version": 2,
-      "fingerprint": "d537232bce05b4ce7ac3983261835beb43ab282f4381c5a558c4bc849e55fece",
+      "fingerprint": "06c07d558d3c6022082ed68ac7bdbd60d33a89915c01eafb5ef657d90a38707c",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "Occlusion and Metalness both left the packed tile at 60%. The extraction changed from a dark ring to nine dots. The answer check identified the diagonal stripe as green in this convention. A model-only link selected Metalness in both the article and studio, even alongside a diagram setting.",
+      "reason": "Both setups keep feature size at 60%. The top middle dot and pink lower left dot give different values in the red ring, but both turn white in the blue extraction. Tested both feedback choices against channel 2, which exposes the diagonal stripe.",
       "version": 1,
-      "fingerprint": "42bb79e8ba8584c864ba56a55c44333918ee20bae491ee44e1c71a31480933f3",
+      "fingerprint": "8517b9db02364a99192b577c82e13161556d5a92a3c92cd55428b97c92ab6d19",
       "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "With feature size fixed at 60%, the readout named the dark occlusion ring and nine metalness dots. The packed image is identified as the unchanged reference. Keyboard at 320 and 1440 px · Mask channel 1 to 3, Feature size 0% to 100%.",
+      "reason": "Used the keys to change channel and size, reset, rotate and enlarge. The readout names shapes as well as color channels. Checked the phone diagram, light and dark themes, reduced motion and offline restoration on both routes. Verified the labeled stripe still with WebGL disabled.",
       "version": 1,
-      "fingerprint": "22cc951ef64f0e6e922441410b4214af57743e43e68dd856c92cdbd61e451f6e",
+      "fingerprint": "b56ecd3d83d1283bd983a3a85e16afffd2203a810bbddec0c0ea2d42d50fcb58",
       "reviewed": "2026-12-30"
     }
   }

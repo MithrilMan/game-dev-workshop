@@ -4,38 +4,38 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The grid uses Fringe while the image comparison uses Offset. A uniform patch and a high-contrast edge distinguish the sampling shift from edge content and axial blur.",
+      "reason": "A bar crossing the view distinguishes lens fringing from paint. Three transparent prints explain lateral magnification. Following the missing red in the sky explains cyan on the black bar, before the chapter distinguishes axial focus and applies the idea to the timestamp.",
       "version": 1,
-      "fingerprint": "e47e1819723984bbd23226d41cbbb348a404242183480d6f75393ac1e74701ca",
-      "reviewed": "2026-12-29"
+      "fingerprint": "c24877f10947f69c8d6416dde25c86f73bdaadffe78910cd41675d19b315627c",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At large offsets the edges by the stairs split into colors while the central sword stays aligned. The note names the two displaced channels.",
+      "reason": "The separate image lab splits the dark border around the rightmost diamond at 24 source pixels, with the opposite red and blue order to the live grid. Offset zero restored the edges. Checked keyboard divider, reset, full view and narrow layout.",
       "version": 1,
-      "fingerprint": "796a55048b1ba1971be3070d80c6370616251e5d1652312474cbe4c398268467",
-      "reviewed": "2026-12-27"
+      "fingerprint": "028ada4f7f1106b43c28cec17806ffc73798c2a2108a1cffa3e54afe7211ba14",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Chromatic Aberration section describes channel separation. Blender’s Chromatic Aberration node relates dispersion to colored fringes at high-contrast edges.",
+      "reason": "Nikon distinguishes lateral displacement and axial focus. Epic documents center offset and fringe in a post process. Blender describes dispersion toward the outside and fitting the image. The channel order and pixel widths belong to these examples.",
       "version": 1,
-      "fingerprint": "b229133605d3beb43ea0e5579e26228834044df0cb33640f90c0b1bd7b50d6c5",
-      "reviewed": "2026-12-29"
+      "fingerprint": "2a0c92f9b7d06dcc5ca1cbfb77df670d6287d4cc162d5af2da8631596da4218f",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The central and outer iron bars repeat a high-contrast shape. The stronger color offsets at the edges remain visible at 320 px.",
+      "reason": "The original gate study shows narrow black tracery at the center and broad cyan and red fringes on the outer spikes against the sky, including at 320 px.",
       "version": 1,
-      "fingerprint": "934aed093e4684009e5c9b61e4199f38c189d2f857ecad69a04b5151251e362d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "dd1150ae51ccafa5a7d3d0a8d1c5cfa83f2c63a9728f13d01e67f478c741546b",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
-      "reason": "With zero curvature the isolated grid showed straight white lines. Raising fringe to 0.08 split them into RGB copies toward the edges while preserving the center. The side pillars acquired matching fringes. This models lateral separation only.",
+      "reason": "In the WebGL lens pass the right grid line separated red inward and blue outward, with the center pinned. Zero fringe cleared pillar edges, curvature changed the outline, and overscan cropped the black margins at strong distortion. Checked each extreme and return, divider, orbit, zoom, article, saved comparison and both Studio routes offline at 1500 and 320 px. Disabling WebGL left a labeled gate illustration.",
       "version": 2,
-      "fingerprint": "a8df26169658023f81b6192c0ab6b0e910b374c674769404da5769831fe754f9",
-      "reviewed": "2026-12-27"
+      "fingerprint": "781186a74d85ed3c9b3d6f50e20af75161af281a05f2a406e6ad8b0a148d9cff",
+      "reviewed": "2026-12-30"
     },
     "evolution": {
       "status": "verified",
@@ -46,16 +46,23 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At zero curvature the white grid separates into distinct red, green and blue lines most strongly near the corners. The central crossing remains aligned.",
+      "reason": "Both setups keep curvature at zero and overscan at 1.1. Only the outer crossings separated at 0.075 fringe while the center stayed white. Checked both explanations about putting a player name through this pass or drawing it afterward.",
       "version": 1,
-      "fingerprint": "a4df1ead7a099e7ff2df5842e73d48bfb33d413a345a030fa5e1afdf53bf6e2f",
-      "reviewed": "2026-12-29"
+      "fingerprint": "2d6c6f80827ac4de08e15216ceafd0e8414cf3bc318b94130e2a47b016ef7c5f",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The zero-curvature comparison describes red and blue sampling at different radii and greater separation toward the corners. Keyboard at 320 and 1440 px · Curvature -0.55 to 0.55, Fringe 0 to 0.08, Overscan 1× to 1.65×.",
+      "reason": "Keyboard operation covered both setups, three lens sliders, diagram, zoom, split and reset. Restored a light theme comparison and diagram offline after testing dark mode with reduced motion. The individual channel rows provide position cues alongside hue.",
       "version": 1,
-      "fingerprint": "e99b14b619a9942335940a0b67aa7d49021110777b1017f613a7393c397e2d63",
+      "fingerprint": "d1b86a1c452b78f978b9161aaf19d38eb8f651dcd6fd7a9ca6e6dec02de5f735",
+      "reviewed": "2026-12-30"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Stepped through each shift from 0 to 4 pixels and back. The two fixed eight-pixel spans gained opposite red and cyan leading edges at 2 px. The common white and black cores both vanished at 4 px. Row names, guides and output stayed legible on a phone and when expanded.",
+      "version": 2,
+      "fingerprint": "67a462f54ba40966d95727fdc2186cad1ea0c2d007bfbacc82000b5d359e4b44",
       "reviewed": "2026-12-30"
     }
   }

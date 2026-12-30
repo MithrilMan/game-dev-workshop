@@ -24,7 +24,8 @@ export const surfaces: Record<number, { label: string; observation: string; meth
   },
   54: {
     label: 'Clear coat',
-    observation: 'Look for a sharp second reflection over the broad base highlight.',
+    observation: 'Turn the light. Can you follow the outline of a white rectangle in the blue paint on both pieces?',
+    method: 'Both pawns reflect the same room. Three.js gives the paint a roughness of 0.67 and the clear coat a roughness of 0.08. The slider changes the strength of the coat on the right. It has no units of thickness. The shader combines two reflections on one surface.',
   },
   55: {
     label: 'Iridescence',

@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Approaching the same inn from snow and from a furnace gives the palette change a purpose. Keeping the silhouettes fixed separates color progression from a change of scene, and alternate routes explain why the sequence can fail.",
+      "reason": "A dark hill gives the one window a job. Adding the storm between the two familiar pictures, then taking a shortcut through a bright quarry, lets a reader reason about the order of the pictures and the risk of planning for a single route.",
       "version": 1,
-      "fingerprint": "0316e1e3833658b44a93a3135402eeb349c3fc70bdac59c8048dbb76469ef050",
-      "reviewed": "2026-12-29"
+      "fingerprint": "4e0a162fb93049acbf724ca375b0d7ac9d4f54762d4646cb7441f55279c642fd",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Blue changes through red to amber only in the second scene. The moon, hills and two trees keep their positions across the two story beats.",
+      "reason": "With the walker at the pine, the first window and the gold patch on the road switch on between 19 and 20%. At 79% the second window is still dark. At 80% both are lit. At the ends the views agree, so the halfway picture carries the information about timing. Checked the enlarged view and 320 px too.",
       "version": 2,
-      "fingerprint": "b3a178f601bf60727f3e602fec21b13d4ac8478e58a0de4c05c21d2d27d0316d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9ec16cb5f46d482f3666aac1cc33f0d3280f157550bfeb26a9215ad65a585210",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At a zero hue shift the two scenes agree. Reset puts the second view 129° away, enough to change its mood using only the palette.",
+      "reason": "Walk to the mill moves one traveler in both paintings. Keyboard reversal restored the two dark windows, reset returned to one light at 50%, and the saved article reopened at 40% offline. The lighting changes are two authored events on the path.",
       "version": 1,
-      "fingerprint": "d9283e7bb307e8769c09757693863e4c78be96a8cb15a5ae309576fdefec60ea",
-      "reviewed": "2026-12-27"
+      "fingerprint": "bdc08c99c777231eea4f04154e8cf74bfee2fa9380a04f95cb0afd5d94238437",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Disney Animation’s visual development examples connect color and composition to the mood of a story. Valve adds palette guidance for a readable character. The two routes to the inn are a design exercise.",
+      "reason": "The RenderMan production account includes a color script from Bourdonnement. Disney describes composition and color in story development. Valve gives supporting advice on keeping an element distinct at gameplay distance, checked via its indexed guide. The mill and the optional quarry route are exercises.",
       "version": 1,
-      "fingerprint": "979b20827ef88375bcf07c9f1b914039cd248ab0d3dec697535720507276fe29",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ec6074dba2019de470b338a39099f51d3f78a80cb56977362a78ce879ee275fa",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The mill, hill and path stay recognizable across the three small color keys, even at phone width.",
+      "reason": "The original illustration keeps the little lit window and the bend in the approaching trail legible in all three slices at 320 px. Covering the red sky leaves a plausible quiet night followed by sunrise.",
       "version": 1,
-      "fingerprint": "3d63078e3dc88b2022ea9b55fbf699444ea33e5f17ef0dcde6e14d9f4443bf50",
-      "reviewed": "2026-12-27"
+      "fingerprint": "bb444fbf246fc5bc3f5c407a59bf5f5cee013633c50a0b7b9293569cb6191d07",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "With the same tower and winding path throughout, the first palette stays blue. The middle darkens independently and only the arrival warms to orange. The thumbnails plan a sequence without relighting a scene.",
+      "reason": "At zero arrival warmth the first and last mills match. At full warmth only the last sky and hillside turn gold and green. Taking darkness to zero repeats the opening in the middle. At 100 the path survives under a plum sky. All three painted windows use the same amber swatch. Checked the recorded default separately without WebGL in the article and studio.",
       "version": 2,
-      "fingerprint": "3808c01048f06425216ad40348e086061e0be0813e0982343e14575939dd0fef",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7fc5733bc073e1963b3dbc9525746d3c2020b6aa103129b838b55d82638ccac8",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "The middle valley stays dim and the first stays blue. A warm last panel changes the relationship between the descent and the exit.",
+      "reason": "Back to night and Daybreak kept the blue approach and the same storm. Only the last panel warmed. Both answers explain why changing the middle while keeping Daybreak tests the role of the preceding sky. Checked in the article and repeated both presets in Studio.",
       "version": 1,
-      "fingerprint": "6788dfa5b2ff746789dab305684796c085b92d5ffa0a4ae57974061ec535c156",
-      "reviewed": "2026-12-29"
+      "fingerprint": "634046df6b4991615ac22c0653d1ba0e9b7b095b73bbac39f012adca2480da65",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The three phases are named in sequence and the observation identifies arrival as the only palette change. Keyboard at 320 and 1440 px · Warm arrival 0% to 100%, Midpoint darkness 0% to 100%.",
+      "reason": "The window state has a text label in each version and a patch of light on the ground. At 320 px the readout clears the slider and the lamp remains visible in all three stills. Checked both themes and restored orbit and palettes offline in the light theme. Tested reset, zoom, answers and the source tab by keyboard.",
       "version": 1,
-      "fingerprint": "b87c150579b036192d4e07568df454d7ed6e6f531d21638d792865cff3593786",
+      "fingerprint": "b5b9bfef265fc0158c920db0831edd626caf9ac075d4f531dd6f40a90ce471e7",
       "reviewed": "2026-12-30"
     }
   }

@@ -1,3 +1,4 @@
+import { engravedShield } from './engravedShield'
 import type { Study } from '../../worlds/primitives'
 import {
   T,
@@ -306,25 +307,7 @@ export function visibility(s: Study) {
     case 137:
       return overhang(s)
     case 139:
-      panel(
-        s,
-        `
-    vec2 q=p;
-    float t=atan(q.y,q.x);
-    float r=length(q);
-    float channel=min(abs(r-1.08),abs(r-.76-.14*sin(t*8.)));
-    channel=min(channel,abs(abs(q.x)-1.89+.19*cos(q.y*5.)));
-    float w=a*.006;
-    float pit=1.-smoothstep(w,w+.036,channel);
-    float slope=clamp((-dFdx(pit)+dFdy(pit))*1.6,-.52,.62);
-    vec3 plate=vec3(.43,.21,.076)*(.56+.48*noise(p*16.)+.58*st.y);
-    float flecks=cloud(q*28.);
-    float deposited=pit*smoothstep(.03,.72,flecks)*b*.01;
-    rgb=mix(plate*(1.-.84*pit+slope),foam*(.61+.28*flecks),deposited);
-    rgb+=gold*ridge(r-.23,.036);
-  `,
-      )
-      return 'Nominal groove width ' + s.a + ' mm'
+      return engravedShield(s)
     case 143:
     case 146:
       return cast(s)

@@ -1,3 +1,5 @@
+import { mill } from './mill'
+import { packedTile } from './packedTile'
 import { redPaint } from './redPaint'
 import type { WebGLRenderer } from 'three'
 import { impostor } from './impostor'
@@ -8,7 +10,9 @@ import { mapping } from './mapping'
 import { land } from './land'
 
 export function mount(root: Study['root'], id: number, renderer: WebGLRenderer) {
+  if (id === 4) return mill(root)
   if (id === 34) return redPaint(root)
+  if (id === 46) return packedTile(root)
   if (id === 80) return impostor(root, renderer)
 }
 

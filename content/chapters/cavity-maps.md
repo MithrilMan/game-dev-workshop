@@ -1,17 +1,37 @@
-## Dirt in a stamped serial number
+## A cloth, a piece of chalk and a shield
 
-A metal casing can have fine recessed lettering that occupies only a few texels. A cavity map identifies local concave regions such as those grooves. An artist can use it to settle dust into the letters or reduce a polished finish where fingers rarely reach.
+Imagine you need to make that flower stand out from across a room. What would happen if the armorer rubbed a handful of chalk over the shield, then wiped the surface clean? Most of the chalk would come straight off. A little would stay in the cuts and make the flower much easier to read.
 
-Compare the narrow cuts with the broad area beneath a carrying handle. They operate at different scales and may call for separate masks. A dark line multiplied into every material channel can exaggerate the engraving or conflict with lighting already produced by the renderer.
+Choose Clean brass in the live example. The shield on the right has five petals and a jewel in the middle. There are also five small pits. Can you find them all? If the glare makes that difficult, look at the black circle on the left. Each white dot marks a pit.
 
-## Decide what counts as a crevice
+That black and white picture is a mask. You can think of it as a stencil laid over the surface. Wherever it’s white, the artist has permission to apply a material. Wherever it’s black, the brass or jewel underneath stays as it was. A shade of gray lets some of the new material through.
 
-Consider the difference between the line around a door and the hairline scratches on its handle. A local search spanning a few millimeters can respond strongly to the scratches. A much broader search can pick up shielding from the door frame and the handle itself. Both can be useful, but they describe different histories of the object.
+Choose Rub in chalk. You should be able to pick out each pit now. Look for two circles near the edge of the shield. The inner circle fills with chalk. The outer rim already had a bright highlight, but it stays clean. Being bright in the picture tells you very little about whether a particular spot is a hollow.
 
-Trace the recessed grooves in the illustration and imagine using the mask to place cleaning residue. The direction of a cleaning cloth and the reach of a finger make a better guide to the useful scale than the size of the whole door. A texture generator cannot infer whether this object has been washed, painted or left outdoors.
+## What exactly is in the map?
 
-## Check the signal at a distance
+Drag Chalk all the way back to zero. The white lines on the left stay put. They describe the shape of the shield, so you can keep them even if the art director changes her mind about the chalk. You could put the red polishing paste from the opening picture into the very same cuts.
 
-View the mask alone, then apply it to a single material property. A subtle roughness change can reveal dusty lettering when a lamp crosses it while keeping the clean metal color visible in the shade. If each groove becomes a permanent black stripe, inspect how much darkness was already present in the base texture.
+Now change Groove width. This time the black and white picture changes too. In this example we know where all the cuts are because we drew the flower ourselves. We can use the same curves to make the engraving look recessed and to draw its mask.
 
-Back away until the lettering occupies a few pixels. Filtering now combines grooves with exposed metal. If the mask is also driving a sharp threshold, the letters may flicker or abruptly disappear even though the underlying model is unchanged.
+What if a sculptor has spent a week carving leaves, letters and tiny overlapping scales into a suit of armor? Tracing all that work again by hand would be a miserable job. There’s a useful way to let the shape of the sculpture do much of it for us.
+
+## How far can you see from the bottom of a groove?
+
+Imagine shrinking down until you can stand in one of the cuts. Look straight up and you’ll see sky. Look a little to the side and you’ll probably see a wall of brass. On the flat part of a petal you could look in almost any upward direction without meeting metal.
+
+A program can ask the same question at many points on the sculpture. It sends out short lines called rays and checks how many hit something. This is a way of measuring ambient occlusion, or how much the surroundings block light that could arrive from different directions. To find fine cavities we give the rays a particularly short reach.
+
+Try 5 mm of reach in the diagram. Both cuts have the same depth. In the narrow cut ten of the thirteen rays hit a wall. In the wide cut even a ray pointing almost sideways comes up short. The walls are eight millimeters away.
+
+Increase the reach until the wider cut starts to register too. Then reduce it to one millimeter. Both readings fall to zero, even though neither cut has gone anywhere. Now imagine you want chalk in narrow lettering but none in the broad channels around it. Five millimeters would work well for these particular cuts. On a smaller shield you might have to shorten the reach again.
+
+The drawing checks a few directions in a single slice so you can count them. A tool working on the sculpture samples directions all around each point. It can save the results in a texture that lines up with the simpler suit of armor the game actually draws. Making that texture in advance is called baking.
+
+## Should a cavity be black or white?
+
+Open a baked occlusion texture and you may find a dark line where our mask has a white one. An occlusion texture often records how much light can get through. A sheltered groove gets a low value and appears dark. For our chalk stencil we want a strong selection in the groove, so we’d invert those values. Check one familiar cut before applying a new map to a whole suit of armor.
+
+There’s a good reason to keep the darker version too. A game may have enough detail to show the glint along the edge of a tiny cut but too little to draw a shadow inside it. A subtle reduction in the light coming from that hollow can give the engraving some depth again. Check it under a moving lamp. If the flower looks drawn on with a black pen, you may already have enough shadow there.
+
+Back at the workbench, the red paste tells us something about how someone cared for the shield. The cavity map gave us the places where a cloth might leave a trace. Choosing what to leave behind is what gave the shield that history.

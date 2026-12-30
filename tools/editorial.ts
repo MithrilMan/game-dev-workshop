@@ -101,10 +101,12 @@ function modelDigest(id: number) {
     ]
   if (id === 166) return [study, domain(id), scriptDigest('labs/motion/lift.ts')]
   if (id === 105) return [study, domain(id), scriptDigest('labs/light/pool.ts', 'labs/light/waterLens.ts'), still]
+  if (id === 139) return [study, domain(id), scriptDigest('labs/light/engravedShield.ts'), still]
   if (id === 141) return [study, domain(id), scriptDigest('labs/light/bridgeMaps.ts'), still]
   if (id === 145)
     return [study, domain(id), scriptDigest('labs/light/capsules.ts', 'labs/light/footprint.ts'), still]
   if (id === 120) return [study, domain(id), scriptDigest('labs/light/gate.ts')]
+  if (id === 288) return [study, domain(id), scriptDigest('labs/pipeline/gatehouse.ts'), still]
   if (id === 223)
     return [
       study,
@@ -126,11 +128,17 @@ function modelDigest(id: number) {
       scriptDigest('labs/pipeline/exposure.ts', 'labs/pipeline/passArtwork.ts', 'labs/pipeline/tunnel.ts'),
     ]
   if (id === 179) return [study, domain(id), scriptDigest('labs/motion/grain.ts', 'illustrations/samplePattern.ts'), still]
+  if (id === 248) return [study, domain(id), scriptDigest('labs/pipeline/clusters.ts'), still]
+  if (id === 210) return [study, domain(id), scriptDigest('labs/motion/cloudFarms.ts'), still]
+  if (id === 160) return [study, domain(id), scriptDigest('labs/motion/pennant.ts'), still]
   if (id === 149) return [study, domain(id), scriptDigest('labs/motion/expressions.ts'), still]
   if (id === 40) return [study, scriptDigest('worlds/workbench.ts'), still]
+  if (id === 4) return [study, domain(id), scriptDigest('labs/craft/mill.ts'), still]
   if (id === 34) return [study, domain(id), scriptDigest('labs/craft/redPaint.ts'), still]
   if (id === 80) return [study, domain(id), scriptDigest('labs/craft/impostor.ts'), still]
+  if (id === 46) return [study, domain(id), scriptDigest('labs/craft/packedTile.ts'), still]
   if (id === 53) return [study, domain(id), scriptDigest('labs/dials.ts'), still]
+  if (still && surfaces[id]) return [study, domain(id), still]
   if (id === 103) return [study, domain(id), scriptDigest('labs/light/absorption.ts'), still]
   return [study, domain(id), scenes[id] && scriptDigest('worlds/' + modules[scenes[id].theme] + '.ts')]
 }

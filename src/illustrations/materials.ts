@@ -361,34 +361,39 @@ export const materials: Plates = {
     (p) => 3 + Math.round(7 * p) + ' stripes',
   ),
   46: pic(
-    'Three grayscale masks',
-    'One RGB texture',
-    'Adjust roughness in the left half of the middle mask. Only green changes in the packed pixels. Red carries occlusion and blue carries metalness.',
-    (b, p) => {
-      const size = b ? 17 : 10
-      return loop(b ? 1 : 3, (i) => {
-        const cx = b ? 120 : 46 + i * 74
-        return (
-          grid(6, 6, (x, y) => {
-            const channels = [
-              x === 0 || y === 0 ? 48 : 255,
-              x < 3 ? Math.round(255 * p) : 208,
-              y < 3 ? 255 : 0,
-            ]
-            const pixel = b ? channels : Array(3).fill(channels[i])
-            return rect(
-              cx + (x - 3) * size,
-              61 + (y - 3) * size,
-              size - 1,
-              size - 1,
-              `rgb(${pixel.join(',')})`,
-              0,
-            )
-          }) + text(cx, b ? 128 : 109, b ? 'R + G + B' : ['AO · R', 'Rough · G', 'Metal · B'][i], W, 11)
-        )
-      })
+    'One pixel in three masks',
+    'Stored data and finished stud',
+    'Start with the center of the middle stud at 60% feature size. Change only its roughness. The three numbers are stored as bytes. The drawing on the right illustrates what happens to a reflection on gold.',
+    (packed, p) => {
+      const green = Math.round(p * 255)
+      const rough = green / 255
+      if (!packed)
+        return loop(3, (i) => {
+          const byte = [255, green, 255][i]
+          const y = 25 + 45 * i
+          return (
+            rect(9, y - 17, 35, 34, S, 4) +
+            rect(11, y - 15, 31, 30, 'rgb(' + [byte, byte, byte].join(',') + ')', 3) +
+            text(114, y + 4, ['R · Occlusion', 'G · Roughness', 'B · Metalness'][i], W, 12) +
+            text(211, y + 4, byte, [W, C, W][i], 14)
+          )
+        })
+      return (
+        rect(12, 21, 80, 80, 'rgb(255,' + green + ',255)', 4) +
+        dot(180, 61, 44, '#704119') +
+        dot(180, 61, 41, '#f1ac45') +
+        dot(180, 61, 41, 'url(#shade)') +
+        alpha(
+          1 - 0.55 * rough,
+          soft(0.25 + rough * 5, oval(170, 51, 4 + 19 * rough, 3 + 14 * rough, '#fffada')),
+        ) +
+        text(52, 124, 'RGB', W, 12) +
+        text(180, 124, 'Gold stud', W, 12)
+      )
     },
-    'Left patch roughness',
+    'Roughness',
+    (p) => Math.round(p * 100) + '%',
+    100,
   ),
   47: pic(
     'Dense source · projection rays',
@@ -528,14 +533,37 @@ export const materials: Plates = {
   ),
   53: grain,
   54: pic(
-    'Flake layer',
-    'Clear top coat',
-    'Follow the white streak as you strengthen the top layer. The clear coat adds its own sharp reflection above the broad glint and colored flakes. This sketch omits attenuation in the coat.',
-    (b, p) =>
-      sample(0.88, '#9b2948') +
-      loop(43, (i) => dot(120 + noise(i) * 66 - 33, 37 + noise(i + 69) * 66, 0.75, P)) +
-      (b ? alpha(p, path('M79 65Q88 31 130 33', W, 5)) : ''),
-    'Coat strength',
+    'Light that reaches the paint',
+    'Light that bounces off the coat',
+    'Both pictures show a slice through the same painted panel. Follow the yellow arrow to the point where the light splits. Roughen the coat and compare the directions of the returning light. The arrows show spread, not brightness.',
+    (coat, p) => {
+      const firstX = 85,
+        firstY = 65
+      return (
+        rect(6, firstY, 228, 37, '#203e61') +
+        rect(6, 102, 228, 33, '#853451') +
+        line(6, firstY, 234, firstY, C) +
+        line(6, 102, 234, 102, P) +
+        text(36, 88, 'Coat', W, 14) +
+        text(36, 124, 'Paint', W, 14) +
+        arrow(31, 11, firstX, firstY, O, 3) +
+        (coat ? '' : line(firstX, firstY, 105, 102, O, 2.5)) +
+        loop(5, (i) => {
+          const theta = ((45 + (i - 2) * (coat ? p * 16 : 16)) * pi) / 180
+          const x = sin(theta) / 1.5
+          const exit = coat ? firstX : 105 + (37 * x) / Math.sqrt(1 - x * x)
+          return (
+            (coat ? '' : line(105, 102, exit, firstY, P, 1.8)) +
+            arrow(exit, firstY, exit + 55 * sin(theta), firstY - 55 * cos(theta), coat ? C : P, 2)
+          )
+        }) +
+        dot(firstX, firstY, 4, O) +
+        (coat ? '' : dot(105, 102, 4, P))
+      )
+    },
+    'Coat roughness',
+    (p) => p.toFixed(2),
+    0,
   ),
   55: pic(
     'Pigment · fixed hue',

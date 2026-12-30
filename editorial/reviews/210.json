@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Offset shadow length is tied to cloud altitude and solar angle. A hill and a sheltered porch test projection and direct-light separation.",
+      "reason": "A valley with moving clouds and fixed patches of shade leads to the red roof, field and wall. The two field heights explain displacement before the chapter follows the light backward to a mask and identifies where cloud depth matters.",
       "version": 1,
-      "fingerprint": "1d208e723350a7f83734db4c03eee161da32e86f8e38888d0b4fa2821a3a8e1d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "11e12e30ec34ee006dfc601ba4e87ee4e8891a050c09ce5303e65910482b8c9d",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "A sloping guide links the cloud to its offset patch of shade. Both shift over a fixed hillside while the light direction remains constant.",
+      "reason": "Compared ±42°, ±32° and zero. At +32° the low field receives the shadow 0.96 m left of its white tick and the raised one 0.48 m left. Both centers meet the ticks at zero and cross to the right for negative tilt. Inspected zoom, height marks and phone labels.",
       "version": 2,
-      "fingerprint": "f1a6b0f21d28311c7db242365c30a950187b979047230223673321dd921a01a8",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a1360cd1253813e11971f7c17012f313c72b93556e4f7ac3673b3c5aa1c5f591",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Broad irregular patches shade the valley across field boundaries. Roads and the windmill give a readable sense of scale beneath the clouds. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "reason": "The original aerial valley study keeps the windmill legible above the foreground. Broad shadows cross crop boundaries instead of following the painted fields. Checked both page widths.",
       "version": 1,
-      "fingerprint": "753834c9d88474348d8e30f978e48aeea80274208f7c7f8f57f80894a806bbae",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c9eb943166ede41605a38c3c834b9043afa8227daaf9708d7d0cde73f94e1941",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The cloud position can be used to predict where the shadow lands by following the sunlight guide. The hill stays in place throughout.",
+      "reason": "Played the crossing to its end with overhead and tilted sun. At +32° shade reached the crossroads ahead of the cloud. Tested stopping, keyboard sliders, enlarged orbit, reset and restoring both 105 cm at 0° and −150 cm at 26° offline.",
       "version": 1,
-      "fingerprint": "f5cfed61e3e8566862c4e5ab85d766e109ad1c346865b156e8a31bde5851ca0d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c136b31cdd342591ca4a358874ce1fd979079ab0c7961f4bb81ce7f21968ea1b",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Cast Cloud Shadows section explicitly links atmospheric lights, the volume and shadowed scene elements. Sky Atmosphere documents the directional source. The offset calculation assumes flat terrain.",
+      "reason": "Epic describes shadowing by clouds on scene elements, contrasts ray marching with Beer shadow maps, and documents the atmospheric directional light and ground illuminance. The two-height example follows from the slope of a straight ray.",
       "version": 1,
-      "fingerprint": "dec9bb65a61c8fc714f983478113ce5fbcded7a91d5fabd1e636564567cd04fb",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b2a9c7a8df8ea9042f8c6c08131f548fd5d0314cb0b324cf536d16682aa02836",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "Cloud travel moved the patch without changing the displayed level-ground offset. Reversing the extreme sun tilt reversed the estimate from 1.39 to −1.39 m. The rounded guide is not a simulated volume.",
+      "reason": "On the farm model a single mask is sampled along the sun direction from the terrain and props. Reversing the extreme tilt moved the dotted projection from 1.39 m right to 1.39 m left on the level reference. Tested both travel limits and +32° crossing. The fixed sky fill and rounded cloud guide do not integrate a volume.",
       "version": 2,
-      "fingerprint": "9a779bd6ea01f8c1e60fc7bcba0baef21a970eb19a382c1c468e9d7bdc6bc21a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "55e7502a19befe646ff73ebf6e735d06b1ffc6afb51f377177ecfbc9f5477345",
+      "reviewed": "2026-12-30"
     },
     "evolution": {
       "status": "verified",
@@ -53,16 +53,16 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "Reversing the tilt shifts the flat-ground estimate from +0.96 to −0.96 m under a stationary cloud. The patch also changes shape across the hills.",
+      "reason": "Exchanged cloud positions −105 and +105 cm without shifting the sun. The left roof pixel changed from RGB 123,40,38 to 242,74,57 and the adjacent crop brightened. The front wall stayed 121,129,131 and the blue roof darkened. Checked both responses against the projected direction.",
       "version": 1,
-      "fingerprint": "02d1d0dc6eb4a9ab41fe3089c6def652c4adafbd6165815ddc750b553fb60329",
-      "reviewed": "2026-12-29"
+      "fingerprint": "b4055ec0daeb77258052d970315244207eef3df1f0f80c08efe401f35286070f",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The cloud stays over the hill while tilt changes. A signed ground displacement of −0.96 m locates the offset from its center. Keyboard at 320 and 1440 px · Cloud travel -150 cm to 150 cm, Sun tilt -42° to 42°.",
+      "reason": "The roof position, dotted line and direction in words support the color change. Tested keyboard with reduced motion, two themes, offline article and Studio at 320, 390 and 1500 px. The still identifies the shaded crossroads and the slider diagram still works without WebGL.",
       "version": 1,
-      "fingerprint": "3d1a813473ac3c9dd007b40ccc7fc01eb2aa64380751a6dcb0b5207f7bc5116c",
+      "fingerprint": "144b245380dec96c3242213544ca6f29436d8f1337adf62bc220387b1ec403be",
       "reviewed": "2026-12-30"
     }
   }

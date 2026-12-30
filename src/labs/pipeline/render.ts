@@ -1,3 +1,4 @@
+import { gatehouse } from './gatehouse'
 import { impact } from './impact'
 import { followRunner } from './followRunner'
 import { exposure } from './exposure'
@@ -17,5 +18,6 @@ export function mount(root: Study['root'], id: number) {
   if (id === 223) return impact(root)
   if (id === 224) return followRunner(root)
   if (id === 239) return exposure(root)
+  if (id === 288) return gatehouse(root)
   if (id === 259) return mosaic(root)
 }

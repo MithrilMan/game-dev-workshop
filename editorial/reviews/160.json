@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Two prescribed pins and the three-pin simulated flag are explicitly distinguished. Propagating corrections explain windless sag, while the cape test separates collision and resolution limits.",
+      "reason": "A sudden stop explains why the free hem needs motion history. The worked two-link example shows a correction reopening a solved gap. The banner separates local strain from the fall of the hem, then returns to the cape with a distinct contact problem.",
       "version": 1,
-      "fingerprint": "16dbd1a87fc4ae1ea716526a3c901907fe4b4aa2ef007991eefffdb32fb972dd",
-      "reviewed": "2026-12-29"
+      "fingerprint": "dedd1e7c858e44bc57a7b4c17a82f19bf1ff16b264e515d548a71811e65a7871",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Even with wind at zero, the cloth sags below the two gold anchors. Increasing wind displaces the bottom farther than the top. The caption identifies the prescribed deformation.",
+      "reason": "Checked all eight corrections, zero and return. The 14 cm gap moves to the lower link after the first correction. Complete passes leave 12, 11, 10.5 and 10.25 cm at the top. The reference stays at 10 and 10 cm. Checked labels enlarged and on a phone.",
       "version": 2,
-      "fingerprint": "e5d196b6df4c27431a49da6af9a51ea9119e89f623c75b4d6c5bb8c591392278",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e004286a2228a701f48a6dc0d27dd9df01fba56431b1d1331f055193bde3e986",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Both shoulder fasteners and the transition from gathered cloth to wide free folds remain identifiable at 320 px.",
+      "reason": "Both gold clasps, the gathered fabric and the wide airborne hem of the purple cape remain legible on a 320 px screen. Original study illustrates attachment rather than supplying a solver result.",
       "version": 1,
-      "fingerprint": "71c1daf04dad90546b6569e0f4b6ebfdaa2aed53b6caf1da59da825d64436c0a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7cc8e4657d806b0ecc3d4dd5ed5020ced45d8906133a80b4859b16f4610253db",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The pinned cloth still sags with wind off. Raising wind moves the free edge farther than the constrained edge, with the prescribed bend explicitly distinguished from a dynamics solve.",
+      "reason": "Opposite wind limits lift opposite corners. The pin positions and reference arrows stay fixed. Verified two constraint limits, a middle value, reset, enlarged camera view and offline settings for the article and Studio, including −100 wind with ten passes.",
       "version": 1,
-      "fingerprint": "bb9200cde73db01e7f5111b663d1c656ef590fa815ae5328188aa2c350ba030b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0414ba4a6d11d0841edb55002742e78ac3a2327b3b48cf9d6200384c6ca7fcbd",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender’s Cloth Examples shows a pinned flag dropping to rest. Cloth Collisions explains smaller time steps and collision iterations. The study’s repeated distance corrections and omitted self-collision were checked separately.",
+      "reason": "Müller et al. show the pair correction in Figure 2 and treat stretching separately from bending. Blender shows a pinned flag and explains object and self collisions. Read these alongside the actual damped Verlet update and its omissions.",
       "version": 1,
-      "fingerprint": "c9b1fa22713959015463a1034fc1d647d71c1de3eb4cfb06b8b32d74962ecc2c",
-      "reviewed": "2026-12-29"
+      "fingerprint": "125708b7250fa586160c1ba96bcf263a5b2f352697afe7dee95982d5d27b1157",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "The banner’s hem bends to opposite sides at the wind limits while three pins stay fixed. In the default wind, one pass leaves 165.4% peak stretch error and twelve reduce it to 18.4%. Self-contact is omitted.",
+      "reason": "Checked the 48-step mesh output against distances recomputed from all 1,179 neighboring pairs for 1–12 passes at wind −100, 0, 72 and 100. All three pins held. With no wind all depths stayed zero and the worst stretch lay immediately below the center pin. At +100 and twelve passes a −52° view shows the lower fold lifting out of plane. No collision or bending term.",
       "version": 2,
-      "fingerprint": "bc4b94138edb5c3826ba190762d52df08fcdfc2c7183e101c9933e3950a6c0d2",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ab9893a285d3a437c066f9a4d12fe6fb7b76ba7ccc81b81fd35fd65eb03b04f5",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "With wind off, extra passes shorten the sag under three fixed pins and reduce peak stretch error from 84.9% to 10.2%. Shared vertices explain residual constraint error.",
+      "reason": "With wind off, one and twelve passes put the hem dot 1.60 and 0.17 rows below the arrows. The peak went from 84.3% to 8.9%. Checked both replies against the mesh. In the first setup 950 of 1,179 links were within 5% of rest length.",
       "version": 1,
-      "fingerprint": "2058aa126870f0430ba8daafa6bf1e135704f25c4f7720821c10db452c00d261",
-      "reviewed": "2026-12-29"
+      "fingerprint": "c0994d57962c9e163b16865f912f98375857d1eb7c7bc5d4f2e5e0a3eb0cfe3c",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Wind is held off and all three pins remain fixed. The twelve-pass readout reports 10.2% peak stretch error. Keyboard at 320 and 1440 px · Wind -100% to 100%, Constraint passes 1 to 12.",
+      "reason": "Tested both themes and reduced motion. The numeric gaps and fixed ticks supplement the color of the stretched link. Keyboard zoom, slider reversal, offline article, Studio and reset worked at 320, 390 and 1500 px. The labeled still and diagram remained useful with WebGL disabled.",
       "version": 1,
-      "fingerprint": "514296f3628bde2210282763bce7161cc17fe5446d6bcb0ef628020e6eae1b27",
+      "fingerprint": "15cec2d7d7f1ad0554bfba3711b53c5c219e2a2663a677bb54aa0107c38811ed",
       "reviewed": "2026-12-30"
     }
   }

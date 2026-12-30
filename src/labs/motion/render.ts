@@ -1,3 +1,5 @@
+import { cloudFarms } from './cloudFarms'
+import { pennant } from './pennant'
 import { expressions } from './expressions'
 import { crystalLift } from './lift'
 import { pollen } from './pollen'
@@ -18,6 +20,8 @@ import { mechanics } from './mechanics'
 import { pose } from './pose'
 import { fibres } from './fibres'
 export function mount(root: Study['root'], id: number) {
+  if (id === 210) return cloudFarms(root)
+  if (id === 160) return pennant(root)
   if (id === 149) return expressions(root)
   if (id === 211) return pollen(root)
   if (id === 166) return crystalLift(root)

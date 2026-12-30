@@ -292,6 +292,14 @@
     "guide": "Look for light crossing a thin part of the model and emerging away from the point of entry."
   },
   {
+    "title": "Khronos · glTF 2.0 material textures",
+    "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html",
+    "terms": [
+      46
+    ],
+    "guide": "Compare occlusionTexture with metallicRoughnessTexture. The two properties can refer to one image because they read different channels as linear data."
+  },
+  {
     "title": "Google Filament · Material parameters",
     "url": "https://google.github.io/filament/main/materials.html",
     "terms": [33, 36, 37, 46, 53, 54, 56],
@@ -396,6 +404,14 @@
     "url": "https://github.com/NVIDIA-RTX/STBN/blob/main/README.md",
     "terms": [179],
     "guide": "Examine a single frame of samples, then follow one pixel through time."
+  },
+  {
+    "title": "Epic Games · Physics in Unreal Engine",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/physics-in-unreal-engine",
+    "terms": [
+      288
+    ],
+    "guide": "See where destruction fits among the systems in Chaos. Look for the distinction between moving rigid bodies and a structure held together by connections."
   },
   {
     "title": "Epic Games · Clustering fractured geometry",
@@ -606,6 +622,14 @@
     "guide": "Trace two fragments covering the same pixel. Which test decides whether the second one is visible?"
   },
   {
+    "title": "Roystan · Unity Toon Shader Tutorial",
+    "url": "https://roystan.net/articles/toon-shader/",
+    "terms": [
+      8
+    ],
+    "guide": "Follow a single diffuse value into a two-tone choice. Compare the hard edge with the narrow transition used to smooth jagged pixels."
+  },
+  {
     "title": "Godot · Spatial shaders",
     "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/spatial_shader.html",
     "terms": [8, 9, 13, 14, 39, 45, 53, 59, 60, 201],
@@ -672,6 +696,14 @@
     "guide": "Look at the character from gameplay distance. Which shapes and value groups still identify it?"
   },
   {
+    "title": "W3C · Relative luminance",
+    "url": "https://www.w3.org/TR/WCAG22/#dfn-relative-luminance",
+    "terms": [
+      244
+    ],
+    "guide": "Follow the conversion from sRGB to linear light before combining the channels. This is how the key exercise chooses its gray values."
+  },
+  {
     "title": "Microsoft · Visual contrast",
     "url": "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/102",
     "terms": [5, 17, 18, 19, 20, 164, 204, 244],
@@ -718,6 +750,14 @@
     "url": "https://dev.epicgames.com/documentation/unreal-engine/overview-of-niagara-effects-for-unreal-engine?lang=en-US",
     "terms": [166, 167, 168, 169, 170, 172, 173, 175, 184, 185, 187, 193, 211, 284],
     "guide": "Identify whether a property belongs to the whole effect, a single emitter or one particle."
+  },
+  {
+    "title": "Nikon · Chromatic aberration",
+    "url": "https://www.microscope.healthcare.nikon.com/resources/glossary/chromatic-aberration",
+    "terms": [
+      228
+    ],
+    "guide": "Compare a shift across the image with a change in focus along the optical axis. The lens grid models only the first."
   },
   {
     "title": "Epic Games · Post-process effects",
@@ -1256,6 +1296,14 @@
     "guide": "Follow the contributions of two clips during a transition and check which joints are affected."
   },
   {
+    "title": "Müller et al. · Position Based Dynamics",
+    "url": "https://matthias-research.github.io/pages/publications/posBasedDyn.pdf",
+    "terms": [
+      160
+    ],
+    "guide": "Follow the distance correction in Figure 2, then see how the cloth example gives stretching and bending separate rules."
+  },
+  {
     "title": "Blender · Cloth simulation examples",
     "url": "https://docs.blender.org/manual/en/4.2/physics/cloth/examples.html",
     "terms": [159, 160],
@@ -1684,6 +1732,14 @@
     "url": "https://developer.nvidia.com/gpugems/gpugems3/part-i-geometry/chapter-4-next-generation-speedtree-rendering",
     "terms": [66, 79],
     "guide": "Look at how distant foliage retains its broad silhouette as individual branches become less expensive."
+  },
+  {
+    "title": "Pixar RenderMan · Bourdonnement",
+    "url": "https://renderman.pixar.com/stories/bourdonnement",
+    "terms": [
+      4
+    ],
+    "guide": "Find the color script near the beginning of the production story. Read a whole row at thumbnail size, then look for the biggest change between adjacent pictures."
   },
   {
     "title": "Disney Animation · Visual Development",

@@ -265,26 +265,5 @@ export function geometry({ root, id, a, b }: Study) {
     root.rotation.set(0.22, 0.19, 0)
     return '2 shared parameters · 5 beacons'
   }
-  root.rotation.set(0.18, -0.16, 0)
-  root.scale.setScalar(0.79)
-  let freed = 0
-  for (let y = -2; y <= 2; y++)
-    for (let x = -5; x <= 5; x++) {
-      const index = (y + 2) * 11 + x + 5,
-        energy = Math.max(0, a * 0.059 - Math.hypot(x, y * 1.25) - 0.25)
-      const t = b / 20
-      const mesh = block(root, 0.42, 0.4, 0.32, 0.45 * x, 0.424 * y, 0, energy > 0 ? gold : steel)
-      if (energy > 0) {
-        freed++
-        mesh.position.add(
-          v(
-            x * 0.08 * t * energy,
-            Math.max(-1.28 - y * 0.424, (0.145 * y + 0.38) * energy * t - 2.1 * t * t),
-            t * energy * (0.22 + 0.18 * random(index)),
-          ),
-        )
-        mesh.rotation.set(t * energy, t * random(index) * 4, t * energy * 0.57)
-      }
-    }
-  return freed + ' released blocks · ' + (55 - freed) + ' intact blocks'
+  throw Error('Missing geometry study')
 }

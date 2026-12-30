@@ -141,22 +141,41 @@ export const motion: Plates = {
     (p) => Math.round(45 * p) + ' cm',
   ),
   160: pic(
-    'Pinned fabric',
-    'Gravity and wind',
-    'Even at zero wind, gravity pulls the middle below the gold pins. Turn up the wind and the free hem drifts farthest. This prescribed bend illustrates the constraints without solving fabric dynamics.',
-    (b, p) => {
-      const pos = (x: number, y: number) => [
-        53 + 16 * x + (b ? y * y * p : 0),
-        23 + 12 * y + (b ? 18 * sin((x * pi) / 8) + (4 * cos(y + x) * y) / 7 : 0),
-      ]
+    'Before the drop',
+    'After the drop',
+    'The top point is pinned. Gravity has pulled the two free points down by 4 cm. One pass fixes the upper link, then the lower link. Watch which length changes when the middle point moves.',
+    (after, p) => {
+      let middle = after ? 14 : 10,
+        bottom = after ? 24 : 20
+      for (let i = 0; i < Math.round(p * 8); i++) {
+        if (i % 2 === 0) middle = 10
+        else {
+          const share = (bottom - middle - 10) / 2
+          middle += share
+          bottom -= share
+        }
+      }
+      const point = (y: number) => 16 + 4.5 * y
+      const link = (a: number, b: number) => {
+        const c = b - a === 10 ? C : P
+        return (
+          line(86, point(a), 86, point(b), c, 5) + text(156, point((a + b) / 2) + 5, b - a + ' cm', W, 15)
+        )
+      }
       return (
-        loop(7, (j) => plot(9, (i) => pos(i, j), V)) +
-        loop(9, (i) => plot(7, (j) => pos(i, j), C, 1)) +
-        dot(53, 23, 5, O) +
-        dot(181, 23, 5, O)
+        line(44, 11, 128, 11, S, 4) +
+        loop(2, (i) => line(45, point(10 + i * 10), 74, point(10 + i * 10), W, 1.5)) +
+        link(0, middle) +
+        link(middle, bottom) +
+        dot(86, 16, 8, O) +
+        dot(86, point(middle), 7, W) +
+        dot(86, point(bottom), 7, W) +
+        text(157, 20, 'Pin', O, 13)
       )
     },
-    'Wind',
+    'Corrections',
+    (p) => Math.round(p * 8) + ' of 8',
+    0,
   ),
   161: pic(
     'Three guide curves',

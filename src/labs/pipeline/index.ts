@@ -113,8 +113,8 @@ export const lessons: Record<number, Lesson> = {
   248: lab(
     count('Depth slices', 1, 8, 4),
     pct('Light reach', 48),
-    'Follow the bright cells in the frustum as the sphere of influence grows or the slices become thinner.',
-    'An orthographic inspection of a perspective frustum tests one light against conservative cell bounds. The highlighted cells need that light on their list.',
+    'The camera looks to the right. Teal cells put the lamp on their list. The gold circle shows its reach. Look for a white dot outside the circle that still has to check the lamp.',
+    'This side view cuts through the lamp and one column of the camera view. The CPU tests the circle against every cell in the cut. Equal depth intervals keep the comparison simple. Light reach scales the radius from off to its maximum. The cells show which lights to test. No surface lighting or shadows are calculated.',
   ),
   250: lab(
     ['Ray angle', -29, 29, 9, '°'],
@@ -308,10 +308,13 @@ export const lessons: Record<number, Lesson> = {
     'Observe different surfaces respond together. The separate beacon cores share one intensity.',
     'The same two parameters drive several materials. The exercise models a shared collection through Three.js rather than an Unreal asset.',
   ),
-  288: lab(
-    pct('Impulse', 67),
-    stages,
-    'Scrub past impact and compare the pieces near the center with the intact border.',
-    'This Chaos concept scene releases blocks whose impulse exceeds a bond threshold. Analytic trajectories replace collision detection and a rigid-body solver.',
-  ),
+  288: {
+    ...lab(
+      count('Hit strength', 0, 100, 60),
+      count('Frame', 0, 20, 17),
+      'Replay the fall. Watch the two joints beside the gold sun. Do they open in the air or only after the stones reach the paving?',
+      'This Three.js model illustrates clustering in Chaos. A hit above 30 frees the plaque. Its joints break above 70. Landing adds 20 to an intact plaque. These scores are invented for the lesson. The fall, bounce and separation follow fixed paths. Unreal Engine and its collision solver do not run here.',
+    ),
+    cycle: { axis: 1, milliseconds: 3100, once: true },
+  },
 }

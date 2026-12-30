@@ -4,38 +4,38 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Global desaturation and the separate split-tone image comparison give different effects on lit and shaded stone. A moving sleeve tests consistency across a doorway.",
+      "reason": "Changing one lantern and warming all highlights lead to different outcomes for a distant curtain. The canal swatches lead into a courtyard flashback and a masking decision. The separate still and live grade operate at different stages.",
       "version": 1,
-      "fingerprint": "d595e84001d8b86858002b8fe274e21ed92b3bd91e9f6dd8712836ccf68cbdeb",
-      "reviewed": "2026-12-29"
+      "fingerprint": "37e49189137d10cacae9838cc21b7a9b68f2dedb5111a518fdd09c559ab2bd6b",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The right side turns the lit platform warm while shaded stone cools. At zero strength the seam is absent.",
+      "reason": "At full strength the still filter warmed bright stone and cooled the dark joints. At zero the grade disappeared. Checked the divider, keyboard, reset, enlarged view and narrow rendering. The filter uses the brightness of the finished image.",
       "version": 1,
-      "fingerprint": "e9d62657c5a06bf2c54ee727881b37de7f28cb0057e71a2bf687a625c8218322",
-      "reviewed": "2026-12-27"
+      "fingerprint": "60f66b7da99c7e55a273bc590be82284b721bb247db3d206dfe9bc990e39cfdb",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Post Process Effects and Color Grading guide place color controls alongside tone mapping and describe adjustments to specific tonal regions.",
+      "reason": "Epic lists global and tonal adjustments in Post Process Effects and explains the scene-referred linear stage in Color Grading and the Filmic Tonemapper. The two canal swatches illustrate a simplified tint rule outside that engine.",
       "version": 1,
-      "fingerprint": "9a86763248aaea231b30e3311f2a0c81f156a72bcde0e1bc76ca304381f2fb24",
-      "reviewed": "2026-12-29"
+      "fingerprint": "2114d6e4ea95dae5d6845a01496914532444932835002d7aaadd50b912e5f7cd",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The complementary grade connects the illuminated arch to its reflection while maintaining cooler shadows. Checked at 320 px on the ImageGen study.",
+      "reason": "The original dusk canal shows amber lamps, warm reflections and deep cyan under the bridge. The opening question and those three elements remain visible in the phone layout.",
       "version": 1,
-      "fingerprint": "eff5d5ad14507768b9bec31ca1c1d11c0bc93e6c5f82a78412f93412ecc41ec0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "63ca55b0332b48963a8a944b7558209ce4ef1d979839bda249d179e73377cf73",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
-      "reason": "At neutral warmth and unit saturation and contrast, Isolate went black. Setting warmth to −0.4 picked out the pale stones in the difference view and cooled them in Scene without changing their shadows or geometry.",
+      "reason": "The WebGL grade produced black in Isolate at neutral. At muted saturation and warmth −0.5 stone took a blue cast while Isolate emphasized the cloth and jewel. Checked both limits of warmth, saturation and contrast, split by keyboard and pointer, camera, expansion and both offline Studio links. Disabled WebGL displayed the canal instead of the live pass.",
       "version": 2,
-      "fingerprint": "54fb9e7b3fe1095e3629977070025b56dfda422c5aafb19f5f902000bb1a4b54",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a6341e9e21aaa78a4824a31736e7c11b0a8233211eef6c4f970b329b74edcd58",
+      "reviewed": "2026-12-30"
     },
     "evolution": {
       "status": "verified",
@@ -46,16 +46,23 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At neutral warmth and unit contrast the red cloth and green vines both lose color under reduced saturation. The stone keeps its shadow boundaries.",
+      "reason": "Changing only saturation from 1 to 0.2 faded the vines, cloth and jewel at the same time. The edge beneath the pedestal lip stayed put. Both answers explain why preserving the jewel would need a more selective adjustment.",
       "version": 1,
-      "fingerprint": "d2918503e72cd690bd774c93a4efe79de76277e40d015ffdb1e13d93cd9c62ab",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ccf2964d46f33f42894ab4cc22e2b4a6352685e6b84bece362084fa9bea11f24",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The muted palette is explained using pennant and leaf color against pale stone, isolating saturation from the other grading controls. Keyboard at 320 and 1440 px · Warmth -1 to 1, Saturation 0× to 2×, Contrast 0.5× to 2×.",
+      "reason": "Checked the two themes, reduced motion and keyboard operation on the article and in Studio. The 60% comparison and 89% diagram setting restored offline at 1500 and 320 px. Named picture features and the three swatch positions identify which region to follow.",
       "version": 1,
-      "fingerprint": "7d6d6b9f69c3aa12d993b80af493d780dd89015ba95f28f2edd63a567d4cb1de",
+      "fingerprint": "b84643bbbdce51ec4ad46837dcb4d89fb6a1004c2910e4d5704f51509ed7bfd9",
+      "reviewed": "2026-12-30"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At zero the two canals use the same three grays. At half and full strength both suns take on the same warmth. Only the second sky stays gray and its bridge turns blue. Tested both directions, enlarged swatches and saved phone layout.",
+      "version": 2,
+      "fingerprint": "fec1c699a725e74fc45faf444da8960ff59853e18f5108dc0f69262fa847415d",
       "reviewed": "2026-12-30"
     }
   }

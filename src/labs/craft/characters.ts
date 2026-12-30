@@ -184,23 +184,6 @@ export function characters({ root, id, a, b, sun }: Study) {
       [128 + 99 * u, 128 - 12 * u, 128 - 96 * u, 32 + 223 * v].map((n) => Math.round(n)).join(' / ')
     )
   }
-  if (id === 4) {
-    for (let i = 0; i < 3; i++) {
-      const g = nest(root, 2.07 * (i - 1), 0)
-      g.scale.set(0.98, 1.31, 1)
-      const t = i === 2 ? u : 0
-      const tint = (c: number, d: number) => (i === 1 ? mix(c, 0x030833, v * 0.94) : mix(c, d, t))
-      valley(
-        g,
-        tint(0x699feb, 0xffab5d),
-        tint(0x4165a1, 0xc35b4c),
-        tint(0x183e70, 0x712a55),
-        tint(0x96edff, 0xffffae),
-        tint(0xfffadc, 0xffefb5),
-      )
-    }
-    return 'Approach · Descent · Arrival'
-  }
   if (id === 6) {
     const g = nest(root)
     g.scale.set(3.2, 1.55, 1)

@@ -1,18 +1,6 @@
 import type { Study } from '../../worlds/primitives'
 import * as T from 'three'
-import {
-  gold,
-  snow,
-  v,
-  mesh,
-  sphere,
-  glow,
-  rand,
-  deg,
-  gpu,
-  plane,
-  texture,
-} from './kit'
+import { rand, gpu, texture } from './kit'
 
 const forest = /*glsl*/ `
  uniform sampler2D trees;
@@ -63,70 +51,6 @@ function treeMask() {
     1024,
     512,
   )
-}
-const ridges = /*glsl*/ `
- uniform float shift,tilt;
- varying vec3 p, terrainNormal;
- float cloud(vec2 q){
-  float d=100.;
-  d=min(d,length(q-vec2(-.43,.026))-.49);
-  d=min(d,length(q-vec2(.18,.15))-.63);
-  d=min(d,length(q-vec2(.77,-.01))-.28);
-  return 1.-smoothstep(-.07,.08,d);
- }
- void main(){
-  vec3 n=normalize(terrainNormal);
-  vec2 hit=p.xz+vec2(tan(tilt)*(1.02-p.y)-shift,0.);
-  float shadow=cloud(hit);
-  float lighting=max(0.,dot(n,normalize(vec3(tan(tilt),1.,0.))))*(1.-shadow*.94);
-  vec3 ground=mix(vec3(.13,.41,.42),vec3(.72,.79,.38),smoothstep(-.61,.14,p.y));
-  vec3 color=ground*lighting+vec3(.053,.169,.24);
-  gl_FragColor=vec4(color,1.);
- }`
-function cloudShade({ root, sun, a, b }: Study) {
-  const terrain = new T.PlaneGeometry(7.5, 6.8, 112, 104)
-  const height = (x: number, z: number) =>
-    -0.52 + 0.21 * Math.sin(x * 3 + z * 1.87) + 0.09 * Math.sin(z * 6.4 + x * 4)
-  const vertices = terrain.attributes.position
-  for (let i = 0; i < vertices.count; i++) {
-    const x = vertices.getX(i)
-    const z = -vertices.getY(i)
-    vertices.setXYZ(i, x, height(x, z), z)
-  }
-  terrain.computeVertexNormals()
-  const m = new T.ShaderMaterial({
-    uniforms: { shift: { value: a * 0.01 }, tilt: { value: b * deg } },
-    vertexShader: `
-   varying vec3 p, terrainNormal;
-   void main(){
-    p=position;
-    terrainNormal=normal;
-    gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);
-   }`,
-    fragmentShader: ridges,
-    side: T.DoubleSide,
-  })
-  const ground = mesh(root, terrain, v(0, -0.091, 0), m)
-  ground.rotation.x = 0.32
-  sun.position.set(Math.tan(b * deg), 1, 0).applyEuler(ground.rotation)
-  plane(root, v(0, 0, -3.1), 6.6, 3.3, glow(0x4077a3))
-  for (const [x, z, r] of [
-    [-0.43, 0.026, 0.49],
-    [0.18, 0.15, 0.63],
-    [0.77, -0.01, 0.28],
-  ]) {
-    const cloud = sphere(ground, v(a * 0.01 + x, 1.02, z), r, snow)
-    cloud.scale.y = 0.68
-  }
-  // Stop the blocked ray when it meets the hillside, even from a low camera angle.
-  const source = v(a * 0.01 + 0.18, 1.02, 0.15)
-  for (let j = 0; j < 20; j++) {
-    const drop = j * 0.1
-    const point = source.clone().add(v(-Math.tan(b * deg) * drop, -drop, 0))
-    if (point.y < height(point.x, point.z)) break
-    sphere(ground, point, 0.021, glow(gold))
-  }
-  return 'Flat-ground shift · ' + (-Math.tan(b * deg) * 1.54).toFixed(2) + ' m from cloud center'
 }
 const clouds = /*glsl*/ `
  precision highp sampler3D;
@@ -186,8 +110,6 @@ export function weather(s: Study) {
         gain: { value: s.b * 0.01 },
       })
       return '32 radial samples · ' + s.b + '% shaft gain'
-    case 210:
-      return cloudShade(s)
     default:
       return cloudLayer(s)
   }

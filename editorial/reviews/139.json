@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Connects the choice of cavity scale to cleaning wear and tests a filtered groove mask independently of base color.",
+      "reason": "A cloth passes over a brass flower. Chalk makes the five pits easy to see and can then be removed without erasing the selection. The chapter explains short rays, baking and why a dark occlusion map may need inverting before it can select red paste.",
       "version": 1,
-      "fingerprint": "7148dfe707538a04cf140f4ce0f94325ab892af6f8bac74833d163bf17e5d779",
-      "reviewed": "2026-12-27"
+      "fingerprint": "89ea70986c2812263501aae4e45cdea40a94897dc6c87cfdf81d4fb6bc48c5b6",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The mask follows all three chevrons from thin marks to broad channels. Widening the cuts adds white area only in the recessed regions, leaving flat material black.",
+      "reason": "Both cuts are 8 mm deep. At 1 mm reach neither registers. At 5 mm ten directions hit the 4 mm cut and none hit the wider one. The first pair hits the wide wall at 8.2 mm and six hit at 17 mm. Inspected enlargement and stacked readings.",
       "version": 2,
-      "fingerprint": "0132050c99d2fe7df9ef3d750091929f13bfd6cd1ec34ab3d69ac48d97fd321b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "979422b90be61f0b6ea508204c2886ddeacd63a4e44b990f8413ea05d6355258",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Cavity Maps section identifies short trace distances for fine recesses. Blender’s AO node describes localized weathering, and Render Baking covers storing the result.",
+      "reason": "Read the Cavity Maps subsection of Epic’s material guide for fine shadows and short AO traces. Blender’s Ambient Occlusion node explains distance and corner weathering. Render Baking describes the image target and AO pass. The 13 directions are a sectional illustration.",
       "version": 1,
-      "fingerprint": "6d56fe9e9897d4160691ce3b67ce49c995985ecb62b2b2857ad6ffc3641d2b3e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0cb9669f77e9579b12b2ca1860f00f5d240b2508caab7976c0c1bd6e54551dbb",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The engraved petals retain their clean raised faces and red recessed edges in the phone preview.",
+      "reason": "At phone scale, reddish residue traces the sides of five petals and the exposed brass remains reflective. The flower in the study reprises that detail with controllable chalk.",
       "version": 1,
-      "fingerprint": "c168b45a76dee7a98c2956494fa40d8349933f1a3084a9d9b4ce048fa3d98994",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e37de5899f523ce29320109a45d185ac0548490f18886a14d97ff884176bc8e4",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Widening the grooves from 3 to 18 px increases the white area in the mask. Only the selection is shown, so it remains clear where a later dust effect could be applied.",
+      "reason": "Changing width expands both the black and white selection and the cuts. Chalk changes only the brass view. Tried 0, 50 and 100%, keyboard rotation, enlargement, reset, and saved 2 mm with 80% chalk offline on both routes.",
       "version": 1,
-      "fingerprint": "c10df77349b17841de09976cdc82beb1ecf39dbdfbcf40b0fda9dc0545651eda",
-      "reviewed": "2026-12-27"
+      "fingerprint": "09ae3bc457763d3d330560d1e9554befcfad073e347640dfedbbdff840585cd2",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "Widening the grooves expanded the deposit on the ring and engraving. Removing dust exposed the same dark recesses while the center stud stayed clean. The local mask affects material appearance without casting distant shadows.",
+      "reason": "Checked the shader mask, the nominal width conversion on the circular groove, and the same mask in the chalk blend. Viewed 2, 16 and 25 mm cuts. The jewel and outer rim remain free of chalk. Relief is shaded on a plane. No occlusion ray bake is claimed.",
       "version": 2,
-      "fingerprint": "38487ebdbc691de64f5c1023f9349c50553e24302c202bfa51868da189ece219",
-      "reviewed": "2026-12-27"
+      "fingerprint": "cb6ac988b6f86145b3a3869216e12d809e740d852fde04abc35444863a9208f0",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 16 mm groove width the wavy recess and ring turn from dark to pale speckles while the central gold circle stays clean. Removing the procedural deposit preserves the engraving.",
+      "reason": "At fixed 16 mm cuts, five dots and five white loops matched the deposit. Compared the preset captures at full size. The mask stayed identical as chalk changed, including the unselected jewel. Tried both answers on replacing chalk with pigment.",
       "version": 1,
-      "fingerprint": "2255dd3132b6eb8d650e9909ae7924e7086cb8cb03efe319c7c9de2069f6001a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0632577369de99eb8a5207837ed79c17b71d43b03ac7c3d512ea39b934db769d",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The engraving stays 16 mm wide. The text distinguishes filling the cuts with dust from changing their shape. Keyboard at 320 and 1440 px · Groove width 2 mm to 25 mm, Dust deposit 0% to 100%.",
+      "reason": "Compared light and dark views with reduced motion and keyboard controls. At 320 and 390 px the mask stays next to the brass, each ray panel includes a count and settings restore offline. With WebGL disabled both routes showed the described chalk still.",
       "version": 1,
-      "fingerprint": "2a8dedcb4db83b9567fd73b43c10e8b10d461413bd2625333c7360ffb8d7b080",
+      "fingerprint": "4667a336c33a14a7c86631e08264bad0eb8c178031e1010230e8a19ad6a1fbd4",
       "reviewed": "2026-12-30"
     }
   }

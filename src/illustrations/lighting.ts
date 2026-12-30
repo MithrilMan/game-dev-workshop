@@ -680,21 +680,38 @@ export const lighting: Plates = {
   ),
   138: skyDirection,
   139: pic(
-    'Engraved surface',
-    'Cavity mask',
-    'Follow the grooves in the three chevrons. White selects the recesses for dust or darkening. As the grooves widen, the surrounding flat surface stays black in the mask.',
-    (b, p) =>
-      rect(22, 18, 196, 104, b ? B : S, 7) +
-      loop(3, (i) =>
-        group(
-          60 + i * 60,
-          70,
-          path('M-16 -23L16 0 -16 23', b ? W : D, 3 + 15 * p) +
-            (b ? '' : path('M-16 -23L16 0 -16 23', V, 1.2 + p)),
-        ),
-      ),
-    'Groove width',
-    (p) => Math.round(3 + 15 * p) + ' px',
+    '4 mm wide',
+    '16 mm wide',
+    'Both cuts are 8 mm deep. From the middle of each floor, check 13 directions. A dot marks a wall hit. A line without a dot ran out of reach or escaped through the opening. The count is a side view of the idea behind a short-range occlusion test.',
+    (wide, p) => {
+      const reach = 1 + Math.round(p * 160) * 0.1
+      const half = wide ? 8 : 2
+      const scale = 5.1
+      let hits = 0
+      const rays = loop(13, (i) => {
+        const angle = ((i - 6) * 13 * pi) / 180
+        const wall = half / Math.abs(sin(angle))
+        const hit = wall <= reach && wall * cos(angle) <= 8
+        if (hit) hits++
+        const len = (hit ? wall : reach) * scale
+        const x = 120 + len * sin(angle),
+          y = 100 - len * cos(angle)
+        return line(120, 100, x, y, hit ? O : C, 1.4) + (hit ? dot(x, y, 2.4, O) : '')
+      })
+      const gap = half * scale
+      return (
+        rect(4, 59.2, 116 - gap, 51, '#73462b', 0) +
+        rect(120 + gap, 59.2, 116 - gap, 51, '#73462b', 0) +
+        rect(4, 100, 232, 11, '#73462b', 0) +
+        path('M4 59.2H' + (120 - gap) + 'V100H' + (120 + gap) + 'V59.2H236', '#efb67a', 1.8) +
+        rays +
+        dot(120, 100, 3, W) +
+        text(120, 131, hits + ' of 13 hit a wall', W, 12)
+      )
+    },
+    'Reach',
+    (p) => (1 + Math.round(p * 160) * 0.1).toFixed(1) + ' mm',
+    25,
   ),
   140: pic(
     '1 · Store the first hit',

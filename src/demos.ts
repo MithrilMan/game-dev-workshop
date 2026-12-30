@@ -116,9 +116,9 @@ export const demos: Record<number, Demo> = {
   ),
   228: image(
     'Aberration',
-    'Check bright edges near the corners. The center barely changes.',
+    'Move the divider across the diamond on the far right pillar. Follow its dark outline and a patch of plain stone beside it as you increase Offset.',
     ['Offset', 0, 24, 10, ' px'],
-    'Red and blue samples move radially.',
+    'Offset sets the displacement in source pixels at the midpoint of a side. This filter reverses the order of the red and blue fringes from the grid. The shift grows toward the corners.',
   ),
   229: image(
     'Vignette',
@@ -134,9 +134,9 @@ export const demos: Record<number, Demo> = {
   ),
   233: image(
     'Graded',
-    'Compare the color of the lit and shaded stone.',
+    'Drag over the right pillar. The bright face of each block and the dark joint below it pick up opposite tints.',
     ['Strength', 0, 100, 82, '%'],
-    'Shadows shift toward blue, highlights toward orange.',
+    'The filter adds red and takes away blue above a brightness of 117 on a scale from 0 to 255. Below that value it does the reverse. It works on a finished picture.',
   ),
   235: image(
     'Exposure',
@@ -152,9 +152,9 @@ export const demos: Record<number, Demo> = {
   ),
   244: image(
     'Contrast',
-    'Watch the separation of pale stone from dark leaves.',
+    'Look for the thin veins and joints in the pale stone. At which setting are the brightest patches hardest to tell apart?',
     ['Contrast', -80, 80, 40, '%'],
-    'Each channel moves closer to or farther from middle gray.',
+    'Zero keeps the original picture. Each channel moves toward or away from 128 on a scale from 0 to 255. Values outside that range are clipped.',
   ),
   269: image(
     'Sharpen',

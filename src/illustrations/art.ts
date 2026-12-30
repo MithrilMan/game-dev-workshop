@@ -48,13 +48,6 @@ const guard = (reach: number, c = V) =>
   group(119 + 35 * reach, 71, rect(-2, -30, 4, 74, c) + solid('M-7 -26L0 -47 7 -26Z', c), 1, 13 * reach) +
   line(119, 79, 119 + 35 * reach, 73, c, 8)
 const gate = (x: number, y: number, c: string) => group(x, y, path('M-18 0V-35A18 18 0 0 1 18 -35V0', c, 8))
-const scene = (t: number) =>
-  rect(0, 0, 240, 140, hue(t, 35)) +
-  dot(161, 49, 22, hue(t + 30, 83)) +
-  hill(80, hue(t, 26)) +
-  hill(108, hue(t, 17), 2) +
-  tree(50, 129, 1.9, hue(t, 12)) +
-  tree(80, 113, 1, hue(t, 18))
 const crate = (c: string) =>
   rect(67, 21, 106, 98, c, 5) + path('M73 28H167V112H73ZM76 31L165 110M165 31L76 110', D, 6)
 const toonFace = dot(120, 70, 53, '#432d74') + oval(111, 61, 44, 43, V) + oval(96, 42, 19, 12, '#dac8ff')
@@ -76,12 +69,12 @@ const bevel = (w: number) =>
   solid('M38 115V45H' + (185 - w) + 'L185 ' + (45 + w) + 'V115Z', '#7460bf') +
   path('M38 45H' + (185 - w) + 'L185 ' + (45 + w) + 'V115', V, 4) +
   line(185 - w, 45, 185, 45 + w, O, 4)
-// Concentric contours sample the same stylized light ramp at two resolutions.
-const celRamp = (n: number) =>
-  loop(n, (i) => {
-    const k = i / n
-    return dot(120 - 23 * k, 70 - 24 * k, 53 - 41 * k, hue(256, 27 + (62 * i) / (n - 1)))
-  })
+// Front of a cylindrical bracer. Use the same light height, scale and
+// offset as the cel pass with two tones and no threshold shift.
+const lightOnCuff = (angle: number, x: number) =>
+  Math.max(0, 0.38 + 0.52 * cos(Math.asin(x) - (angle * pi) / 180))
+const copper = (t: number) =>
+  'rgb(' + [Math.round(92 + 158 * t), Math.round(43 + 141 * t), Math.round(47 + 29 * t)].join(',') + ')'
 export const art: Plates = {
   1: pic(
     'Guardian · square',
@@ -112,12 +105,36 @@ export const art: Plates = {
     (p) => Math.round(35 * p) + ' px',
   ),
   4: pic(
-    'Cold passage',
-    'Next story beat',
-    'The horizon and tree line stay fixed. A change of palette turns the same view into a new story beat.',
-    (b, p) => scene(b ? 224 + 170 * p : 224),
-    'Palette shift',
-    (p) => Math.round(170 * p) + '° hue',
+    'Light by the pine',
+    'Light at the switch',
+    'Walk up the hill in both versions. Which window can guide you to the switch? Look for the patch of light on the path too.',
+    (late, p) => {
+      const lit = p >= (late ? 0.8 : 0.2)
+      const x = 20 + 150 * p
+      return (
+        rect(0, 0, 240, 140, '#213963', 0) +
+        dot(100, 24, 16, '#ceeaff') +
+        solid('M0 64L45 80L116 39L196 79L240 50V140H0Z', '#3c5a8e') +
+        tree(50, 100, 1.32, '#182c4e') +
+        tree(232, 92, 1.24, '#182c4e') +
+        solid('M0 112L240 77V140H0Z', '#0c1e39') +
+        solid('M0 117L202 87L216 92L0 132Z', '#435781') +
+        solid('M161 92L168 42H201L211 85Z', '#112344') +
+        solid('M156 46L183 23L211 46Z', '#080f29') +
+        loop(4, (i) => group(183, 40, solid('M-1 0V-45H7V-14H1V0Z', '#090f27'), 1, 46 + i * 90)) +
+        rect(178, 61, 13, 16, lit ? '#ffde84' : '#070d26', 1) +
+        (lit ? glow(185, 69, 21, '#ffb22e') + solid('M178 88L191 86L171 99L122 106Z', '#f0af52') : '') +
+        path('M147 98V79L154 75', '#dce9ff', 2) +
+        dot(155, 74, 3, '#e6f4ff') +
+        actor(x, 121 - 0.155 * x, 0.58, '#67fbe9') +
+        rect(10, 8, 64, 19, '#101932', 4) +
+        text(42, 21, lit ? 'Light on' : 'Light off', W, 12)
+      )
+    },
+    'Walk to the mill',
+    (p) =>
+      Math.round(p * 100) + '% · ' + (p < 0.2 ? 'Before pine' : p < 0.8 ? 'First light on' : 'Both lights on'),
+    50,
   ),
   5: pic(
     'Equal emphasis',
@@ -188,12 +205,37 @@ export const art: Plates = {
     (p) => 7 + Math.round(30 * p) + ' lines',
   ),
   8: pic(
-    'Smooth gradient',
-    'Stepped lighting',
-    'Compare the same lighting gradient at two resolutions. With two tones a single hard line divides light from shadow. Each extra tone splits a band into smaller steps.',
-    (b, p) => celRamp(b ? 2 + Math.round(6 * p) : 64),
-    'Tone count',
-    (p) => String(2 + Math.round(6 * p)),
+    'Smooth shading',
+    'Two tones',
+    'Turn the lamp from 76° to 77°. The arrow points to the same spot on a curved arm guard. On the right, a value of 0.500 or more gets the light color. Watch the sample square below the guard.',
+    (stepped, p) => {
+      const angle = Math.round(p * 100)
+      const value = lightOnCuff(angle, 0)
+      const tone = (v: number) => (stepped ? Number(v >= 0.5) : v)
+      return (
+        solid('M112 6H128L120 17Z', W) +
+        loop(153, (i) => {
+          const x = (i - 76) / 76
+          const y = 20 + 10 * Math.sqrt(1 - x * x)
+          return rect(43.5 + i, y, 2.1, 60, copper(tone(lightOnCuff(angle, x))), 0)
+        }) +
+        loop(2, (i) => path('M44 ' + (20 + 60 * i) + 'a76 10 0 0 0 152 0', '#eeba72', 4)) +
+        dot(120, 58, 4, B, 1.6) +
+        dot(120, 58, 6, W, 1.2) +
+        rect(18, 103, 34, 27, W, 3) +
+        rect(20, 105, 30, 23, copper(tone(value)), 2) +
+        text(
+          142,
+          121,
+          stepped ? (value >= 0.5 ? 'Light tone' : 'Dark tone') : 'Input  ' + value.toFixed(3),
+          W,
+          14,
+        )
+      )
+    },
+    'Light angle',
+    (p) => Math.round(p * 100) + '°',
+    76,
   ),
   9: pic(
     'Round shading',

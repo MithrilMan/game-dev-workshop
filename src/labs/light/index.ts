@@ -280,9 +280,9 @@ export const lessons: Record<number, Lesson> = {
   ),
   139: study(
     ['Groove width', 2, 25, 9, ' mm'],
-    pct('Dust deposit', 69),
-    'Broaden the stamped grooves, then reduce the pale dust to reveal the dark recesses below. The outer silhouette never changes.',
-    'A short-range concavity mask comes from the same analytic field as the embossed design. It controls local shading and dust rather than distant shadows.',
+    pct('Chalk', 69),
+    'The white lines on the left select the cuts on the right. Widen them to see both views change. Now vary the amount of chalk. Which view stays exactly the same?',
+    'A shader draws the grooves and their selection from the same five-petal design on a flat surface. Each half represents 640 mm across. The width sets the nominal cut at the circular border. Shading suggests relief. This example applies a mask without tracing rays or simulating how powder settles.',
   ),
   141: study(
     ['First split', 12, 58, 27, ' m'],

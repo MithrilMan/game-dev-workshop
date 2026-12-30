@@ -1,3 +1,4 @@
+import { clusters } from './clusters'
 import * as T from 'three'
 import { block, type Study } from '../../worlds/primitives'
 export const cyan = 0x44ded9,
@@ -102,35 +103,7 @@ export function inspect({ root, id, a, b }: Study) {
     }
     return 'Normal buffer / Accumulated lights × ' + a
   }
-  if (id === 248) {
-    let active = 0
-    const radius = 0.23 + b * 0.012
-    for (let j = 0; j < a; j++) {
-      const start = j / a,
-        end = (j + 1) / a,
-        x = -2.7 + 5.4 * start,
-        w = 5.4 / a
-      const wide = 0.21 + 1.25 * end
-      for (let i = 0; i < 8; i++) {
-        const y = ((i - 4) * wide) / 4,
-          h = wide / 4
-        const hit =
-          Math.hypot(Math.max(0, x - 0.89, 0.89 - x - w), Math.max(0, y - 0.12, 0.12 - y - h)) <= radius
-        if (hit) active++
-        block(root, w - 0.02, h - 0.02, 0.055, x + w / 2, y + h / 2, 0, hit ? 0x087c89 : navy)
-      }
-    }
-    line(
-      root,
-      Array.from({ length: 49 }, (_, i) =>
-        v(0.89 + radius * Math.cos((i * Math.PI) / 24), 0.12 + radius * Math.sin((i * Math.PI) / 24), 0.1),
-      ),
-      gold,
-      0.022,
-    )
-    ball(root, v(0.89, 0.12, 0.1), 0.075, gold)
-    return active + ' of ' + 8 * a + ' cells include this light'
-  }
+  if (id === 248) return clusters(root, a, b)
   if (id === 250) {
     const mirrors = [
       [-1.42, 0.84, 0.54],

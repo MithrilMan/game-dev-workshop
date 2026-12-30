@@ -96,20 +96,6 @@ const triplanar = `
   return (x*w.x+y*w.y+z*w.z)*(.63+.37*dot(normalize(n),normalize(vec3(-.25,.84,.72))));
  }`
 
-const masks = `
- vec3 paint(vec2 uv){
-  vec2 p=uv-.5;
-  float r=length(p);
-  float size=b*.01;
-  vec3 packedMasks=vec3(
-   smoothstep(.001,.08,abs(r-.31)-size*.132),
-   step(abs(p.x+p.y+.07),.01+.39*size),
-   1.-step(.27*size+.032,length(fract(uv*3.)-.5))
-  );
-  float mask=a==1.?packedMasks.x:(a==2.?packedMasks.y:packedMasks.z);
-  return side==0.?packedMasks:vec3(mask);
- }`
-
 const layers =
   noise +
   `
@@ -265,7 +251,6 @@ export const paints: Record<number, string> = {
   42: brick,
   44: weave,
   45: triplanar,
-  46: masks,
   48: layers,
   49: grain,
   50: wax,

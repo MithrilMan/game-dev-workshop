@@ -1,10 +1,8 @@
 import * as T from 'three'
 import type { Study } from '../../worlds/primitives'
 import {
-  aqua,
   amber,
   gold,
-  ink,
   ocean,
   snow,
   violet,
@@ -15,7 +13,6 @@ import {
   ring,
   line,
   glow,
-  buffer,
   range,
   cos,
   sin,
@@ -25,76 +22,6 @@ import {
   group,
 } from './kit'
 
-function cloth({ root, a, b }: Study) {
-  const cols = 23,
-    rows = 14
-  const gap = 0.172
-  const n = cols * rows
-  const p = range(n).map((i) =>
-    v(((i % cols) - 11) * gap, 1.21 - Math.floor(i / cols) * gap, 0.06 * sin(i * 0.27)),
-  )
-  const previous = p.map((x) => x.clone())
-  const fixed = (i: number) => i === 0 || i === cols - 1 || i === 11
-  const faces: number[] = [],
-    edges: number[][] = []
-  for (let i = 0; i < n; i++) {
-    const right = i % cols < cols - 1,
-      down = i + cols < n
-    if (right) edges.push([i, i + 1, gap])
-    if (down) edges.push([i, i + cols, gap])
-    if (right && down) {
-      faces.push(i, i + cols, i + 1, i + 1, i + cols, i + cols + 1)
-      edges.push([i, i + cols + 1, gap * Math.SQRT2], [i + 1, i + cols, gap * Math.SQRT2])
-    }
-  }
-  const d = v()
-  for (let step = 0; step < 48; step++) {
-    for (let i = 0; i < n; i++) {
-      if (fixed(i)) continue
-      d.subVectors(p[i], previous[i])
-      previous[i].copy(p[i])
-      p[i].addScaledVector(d, 0.948)
-      p[i].y -= 0.003
-      p[i].x += a * 0.000043
-      p[i].z += 0.003 * sin(6 * p[i].x - step * 0.22) + a * 0.00002
-    }
-    for (let k = 0; k < b; k++) {
-      for (const [i, j, rest] of edges) {
-        d.subVectors(p[j], p[i])
-        const shift = (1 - rest / d.length()) * (fixed(i) || fixed(j) ? 1 : 0.5)
-        if (!fixed(i)) p[i].addScaledVector(d, shift)
-        if (!fixed(j)) p[j].addScaledVector(d, -shift)
-      }
-    }
-  }
-  stick(root, v(-2.51, 1.26), v(2.51, 1.26), 0.072, ocean)
-  for (const i of [0, 11, 22]) sphere(root, p[i], 0.105, gold)
-  const geo = buffer(p, faces)
-  const colors = p.flatMap((_, i) =>
-    new T.Color(
-      i % cols < 2 || i % cols >= cols - 2
-        ? amber
-        : (Math.floor(i / cols) + Math.floor((i % cols) / 3)) % 5 === 0
-          ? aqua
-          : 0x106b84,
-    ).toArray(),
-  )
-  geo.setAttribute('color', new T.Float32BufferAttribute(colors, 3))
-  mesh(
-    root,
-    geo,
-    v(),
-    new T.MeshStandardMaterial({ vertexColors: true, side: T.DoubleSide, roughness: 0.72 }),
-  )
-  mesh(
-    root,
-    geo,
-    v(0, 0, 0.005),
-    new T.MeshBasicMaterial({ wireframe: true, color: ink, opacity: 0.46, transparent: true }),
-  )
-  const error = Math.max(...edges.map(([i, j, r]) => Math.abs(p[i].distanceTo(p[j]) / r - 1)))
-  return '3 pinned points · peak stretch error ' + (100 * error).toFixed(1) + '%'
-}
 function hair({ root, a, b }: Study) {
   root.scale.setScalar(0.92)
   const guide = (x: number, t: number) =>
@@ -180,7 +107,6 @@ function cards({ root, a, b }: Study) {
   return '1 card → 7 cards · ' + a + ' strokes per texture'
 }
 export function fibres(study: Study) {
-  if (study.id === 160) return cloth(study)
   if (study.id === 161) return hair(study)
   return cards(study)
 }

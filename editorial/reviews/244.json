@@ -4,51 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The neutral setting is one in the live grayscale test and zero percent in the image filter. The moving pickup motivates shape and background cues when color fails.",
+      "reason": "A key falling from a dark step onto ice motivates hue and value. The example explains relative luminance, loss of a boundary after conversion, and the practical choice of an outline tested at game distance. The grayscale view has a stated limit.",
       "version": 1,
-      "fingerprint": "5c25b2c20884faff89efe4cf04f42fa21624f6cf075ab433351ecc0192660aeb",
-      "reviewed": "2026-12-29"
+      "fingerprint": "170d76c52ad7c24f9faafc28fa95d32e8346883f1f6ecd8630e86f2e313219be",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The flat low-contrast right half gives way to separated dark leaves and bright stone. The unchanged scene supports judging readability.",
+      "reason": "Tried the still lab at −80% and +80% and moved its divider by keyboard. The low end compressed the whole picture toward gray. At the high end separate bright areas on the pedestal merged. Verified reset, enlargement and narrow view.",
       "version": 1,
-      "fingerprint": "076d0bbd44ef3eff723667cca8960fbe6363f4c814db9bd4f84771830c5bfdb6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8926f9599cb8da5064f7e9024d7111a692d7a8624f38f8443180527c3a790b20",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Valve’s Value Patterning section links value contrast to focal regions. Xbox guideline 102 concerns foreground and background luminance, distinct from a visual grayscale check.",
+      "reason": "The W3C definition supplies the linear-light weights. Xbox 102 checks changing backgrounds. Valve describes value as a focal cue in the indexed guide. Local direct retrieval of Valve failed certificate validation, so the destination check uses the web index.",
       "version": 1,
-      "fingerprint": "0c7e46144c658f9a0ab559d49d08fdc6e21d5873a843c494c9801c3e88b6a5eb",
-      "reviewed": "2026-12-29"
+      "fingerprint": "f6aed3fb7ad9ec05187584905993a432c00c5b83c40543d28c98fc90b2a5f208",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The warm key is visible through both hue and value contrast. Its silhouette remains recognizable against the dark riser. Checked at 320 px on the ImageGen study.",
+      "reason": "The original staircase study shows the key teeth and loop against dark stone with bright blue crystals close by. Both backgrounds are recognizable at 320 px.",
       "version": 1,
-      "fingerprint": "d4c2a75a6afd6eea6dd4b1b3b8513e07e459f2dfc4eb257fc3a39ca50fcb3e66",
-      "reviewed": "2026-12-27"
+      "fingerprint": "031510206993ed92cce30de7913d25ff23cb4f2d26a29a0c52931284241f283e",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
-      "reason": "Removing saturation made the red pennant harder to distinguish against the leaves. Doubling contrast in grayscale deepened the dark creases and brightened the paving without restoring red as a cue. This separates color from lightness contrast.",
+      "reason": "Isolate was black at neutral settings and bright over the pennant when desaturated. Doubling contrast in gray deepened the folds without restoring red. Checked all three limits and reversals, pointer and keyboard split, orbit, zoom, two Studio URLs and disabled WebGL. This visual comparison measures no accessibility ratio.",
       "version": 2,
-      "fingerprint": "c561fd10b85098d5c06157e14d5d99f4197712961148896b0d8311c6dd368f87",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6bd5e3e6f2c4768705380f671de62164997cb6b596c25107e81450f53ff60b8e",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "Both views remove the pennant hue. Raising contrast makes leaf shadows much darker and the paving brighter without restoring a color cue.",
+      "reason": "At fixed warmth zero, contrast one and unchanged camera, moving saturation from one to zero hid part of the gap between the two red points. Stone joints survived. Both replies correspond to equal inputs staying equal under a later curve.",
       "version": 1,
-      "fingerprint": "ff0324b6feca170271d029ac5c1e2b89e7db6e848dc19a6643566f27f9b1e4ba",
-      "reviewed": "2026-12-29"
+      "fingerprint": "faadeed453ef228cc5cf92accbec1408bcbd83dba18d0c387ca693701c9ed85d",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At zero saturation the text explains the steeper curve separating values around middle gray and disclaims a measured contrast ratio. Keyboard at 320 and 1440 px · Warmth -1 to 1, Saturation 0× to 2×, Contrast 0.5× to 2×.",
+      "reason": "In dark and light themes with reduced motion the labeled backgrounds and explanation carry the distinction lost in grayscale. Keyboard controls, reset and the offline split with restored diagram worked at 1500 and 320 px. The still illustration and key comparison remained available without WebGL.",
       "version": 1,
-      "fingerprint": "196b99bb4f462fedd40332f819ca5eaf7e533de0e65610746ad19dae94b857f4",
+      "fingerprint": "5ae6ffa48cb861f256e8b321634bb07c110ad81d2aade528782a2a683a13580f",
+      "reviewed": "2026-12-30"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Compared both silhouettes at five settings, reversed the slider and inspected zoom and phone layout. At zero the SVG assigns gray 181 to both ice and gold while the stone gets 45. The loop vanishes on ice alone. Browser rasterization varies by a level along antialiased edges.",
+      "version": 2,
+      "fingerprint": "b27076d5ab0e6737390a77a44da77002652051b68b2dd25d1af7ed67a74a8e13",
       "reviewed": "2026-12-30"
     }
   }

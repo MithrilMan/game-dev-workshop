@@ -19,7 +19,7 @@ Already know the effect you want? Send your agent the lesson and tell it what to
 
 **294 entries across 26 topics** each have a live comparison, a question with feedback, an illustration and at least two references. Try [Audio & music](https://mithrilman.github.io/game-dev-workshop/topics/audio-music/) to compare ducking, voice limits, musical timing and layers. Or start with [Albedo](https://mithrilman.github.io/game-dev-workshop/terms/albedo/#playground). Move the lamp, watch the two color readings, then paint a shadow into the texture.
 
-The main examples include 234 focused Three.js studies, 50 lessons sharing 32 temple experiments, four drawn art studies, the material compass, one interactive storyboard and four Web Audio studies. Explore 278 visual breakdowns (270 adjustable), 23 effect labs and 347 sources.
+The main examples include 234 focused Three.js studies, 50 lessons sharing 32 temple experiments, four drawn art studies, the material compass, one interactive storyboard and four Web Audio studies. Explore 281 visual breakdowns (273 adjustable), 23 effect labs and 354 sources.
 
 ## Contribute
 

@@ -87,8 +87,8 @@ export const rigs: Record<number, Lesson> = {
   160: lab(
     ['Wind', -100, 100, 72, '%'],
     ['Constraint passes', 1, 12, 4, ''],
-    'Follow the free corner of the pennant. The gold pins stay fixed when the wind reverses. Fewer solver passes allow the grid to stretch.',
-    'A Verlet integration step advances gravity and gusts. Iterative structural and diagonal distance constraints hold the mesh together. Self-collision is omitted.',
+    'The arrows mark the starting height of the dot on the hem. Turn off the wind to see how far it falls. One row is the original height of a square.',
+    'Every setting starts with the same flat banner and runs 48 steps of damped Verlet integration. The pins stay put. Each pass corrects the lengths of horizontal, vertical and diagonal links. The percentage is the greatest excess over one link’s original length at the last step. Wind applies a sideways push and a ripple in depth. The model omits bending resistance and collisions.',
   ),
   161: lab(
     ['Comb', -100, 100, 52, '%'],
