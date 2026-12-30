@@ -75,15 +75,16 @@ export async function publishWorker(prefix: string, ids: number[]) {
   writeFileSync('dist' + pack, Buffer.concat(chunks))
   core.push(pack)
   const hash = createHash('sha256')
+  const files: Record<string, string> = {}
   let size = 0
   for (const file of core) {
     const data = readFileSync('dist' + file)
-    hash.update(data)
+    files[prefix + file] = createHash('sha256').update(data).digest('base64')
     size += data.length
   }
   const config = JSON.stringify({
     prefix,
-    files: core.map((f) => prefix + f),
+    files,
     pack: prefix + pack,
     pictures,
   })

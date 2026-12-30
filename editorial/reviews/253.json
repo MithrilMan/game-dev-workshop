@@ -46,10 +46,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "Raising near from 0.1 to 3 m revealed the sword in perspective depth while the linear side retained its contrast. The comparison distinguishes display scaling from clipping and depth rejection.",
+      "reason": "Moving the near plane brought the sword out of the pale perspective depth image. The stored-depth view preserved the silhouette. The paired display uses a distinct linear scale.",
       "version": 1,
-      "fingerprint": "71dafaf7979af8eb005d89bab287677f58f05a39a9ef779eb9b8e51cca1f403a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "feb07b0748927fafba75c02b3f7d18799e559b7522b1a10c924afcb561531701",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

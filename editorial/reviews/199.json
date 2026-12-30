@@ -53,10 +53,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "Overlapping masks shared 138 cells. Separating the scouts removed white overlap and dropping gold range to zero retained 162 cyan cells. Withdrawing one observer in the final room preserved the guard.",
+      "reason": "The overlapping masks shared 138 cells. Separating them removed the white overlap. Reducing gold range to zero retained 162 cyan cells.",
       "version": 1,
-      "fingerprint": "b5961852a0a53732cf0e674223d3bd10bf1027c6e9b1017b5d9c688de71020fe",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a99b850ecbf7a0989422cd4809b4ed64c96b789cf312fccf2318dbdfb761323f",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

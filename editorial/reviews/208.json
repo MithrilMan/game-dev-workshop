@@ -46,10 +46,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "At a fixed lamp angle the floor was bright in clear air. Adding dust made the cone visible while back wall transmission fell to 19 percent. The lesson separates the 28-step scattering model from the painted doorway.",
+      "reason": "Dust revealed the beam and reduced back-wall transmission from 100 to 19 percent. Turning the light shifted the beam and the dense preset transmitted 4 percent, still with 28 samples.",
       "version": 1,
-      "fingerprint": "9f60e6d579ff6d7b44bd39ab3f860b08891fca6f744e1257d8c92fae8bade4d5",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0c42229442b94206aceefff3e8aaff887d1754ef1193ccf61baa5bb6181c8303",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

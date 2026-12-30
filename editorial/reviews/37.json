@@ -53,10 +53,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "Both brass samples matched at 14 percent. At 88 percent the adjustable highlight spread across the dome while the reference panel reflection stayed narrow. Lighting and metalness remained fixed.",
+      "reason": "The rough preset spread the white reflection over the brass dome. The left highlight stayed narrow. Returning to matching roughness restored the same reflection on both badges.",
       "version": 1,
-      "fingerprint": "33d803d6f045265467c3ae610fd669b37ef5eed81e1935b3a7e43af226007377",
-      "reviewed": "2026-12-29"
+      "fingerprint": "e1d37d78f5c505b36b44a2c1e7f9a38a01f68bc137c9168f37e67c24ec59a3fb",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

@@ -53,10 +53,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "At hue 202 the unlit sample stayed #247EB2 as moving the light changed the lit sample from #5991B6 to #2B6489. Baking the shadow changed the unlit sample to #102E49. The lesson uses a dielectric color map, with no cel pass.",
+      "reason": "Offline, the unlit swatch held #247EB2 while the lit swatch moved from #5991B6 to #2B6489. Baking the shadow changed the unlit swatch to #102E49. The copied hue 360 setup survived a reload.",
       "version": 1,
-      "fingerprint": "734873eb923b030e1c2b7fea548135386ec70b9af214ea2da9e83c7f795a121d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "6e72ae383be653c42b001df26eb87e73ae1406ce4da4215fe651d41e87f937d4",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

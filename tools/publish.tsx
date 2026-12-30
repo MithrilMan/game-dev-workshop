@@ -1,12 +1,14 @@
+import { readings } from '../src/readings'
+import { hints } from './preload'
 import { publishWorker } from './offline'
 import { coverage } from '../src/coverage'
 import { readFileSync, writeFileSync, mkdirSync, copyFileSync } from 'node:fs'
 import { renderToString } from 'react-dom/server'
-import { App } from '../src/App'
+import { App, screen } from '../src/App'
 import { exportCatalog } from './metadata'
 import { plates, drawing } from '../src/illustrations'
 import assert from 'node:assert/strict'
-import { page, routes, savedPath, base as prefix, home, redirects, readings, entries } from '../src/catalog'
+import { page, routes, savedPath, base as prefix, home, redirects, entries } from '../src/catalog'
 import { demos } from '../src/demos'
 import { illustrated } from '../src/Diagram'
 
@@ -46,24 +48,38 @@ for (const [from, to] of Object.entries(redirects)) {
 }
 const shell = readFileSync('dist/index.html', 'utf8')
 const escape = (s: string) => s.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;')
-function lessons(items: typeof entries) {
-  const chapters = Object.fromEntries(items.map((t) => [t.id, t.chapters]))
+function lessons(items: typeof entries, comparison = false) {
+  const bodies = Object.fromEntries(
+    items.map(({ id, guide, limit, use, study, chapters }) => [
+      id,
+      comparison ? { guide, limit } : { guide, limit, use, study, chapters },
+    ]),
+  )
   return (
     '<script id="lessons" type="application/json">' +
-    JSON.stringify(chapters).replaceAll('<', '\\u003c') +
+    JSON.stringify(bodies).replaceAll('<', '\\u003c') +
     '</script>'
   )
 }
 const list = []
 for (const path of [...routes, '/404/']) {
-  const { item, title, description, learning, evolution, place } = page(path)
+  const current = page(path)
+  const { View, entry } = await screen(current)
+  const { item, title, description, learning, evolution, place } = current
   const canonical = origin + (item?.path ?? path)
   const name = escape(
     [title, item?.acronym ? '(' + item.acronym + ')' : ''].join(' ').trim() + ' · Game Dev Workshop',
   )
   const noindex = [savedPath, '/404/'].includes(path)
   const meta = [
-    item ? lessons([item]) : '',
+    item
+      ? lessons([item])
+      : current.comparison
+        ? lessons(
+            current.comparison.ids.map((id) => entries[id - 1]),
+            true,
+          )
+        : '',
     '<title>' + name + '</title>',
     '<meta name="description" content="' + escape(description) + '">',
     '<meta property="og:title" content="' + name + '">',
@@ -101,10 +117,11 @@ for (const path of [...routes, '/404/']) {
       : '',
   ].join('\n')
   const html = shell
+    .replace('</head>', () => hints(prefix, entry, place?.key) + '\n</head>')
     .replace('<title>Game Dev Workshop</title>', () => meta)
     .replace(
       '<div id="root"></div>',
-      () => '<div id="root">' + renderToString(<App path={path} />) + '</div>',
+      () => '<div id="root">' + renderToString(<App current={current} View={View} />) + '</div>',
     )
   if (path === '/404/') {
     writeFileSync('dist/404.html', html)

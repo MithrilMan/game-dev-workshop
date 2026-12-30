@@ -53,10 +53,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "At 999 ms the edge position had one millisecond left. At impact 148 cm counted inside but 149 cm was clear, despite sprite overlap. The lesson states the center-only test.",
+      "reason": "The first setup showed one millisecond remaining. At zero the adjacent positions changed from inside to clear while the sprite still touched the marker. The timing challenge also reported zero and clear.",
       "version": 1,
-      "fingerprint": "a95060c100ec9b1e688509eda18c7ce7dbd279dd6bd79ef1540f2afd353e8709",
-      "reviewed": "2026-12-29"
+      "fingerprint": "aeaf74ce9e8c6eb7c6e01c13e0ebd9bc0082e3e2ea496583326fc356db016b3a",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

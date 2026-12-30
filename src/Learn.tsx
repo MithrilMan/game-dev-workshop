@@ -1,5 +1,6 @@
+import { detailedStage } from './learn/lessons'
 import { Finale } from './learn/Finale'
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import {
   ArrowLeft,
   ArrowRight,
@@ -12,84 +13,11 @@ import {
   RotateCcw,
   SlidersHorizontal,
 } from 'lucide-react'
-import { base, preference, remember, term, type Page } from './catalog'
-import { paths, learningPath, type LearningPath } from './learning'
+import { base, term, type Page } from './catalog'
+import { learningPath, type LearningPath } from './learning'
 import { Decision, GuidedLab } from './learn/GuidedLab'
 
-function savedIds(course: LearningPath) {
-  const ids = new Set(
-    preference('path.' + course.slug)
-      .split(',')
-      .map(Number),
-  )
-  return course.stages.filter((s) => ids.has(s.id)).map((s) => s.id)
-}
-
-function useProgress(course: LearningPath) {
-  const [ids, set] = useState<number[]>([])
-  useEffect(() => {
-    function read() {
-      set(savedIds(course))
-    }
-    read()
-    window.addEventListener('pageshow', read)
-    window.addEventListener('storage', read)
-    return () => {
-      window.removeEventListener('pageshow', read)
-      window.removeEventListener('storage', read)
-    }
-  }, [course])
-  function save(next: number[]) {
-    const ok = remember('path.' + course.slug, next.join(','))
-    if (ok) set(next)
-    return ok
-  }
-  return { ids, save }
-}
-
-function PathCard({ course }: { course: LearningPath }) {
-  const { ids } = useProgress(course)
-  const count = course.stages.length
-  return (
-    <a className="courseCard" href={course.url}>
-      <img loading="lazy" src={base + '/studies/' + course.image + '.webp'} alt="" width="744" height="496" />
-      <div>
-        <small>
-          <Route />
-          {course.title}{' '}
-          <span>
-            {ids.length === count ? 'Complete' : ids.length ? ids.length + ' / ' + count : count + ' steps'}
-          </span>
-        </small>
-        <strong>
-          {course.question}
-          <ArrowRight />
-        </strong>
-      </div>
-    </a>
-  )
-}
-
-export function PathCards({ home = false }: { home?: boolean }) {
-  return (
-    <section className="courseShelf">
-      {home && (
-        <div className="shelfTitle">
-          <h2>Learning paths</h2>
-          <a href={learningPath}>
-            All paths <ArrowRight />
-          </a>
-        </div>
-      )}
-      <div className="courseCards">
-        {paths.map((course) => (
-          <PathCard key={course.slug} course={course} />
-        ))}
-      </div>
-    </section>
-  )
-}
-
+import { PathCards, useProgress, savedIds } from './PathCards'
 function Course({
   course,
   index,
@@ -100,7 +28,7 @@ function Course({
   notify: (msg: string) => void
 }) {
   const { ids, save } = useProgress(course)
-  const { stages } = course
+  const stages = course.stages.map(detailedStage)
   const stage = stages[index]
   const next = stages[index + 1]
   const remaining = stages.find((s) => !ids.includes(s.id))

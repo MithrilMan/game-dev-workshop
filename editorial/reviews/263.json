@@ -46,10 +46,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "The stripe stayed stepped with zero history or one jitter phase. Twelve phases at 90 percent softened the right edge while the reference held. The checkpoint asks why unseen background cannot reuse fence history.",
+      "reason": "With no history or just one phase the stripe stayed stepped. Twelve phases and 90 percent history softened the right edge while the reference kept its steps.",
       "version": 1,
-      "fingerprint": "677d8b22355d9fbe4f88d5d19ed052e41ce8d34a8a3d0a6d4fca719c529c313b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "e38f3359f9edb23eac5262b7ec957b5d8536739825e2cc63b49df6dcf6175bb9",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

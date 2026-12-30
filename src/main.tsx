@@ -1,6 +1,6 @@
 import { createRoot, hydrateRoot } from 'react-dom/client'
-import { App } from './App'
-import { routes, base, redirects, page } from './catalog'
+import { App, screen } from './App'
+import { routes, base, redirects, page, term } from './catalog'
 import './styles.css'
 import './discover.css'
 import './temple/studio.css'
@@ -17,12 +17,21 @@ import './evolution/evolution.css'
 const root = document.getElementById('root')!
 const pathname = location.pathname.replace(/index\.html$/, '').replace(/\/?$/, '/')
 const path = redirects[pathname] ?? pathname
-const { item } = page(path)
+const current = page(path)
+const { item, comparison } = current
 const lessons = document.getElementById('lessons')
-if (item && lessons?.textContent) item.chapters = JSON.parse(lessons.textContent)[item.id] ?? []
-const app = <App path={path} />
-if (root.hasChildNodes() && routes.includes(pathname)) hydrateRoot(root, app)
-else createRoot(root).render(app)
+if ((item || comparison) && lessons?.textContent) {
+  const bodies = JSON.parse(lessons.textContent)
+  const visible = item ? [item] : (comparison?.ids.map(term) ?? [])
+  for (const entry of visible) Object.assign(entry, bodies[entry.id])
+}
+async function start() {
+  const { View } = await screen(current)
+  const app = <App current={current} View={View} />
+  if (root.hasChildNodes() && routes.includes(pathname)) hydrateRoot(root, app)
+  else createRoot(root).render(app)
+}
+void start()
 if (import.meta.env.PROD && 'serviceWorker' in navigator) {
   window.addEventListener('load', async () => {
     const sw = navigator.serviceWorker

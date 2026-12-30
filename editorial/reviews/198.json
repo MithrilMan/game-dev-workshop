@@ -53,10 +53,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "With aligned markers the low horizontal line hit masonry and showed a red cross. Raising both eyes cleared it. The bridge question distinguishes lost vertical openings from insufficient sampling.",
+      "reason": "The low line stopped with a red cross at the masonry. Raising the endpoints cleared the obstruction at the same horizontal positions.",
       "version": 1,
-      "fingerprint": "9d2a2634e73d333a91ed62569134af9a6c8d9ef4745b15a1950459998819bd3f",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1c8b421f6b0fb8086b3932ad2478b5f985a1d012ed0ead1480a1f937d3b1d6ac",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

@@ -39,10 +39,10 @@
     },
     "accessibility": {
       "status": "verified",
-      "reason": "With reduced motion at 320 and 1440 px, keyboard input reached one and three pairs and both ends of separation and diagram spacing. The second setup reported six pods, two wings and one canopy. Offlining and reopening retained manual settings.",
+      "reason": "With reduced motion offline at 320 and 1440 px, keyboard adjustments covered one to three pairs and 0 to 100 separation. The preset reported six pods, two wings and one canopy. The link restored the setup after reload.",
       "version": 1,
-      "fingerprint": "ba0fb39afadd5eb8583254e103830bb869f868a65611b7347d21744fe892c163",
-      "reviewed": "2026-12-29"
+      "fingerprint": "6285fa258f44618094ef2b469fe0233492ec3fa55965120e79a3ec4fc8cacc58",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",

@@ -46,10 +46,10 @@
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At 320 and 1440 px both shift and the illustrated alpha reached 0 and 100 by keyboard. The second setup reported a 4× GPU resolve with gold pixel alpha 0.94. The readout and answer feedback remained available offline under reduced motion.",
+      "reason": "At both phone and desktop widths the keyboard reached both ends of the shift and alpha ranges. The GPU resolve readout identified 4× MSAA and gold pixel alpha 0.94. The copied setup reopened offline.",
       "version": 1,
-      "fingerprint": "a30b617aec708f7cb23a316da99ab8642fcdc39ae01435ea412a54253a2abbdc",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d3de7f5fd352c21aba19dd678ac2c26807449b1c4f7a0ded98c59d898242839f",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

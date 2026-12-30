@@ -39,10 +39,10 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Both widths supported keyboard adjustment of metal weight, roughness and panels. The second setup reported room light plus emission. Spoken comparison of the dark guard and self-lit gem remains unchecked.",
+      "reason": "Keyboard adjustments covered metalness 0 to 1, roughness 0.03 to 1 and panels 0 to 2 offline at both widths. Room light plus emission was available. Spoken identification of the self-lit gem against the dark guard remains unchecked.",
       "version": 1,
-      "fingerprint": "2908475ef6a387a2dd315bb8a90a3a37e3c5e5ff0548787ca297683e2a809d10",
-      "reviewed": "2026-12-29"
+      "fingerprint": "03bb7df9f30be63811b6628208aab20ff926013cc1288a4cf50284d92022b3b8",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
@@ -60,10 +60,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "The two compass badges matched at zero metalness. At full metal the adjustable gold darkened between reflections while the reference retained its diffuse color. The shield separates bare brass from a painted surface.",
+      "reason": "At zero metalness the two compasses matched. The full metal preset darkened the gold between reflections on the right, with the painted reference unchanged.",
       "version": 1,
-      "fingerprint": "d68f174194be200707f9388589721b509fd9abc08ae2212b94c4350cdc6e6fef",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0eb72db9b9d4391483cebae37d57678dcd00e498c12cc8ca0788687bf1558abf",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

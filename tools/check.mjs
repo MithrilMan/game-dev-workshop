@@ -85,7 +85,8 @@ for (const { path } of [
       html.match(/<script id="lessons" type="application\/json">([^<]+)<\/script>/)?.[1] ?? '{}',
     )
     assert.deepEqual(Object.keys(lessons), [String(data.id)], path)
-    assert.deepEqual(lessons[data.id], data.sections, path)
+    const { guide, limit, use, study } = entries[data.id - 1]
+    assert.deepEqual(lessons[data.id], { guide, limit, use, study, chapters: data.sections }, path)
     for (const related of data.related) {
       const target = entries[related.id - 1]
       assert.equal(related.title, target.title)

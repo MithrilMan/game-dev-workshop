@@ -39,10 +39,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "At a cutoff of 0.54 a wider rim increased gold on surviving areas while the same dark noise patches stayed open. At 1 the right object vanished. No mesh was displaced.",
+      "reason": "At 0.54 the wider gold rim retained the same holes on the right sphere. At 1 the sphere disappeared while the noise reference stayed visible.",
       "version": 1,
-      "fingerprint": "63c1b0e47dc48fbed1d738622e4b6d011940f67a0d92eb165dc251a768a31fd6",
-      "reviewed": "2026-12-29"
+      "fingerprint": "e6bee0f8a9317805ff5d7e4829e1712ff35b41c38b798eadda6c086b89579e00",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

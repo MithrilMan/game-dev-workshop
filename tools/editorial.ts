@@ -1,6 +1,8 @@
+import { readings } from '../src/readings'
+import { sceneAssets } from './scene-assets'
 import { exercises } from '../src/practice/catalog'
 import { special } from '../src/practice/modes'
-import { lessonFor } from '../src/learn/lessons'
+import { lessonFor, detailedStage } from '../src/learn/lessons'
 import { paths } from '../src/learning'
 import { samples } from '../src/learn/samples'
 import { gallery, locationFor } from '../src/evolution/scenes'
@@ -10,7 +12,7 @@ import { scenes } from '../src/worlds/lessons'
 import { createHash } from 'node:crypto'
 import { existsSync, readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs'
 import assert from 'node:assert/strict'
-import { entries, base, readings, groups, video, type Term } from '../src/catalog'
+import { entries, base, groups, video, type Term } from '../src/catalog'
 import { coverage } from '../src/coverage'
 import { drawing, plates } from '../src/illustrations'
 import { demos } from '../src/demos'
@@ -60,16 +62,7 @@ const evolutionCode = new Map(
     const frames = Array.from({ length: place.layers.length + 1 }, (_, i) =>
       sha(readFileSync('public' + place.frame(i).slice(base.length))),
     )
-    const files: Record<string, string[]> = {
-      dragon: ['wyrm.glb', 'dragon.webp', 'terrain.webp'],
-      tactical: ['guard.glb', 'terrain.webp'],
-      forest: ['owl.glb', 'terrain.webp', 'realms.webp'],
-      temple: ['lion.glb', 'terrain.webp', 'realms.webp'],
-      harbor: ['launch.glb', 'shops.webp'],
-      neon: ['coupe.glb', 'shops.webp', 'signs.webp'],
-      coast: ['sail.glb', 'coast.webp'],
-    }
-    const scenery = (files[place.key] ?? []).map((name) => sha(readFileSync('public/scenery/' + name)))
+    const scenery = sceneAssets[place.key].map((name) => sha(readFileSync('public/scenery/' + name)))
     return [
       place.key,
       sha([sources, place.layers, place.shots, place.selected, place.loop ?? false, frames, scenery]),
@@ -120,6 +113,8 @@ const modules = {
 }
 const articleCode = scriptDigest(
   'App.tsx',
+  'Article.tsx',
+  'Listing.tsx',
   'Navigation.tsx',
   'header.css',
   'styles.css',
@@ -131,6 +126,7 @@ const articleCode = scriptDigest(
 )
 const pathCode = scriptDigest(
   'Learn.tsx',
+  'PathCards.tsx',
   'learn.css',
   'learn/workshop.css',
   'learn/Finale.tsx',
@@ -150,6 +146,7 @@ function pathDigest(id: number) {
   return paths.flatMap(({ stages, ...course }) =>
     stages
       .filter((s) => s.id === id)
+      .map(detailedStage)
       .map(({ url, ...stage }) => [
         { ...course, url: course.slug },
         stages.map((s) => s.id),

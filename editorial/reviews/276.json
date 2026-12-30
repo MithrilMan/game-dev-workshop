@@ -46,10 +46,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "The minimum slit kept a single beacon. Leaning changed which one. Opening the gate at that observer position kept nine. The checkpoint addresses partial overlap rather than center rejection.",
+      "reason": "One beacon remained visible through the slit. Leaning changed which one. Opening the gate revealed nine and left two occluded.",
       "version": 1,
-      "fingerprint": "e09c515a75ccb17fcf882edc071a1b104966ba82ff8cc8bd50ca2998f22bad7a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "be21298369ffb48a73e7380d39aa829ce92cd132335d1b6221df533329350a4d",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

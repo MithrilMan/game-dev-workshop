@@ -32,10 +32,10 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Repeated keyboard limits at 320 and 1440 px with reduced motion. Birth rate reached 400, lifetime reached five seconds and wind reversed. The emission-only view reopened offline. Spoken feedback on particle distribution remains unchecked.",
+      "reason": "In the offline emission view the keyboard reached 0 and 400 births, lifetimes of 0.5 and 5 seconds and wind of −2 and 2 at both widths. Nonvisual interpretation of the spray distribution remains open.",
       "version": 1,
-      "fingerprint": "26904f0d791bcb0524035ff2ea31450f8c989d9d73d7580c79bebc4055dc0292",
-      "reviewed": "2026-12-29"
+      "fingerprint": "8558c34168d5c5cfbbb61498aff2247a059796f3590410032d1bd645227579aa",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
@@ -53,10 +53,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "In the isolated plume 120 births per second for four seconds extended farther downwind than 240 for two despite equal nominal population. Zero births removed the glow. The final timeline treats a burst separately.",
+      "reason": "With emission isolated, the longer lifetime stretched the plume further downwind despite equal nominal population. Zero births cleared the spray.",
       "version": 1,
-      "fingerprint": "5023815ab79c9e196ab86c140ac0057481e9db9ce2f0a57884b02e60ca154e53",
-      "reviewed": "2026-12-29"
+      "fingerprint": "b860a177930bf559ca59fd2867433a92bd97a71ba1dbc0bff0cfcb5137f0190d",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

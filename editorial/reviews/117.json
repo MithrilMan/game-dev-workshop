@@ -53,10 +53,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "Removing the sun left blue fill on stone. At fixed fill the isolated signal shifted across the plinth when azimuth changed. The doorway sketch treats bounce and dust as authored dependencies on that sun.",
+      "reason": "Disabling direct light left the blue fill. Changing azimuth moved the bright face of the plinth in the isolated contribution, with the same sword position.",
       "version": 1,
-      "fingerprint": "6c06854e55d35ab5ad42db66941c4ba20405fae0f473be0b95b48134863488c0",
-      "reviewed": "2026-12-29"
+      "fingerprint": "210ee04499c2ade4a4319587f88a93453dbc7deeec7ecd2630f97815acf81eae",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

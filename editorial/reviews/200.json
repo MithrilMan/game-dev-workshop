@@ -46,10 +46,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "At runner X zero the central pier changed from opaque to 15 percent per face. At 58 cm the center cleared and opacity reset although a shoulder remained covered. Camera fading does not grant sight.",
+      "reason": "At center the pier faded from opaque to 15 percent per face. The offset preset cleared the center ray and restored opaque piers despite the shoulder overlap.",
       "version": 1,
-      "fingerprint": "9b9e709182a48c09d508e36354bab73a5ffd00579e52e2526fc2c2731f9f0ac6",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1179c52d368a659690e950c340a642a1064fb8e37051f632dcbc288e63ec4fb8",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

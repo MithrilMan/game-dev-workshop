@@ -1,6 +1,7 @@
+import { readings } from '../src/readings'
 import { articleHash, articleTemple, special } from '../src/practice/modes'
 import { exercises } from '../src/practice/catalog'
-import { lessonFor } from '../src/learn/lessons'
+import { lessonFor, detailedStage } from '../src/learn/lessons'
 import { samples } from '../src/learn/samples'
 import { presetHash } from '../src/learn/presets'
 import type { Lesson } from '../src/learn/curriculum'
@@ -14,7 +15,7 @@ import { guidance } from '../src/temple/guidance'
 import { scenes } from '../src/worlds/lessons'
 import { coverage } from '../src/coverage'
 import { mkdirSync, writeFileSync } from 'node:fs'
-import { entries, groups, repo, video, readings, base, agentsPath, termJSON, type Term } from '../src/catalog'
+import { entries, groups, repo, video, base, agentsPath, termJSON, type Term } from '../src/catalog'
 import { plates } from '../src/illustrations'
 import { demos } from '../src/demos'
 import { surfaces } from '../src/surfaces'
@@ -275,7 +276,7 @@ export function exportCatalog(origin: string) {
         ...course,
         url: origin + course.url,
         image: site + '/studies/' + course.image + '.webp',
-        stages: course.stages.map(({ cues, ...stage }) => ({
+        stages: course.stages.map(detailedStage).map(({ cues, ...stage }) => ({
           ...stage,
           experiment: experimentData({ id: stage.id, cues }, origin + stage.url),
           url: origin + stage.url,

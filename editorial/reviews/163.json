@@ -46,10 +46,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "At frame 8 the loaded hand moved behind the head. Release remained at 13 and the ball followed the same arc. The exercise distinguishes stronger anticipation from extra reaction time.",
+      "reason": "At frame 8 the second wind-up pulled the hand farther back. Release remained at 13, with the ball following the marked trajectory at 18.",
       "version": 1,
-      "fingerprint": "8c8253fba0866c2d610fe81f7133c2ce4eb1e4e61cfa9bdcff33d4f633cc5f0d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "95e7333756152334fc9b7eca8c9f403bc69a0e9e879c948c59631360b5c294f0",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

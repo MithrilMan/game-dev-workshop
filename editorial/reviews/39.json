@@ -53,10 +53,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "At fixed light the blue face gained a relief pattern when normal strength rose. At 68 degrees the two outer profiles still matched. The shield challenge distinguishes a real edge chip from a change in shading.",
+      "reason": "The blue face gained a relief pattern without moving its outer edge. At the oblique preset both profiles still aligned, unlike a change to the mesh.",
       "version": 1,
-      "fingerprint": "7921ab76ff754170f9ff99aa6555bf4ffe41da111af93a934f268f312fe038e2",
-      "reviewed": "2026-12-29"
+      "fingerprint": "109acabf5f4b3f0c60ddb6dfac58ff38ef9d2eb62f968500efb3dc917231eaf8",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

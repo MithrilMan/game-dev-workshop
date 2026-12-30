@@ -1,5 +1,5 @@
 import { EvolutionFeature } from './evolution/Evolution'
-import { PathCards } from './Learn'
+import { PathCards } from './PathCards'
 import { useState, type CSSProperties } from 'react'
 import { ArrowRight, ArrowUpRight, Compass, Scan, Search, Sparkles, Plus, Layers3 } from 'lucide-react'
 import { base, entries, studioPath, labsPath, term, repo } from './catalog'

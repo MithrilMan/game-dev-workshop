@@ -46,10 +46,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "24 and 360 candidates gave 21 and 306 trees with two batches in each case. Turning the view kept the count. The challenge changes draw counts separately from submitted triangles.",
+      "reason": "The two forest densities showed 21 and 306 trees. Both used two batches and turning the denser view kept the count. The two batches separate trunks from crowns.",
       "version": 1,
-      "fingerprint": "1cc932d1845c02c0cf1cc70a55e51a309463b27cd7fb3727c83704fd69d9c301",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a0800ba99eadbfe95f7b692d1a082102d5deea64e4595d8846331c383d66da0b",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

@@ -32,10 +32,10 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Keyboard adjustment reached the extremes of scout position, radius and eye height at both widths. The smaller radius preset reported visibility and memory. Nonvisual distinction between current and remembered cells remains unchecked.",
+      "reason": "Visibility and memory reopened offline. At both widths the keyboard covered observer X from −5 to 5, radius from 1 to 14 and eye height from 0.35 to 7. Spoken distinction between remembered and currently visible ground remains unchecked.",
       "version": 1,
-      "fingerprint": "8f771186d48e8b70f04bef649a4bb2b7315daf8720f114dae3b29967930b2487",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0bd259948749f912e92da91da09f41e87a6efaef17e82031661db76bb5907c5d",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
@@ -53,10 +53,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "Moving the small footprint away left only the fixed gray survey. The separate doorway board actually retained a discovered room after retreat and removed current guard information. Fading the pier did not reveal the guard.",
+      "reason": "Moving the observer left gray surveyed ground behind. The visibility-only preset removed it without revealing the guard beyond cover. The survey is fixed.",
       "version": 1,
-      "fingerprint": "cbf97fd750cccd5e94a9f87bf4313b0a4aa335beb720124bd0aa0f83967e7809",
-      "reviewed": "2026-12-29"
+      "fingerprint": "bc6bf8cc95c4dd072900a29a715913c05be00f2c45f4a0d55aa2edd53e55b48a",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

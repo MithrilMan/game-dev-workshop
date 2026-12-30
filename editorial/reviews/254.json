@@ -46,10 +46,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "At 27 degrees the same gear tooth remained registered through paint, normal, gray depth and lit views. The lesson identifies the four redraws as channel demonstrations, not simultaneous buffer writes.",
+      "reason": "The same rotated tooth remained aligned through base color, view normals, depth and shaded output. Each channel was displayed as a separate redraw.",
       "version": 1,
-      "fingerprint": "85a01a44dba48bca73c892a70dbbe27eac38bf178a1069210c2550682bdec626",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0f1e62764f91b3fa11ea92ed7ad21596680d6f2340e2f741852085eb24bac649",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

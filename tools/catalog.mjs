@@ -103,6 +103,7 @@ const groups = topics.map(({ name, legacy, terms }, group) => {
       related,
       path: base + path,
       search,
+      hasStudy: Boolean(studies[id]),
       study: studies[id] || '',
       chapters: chapters(slug(title)),
     }

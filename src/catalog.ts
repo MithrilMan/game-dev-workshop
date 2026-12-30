@@ -2,7 +2,6 @@ import { galleryPath, gallery } from './evolution/scenes'
 import { learningPath, learningPages, learnPage } from './learning'
 import { comparisons, comparisonPath } from './comparisons'
 import data from './generated.json'
-import sources from '../content/sources.json'
 
 export const { groups, entries, base, siteOrigin } = data
 export const repo = 'https://github.com/MithrilMan/game-dev-workshop'
@@ -143,7 +142,6 @@ export function search(input: string) {
     .map(({ t }) => t)
 }
 
-export const readings = (t: Term) => sources.filter((s) => s.terms.includes(t.id))
 export const video: Record<number, [string, string, string]> = {
   112: ['4P97Za7jHig', 'Easy Ambient Occlusion in Blender', 'Sina Sinaie'],
   219: ['5M8lkcSaVng', 'Cinematic Depth of Field · Tips & Tricks', 'Unreal Engine'],

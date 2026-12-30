@@ -46,10 +46,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "With yaw fixed at zero the narrow gate kept 7 of 39 bounds and the wide gate kept 27. The side-plane slice has no wall test. The lamp challenge separately hides the bulb without removing light.",
+      "reason": "The narrow gate retained 7 of 39 bounds and the wider gate retained 27. Yaw shifted the accepted set to 18. The slice tests side planes only.",
       "version": 1,
-      "fingerprint": "4764e3505b31cc3c63c700e4cc3227508ca550c81ea519da2fd587e310487608",
-      "reviewed": "2026-12-29"
+      "fingerprint": "e7f4b106dc4fdc32ac137a020c32240841a1b2bbbb9f01f5b55d26f492469bc0",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

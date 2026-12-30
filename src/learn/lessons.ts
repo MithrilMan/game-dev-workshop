@@ -1,3 +1,4 @@
+import type { LearningPath } from '../learning'
 import sources from '../../content/sources.json'
 import { frame } from './frame'
 import { light } from './light'
@@ -50,4 +51,10 @@ export function lessonFor(id: number) {
   const source = sources.find((s) => s.url === reading[id] && s.terms.includes(id))
   if (matches.length !== 1 || !source) throw Error('Missing or ambiguous Learn activity or reading for ' + id)
   return { ...matches[0], reading: { title: source.title, url: source.url } }
+}
+
+// The header and home page only need the outline. Resolve activities and
+// their full bibliography when a course or the static publisher needs them.
+export function detailedStage({ url, ...stage }: LearningPath['stages'][number]) {
+  return { ...stage, ...lessonFor(stage.id), url }
 }

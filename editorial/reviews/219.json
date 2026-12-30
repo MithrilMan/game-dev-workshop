@@ -39,10 +39,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "With the same 37 degree field of view, opening the aperture softened the distant stones while the sword stayed sharp. Moving focus to 17 m blurred the blade instead. The single-depth gather can bleed at its edges.",
+      "reason": "Opening the aperture softened the distant stones while keeping the sword sharp. Moving focus to the distance softened the blade instead. This is a single-depth gather.",
       "version": 1,
-      "fingerprint": "551191b897bb70e268d47ffa298ee7d4414f264f06ed87fdcce77d43273cd7eb",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1bb4b6698c6f9cce0c59e4ec1d475d00eea4f3d0107f39c1718fc3afa9f280da",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

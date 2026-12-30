@@ -53,10 +53,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "For a 156 degree sweep three samples produced two 78 degree chords and four triangles. At 29 samples the outside edge followed the arc with 56 triangles. The path is continuous and independent of collision.",
+      "reason": "Across the wide sweep the coarse fan used four triangles and 78 degrees per step. The fine fan followed the same arc with 56 triangles and 5.6 degrees per step.",
       "version": 1,
-      "fingerprint": "500ab5bdc64584757ce26bca2ed6658aa327dc0aacf32605c5bd481cad6da594",
-      "reviewed": "2026-12-29"
+      "fingerprint": "74a6974226097ead0a18c9e1b1c302d02d1734a6e5f8d2a90dfee1cd517bf746",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

@@ -53,10 +53,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "Isolate showed the sword and cloth without temple depth. The wide outline expanded around that selection and zero intensity removed it. The challenge keeps current enemy information separate from discovered terrain.",
+      "reason": "The isolated sword and cloth mask excluded the temple. The wider outline traced those shapes. Zero intensity removed the yellow border without moving the sword.",
       "version": 1,
-      "fingerprint": "990153ade51aeb033089285f2fde59932815fb3d56a08c0063d90d69a143798c",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a9d156be146b979cb1d40fc3159a6d3a01688065de7ebff617233a5139cd617c",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

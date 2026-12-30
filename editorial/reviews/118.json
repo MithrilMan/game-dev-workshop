@@ -53,10 +53,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "At a fixed lamp position the wall control took red bounce from zero to 84 percent and added a pink patch beside the white pool. Moving the lamp away reduced the estimate to 3 percent. It models one bounce.",
+      "reason": "The red bounce rose from 0 to 84 percent beside the white light pool. Moving the lamp away reduced it to 3 percent. This is a one-bounce estimate.",
       "version": 1,
-      "fingerprint": "9462350e56188d05d950ebeb4e4a73cba79180578267d4a205055fb6cb939d28",
-      "reviewed": "2026-12-29"
+      "fingerprint": "8b6fe8944e647ed569be93c50e617217b001e774699d8f657bc45887fd2435f2",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

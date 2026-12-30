@@ -46,10 +46,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "Moving the focus with three fine strips moved detail across the cliff at a constant 312 triangles. Full detail used 1176. The exercise explicitly omits the real hierarchy, streaming and rasterization.",
+      "reason": "Moving the three detailed strips across the cliff kept 312 triangles. All twelve detailed strips used 1176, against 24 for the coarse surface.",
       "version": 1,
-      "fingerprint": "c20209be0c1142b816c1914faf9b8871f95c1dc3ab299ea47eb566aaf6e06ed5",
-      "reviewed": "2026-12-29"
+      "fingerprint": "af725ee278edd658a3e1b29f7684bdc7f4db8f496eca05796121205a6642b991",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

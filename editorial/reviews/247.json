@@ -46,10 +46,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "At one light the red lobe moved from low to high while the left normal texture stayed fixed. Six contributions lit several sides. The exercise identifies a shader loop and an analytic buffer, not six draw calls.",
+      "reason": "The red patch moved from bottom to top while the reference normals stayed fixed. Six light contributions illuminated several sides of the sphere in the same shader.",
       "version": 1,
-      "fingerprint": "dcc1384545789d20c671bba788099cd5ae2a04232c5ed74169a532b7eb087971",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d250934451e9bb6200f0e80b86b9f0789adc1bfeaf1f8c9596f0707f3af2dae6",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

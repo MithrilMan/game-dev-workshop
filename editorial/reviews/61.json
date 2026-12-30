@@ -46,10 +46,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "Door positions one and two both placed the first entrance on three bays. Position four centered it on three and seven bays while preserving the joints. The forest challenge budgets draw submissions separately.",
+      "reason": "The entrance snapped to the first of three bays in the first two presets, then to the second of three and the fourth of seven. The adjoining wall segments stayed aligned.",
       "version": 1,
-      "fingerprint": "de9ce3c7cbe93d5b339b5d0192ba09f04a206eefe790644230c70c6b7cbad506",
-      "reviewed": "2026-12-29"
+      "fingerprint": "e971f2ceee03ea35eac476c4c53ca85230aceb22086e8258e545c461a4e259c3",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

@@ -1,5 +1,4 @@
 import { projects } from './learn/projects'
-import { lessonFor } from './learn/lessons'
 import data from './generated.json'
 
 type Stage = { id: number; why: string; exercise: string; result: string }
@@ -289,7 +288,6 @@ export const paths = courses.map((course) => {
     url,
     stages: course.stages.map((stage) => ({
       ...stage,
-      ...lessonFor(stage.id),
       url: url + data.entries[stage.id - 1].path.split('/').at(-2) + '/',
     })),
   }

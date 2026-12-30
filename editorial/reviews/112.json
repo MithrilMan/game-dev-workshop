@@ -39,10 +39,10 @@
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "Keyboard input reached 0.05–2 m and 4–32 samples at both widths. The second setup restored the occlusion mask offline. Nonvisual feedback about the location of darkening still needs review.",
+      "reason": "The offline occlusion mask and keyboard controls for radius from 0.05 to 2 m and sample count from 4 to 32 worked at both widths. Nonvisual identification of where darkening occurs remains unchecked.",
       "version": 1,
-      "fingerprint": "0ce2b11c53353feab06ebc77c6f66f8e5da4225b6e1c138beabde0c88cbe33ee",
-      "reviewed": "2026-12-29"
+      "fingerprint": "b7f533ef1b24cdd22e619d6da9ca5cd88000bb088f3ff9c33ca06a9df6d0603a",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
@@ -60,10 +60,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "Increasing radius from 0.2 to 1.7 m at fixed strength broadened dark bands near the pedestal in the mask. The lesson calls out the full-image darkening and missing off-screen surfaces.",
+      "reason": "The larger radius broadened the dark pedestal seams in the occlusion mask. Restoring the lit comparison retained the same camera. Screen depth only describes visible surfaces.",
       "version": 1,
-      "fingerprint": "8c7bb28298750b0ab0291e28ce985cf6e54a5bd6d38abe6cd6abc585bcf6e33c",
-      "reviewed": "2026-12-29"
+      "fingerprint": "56f08c67af0742d4cf10751e5916adcb588bd1ab9d8ef81f8c3c745ae73dfead",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

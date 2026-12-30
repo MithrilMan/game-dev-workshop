@@ -99,7 +99,14 @@ The public forms encourage focused reports. GitHub users and API clients can sti
 
 Run `npm run verify:all` after building to exercise every lesson in Chrome at 320 pixels with reduced motion. The extra pass checks that each inline example loads, section headings, access to further reading from the keyboard, illustrations and narrow layouts. See [browser observations](../editorial/browser-checks.md) for what has been exercised. Keep manual accessibility decisions separate. A browser check cannot establish that a diagram makes sense by ear.
 
-## Offline delivery
+## Loading and offline delivery
+
+The static publisher and the browser select the same view in App.tsx. Keep the module path in each screen entry aligned with its dynamic import. The publisher follows the Vite manifest to preload that view and its static dependencies. Scene pages also preload their renderer, decoder and matching scenery from tools/scene-assets.ts. Keep gallery and home pages independent of the live renderer. Check the browser network log for duplicate GLB or texture requests.
+
+The browser catalog contains the search index and course outlines. Full exercise data is resolved by detailedStage. Articles and comparisons carry their own text in the lessons JSON block. The offline shell carries all article bodies. When adding fields, keep the catalog transform in vite.config.ts, the publisher, hydration and the static content check consistent.
+
+The offline installer uses four low-priority workers and validates files against the published SHA-256 digests. It reuses matching responses from a previous installation or the HTTP cache. Test upgrades by changing one file and checking that an unchanged model is not transferred again.
+
 
 The service worker installs the offline reader, all lessons, rendering code, fonts, the temple, standard-size effect layers and a single WebP preview pack. The publisher builds the pack from the original illustrations with Sharp. Each entry points at a byte range containing a complete image. Preserve the correspondence between offsets and images. A failed core installation must leave the previous version operational.
 

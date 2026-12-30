@@ -46,10 +46,10 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "At +2 EV the mapped side retained separation in bright masonry that washed out with compression disabled. The reading uses a different curve. The challenge demonstrates that changing exposure still matters before clipping.",
+      "reason": "In the bright exposure preset the compressed side retained distinct patches on the masonry that clipped on the reference. The uncompressed preset removed this advantage.",
       "version": 1,
-      "fingerprint": "f8c16f1e4a4f5a849566ac608a897a89dadb99e7fa3653f5d909f7736ab9fb12",
-      "reviewed": "2026-12-29"
+      "fingerprint": "81459013a1bff532e0d35aedfa697a27358180843c6e6f580b7ceb1d506627fb",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
