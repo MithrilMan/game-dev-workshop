@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The urn example relates fragment spread to launch speed, then separates physical blockers from visual aftermath with a replay test.",
+      "reason": "A late arrival can identify the painted vase even after the spray has vanished. Following a square from the intact band to a resting shard explains why the game might preserve some pieces and retire others. The throw example accounts for both horizontal speed and flight time.",
       "version": 1,
-      "fingerprint": "da94eb951331b36fe1951c73fb1c95dcd7f1c95e4686f621c7e2b8b9387d8aee",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f64808e297e33746f5e8a85a262bfe2b728e6fbfcd1033c71bb7079d563ceba8",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Five large fragments are visible in both views. The added fine chips spread beyond them before settling, showing how secondary debris changes the apparent extent of the impact.",
+      "reason": "The four curved shards stay on the ring while the trail of chips points right at 0°, up at 90° and left at 180°. Reversed direction, reset and enlarged the drawing. The center and trail are distinguishable even in the stacked phone view.",
       "version": 2,
-      "fingerprint": "394811e4913706aeadb9b3cf463adb463e8a674e68fa7ad8988aaad572a1cb4f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ae9ba393520ec9ddea06abc1b7a65a287c4269cda9511841df9c23f1685fe3dd",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The curved pieces next to the urn remain distinct from the progressively smaller chips trailing right across intact paving. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "reason": "The hollow mouth of the pot and a curved wall fragment remain legible on the paving. Much smaller chips lead away to the right. The caption describes a visible trail and leaves the cause open.",
       "version": 1,
-      "fingerprint": "7d33a5fa62044a288f343e69957e7f73fb90813368a686c2fcb7475af11ad25b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "59d486e6edd49d2dfc20b49ba3a6ea4b0066ff8befb1edf6ec5707468b57291c",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Scrubbing the same flight on both sides keeps the five main trajectories synchronized. The secondary particles change the apparent reach without redirecting the chunks.",
+      "reason": "At 45° the counter reported 19 pieces down with all 78 small chips still present at 800 ms. At 1,210 ms all remaining pieces were down, including 32 chips. Scrubbing back restored the same burst. This separates contact from removal.",
       "version": 1,
-      "fingerprint": "1a85ef51ee5a2cfa285f5b5541c86b5fc3970686c3b04a801b2b5d814d091c09",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c633f691c2e1ec2c06cc9efce51d01ce15f8c4278e914d51494f6ae6cccdd03e",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Destruction Overview covers rigid clusters and connection failure. Niagara Overview explains emitter-controlled generation and aging. Their combination supports the distinction between physical chunks and decorative debris without prescribing launch speeds.",
+      "reason": "Epic describes fracture and rigid pieces in Geometry Collections and the separate spawn and update stages in Niagara. SideFX documents debris density and dust lifetime as separate choices. The launch cone and cleanup times belong to this example.",
       "version": 1,
-      "fingerprint": "38ba35614442a52ef86d6eefa2966859154fefa13cc8681ae1207e92fe5f268d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "396c77816421ab7e2a008c040a7e8a01fba7c69e7684e3dd819b73c489e5003a",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "At launch the debris forms a compact pile. At 695 ms widening the cone changes the settled count from eight to 42. The final state retains 17 chunks after chip expiry, without fragment-to-fragment collisions.",
+      "reason": "The intact vase splits into fitted curved shards. Broadening the cone from 15° to 90° sends pieces across more tiles around the same gold ring. Sampled 76 angles at 11 times against the mesh vertices. The 18 settled pieces touch the paving within numerical precision. They can overlap one another.",
       "version": 2,
-      "fingerprint": "802e82a0995adf97cb2e8de0b7a603684418638bc8f254c61cdd8a9d66d228f7",
-      "reviewed": "2026-12-29"
+      "fingerprint": "02aefac5b4564bb8c6000c4d9865bd3f15e79eace56a968f632f473bc62d1db3",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "At fixed 45° half-angle the early spray contains 95 pieces. At 1600 ms all 17 surviving chunks have settled and the gold chips have expired. Expiry is separate from landing.",
+      "reason": "At 390 ms small chips surround the gold squares on the blue band. By 1,600 ms the same squares remain on the paving with all 78 chips gone. Both presets keep the 45° launch. The two answers distinguish a stronger initial burst from evidence still visible later.",
       "version": 1,
-      "fingerprint": "cf1fe1f9bbbfa5b1b2991ee0835f23b17d8b38050bb1ef3df9f242d8e58a8900",
-      "reviewed": "2026-12-29"
+      "fingerprint": "2893de54e4074e1cc3aac3949b24ec0659dd94a9a61b91984094b9013ed2259f",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The rubble result states that all 17 surviving pieces are settled. The note distinguishes small chips from larger chunks. Keyboard at 320 and 1440 px · Flight time 0 ms to 1600 ms, Cone half-angle 15° to 90°.",
+      "reason": "Checked keyboard replay, scrubbing, orbit, reset and enlargement with reduced motion. The stopped frame can be read from counts and tile positions. Article and Studio restored offline at 1500, 390 and 320 px. The recorded burst and text remain available with WebGL disabled.",
       "version": 1,
-      "fingerprint": "ea37e87a9c9cf32782d815f2c8f4ece718b6ade59106ad99a0c6c5cd93d8cf5c",
+      "fingerprint": "149885a1b210676794dbd9a8f4206ca1a9193c464a2da2c116f8af214c5c5a84",
       "reviewed": "2026-12-30"
     }
   }

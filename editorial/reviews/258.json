@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Filter radius controls a diagram with known boundaries. The live road estimates similarity from color, while a grille in a reflection can defeat even surface-based filtering.",
+      "reason": "A small window and a tabletop explain variation from sparse samples. The painted dot then gives a second explanation for the same bright pixel. The reader can remove all grain and observe damage to real decoration before considering what another frame could reveal.",
       "version": 1,
-      "fingerprint": "5de6a83db2581428a18264c3c54aa1eba5066233fadcac6b116649704779ecc3",
-      "reviewed": "2026-12-29"
+      "fingerprint": "b6968620d3e68706e54a135651fba0f987d104b2f3ec04af4a75eb061ffd61f0",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The reference and filtered views share a noise pattern at radius zero. A wider neighborhood reduces variation inside the disk and preserves its rim using the known boundary.",
+      "reason": "Averaging one, three and five values produces 155, 105 and 95. The center gets closer to plain glaze at 80 and farther from a real dot at 155. Enlarged and phone layouts keep the five numbers and both error columns visible.",
       "version": 2,
-      "fingerprint": "dd95a2a85272c98b709da4bc1aff192ccab8e8bbc807b29e448d7995bcf17b2c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "598aed4f582446f115709f18e6527361607674bf4cb6f51a78982461f709e95b",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Filter radius zero recovers the noisy input. Widening the neighborhood reduces noise without crossing the circle, a benefit the caption attributes to a known boundary.",
+      "reason": "The bracket expands from one to three samples between 24 and 25, then to five between 74 and 75. At five the two errors are 15 and 60. Reversing and resetting restored the original row and the three-pixel average.",
       "version": 1,
-      "fingerprint": "107366e0c8adb68fb4e9893a1dd636ba2c520adc714d14ba98c7b33732a5bf4a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d04bb26427493b703dd7eb17130f1af27725333ae7f8334675860f3640a528a0",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "XeGTAO describes spatial denoising with optional temporal accumulation. Epic’s path tracer and NVIDIA’s sampling discussion supply context for noise from sparse estimates.",
+      "reason": "Tomasi and Manduchi describe weighting by proximity and similarity. Intel shows a spatial depth-aware pass, Epic distinguishes temporal and spatial options and NVIDIA explains sparse samples and using history. The lesson identifies the teapot as a single-frame test with synthetic grain.",
       "version": 1,
-      "fingerprint": "8c8ca6f9ee7fb7d88873b9a76653bcfed3b1e2ec91850d83f6bfbd41a276094a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "cac36f786df6054de4f832dd9878b937cc6562c357b7086ef9cdccaf069e95be",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The shift from noisy to clean metal crosses the same teapot. The fine motif remains visible as a detail-preservation test. Checked at 320 px on the ImageGen study.",
+      "reason": "Checked the small portrait. The same reflective body and the candlelit room extend across the transition from speckled metal to a readable leaf engraving. This illustration prompts the question and is separate from the measured teapots.",
       "version": 1,
-      "fingerprint": "3f451a961b86f7a7bf551debd326bf98552001b6c80405517d2b134bd04cc201",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a5abbb4392ebea7c5506e99c5ef82b7467c6eafac3b8ae1b393029f1753efe82",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "Turning off synthetic noise restores a smooth gradient. At high noise bright specks remain even after filtering. Zero radius leaves sharp grain and radius five softens both sky and grille through one spatial kernel.",
+      "reason": "The CPU takes a distance and brightness weighted average of a fixed grain pattern. At zero noise and radius five the clean patch still scored zero but the dot centers missed by about 54 levels. A radius of zero copied the input. The reference is used only for scoring.",
       "version": 2,
-      "fingerprint": "2bbab5becfb408920f58a5bfdf92d0957d4ea8f12b61c6a990c0fe7a2490cc4a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "8fc65a06dd135eacdd138469addcf6ae23bb63d5963b1451ab409047b59907ab",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "At fixed noise the wide kernel softens grain in the sunset while the bars around the plate lose definition. The 25 samples come from a single frame.",
+      "reason": "At 60% noise the two presets leave the entire input pane identical. Raising radius from 1 to 4 reduced glaze error from 7.7 to 2.4 and increased dot error from 14.3 to 49.5 in Chrome. Both responses point back to checking the scratches themselves against a clean reference.",
       "version": 1,
-      "fingerprint": "4231702b1629ccc3369fcb1a011fc04a8537e31d0c4f76a84195d7f923e5904a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "4fae418e6616b352b67eb3e13fb398ec475f1f2fe4dd5b4d02d784bf1089736b",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The five by five neighborhood gives more weight to similar colors. The text contrasts smooth sky noise with narrow grille detail. Keyboard at 320 and 1440 px · Noise level 0% to 100%, Filter radius 0 to 5.",
+      "reason": "Changed noise and radius by keyboard, enlarged, orbited and reset. At 320 px the labels distinguish the two errors and the gold band locates the dots. Checked both themes and offline article and Studio settings at three widths. WebGL disabled showed the recorded pair and left the number exercise live.",
       "version": 1,
-      "fingerprint": "cbbff8f5006fb052d2fa8e2e3cca1b2c76481748bf6749640bf4c63fd8efcb73",
+      "fingerprint": "8e1edadd5a7f4b9ca83bf2d906ba95410c86ce0d20e48bee895e0df2c2a841df",
       "reviewed": "2026-12-30"
     }
   }

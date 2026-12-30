@@ -114,11 +114,11 @@ export const experiments = {
     group: 'Camera',
     terms: [253],
     signal: 'Stored depth',
-    question: 'Where did all the detail go in the depth image?',
+    question: 'Why can a depth image look almost blank?',
     tryIt:
-      'Watch the center ring. Increase Near plane and compare the center distance in meters with its projected value. The distance stays put until clipping removes that surface. Display exponent only changes contrast.',
+      'Drag the divider across the blade. Both sides use the same depth data. Now try Isolate and change Near plane. Dark means close in this view. Try zooming in with the near plane at 6 m.',
     method:
-      'The same depth attachment used for surface visibility is sampled in a full-screen pass. Perspective stores depth nonlinearly. The linear view converts it back to axial meters and divides by 18 meters. Change the exponent to stretch contrast in both displays. Isolate always shows the stored value. The center readout projects a CPU ray hit with the same near and far planes, so it is an estimate before depth quantization. Scene uses the lit pass to write depth. Switch to Wireframe to see a depth-only prepass hide the triangles behind the nearest surfaces.',
+      'The GPU draws the temple and records depth. Compare shows two ways to display it. Linear converts each value to distance along the camera axis and maps 18 m or more to white. Perspective uses the stored value. Display exponent changes the contrast of both pictures. Isolate ignores that adjustment. The ring uses a separate ray through the center to estimate distance and projected depth before rounding in the buffer. A thin edge can give a different result at the nearest pixel.',
     axes: [
       ['Near plane', 0.1, 6, 0.1, 1.5, ' m'],
       ['Display exponent', 0.5, 6, 0.1, 1, ''],
@@ -164,7 +164,7 @@ export function initial(key: Key, id?: number): Setup {
       ].includes(key)
         ? 'Compare'
         : 'Scene'),
-    split: 45,
+    split: key === 'customDepth' || key === 'depth' ? 32 : 45,
     knobs: lab.axes.map((x, i) => guide?.knobs?.[i] ?? x[4]),
     camera: [...(guide?.camera ?? lab.camera ?? [14, 10, 7.3, 1.85])],
   }

@@ -165,12 +165,10 @@ function overhang({ root, a, b }: Study) {
 }
 
 function cast(s: Study) {
-  const { id, a, b, root } = s,
-    soft = id === 143
-  const height = soft ? a * 0.01 : 0.96
-  const lightX = soft ? 0 : b * 0.01,
-    sourceWidth = soft ? b * 0.01 : 2.4
-  const n = soft ? 64 : a
+  const { a, b, root } = s
+  const height = 0.96,
+    lightX = b * 0.01,
+    sourceWidth = 2.4
   // Receiver in the lower strip. The cross section above uses the same dimensions.
   panel(
     s,
@@ -181,54 +179,28 @@ function cast(s: Study) {
     for(int i=0;i<64;i++){
       if(i>=int(num))break;
       float u=(float(i)+.5)/num;
-      vec2 emitter=vec2(offset,0.);
-      if(isDisk){
-       float theta=2.39996*float(i);
-       emitter+=widthOfLight*.5*sqrt(u)*vec2(cos(theta),sin(theta));
-       if(length(mix(receiver,emitter,height/2.))>.48)count++;
-      }else{
-       emitter.x+=(u-.5)*widthOfLight;
-       vec3 origin=vec3(receiver.x,0.,receiver.y);
-       vec3 direction=normalize(vec3(emitter.x,2.,0.)-origin);
-       if(sphere(origin,direction,vec3(0.,height,0.),.39)<.0)count++;
-      }
+      float x=offset+(u-.5)*widthOfLight;
+      vec3 origin=vec3(receiver.x,0.,receiver.y);
+      vec3 direction=normalize(vec3(x,2.,0.)-origin);
+      if(sphere(origin,direction,vec3(0.,height,0.),.39)<.0)count++;
     }
     rgb=mix(vec3(.016,.023,.052),vec3(.62,.44,.28),count/num);
     rgb*=1.-.08*grid(receiver*3.,.03);
-    if(!isDisk)rgb=mix(rgb,foam,ridge(length(receiver)-.12,.025));
+    rgb=mix(rgb,foam,ridge(length(receiver)-.12,.025));
   }
   `,
-    'uniform float num,offset,widthOfLight,height;uniform bool isDisk;',
+    'uniform float num,offset,widthOfLight,height;',
     {
-      num: { value: n },
+      num: { value: a },
       offset: { value: lightX },
       widthOfLight: { value: sourceWidth },
       height: { value: height },
-      isDisk: { value: soft },
     },
   )
   const floorY = -0.63,
     top = 1.37
   shape(root, new T.BoxGeometry(sourceWidth, 0.085, 0.14), lightX, top, 0.16, sunGold, false)
   shape(root, new T.BoxGeometry(6, 0.027, 0.1), 0, floorY, 0.15, paper, false)
-  if (soft) {
-    shape(root, new T.CylinderGeometry(0.48, 0.48, 0.076, 32), 0, floorY + height, 0.23, 0xe47250)
-    for (const sign of [-1, 1])
-      for (const side of [-1, 1]) {
-        const x = sign * sourceWidth * 0.5
-        const d = (side * 0.48 - x) / (2 - height)
-        const len = Math.min(2, (3.08 - Math.sign(d) * x) / Math.max(0.00001, Math.abs(d)))
-        bar(root, [x, top, 0.15], [x + len * d, top - len, 0.15], 0.011, side === sign ? mint : sunGold)
-      }
-    const spread = (height * sourceWidth) / (2 - height)
-    const core = Math.max(0, (1.92 - height * sourceWidth) / (2 - height))
-    return (
-      'Edge spread ' +
-      spread.toFixed(2) +
-      ' m · ' +
-      (core > 0 ? 'fully dark core ' + core.toFixed(2) + ' m' : 'no fully dark core')
-    )
-  }
   ball(root, [0, floorY + height, 0.16], 0.39, slate)
   let seen = 0
   for (let j = 0; j < a; j++) {
@@ -308,7 +280,6 @@ export function visibility(s: Study) {
       return overhang(s)
     case 139:
       return engravedShield(s)
-    case 143:
     case 146:
       return cast(s)
     case 144:

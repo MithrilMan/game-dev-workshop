@@ -38,7 +38,7 @@ const courses: Course[] = [
       step(
         253,
         'Several candidate surfaces can cover the same pixel. A depth test usually keeps the nearest opaque one, regardless of the order in which the objects arrived.',
-        'Select Compare. Set Display exponent to 1 and move Near plane away from the camera. Compare the paving on both sides.',
+        'Choose Near 10 cm, then Near 3 m. Watch the sword under the ring and compare the two numbers below it.',
         'Perspective depth bunches distant values together. The linear view makes the spatial gap easier to read. Moving the near plane also clips geometry closer than the new limit.',
       ),
       step(
@@ -50,7 +50,7 @@ const courses: Course[] = [
       step(
         247,
         'Once the surface records are in place, each light can read them. Moving a lamp changes the shading even when the visible surfaces stay fixed.',
-        'Move Lamp offset across its range. Add light passes while watching the normal image and the shaded sphere separately.',
+        'Move Lamp position from left to right with one light. Watch the rivets in both pictures as you bring in the other five lights.',
         'The normal image stays fixed as the highlights move. Deferred shading separates this work from surface capture. Storing and reading the buffers still costs memory bandwidth.',
       ),
       step(

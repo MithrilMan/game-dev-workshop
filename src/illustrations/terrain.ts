@@ -988,41 +988,62 @@ export const terrainPlates: Plates = {
     'Object position',
   ),
   100: pic(
-    'Six face images',
-    'View from above',
-    'Turn the ray along the horizon. Each time it passes a corner the lookup continues on the next face. Looking up or down would reach the other two faces.',
-    (b, p) => {
-      const yaw = p * 3
-      const face = Math.round(yaw)
-      const u = Math.tan(((yaw - face) * pi) / 2)
+    'Unfolded cube',
+    'Looking down on the viewer',
+    'Follow the white dot as you turn. At 45° you look straight at the lighthouse on the corner. Keep turning and the dot moves onto the next face. A level gaze can never reach the floor or ceiling.',
+    (plan, p) => {
+      const sweep = p * 3
+      const face = Math.round(sweep)
+      const u = Math.tan(((sweep - face) * pi) / 2)
       const names = ['−X', '+Z', '+X', '−Z', '+Y', '−Y']
-      if (b) {
-        const x = 120 + [-1, u, 1, -u][face] * 47
-        const y = 70 + [-u, -1, u, 1][face] * 47
+      const tower = (x: number, y: number) =>
+        group(
+          x,
+          y,
+          solid('M-7 0L-4 -21H4L7 0Z', W) +
+            rect(-5, -13, 10, 5, '#ee5244', 0) +
+            rect(-5, -22, 10, 5, O, 0) +
+            solid('M-8 -22L0 -29L8 -22Z', '#ef4841') +
+            rect(-2, -6, 4, 6, B),
+          0.84,
+        )
+      const mark = (x: number, y: number) => dot(x, y, 4.7, B) + dot(x, y, 3.2, W)
+      if (plan) {
+        const x = 120 + [-1, u, 1, -u][face] * 43,
+          y = 70 + [-u, -1, u, 1][face] * 43
         return (
-          rect(73, 23, 94, 94, D, 0) +
+          rect(77, 27, 86, 86, D, 0) +
           loop(
             4,
             (i) =>
-              group(120, 70, line(-47, -47, -47, 47, face === i ? O : S, 4), 1, i * 90) +
-              text([56, 120, 184, 120][i], [74, 14, 74, 134][i], names[i], i === face ? O : W),
+              group(120, 70, line(-43, -43, -43, 43, face === i ? O : S, 4), 1, i * 90) +
+              text([54, 120, 186, 120][i], [75, 17, 75, 134][i], names[i], i === face ? O : W, 15),
           ) +
-          arrow(120, 70, x, y, O) +
-          dot(120, 70, 3, W)
+          tower(163, 26) +
+          arrow(120, 70, x, y, O, 2.7) +
+          dot(120, 70, 3, W) +
+          mark(x, y)
         )
       }
-      return loop(6, (i) => {
-        const x = [33, 77, 121, 165, 77, 77][i],
-          y = [49, 49, 49, 49, 5, 93][i]
-        return (
-          rect(x, y, 42, 42, i === face ? O : i % 2 ? V : C) +
-          text(x + 21, y + 16, names[i], B) +
-          (i === face ? dot(x + 21 + u * 20, y + 26, 3, B) : '')
-        )
-      })
+      return (
+        loop(6, (i) => {
+          const x = [32, 76, 120, 164, 76, 76][i],
+            y = [49, 49, 49, 49, 5, 93][i]
+          const sky = i === 4 ? '#744475' : i === 5 ? '#184976' : '#c5635f'
+          return (
+            rect(x, y, 42, 42, sky, 1) +
+            (i < 4 ? rect(x, y + 21, 42, 21, '#234370', 0) : '') +
+            (face === i ? path('M' + x + ' ' + y + 'h42v42h-42Z', O, 3) : '') +
+            text(x + 21, y + (i < 4 ? 36 : 26), names[i], W, 13)
+          )
+        }) +
+        tower(119, 70) +
+        mark(53 + face * 44 + u * 21, 70)
+      )
     },
-    'Horizon sweep',
-    (p) => Math.round(p * 270) + '°',
+    'Azimuth',
+    (p) => Number((270 * p - 90).toFixed(1)) + '°',
+    46,
   ),
   101: pic(
     'Original view',

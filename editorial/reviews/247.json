@@ -4,65 +4,65 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Turning light on engraved letters motivates the stored normal. The hemisphere uses a loop over lights and one texture, while a wet coating can require additional surface properties.",
+      "reason": "A guard carrying a second torch gives a reason to remember the surface. The chapter follows one spot on the ridge through visibility, matching color and normal records, then lighting. Moving the view and adding glass each break a different assumption.",
       "version": 1,
-      "fingerprint": "30d00f35698f81dece65d3e64e4f9bf4e0da98c2fa097947b4f4a39a15ce590f",
-      "reviewed": "2026-12-29"
+      "fingerprint": "edf7b159455f70e02827e1ccbd5c55c0594f07e5efafb4362632216317d7f1e9",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Albedo, normal and depth images stay unchanged as the sphere brightens under the lamp. The arrows place lighting after the geometry pass.",
+      "reason": "The black dots locate two samples of the same paint on opposite slopes. Only the result swaps bright faces at the ends. Their light matches at 50%. The arrows, samples and ridge remain distinct enlarged and at 320 px.",
       "version": 2,
-      "fingerprint": "9c1da735b3e63c5d57c96a6ad5b123c1b6919b0374429ca88f2ba52682f0c59d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "65ad8d3ce17880ba17e1ae258181b6190b0b5774ed228a4656bc48af1e889d4b",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic identifies deferred and forward paths. LearnOpenGL separates the geometry pass from subsequent lighting and identifies the surface attributes lighting reads.",
+      "reason": "LearnOpenGL shows the geometry outputs, reads the same texture coordinates in a lighting loop and discusses the problem with blending. Unity documents the URP albedo and normal fields and special materials drawn separately. The two-texture shield uses a smaller layout.",
       "version": 1,
-      "fingerprint": "046f73e8791f8317c2ebfc6ffc0a47569895970d2524128d20935e127292f02a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "deb19b348178a4c564700a93ba8c5ea1b3915f5c68acccd0d639613d0a5456fc",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The identical profile provides a landmark across flat, direction-colored and shaded versions. The caption presents these as schematic views. Checked at 320 px on the ImageGen study.",
+      "reason": "The folds under the laurel-crowned head can be traced in the direction-colored portrait. The chapter identifies the two different finishes as artistic examples and uses the fixed shield for the lighting comparison. Checked the phone opening.",
       "version": 1,
-      "fingerprint": "44518f86db8f26f99c5b2e62d680cd320d9d2e30f13db79a5c6d8877939639ec",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e995d5dfa5952c05556c8fbcc2bda9d4e46ffe65bfbbafc1b400d6d686582674",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The final sphere goes dark at minimum intensity while all three geometry records stay readable. Turning the light back up reuses those same inputs.",
+      "reason": "Moved the lamp through both quadrants of its arc, reversed it and reset. The left slope loses light as the lamp approaches the right side. The two stored directions do not move. A shared link restored the midpoint separately from the shield controls.",
       "version": 1,
-      "fingerprint": "3a8f1d1c5640357d2239eaf298c3793a5fc812a2079efa575c1b7b978685b3d8",
-      "reviewed": "2026-12-27"
+      "fingerprint": "148e7b72501e6c81025ff2e8abdf82dddfbbbfb44280869f085315338f71431b",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "A single light gives one red lobe, while six light contributions fill the hemisphere. The lamp offset rotates them without altering the view normals on the left. A shader loop reads one normal texture.",
+      "reason": "Observed 50 WebGL draws on first view, one on lamp changes including six lights and 50 again after a four-degree orbit. Color and view normals share a depth test. The changed lamp leaves the normal image pixel-identical and moves the highlight on the center boss. Directional lighting omits cast shadows.",
       "version": 2,
-      "fingerprint": "2f3883e8dd74ca0a015118e6caad0cae97f9ca42048e6d8813f2d8b6a1bbc2aa",
-      "reviewed": "2026-12-29"
+      "fingerprint": "359be9afd62b3456081321bd83cc223c11ab746e652195b9e21b2382837bbcd0",
+      "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",
-      "reason": "The red patch moved from bottom to top while the reference normals stayed fixed. Six light contributions illuminated several sides of the sphere in the same shader.",
+      "reason": "In the frame course the rivet highlight flips from left to right and the six-light view fills the dark sides. Tested both answers, reset, the hidden lamp exercise and an offline 320 px link with six lights at 99%. Regenerated and compared all three recorded views with WebGL off.",
       "version": 1,
-      "fingerprint": "d16784f12077442b56e97dbcdaded5829a1980eece298d1e1ea5d309ea116b7f",
+      "fingerprint": "7128a83bcdea690238cfacd641b5138205652c93f9a31fad36f5a9d3f78e38a5",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "Moving one lamp shifts a red lobe from the bottom to the top of the right hemisphere. The left encodes the same orientations in both pictures.",
+      "reason": "Only Lamp position changes between 0 and 100 with one light. The bright face of the upper point swaps sides without a change in the left view. Both answers distinguish using the direction from carrying over the first torch’s brightness.",
       "version": 1,
-      "fingerprint": "dd3c8d7d65ab0c9273bc449474099f82a291c4e04728197ac6331459d854df0d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "bcc3359ee19ea5d4fcea6d4ab57188bed1814c1cace0c64072c495442bf623b5",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The readout distinguishes the normal buffer from one accumulated light. The text compares an unchanged direction encoding to a moving lit patch. Keyboard at 320 and 1440 px · Light passes 1 to 6, Lamp offset 0% to 100%.",
+      "reason": "Keyboard presets, camera, zoom, reset and the separate drawing worked in both themes. Offline article and Studio restored the orbit and lamp at 1500, 390 and 320 px. Without WebGL the still names the bright side of the ray and the drawing still responds.",
       "version": 1,
-      "fingerprint": "1bd36d14785fe268011bdb394b81cf0db65799c8397754f44c4bc1ada5470549",
+      "fingerprint": "89f28ae64acfa06118d364a9555bca8db7ac6788f4cea290c477f6dc8f546160",
       "reviewed": "2026-12-30"
     }
   }

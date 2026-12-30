@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL contrasts forward and deferred evaluation. The Olsson paper covers clustered light assignment in both paths, supporting the distinction between shading order and light selection.",
+      "reason": "Rechecked the market example against the forward loop in LearnOpenGL and the light lists in Olsson et al. Epic covers draw submission and the choice of a forward path. Selecting nearby lights is separate from deciding when to shade the stall.",
       "version": 1,
-      "fingerprint": "fcdfb501ae5738cc15b4c8c2bb98ae4b78288ef1fdb5cd610febebd89b157be3",
-      "reviewed": "2026-12-29"
+      "fingerprint": "8448032b7061beab594e00ab34ef8bd921c50b3465c03d418b1828d005982929",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",

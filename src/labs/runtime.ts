@@ -52,6 +52,7 @@ function clear(root: Group) {
   root.clear()
 }
 export async function makeView(canvas: HTMLCanvasElement, id: number) {
+  if (id === 247) return (await import('./pipeline/shield')).deferredView(canvas)
   const { draw, mount } = await modules['./' + domain(id) + '/render.ts']()
   const renderer = new WebGLRenderer({ canvas, antialias: true, stencil: id === 203 })
   const scene = new Scene(),

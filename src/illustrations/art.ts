@@ -435,15 +435,36 @@ export const art: Plates = {
     (p) => Math.round(48 * p) + ' px',
   ),
   19: pic(
-    'Hue alone',
-    'Symbols and contrast',
-    'Bring the hues together. The symbols still identify each target. This checks for redundant cues without simulating a specific vision condition.',
-    (b, p) =>
-      dot(76, 70, 34, hue(32, b ? 72 : 56)) +
-      dot(164, 70, 34, hue(32 + 140 * (1 - p), b ? 37 : 56)) +
-      (b ? dot(76, 70, 17, B, 6) + path('M152 58L176 82M176 58L152 82', W, 6) : ''),
-    'Hue similarity',
-    (p) => Math.round(140 * (1 - p)) + '° apart',
+    'Recolor matching pixels',
+    'Recolor allies only',
+    'Both teams chose the same orange. Try a new color for your allies. Watch the rival banner and the roof tiles as you move the slider.',
+    (teams, p) => {
+      const orange = hue(27, 61),
+        choice = hue(Math.round(27 + 139 * p), 61)
+      const other = teams ? orange : choice
+      const tower = (x: number, cloth: string, caption: string) =>
+        group(
+          x,
+          0,
+          rect(-36, 39, 72, 76, '#505779', 1) +
+            solid('M-42 41L0 6L42 41Z', other) +
+            path('M-28 31H28M-14 20H14', '#151e365c', 2) +
+            rect(-40, 40, 80, 7, '#959aba', 1) +
+            rect(-30, 47, 60, 67, '#343857', 0) +
+            solid('M-23 51H23V105L0 95L-23 105Z', cloth) +
+            line(-28, 50, 28, 50, '#fff1c5', 3) +
+            text(0, 132, caption, W, 14),
+        )
+      return (
+        rect(0, 0, 240, 140, '#151e36', 0) +
+        solid('M0 52L22 77L92 57L138 80L214 49L240 60V112H0Z', '#343857') +
+        tower(61, choice, 'Allies') +
+        tower(179, other, 'Rivals')
+      )
+    },
+    'Ally banner hue',
+    (p) => Math.round(27 + 139 * p) + '° · ' + (p === 0 ? 'Same color' : 'Second pair differs'),
+    100,
   ),
   20: pic(
     'Projected position',

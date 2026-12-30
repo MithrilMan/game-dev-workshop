@@ -288,24 +288,6 @@ export function characters({ root, id, a, b, sun }: Study) {
     for (let i = 0; i < 3; i++) automaton(nest(root, (i - 1) * 2.02, 0), i === 1 ? coral : hue, 0, 0.95, u)
     return 'Squad · Rival · Squad'
   }
-  if (id === 19) {
-    for (const sign of [-1, 1])
-      for (let i = 0; i < 6; i++) {
-        const plus = [0, 3, 5].includes(i),
-          x = (i - 2.5) * 0.98,
-          y = sign * 0.71
-        const g = nest(root, x, y)
-        tube(g, ink, 0, 0, 0, 0.48, 0.52, 0.21, 6).rotation.x = PI / 2
-        disc(g, flat(plus ? 0xff6859 : mix(0x39e6ac, 0xff6859, u)), 0, 0, 0.125, 0.395, 6)
-        if (sign < 0 && v) {
-          if (plus)
-            for (const d of [0, PI / 2])
-              box(g, flat(ink), 0, 0, 0.145, 0.49 * v, 0.15 * v, 0.02).rotation.z = d
-          else shape(g, new T.RingGeometry(0.138 * v, 0.251 * v, 24), flat(ink), 0, 0, 0.156)
-        }
-      }
-    return 'Color alone · Symbols below (+ pickup, ○ hazard)'
-  }
   if (id === 20) {
     const g = nest(root)
     g.scale.set(2.87, 1.34, 1)

@@ -1,3 +1,4 @@
+import { coinShadow } from './coinShadow'
 import {
   Scene,
   OrthographicCamera,
@@ -43,6 +44,7 @@ const themes = { forge, relief, island, waves, shadows, ruins }
 export function workshop(canvas: HTMLCanvasElement, id: number) {
   const renderer = new WebGLRenderer({ canvas, antialias: true })
   renderer.setSize(1200, 600, false)
+  if (id === 113) return coinShadow(renderer)
   const theme = scenes[id].theme
   const scene = new Scene(),
     root = new Group(),
@@ -66,7 +68,7 @@ export function workshop(canvas: HTMLCanvasElement, id: number) {
     rim.intensity = 0
   }
   if (theme === 'island' || theme === 'shadows' || id === 28) {
-    camera.zoom = id === 113 ? 1.16 : 0.86
+    camera.zoom = 0.86
     camera.updateProjectionMatrix()
   }
   // Keep the sampled height field resident while the reader changes its influence.
@@ -103,7 +105,6 @@ export function workshop(canvas: HTMLCanvasElement, id: number) {
         Math.cos(angle) * Math.cos(elevation) * 10,
       )
       camera.lookAt(0, 0, 0)
-      if (id === 113) camera.position.y += a * 0.0035
       if (shadeTile) description = shadeTile(a)
       else if (a !== previous || theme === 'waves' || theme === 'shadows') {
         release(root)

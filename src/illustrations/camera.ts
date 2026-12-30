@@ -124,23 +124,51 @@ export const camera: Plates = {
     'Time after impact',
   ),
   193: pic(
-    'Large fragments',
-    'Same chunks plus fine debris',
-    'Follow the same five purple chunks in both views. Adding small gold chips makes the burst spread farther from the impact without changing the large pieces.',
-    (b, p) =>
-      floor +
-      loop(b ? 49 : 5, (i) => {
-        const t = p
-        return poly(
-          118 + t * (noise(i) - 0.5) * (i < 5 ? 116 : 202),
-          (i < 5 ? 107 : 112) - t * (1 - t) * 346 * noise(i + 9),
-          i < 5 ? 9 : 2 + noise(i) * 2,
-          5,
-          i < 5 ? V : O,
-          247 * t * i,
-        )
-      }),
-    'Flight time',
+    'Large pieces alone',
+    'With a trail of chips',
+    'From above, look for the four curved pieces around the ring. They stay put. Sweep the little chips to the opposite side. Which way would you look for the next clue?',
+    (extra, p) => {
+      const angle = pi * p
+      const tile = grid(6, 5, (i, j) =>
+        rect(40 * i, 28 * j, 39, 27, (i + 2 * j) % 3 ? '#293147' : '#30384e', 2),
+      )
+      const trail = extra
+        ? loop(42, (i) => {
+            const along = 22 + noise(i + 9) * 78,
+              across = (noise(17 * i) - 0.5) * (12 + 0.26 * along)
+            const x = 120 + along * cos(angle) + across * sin(angle)
+            const y = 70 + 0.54 * (across * cos(angle) - along * sin(angle))
+            return poly(x, y, 2 + (102 - along) * 0.034, 3, i % 4 ? '#f39c5d' : '#ffc660', 73 * i)
+          })
+        : ''
+      return (
+        tile +
+        dot(120, 70, 19, '#ebc381', 1.5) +
+        trail +
+        [
+          [97, 49, -35],
+          [148, 55, 50],
+          [97, 87, 215],
+          [140, 91, 157],
+        ]
+          .map(([x, y, a]) =>
+            group(
+              x,
+              y,
+              solid('M-16 -7Q-1 -13 14 -6L11 9L-4 4L-13 9Z', '#d46439') +
+                path('M-16 -7Q-1 -13 14 -6', '#ffc988', 3) +
+                path('M-14 -1Q0 -7 12 -1', '#15304a', 7) +
+                rect(-4, -6, 6, 6, '#ffb84f', 0),
+              1,
+              a,
+            ),
+          )
+          .join('')
+      )
+    },
+    'Chip direction',
+    (p) => Math.round(p * 180) + '°',
+    14,
   ),
   194: pic(
     'Closed door',
@@ -259,22 +287,42 @@ export const camera: Plates = {
     'Discard fraction',
   ),
   202: pic(
-    'Main depth at the ring',
-    'Selected object depth',
-    'Raise the white wall past the pink ring. The main buffer stores the nearer wall. Only the figure writes to the custom pass, so a shader can compare the two distances there to detect a hidden player.',
-    (b, p) => {
-      const h = Math.round(101 * p)
-      const blocked = !b && 117 - h <= 67
+    'Scene depth',
+    'Chest alone',
+    'Slide the ring from the rock up past the lid. Compare the readings at the same spot. The flat cutouts in this example sit 3 and 6 meters in front of the camera.',
+    (selected, p) => {
+      const y = 110 - Math.round(100 * p)
+      const rock = !selected && y >= 60,
+        chest = y >= 28 && y <= 94
+      const value = rock ? 'Rock · 3 m' : chest ? 'Chest · 6 m' : 'Empty'
       return (
-        actor(120, 116, 1.5, S) +
-        (b ? '' : rect(36, 117 - h, 162, h, W, 0)) +
-        dot(120, 67, 9, B, 3) +
-        dot(120, 67, 9, P, 1.6) +
-        dot(120, 67, 1.6, B) +
-        text(120, 132, blocked ? 'Wall · 3 m' : 'Player · 6 m', W, 12)
+        rect(0, 0, 240, 116, selected ? '#17233b' : '#22455c', 0) +
+        (selected ? '' : solid('M0 6L34 50L55 28L107 90H0ZM240 13L212 48L190 28L148 90H240Z', '#2e6968')) +
+        path('M60 94V48Q60 28 82 28H158Q180 28 180 48V94Z', '#6e361d', 1, '#b26034') +
+        rect(60, 53, 120, 41, '#70321e', 0) +
+        loop(4, (i) => rect(60, 55 + i * 9, 120, 7, '#994624', 0)) +
+        loop(2, (i) => rect(77 + i * 76, 29, 10, 64, O, 1)) +
+        rect(60, 49, 120, 7, O, 1) +
+        rect(60, 88, 120, 6, O, 1) +
+        rect(109, 51, 22, 28, '#f1bc64', 4) +
+        dot(120, 67, 4, B) +
+        rect(118, 67, 4, 9, B) +
+        (selected
+          ? ''
+          : solid('M0 90L38 64L92 60H144L193 57L240 84V116H0Z', '#3c435d') +
+            solid('M0 90L38 64L92 60H144L193 57L161 70L47 76Z', '#8a92a4') +
+            solid('M38 64L76 116H0V90Z', '#59607c') +
+            solid('M193 57L240 84V116H174Z', '#282f46')) +
+        alpha(0.64, line(0, y, 108, y, W, 1.3) + line(132, y, 240, y, W, 1.3)) +
+        dot(120, y, 8, B, 4) +
+        dot(120, y, 8, C, 2) +
+        dot(120, y, 2, W) +
+        text(120, 133, value, W, 15)
       )
     },
-    'Wall height',
+    'Sample height',
+    (p) => (p < 0.16 ? 'Below chest' : p <= 0.5 ? 'Behind rock' : p <= 0.82 ? 'On lid' : 'Above chest'),
+    43,
   ),
   203: pic(
     'Stencil ID 1',

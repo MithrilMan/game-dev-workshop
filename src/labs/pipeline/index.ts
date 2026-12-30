@@ -105,10 +105,10 @@ export const lessons: Record<number, Lesson> = {
     'Point lights shade visible meshes in the Three.js forward renderer. The readout counts candidate pairs before culling, not fragment shader executions.',
   ),
   247: lab(
-    count('Light passes', 1, 6, 4),
-    pct('Lamp offset', 50),
-    'Move the lights over the sphere on the right. The stored normals on the left do not follow the lights.',
-    'The left shows a normal buffer computed from an analytic hemisphere. The right reads the same texture to light each pixel. This illustrates deferred data reuse without allocating a full G-buffer.',
+    count('Lights', 1, 6, 1),
+    pct('Lamp position', 0),
+    'Follow the ridge of the longest ray above the center. Move Lamp position from left to right with one light. Watch which face of the ridge catches the light. Check the same spot in the left picture.',
+    'A WebGL geometry pass writes base color and view-space normals to two textures with a shared depth test. The left view displays the normal texture. On the right one shader reads both, adding diffuse light and a simple highlight for each direction. The first light moves in an arc over the shield. The others turn with it. There are no cast shadows.',
   ),
   248: lab(
     count('Depth slices', 1, 8, 4),
@@ -153,10 +153,10 @@ export const lessons: Record<number, Lesson> = {
     'A previous layer is warped by a fraction of its known displacement and averaged with the current one. No rejection mask catches mismatches.',
   ),
   258: lab(
-    pct('Noise level', 66),
-    count('Filter radius', 0, 5, 2),
-    'Inspect the sky, then check whether the rear grille survives a wider filter.',
-    'A small bilateral kernel gives less weight to neighbors with a different color. It reduces synthetic noise in one frame without a temporal history.',
+    pct('Noise level', 60),
+    ['Filter radius', 0, 5, 4, ' px'],
+    'Look just above the gold band. How many pale dots can you count? Turn Noise level down to zero, then try changing the filter radius. Watch what happens to the dots on the right.',
+    'We add the same pattern of grain to a drawing each time. The CPU takes a weighted average over a square around each pixel, favoring close neighbors with similar brightness. A radius of 4 includes up to 9 × 9 pixels. The two scores compare the input and result with the original drawing, which the filter never sees. They measure average absolute error in the green channel, from 0 to 255.',
   ),
   259: lab(
     count('Lookup limit', 1, 12, 8),

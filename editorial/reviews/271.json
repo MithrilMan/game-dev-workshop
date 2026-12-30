@@ -25,10 +25,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Texture Streaming Overview distinguishes desired detail and available memory. Its rendering and optimization guides explain the surrounding asset budget.",
+      "reason": "Epic’s texture streaming overview distinguishes desired resolution, the memory budget and the work of loading mips. The sign can still be blurry while a requested mip is in transit. The broader rendering references give context for the resource budget.",
       "version": 1,
-      "fingerprint": "4bf9bf58d6336b75006ce90f16fbdca70efc8cfda49f3951dc1c348bf5971b23",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ca8ce24fa26291617a329e5c37c8abd74e7914cd5ed3787fe64f6bfd9febe98e",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",

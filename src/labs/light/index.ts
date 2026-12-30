@@ -102,10 +102,10 @@ export const lessons: Record<number, Lesson> = {
     'The reflected ray samples two synthetic environments. Linear interpolation can soften a switch but can also show two copies of a light.',
   ),
   100: study(
-    ['Azimuth', -170, 170, -28, '°'],
-    ['Elevation', -85, 85, 18, '°'],
-    'Steer the pointer toward a corner. Watch the square on the right switch faces as the ray crosses an edge. The dot locates the hit on that face.',
-    'A ray from the center hits the face selected by its largest absolute direction component. The square plots the other two coordinates from −1 to 1, before texture orientation and filtering.',
+    ['Azimuth', -170, 170, 39, '°'],
+    ['Elevation', -85, 85, 0, '°'],
+    'On the left is the face under the center of your view. On the right is what you see. Both rings point in the same direction. Turn with Azimuth, then use Elevation to look up at the stars or down into the waves.',
+    'A WebGL shader samples a real cubemap made from six generated pictures of the coast. At an exact edge two faces meet. The left panel shows one of them. The right panel looks around from a fixed point.',
   ),
   101: study(
     ['Altitude', 48, 82, 61, ' cm'],
@@ -291,10 +291,10 @@ export const lessons: Record<number, Lesson> = {
     'Two equal close-ups show identical railings 6 and 66 meters down a straight bridge. The sun shines across it. Each square depth map covers one length of the bridge and the same eight meters across it. We sample the boxes at texel centers and use the closest texel for each point on the floor, without filtering or blending. The count tells you how many posts a map detects.',
   ),
   143: study(
-    ['Blocker height', 0, 143, 78, ' cm'],
-    ['Emitter width', 10, 210, 130, ' cm'],
-    'Lower the disk until it touches the floor. The lines above converge at each edge and the shadow below sharpens. Lift it and widen the light until the dark core disappears.',
-    'The upper slice traces rays past opposite edges. The floor view below averages visibility across 64 points on a disk emitter. Edge spread can exceed the width of the shadow core.',
+    ['Blocker height', 0, 143, 110, ' cm'],
+    ['Emitter width', 10, 210, 200, ' cm'],
+    'Look up at the lamp from the middle of the shadow on the left. How high must you lift the disk before a ring of light appears? Watch the center of the floor on the right.',
+    'A thin disk 96 cm across sits beneath a round lamp 200 cm above the floor. The left view always fits the lamp to the circle. The right view keeps the floor scale fixed and tests 64 paths per point. We calculate the dark core from geometry. The sample count estimates how much of the lamp is visible, ignoring differences in brightness with angle and distance.',
   ),
   144: study(
     ['Blocker height', 54, 177, 112, ' cm'],

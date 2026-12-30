@@ -18,10 +18,10 @@
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL’s deferred geometry pass motivates multiple attributes per pixel. Unity’s URP layout identifies albedo, normal, smoothness and optional additional buffers, showing why packing is implementation-specific.",
+      "reason": "The Unity URP layout identifies the albedo field and separate normal and smoothness data. LearnOpenGL reads multiple attachments at the same coordinate, supporting the chapter’s diagnostic example of inspecting a surface before lighting.",
       "version": 1,
-      "fingerprint": "b366745b4f61f67acfe2332562a11185890276e66cbd6590d85ab89f9ffb338a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d58635ed006cd4b1befc3b35cbc5c8b8145189bfda284abb40bccd91137b17a5",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",

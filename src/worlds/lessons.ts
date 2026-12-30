@@ -152,10 +152,10 @@ export const scenes: Record<number, Experiment> = {
   ),
   113: scene(
     'shadows',
-    percent('Foot clearance', 12),
-    sun,
-    'Watch the shadow separate from the feet as the lantern rises. Rotate the sun to see the gap open in a different direction.',
-    'The shadow is rendered from a light camera. This isolates the contact cue without a screen-space contact pass.',
+    percent('Coin lift', 0),
+    ['Sun angle', -130, 130, -90, '°'],
+    'Turn the sun and follow the dark crescent on the right. Lift the coin until that crescent disappears. The camera looks straight down, so the coin itself stays the same size.',
+    'The left view omits the coin’s shadow. On the right a shader reads the camera depth texture in 25 short steps toward the sun. We know the thickness of this coin and use it to test for a hit. The ray can rise 5 mm. There is no long shadow pass in either picture.',
   ),
   117: scene(
     'shadows',

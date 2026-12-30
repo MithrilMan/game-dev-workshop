@@ -3,7 +3,6 @@ import type { Study } from '../../worlds/primitives'
 import * as T from 'three'
 import {
   aqua,
-  amber,
   gold,
   ink,
   snow,
@@ -12,7 +11,6 @@ import {
   sphere,
   stick,
   line,
-  batch,
   glow,
   range,
   min,
@@ -70,42 +68,6 @@ function field({ root, a, b }: Study) {
     sphere(root, trail.at(-1)!, 0.043, glow(snow))
   }
   return b + ' × ' + rows + ' velocity samples · six tracer paths'
-}
-function curl({ root, a, b }: Study) {
-  const scale = a * 0.52
-  const flow = (x: number, y: number) => {
-    const potential = (u: number, w: number) => perlin(scale * u + 0.731, scale * w + 0.238) / scale
-    const h = 0.003
-    return v(
-      (potential(x, y + h) - potential(x, y - h)) / (2 * h),
-      (potential(x - h, y) - potential(x + h, y)) / (2 * h),
-    )
-  }
-  const heads: T.Vector3[] = []
-  const lines: T.Vector3[] = []
-  const colors: number[] = []
-  for (let i = 0; i < 460; i++) {
-    const p = v(rand(i * 29.31) * 6 - 3, rand(i * 0.38) * 2.8 - 1.4)
-    const color = new T.Color(flow(p.x, p.y).x < 0 ? amber : aqua)
-    for (let j = 0; j < b; j++) {
-      const mid = p.clone().addScaledVector(flow(p.x, p.y), 0.016)
-      const start = p.clone()
-      p.addScaledVector(flow(mid.x, mid.y), 0.032)
-      if (Math.abs(p.x) > 3.2 || Math.abs(p.y) > 1.55) break
-      lines.push(start, p.clone())
-      const rgb = color
-        .clone()
-        .multiplyScalar(0.02 + 0.7 * (j / b) ** 2)
-        .toArray()
-      colors.push(...rgb, ...rgb)
-    }
-    heads.push(p)
-  }
-  const g = new T.BufferGeometry().setFromPoints(lines)
-  g.setAttribute('color', new T.Float32BufferAttribute(colors, 3))
-  root.add(new T.LineSegments(g, new T.LineBasicMaterial({ vertexColors: true })))
-  batch(root, heads, 0.017, snow)
-  return '460 tracers · ' + b + ' steps · starts left in amber, right in cyan'
 }
 function terrain({ root, a, b }: Study) {
   for (const sign of [-1, 1]) {
@@ -232,8 +194,6 @@ export function sampling(s: Study) {
   switch (s.id) {
     case 175:
       return field(s)
-    case 176:
-      return curl(s)
     case 177:
       return terrain(s)
     case 178:

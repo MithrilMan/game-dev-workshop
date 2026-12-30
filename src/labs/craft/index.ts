@@ -64,8 +64,8 @@ export const lessons: Record<number, Lesson> = {
   19: lab(
     percent('Color overlap', 82),
     percent('Symbol size', 75),
-    'Make both signal colors identical. Can you still distinguish a pickup from a hazard on the lower row?',
-    'Only color distinguishes the signals above. Below, the same signals also have independent shapes. Moving the colors together tests redundancy without simulating a particular vision condition.',
+    'Look for the two neighboring rival towers. How small can the marks get before you have to stop and look closely?',
+    'Each row shows six flags from two teams in the same order. Color overlap moves the allied cloth from turquoise to the orange used by rivals. This removes one clue without trying to reproduce any particular person’s vision.',
   ),
   20: lab(
     ['Target bearing', -135, 135, 62, '°'],

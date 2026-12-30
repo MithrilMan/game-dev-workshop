@@ -63,19 +63,19 @@
   },
   "orbit": {
     "status": "verified",
-    "reason": "Ran the continuous case turn in #26 and single traversal in #166. Play advances the chosen control and a preset stops it. Checked the ordinary two-control surface #53 and model #138 also stay manually adjustable without a Play button. Compared wide and 320 px Studio and article layouts, keyboard and offline restores.",
+    "reason": "Timed the 1,600 step vase replay in Chrome. It finished in 3.93 s for a 3.8 s cycle. Checked moving frames and the last sample for the throw, sleeve and curl field too. The walk resumed from 25% and cycled. Keyboard changes to the time slider and preset switches stopped playback in all five studies.",
     "reviewed": "2026-12-30",
     "files": {
-      "src/labs/OrbitBench.tsx": "aa167bb0da20f9a8abfd92c578232c900d9cd02ae403a9adc5cfef856d488e08",
+      "src/labs/OrbitBench.tsx": "71839553ce2104990ec643a80b5984a1620461519872e3ae5b7f38e8bdeb2ff0",
       "src/labs/spatial.ts": "e0fab312274e6c585303ebd780fb240906bec26819fd1430157e66235ecf9be3"
     }
   },
   "runtime": {
     "status": "verified",
-    "reason": "Passed the current renderer to the optional study mount. Checked the new #80 capture as well as a zigzag beam in #166, the tunnel rising from 1 to 11.80 times exposure in #239, mirrored rays in #138 and both highlight shapes in #53. Switching lessons preserved the navy background and working controls.",
+    "reason": "Confirmed the dedicated two-texture path only serves the shield. Compared both presets on a mounted sleeve and an ordinary cubemap study. The gauges went from equal to unequal with correction and the lighthouse marker switched cube faces. Camera controls and offline setup restoration also worked on the new view.",
     "reviewed": "2026-12-30",
     "files": {
-      "src/labs/runtime.ts": "27304436b0a24eb2244a6100392a65cd53434f2e85b52aad04e5590d5c21bc31",
+      "src/labs/runtime.ts": "cd434302a25b6f98d54b3261efb13c9fde53dfe2933a5c6058ae6348b614eda1",
       "src/worlds/primitives.ts": "fd89fd98aeb713fe6b934b03c0bbf8ec149f7fcfb1876bd9bef11bcae52f5a0e"
     }
   },
@@ -102,30 +102,30 @@
   },
   "materials": {
     "status": "verified",
-    "reason": "The bump example reuses one sampled texture as its scale changes. In Studio the adjacent RGB normal tile stayed flat, displacement raised the sun above the rim, and tessellation changed 18 triangles to 4608. Verified bevel highlights, separated contact shadow, terrain mesh density and the wave marker in the other scene paths.",
+    "reason": "The coin uses its own depth target. Compared the other shadow scenes in their secondary article labs. Direct light at zero loses the lantern shadow, the map changes from visibly stepped at 32 to sharp at 1024, and the wide filter blurs the edge at fixed resolution. Reset and close worked. Also switched from the engraved tile to the coated pawn in Studio.",
     "reviewed": "2026-12-30",
     "files": {
       "src/studio.ts": "c8b008b0213df1e10b94818dfabc68ef4a8a5cbd4a593ca2399547661493c639",
       "src/MaterialLab.tsx": "9b4817dc601cd636fbb912d5d63ee62070f959a1e38d3d8013ae60c644e7760a",
-      "src/worlds/stage.ts": "7c23b4a7b06e3a48b70be16d918821729923ca031a5874733d969df1e1a92e8d"
+      "src/worlds/stage.ts": "4353b62fce2c3289b2020135defb593bcdee2266b51e36e8769fa93f6cb77cdf"
     }
   },
   "temple": {
     "status": "verified",
-    "reason": "Checked the signed aperture projection and its changing row descriptions in #220. After switching Studio through penumbra, prepass and bloom, each isolated signal still showed its distinct mask and the returned bokeh view accurately described the five upper sides and lower dots.",
+    "reason": "Switched from the stored depth display to rejected wireframe lines, the blue and orange selected-depth gap and the bright bloom mask, then back to the depth view. The isolated descriptions changed with their signals. Both depth variants leave the middle probe clear at the initial split.",
     "reviewed": "2026-12-30",
     "files": {
       "src/temple/Divider.tsx": "cf9f03ce33f855d3deea2bd74bf9d3c9eeb4bebbbe13610566ade89a2b020cef",
       "src/temple/Studio.tsx": "6b580e2a697217bede36d8dab1e3eaa13468d246b27c0c5a9c4f87379d1ccb75",
       "src/temple/bloom.ts": "75e72ef5bd6be8067761ec53a6c24c7f08b8f437620ead5d9a21f46b11d5eb7a",
       "src/temple/comparisons.ts": "2dd03bc2db5b2145e88fc00e8703010efd7132e283b8151f8c1d68c7c6a8c43b",
-      "src/temple/experiments.ts": "c59add3b05d296a1dd0a514ba9996f021510c560cee476b2fe42601145fdab02",
+      "src/temple/experiments.ts": "8df5cd17545146b7265f6ac80b5168cd88f14880f0696ca2d2d596df8d650e65",
       "src/temple/optics.ts": "cad1b34c26b51016686a1bd5e7f3805ffb416ede08993361e3ac96626aa842b2",
       "src/temple/particles.ts": "e27e007556c6e8d2b101820c40763e788009eafd2c6a75dc5ee91404557488f5",
       "src/temple/renderer.ts": "ed44a1c2821d0ea8e98d8c6de0c80252a8a77ca566032cc363fedcb9ddbde0e6",
       "src/temple/shaders.ts": "3d4f39e5ef5d629e746e561ed90af3a1f0601b9c9be09ddb614cc3b46a0a8ae6",
-      "src/temple/signalDescription.ts": "90dee5d37421e453313d37053ae98a9784a1135a7911210d291112c01da87b5e",
-      "src/temple/spatial.ts": "cf4979cdb0fe0820f1829767de144917c838fbc2dfaa3d6252ecd644d9d2e17e",
+      "src/temple/signalDescription.ts": "59787c7d06e039e844b08e50908101d2a7aadd53c5b9fabc5e4814138ca69a63",
+      "src/temple/spatial.ts": "59a51aaf996db688afcc5bb8dde4c984cbdcc47de096f66acea460092accd72d",
       "src/temple/studio.css": "d5e488e4729c8210e3eec820bdfdfaf4cc006b602e3238f6862cd5d752bf24d6",
       "src/temple/surfaces.ts": "b7ac5689429d5dfce6765915ebf70b8ac61cb2f2c56993742ae14cf0a50d502f",
       "src/temple/useEngine.ts": "76eb856115c7fab7fb7f134673c7025e73c645e591a4743d71d81b6e00d4aa38"
@@ -153,10 +153,11 @@
   },
   "craft": {
     "status": "verified",
-    "reason": "The mill now mounts independently. Compared both presets in Studio for the older landscape in Value Grouping, the beacon moving behind the gap, and the packed tile. The ridge still separates from the sky, the right pillar can hide the beacon and blue still isolates nine dots. The new strip restores both palettes and camera offline.",
+    "reason": "Mounted the new flag display in isolation. Both presets still change the squad accents in 18, the objective marker in 20 still pins to the right edge, and the mill in 4 retains its unchanged window across arrival palettes. Checked these neighbors in Studio.",
     "reviewed": "2026-12-30",
     "files": {
-      "src/labs/craft/characters.ts": "275f942dae41f1d89288da2463c05f08ca7060eca727cca08cce3bbdc616febf",
+      "src/labs/craft/banners.ts": "5d00954f159e9886044f521a76a8c098fb90c236ad4f271656de4f7e21268443",
+      "src/labs/craft/characters.ts": "c360b2c390fd89d23a60355f02f8886252cf6f4b53376a029fc7a2172d137c01",
       "src/labs/craft/impostor.ts": "31cbfb25b1b20a3629bf41f517348ac8fd29df418b70002cffc0d0f35fbf1183",
       "src/labs/craft/kit.ts": "701118d87b5b50aa667d4b24349f7ea5abe4bb752cc6f01a9b01cf2ac5fca42d",
       "src/labs/craft/land.ts": "789579a28a99933ad957732bd12fe3cc8a7dcbeb70cb1c398ff69371b729ee43",
@@ -167,43 +168,47 @@
       "src/labs/craft/paints.ts": "7d94b82656eff46eb058257747cf0b6fd9cab8df332aeaed15c14f7f0303701b",
       "src/labs/craft/plants.ts": "83193bad12dd9073719726fe181c2324c480023c036d7ab8badc302f6fc6b3be",
       "src/labs/craft/redPaint.ts": "df3f947e5dc9abddcd47f2b0ca6563fc63c518add999b3a910dfee3306ca45c4",
-      "src/labs/craft/render.ts": "38629e8eba69705bcce04c136b2a81fa5b533285a0d53e81a6bf7fadd8c85c0e",
+      "src/labs/craft/render.ts": "d23a0c19d7e9e3b8ef872a9106fd4b3c15447bab2c7d2a92a578797d2e1c16fd",
       "src/labs/craft/subdivision.ts": "7ee2937b276a204e5dcf3d55a9576470c76a50e57664d21b2129c602ae2a64dc"
     }
   },
   "light": {
     "status": "verified",
-    "reason": "Exercised the isolated engraving shader. In Studio the neighboring ray fan still mirrored about the normal, the analytic penumbra comparison lost its dark core, and blocked directions dropped from 72 to 38 when the capsule legs separated.",
+    "reason": "Checked the harbour across both edge and corner transitions. Inspected four nearby Studio comparisons after moving the cube out of optics. The frozen beacon stayed on the left, the doorway mixed two colors, the wingtip kept its mirror separation and the yellow reflection spread with roughness.",
     "reviewed": "2026-12-30",
     "files": {
       "src/labs/light/bridgeMaps.ts": "b35ab0af17ef403128c9fc0929cc8147806d8dbdc4c611805419c6017b24fc65",
       "src/labs/light/capsules.ts": "472c172df488125ed8e7cc4c8ff551c5be141964aebd09a0db9a455b12882ce7",
+      "src/labs/light/contact.ts": "cbf09a2b40bdc86b19232b9c8eaf3214b5ddc583bd592724cbaa558e79d4e7fa",
       "src/labs/light/engravedShield.ts": "eb6dd1faaa63db4991cf2c6377570d5222137c5cd7c5cf77cf2b31572f808b49",
       "src/labs/light/footprint.ts": "0a489f9003d87910e63cfb1815abce1ff373e5122dec306ce63aa9758725d85f",
       "src/labs/light/gate.ts": "e304b68a8109aa72e79c8de4777b7f746a6f48100b8af22c497edc8a4e01f1e4",
+      "src/labs/light/harbour.ts": "8bf410e33b7af09db5797a0f96f10d37c33d4f608caf0be7c85956bac6a64801",
       "src/labs/light/kit.ts": "2372b4efa02c36e8648a27626cea683e01ccc08a19c937f31d4f0f3770a9559d",
       "src/labs/light/ocean.ts": "48114bf442cacb92ac914fc9a97d2aa6c28b2469661866ffec1476c345d035ea",
-      "src/labs/light/optics.ts": "c3ee1470bf7902cc92f038955edd459417b64a4331349e2f71d23d7a9b311948",
+      "src/labs/light/optics.ts": "513d8c6d5637194c29441509b7f4c2efdd17326fa23e2403be39df7c798c8395",
       "src/labs/light/pool.ts": "58f23dfc1927af5626656fa85a11cf5f7230151995bfcba3fc70951c3f3a2a73",
       "src/labs/light/radiance.ts": "21ae2d53efb7767951d1d1d40ec66fe5d90ca618b86c1c14036bd7c924860fa8",
-      "src/labs/light/render.ts": "e4d45a06821336c04e55d2b0b9d278756286d7f134f643ff94a8936518bb20d3",
+      "src/labs/light/render.ts": "e6320bd3eefbd3dae387d6ade3b4d0ea38dc7c434af4ea5b5dab6b3e5c51524e",
       "src/labs/light/softbox.ts": "24efeb6577bb29ed4045c802a90992b1ab72a6dad2d3f8c0f83b8c36f0917a08",
       "src/labs/light/surfaces.ts": "7dba33cf51c703a79cbe9d1933548581df037d66b9e9f97f5bdb3506ff43133e",
-      "src/labs/light/visibility.ts": "52bc550015645f0b2c1833a38dd01c6d08090c58168255f73ceccb8322e7ae08",
+      "src/labs/light/visibility.ts": "68e07552aebbc5c510ed8d4785a5512c47aeb8d4101e29e338a07f267d4a995b",
       "src/labs/light/waterLens.ts": "c6a6dd69b5c55ab7f8489f4d0f7ddd8f0b87fdac021ec3f90c6cf942ebd599b3"
     }
   },
   "motion": {
     "status": "verified",
-    "reason": "The new moving mask changes roofs and crops at fixed tilt. Checked both Studio presets for the other weather studies. Shafts emerge between the trees, the volume gains a shaded ragged lower edge, and the mounted cloth still switches between two measured drops.",
+    "reason": "Checked the new painted vase through landing, removal and reverse scrubbing. Revisited both neighboring studies in Studio. The marked crate corner traces a loop on an off-center hit and the green blades bend away from their red tip markers. Neither view contains any of the pottery geometry.",
     "reviewed": "2026-12-30",
     "files": {
       "src/labs/motion/action.ts": "40793cb8b2afbc1584148dad990099290d5ace9462b3bc8398e0980f40ea6a88",
       "src/labs/motion/atmosphere.ts": "c4c6ab4c3ccd4009e343b3b6eb6742bf7dbb176894a1ed5fc4889f413ec388c6",
       "src/labs/motion/axes.ts": "8d18468de58010e775257c64040f9b61db07c85fd417314ecb1bcdad2971eae3",
       "src/labs/motion/beam.ts": "cab9f6009e962c541f49dcbf6d566f0d9070e1318a79a3cfa9cea1fa92f2044c",
+      "src/labs/motion/brazier.ts": "ddf03bde759e4a72312c036150a88675a85f92ebbe073a639b046e7f5894374c",
       "src/labs/motion/cloudFarms.ts": "12212aa4409bed8a05c7571b77245e92fe188b7667f50e2e2a250c755e67ee61",
-      "src/labs/motion/dynamics.ts": "d48d0450fc51ce03f61c7a78601790fb022d46c219b4b4ecd78a7c11d297afd7",
+      "src/labs/motion/dynamics.ts": "b7d7831b5b60af0fe5dccf50e286d93c50d934c661e5b35477d58728cbc01e9f",
+      "src/labs/motion/eddies.ts": "9638710d0d40c74329d47ad0bc2f2d1dd762080e02f9338e1319daae4f749e35",
       "src/labs/motion/expressions.ts": "76de6a78c8e07d0241120e6fbb685c0c715508b1f9b3cdb38a6899234b356610",
       "src/labs/motion/fibres.ts": "387c5b0280edde0e3bea990001f2f88635f247ed2ac0e7522ed9819de87ea5bc",
       "src/labs/motion/fluid.ts": "fa76d096930398e260aad0e5fa7f11f2702f93690ca763e4d723bd6bbd55b780",
@@ -215,14 +220,16 @@
       "src/labs/motion/kit.ts": "1cc1cd2643a82c35f45066948f35fc1152296f8f9199f7afebe42a353da02a35",
       "src/labs/motion/lift.ts": "ef774e98562af149d57e8f0d72d7e2dc219c5ff0a6b2d54fff9fb13103e93f8f",
       "src/labs/motion/mapping.ts": "6d9a77330b6c0b5cb0043a1e36b8d804fdeeddca7ec186bd25c07aab18042128",
-      "src/labs/motion/mechanics.ts": "38fe10f6e6e6055deb9c69688248346a645eb3a98d854e4e6fa3762feb748750",
+      "src/labs/motion/mechanics.ts": "5877ca9a54714bc575a8c82c86f88adba8706ed2c81eb401a32800be1042194d",
       "src/labs/motion/noise.ts": "6997c2233097219c884337f6dad95699ff87ede93dc9666bf381156f14b4fe87",
-      "src/labs/motion/particles.ts": "1c497e386bcb9ff412598881c8ca073d7bd864357ba42dfa50766898aeb9ff98",
+      "src/labs/motion/particles.ts": "07e212e8bebd1728b9400ee64eb3f8b24fb78bdabadb37ce6a6d1960a6579de9",
       "src/labs/motion/pennant.ts": "c0bf27197c394b4d7793a86bb497afb74fcbc14fe334f5865e9b055d135adc93",
       "src/labs/motion/pollen.ts": "2c7b99acf993b49789bc699d5108ee55999e0c31e8b741c3aa6ce99df90c7837",
       "src/labs/motion/pose.ts": "c83b8ad8ed8416bd853b3b765863868549338057f8285d8042a0227c3190becf",
-      "src/labs/motion/render.ts": "968ba7adae92de5c22b9995fb57071b0813e2cb70ee096d66738bc831ad69d53",
-      "src/labs/motion/sampling.ts": "e1bb153d569aafc34537834776304ab16187cb0bf181fa748d1a287a54fbeed4",
+      "src/labs/motion/pottery.ts": "07dddf72dcb7738c6f93d7a0632747ec4fb2a37f7d739e194f6d2408b68e9868",
+      "src/labs/motion/render.ts": "852762ae30f8e2ab4cb15a07c8b02dfe9c97bc0ab3f48265a2c40d3a1a67b12f",
+      "src/labs/motion/sampling.ts": "93cf3f07e1951406af9433c2ad49646eefb59caa853b7b551c2b0a979d09cde4",
+      "src/labs/motion/sleeves.ts": "45f79d3630f161b752fceb79233e2fba8be0e66408f7114df03571b0ad2a1f49",
       "src/labs/motion/sunset.ts": "05aaa53000766fea0b06516416c825614797f2dc9ca5a325b6a9d8a18202669b",
       "src/labs/motion/throwPose.ts": "61538a8382aabbebef520c6a0e343dede38d52fcd733719aa4737cdf34f97fdb",
       "src/labs/motion/throwing.ts": "5f0db6fa9cc849c561a32208bc4ba278298ee5eb70461ff75b96c7ce420f1e5d",
@@ -233,7 +240,7 @@
   },
   "pipeline": {
     "status": "verified",
-    "reason": "Tested both sides of the perspective cutaway change. The neighboring forward study still switches from seven to 42 candidate pairs. The reflected ray reaches five intersections and the oblique sampling study changes the long footprint, independently of the new cell test.",
+    "reason": "Verified that moving the teapot filter off the road shader leaves both history comparisons intact. The double car aligns at zero residual in Temporal Reprojection and the shifted history still trails in the reconstruction example. The independently mounted mosaic keeps its thin center stripe with extra lookups.",
     "reviewed": "2026-12-30",
     "files": {
       "src/labs/pipeline/clusters.ts": "af3c0496bef13591fd928efafb6ce15b5be965d0b58379ceab8c3fb33992de78",
@@ -244,9 +251,11 @@
       "src/labs/pipeline/impact.ts": "105cbc17c6df50c7a0a7810846e8817cff6b07ed12ad6792acb92c281de82fe4",
       "src/labs/pipeline/mosaic.ts": "bca3e5e9e0f4f5d1a6f90fb6bfc675dd7cb1596a6e4b601866afd01fd9d2720d",
       "src/labs/pipeline/passArtwork.ts": "edecea24558885ba0bac337f135b9752f989e02789c6ddd70fb4f8eefb6b6d7e",
-      "src/labs/pipeline/render.ts": "4e9cb4ed5ccc54e3185f2e99ff07b7126f49ed27c41e40dda3e6e1beaca6305c",
-      "src/labs/pipeline/screen.ts": "d3ee036dfde9e015e63a621f614ab41a5ee670f5861aefcf9981a1a2233146b1",
-      "src/labs/pipeline/space.ts": "0ef83dc3c547e56deb4451a61ac5e29dcb8dfaef52a2b2dbd7478d0e5090bd39",
+      "src/labs/pipeline/porcelain.ts": "98943c7b7f86c516f8505443add2384bd4b90a327fed19722c69ceaedaf3194b",
+      "src/labs/pipeline/render.ts": "d5e194e9548a907cf867180ead901dc7ea673692bbf4ba949fb4b59e421fc853",
+      "src/labs/pipeline/screen.ts": "9bc5f15d3c492ed59af202cbf08ebbcc7a61acc1ea81bacfaa630a9f1b7e408f",
+      "src/labs/pipeline/shield.ts": "a6f2a28da5a6fd6ee7726f428726f75fa2a6c95663c79e0024fee1159967ea97",
+      "src/labs/pipeline/space.ts": "a1761654c7c1ed1e99aafe3733f05e6d06effb47e11392267946cc2f48be9889",
       "src/labs/pipeline/streaming.ts": "37ecbdca7a1c15c079c13035cd6954d9390f14f3a9b7f75a7ee739a60c5bd431",
       "src/labs/pipeline/track.ts": "90cbff8cbcf11323fc06731cb98e67aa6954dd0d346ce4306497c4107cf90258",
       "src/labs/pipeline/tunnel.ts": "067914e9f9eb201d57c40323329b82bc257e6f6e3f87ad6f1977915017fd4d06",

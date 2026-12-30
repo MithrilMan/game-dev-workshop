@@ -102,20 +102,34 @@ export const lighting: Plates = {
   ),
   112: ball,
   113: pic(
-    'Missing contact',
-    'Near-field shadow',
-    'Look just behind the heel. The main shadow misses the sole by a few pixels, making the boot appear to float. A short visibility test fills that gap.',
-    (b) =>
-      rect(12, 87, 216, 33, '#b3a68e', 4) +
-      alpha(0.84, soft(1.7, solid('M105 102L146 102L217 89H163Z', B))) +
-      (b ? alpha(0.9, soft(1.6, oval(77, 102, 44, 5, B))) : '') +
-      solid('M60 18H103L98 73L101 97H32Q29 81 53 76Z', '#9363d0') +
-      solid('M81 18H103L98 75L101 97H82Z', '#604392') +
-      rect(31, 94, 71, 7, '#29223f', 1) +
-      line(56, 63, 83, 67, W, 3) +
-      line(54, 73, 81, 77, W, 3) +
-      arrow(142, 42, 102, 99, b ? C : O, 2) +
-      text(168, 31, b ? 'Contact' : 'Gap', b ? C : O, 12),
+    'Coin on the table',
+    'Lift the coin',
+    'Start at the white point on the wood. Each dot is a depth check toward the light. The first check inside the gold coin blocks the light. The search stops after 25 checks.',
+    (adjust, b) => {
+      const lift = adjust ? Math.round(b * 100) * 0.07 : 0
+      const bottom = 108 - lift * 6
+      // The same 14 mm coin and 3:1 travel as the overhead study.
+      const checks = Math.max(8, Math.ceil((lift - 0.00001) / 0.2))
+      const hit = checks <= 25
+      const n = Math.min(25, checks)
+      return (
+        rect(7, 108, 226, 11, '#aa6546', 1) +
+        rect(60, bottom - 10.8, 84, 10.8, '#ce742a', 2) +
+        rect(60, bottom - 10.8, 84, 3, '#ffda79', 1) +
+        loop(14, (i) => line(63 + i * 6, bottom - 6, 63 + i * 6, bottom - 2, '#8e411e', 1.8)) +
+        text(101, bottom - 16, 'Coin', W, 12) +
+        arrow(184, 40, 114, 17, O, 2) +
+        text(165, 15, 'Toward light', O, 11) +
+        line(171, 108, 171 - n * 3.6, 108 - n * 1.2, D, 4) +
+        loop(n, (i) => dot(171 - (i + 1) * 3.6, 108 - (i + 1) * 1.2, 1.15, C)) +
+        dot(171, 108, 3.8, W) +
+        (hit ? dot(171 - n * 3.6, 108 - n * 1.2, 3.25, W) + dot(171 - n * 3.6, 108 - n * 1.2, 1.7, B) : '') +
+        text(120, 134, hit ? 'Hit at check ' + n : 'No hit in 25 checks', W, 12)
+      )
+    },
+    'Coin lift',
+    (p) => Number((p * 7).toFixed(2)) + ' mm',
+    100,
   ),
   114: pic(
     'Point source',
@@ -824,35 +838,39 @@ export const lighting: Plates = {
     (p) => Math.round(16 * p) + ' / 16',
   ),
   143: pic(
-    'Touching the ground',
-    'Raised above ground',
-    'Follow the two rays that skim the right edge of the card. The floor between them sees only part of the panel. Lifting the card widens this transition, called the penumbra.',
-    (b, p) => {
-      const separation = b ? 46 * p : 0,
-        h = 102 - separation
-      const k = separation / (h - 18),
-        center = 24 * (1 + k),
-        blur = 32 * k
-      const inner = center - blur,
-        outer = center + blur
+    'Disk on the floor',
+    'Adjustable gap',
+    'The white dot marks the right edge of the disk. See where the two lines through it reach the floor. Between those marks, only some of the lamp is visible.',
+    (adjustable, p) => {
+      // A diameter through the 200 cm lamp and 96 cm disk, drawn at 0.4 units per cm.
+      const cm = adjustable ? Math.round(90 * p) : 0
+      const y = 102 - 0.4 * cm
+      const spread = cm / (200 - cm)
+      const inner = 19.2 - 20.8 * spread,
+        outer = 19.2 + 59.2 * spread
       return (
-        rect(9, 102, 222, 16, '#e1ba86', 0) +
-        source(64) +
-        loop(36, (i) => {
-          const w = outer - ((outer - inner) * (i + 0.5)) / 36
-          return alpha(1 / (36 - i), rect(120 - w, 102, 2 * w, 16, B, 0))
+        rect(8, 102, 224, 14, '#f9d59a', 0) +
+        loop(42, (i) => {
+          const x = inner + ((outer - inner) * (i + 0.5)) / 42
+          return alpha(1 / (i + 1), rect(120 - x, 102, 2 * x, 14, B, 0))
         }) +
-        line(88, 18, 120 + outer, 102, O, 1.5) +
-        line(152, 18, 120 + inner, 102, C, 1.5) +
-        rect(96, h - 6, 48, 6, S, 1) +
-        dot(144, h, 2.6, W) +
-        text(120, 11, 'Area light', O, 10) +
-        text(53, h - 1, 'Card', W, 10) +
-        text(120, 134, blur > 0.5 ? 'Partial light at each edge' : 'Sharp edge', W, 10)
+        solid('M139.2 ' + y + ' L' + (120 + inner) + ' 102H' + (120 + outer) + 'Z', '#ffbf573b') +
+        line(80, 22, 120 + outer, 102, O, 1.8) +
+        line(160, 22, 120 + inner, 102, C, 1.8) +
+        rect(80, 17, 80, 5, O, 1) +
+        text(120, 12, '200 cm lamp', O, 11) +
+        rect(100.8, y - 5, 38.4, 5, '#ff8366', 1) +
+        text(45, y - 1, 'Disk', W, 11) +
+        line(61, y - 3, 97, y - 3, W, 1) +
+        dot(120 + outer, 102, 2.4, O) +
+        dot(120 + inner, 102, 2.4, C) +
+        dot(139.2, y, 2.4, W) +
+        text(120, 132, cm ? 'Soft edge · ' + Math.round(spread * 200) + ' cm wide' : 'Sharp edge', W, 12)
       )
     },
-    'Floor gap',
-    (p) => Math.round(46 * p) + ' px',
+    'Gap under disk',
+    (p) => Math.round(p * 90) + ' cm',
+    83,
   ),
   144: pic(
     'From surface to lamp',

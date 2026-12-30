@@ -4,65 +4,65 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The raw-depth example identifies a projection change and a possible clipping boundary. Drawing a crate twice separates opaque order from optional transparent depth writes.",
+      "reason": "A tower window and a gate bar compete at one marked sample. Both orders converge while the rest of the window remains visible. The blade then separates an almost white depth display from a real clipping event. The text distinguishes meters in the drawing from projected values.",
       "version": 1,
-      "fingerprint": "b35b0b6c9a2b87bcd4ef9f46315cc2a7a848b00e3f4051118fc7f6eea6652da9",
-      "reviewed": "2026-12-29"
+      "fingerprint": "df57bda8a0682dc989b718d2aed0ba53722c07dc4637b2bcd4c72f86cc4ca829",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "A fixed probe reads the tree at 8 m until a closer crate covers it. The corresponding 3 m depth is brighter in the illustrative linear display.",
+      "reason": "At one drawn object the ring covers the lit window at 9 m or the gold bar at 3 m. At two both views retain the bar with blue windows visible through the gaps. The two labels distinguish replacing a farther record from rejecting it. Read at phone width and enlarged.",
       "version": 2,
-      "fingerprint": "a3732e22e32d211410326e60e24ac245383e1f3f807b45e4c04b5b59d5cc7c92",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0d4c1896ffe9a3c1a9a421ea3f8b5622c1e6b5120dad0296f4c29fd813ace6a4",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL describes depth comparisons and nonlinear perspective storage. Unity’s URP depth reconstruction guide connects depth and projection to position.",
+      "reason": "LearnOpenGL describes comparing, updating and reconstructing perspective depth. Unity shows how sampled depth and the inverse view-projection matrix recover a point. The SSAO example illustrates another use for visible-surface data.",
       "version": 1,
-      "fingerprint": "593bf822dd57b2303b6239113f91aa71eb8a521116ba4d5cfcd3bbab6f89c476",
-      "reviewed": "2026-12-29"
+      "fingerprint": "7ddbe3aa46a3c9781a06a341f42c92c6c8784a7bf25f2eb15529fde9719b7261",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The gate, trees and tower maintain a readable three-step brightness order without ordinary material colors. Checked at 320 px on the ImageGen study.",
+      "reason": "The bright arch, gray trees and dark tower remain distinct at 320 px. The opening explains the illustration’s near-white convention and distinguishes it from the dark near surfaces in the live temple.",
       "version": 1,
-      "fingerprint": "60ef4db5d057927d2488175ed443b1a04e4795c92c16e077a4304b09c6f7ac48",
-      "reviewed": "2026-12-27"
+      "fingerprint": "412f916a6a372fb0bd2dc059e69e4def9f16e6a8665864998af7c591eb7bf263",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving the crate across the probe switches the distance rather than averaging the two surfaces. The caption identifies the display as a linear visualization.",
+      "reason": "The two panels move from empty at 24 to the first object at 25, then from separate views at 74 to the same visible result at 75. Reversing restores the earlier values. Reset returns to one drawn object and the shared slider value survived an offline reload.",
       "version": 1,
-      "fingerprint": "e66fc78bc52b0d829847621bf9aeddd96a1fae7fa6c4cd3b583ae6773ef04d94",
-      "reviewed": "2026-12-27"
+      "fingerprint": "83f6b8bd953f6ce05e233ed6c60770a25bb2336e0f40789b144f86ce36410504",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
-      "reason": "Moving the near plane from 0.1 to 6 meters kept the center hit at 7.23 m but changed its projected value from 0.9877 to 0.1881. The raw display regained contrast. The readout is projected from a ray hit before depth quantization.",
+      "reason": "Checked the WebGL depth texture, perspective display and axial reconstruction. With a 6 m near plane the second zoom read 6.03 m. The third clipped the blade and the center jumped to 13.26 m. Moving the near plane back to 3 m restored the sword at 5.43 m. Far plane endpoints changed the projected number. Isolate pixels matched when only exponent changed. The readout is a CPU ray estimate.",
       "version": 2,
-      "fingerprint": "65fc5681348cd8c19f81456ad3a020dc9528dec74f6cb4c1decd1b136c5897d1",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a2247146a3d163e78158edf249524500f621ac47459f409993fb4be0e725b017",
+      "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",
-      "reason": "Moving the near plane brought the sword out of the pale perspective depth image. The stored-depth view preserved the silhouette. The paired display uses a distinct linear scale.",
+      "reason": "Tried the 10 cm and 3 m comparisons, isolated the depth at 3 m and checked the exponent question and the hidden lamp exercise. Reset and restored a copied 63 m far plane offline on a phone viewport. All three new captures showed the corresponding views without WebGL.",
       "version": 1,
-      "fingerprint": "07efbeeadb398ec89907739bc3ae55a7e5bcc933d43e8c81d3b09c2bbb66a461",
+      "fingerprint": "31e3e79e3785231338c227ea3eca2206f0776e4660a577d77e7380bc8e1cf7a7",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "The stored-depth view changes from almost white at 0.1 m to a dark blade against distant gray stone at 6 m. The same projection test keeps the far plane fixed.",
+      "reason": "Both setups kept the sword at 7.23 m and the far plane at 64 m. Changing only the near plane moved projected depth from 0.9877 to 0.1881. The blade separated from the stone on the perspective side. Both answer paths explain why multiplying by the far distance would fail.",
       "version": 1,
-      "fingerprint": "2de5efa59c0e2733baf31cbd1b5bf05cbb72bcc422a724ef62c729fb8e304b2b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "6b3c5ca6afc6806c977c59118cc3e718ded30efa9068f3986c4f6eb3a3c3bdf4",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The center readout distinguishes metric distance from projected depth while near plane moves from 0.1 to six meters at fixed far plane. Keyboard at 320 and 1440 px · Near plane 0.1 m to 6 m, Display exponent 0.5 to 6, Far plane 18 m to 100 m.",
+      "reason": "The 32% initial split leaves the center ring clear. Used the divider by keyboard and pointer, camera controls, both themes, enlarged view and reduced motion. The distance and projected number wrap at 320 px. Offline article and both Studio URLs restored. Without WebGL the arch is labeled as an illustration and the gate exercise still works.",
       "version": 1,
-      "fingerprint": "542fb16a38842ec5a1b73a00a0e62b8c07965cc64f9bf1e4c182bd220da97e02",
+      "fingerprint": "31fe7eea814a0605ca6fa294748d86388b16bdd923f92e0acd1f9f39df566379",
       "reviewed": "2026-12-30"
     }
   }

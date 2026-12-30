@@ -7,12 +7,15 @@ export const fieldLessons: Record<number, Lesson> = {
     'Follow the gold tracks from left to right. At zero swirl all paths are straight. Reverse the swirl to bend them the other way. A coarser grid also changes their route.',
     'A sampled velocity grid guides a set of tracers using bilinear interpolation. This exercise sets velocity directly. It does not integrate a force or solve for pressure.',
   ),
-  176: lab(
-    ['Noise scale', 1, 5, 2, ''],
-    ['Trace time', 5, 52, 30, ' steps'],
-    'Follow neighboring paths as they separate around the same turn. White dots mark the heads. Longer traces reveal closed swirls hiding in the short segments.',
-    'Finite differences of a smooth seeded potential give a rotated gradient in two dimensions. Midpoint integration approximates each path. Numerical sampling can still change particle spacing.',
-  ),
+  176: {
+    controls: [
+      ['Noise scale', 1, 5, 2, ''],
+      ['Trace time', 0, 52, 30, ' steps'],
+    ],
+    observation: 'Press Play and follow the yellow rings. On the left the marked dot travels downhill. On the right it follows a contour. The counters tell you how many squares still contain at least one white dot.',
+    method: 'Both views start with 256 dots on the same map of twelve waves. JavaScript computes the slope and traces each path with small midpoint steps. The map repeats across the edges. Trails show up to 18 recent steps. The count measures coverage by dots, so it can’t prove that an area stays constant.',
+    cycle: { axis: 1, milliseconds: 4100, once: true },
+  },
   177: lab(
     ['Octaves', 1, 6, 4, ''],
     ['Persistence', 12, 72, 48, '%'],

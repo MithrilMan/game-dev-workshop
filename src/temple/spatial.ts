@@ -56,17 +56,17 @@ export const spatial = {
     group: 'Visibility',
     terms: [202],
     signal: 'Depth gap',
-    question: 'Can one pixel store both the planter and the sword?',
+    question: 'Where did the rest of the blade go?',
     tryIt:
-      'Gold marks a slice across the camera view. In Compare, drag the divider across the blade. Scene depth stops at the planter. Selected depth reaches the sword. Try a slice at 1 m to catch the leaves instead. In Isolate, brighter orange means a wider gap.',
+      'On the left, gold marks any visible surface in the chosen distance range. On the right, only the sword and cloth can turn gold. Stripes mark the parts behind something else. Set Depth tint to zero to see the original scene.',
     method:
-      'Two buffers record the nearest surface along each sight line. The first includes everything. The second draws only the sword and cloth. Each depth is converted to meters along the camera axis. Light blue falls in front of the slice and dark blue behind it. Isolate ignores the display controls and subtracts the two distances. It excludes empty pixels and saturates at a gap of 4 m. Two overlapping selected objects would still share only one selected depth.',
+      'The same camera renders two depth textures. One includes the temple. The other draws the sword and cloth alone. Slice center and thickness set the band of depths to highlight, measured along the camera axis. The shader stripes a selected surface when it is more than 1 mm behind the scene surface. Isolate shows that gap without the slice or tint, reaching full orange at about 4 m. Empty samples stay black.',
     axes: [
       ['Slice center', 0.2, 14, 0.05, 5.2, ' m'],
       ['Slice thickness', 0.05, 4, 0.05, 0.9, ' m'],
       ['Depth tint', 0, 1, 0.01, 0.85, ''],
     ],
-    camera: [-59, -2, 5.2, 2.28],
+    camera: [-62, 1, 5.2, 2.28],
   },
   outline: {
     title: 'Selective outlines',
@@ -128,10 +128,8 @@ float itemDepth(vec2 uv) {
   float d=texture2D(objectDepth,uv).r;
   return 1./((d*2.-1.)*unproject[2][3]+unproject[3][3]);
 }
-vec3 depthSlice(vec3 surface, float depth) {
-  vec3 tint=mix(vec3(.007,.018,.062),vec3(.22,.6,1.),smoothstep(-2.,2.,p.x-depth));
-  float gold=1.-smoothstep(.5*p.y,.5*p.y+.008,abs(depth-p.x));
-  return mix(surface,mix(tint,vec3(1.,.32,.004),gold),p.z);
+float depthBand(float depth) {
+  return 1.-smoothstep(.5*p.y,.5*p.y+.008,abs(depth-p.x));
 }
 float scoutSight(vec2 from, vec2 target, float radius, float eye) {
   float inRange=1.-smoothstep(radius-.13,radius,length(target-from));
@@ -248,10 +246,14 @@ export const spatialShaders: Record<keyof typeof spatial, string> = {
   customDepth: /* glsl */ `
  float item=itemDepth(v);
  float mask=selected(v);
- before=depthSlice(color,z);
- color=mix(color*.055,depthSlice(vec3(.12),item),mask);
- float gap=clamp((item-z-.001)/4.,0.,1.);
- signal=mask*mix(vec3(.008,.028,.052),vec3(1.,.31,.008),gap);
+ float gap=max(0.,item-z-.001);
+ float stripe=step(.49,fract((gl_FragCoord.x+gl_FragCoord.y)/11.));
+ vec3 amber=vec3(1.,.36,.008);
+ vec3 backing=color*.24;
+ vec3 marked=gap>0.?mix(vec3(.12,.036,.002),amber,stripe):amber;
+ before=mix(color,mix(backing,amber,depthBand(z)),p.z);
+ color=mix(color,mix(backing,marked,mask*depthBand(item)),p.z);
+ signal=mask*mix(vec3(.016,.16,.34),vec3(1.,.31,.008),min(1.,gap/4.));
  `,
   outline: /* glsl */ `
  float edge=0.;

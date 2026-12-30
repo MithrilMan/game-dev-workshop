@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The ladder establishes contact as the visual clue. The two-card overlap shows a failure of a single blocker estimate, distinct from the disk’s direct emitter sampling.",
+      "reason": "A walk beneath the ends of the plank introduces the umbra and penumbra through the visible part of the sun. The side view leads to an indoor version with known dimensions. An overlapping pillar illustrates how the average blocker in PCSS could misrepresent both objects.",
       "version": 1,
-      "fingerprint": "3d5e1bac6acecc88e029400f87e26a141e4bca0146bc00c5464a997af7a3b7b8",
-      "reviewed": "2026-12-29"
+      "fingerprint": "cdccca97a2063754a9547e165f76225c44e52a5af82450d5af40d8cb565b7d1a",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At contact the cyan and gold rays share a landing point. Raising the card separates those intersections and produces a widening gradient under the same emitter.",
+      "reason": "With both disks down the floor marks coincide. At 75 cm the amber and blue lines cross at the same white rim and land 120 cm apart. The fixed panel stays sharp at the maximum gap of 90 cm, where the second edge spans about 164 cm. Checked the enlarged view and stacked phone layout.",
       "version": 2,
-      "fingerprint": "e5dc30fbdf9f69902b83a523ca7653c96de369908167e7db027f41853e396e56",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0ad14c7e0dd14c3bf66d1577b8e346c6133b3851650780c7c49d641bd4112c56",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "With zero gap the rays meet on the floor. At 46 px they delimit a wide transition. The fixed panel separates the effect of caster height from emitter width.",
+      "reason": "Following the rim with the arrow keys, Home, End and reset preserved the 200 cm lamp in both diagrams. The separate study changed height and emitter width independently. Copied and restored the 45 cm diagram with an oblique camera and also a 170 cm lamp at contact offline.",
       "version": 1,
-      "fingerprint": "91284c6f9f7f32d85a32bb0077b9a39aef443ff0154dbb9f9d60d1da00491e20",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8486492fcdea34d449a1d6a2c1586c059d2ccaa47656934af18cda91e52a6fa6",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Revisited GPU Gems 3 chapter 8 for blocker search, penumbra estimation and filtering, and GPU Gems chapter 11 for PCF. Epic’s distance field example shows the edge near contact. Its virtual maps are another implementation, distinct from the 64 disk samples here.",
+      "reason": "Epic illustrates near contact and a widening penumbra with distance fields. GPU Gems 3 section 8.6 describes the blocker search, estimate from similar triangles and filtering in PCSS. GPU Gems chapter 11 explains PCF. Virtual maps are additional context. The disk shader tests paths directly.",
       "version": 1,
-      "fingerprint": "a3c61ddbcc7a2831fad663e024a4b01326e1309c1a0c6c0117f31fc961818f5b",
+      "fingerprint": "7bde2132742fa1f7e3cfe850e1f5ea01cecd93851c76e1304c6e6678e1103534",
       "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The touching end and raised support show different distances. The corresponding sharp and diffuse shadow boundaries survive at phone width.",
+      "reason": "The left end of the board meets its own crisp dark patch. The shadow fades into the paving near the raised end even at phone width. The painted courtyard is a qualitative example.",
       "version": 1,
-      "fingerprint": "330a9ba46bb0fd3eefb38327f3ef74adb85eda14306bfb7d5727aaf3f854293e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c61f09383361133412d414d3f0751c7a42fc928a26696266ce5dbe4cc96dba95",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "At contact both emitter widths produced the same hard disk shadow. Raising the disk separated the edge rays, and a wide source eventually eliminated the dark core. The lower view averages 64 disk samples without shadow-map filtering.",
+      "reason": "Tested 10, 200 and 210 cm emitter widths at contact and obtained identical frames. For the 200 cm emitter a 95 cm gap left 1.9 cm of umbra. At 96 cm the width reached zero with no visible samples. At 97 cm the first point appeared and the floor center brightened. At 110 cm I counted 15 of 64. Reducing width to 100 cm returned a 91.1 cm core. The finite sample count and geometric core measurement are distinct.",
       "version": 2,
-      "fingerprint": "eb7573aa830fb5573faf1536da791d9e980b773f77d9d7e5ab071619e9915d8c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "593f3017a86f99661a582463a7efa37199a325ff1aa207ac313ab82ee20ada4f",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "At contact the lower disk is solid and the projected edge lines meet. Raising the disk 110 cm under the same 2 m light eliminates the core and gives a 2.44 m spread in the sampled model.",
+      "reason": "Under the same 200 cm lamp, the first preset hides the whole source and leaves a sharp disk on the tiles. The second reveals an orange ring and lightens the center. Checked the question by trying the 100 cm lamp at 110 cm height and comparing the wider one. Both answer explanations match the views.",
       "version": 1,
-      "fingerprint": "e745cd9eeb6c2e1e965279059dfdd9c3a3436340990f8ed7a10562b3228b54d0",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a23c17280f0f980ecf919ca99ea32a10af70e3e202d54afd696707df8edb5618",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Lifting the disk reports 2.44 m edge spread and explicitly states that no fully dark core remains. Keyboard at 320 and 1440 px · Blocker height 0 cm to 143 cm, Emitter width 10 cm to 210 cm.",
+      "reason": "On the 320 px layout the readout gives the number of open paths and the width of the core. The diagram gives the soft edge width separately. Checked both themes, keyboard answers, expansion and camera reset. The labeled recorded frame loaded with WebGL disabled in the article and Studio.",
       "version": 1,
-      "fingerprint": "e088aaa74b1e0b14b5f36a17bf40c3fc6f07290dfdc164bced05975d462a7e57",
+      "fingerprint": "78af2e9b015262f3ea693c20de7a191b6bb63313392d6dbfb0850879aeaf45a8",
       "reviewed": "2026-12-30"
     }
   }

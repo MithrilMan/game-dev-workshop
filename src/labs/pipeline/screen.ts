@@ -56,12 +56,6 @@ const shaders: Record<number, string> = {
  col=mix(col,vec3(1.,.95,.35),arrow(uv,vec2(.34,.32),dx));`,
   257: `float shift=A*.28;
  col=mix(race(uv,.54-shift+shift*B),race(uv,.54),.48);`,
-  258: `vec3 base=dirty(uv);float weight=0.;
- for(int i=-2;i<=2;i++)for(int j=-2;j<=2;j++){
-  vec3 s=dirty(uv+vec2(float(i),float(j))*b/(aspect*630.));
-  float w=exp(-5.*dot(s-base,s-base));col+=s*w;weight+=w;
- }
- col/=weight;`,
   265: `vec2 scale=vec2(a,.5*a);
  vec2 p=vec2(.25+.5*fract(uv.x*2.),uv.y);
  vec2 q=(floor(p*scale)+.5)/scale;
@@ -109,7 +103,6 @@ vec3 race(vec2 q,float x,float offset){
 }
 vec3 race(vec2 q,float x){return race(q,x,.5);}
 float L(vec3 c){return dot(c,vec3(.21,.72,.07));}
-vec3 dirty(vec2 q){return race(q,.5)+(hash(floor(q*vec2(540.,270.)))-.5)*A*.66;}
 vec3 tunnel(vec2 q,float mask){
  float d=length((q-vec2(.5,.43))*vec2(1.6,1.));
  return race(q,.5)*mix(1.,.15,smoothstep(.84-mask*.79,.85-mask*.79,d));
@@ -270,7 +263,6 @@ export function screen({ root, id, a, b }: Study) {
   if (id === 245) return 'Chroma ×' + (1 + 0.03 * a).toFixed(2) + ' before compression'
   if (id === 257)
     return 'Residual history error · ' + (0.28 * a * (1 - b * 0.01)).toFixed(1) + '% of frame width'
-  if (id === 258) return '5 × 5 samples · Similar colors carry more weight'
   if (id === 279) return 'Full detail inside cyan lines · ' + a + '× coarser spacing outside'
   return 'Forced mip level · ' + a
 }

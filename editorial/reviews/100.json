@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Explains a direction lookup with a scaled arrow and separates face orientation errors from cross-face filtering artifacts.",
+      "reason": "A tripod and paper cube explain why the same viewpoint matters. Following the stripe into the adjoining picture establishes a different direction per pixel. The helmet changes those directions. Sailing to the door exposes the missing distance.",
       "version": 1,
-      "fingerprint": "dd18501712cd9bfcd2cabeb01b189b156c436b5189acaec9b4727618fa8d1d4d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a3ac5d840f9b2ddb72aaa0dd1f31311dec51c147485c0d85cddaefe3160de91d",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The top-down ray starts at the negative X wall and ends at negative Z. The highlighted square and dot in the unfolded cube move with it, leaving the two vertical faces unused.",
+      "reason": "Swept the net and overhead plan from −90° to 180°. The dot meets the lighthouse at 45° and continues down the right wall past it. At 134.1° the dot is still on +X and by 136.8° both panels show −Z. Floor and ceiling stay unused. Reviewed reset, phone and enlarged views.",
       "version": 2,
-      "fingerprint": "403f17ec5741301443bb040256ae3afa3045196ab369a7936e1b95dcfe4ba0c9",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c557cfb840c71aae10f49dbf1be5061cadb838081190ebdd82e6066bfbb7ab63",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL’s Cubemaps introduction and face layout establish six 2D images sampled by direction. Epic’s Reflection Environment gives a use for the resulting local view.",
+      "reason": "LearnOpenGL explains the six directional images and reflected vector. Checked the sign change for the horizontal coordinate on +X against the Khronos major axis table. Epic describes how the capture position affects a room reflection.",
       "version": 1,
-      "fingerprint": "a5d6c5f6b4041af7dc495ca5e8cb0b6b0fe5c02b19db73f372491e6dd80b1051",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9e99af76b7086fae8e5134c17b2adb588f155c03c30de207fe78586272434195",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "All six regions of the conceptual cube net are visible in the crop. The painted panorama illustrates placement, with precise projections left to the diagram.",
+      "reason": "The bridge, street, shops and mill remain readable on the phone with sky above the street and stones below. The painted net illustrates folding. The WebGL study supplies the perspective views.",
       "version": 1,
-      "fingerprint": "4d716bbe0e5767af5fd422676b82097de04884ed1eaf73889b9ddbe44eb3d596",
-      "reviewed": "2026-12-27"
+      "fingerprint": "2f8e37ed1beee36f31eb09b697b698c6b320029daaf6f3d05ad980264b3f7519",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Sweeping the horizontal angle moves the lookup across side faces of the unfolded cube. The caption explains why the top and bottom cannot be reached with this control.",
+      "reason": "Moving the drawing by keyboard shifts the wall highlight and matching point in the net together. The separate live controls can also aim straight up toward the stars or down into the waves. A saved 45° drawing reopened alongside a 51° live view.",
       "version": 1,
-      "fingerprint": "9aed9a6c35ac5ac8db8cf3d4039faa76546ff8000d15e466f36cd3e2bc70f453",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e1ce669895705353bdfd0cfc17f1d9d0cb48dcd802fd66c3ca9b215d1ac705de",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "At zero elevation, crossing 45° azimuth moved the lookup from the edge of +Z onto +X. Elevation extremes selected opposite Y faces. The square plots the remaining coordinates at the cube hit, before texture orientation or filtering.",
+      "reason": "Inspected six generated faces in WebGL. At 44° the ring is at 98% of +Z, then on the shared edge and at 46° at 2% of +X. At 45° azimuth, raising elevation from 35° to 36° crosses onto +Y while the lamp stays in view. Stars and sea distinguish the tilt extremes. Also tested reset and the recorded image.",
       "version": 2,
-      "fingerprint": "251615e52b7aa3e71ee3466d39b28ee75bdc22ffefff878b18ca43832e4ba0c9",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9573ea7bc2e783d269ef5ee91ba066ea6e769a1af57d9abe27d9507162200b7f",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "With elevation zero the dot moved from the right edge region of +Z to the upper area of +X at 39° and 51°. The readout shows the face switch before texture orientation.",
+      "reason": "Turning from 39° to 51° at zero elevation swaps the halves of the tower at the edges of +Z and +X. The right view preserves the stripe, door and roof through the turn. Tested both explanations in the article and the corresponding Studio presets.",
       "version": 1,
-      "fingerprint": "82fa58eb41462962680a040ab544ce3108c6fe7f2237700ce71b5c7c22ca0691",
-      "reviewed": "2026-12-29"
+      "fingerprint": "10c1379f9431433de6d4df4eef1ada84f93d0ae8e5b74df2a1ef1e4e1d9e379a",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The face name and coordinates identify the positive X face after crossing the boundary with a horizontal ray. Keyboard at 320 and 1440 px · Azimuth -170° to 170°, Elevation -85° to 85°.",
+      "reason": "Face names and percentages accompany the locator rings. Keyboard, expansion, reset, light and dark views and saved settings worked. Reloaded the article and Studio offline at 1500, 390 and 320 px. With WebGL off, the labeled default capture and movable diagram remain usable.",
       "version": 1,
-      "fingerprint": "7a1c264efc817662a932fac17c25d5801a0bbebe45b40f04e9a75e096bd0d7f2",
+      "fingerprint": "a2137776a074bbf45559417fd3a36e7225e804b7ee75aa17b3fd881674daae91",
       "reviewed": "2026-12-30"
     }
   }

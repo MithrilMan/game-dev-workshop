@@ -165,11 +165,11 @@ export const design: Record<number, Exercise> = {
   19: [
     ['Color alone', [100, 0]],
     ['Add symbols', [100, 95]],
-    'Both rows use nearly matching colors. Locate a hazard among pickups when the lower row gains rings and crosses. This is a redundancy test.',
-    'Can this prove the palette works for everyone?',
-    'No, it tests a second cue',
-    'Yes, matching hues simulate every condition',
-    'Symbols may help when color fails. Their size, contrast and meaning still need testing with players.',
+    'An allied tower flies a ring. Rivals use an X. Start with Color alone and try to name a friendly tower. Add symbols and read the row below.',
+    'Your teammate says “Meet me under the green flag.” You’ve set every flag to orange. How could you agree on a meeting place?',
+    'Give the tower a name or number that everyone can see',
+    'Ask your teammate to make their green brighter',
+    'A tower number survives both players’ palette choices and distinguishes one allied tower from another. Changing the green on your teammate’s screen leaves your own flags orange.',
   ],
   20: [
     ['Inside view', [12, 12]],

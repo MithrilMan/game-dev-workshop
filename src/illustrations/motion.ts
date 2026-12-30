@@ -374,22 +374,53 @@ export const motion: Plates = {
     'Halo strength',
   ),
   173: pic(
-    'Particle state',
-    'CPU update',
-    'Advance the clock by one second. The three records show the same age but different distances because the CPU adds each particle’s own speed times elapsed time to its position.',
-    (b, p) =>
-      loop(3, (i) => {
-        const x = 33 + (b ? p * (i + 1) * 42 : 0),
-          y = 32 + i * 38
-        return (
-          line(22, y, 171, y, D, 3) +
-          spark(x, y) +
-          text(202, y - 2, Math.round((x - 33) * 10) / 10 + ' px', W, 11) +
-          text(202, y + 11, (b ? p : 0).toFixed(2) + ' s', C, 10)
-        )
-      }),
-    'Elapsed time',
-    (p) => p.toFixed(2) + ' s',
+    'One spark',
+    'Contacts reported to the game',
+    'Wind the clock back to zero. Follow the spark down the steps. Each time it lands, the game receives the step number and the time of contact. The last step catches the spark.',
+    (log, p) => {
+      const ms = Math.round(2000 * p)
+      const hits = [500, 1100, 1600]
+      if (log)
+        return loop(3, (i) => {
+          const ready = ms >= hits[i],
+            y = 26 + i * 44
+          return (
+            rect(6, y - 19, 228, 37, ready ? '#21413b' : D, 7) +
+            (ready ? spark(26, y) : dot(26, y, 6, S, 1.5)) +
+            text(77, y + 5, 'Step ' + (i + 1), W, 15) +
+            text(175, y + 5, ready ? hits[i] + ' ms' : 'Waiting', ready ? C : W, 15)
+          )
+        })
+      const pos = (t: number) => {
+        const j = hits.filter((m) => t >= m).length
+        if (j === 3) return [180, 108]
+        const start = j ? hits[j - 1] : 0
+        const dt = (t - start) / 1000,
+          total = (hits[j] - start) / 1000
+        return [20 + 0.1 * t, 27 + 27 * j + (27 * dt) / total - 360 * dt * (total - dt)]
+      }
+      const [x, y] = pos(ms)
+      return (
+        solid('M0 60H98V87H156V114H240V140H0Z', D) +
+        loop(3, (i) => {
+          const y = 60 + 27 * i,
+            active = ms >= hits[i]
+          return (
+            line([0, 98, 156][i], y, [98, 156, 240][i], y, active ? O : S, 3) +
+            text([68, 128, 178][i], y + 19, String(i + 1), W, 15)
+          )
+        }) +
+        loop(33, (i) => {
+          const [cx, cy] = pos(50 * i)
+          return dot(cx, cy, 1.7, i * 50 <= ms ? O : S)
+        }) +
+        spark(x, y) +
+        dot(x, y, 4.2, W)
+      )
+    },
+    'Time since launch',
+    (p) => Math.round(2000 * p) + ' ms',
+    67,
   ),
   174: pic(
     'Incoming velocity',
@@ -439,21 +470,37 @@ export const motion: Plates = {
     (p) => String(1 + Math.round(9 * p)),
   ),
   176: pic(
-    'Scalar potential',
-    'Curl field',
-    'Shift the scalar field. Flow runs across the slope, circling light peaks and dark hollows in opposite directions. A regular test pattern makes the curl easier to follow than random noise.',
-    (b, p) =>
-      grid(14, 7, (i, j) => {
-        const x = 20 + i * 15,
-          y = 22 + j * 16,
-          a = (i * pi) / 6 - p * pi,
-          d = (j * pi) / 6
-        return b
-          ? arrow(x, y, x + 11.25 * sin(a) * cos(d), y - 12 * cos(a) * sin(d), C, 1.4)
-          : rect(x - 6, y - 7, 14, 15, color(0.5 + 0.48 * sin(a) * sin(d)))
-      }),
-    'Potential phase',
-    (p) => Math.round(180 * p) + '°',
+    'Walk downhill',
+    'Walk along a contour',
+    'Both dots start on the same ring around a hollow. Rewind to zero and compare the arrows. They have the same length at the start. Only the dot on the left crosses into darker ground.',
+    (curl, p) => {
+      const t = 4 * p
+      const x = 103 + 46 * (curl ? cos(t) : Math.exp(-t))
+      const y = 70 + (curl ? 46 * sin(t) : 0)
+      const ink = curl ? C : O
+      return (
+        dot(103, 70, 64, '#3a4b70') +
+        loop(
+          4,
+          (i) =>
+            dot(103, 70, 61 - i * 15, ['#304368', '#243457', '#152443', '#081329'][i]) +
+            dot(103, 70, 61 - i * 15, '#7888a7', 1),
+        ) +
+        text(192, 75, 'Start', W, 14) +
+        line(156, 70, 169, 70, W, 1.4) +
+        (curl
+          ? plot(51, (i) => [103 + 46 * cos((t * i) / 50), 70 + 46 * sin((t * i) / 50)], ink, 3)
+          : line(149, 70, x, y, ink, 3)) +
+        dot(149, 70, 4, W, 1.5) +
+        arrow(x, y, x - 26 * (curl ? sin(t) : Math.exp(-t)), y + (curl ? 26 * cos(t) : 0), W, 2.4) +
+        dot(x, y, 7, B) +
+        dot(x, y, 5, ink) +
+        dot(x, y, 2, W)
+      )
+    },
+    'Travel time',
+    (p) => (4 * p).toFixed(2) + ' s',
+    52,
   ),
   177: pic(
     'One octave',

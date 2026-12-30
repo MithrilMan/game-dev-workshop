@@ -4,6 +4,10 @@ import type { Setup } from './experiments'
 export function signalDescription({ key, view, knobs: [a, b, c] }: Setup) {
   if (view !== 'Isolate') return
   switch (key) {
+    case 'depth':
+      return 'Near surfaces look dark and far surfaces look pale. Display exponent has no effect here. Try moving the near plane, then watch the sword and the stone in front of it.'
+    case 'customDepth':
+      return 'Blue means the two surfaces agree. Orange marks a gap behind the foreground. Black means the selected pass saw nothing here. The slice and tint only affect Scene and Compare.'
     case 'bokeh': {
       const row = (depth: number) =>
         b * Math.abs(1 / depth - 1 / a) <= 1

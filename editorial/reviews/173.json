@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Both rate and lifetime choices now fit the fountain. The 80-particle comparison separates setup rate from live count, then distinguishes below-floor work from the separate bouncing shower.",
+      "reason": "A thrown torch can miss the oily step. The second landing explains why a fire needs a hit report even after the spark has left. The burner then gives a concrete case where the game can skip drawing a spark while the CPU continues to track it.",
       "version": 1,
-      "fingerprint": "c1bdb94ba521f0725eaea7934dd015199f2ffa6623961a0aad0b0e3a3487d817",
-      "reviewed": "2026-12-29"
+      "fingerprint": "6d684b0003724c572abd4cf4339b2f592dc719fc05c15e080695a1290f9271de",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The three records advance together from zero to one second. The increasing displacements of 42, 84 and 126 pixels match the distinct final spark positions.",
+      "reason": "At 480, 1080 and 1580 ms the approaching spark still has a pending contact. Twenty milliseconds later each tread lights up and its time stays in the list. Rewinding clears the contacts. Inspected at 320 px and enlarged.",
       "version": 2,
-      "fingerprint": "3eeed2ac71167279f1013880d63d648be80c54ac2eceb4625264e8cfc4fae5ed",
-      "reviewed": "2026-12-27"
+      "fingerprint": "328ca7e2105a6f610d2f1e90c9b95218dd90f4aede4dcae4d5e3eea65f6586f6",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Three particle records advance different distances at the same time. In the paused CPU lab, increasing lifetime raises the reported live population while the source stays fixed.",
+      "reason": "Paused the separate bouncing shower. At 460 births per second and 400 ms the sparks end well above the line. At 3200 ms they spread across it. Play, pause, keyboard reset and expansion work. The staircase can be rewound independently.",
       "version": 1,
-      "fingerprint": "58b7d41430a6cce12fd379443a9f4d098782b6c79d8f63a5712832ffee5ab471",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9c218cf76d68f9f0a41f5cd817b04e77fc8b6cba1e0016a928257a8c24974549",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "VFXDoc distinguishes simulation and rendering. Epic’s Niagara overview and scalability guidance cover emitter work and CPU interaction. The local age loop and floor test explain the two counters.",
+      "reason": "VFXDoc covers particle lifetimes and offscreen simulation. Epic distinguishes emitter work from particle updates and describes when a CPU simulation can help. Godot also documents GPU collision options. The burner counts come from the local birth schedule.",
       "version": 1,
-      "fingerprint": "21ebe6b619f2918814f877aece7338cf44a0a78010a2969cb69ecb2248789ed0",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d5e426ee9e1beb03c0979dfd1bde0c4263c4dfc4c45e8d993d23f22f21626fd1",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Three impact sites on different steps mark events along one path. The note presents CPU simulation as a use case, since a still cannot reveal the processor.",
+      "reason": "Three bursts on distinct wet steps stay legible on a phone. The bright dotted arcs connect the specific contacts used by the exercise. The image alone says nothing about the processor.",
       "version": 1,
-      "fingerprint": "44a172983c6140af60e7c223d34440093ef37f610c67263a4f5e58feefd4574a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e2663bf91109a9ab25ff43f625675ccc00f0db8fbee699de039a18658fa169d3",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "At 1230 ms lifetime the rate endpoints leave seven or 179 active sparks. At 90 births per second, raising lifetime from 200 to 1900 ms raises active count from 18 to 171, with 159 still above the floor. The CPU reconstruction measures no timings.",
+      "reason": "The CPU evaluates a ballistic position at each surviving age. At 5 births per second and 200 ms, the one newborn sits at the lip. At 145 and 1900 ms the cutaway reveals 24 of 276 below the floor. Checked rate and lifetime in both directions, camera, zoom, reset and the recorded fallback in both views.",
       "version": 2,
-      "fingerprint": "b9c204a34407cecd10c3e0d9adac5fe6c251878b5e1e463ba38018083a87e48d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d804f6f21646e9e03b26040eb551189f55cc9cfcfdd56e57f1e4a6854d99dead",
+      "reviewed": "2026-12-30"
     },
     "evolution": {
       "status": "verified",
@@ -53,16 +53,16 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At 145 births per second the short-lived plume has all 29 embers above the floor. Longer life gives 276 active but 242 above it. This separates CPU work from visible count.",
+      "reason": "At 125 births per second changing only lifetime from 1800 to 1900 ms leaves the 215 drawn sparks pixel identical in the left half. Blue diamonds below the grid line increase from 10 to 23. Both responses distinguish skipping a draw from retiring a record.",
       "version": 1,
-      "fingerprint": "052c5ffc98d8124f838775b99bf4a013b0227440f63f9bed1dd08d02192d428c",
-      "reviewed": "2026-12-29"
+      "fingerprint": "53246376e1096962e053b1532c36cd937fc2c71058ec466bb7074d219b482bbc",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The long-life readout distinguishes 276 active CPU particles from the 242 above the burner floor. Keyboard at 320 and 1440 px · Births per second 5 to 145, Lifetime 200 ms to 1900 ms.",
+      "reason": "Keyboard restored 125 births per second, 1900 ms, negative four degrees and a one second staircase view offline at 1500, 390 and 320 px. Studio retained the model and camera. Counts and timed rows supplement the colors. Checked both themes and reduced motion.",
       "version": 1,
-      "fingerprint": "bd2bdbdd5dd1779cc08be6ec0154f89290e9dbbee77c5528681d8b5e4bc86b9b",
+      "fingerprint": "32604353f21cbcd53413839f1270521c5e8dc2228237a0059d1cd5d1d72d9467",
       "reviewed": "2026-12-30"
     }
   }

@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Moving the hues together leaves the ring and cross as a second way to distinguish the markers. The size check explains how that cue can fail, and the example avoids claiming to simulate a particular observer’s vision.",
+      "reason": "A call for help under a green flag separates spotting a flag from identifying its owner. The glider exercise then asks when that distinction becomes readable. Different chosen palettes explain the closing call for a shared landmark.",
       "version": 1,
-      "fingerprint": "d79e14d24d4ec03f31acf9a9d1601046427f74d45dcf55b0cea02b60ae991bbf",
-      "reviewed": "2026-12-29"
+      "fingerprint": "5c82628bc8944e76e3f57472f757db06ec71595d67a3cea1165cfaae54939992",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At maximum similarity both unmarked circles are orange. A ring and a cross still separate the second pair. The caption identifies the exercise as a redundancy check.",
+      "reason": "At 27 degrees both teams and both roofs use orange. At 97 and 166 degrees every matching patch changes in the first view. In the second only the ally banner follows the slider. The labels stay legible in the narrow and enlarged views. This illustrates two selection rules.",
       "version": 2,
-      "fingerprint": "1ce3d5cee40183a748a65b51b652c39016a802e804c350f6951bb5dc97aae575",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5a330ce88ffc34d0e01f13244da6d3808a9c35367752ae5f5cab092a3919518c",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Game Accessibility Guidelines illustrates the risk of depending on color alone. Xbox guideline 102 covers contrast against surrounding content, a separate concern when the symbols get small.",
+      "reason": "Replaced the resource link with the Game Accessibility Guidelines article on fixed colors. It covers symbols and player choice of team colors. Xbox guideline 102 addresses contrast against scenery. Neither supplies a universal symbol size.",
       "version": 1,
-      "fingerprint": "a63f7fc8f81b6ccd845be6295490c7db111e1c130e56c976f5d18fdbe2bbacc3",
-      "reviewed": "2026-12-29"
+      "fingerprint": "f4d3e891f5a15f3894f2453db00d4944d43ac0ded3f19282d0c8720cdc56786f",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The painted ring and cross stay legible against similar cloth colors at phone width. The image illustrates redundant cues without simulating a diagnosis.",
+      "reason": "At phone width the light ring and dark X are recognizable on banners lit from different sides. The opening asks readers to compare the markings instead of relying on the exact shade of cloth.",
       "version": 1,
-      "fingerprint": "39d16758845536ce5b0c44bab1f88e75b5a5782a386fe8adab024d7e9dc7c248",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d0e1ac3c79956e051abf0f0c6a4dcf65cd17e3e079c0660c0f12ec6466f01324",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "As separation falls from 140° to 0°, the plain targets become identical. Symbol shape and lightness still work in the other pair. The caption rules out a vision simulation.",
+      "reason": "Keyboard control of the two axes and the separate hue slider kept team order fixed. Reset restored the two-color default and the turquoise tower example. Saved model values 100,95 and 0,80 reopened offline on both routes.",
       "version": 1,
-      "fingerprint": "c7a8d0fe19c3358f390d13461e96f1fb2616b137f2aee8a999780439c4f27f63",
-      "reviewed": "2026-12-27"
+      "fingerprint": "de33620afb11daad9c1f1137e28ecfb9c1df9595d9c9babe2731fa069038280f",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "At full overlap all six upper tiles match. Crosses and rings keep the lower row readable until their size reaches zero. The test removes a color distinction without simulating a vision condition.",
+      "reason": "Sampled all twelve banner centers at 320 px. At full overlap they were all #ff9545 before adding symbols. At zero overlap both rows gained turquoise on towers 1, 4 and 6. At 10% size the marks dwindled to dots. Reversing size and overlap independently restored the comparison. The exercise removes a cue without simulating anyone’s vision.",
       "version": 2,
-      "fingerprint": "6c7cf78225177fe47859c2d145a1669ae1964fa202068d8d6f2f2ecb53d812b9",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0aa027bc9ed4c22eff93375dfd0ba3aae54e75db27255438a55b91dfb37bd865",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "The nearly identical red tokens become distinguishable by rings and crosses on the lower row. The plain upper row provides the control.",
+      "reason": "The upper row kept all six orange flags between presets. The bottom row revealed adjacent rival crosses on towers two and three. The two responses explain why a tower number can work when teammates use different palettes. Checked both setups in the article and studio.",
       "version": 1,
-      "fingerprint": "983dc0143242704e9e1b8b1710b3f5d5422aa27d019eff6cdc8017f8906b1ed5",
-      "reviewed": "2026-12-29"
+      "fingerprint": "10cb2e89c5dc59fc8ca78ed67671369f62e4dfbc1ca1aac585ba76dfae2339fd",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The readout explicitly maps crosses to pickups and rings to hazards, with overlap held at 100. Keyboard at 320 and 1440 px · Color overlap 0% to 100%, Symbol size 0% to 100%.",
+      "reason": "At 320 and 390 px the symbol key wraps above the size slider. State text reports the loss of color and the chapter lists friendly towers by position. Tested both themes, keyboard answers and a saved camera. Without WebGL the still names each position and the tower diagram remains adjustable.",
       "version": 1,
-      "fingerprint": "d2ef7fc8540f0f4f9524246d97385edf293cf484525c673647c95fa047de0b3f",
+      "fingerprint": "f4dca2f30663d480e3e0531609850bc93e4b3134ea9d391bb34a25245b380159",
       "reviewed": "2026-12-30"
     }
   }

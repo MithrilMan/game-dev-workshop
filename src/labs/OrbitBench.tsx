@@ -44,24 +44,41 @@ export function Bench({ id }: { id: number }) {
   const still = status === 'unavailable' ? recordedStudies[id] : undefined
   useEffect(() => {
     if (!playing || !cycle || status !== 'ready') return
-    const index = cycle.axis
+    const { axis: index, milliseconds, once } = cycle
     const [, first, last] = axes[index]
-    let phase = cycle.once ? first : values[index]
-    if (cycle.once) update(index, first)
+    const span = last - first
+    let tick = once ? first : values[index]
+    let phase = tick - first
+    let previous: number | undefined
+    if (once) update(index, first)
     const stop = () => play(false)
-    const timer = window.setInterval(() => {
-      if (document.hidden) return
-      phase++
-      if (phase >= last) {
-        if (cycle.once) stop()
-        else phase = first
+    const resetClock = () => {
+      previous = undefined
+    }
+    // A slider can have many more steps than the display can show in one replay.
+    function advance(now: number) {
+      if (previous !== undefined && !document.hidden) phase += (now - previous) * span / milliseconds
+      previous = now
+      if (once && phase >= span) {
+        update(index, last)
+        stop()
+        return
       }
-      update(index, phase)
-    }, cycle.milliseconds / (last - first))
+      phase %= span
+      const next = first + Math.floor(phase)
+      if (next !== tick) {
+        tick = next
+        update(index, next)
+      }
+      frame = requestAnimationFrame(advance)
+    }
+    let frame = requestAnimationFrame(advance)
+    document.addEventListener('visibilitychange', resetClock)
     window.addEventListener('hashchange', stop)
     return () => {
+      document.removeEventListener('visibilitychange', resetClock)
       window.removeEventListener('hashchange', stop)
-      clearInterval(timer)
+      cancelAnimationFrame(frame)
     }
   }, [cycle, playing, status])
   const [large, expand] = useState(false)

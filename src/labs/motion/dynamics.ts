@@ -5,8 +5,6 @@ import {
   amber,
   gold,
   ink,
-  ocean,
-  violet,
   coral,
   v,
   mesh,
@@ -16,9 +14,6 @@ import {
   batch,
   glow,
   range,
-  min,
-  cos,
-  sin,
   rand,
   deg,
   group,
@@ -69,39 +64,6 @@ function impulse({ root, a, b }: Study) {
     line(root, marks, 0.014, glow(aqua), 50)
   }
   return 'Center · ' + speed.toFixed(1) + ' m/s across · spin ' + angularSpeed.toFixed(2) + ' rad/s'
-}
-function rubble({ root, a, b }: Study) {
-  cuboid(root, v(0, -1.34), 6.59, 0.34, 2.1, ocean)
-  for (let i = 0; i < 34; i++) {
-    const h = rand(i) * 0.77
-    cuboid(root, v(-3.2 + i * 0.2, h * 0.5 - 1.18, -0.78), 0.18, h + 0.018, 0.31, 0x234163)
-  }
-  const t = a * 0.001
-  let active = 0,
-    settled = 0
-  const chunks = new T.DodecahedronGeometry(1, 0)
-  const bits = new T.TetrahedronGeometry(1)
-  for (let i = 0; i < 95; i++) {
-    const small = i >= 17
-    if (small && t > 0.68 + rand(i * 2.7) * 0.91) continue
-    const r = small ? 0.026 + rand(i) * 0.037 : 0.085 + rand(i) * 0.12
-    const theta = (rand(i * 0.29) - 0.5) * 2 * b * deg
-    const speed = small ? 4.8 + rand(i * 3.13) * 1.78 : 2.55 + rand(i * 3.13) * 2.1
-    const y = cos(theta) * speed
-    const endTime = (y + Math.sqrt(y * y + 19.6 * (0.34 - r))) / 9.8
-    const age = min(t, endTime)
-    const p = v(
-      (rand(i * 0.16) - 0.5) * 0.4 + sin(theta) * speed * age,
-      -0.83 + y * age - 4.9 * age * age,
-      (rand(i * 0.26) - 0.5) * 1.25,
-    )
-    const model = mesh(root, small ? bits : chunks, p, small ? amber : i % 2 ? aqua : violet)
-    model.scale.set(r * (0.8 + rand(i)), r, r)
-    model.rotation.set(age * 4 * (1 + rand(5 * i)), theta, age * 8 * rand(i))
-    active++
-    if (t >= endTime) settled++
-  }
-  return active + ' surviving pieces · ' + settled + ' settled'
 }
 function grass({ root, a, b }: Study) {
   cuboid(root, v(0, -1.39), 6.1, 0.32, 1.56, 0x243b51)
@@ -156,6 +118,5 @@ function grass({ root, a, b }: Study) {
 }
 export function dynamics(s: Study) {
   if (s.id === 192) return impulse(s)
-  if (s.id === 193) return rubble(s)
   return grass(s)
 }

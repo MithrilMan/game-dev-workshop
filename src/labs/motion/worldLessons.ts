@@ -7,12 +7,15 @@ export const worldLessons: Record<number, Lesson> = {
     'Aim the horizontal impulse through the center, then hit above or below it. The crate’s center follows the same arc while the marked corner changes direction.',
     'A fixed impulse sets linear speed. Its moment about the center sets angular speed using rectangular inertia. Gravity then drives free flight with no drag or ground contact in this interval.',
   ),
-  193: lab(
-    ['Flight time', 0, 1600, 695, ' ms'],
-    ['Cone half-angle', 15, 90, 54, '°'],
-    'Compare the turquoise and violet chunks with the smaller, faster gold chips. Widen the initial launch cone and scrub past the moment when most of the fine particles disappear.',
-    'Seeded velocities place the chips and chunks on ballistic paths. All share gravity and settle on first impact. Only the small chips expire. Some pieces leave the frame. Fragments do not collide with each other.',
-  ),
+  193: {
+    controls: [
+      ['Flight time', 0, 1600, 390, ' ms'],
+      ['Cone half-angle', 15, 90, 45, '°'],
+    ],
+    observation: 'Press Play and follow the blue band around the vase. Use the ring on the floor to judge how far the painted pieces travel. Widen the launch cone and play again.',
+    method: 'The vase comes apart along prepared seams. Smaller chips appear at the break. Each piece follows a gravity arc with a chosen spin and landing pose. Pieces can overlap because they never collide with each other. Only the small chips expire. Counts include pieces outside the frame.',
+    cycle: { axis: 0, milliseconds: 3800, once: true },
+  },
   195: lab(
     ['Wind phase', 0, 230, 102, '°'],
     pct('Tip motion', 74),

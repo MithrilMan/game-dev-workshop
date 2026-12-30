@@ -22,12 +22,12 @@ export const rigs: Record<number, Lesson> = {
       'The left portrait stays still. On the right, Three.js moves matching vertices on the mouth, brows and lids toward their sculpted positions. The eyelids slide over flat eyes. Each feature responds to one weight here. At this scale one model unit represents 40 mm.',
     cycle: { axis: 1, milliseconds: 1900, once: true },
   },
-  150: lab(
-    ['Bend', 0, 108, 88, '°'],
-    pct('Correction', 82),
-    'Bend both sleeves and compare the white tick marks across the pinched center. Raise correction. Only the right sleeve regains thickness. Straighten both and the difference disappears.',
-    'A pose-dependent radial offset restores part of the cross section lost during linear skinning. The offset is illustrative and does not guarantee constant volume.',
-  ),
+  150: {
+    controls: [['Bend', 0, 108, 88, '°'], pct('Correction', 82)],
+    observation: 'Compare the white marks at the center of each sleeve. Try Play with Correction at 100%. When do the widths start to differ? Watch the two cuffs as well.',
+    method: 'Both sleeves blend positions from two bones. On the right a Three.js morph target moves local points along the measuring line. The bend drives its weight. The marks measure one diameter of the cloth, so they can’t tell you the volume of the whole sleeve.',
+    cycle: { axis: 0, milliseconds: 2800, once: true },
+  },
   151: lab(
     pct('Jaw opening', 65),
     pct('Lip curl', 38),

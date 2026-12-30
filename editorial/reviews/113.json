@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Explains why the main map can miss a sole and uses heel lift to compare lamp visibility with an attached grounding mark.",
+      "reason": "The little crescent under a coin leads to a question about the wood just outside its rim. Following one ray from that spot explains why a nearby camera can resolve a shadow missed in the sun’s view and why the test can fail on hidden surfaces or over a short range.",
       "version": 1,
-      "fingerprint": "34e59042d6505d9d795047865a6f4cccab67d926fd7cd68f4dfeb3877ecb9ed3",
-      "reviewed": "2026-12-27"
+      "fingerprint": "348e41b063a6d5633266cc5877fa9cce402ab032dabe906fd38a8947338e36be",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The annotated heel exposes a narrow light gap between the boot and the long shadow. The contact patch closes it while preserving the original shadow direction and boot position.",
+      "reason": "At zero lift the eighth check crossed the gold rim. At 1.54 and 1.61 mm the first hit changed from step eight to nine. At 4.97 mm only the last step reached gold. At 5.04 and 7 mm it missed. Checked the stacked phone and enlarged diagrams.",
       "version": 2,
-      "fingerprint": "0538bed1ede0bc6fa018f21ca5caf1a0a18c441790efc5031bf1eb6b0ebef478",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f226cce42bea00d7e252b839c2b9af81b1926a7e4da9271d46a0f9d1b9763985",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Dark seams under the flat coins remain distinct from the tiny contact patch and long shadow of the upright coin at phone width.",
+      "reason": "The painted coin on its edge meets the start of the long shadow at a small patch. The three flat coins keep thin short shadows beside their rims at phone width, giving a reference for the overhead study.",
       "version": 1,
-      "fingerprint": "709872502eeaf9fdd1098642b4f51871e29fd797015defdee9a8671515baa468",
-      "reviewed": "2026-12-27"
+      "fingerprint": "80f26a10e9530d9b6b079568524680e259a23d1368b020393f04f38907ed25ca",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Clearance lifts the lantern through 0.70 units. Changing sun angle moves the cast shape across the receiver while keeping the foot gap fixed.",
+      "reason": "The separate diagram locates the first successful step at one table point. At 71% the live search can still find the underside. A single further step moves the coin out of range. Reset brought the short shadow back. The article and Studio restored both the lifted setup and a separate rotated sun offline.",
       "version": 1,
-      "fingerprint": "78b22fe1c3b77a482b83f2755cf4c4f4a4a84aa5a0f221b19f0b76d7655f543c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "26c8e48849fbb147bdd742155fa89a4e06ee778e0870464f4c7ee1677dbe773a",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Rechecked the 5.6 Shadowing page. Its Contact Shadows section describes per-light tracing in screen depth, which cannot supply offscreen blockers. Light Properties gives the length control and zero setting. Light a Scene gives placement context.",
+      "reason": "Epic’s Shadowing guide for 5.6 describes the per-light depth search and limits of the camera view. Light Properties covers search length and world units. Light a Scene gives examples of changing a light. The 25 steps and known thickness belong to the demonstration.",
       "version": 1,
-      "fingerprint": "6bb405008bf6564506e6610eb1e51300d037c18672adb10dc3f1c1df1ac2d811",
+      "fingerprint": "591b959c7f96c3fa73066c157f090f97e5f89ebce45b9f7b1cf58050476c8cf7",
       "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "The shadow touches the lantern feet at zero clearance and separates at the high end. Opposite sun positions place the gap on different sides. This isolates grounding with a shadow map, without screen rays.",
+      "reason": "The shader sampled an orthographic depth texture and assumed a 1.8 mm coin. At −90° the crescent appeared to the right and at +90° it moved left. At fixed light the reference did not change across clearance settings. Lifting from 4.97 to 5.04 mm removed the shadow when the last sample fell short. This isolates short rays without the main shadow map.",
       "version": 2,
-      "fingerprint": "30ff0a06335699efba4613bd54624a6a6b523530e54ea817caccdcad91ce862e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ac42cb918867245b1f5e921983cffd37700cf7e5f5c9131581cbafb10cc44aba",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "Sun at −130° put the shadow on the right. Lifting the lantern from 0 to 0.70 units exposed clear paving between the feet and shadow. The light camera demonstrates the contact cue without a screen-space pass.",
+      "reason": "With the sun fixed at −90° the left coin stays unchanged. On the right the crescent appears at rest and disappears beyond the search range. Both answer explanations distinguish a missed blocker from an object that cannot cast a shadow. Replayed both setups in Studio.",
       "version": 1,
-      "fingerprint": "2c497d9493e09e290e835170c1ed08d8a59b98c5e551905c1b83b3c544fac245",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d7330020ee394652709528fe8928c28e4024955ca0c34679e142423265ef8ad3",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The lantern feet and the beginning of their shadow are distinguished by a gap reading reaching 0.70 units. Keyboard at 320 and 1440 px · Foot clearance 0% to 100%, Sun angle -130° to 130°.",
+      "reason": "Keyboard settings, answers and reset worked at desktop width. The diagram prints the step number or miss and the study reports clearance and range independently of color. Checked the phone layout, both themes, the enlarged views and the described still on both routes without WebGL.",
       "version": 1,
-      "fingerprint": "74968a141d20ab71179f7ac3568e26b6567bcbd97934754ef5db46d9c457ff8b",
+      "fingerprint": "8a1f3df10972995100a19695390e3c6d78746d752f645af5c91c2a5df98c4e72",
       "reviewed": "2026-12-30"
     }
   }

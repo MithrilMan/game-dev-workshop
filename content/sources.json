@@ -92,7 +92,7 @@
   {
     "title": "Unity · G-buffer layout in URP",
     "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@17.0/manual/rendering/g-buffer-layout.html",
-    "terms": [254],
+    "terms": [247, 254],
     "guide": "Identify the render targets that hold material attributes and those required only under particular lighting settings."
   },
   {
@@ -263,9 +263,9 @@
   },
   {
     "title": "Game Accessibility Guidelines · Color blindness",
-    "url": "https://gameaccessibilityguidelines.com/resource/colour-blindness-experience-it/",
+    "url": "https://gameaccessibilityguidelines.com/ensure-no-essential-information-is-conveyed-by-a-fixed-colour-alone/",
     "terms": [19],
-    "guide": "Consider how an icon or pattern could preserve a distinction when two hues become hard to separate."
+    "guide": "Compare symbol and pattern examples with the advice on letting players choose team colors. Think about what you could recognize in a hurry."
   },
   {
     "title": "Blender · Mesh structure",
@@ -650,7 +650,7 @@
   {
     "title": "Epic Games · Rendering for Unity developers",
     "url": "https://dev.epicgames.com/documentation/unreal-engine/introduction-to-rendering-in-unreal-engine-for-unity-developers",
-    "terms": [246, 247, 271, 272],
+    "terms": [246, 271, 272],
     "guide": "Follow the rendering of a single mesh and identify which work is shared across objects."
   },
   {
@@ -682,6 +682,14 @@
     "url": "https://dev.epicgames.com/documentation/unreal-engine/sky-atmosphere-component-properties-in-unreal-engine",
     "terms": [205, 210, 212, 216, 217],
     "guide": "Compare the parameters governing air molecules, suspended particles and the apparent sun."
+  },
+  {
+    "title": "SideFX · Pyro Debris Dust",
+    "url": "https://www.sidefx.com/docs/houdini/shelf/spyro_debrisdust",
+    "terms": [
+      193
+    ],
+    "guide": "Find the two settings that change the density and size of small fragments. Compare them with the lifetime control for the separate dust particles."
   },
   {
     "title": "Epic Games · Destruction overview",
@@ -876,6 +884,14 @@
     "url": "https://docs.acescentral.com/",
     "terms": [236, 237, 238],
     "guide": "Follow an image from its input color space through the working space to a particular display."
+  },
+  {
+    "title": "Carlo Tomasi and Roberto Manduchi · Bilateral filtering for gray and color images",
+    "url": "https://scholars.duke.edu/publication/802410",
+    "terms": [
+      258
+    ],
+    "guide": "The authors’ abstract explains why a nearby pixel can carry little weight if its color is very different. The publication record links to the paper."
   },
   {
     "title": "Intel · XeGTAO",
@@ -1080,6 +1096,12 @@
     "url": "https://dev.epicgames.com/documentation/unreal-engine/rendering-components-in-unreal-engine",
     "terms": [77],
     "guide": "Compare the curve driving a path with the individual mesh sections fitted to it."
+  },
+  {
+    "title": "Khronos · ARB texture cube map",
+    "url": "https://registry.khronos.org/OpenGL/extensions/ARB/ARB_texture_cube_map.txt",
+    "terms": [100],
+    "guide": "In the major axis table, compare the rows for positive Z and positive X. Follow how the horizontal coordinate changes when the lookup crosses the edge."
   },
   {
     "title": "LearnOpenGL · Cubemaps",

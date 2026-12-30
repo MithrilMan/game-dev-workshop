@@ -113,23 +113,28 @@ function sleeve(right: boolean, p: number) {
       .join('')
   )
 }
-function elbow(amount: number) {
-  // Keep the bone endpoints fixed and interpolate the sleeve silhouette alone.
-  const contour = (t: number) =>
-    'M96 98Q' + (122 + 26 * t) + ' ' + (94 + 26 * t) + ' ' + (136 + 9 * t) + ' 76'
+function elbow(weight: number) {
+  // A separate artist's correction for one fold. Both arm bones stay put.
+  const y = 76 + 24 * weight
+  const hem = (h: number) =>
+    'M15 90H70C98 90 107 ' + h + ' 132 ' + h + 'C149 ' + h + ' 156 84 166 75L207 39'
   return (
-    solid('M27 57H97L135 13L171 39L136 76Q122 94 96 98H27Z', '#6950a3') +
-    solid(contour(amount) + 'L123 61L94 78Z', V) +
-    solid('M28 66L103 64L142 19L167 38L136 76L95 95H28Z', V) +
-    path(contour(1), C, 2) +
-    path(contour(amount), W, 2.3) +
-    path('M31 77H112L153 28', B, 5) +
-    bearing(112, 77, 8, O) +
-    bearing(153, 28, 8, O) +
-    loop(4, (i) => line(38 + i * 13, 57, 38 + i * 13, 97, '#392c6e', 1.5)) +
-    group(24, 78, rect(-4, -23, 10, 46, D) + rect(-3, -21, 4, 42, C)) +
-    text(165, 125, 'outer fold', C, 11) +
-    arrow(170, 112, 142, 96, C, 1.5)
+    solid(hem(y) + 'L176 10L119 46H15Z', '#a74430') +
+    solid('M60 46L124 48L179 12L184 21L133 64Z', '#e77844') +
+    path(hem(100), '#56e7ce', 2) +
+    path(hem(y), W, 2) +
+    path('M17 66H121L188 23', B, 5) +
+    bearing(121, 66, 8, O) +
+    bearing(188, 23, 7, O) +
+    rect(17, 44, 32, 49, '#5e3032', 1) +
+    line(22, 44, 22, 93, O, 3) +
+    line(44, 44, 44, 93, O, 3) +
+    loop(4, (i) => dot(33, 51 + i * 11, 2, O)) +
+    dot(132, y, 4.6, B) +
+    dot(132, y, 2.7, W) +
+    text(70, 23, 'Elbow', O, 12) +
+    line(93, 26, 116, 54, O, 1.3) +
+    text(120, 126, 'Seam moves ' + Number((6 * weight).toFixed(2)) + ' mm', W, 12)
   )
 }
 function face(smile: number, blink: number, rigged: boolean) {
@@ -355,11 +360,13 @@ export const poses: Plates = {
   ),
   149: mouthCorner,
   150: pic(
-    'Pinched sleeve',
-    'Corrective shape',
-    'The elbow already bends correctly, but the sleeve loses volume. Increase the correction until the white seam reaches the cyan outline. Both joint markers and the bone angle stay fixed.',
-    (b, p) => elbow(b ? p : 0),
-    'Correction',
+    'After bending',
+    'After correction',
+    'The white dot is a stitch on the seam. The artist wants to move it 6 mm down to the turquoise line. Try half the correction and watch the gold joints.',
+    (right, p) => elbow(right ? p : 0),
+    'Shape weight',
+    (p) => Math.round(p * 100) + '%',
+    50,
   ),
   151: pic(
     'Rest controls',

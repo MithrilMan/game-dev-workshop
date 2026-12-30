@@ -2,7 +2,6 @@ import type { Study } from '../../worlds/primitives'
 import * as T from 'three'
 import {
   aqua,
-  amber,
   coral,
   gold,
   ink,
@@ -12,14 +11,12 @@ import {
   v,
   mesh,
   sphere,
-  stick,
   ring,
   cuboid,
   line,
   batch,
   glow,
   range,
-  min,
   cos,
   sin,
   tau,
@@ -105,27 +102,6 @@ function dissolve({ root, a, b }: Study) {
   }
   return 'Noise field → surviving fragments · threshold ' + (a * 0.01).toFixed(2)
 }
-function fountain({ root, a, b }: Study) {
-  const count = Math.ceil(a * b * 0.001)
-  const bucket = [[], [], []] as T.Vector3[][]
-  for (let i = 0; i < count; i++) {
-    const p = v(0, -1.22)
-    const speed = v(2.5 * (rand(i + 0.03) - 0.5), 2.9 + 1.85 * rand(i * 1.01), 0.9 * (rand(i + 0.18) - 0.5))
-    const age = i / a
-    for (let t = 0; t < age; t += 1 / 90) {
-      const dt = min(1 / 90, age - t)
-      speed.y -= 4.6 * dt
-      p.addScaledVector(speed, dt)
-    }
-    if (p.y > -1.28) bucket[Math.floor((i / count) * 3)].push(p)
-  }
-  for (const i of [0, 1, 2]) batch(root, bucket[i], 0.047 - 0.009 * i, [snow, gold, coral][i])
-  cuboid(root, v(0, -1.42), 1.72, 0.24, 0.8, ocean)
-  stick(root, v(0, -1.33), v(0, -1.19), 0.5, ink, 0.31)
-  ring(root, v(0, -1.19), 0.31, 0.024, glow(amber)).scale.y = 0.18
-  const visible = bucket.flat().length
-  return count + ' active on CPU · ' + visible + ' above the burner floor'
-}
 function collision({ root, a, b }: Study) {
   const hit = v(-0.72, -1.08)
   const incoming = v(2, -4.4)
@@ -168,8 +144,6 @@ export function particles(s: Study) {
       return burst(s)
     case 170:
       return dissolve(s)
-    case 173:
-      return fountain(s)
     default:
       return collision(s)
   }

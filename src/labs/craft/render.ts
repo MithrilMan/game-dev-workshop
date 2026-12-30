@@ -1,3 +1,4 @@
+import { banners } from './banners'
 import { mill } from './mill'
 import { packedTile } from './packedTile'
 import { redPaint } from './redPaint'
@@ -11,6 +12,7 @@ import { land } from './land'
 
 export function mount(root: Study['root'], id: number, renderer: WebGLRenderer) {
   if (id === 4) return mill(root)
+  if (id === 19) return banners(root)
   if (id === 34) return redPaint(root)
   if (id === 46) return packedTile(root)
   if (id === 80) return impostor(root, renderer)

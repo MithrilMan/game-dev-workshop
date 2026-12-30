@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Explains counter-rotation with a contour map and tests the distinction between continuous area preservation and numerical drift.",
+      "reason": "A smoke cloud that gathers into knots motivates the comparison. The downhill walk and its quarter turn explain the gradient before naming it. The ink loop distinguishes continuous area from grid coverage. The door frame is a concrete boundary the repeating model ignores.",
       "version": 1,
-      "fingerprint": "a311854bb92d475dcb0f81a892985dee794bbc1cfb689d7fce4da92bdc112cb0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6e0af54d5d3c36eb82b0603d07f30e7a96ecdd750cc16717896a4a5a1ffdac5d",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The brightest and darkest potential regions exchange positions as phase changes. Arrows trace opposite circulation around the two kinds of extrema in the stated regular test field.",
+      "reason": "At zero the arrows have equal length and perpendicular directions. After one second the inner dot crosses into a darker ring. At four seconds the outer dot remains on its original circle while the inner one nearly stops. Inspected both sizes and the expanded view.",
       "version": 2,
-      "fingerprint": "c931e6178158c9cacda8c75ad4927e7324ca38342279596909725a8e805456f4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b55d0fe3ef866ea187a277834ccbe83440966b20dc692f44f6b746aafe7ee798",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Individual curls stand out from the dark background. Teal and gold strands separate adjacent eddies.",
+      "reason": "The amber and blue smoke trails show bends of several sizes even on the phone. The illustration evokes the effect. The marked particle and counterexample are in the live comparison.",
       "version": 1,
-      "fingerprint": "e208f1a84f8639a7b58bbbb44c0dd6b6a6adcdf634dde9cdd1bf7a12d1c608a8",
-      "reviewed": "2026-12-27"
+      "fingerprint": "07b0e8a19d8528aa24a45959797038abfd9b06e15e1e407330a69563cb4d6417",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Bridson and colleagues explain how divergence-free procedural flow avoids sinks. SideFX documents a concrete curlnoise implementation based on derivatives of noise functions.",
+      "reason": "Equation 2 of Bridson, Hourihan and Nordenstam gives the rotated 2D derivatives and the paper distinguishes the 3D potential. SideFX documents a Perlin based alternative. The two local currents instead use the derivatives of the same periodic waves.",
       "version": 1,
-      "fingerprint": "5e83978918df2bf50bb181b969271e8f3fd6d1f9a0191dec37833a17ae8e9c5b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b930565d7a2399914323e20b79b188f33958c558e71c297397b0be79fb2558cc",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Advancing potential phase swaps peaks and hollows and reverses the surrounding circulation. The caption identifies the regular test field used to expose this relation.",
+      "reason": "Keyboard Play, Stop and manual scrubbing moved the same yellow rings. Reset restores step 30. The drawing lets the reader test a single circular hollow before varying the noise scale and reversing time in the live study.",
       "version": 1,
-      "fingerprint": "1e5e5d2b7b25040ed9428439b65ce1e306f7970ea3875296718ef44e25edc9f1",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ccd264d73d20547df946189284f6230417f79e0c642b826b9cfd62470024a984",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "The scale limits change long broad turns into small circulating paths. Raising trace time from five to 52 steps reveals trails behind the same 460 heads. Color distinguishes initial horizontal direction, without identifying separate fluids.",
+      "reason": "Inspected 256 tracked positions through 52 steps at each of five scales. For the marked dot at scale two the downhill map value falls from −1.58 to −4.50 while the contour value changes by under 0.0001. At scale five the curl view has two unoccupied cells. Finite sampling is explicit. Checked saved and recorded views.",
       "version": 2,
-      "fingerprint": "37a11cc24dc647acecea790d920e8d2f83d2e424cd460ca39d09b35bb1c76d6b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1b5626d348dcc645f0599934eba953da19294fbc8253adad160ca370ad9e4c26",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "At scale two the short trails behind the 460 white heads develop into loops at 52 steps. The question relates the turns to a rotated numerical gradient.",
+      "reason": "Each map starts with four dots per square at scale two. The marked dot collects in the top hollow on the left and swings underneath it on the right. At 52 steps 21 versus 64 squares remain occupied. Checked both explanations of slowing down versus turning.",
       "version": 1,
-      "fingerprint": "7041dc50ded0a657638f82fde50c27c66eea6d0e2bfa6b3f1083d2f4758e31b5",
-      "reviewed": "2026-12-29"
+      "fingerprint": "b8457df78bd265533f35dc7740177fe6b0365bcc6c32a8570953e7caf289bccd",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The output identifies 460 tracers and 52 steps, with text explaining that longer tails represent additional tracing steps. Keyboard at 320 and 1440 px · Noise scale 1 to 5, Trace time 5 steps to 52 steps.",
+      "reason": "The ring identifies the tracked dot without relying on trail color. Keyboard replay and stop, zoom, reset and both themes worked. Restored the paused pair in article and Studio offline at 1500, 390 and 320 px. The still and separate adjustable hollow remain available with WebGL off.",
       "version": 1,
-      "fingerprint": "d511500292dc4a4f40d61d38131e333517e6bdc36cca557d7dd879714dfed490",
+      "fingerprint": "cfcd0b64fe0064e042c39cd672a6846e003c935bdf5cb646638668af3d497a1e",
       "reviewed": "2026-12-30"
     }
   }

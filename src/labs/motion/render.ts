@@ -1,3 +1,7 @@
+import { potteryYard } from './pottery'
+import { eddies } from './eddies'
+import { brazier } from './brazier'
+import { sleeves } from './sleeves'
 import { cloudFarms } from './cloudFarms'
 import { pennant } from './pennant'
 import { expressions } from './expressions'
@@ -21,7 +25,11 @@ import { pose } from './pose'
 import { fibres } from './fibres'
 export function mount(root: Study['root'], id: number) {
   if (id === 210) return cloudFarms(root)
+  if (id === 193) return potteryYard(root)
+  if (id === 176) return eddies(root)
+  if (id === 173) return brazier(root)
   if (id === 160) return pennant(root)
+  if (id === 150) return sleeves(root)
   if (id === 149) return expressions(root)
   if (id === 211) return pollen(root)
   if (id === 166) return crystalLift(root)

@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A three-pixel distance walkthrough separates a hidden surface, a visible surface and an empty sample. It distinguishes depth from object identity.",
+      "reason": "A tap on the lock establishes which depth survived the ordinary draw. Moving from bare stone to a hidden lock and a visible lid explains empty, unequal and equal readings. The gap includes air. An edge treatment, a category and a second overlapping chest each require distinct information.",
       "version": 1,
-      "fingerprint": "9e5ec546a2fa7f3f9525bb2aa0737cbd02373b6c1ad80389b4ab8d0a35f441a4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0c957dc78b0ce4222311cbb3352a75e2befd9ac6e74503f366502ec5d4213914",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At the ring the main sample switches from player at 6 m to wall at 3 m between 49% and 50%. The separate player pass still reads 6 m behind the obstruction.",
+      "reason": "At the default height the ring hits rock at 3 m and the lock at 6 m. Just above halfway both views hit the lid. Crossing the bottom and top edges adds and removes the chest sample. Checked both endpoints, the transitions, the enlarged picture and the phone view.",
       "version": 2,
-      "fingerprint": "c4c3e72825aa6f8098d3a56c7c4684d49caee0bb422079da2702ecace3822e56",
-      "reviewed": "2026-12-27"
+      "fingerprint": "692cd770b5cd11dfa9c2def3c1b976d5d46a890b8bad2a7811e237ac133e87b5",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Custom Depth section describes the additional depth pass for selected objects. LearnOpenGL’s depth-buffer comparison explains the visible surface in the ordinary pass and the need for separate data.",
+      "reason": "Read Epic’s CustomDepth and stencil examples for the separate selected draw and later color treatment. LearnOpenGL explains the ordinary depth comparison. The stripe tolerance, measured forward distances and 4 m display range come from the local shader.",
       "version": 1,
-      "fingerprint": "8157829def87d083b2055f7ecdde719ae8044f0d95b9a22a2a65783b99a6443b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5e7fb8fea6e19c7007e02f2da25c9ecd8d65f1f6c29e3a362cacf26d2ef070bd",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "An uninterrupted lid and a cyan overlay across the foreground rock separate normal visibility from a possible depth-based effect.",
+      "reason": "On phone and desktop the wooden lid remains visible above the rock while the blue keyhole and edges extend in front of it. The diagram locates the same keyhole in the second draw.",
       "version": 1,
-      "fingerprint": "6bbc88a0f0520c12a7fa9d251464e271a1ce8e4c5fd55aa5b3ac6ffdd4854c65",
-      "reviewed": "2026-12-27"
+      "fingerprint": "94a32d9484b869bf84a8a179bccf364028d1c765715a4dd6f522c6416905e08b",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Nudging height across the sampled ring changes the main reading at 50% while the player-only pass ignores the wall. The two distances expose the occlusion test.",
+      "reason": "The ring moves between an empty selected sample, a concealed chest and a visible lid. On the live camera the striped part of the blade narrows to a sliver at the minimum thickness. The full width restores it. Pointer and keyboard both move the divider.",
       "version": 1,
-      "fingerprint": "94d6fbc3905bee08f7e02dd74af6c1826c471ae82cd6d9cd3b27157ef666f53b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0c03b3bb27d03e514487dd65442ddaa2df1ad2d869d89d665c5ec8d0a45cdfd7",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
-      "reason": "A 5.2 m slice reaches the sword in the private buffer while the ordinary pass loses parts of the blade behind the planter. At 1 m only foreground foliage turns gold. In Isolate hidden sections turn orange and the exposed grip stays blue.",
+      "reason": "WebGL rendered a scene depth texture and a second draw of the sword and cloth. At zero tint both full canvas captures matched with overlay controls hidden. The isolated orange strip under the leaf and lower blade remained unchanged by all three display settings. Turning right 8° removed the orange. Tested a thin band, full width, nearest and farthest centers, zoom, reset and the disabled fallback.",
       "version": 2,
-      "fingerprint": "3cf988ed91160bb186d646dc119f0826646e39e389273f0a3dc8a2933810383e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "23db1c84e984252773daa7666d305094646c7b64828592216b4de6163e5c31eb",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "At a constant slice thickness, 1 m marks foreground leaves gold on the scene side while 5.2 m reveals the selected sword behind them. Each buffer retains its own nearest surface.",
+      "reason": "With the band fixed at 0.9 m a center of 1.5 m highlights the leaf across the grip only on the scene side. At 5.2 m the selected side recovers a striped blade over the planter. The two answers test why including the nearer stone would overwrite the blade.",
       "version": 1,
-      "fingerprint": "2f490d8597d86a21e6e820e320a7ef9e3bf791c48334e7ee893846d54fa198cb",
-      "reviewed": "2026-12-29"
+      "fingerprint": "cda68d2fef073ebd0f4c2456c55ff29fa1637140e86186c1eeb06f8a5ce5fff4",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The divider uses named scene and selected depth buffers. The observation follows the blade as slice depth changes with thickness held fixed. Keyboard at 320 and 1440 px · Slice center 0.2 m to 14 m, Slice thickness 0.05 m to 4 m, Depth tint 0 to 1.",
+      "reason": "The starting split leaves the guard clear at 320 px. Tested keyboard, pointer, expansion, both themes, reduced motion and offline restoration of a moved camera and split in article and Studio. Text describes the gap and hatching supplements color. The chest diagram still works with WebGL disabled.",
       "version": 1,
-      "fingerprint": "87a24403b09852341575a0e267836d00c34393df530253d4c2e1aaee8c786733",
+      "fingerprint": "ebc1e947aa9e3574f3558a7afc01cff49b86e439e6ca3a85f7ab54a1467862c0",
       "reviewed": "2026-12-30"
     }
   }

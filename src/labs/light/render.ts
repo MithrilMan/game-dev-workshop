@@ -1,3 +1,5 @@
+import { harbour } from './harbour'
+import { contact } from './contact'
 import { pool } from './pool'
 import { bridgeMaps } from './bridgeMaps'
 import { capsules } from './capsules'
@@ -15,8 +17,10 @@ export function draw(s: Study): string {
 }
 
 export function mount(root: Study['root'], id: number) {
+  if (id === 100) return harbour(root)
   if (id === 105) return pool(root)
   if (id === 141) return bridgeMaps(root)
+  if (id === 143) return contact(root)
   if (id === 145) return capsules(root)
   if (id === 120) return bakedGate(root)
 }

@@ -50,9 +50,9 @@ export const fx: Record<number, Lesson> = {
   ),
   173: lab(
     ['Births per second', 5, 145, 90, ''],
-    ['Lifetime', 200, 1900, 1230, ' ms'],
-    'Hold the rate constant and lengthen the life of each ember. Follow the change from white to gold to red with age. Some of the oldest embers fall below the floor while still alive.',
-    'A CPU loop assigns each surviving particle a birth time and integrates gravity at fixed steps up to its current age. This snapshot illustrates workload without benchmarking it.',
+    ['Lifetime', 200, 1900, 1900, ' ms'],
+    'The game draws the sparks on the left. The cutaway on the right marks every spark below the floor with a blue diamond. Shorten its life until the last diamond disappears.',
+    'JavaScript calculates the position of each living spark from its age, launch speed and gravity at one instant. The game view skips sparks below the floor. The cutaway draws all of them. Neither the stonework nor the blue grid stops a spark.',
   ),
   174: lab(
     pct('Restitution', 71),

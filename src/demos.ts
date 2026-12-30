@@ -80,7 +80,7 @@ export const demos: Record<number, Demo> = {
   172: sparks,
   173: {
     ...sparks,
-    hint: 'Pause and vary lifetime. Count the sparks still in flight and watch which ones disappear first.',
+    hint: 'Watch for sparks bouncing off the thin line. Pause and shorten Lifetime. Do the sparks still have time to make it back down?',
   },
   174: {
     ...sparks,

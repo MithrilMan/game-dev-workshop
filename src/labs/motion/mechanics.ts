@@ -51,25 +51,15 @@ function claws(root: Holder, point: T.Vector3, angle: number) {
     stick(mount, p, v(0.4, 0.125 * sign), 0.058, gold, 0.024)
   }
 }
-function sleeve(
-  root: Holder,
-  angle: number,
-  span: number,
-  correction: number,
-  weighted: boolean,
-  corrected: boolean,
-) {
+function sleeve(root: Holder, angle: number, span: number) {
   const colors: number[] = [],
     faces: number[] = [],
     points: T.Vector3[] = []
   for (let i = 0; i <= 2 * midRing; i++) {
-    const { vertices, w, bell } = sleeveRing(i, angle, span, false, correction)
+    const { vertices, w, bell } = sleeveRing(i, angle, span)
     for (let j = 0; j < sides; j++) {
       points.push(vertices[j])
-      const color = weighted
-        ? new T.Color(aqua).lerp(new T.Color(violet), w)
-        : new T.Color(corrected ? aqua : coral)
-      if (weighted) color.lerp(new T.Color(amber), bell)
+      const color = new T.Color(aqua).lerp(new T.Color(violet), w).lerp(new T.Color(amber), bell)
       colors.push(...color.toArray())
       if (i > 0) {
         const c = i * sides + j,
@@ -159,35 +149,20 @@ export function mechanics({ id, root, a, b }: Study) {
     }
     return 'Wrist heading · ' + b + '° alone → ' + (a + b) + '° with shoulder'
   }
-  if (id === 148 || id === 150) {
+  if (id === 148) {
     const angle = a * deg
-    for (const x of id === 148 ? [0] : [-1.42, 1.42]) {
-      const g = group(root, v(x, 0.05))
-      g.rotation.z = -angle / 2
-      g.position.y = -sin(angle / 2) * 0.75
-      g.scale.setScalar(id === 148 ? 1.77 : 1.04)
-      const correction = x > 0 ? b / 100 : 0
-      sleeve(g, angle, id === 148 ? b : 7, correction, id === 148, x > 0)
-      if (id === 150) {
-        const halfWidth = 0.25 * (cos(angle / 2) + (1 - cos(angle / 2)) * correction)
-        const gauge = group(g, v(0, 0, 0.3))
-        gauge.rotation.z = angle / 2
-        cuboid(gauge, v(), 0.032, 2 * halfWidth, 0.02, glow(ink))
-        for (const sign of [-1, 1]) cuboid(gauge, v(0, sign * halfWidth, 0.02), 0.17, 0.04, 0.02, glow(snow))
-      }
-    }
+    const g = group(root, v(0, -sin(angle / 2) * 0.75))
+    g.rotation.z = -angle / 2
+    g.scale.setScalar(1.77)
+    sleeve(g, angle, b)
     const mixedRings = 2 * b - 1
-    return id === 148
-      ? mixedRings +
-          (b === 1 ? ' mixed ring' : ' mixed rings') +
-          ' · center width ' +
-          Math.round(cos(angle / 2) * 100) +
-          '% of rest'
-      : 'Center width · ' +
-          Math.round(cos(angle / 2) * 100) +
-          '% → ' +
-          Math.round((cos(angle / 2) + ((1 - cos(angle / 2)) * b) / 100) * 100) +
-          '% of rest'
+    return (
+      mixedRings +
+      (b === 1 ? ' mixed ring' : ' mixed rings') +
+      ' · center width ' +
+      Math.round(cos(angle / 2) * 100) +
+      '% of rest'
+    )
   }
   if (id === 151) {
     face(root, -1.44, 0, 0, 0)

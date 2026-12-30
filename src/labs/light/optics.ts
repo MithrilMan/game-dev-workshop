@@ -5,7 +5,6 @@ import {
   shape,
   bar,
   ball,
-  arrow,
   guide,
   mint,
   sunGold,
@@ -27,67 +26,6 @@ vec3 room(vec3 d,float side){
 }
 vec3 orbNormal(vec2 p,float r){return normalize(vec3(p,sqrt(max(0.,r*r-dot(p,p)))));}
 `
-function cube({ root, a, b }: Study) {
-  const ray = new T.Vector3(
-    Math.sin(a * rad) * Math.cos(b * rad),
-    Math.sin(b * rad),
-    Math.cos(a * rad) * Math.cos(b * rad),
-  )
-  const hit = ray.clone().divideScalar(Math.max(...ray.toArray().map(Math.abs)))
-  const index = hit.toArray().findIndex((t) => Math.abs(t) > 0.9999999)
-  const names = ['X', 'Y', 'Z']
-  const face = (hit.getComponent(index) < 0 ? '−' : '+') + names[index]
-  const wire = [rose, mint, sunGold]
-  const group = new T.Group()
-  root.add(group)
-  group.rotation.set(0.34, -0.53, 0.06)
-  group.scale.setScalar(0.91)
-  for (let k = 0; k < 3; k++)
-    for (const sign of [-1, 1]) {
-      const m = new T.Mesh(
-        new T.PlaneGeometry(2, 2),
-        new T.MeshBasicMaterial({
-          color: wire[k],
-          opacity: k === index && sign === Math.sign(hit.getComponent(k)) ? 0.24 : 0.036,
-          transparent: true,
-          side: T.DoubleSide,
-          depthWrite: false,
-        }),
-      )
-      m.position.setComponent(k, sign)
-      if (k === 0) m.rotation.y = Math.PI / 2
-      if (k === 1) m.rotation.x = Math.PI / 2
-      group.add(m)
-      const grid = new T.GridHelper(2, 4, wire[k], wire[k])
-      grid.material.transparent = true
-      grid.material.opacity = 0.35
-      grid.rotation.x = Math.PI / 2
-      m.add(grid)
-    }
-  const tip = hit.toArray() as Point
-  arrow(group, [0, 0, 0], tip, paper)
-  ball(group, [0, 0, 0], 0.07, paper, false)
-  ball(group, tip, 0.08, wire[index], false)
-  // Show the local coordinates next to the 3D cube.
-  group.position.x = -1.24
-  const uv = hit.toArray().filter((_, i) => i !== index)
-  const x = 1.62
-  shape(root, new T.BoxGeometry(1.86, 1.86, 0.05), x, 0, 0, wire[index]).material.color.multiplyScalar(0.24)
-  for (let i = -2; i <= 2; i++) {
-    bar(root, [x + i * 0.46, -0.92, 0.05], [x + i * 0.46, 0.92, 0.05], 0.008, wire[index])
-    bar(root, [x - 0.92, i * 0.46, 0.05], [x + 0.92, i * 0.46, 0.05], 0.008, wire[index])
-  }
-  ball(root, [x + 0.92 * uv[0], 0.92 * uv[1], 0.1], 0.095, paper, false)
-  return (
-    face +
-    ' face · ' +
-    names
-      .filter((_, i) => i !== index)
-      .map((n, i) => n + ' ' + uv[i].toFixed(2))
-      .join(' · ')
-  )
-}
-
 function glider({ root, a, b }: Study) {
   for (const sign of [-1, 1]) {
     const plane = new T.Group()
@@ -165,8 +103,6 @@ export function optics(s: Study) {
         mirrorBall,
       )
       return 'Copper room weight ' + pct(Math.min(1, Math.max(0, 0.5 + a / b)))
-    case 100:
-      return cube(s)
     case 101:
       return glider(s)
     case 102:

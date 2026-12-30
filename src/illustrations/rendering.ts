@@ -175,28 +175,54 @@ export const rendering: Plates = {
     (p) => Math.round(p * 3) + ' of 3',
   ),
   247: pic(
-    'Record visible surfaces',
-    'Light from the buffers',
-    'Vary the lamp. The geometry pass stores color, normal and depth once. The arrows show the lighting pass reading them to produce a new result from the same surfaces.',
-    (b, p) => {
-      const sample = (i: number, x: number, y: number, r: number) =>
-        i === 1
-          ? normalMap(x, y, r)
-          : i === 0
-            ? dot(x, y, r, V)
-            : loop(12, (j) => dot(x, y, r * (1 - j / 12), color(0.42 + j * 0.04)))
-      return b
-        ? loop(3, (i) => sample(i, 32, 28 + i * 42, 17) + arrow(56, 28 + i * 42, 111, 70, [V, C, W][i])) +
-            (p ? lamp(165, 15, 3 + 5 * p) : dot(165, 15, 5, S, 1)) +
-            dot(165, 73, 40, B) +
-            alpha(p, sphere(165, 73, 40, V)) +
-            text(165, 131, Math.round(p * 100) + '% light', O)
-        : loop(
-            3,
-            (i) => sample(i, 46 + 74 * i, 64, 31) + text(46 + 74 * i, 118, ['Color', 'Normal', 'Depth'][i]),
-          )
+    'Two spots on the top ray',
+    'The same ray under the lamp',
+    'Both spots have the same gold paint. The arrows show which way the faces tilt. Move the lamp over the tip. When do both sides catch the same amount of light?',
+    (lit, p) => {
+      const ridge = (left: string, right: string) =>
+        solid('M120 32 L82 108 L120 118 Z', left) +
+        solid('M120 32 L158 108 L120 118 Z', right) +
+        line(120, 32, 120, 117, B, 1)
+      if (!lit)
+        return (
+          text(120, 17, 'Same base color', O, 12) +
+          ridge(O, O) +
+          dot(104, 88, 4, B) +
+          dot(136, 88, 4, B) +
+          arrow(104, 88, 58, 77, C, 3) +
+          arrow(136, 88, 182, 77, P, 3) +
+          text(38, 63, 'Left', C, 12) +
+          text(202, 63, 'Right', P, 12) +
+          text(120, 133, 'Different normals', W, 12)
+        )
+      const angle = Math.PI * (1 - p)
+      // Use the two sloping faces of the long ray, omitting the glossy term.
+      const shade = (side: number) => {
+        const x = (side * 0.53) / 0.137,
+          z = 0.6 / 0.115
+        const light =
+          (x * Math.cos(angle) + sin(angle) + z * 0.42) / (Math.hypot(x, 1, z) * Math.hypot(1, 0.42))
+        const strength = 0.075 + Math.max(0, light)
+        return (
+          'rgb(' +
+          [255, 202, 102].map((c) => Math.round(c * Math.min(1, Math.sqrt(strength)))).join(',') +
+          ')'
+        )
+      }
+      const x = 120 + 91 * Math.cos(angle),
+        y = 81 - 65 * sin(angle)
+      return (
+        path('M29 81 A91 65 0 0 1 211 81', S, 1) +
+        ridge(shade(-1), shade(1)) +
+        dot(104, 88, 4, B) +
+        dot(136, 88, 4, B) +
+        lamp(x, y, 7, O) +
+        text(120, 133, 'Light on the paint', W, 12)
+      )
     },
-    'Light intensity',
+    'Lamp position',
+    (p) => Math.round(p * 100) + '%',
+    0,
   ),
   248: pic(
     'All five lamps',
@@ -325,25 +351,65 @@ export const rendering: Plates = {
     (p) => 48 + 3 * Math.round(48 * (1 - p)) + ' visible per row',
   ),
   253: pic(
-    'Visible fragment',
-    'Depth at the reticle',
-    'Move the crate over the tree. At the reticle, the nearer fragment replaces the farther one. The diagram shows linear distances with near values in white. A hardware buffer can encode depth differently.',
-    (b, p) => {
-      const x = 189 - 117 * p,
-        near = x - 28 <= 89
-      const pine = tree(89, 101, 1.9, G)
+    'Tower first, then gate',
+    'Gate first, then tower',
+    'Watch the dot in the ring as you add each object. Both cover that spot. The tower is 9 m away and the gate is 3 m away. Which one ends up there?',
+    (gateFirst, p) => {
+      const step = Math.round(2 * p)
+      const tower =
+        rect(94, 35, 52, 81, '#5274b4', 0) +
+        rect(131, 35, 15, 81, '#364781', 0) +
+        solid('M86 39 L120 5 L154 39 Z', '#aad8ff') +
+        solid('M120 5 L154 39 H130 Z', '#658ed0') +
+        rect(90, 39, 60, 6, '#23345f') +
+        loop(
+          3,
+          (i) => rect(100 + 15 * i, 53, 9, 24, '#1d2b54', 4) + rect(102 + 15 * i, 56, 5, 17, '#80e7fc', 2),
+        ) +
+        rect(91, 83, 58, 5, '#91bcff') +
+        rect(109, 93, 22, 25, '#253760', 8)
+      const gate =
+        loop(5, (i) => {
+          const x = 34 + 40 * i
+          return (
+            rect(x, 0, 12, 100, '#af5b37', 0) +
+            rect(x, 0, 4, 99, O, 0) +
+            solid('M' + x + ' 98l6 10l6 -10Z', O)
+          )
+        }) +
+        loop(2, (i) => {
+          const y = 12 + i * 60
+          return (
+            rect(0, y, 240, 9, '#86412a', 0) +
+            rect(0, y, 240, 3, O, 0) +
+            loop(5, (k) => dot(40 + 40 * k, y + 4, 2.4, '#ffe9ae'))
+          )
+        })
+      const label =
+        step === 0
+          ? 'No surface yet'
+          : step === 1
+            ? gateFirst
+              ? 'Gate writes 3 m'
+              : 'Tower writes 9 m'
+            : gateFirst
+              ? '9 m fails. Keep 3 m.'
+              : '3 m replaces 9 m.'
       return (
-        hill(72, b ? '#393944' : D) +
-        (b ? '<g style="filter:brightness(0) invert(0.57)">' + pine + '</g>' : pine) +
-        rect(x - 28, 48, 56, 55, b ? W : O, 0) +
-        (b ? '' : path('M' + (x - 25) + ' 51l50 49m0 -49l-50 49', '#ad6433', 4)) +
-        dot(89, 70, 10, B, 4) +
-        dot(89, 70, 9, P, 2) +
-        dot(89, 70, 2, B) +
-        text(120, 125, b ? (near ? '3 m' : '8 m') + ' stored' : near ? 'Crate wins' : 'Tree wins', W)
+        rect(0, 0, 240, 140, '#202d4b') +
+        ((step === 1 && !gateFirst) || step === 2 ? tower : '') +
+        ((step === 1 && gateFirst) || step === 2 ? gate : '') +
+        dot(120, 63, 12, B, 4) +
+        dot(120, 63, 12, W, 1.8) +
+        dot(120, 63, 3.8, B) +
+        dot(120, 63, 1.8, W) +
+        rect(0, 111, 240, 29, B, 0) +
+        text(120, 130, label, W, 13)
       )
     },
-    'Crate travel',
+    'Objects drawn',
+    (p) => Math.round(p * 2) + ' of 2',
+    50,
   ),
   254: pic(
     'Visible material',
@@ -426,32 +492,51 @@ export const rendering: Plates = {
     'Displacement',
   ),
   258: pic(
-    'One noisy observation',
-    'Average within each surface',
-    'Widen the filter. Each pixel averages nearby samples from its own side of the circle. Noise falls while the edge stays sharp. This model knows the boundary exactly. Real denoisers must estimate it.',
-    (b, p) => {
-      const radius = b ? Math.round(p * 4) : 0
-      const disk = (x: number, y: number) => Math.hypot(x - 15, y - 8) < 6
-      return tiles(
-        30,
-        16,
-        (x, y) => {
-          let total = 0,
-            count = 0
-          const inside = disk(x, y)
-          for (let i = Math.max(x - radius, 0); i <= Math.min(x + radius, 29); i++)
-            for (let j = Math.max(y - radius, 0); j <= Math.min(y + radius, 15); j++)
-              if (disk(i, j) === inside) {
-                total += Math.min(1, Math.max(0, (inside ? 0.75 : 0.22) + 0.74 * (noise(j * 30 + i) - 0.5)))
-                count++
-              }
-          return color(total / count)
-        },
-        0,
+    'One bright pixel among five',
+    'What if it really was a dot?',
+    'The bracket marks the pixels we average. Compare the new center with two possible originals. An error of zero means an exact match.',
+    (test, p) => {
+      const r = Math.round(2 * p)
+      const n = 2 * r + 1
+      const value = 80 + 75 / n
+      const paint = (v: number) => 'rgb(' + Math.round(v * 0.48) + ',' + v + ',' + (v + 42) + ')'
+      if (!test)
+        return (
+          text(120, 15, 'One row of pixels', W, 12) +
+          loop(5, (i) => {
+            const x = 36 + i * 42,
+              y = i === 2 ? 155 : 80
+            return rect(x - 19, 25, 38, 33, paint(y), 1) + text(x, 47, y, i === 2 ? B : W, 12)
+          }) +
+          path('M' + (101 - r * 42) + ' 64v7h' + (38 + 84 * r) + 'v-7', O, 2) +
+          arrow(120, 73, 120, 88, O) +
+          rect(29, 95, 182, 32, D, 5) +
+          text(96, 115, 'New center', W, 12) +
+          rect(150, 98, 47, 26, paint(value), 2) +
+          text(173.5, 116, value, value > 140 ? B : W, 13)
+        )
+      return (
+        text(61, 16, 'Original', W, 12) +
+        text(153, 16, 'Result', W, 12) +
+        text(211, 16, 'Error', W, 12) +
+        loop(2, (i) => {
+          const target = i ? 155 : 80,
+            y = 47 + 54 * i,
+            delta = Math.abs(value - target)
+          return (
+            text(61, y - 8, i ? 'Painted dot' : 'Plain glaze', W, 12) +
+            rect(33, y, 56, 23, paint(target), 2) +
+            text(61, y + 16, target, i ? B : W, 12) +
+            rect(131, y, 44, 23, paint(value), 2) +
+            text(153, y + 16, value, value > 140 ? B : W, 12) +
+            text(211, y + 16, delta, O, 14)
+          )
+        })
       )
     },
-    'Filter radius',
-    (p) => Math.round(p * 4) + ' px',
+    'Pixels to average',
+    (p) => String(Math.round(p * 2) * 2 + 1),
+    50,
   ),
   259: inlay,
   260: pic(
