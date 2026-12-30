@@ -4,58 +4,65 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The blade separates changing focus from narrowing the opening. The chapter distinguishes the live depth gather from three fixed renders and explains foreground leaks.",
+      "reason": "Followed the sharp knight to two lights at different distances. The sensor spot explains why an aperture change can keep both clues readable while a focus pull exchanges sharpness. Separated the percentage and fixed exposure from real f-numbers.",
       "version": 1,
-      "fingerprint": "334a137d537f03bad0f82a899858b72f6b3cee6c652e09d45e2e77259a75a612",
-      "reviewed": "2026-12-29"
+      "fingerprint": "92df51fbf99c337e0c0ece469ca995024bde540c8067da7702cef8dd316be1db",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Engraving stays legible on the ivory knight between the soft near piece and the defocused black pieces behind. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "reason": "The ivory mane resolves individual ridges. The large light foreground shape and distant dark pieces have soft boundaries on either side, also in the narrow crop.",
       "version": 1,
-      "fingerprint": "5c6d3f15e08239945925ee812a4251c5d1153a1632729a3f5c9f51a397224eb2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e0652a5060e4ff76ad61c44e247f2cb213c221bc6c210c3fa6fd6d4c5f681a0e",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Selecting near and far transfers detail from the stone foreground to the distant pillars. The three available focus distances and interpolated blur are disclosed.",
+      "reason": "In the extra rendered comparison the left post, blade and background stone take turns in focus at the three stops. Blur at zero recovers the clear reference. Checked the divider and the compact layout. The text distinguishes these fixed renders from the live depth control.",
       "version": 1,
-      "fingerprint": "b72c1f8a05d745b8b22be4065620ce9bb542cd4a3c6b3a8176887fe6a90cc8c9",
-      "reviewed": "2026-12-27"
+      "fingerprint": "23bb5080c12af9f997b427975968403fdbeeed676971de45c5ea2995be42f8e7",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s depth-of-field overview relates blur to subject distance. Cinematic Depth of Field separates the focus distance, aperture and focal length used in the blade test.",
+      "reason": "Read both Epic camera references for the relationship between aperture, focal distance and blur and the limits of post processing. Confirmed the linked Unreal Engine tutorial title and uploader through YouTube metadata only.",
       "version": 1,
-      "fingerprint": "da27237d1f706656d0b6f27025c28a801bb261ddfc556217d4b574c9b83838c4",
-      "reviewed": "2026-12-29"
+      "fingerprint": "245f3ab0e5cd0d90ba70ff11c329f9a835f65600b4121741c5c0e3bd92fee354",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
-      "reason": "Picking a surface changed the focus distance. In Isolate the focused blade was dark between teal foreground stone and orange background. Zero aperture restored sharp edges. A wide aperture revealed sampling artifacts at large depth differences.",
+      "reason": "Inspected the live depth-based disk gather. The blade goes from dark to teal in Isolate as the pillar comes into focus. Closing the aperture erases the signal, while widening the field changes framing. Tested selecting distant stone then sword, both divider inputs, orbit, zoom, reset and saved camera in article and studio offline.",
       "version": 2,
-      "fingerprint": "232a240fc1bbec8b174252a672f1442a2cb710d0979620f35d9cc1409ffd9641",
-      "reviewed": "2026-12-27"
+      "fingerprint": "afddd7165155cee1f9f3c8f0a9326b1d08a10930f696257d76d897b59a16aacf",
+      "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",
-      "reason": "Opening the aperture softened the distant stones while keeping the sword sharp. Moving focus to the distance softened the blade instead. This is a single-depth gather.",
+      "reason": "Checked the Blur off, Sword and distant focus choices in the live course and their three recorded alternatives. The sword softens at far focus. Reopened the 17 m, 95%, 36 degree setup offline on a narrow screen and tried both answers.",
       "version": 1,
-      "fingerprint": "faa5e426c594502222caa804ca6ba9b5a228ed059d5ebb5ac0914814d3ceaaef",
+      "fingerprint": "f68951f5930a5faef16ec7279c1210b85febeb37528ee2e8b71e023b962188e6",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 7.3 m the blade is dark. At 15 m it turns teal while the far courtyard has the smallest blur. Fixed aperture and framing isolate the depth signal.",
+      "reason": "At fixed 90% aperture and 37 degrees the blue jewel loses its gold outline as the orange diamond sharpens between 7.3 and 15 m. Verified the full-color pair, its saved values and both answers about keeping the enemy and weapon legible.",
       "version": 1,
-      "fingerprint": "6ccf817127533e2572c547f2b6483597465a16e9683326ccf5bfdfd67657edae",
-      "reviewed": "2026-12-29"
+      "fingerprint": "6070ccf80198196fa944eb8cb498e3d0725537d9669d6df58ed6ab7b8184aef2",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Moving focus from 7.3 to 15 at fixed aperture places the blade in front of the sharp plane. The caption decodes both sides of the blur map. Keyboard at 320 and 1440 px · Focus distance 1 m to 32 m, Aperture width 0% to 100%, Field of view 24° to 72°.",
+      "reason": "Tested keyboard adjustment, reset, enlargement, two themes, reduced motion and a 320 px viewport. Both target diamonds stay on screen. Without WebGL the knight illustration is labeled and the ray study and rendered comparison remain available.",
       "version": 1,
-      "fingerprint": "65584e0425ff685613a1bafe8657fb6d29dbb302545ac5fa086298b723b02b90",
+      "fingerprint": "e44355b9addd26b3006d26b8b121d8ee92288442b8e54c9d047ab007b8528639",
+      "reviewed": "2026-12-30"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Traced the outside rays from the knight and from the farther object. Widening the opening grows only the second spot. The crossing stays before the sensor in that panel. Checked five widths, reverse, keyboard, reset, enlarged and phone views, and saved width.",
+      "version": 2,
+      "fingerprint": "e2449793755d0d79413f146935bd8fb0c82585433bccfdd4e1edaffd246f985d",
       "reviewed": "2026-12-30"
     }
   }

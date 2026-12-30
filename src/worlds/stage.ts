@@ -72,17 +72,34 @@ export function workshop(canvas: HTMLCanvasElement, id: number) {
     camera.updateProjectionMatrix()
   }
   // Keep the sampled height field resident while the reader changes its influence.
-  function prepareBumpTile() {
+  function prepareTile() {
     relief({ id, root, sun, a: 100, b: 0 })
     const tile = root.children[0]
-    if (!(tile instanceof Mesh) || !tile.material.bumpMap) throw Error('Bump tile requires a height map')
+    if (!(tile instanceof Mesh)) throw Error('Expected the brass tile')
+    if (id === 41) {
+      const geometry: BufferGeometry = tile.geometry
+      const position = geometry.getAttribute('position')
+      const heights = Float32Array.from({ length: position.count }, (_, i) => position.getZ(i))
+      const triangles = geometry.index!.count / 3
+      let scale = 100
+      return (height: number) => {
+        if (height !== scale) {
+          for (let i = 0; i < heights.length; i++) position.setZ(i, (heights[i] * height) / 100)
+          position.needsUpdate = true
+          geometry.computeVertexNormals()
+          scale = height
+        }
+        return (height ? 'Raised sun' : 'Flat tile') + ' · ' + triangles.toLocaleString('en-US') + ' triangles'
+      }
+    }
+    if (!tile.material.bumpMap) throw Error('Bump tile requires a height map')
     const maximum = tile.material.bumpScale
     return (scale: number) => {
       tile.material.bumpScale = maximum * (scale / 100)
       return (scale === 0 ? 'Smooth face' : scale < 0 ? 'Engraved sun' : 'Raised sun') + ' · 2 flat triangles'
     }
   }
-  const shadeTile = id === 40 ? prepareBumpTile() : undefined
+  const updateTile = id === 40 || id === 41 ? prepareTile() : undefined
   let previous = NaN,
     description = ''
   return {
@@ -105,7 +122,7 @@ export function workshop(canvas: HTMLCanvasElement, id: number) {
         Math.cos(angle) * Math.cos(elevation) * 10,
       )
       camera.lookAt(0, 0, 0)
-      if (shadeTile) description = shadeTile(a)
+      if (updateTile) description = updateTile(a)
       else if (a !== previous || theme === 'waves' || theme === 'shadows') {
         release(root)
         description = themes[theme]({ id, root, sun, a, b })

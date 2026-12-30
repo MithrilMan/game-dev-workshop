@@ -52,6 +52,8 @@ function clear(root: Group) {
   root.clear()
 }
 export async function makeView(canvas: HTMLCanvasElement, id: number) {
+  if (id === 92) return (await import('./light/coast')).coastView(canvas)
+  if (id === 97) return (await import('./light/sunset')).sunsetView(canvas)
   if (id === 247) return (await import('./pipeline/shield')).deferredView(canvas)
   const { draw, mount } = await modules['./' + domain(id) + '/render.ts']()
   const renderer = new WebGLRenderer({ canvas, antialias: true, stencil: id === 203 })
@@ -65,6 +67,7 @@ export async function makeView(canvas: HTMLCanvasElement, id: number) {
   scene.background = new Color(0x101829)
   scene.add(root, sky, sun, rim)
   sun.position.set(-4, 6, 4)
+  if (id === 201) canvas.style.imageRendering = 'pixelated'
   const animate = mount?.(root, id, renderer)
   let last = '',
     description = ''
@@ -85,11 +88,15 @@ export async function makeView(canvas: HTMLCanvasElement, id: number) {
         }
         last = stamp
       }
-      const width = Math.max(
-        640,
-        Math.min(1600, Math.round((canvas.clientWidth * Math.max(devicePixelRatio, 1.4)) / 2) * 2),
-      )
-      if (width !== canvas.width) renderer.setSize(width, width / 2, false)
+      // A one-pixel dither pattern aliases into larger squares if we supersample
+      // the canvas and let the browser resize it to a different pixel grid.
+      const width = id === 201
+        ? Math.max(2, Math.min(2048, Math.round(canvas.clientWidth * devicePixelRatio)))
+        : Math.max(640, Math.min(1600, Math.round(canvas.clientWidth * Math.max(devicePixelRatio, 1.4) / 2) * 2))
+      const height = id === 201
+        ? Math.max(1, Math.min(1024, Math.round(canvas.clientHeight * devicePixelRatio)))
+        : width / 2
+      if (width !== canvas.width || height !== canvas.height) renderer.setSize(width, height, false)
       const x = (yaw * Math.PI) / 180,
         y = (tilt * Math.PI) / 180
       camera.position.set(10 * Math.sin(x) * Math.cos(y), 10 * Math.sin(y), 10 * Math.cos(x) * Math.cos(y))
@@ -100,6 +107,7 @@ export async function makeView(canvas: HTMLCanvasElement, id: number) {
       return description
     },
     dispose() {
+      if (id === 201) canvas.style.removeProperty('image-rendering')
       clear(root)
       renderer.dispose()
     },

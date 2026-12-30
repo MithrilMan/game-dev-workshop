@@ -54,10 +54,10 @@ export const lessons: Record<number, Lesson> = {
     'A set of local scuff masks changes the variance of a strip highlight. The highlight is analytic, without a sampled environment.',
   ),
   92: study(
-    ['Fade distance', 1, 140, 68, ' cm'],
-    ['Spray offset', -100, 100, 16, ' cm'],
-    'At minimum fade distance, look for a sharp cut where spray meets rock. Increase the fade, then pull the spray toward you with a positive offset.',
-    'A translucent plane starts 60 cm in front of two sphere centers. The shader fades the spray by its depth gap to the nearest opaque surface, along parallel viewing rays.',
+    ['Fade distance', 1, 140, 105, ' cm'],
+    ['Water level', -100, 100, 16, ' cm'],
+    'The left view keeps water opacity constant. On the right, follow the orange rock beside the posts. At high tide, tilt the camera and watch the distance through the water above each post.',
+    'The GPU draws the island into color and depth textures. For each pixel we find where a parallel camera ray crosses a flat water surface. The distance from there to the visible solid controls how much of the usual 86% opacity remains on the right. Water level moves that surface relative to the tide mark at 0 cm. The two post tops are 76 cm above that mark. Ripples only change color. The model omits refraction and waves.',
   ),
   93: study(
     pct('Advection time', 66),
@@ -84,10 +84,10 @@ export const lessons: Record<number, Lesson> = {
     'Only a mirrored sample inside the remaining source image can contribute. This illustrates the screen boundary without a depth marcher or temporal recovery.',
   ),
   97: study(
-    pct('Detail slope', 68),
-    ['Detail frequency', 5, 70, 26, ''],
-    'Start at zero detail and locate the broad highlight. Increase the fine slope and follow the small glints across the same arc.',
-    'Two procedural slope fields add together before the shader constructs a unit normal. No geometry moves and no texture filtering is modeled.',
+    pct('Ripple strength', 68),
+    ['Repeats per 36 m', 5, 70, 26, ''],
+    'Look just below the middle of the picture. What happens to the smooth streak of sunlight on the nearest crest when you turn the ripples up? Try looking from the side too.',
+    'The larger waves are a fixed 3D mesh. The shader reads a repeating normal map and tilts the direction used for the reflection relative to each wave. A simple sky and sun supply the reflected light. The islands, shadows between waves and underwater light paths are left out of the reflection.',
   ),
   98: study(
     ['Beacon position', -200, 200, 119, ' cm'],
@@ -268,9 +268,9 @@ export const lessons: Record<number, Lesson> = {
   ),
   137: study(
     ['Overhang width', 35, 340, 210, ' cm'],
-    ['Probe radius', 8, 79, 64, ' cm'],
-    'Extend the slab over the probes. A shell that turns red has shrunk to fit. Compare its radius with the pale ring showing the requested size.',
-    'A signed box-distance query gives the safe radius at each point. These clearance probes expose a signal used in distance-field occlusion, without a complete cone integral.',
+    ['Cone radius at 2 m', 8, 79, 64, ' cm'],
+    'Try a roof 165 cm wide. The gold circle in the dial looks straight up. How does the dot inside it change as you widen the cones?',
+    'The floor samples 25 directions, with more weight near the vertical through their spacing. At each step the distance to the roof or wall tells us how far we can advance. We compare that gap with the growing cone radius and keep the lowest ratio, capped at one. Dot area shows the result for each direction. Their average sets the sky contribution at the ring. A small fixed fill keeps dark tiles visible. We use exact box distances, a six-meter limit and a uniform sky. Unreal Engine uses stored volumes and its own sampling and filtering.',
   ),
   138: study(
     ['Stone position', -170, 170, -75, ' cm'],
@@ -296,12 +296,12 @@ export const lessons: Record<number, Lesson> = {
     'Look up at the lamp from the middle of the shadow on the left. How high must you lift the disk before a ring of light appears? Watch the center of the floor on the right.',
     'A thin disk 96 cm across sits beneath a round lamp 200 cm above the floor. The left view always fits the lamp to the circle. The right view keeps the floor scale fixed and tests 64 paths per point. We calculate the dark core from geometry. The sample count estimates how much of the lamp is visible, ignoring differences in brightness with angle and distance.',
   ),
-  144: study(
-    ['Blocker height', 54, 177, 112, ' cm'],
-    ['Ray slope', -7, 23, 6, '°'],
-    'Move the sphere close to the ray. Each amber circle reaches the next safe step. At a hit the solid ray stops and the dashed line shows the remaining distance to the lamp.',
-    'Each circle uses the exact sphere distance at the current ray point. A small hit tolerance and step cap bound this sphere trace.',
-  ),
+  144: {
+    controls: [['Ball above star', 54, 177, 112, ' cm'], ['Lamp angle', -7, 23, 6, '°']],
+    cycle: { axis: 0, milliseconds: 6800, once: true },
+    observation: 'Press Play and watch the shadow climb the mosaic. The line in the side view turns green when it reaches the lamp. Does the center of the star get all its light back at that instant?',
+    method: 'The left view shows the wall from the front. The right view starts at the same white dot seen from the side. The two dashed lines lead to the edges of a lamp 112 cm across. Each step toward the middle uses the exact distance to the ball. We treat a gap below 0.4 mm as a hit. For a clear path, the tightest gap relative to the widening beam estimates the light. The wall shader repeats the test per fragment with a 160 step limit. The percentage excludes the fixed fill light. This simplified estimate uses one sphere and a formula in place of a stored volume.',
+  },
   145: study(
     ['Foot offset', 18, 106, 65, ' cm'],
     angle('Light angle', 0),

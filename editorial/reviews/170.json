@@ -4,58 +4,65 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The ruined pillar’s threshold example is identified as a picture filter. The object-space crystal instead discards fragments, exposing the background without constructing new interior stone.",
+      "reason": "A magician wants the moon to appear on cue. The reveal of the rooftops first explains the difference from a whole-curtain fade. One gray patch carries the reader from a cutoff comparison to a change in timing local to the star. The separate sparks and the shadow caveat delimit the effect.",
       "version": 1,
-      "fingerprint": "4a4f23a1597aed9d79bbe5662a19910da193d4ec0b10e49bd8248c2756a17c3d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "e39685df8e8265917a8e151bff432dde6fd324c91d0ab9a9a404cea679f7e2ab",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Intact fabric, a glowing irregular edge and isolated orange flecks can be read in sequence from left to right at phone size.",
+      "reason": "The generated magician keeps a solid sleeve and hand at the left of the phone crop. A luminous torn edge on the opposite side separates the cloth from airborne flecks, which the text treats as a second effect.",
       "version": 1,
-      "fingerprint": "e6951635ff2e007299f92ff6506d1491d873c73f3ac5a2ed5194cd2355427ea2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5b8ac6166e9d5e7178a69fbb3c985d2233ccb19ff7c60cf1ce23b0f7c1d31224",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The threshold moves from visible stone to a fully removed right-hand view, consistent with the mask description.",
+      "reason": "Stopped the burn partway through and restarted it through 100%. The fixed window stayed visible when the cloth was gone. In the separate Effect lab the divider revealed a uniformly dark picture at maximum Threshold, including the ribbon and pillar. Reset and enlarged the split view.",
       "version": 1,
-      "fingerprint": "8e912da7a4cb664c767706884aaf8207823f00cfec38b853c22fd2762ec31a70",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5ce65aff46a7ab09a458b72c40ec90846d63e2da8bef475db364696afaf58a3e",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "VFXDoc’s Alpha Erosion shows the threshold comparison. Blender’s Noise Texture explains the underlying procedural signal. The crystal shader discards low values, while the separate image filter substitutes a dark color.",
+      "reason": "VFXDoc shows the strict below-threshold comparison and distinguishes soft erosion. Blender documents noise detail from additional octaves. The Niagara overview supports the separate particle example, including position and color at spawn.",
       "version": 1,
-      "fingerprint": "9c71d009d37d58332d7e40029fbf5618aacec6efe8731ec905dfcdf34c757fac",
-      "reviewed": "2026-12-29"
+      "fingerprint": "194d4d7d75f6c9b32d9c1656b1608e7c383fac61f506616cb676cb7717602d0b",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "The left field remains visible when cutoff removes the entire right crystal. At zero cutoff the crystal is solid. Changing rim width at the default threshold spreads gold across surviving regions without recovering discarded fragments.",
+      "reason": "The veil shader tests a fixed fabric mask before applying the rim. At zero the entire star covered the moon even at maximum width. At 60% the moon was clear. At 90% and 22 points all remaining islands glowed. At 100% only the rod and window remained. The gray copy kept its folds throughout.",
       "version": 2,
-      "fingerprint": "1681c0af170f45c94f214a8b977670fb641bbe2cc7cdd891bfc97c0aa4cd7858",
-      "reviewed": "2026-12-29"
+      "fingerprint": "c4f262f8ad4fdf2336c2d4c8a211ab27dc8164376c2bf1a7a4e16264a6a851a3",
+      "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",
-      "reason": "At 0.54 the wider gold rim retained the same holes on the right sphere. At 1 the sphere disappeared while the noise reference stayed visible.",
+      "reason": "Played all four Learn setups and compared them with the new recorded strip. At 18% a rooftop appeared below the intact star. At 54% both widths left the same sky around the moon. At 100% the rod remained. Checked both answers, reset and the saved 100,19 setup offline on a phone viewport. WebGL disabled showed four labeled frames.",
       "version": 1,
-      "fingerprint": "4a886a1c7256b521ae37e1dc3b7fadaf0e9e81c85ba4dab093dfb82418c624d0",
+      "fingerprint": "7c85fac77a6cae63696d473ff12c5bf7be30c83f01aa3695bfae695118e61b41",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "The left noise pattern and the holes in the right crystal stay fixed at 47% cutoff. A wider rim turns more surviving faces gold. The test asks how to recover a discarded area.",
+      "reason": "Switching widths from 1 to 22 at cutoff 47 changed the loose patch over the moon from partly purple to orange without opening more sky. Raising the cutoff removed it. Checked both answers and restored the wide setup with the camera turned in the article and Studio.",
       "version": 1,
-      "fingerprint": "a571509fc8ff26dd84c11e97caa4bbc94f431624addecf4a80e0cf5d2bae05e8",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a0e75a61021b3e2ded410422137ebbb7950f1f803674a40aec49227ecdce5b0b",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "A wider rim affects surviving fragments at unchanged cutoff 0.47. The description identifies the original noise field as reference. Keyboard at 320 and 1440 px · Cutoff 0% to 100%, Rim width 1% to 22%.",
+      "reason": "Using keys at reduced motion I started playback, stopped, changed both ranges, zoomed, expanded and reset. The saved 47,22 view, camera and 50% diagram reopened offline at 1500, 390 and 320 px. With WebGL disabled both routes explained the snapshot and the article diagram remained operable.",
       "version": 1,
-      "fingerprint": "e456de99f5cd9e209f9858c0976bc3476cfd56d87dce158b130c1e375e19f300",
+      "fingerprint": "d1a4aed9c9d98efb2156f6beb1d78f3acb3a27ded6aed7f010432f19210a40e2",
+      "reviewed": "2026-12-30"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "I followed the bracketed 50% spot at a six-point width. Silk at cutoff 44 became Rim at 45, stayed Rim at 50 and turned to Sky at 51. The endpoints showed all embroidery and all sky. All five labels, symbols and gray values remained visible stacked at 320 px and enlarged.",
+      "version": 2,
+      "fingerprint": "5e37c5f0342caf8f6dddb9b2aff7c4e3c92d9d8b89adeec7e07aa78bb97e2bdf",
       "reviewed": "2026-12-30"
     }
   }

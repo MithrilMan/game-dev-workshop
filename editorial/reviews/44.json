@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The fabric weight diagram anchors the difference between texture scale and contribution. A weave example explains neutral blending and distance filtering.",
+      "reason": "A cloak close-up motivates the two image scales. Followed a crossing through gold and purple to explain UV repeats and half-gray brightness. The folds have geometry, the threads do not. The stitch direction on the opening embroidery limits the analogy.",
       "version": 1,
-      "fingerprint": "e43b736d4e2be004a96e80512c50947366b7285c9e70e0c6f003fd5f68b265a0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "73f54e148edf2ff3343766350aa7798b60f73a5655f93eca12d16470724ceb3d",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The five broad bands align across both panels at all settings. The small woven checks strengthen inside the same bands, preserving the large pattern.",
+      "reason": "Counted the stray stitch once on the fixed tile, then 1, 4, 9, 16 and 25 on the shrinking copies. Checked the enlarged rendering, all five states and the 320 px drawing.",
       "version": 2,
-      "fingerprint": "0f3d5617c84602cd8ff3fb9b354bfb227d5899be065ae3a52a38ca74c57d8224",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a11090942c7c33da899c7228db0896f13262d45b06c685f5d733f17019f3dba4",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The thick gold bands carry their own smaller stitched pattern. Separate purple loops remain visible across the wider fold at 320 px.",
+      "reason": "Purple crossings remain distinct from the curved gold stitches in the compact crop. The caption and trade-off point out why a straight repeat alone would miss their direction.",
       "version": 1,
-      "fingerprint": "0e9d6edfe16a455792b51228e2445c10a6c759eb3636b3854acc97f76e177c2c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "904fce9bd69cddf7f6bd56fdb4fdfac0563472fbf6dd7bbfcf3ee2fc2a2f1022",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Thread weight zero removes the checks entirely. The high-contrast weave reappears across several bands without moving any of the vertical boundaries.",
+      "reason": "Verified the tile counter crosses from one to two at 13 and four to five at 88 on the slider. Reversing restores the single stitch, reset gives three across and the saved value restores independently of the banner controls.",
       "version": 1,
-      "fingerprint": "e78622bb692fe748e87289f944beef732a28b7d4bf6e71521a725d0f297f3519",
-      "reviewed": "2026-12-27"
+      "fingerprint": "82648d50bddd39af28f7557245e1d7c1fb26eb7b9bff3bb4d74aa9513553db00",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's DetailTexturing function and close-range material comparison explain combining repeated diffuse and normal detail with a broad texture. LearnOpenGL covers the direction data behind the normal layer.",
+      "reason": "Read Epic’s detail texture tutorial and DetailTexturing reference on separate tiling and scale. Checked the role of surface normals in LearnOpenGL. The live example layers brightness only and uses filtered copies as described.",
       "version": 1,
-      "fingerprint": "0e4dea3fd584dd2fcf523aada0212229fe1dae8cac89c5e800628f81a1b22971",
-      "reviewed": "2026-12-27"
+      "fingerprint": "84340134f9e709fa9f6718906fd1203c4d4a0099caf6b512f4d27c56e348ab59",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "At zero contrast the fine weave disappears. Four to 40 repeats change the crossing size while the large red diamond and gold lines stay put. This modulates surface color without modeling actual fibers.",
+      "reason": "Read the actual 64 × 64 red-channel weave and the independent crest texture. At four repeats the alternating crossings span much of the sun. At forty and 75% zoom they recede. At zero contrast changing the repeat count left every pixel untouched. An oblique view shows the shared folds.",
       "version": 2,
-      "fingerprint": "eb55dd0f32ef25132d1a24aff25b4522602cab26d8535bba10fe338219c5e99d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c359d21926642ba9eee80ed655f1589e1aa696d3833f4ec9d5911dfb4de674cf",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "Thread-scale marks appear within and outside the large red diamond while its gold trim stays aligned. The study distinguishes weave detail from a change of print scale.",
+      "reason": "At 94% contrast the gold disk contains visibly more crossings at 20 repeats than at six. The entire left reference remained pixel-identical and each top ray still points at its diamond. Tested both choices about placing one stitched repair.",
       "version": 1,
-      "fingerprint": "374e471bf35f2cf0670cd758e0c55c5bed27f42784fb68965778e22ab8ea3bcc",
-      "reviewed": "2026-12-29"
+      "fingerprint": "259a74e757865b9e24a72b38ac864a236eaa8b8d639381be0b5e8ab7a1eed34d",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The diamond provides a fixed reference for the finer crossed threads. Weave density was reported as 18 repeats per cloth height. Keyboard at 320 and 1440 px · Thread contrast 0% to 100%, Weave repeats 4 to 40.",
+      "reason": "Checked the dark and light interfaces, keyboard input, reduced motion, expansion and camera reset. The recorded pair and live controls fit at 320 px. Saved repeat, zero strength, orbit and illustration settings were checked offline in the article and studio where applicable.",
       "version": 1,
-      "fingerprint": "f65124db46289503bc706c875f97828a2e13f3a8207c95b9ef5ec88777d5f79f",
+      "fingerprint": "fe1f79ff16a7808262240743d3041b28139858b10d0dfe598b3880656cd3d36f",
       "reviewed": "2026-12-30"
     }
   }

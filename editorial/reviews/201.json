@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The diagram’s Discard fraction and the live barrier’s Opaque coverage are explicitly opposite. The sixteen-cell example predicts survivors before the two-screen correlation test.",
+      "reason": "A guard behind an energy gate gives a reason to compare the yellow of the moon with the blue strands of a screen. Following the tip of a spear through the gate explains depth writes. Overlapping two identical patterns then exposes a limit of the method.",
       "version": 1,
-      "fingerprint": "9b3ed468b78a627018307c2c8f2aec0927ded9eb8a355e928a284919aababb72",
-      "reviewed": "2026-12-29"
+      "fingerprint": "e751b1acc3beb9663174f9bae2aec8e8cc8ad99e784e064f499adf4c19b42987",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At intermediate coverage the player shows through holes in an otherwise solid grid. The intact screen and fully cleared view bracket the binary pixel pattern.",
+      "reason": "Compared the outlined eighth square with its counterpart on the moon at 46% and 47%. Only that square changed. Four separated squares at 25%, a checkerboard at 50%, and the two solid endpoints matched the counts in the enlarged and narrow views.",
       "version": 2,
-      "fingerprint": "306f44fe2b439d651af074096cc6b38155caf90dc2a7017963091f8e4509baa3",
-      "reviewed": "2026-12-27"
+      "fingerprint": "2bf5cf481650e103b04c8d087bb4e107f13fea4244d7c136f1c23d244848e599",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At partial discard, looking at a single square reveals the threshold decision. Increasing the fraction removes whole squares until the figure is unobstructed.",
+      "reason": "At the keyboard, reducing opacity to a quarter removed half the blue cells from the checkerboard. Resizing the cells left the count alone. Restored a separate diagram setting with the camera and a one-pixel gate offline.",
       "version": 1,
-      "fingerprint": "cc1f0fbb7303782c8ddc722588d373bbc495dde6fea3d7161e0c28c21acc86a3",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e9d4bebe82399827586bc2b3b97873123ee587cd19676735654ad420639e008d",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity’s Dither Node uses a sixteen-entry screen-space threshold array. Epic’s Masked blend mode explains binary rejection. The barrier’s surviving samples remain solid.",
+      "reason": "IMPA VISGRAF gives the Bayer order and Unity shows screen thresholds with a different normalization. Epic contrasts masking and translucency. Godot documents alpha hashing as another option. The rounding and counts here belong to this example.",
       "version": 1,
-      "fingerprint": "94e9ed6a56df3e4aaf41f3aa7b69e249f24e8a3d699384e3b7c337d42f06d838",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0390884a91cb7194b37094cfa19b5d96245a8024d00f6fae98cb15464fcaeb1c",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Enlarged red squares and uncovered landscape pixels show coverage changing across the fabric. The pattern remains readable even at 320 px.",
+      "reason": "The original curtain breaks up into red squares with clear pieces of mountain and blue sky between them. The distinction survives at 320 pixels. The description follows the picture rather than treating it as shader output.",
       "version": 1,
-      "fingerprint": "dcff5dfefc536325eab934dc1d6aeb84c07f9c7d820b561804d75d5422aa828e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "bf4bf61a69be15667de8f62f27c3c8f15151d8a9a08adf8eb0f67af2b2e4931a",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "Coverage endpoints remove the barrier or hide both shields completely. At 46% coverage, enlarging the pattern makes holes obvious while seven of sixteen cells still survive. There is no temporal smoothing.",
+      "reason": "Read back the moon in WebGL at every integer opacity for 14-pixel cells and at selected levels for 1 and 11 pixels. Exactly 17 counts, each sample either the original moon or solid gate blue. The blended moon changes throughout. The pattern stays in screen space without temporal filtering.",
       "version": 2,
-      "fingerprint": "a325339ce2c32623cb6d8a71d25becf3b8f324787b23a027a4f15e9f28e64543",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1e497726f0f7b66d385685079e689b2ce7cbf654db3b9221725ada700b637868",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "The large barrier pattern resolves into holes at 14 px and visually blends at 1 px. Eight cells out of sixteen survive in both, preserving opaque coverage.",
+      "reason": "Large squares and One pixel both cover eight of sixteen positions. The moon retains yellow islands on the right, easiest to see at 14 pixels. Tried both answers about aligned holes and checked that a quarter only describes independent masks on average.",
       "version": 1,
-      "fingerprint": "9c4d7d57e457c6d95f24c3c2b15f059a1a8766f54f98c6172a98079dca51c19b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "3549df33316ab326498ea0b3130e9e16d9d180fe52075ab3f4c221a2665b8e01",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The finer screen still retains eight of 16 cells at one pixel per cell. Coverage and pattern scale are distinguished. Keyboard at 320 and 1440 px · Opaque coverage 0% to 100%, Cell size 1 px to 14 px.",
+      "reason": "Checked the outlined square and numeric counts alongside the color change. Used keyboard presets, orbit, reset and enlargement in reduced motion, checked dark and light views, offline article and Studio at 320, 390 and 1500 pixels and the described still with WebGL disabled.",
       "version": 1,
-      "fingerprint": "b3b068bba7b6fb5ebfd71a902cc64494079c98da49c231a85baa08e4fe8b92fc",
+      "fingerprint": "9ae33f9030872f283014b014218d89759c8f59548315fe22cb6fe762d15b67b6",
       "reviewed": "2026-12-30"
     }
   }

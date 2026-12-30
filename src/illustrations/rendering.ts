@@ -333,22 +333,42 @@ export const rendering: Plates = {
     'Ray slope',
   ),
   252: pic(
-    'Back-to-front shading',
-    'Prepass then depth test',
-    'The four thin bars count shaded pixels for each layer on one row. Overlap the layers. A prepass finds the nearest surface first, so hidden pixels skip expensive shading. The depth pass itself still costs work.',
-    (b, p) => {
-      const stride = Math.round(48 * (1 - p)),
-        width = 48 + 3 * stride,
-        left = 120 - width / 2,
-        shaded = b ? width : 192
+    'Draw the shop, then the sign',
+    'Find the nearest surface first',
+    'Slide the sign across the shop. Count the colored squares along one row of the picture. Each costs one shading calculation. Which method still shades the windows under the sign?',
+    (early, p) => {
+      const overlap = Math.round(p * 6)
+      const board = 120 - 17 * overlap
+      const shop = early ? 6 - overlap : 6
+      const x = 18
       return (
-        loop(4, (i) => rect(left + i * stride, 13, 48, 61, b ? color(0.32 + i * 0.21) : [P, C, O, V][i], 0)) +
-        loop(4, (i) => rect(left + i * stride, 80 + 7 * i, b && i < 3 ? stride : 48, 5, [P, C, O, V][i], 0)) +
-        text(120, 127, shaded + ' shaded per row', W)
+        rect(x, 7, 102, 57, '#315877', 0) +
+        loop(3, (i) =>
+          group(
+            x + 17 + i * 34,
+            0,
+            path('M-12 59V29a12 12 0 0 1 24 0V59Z', C, 2, '#163049') +
+              path('M0 17V59M-12 32H12M-12 46H12', C, 1),
+          ),
+        ) +
+        rect(board + 8, 26, 4, 43, '#c7783c') +
+        rect(board + 90, 26, 4, 43, '#c7783c') +
+        rect(board, 24, 102, 35, O) +
+        rect(board + 4, 28, 94, 27, '#644135') +
+        loop(12, (i) => rect(18 + 17 * i, 39, 16, 2, W, 0)) +
+        loop(
+          6,
+          (i) =>
+            rect(x + 17 * i, 77, 15, 12, i < shop ? C : D, 1) +
+            (i >= shop ? line(x + 3 + 17 * i, 86, x + 11 + 17 * i, 80, W, 1.3) : '') +
+            rect(board + 17 * i, 93, 15, 12, O, 1),
+        ) +
+        text(120, 126, shop + ' shop + 6 sign = ' + (6 + shop) + ' shaded', W, 12)
       )
     },
-    'Stack alignment',
-    (p) => 48 + 3 * Math.round(48 * (1 - p)) + ' visible per row',
+    'Overlap',
+    (p) => Math.round(p * 6) + ' of 6',
+    50,
   ),
   253: pic(
     'Tower first, then gate',

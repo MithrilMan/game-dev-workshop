@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Interprets the diagram’s circles as clearance estimates relative to a widening cone and diagnoses a coarse lattice representation.",
+      "reason": "A lens on the stone establishes whose view of the sky counts. The balloon explains safe steps. A 25 cm gap by the roof explains how a vertical line can clear the building while a wider cone loses light. The clue on the ground returns to the offscreen roof.",
       "version": 1,
-      "fingerprint": "5c23923d55d7a78792952f52404a4486cc689f83e3341033ff79e832eabdc1e4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a20df2720fcfb1e4b524889fd56d0c57075c46d1eb2c56657df1ae8ef6e5e62c",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The nearest surface changes from the floor to the advancing roof. At the default extension the gap falls to 28 against the sample radius of 35. The sample overlaps the roof while its center ray still clears it.",
+      "reason": "Measured the underside 155 cm above the marker. At a reach of 140 cm the available 50 cm fits the 49.6 cm radius. At 141 cm the bound overlaps. The white center stays outside until 190 cm. Inspected both ends and reset to a 25 cm gap stacked and enlarged.",
       "version": 2,
-      "fingerprint": "fdd88d24dd5d47a457d3644d87c63823443a85a79ca0a3a534514e785f8b1745",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b8afd4db3281dc859b1026483d289872a998f8d670bbe2ca080d38798bcb70b7",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Mesh Distance Fields describes nearest-surface distances. Its DFAO guide explains movable skylight occlusion from mesh volumes, including rigid geometry outside the camera view.",
+      "reason": "Epic describes sphere tracing, approximating cone visibility from clearance and the loss of detail at low volume resolution. The Unreal Engine 4.27 DFAO page relates movable skylight occlusion to rigid mesh fields outside the current view.",
       "version": 1,
-      "fingerprint": "87f1dea1be209058559e8ae1a4c3f9e11bc30316fff5eafdb62df80099dfbfba",
-      "reviewed": "2026-12-27"
+      "fingerprint": "96e477af5a22681fcbafb9fe095caf457d1866f3ab3768c2652ed00d7e6ebe9b",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Three clear sample centers and distinct sizes follow the available rock clearance. Their outlines remain readable at phone width.",
+      "reason": "All three empty circles in the existing generated rock study are distinct on a phone. The bright centers and lower rock surface make it possible to compare the different clearances.",
       "version": 1,
-      "fingerprint": "0e977f936d486c2894faa0618a2ee5cab595406fea221a112d183ab1a1a1c78b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ef575999181cbd98bb49886832aab6189eb5d7f2bd639242a3fdec22dab901b9",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At the reset position the 35 px sample overlaps the roof while its vertical center line still clears the edge. Extending farther closes that line too. The caption describes the extra samples a full estimate needs.",
+      "reason": "With the roof at 165 cm I went from an 8 cm to a 79 cm radius at two meters. The overhead dot shrank and estimated sky light dropped from 76% to 54%. The roof edge stayed still. Returned through 64 cm, checked the tips of the range and restored the separate diagram.",
       "version": 1,
-      "fingerprint": "12f760cc3b9c3fa36601cbc20e28be832e6a6dd21462d8bce388ef40cd8ec58d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "da13cb7f29226660d69ed2fa2ecefb0d1cbd20d527512ed6d4df20953a17ca6c",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "Extending the slab restricted the probes underneath it. Enlarging their requested radius exposed a gap between the pale request rings and the smaller red shells. This tests local box clearance without a full occlusion integral.",
+      "reason": "The floor uses the mean of 25 cone estimates against analytic distances to two boxes. The dial matches the ring. At 210,64 I saw 48% with an empty center. Under the long roof the sky estimate fell from 52% to 19% across the radius range. Checked all integer roof widths at four radii for increases, found none. The backdrop and trim do not block light.",
       "version": 2,
-      "fingerprint": "799963e58bd12ebf58ab1706b1c1ae98c89e7e286700db881c57f3af0148abaa",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5ab03e9986c0a6b560cad5f1945854a36e4b9bde9423913e078533dc67b0b956",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "The 72 cm probe requests initially fit under the short ledge. Three red shells shrink inside their request rings as the slab extends. This is clearance before lighting integration.",
+      "reason": "At the same 72 cm cone setting, extending the roof from 35 to 340 cm took the marker from 79% to 21%. The inlay darkened and the central blue dot disappeared. Orbiting did not change the estimate. Both answers explain why a roof outside the picture can matter.",
       "version": 1,
-      "fingerprint": "66d01df5cdb11ecea87d8a0b36fa156df24f2240044e99d847f67fd1641bfa8f",
-      "reviewed": "2026-12-29"
+      "fingerprint": "c4fb07f7c04c364f920402e1488de98c422a357cd2634c4f296f45d76ffff410",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The output identifies three of six probes as clearance-limited under the deeper ledge and the note explains why they shrink. Keyboard at 320 and 1440 px · Overhang width 35 cm to 340 cm, Probe radius 8 cm to 79 cm.",
+      "reason": "Tested both sliders, keyboard orbit, zoom, reset, light and dark views and enlarged controls. Restored the long roof at a turned camera offline in Studio and article at 320, 390 and 1500 px. With WebGL disabled the recorded tile and dial were described and the roof diagram remained adjustable.",
       "version": 1,
-      "fingerprint": "7d987e01ae8f37acf4e8388a14a875020d340bf504f69fd73c4a14f77fe077bf",
+      "fingerprint": "5f69f91de2bac39af01628f68859792751211a38621f8512147f331fd101439d",
       "reviewed": "2026-12-30"
     }
   }

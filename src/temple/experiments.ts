@@ -30,11 +30,11 @@ export const experiments = {
     group: 'Camera',
     terms: [219],
     signal: 'Blur radius',
-    question: 'Can you make the arch sharp and the sword disappear into blur?',
+    question: 'Can you keep both diamonds sharp?',
     tryIt:
-      'Click a surface to focus on it. In Isolate, teal is in front of the focus plane, orange is behind it and the sharp band stays dark.',
+      'Try clicking the center of the sword and then the left pillar behind it. To keep both in focus, try reducing Aperture width. Isolate shows how far the blur spreads.',
     method:
-      'A camera ray locates the surface. The shader estimates a circle of confusion from inverse view depth and gathers 32 samples over a disk. Bright points spread into bokeh. Thin edges can bleed because a single depth layer hides the background.',
+      'Clicking sets the focus to the depth of a surface. The shader compares inverse distances and gathers 32 nearby samples around the original pixel. Its blur radius stops growing at 7.5% of the picture height. Aperture width controls blur only. Zero switches it off. Field of view changes framing without recalculating the optics of a real lens. The filter cannot see behind the sword.',
     axes: [
       ['Focus distance', 1, 32, 0.1, 7.3, ' m'],
       ['Aperture width', 0, 100, 1, 67, '%'],

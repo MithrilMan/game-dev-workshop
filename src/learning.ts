@@ -104,7 +104,7 @@ const courses: Course[] = [
       step(
         219,
         'Once the light guides the eye, the lens can reinforce the subject by leaving other depths less distinct.',
-        'Choose Sword, change Aperture width and then select Background. Compare their edges.',
+        'Choose Sword, then Background. Watch the two diamonds as the focus shifts. Can you see both clearly with Blur off?',
         'The sharp region moves with focus distance. A wider aperture increases separation but can hide details a player needs to read.',
       ),
     ],
@@ -187,9 +187,9 @@ const courses: Course[] = [
       ),
       step(
         170,
-        'The effect must clear before the next cue. A moving threshold can remove patches while drawing a thin edge around the surviving area.',
-        'Raise Cutoff across the crystal. Hold it near the middle and vary Rim width.',
-        'The pattern decides what disappears first. The rim emphasizes the boundary without setting the overall progress.',
+        'A spell burns through a curtain. You need the player to see the moon before the next cue.',
+        'Raise Cutoff until the moon comes into view. Switch between Thin edge and Wide edge.',
+        'The moon appears as the cloth in front of it disappears. Changing the color of the edge leaves the opening the same size.',
       ),
     ],
   },

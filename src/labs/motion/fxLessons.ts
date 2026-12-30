@@ -42,12 +42,12 @@ export const fx: Record<number, Lesson> = {
     'Follow the gold frame on the atlas and compare the enlarged sprite on the right. Starting at a later cell changes the pose at the same age.',
     'A generated 4 × 3 texture stores twelve stages of a burst. Age picks an integer cell in the remaining sequence. UVs select it without interpolating between frames.',
   ),
-  170: lab(
-    pct('Cutoff', 47),
-    ['Rim width', 1, 22, 6, '%'],
-    'The left crystal shows the threshold field. Track a dark region into the right copy as the cutoff rises. A gold line hugs the last surviving area.',
-    'A fragment shader discards low noise values and colors the surviving interval above the cutoff. The noise lives in object space. No shadow pass is involved.',
-  ),
+  170: {
+    controls: [pct('Cutoff', 47), ['Rim width', 1, 22, 6, ' pts']],
+    cycle: { axis: 0, milliseconds: 5700, once: true },
+    observation: 'Take Cutoff to zero and press Play. Watch the hem of the curtain. What part of the window can you see before you get a glimpse of the moon?',
+    method: 'The left curtain shows a mask drawn in the coordinates of the fabric. It gets brighter toward the top, with a little noise to break up the edge. For each visible patch of the right curtain the shader checks this value. Below Cutoff it skips drawing the cloth. Rim width sets how many percentage points above Cutoff get a fiery color. At zero the whole curtain keeps its original colors. The rod and night scene use separate materials.',
+  },
   173: lab(
     ['Births per second', 5, 145, 90, ''],
     ['Lifetime', 200, 1900, 1900, ' ms'],

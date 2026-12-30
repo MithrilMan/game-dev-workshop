@@ -78,9 +78,9 @@ export const light = [
     219,
     'Can you move attention without moving the sword?',
     'A lens brings rays from one depth together on the sensor. Rays from nearer and farther points meet before or after it, leaving little disks instead of points. Widening the opening enlarges those disks for objects away from focus. It need not blur the object at the focus distance.',
-    'Keep the field of view fixed. Watch a thin edge of the sword against the distant stone as focus moves. The post effect gathers nearby colors using one depth per pixel. If a halo leaks across the edge, the renderer cannot fetch the hidden courtyard behind the blade. Reserve strong blur for a shot where the player can afford to miss that background.',
+    'Keep the field of view fixed. Compare the blue diamond on the sword with the orange diamond on the pillar to its left. Blur off shows both clearly. The post effect gathers nearby colors using one depth per pixel. If a halo leaks across the edge, the renderer cannot fetch the hidden courtyard behind the blade. Reserve strong blur for a shot where the player can afford to miss that background.',
     [
-      ['Closed down', [7.3, 0, 37], 'Scene'],
+      ['Blur off', [7.3, 0, 37], 'Scene'],
       ['Sword', [7.3, 95, 37], 'Scene'],
       ['Background', [17, 95, 37], 'Scene'],
     ],

@@ -39,24 +39,25 @@ export const comparisons = {
     group: 'Rendering',
     terms: [252],
     signal: 'Rejected lines',
-    question: 'Which lines disappear when solid faces write depth first?',
+    question: 'Can you see the window through the sign?',
     tryIt:
-      'Drag the divider across the pedestal. Without a solid depth pass, lines behind the steps show through. Isolate marks the missing lines in amber. Push the near plane through the steps to uncover the geometry behind them.',
+      'Drag the divider over the middle arch. On the left you can trace the bars of the window right through the board. On the right the blank face of the sign hides them. Try Isolate to see which lines disappeared.',
     method:
-      'Both sides draw the same wire mesh. On the right a first draw writes only triangle depth, so the subsequent line draw fails the depth test behind solid faces. A small polygon offset helps surface lines survive. Reduce it to see missing edges. Isolate compares the two images, so overlapping lines can hide rejections. This visualizes visibility, not GPU time saved.',
+      'Both sides draw the same lines. On the right the game first draws solid triangles into the depth buffer with color writes off. Lines behind those surfaces fail the depth test. Depth offset nudges the stored values so that lines on the surface itself can pass. The comparison shows visibility. It does not measure GPU time.',
     axes: [
       ['Near plane', 0.1, 8, 0.1, 0.3, ' m'],
       ['Depth offset', -2, 3, 0.1, 1, ''],
       ['Field of view', 24, 72, 1, 39, '°'],
     ],
-    camera: [15, 16, 5.7, 1.1],
+    camera: [6, 4, 5.9, 1.6],
   },
 } satisfies Record<string, Experiment>
 
 export const comparisonShaders: Record<keyof typeof comparisons, string> = {
   prepass: /* glsl */ `
     before=texture2D(reference,v).rgb;
-    signal=vec3(1.,.34,.04)*step(.15,before.g-color.g);
+    float lost=step(.08,max(before.r,before.g))*(1.-step(.08,max(color.r,color.g)));
+    signal=vec3(1.,.34,.04)*lost;
   `,
   bokeh: /* glsl */ `
     // Fit a regular aperture in each cell even on portrait screens.

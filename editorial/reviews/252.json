@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Offset failure in the temple makes depth agreement concrete. A cutout grille and the total cost of both passes bound the bookstore example.",
+      "reason": "A blank construction sign hides the painted window bar. Compared drawing the shop first, drawing near objects early and recording depth up front. The count excludes geometry and depth costs. The grille and offset tests expose where agreement matters.",
       "version": 1,
-      "fingerprint": "83d67fca22239d350f2afa0eda7010ec8445d2ce361a3db0283a812f52f678c9",
-      "reviewed": "2026-12-29"
+      "fingerprint": "2eaea0db8a99c3db5a37b7de81ee102cf0da2dd533df25777db25135fcdfabfe",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The four overlapping layers are paired with counts of shaded samples. Full overlap leaves 48 visible samples against 192 shaded back to front, isolating the work a prepass can save.",
+      "reason": "Traced one row of six shop and six sign samples. With three covered, the two identical pictures require twelve and nine color evaluations in the model. At complete overlap the front sign alone needs six. The rear squares are struck through. Inspected both ends, half overlap, expanded and 320 px layouts.",
       "version": 2,
-      "fingerprint": "059c8687227100f80efff8d2843fc9ece20130c5f697b9166e03365a3b6c4407",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ec5c6cf859470d528a08739466070a48d16db525272c06a46b710cb3fe1ad408",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s PrePass / Depth only pass entry describes writing occluder depth. LearnOpenGL explains fragment tests and GPU Gems discusses the cost of depth and color traffic.",
+      "reason": "Read Epic’s PrePass and Base pass descriptions and its material cost guidance. Checked LearnOpenGL on early testing and NVIDIA’s discussion of bandwidth and bottlenecks. The small row count illustrates possible saved shading only.",
       "version": 1,
-      "fingerprint": "bc664f291b6f9d960c037297013c7fd750b70598f6909e7ef00c3ec1c1df38b6",
-      "reviewed": "2026-12-29"
+      "fingerprint": "273c241a1ccbc07aab42dd29e707a2a80b6ad4e6fc468760ee9adc1200c2959e",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The large near panel hides part of the colorful facades. Visible window details remain on the right as a contrast to the covered area. Checked at 320 px on the ImageGen study.",
+      "reason": "The unpainted panel obscures the left half of the facade. Repeating arches on the right make it possible to picture the work that could be wasted behind it, including in the compact opening.",
       "version": 1,
-      "fingerprint": "a3de3fc2714b63c0292f1835e856909b319e307e76af7c9b09c6dc441df68aa7",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ca46d3135e8265566f159019ec26b64f543d253f0556e3c90213538c852886b4",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Aligning the four rows reduces the shaded count after depth testing. The caption separates that one-row saving from the additional cost of running the prepass.",
+      "reason": "Stepped overlap from zero through all seven states and back. The first hidden square switches at 9%, the sixth at 92%. The sign always contributes six squares. Reset restores three and the saved value restores offline.",
       "version": 1,
-      "fingerprint": "75b3ceef172240e0681236ea796fe68d5d5e1151cee3c67f33c981e714a0c128",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5dd0d9b53a2f2c127daf5161dcd268e053084a10031471cf3192fac41f02d9d7",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
-      "reason": "The left side filled with lines behind the steps. Drawing solid depth first left the visible rings legible on the right. Isolate marked lost lines in amber. Negative offset also rejected front edges. This tests visibility rather than frame time.",
+      "reason": "The solid street draw writes only depth. Sliding the divider hides the central window under the board, with missing bars in amber. At a 6 m near plane the arch and bars return. Negative polygon offset breaks the gold rail. Checked the reference, field of view, camera, wireframe, depth and normals. This is a visibility test without timing claims.",
       "version": 2,
-      "fingerprint": "52b3b9eb4efdae307f6b42be5dcde64678d6b7872e5a68898fe8685788b1e0be",
-      "reviewed": "2026-12-27"
+      "fingerprint": "24bc74de3697e997974b2e842d60bdd7a6f7338e081174eb58b54db1ccfc7d23",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "At fixed near plane and framing, positive offset keeps step rings on the prepassed side. Negative offset erases many front edges while the dense wire reference stays unchanged.",
+      "reason": "Compared +1 and −2 at the same camera and near plane. The line-only view stays fixed while parts of the sign’s own front rail disappear on the depth side. Both answer paths explain why a grille should leave its holes open.",
       "version": 1,
-      "fingerprint": "f3d5200c3373ee479a27cc60f66331c810ecc467192b4acad195e9aeb5895f0e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "81c8f6de68beca9e875fdc09a658d5edba1c5ae6be119a5e38d5a1ee34c08c46",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The step-edge description distinguishes hiding rear wires from erroneously rejecting front wires as depth offset changes from one to −2. Keyboard at 320 and 1440 px · Near plane 0.1 m to 8 m, Depth offset -2 to 3, Field of view 24° to 72°.",
+      "reason": "Used the keys and pointer on the comparison, changed controls through both extremes, expanded, reset and switched themes with reduced motion. Inspected the 320 px fallback and loaded the saved camera and diagram offline in the article and the corresponding demo in Studio.",
       "version": 1,
-      "fingerprint": "cdbc97e33a3e63c3cb9049fc3ea3ebf9ca75638c45eaf72a1052d4b9aa4f48ba",
+      "fingerprint": "ddbc37190ce4d5de783286419dabfb13c45cce54c3a20ab32d48a361aba1c84c",
       "reviewed": "2026-12-30"
     }
   }

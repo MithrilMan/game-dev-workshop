@@ -252,33 +252,43 @@ export const materials: Plates = {
     90,
   ),
   41: pic(
-    'Flat mesh',
-    'Displaced mesh',
-    'Raise the displacement and compare the gold vertices with the dashed starting contour. Both the mesh and its outer edge move.',
-    (b, p) => {
-      const y = (i: number) => 74 - (b ? p * 34 * cos((i * pi) / 2) : 0)
+    'Height across one ridge',
+    'Side view of the mesh',
+    'Move the ridge from one dot to the next. The six dots mark the only places where the mesh reads the height. How tall is the ridge in the mesh when the peak is halfway between two dots?',
+    (mesh, p) => {
+      const center = 100 + 40 * p
+      const value = (x: number) => (Math.abs(x - center) >= 20 ? 0 : (1 + cos(((x - center) * pi) / 20)) / 2)
+      const y = (x: number) => 96 - value(x) * 60
+      const dots = (i: number) => 20 + 40 * i
+      const peak = Math.round(100 * Math.max(value(100), value(140)))
       return (
-        plot(
-          19,
-          (i) => (i === 0 ? [20, 119] : i === 18 ? [220, 119] : [20 + (i - 1) * 12.5, y(i - 1)]),
-          S,
-          1.3,
-          '#423774',
-        ) +
-        loop(16, (i) => {
-          const x = 20 + i * 12.5
-          return (
-            line(x, 119, x, y(i), S, 1.1) +
-            line(x, 119, x + 12.5, y(i + 1), S, 1.1) +
-            line(x, 74, x + 6, 74, W, 1.2)
-          )
+        text(120, 20, mesh ? peak + '% of full height' : 'Full height', W, 13) +
+        (mesh
+          ? plot(
+              8,
+              (i) => (i === 0 ? [20, 109] : i === 7 ? [220, 109] : [dots(i - 1), y(dots(i - 1))]),
+              D,
+              1,
+              '#463573',
+            ) + plot(6, (i) => [dots(i), y(dots(i))], V, 3)
+          : plot(101, (i) => [20 + i * 2, y(20 + i * 2)], C, 2.4, '#175157') +
+            rect(20, 99, 200, 12, '#080810', 0) +
+            loop(100, (i) =>
+              rect(20 + i * 2, 99, 2.15, 12, 'hsl(220 3% ' + (4 + 94 * value(21 + i * 2)) + '%)', 0),
+            )) +
+        loop(6, (i) => {
+          const x = dots(i)
+          return (y(x) < 95 ? line(x, 96, x, y(x), O, 1.3) : '') + dot(x, y(x), 4, O) + dot(x, 96, 1.5, B)
         }) +
-        plot(17, (i) => [20 + i * 12.5, y(i)], V, 3) +
-        loop(17, (i) => dot(20 + i * 12.5, y(i), 3.1, O)) +
-        (b && p > 0.1 ? loop(7, (i) => arrow(45 + 25 * i, 74, 45 + 25 * i, y(2 + i * 2), C, 1.8)) : '')
+        line(100, 115, 100, 124, W, 1.5) +
+        line(100, 120, 140, 120, W, 1.5) +
+        line(140, 115, 140, 124, W, 1.5) +
+        text(120, 135, '4 mm', W, 12)
       )
     },
-    'Height',
+    'Move the ridge',
+    (p) => (4 * p).toFixed(2) + ' mm',
+    0,
   ),
   42: pic(
     'Flat UV lookup',
@@ -325,18 +335,38 @@ export const materials: Plates = {
     (p) => 2 + Math.floor(p * 9) + ' per edge · ' + (2 + Math.floor(p * 9)) ** 2 + ' faces',
   ),
   44: pic(
-    'Broad pattern',
-    'Fine woven layer',
-    'Follow a pink band across both panels. The extra weave repeats at a much smaller scale. Increasing its weight adds contrast without changing the size of the bands.',
-    (b, p) =>
-      loop(5, (i) => rect(21 + 40 * i, 16, 40, 108, i % 2 ? P : V, 0)) +
-      (b
-        ? alpha(
-            p,
-            grid(25, 14, (x, y) => rect(21 + x * 8, 16 + y * 7.7, x % 2 ? 3 : 6, 3, (x + y) % 2 ? W : D, 0)),
-          )
-        : ''),
-    'Thread weight',
+    'One square of thread',
+    'The same square on repeat',
+    'Imagine a loose gold stitch in the corner of your weave texture. Count the stitches as you shrink the tile. What would happen if the gold stitch belonged to the large print instead?',
+    (copy, p) => {
+      const n = copy ? 1 + Math.round(4 * p) : 1
+      const yarn = (x: number, y: number, vertical: boolean) =>
+        group(
+          x,
+          y,
+          rect(-24, -21, 48, 42, '#321d52', 5) +
+            rect(-24, -18, 48, 32, '#7348a2', 5) +
+            loop(4, (i) => path('M-23 ' + (i * 7 - 7) + 'q22 -10 46 -6', i === 1 ? '#e4beff' : '#ac80d9', 3)),
+          1,
+          vertical ? 90 : 0,
+        )
+      const tile =
+        rect(0, 0, 96, 96, '#231431', 0) +
+        yarn(24, 24, true) +
+        yarn(72, 24, false) +
+        yarn(24, 72, false) +
+        yarn(72, 72, true) +
+        line(60, 29, 81, 18, '#402129', 11) +
+        line(60, 28, 81, 17, '#ffca4c', 8) +
+        line(60, 26, 81, 15, '#fff6b8', 2)
+      return (
+        grid(n, n, (x, y) => group(66 + (x * 108) / n, 6 + (y * 108) / n, tile, 108 / (96 * n))) +
+        text(120, 131, n === 1 ? '1 stitch' : n + ' × ' + n + ' = ' + n * n + ' stitches', W, 12)
+      )
+    },
+    'Tiles across',
+    (p) => String(1 + Math.round(p * 4)),
+    50,
   ),
   45: pic(
     'One projection',

@@ -3,7 +3,7 @@ import { base } from '../catalog'
 import type { Setup } from './experiments'
 import type { Engine } from './renderer'
 
-export function useEngine(setup: Setup, playing: boolean) {
+export function useEngine(setup: Setup, playing: boolean, streetOnly: boolean) {
   const canvas = useRef<HTMLCanvasElement>(null)
   const engine = useRef<Engine | null>(null)
   const [stats, setStats] = useState<ReturnType<Engine['draw']>>()
@@ -66,8 +66,10 @@ export function useEngine(setup: Setup, playing: boolean) {
     document.addEventListener('visibilitychange', request)
     el.addEventListener('webglcontextlost', lost)
     import('./renderer')
-      .then(({ createRenderer }) => createRenderer(el, base + '/art/temple.glb'))
-      .then((instance) => {
+      .then(async ({ createRenderer }) => {
+        // A studio lesson selected by the URL may have replaced the default scene during import.
+        if (gone) return
+        const instance = await createRenderer(el, streetOnly ? undefined : base + '/art/temple.glb')
         if (gone) {
           instance.dispose()
           return
@@ -91,6 +93,6 @@ export function useEngine(setup: Setup, playing: boolean) {
       engine.current?.dispose()
       engine.current = null
     }
-  }, [])
+  }, [streetOnly])
   return { canvas, engine, stats, failed }
 }

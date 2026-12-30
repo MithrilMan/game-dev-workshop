@@ -50,9 +50,9 @@ export const demos: Record<number, Demo> = {
   },
   219: {
     compare: ['All in focus', 'With DoF'],
-    hint: 'Shift the focus between the near rocks, the blade and the trees beyond the pillars.',
+    hint: 'Watch the leaves on the near stone post, the jewel in the sword and the diamond on the left pillar behind it. Which one has the clearest edges in each shot?',
     method:
-      'Three Cycles renders focused at 7.5 m, about 10.1 m and 15 m, with a 35 mm lens and an exaggerated aperture. Blur blends the chosen render with a sharp view.',
+      'Three fixed Blender Cycles renders focus at 7.5 m, about 10.1 m and 15 m. They use a 35 mm lens and a very wide opening. Blur mixes the chosen image with a sharp render. It does not change the lens.',
     params: [
       ['Focus', 0, 2, 1, '', ['Near', 'Sword', 'Far']],
       ['Blur', 0, 100, 100, '%'],
@@ -104,9 +104,9 @@ export const demos: Record<number, Demo> = {
   },
   170: image(
     'Dissolve',
-    'Move the threshold to eat into the ruins along the glowing edge.',
+    'Raise Threshold. Watch what happens to the red ribbon on the sword and the column behind it.',
     ['Threshold', 0, 100, 48, '%'],
-    'A multiscale noise mask removes pixels without changing geometry.',
+    'This filter paints over a finished picture. The purple patches replace the original colors, so they cannot reveal what was behind the columns.',
   ),
   180: image(
     'Warped UVs',

@@ -1702,6 +1702,14 @@
     "guide": "Follow how a rectangular region of a shadow map is summarized before estimating visibility."
   },
   {
+    "title": "IMPA VISGRAF · Ordered Dithering",
+    "url": "https://www.visgraf.impa.br/Courses/ip00/proj/Dithering1/ordered_dithering.html",
+    "terms": [
+      201
+    ],
+    "guide": "Find the four lowest numbers in the Bayer matrix. Our drawing counts the rows from the bottom."
+  },
+  {
     "title": "Unity · Dither node",
     "url": "https://docs.unity3d.com/Packages/com.unity.shadergraph%4010.5/manual/Dither-Node.html",
     "terms": [60, 201],

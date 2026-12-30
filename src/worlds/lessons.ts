@@ -66,13 +66,13 @@ export const scenes: Record<number, Experiment> = {
     observation: 'Slide Bump scale slowly through zero. What happens to the bright side of the outer ring? Press Play to tip the tile until you can barely see its face.',
     method: 'On the left, white marks the highest parts of a sun stamped into a tile. The Three.js bump shader compares a height with two nearby samples. A negative scale reverses the slopes. The tile turns under fixed lights and keeps the same two triangles throughout.',
   },
-  41: scene(
-    'relief',
-    percent('Relief height'),
-    tilt,
-    'Each light region on the left pushes vertices outward on the right. Tilt the tile nearly edge-on. The center now rises above the rim.',
-    'The height field moves real vertices. Surface normals are recomputed from the resulting triangles.',
-  ),
+  41: {
+    theme: 'relief',
+    controls: [percent('Relief height'), tilt],
+    cycle: { axis: 1, milliseconds: 3200, once: true },
+    observation: 'Press Play to tip the tile onto its edge. Keep an eye on the bright center of the sun. Now lower Relief height until the tile is flat.',
+    method: 'A formula draws the grayscale image on the left. On the right, each corner of the triangular grid reads that same formula at its own position. Black stays put. Relief height scales the distance each point moves out of the flat tile. The study recalculates the surface directions for lighting. It leaves out cast shadows and collision.',
+  },
   43: scene(
     'relief',
     ['Grid divisions', 3, 70, 21, ''],

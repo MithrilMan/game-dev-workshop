@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Connects the rock and wave examples through a neutral-map test and explains the difference between texture motion and orientation.",
+      "reason": "A tilted hand mirror connects the disappearing glint to the direction a normal represents. Followed the same sun from a smooth patch to ripples. The fixed mesh explains both the silhouette and why height for a boat needs another input.",
       "version": 1,
-      "fingerprint": "d6e885ebab09f50e00ae7d5abd57739e83a2887f75a76ec382a0dca05aefc861",
-      "reviewed": "2026-12-27"
+      "fingerprint": "378e3ed5e64fb680185c146c4e3652075787c7f273a12d66d2fe6a806d5cc88a",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Increasing detail swings individual cyan arrows away from gold references at the same white anchors. The underlying broad wave never changes height or outline.",
+      "reason": "The incident ray and white anchor stay fixed. At zero tilt the return reaches the eye. Tilting the normal by five degrees sends it ten degrees lower, reaching thirty degrees of deflection at the stop. Checked reversal, expanded and 320 px layouts.",
       "version": 2,
-      "fingerprint": "dc305f2e950328350eccdc279474ccf35cbdeec81c4c8903875b851f0e4a7578",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9ad1078d547845a36de71287da98b4310cb59c4b6226ba5c943543eaea7995a7",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing detail progressively reveals the difference between paired arrows. Their shared origins trace the same broad contour, isolating a shading change.",
+      "reason": "The illustration uses degrees while the live map uses strength and repeats. I tried zero, one, five, ten and fifteen degrees, reset to ten and reopened the saved eight degree drawing. The reference ray stayed fixed.",
       "version": 1,
-      "fingerprint": "7d14dd5b9f6f67fd51cc9a36aec7d9444bddced7a0b8c367bdfaf361883e5f1b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1fbdf75f68d60bd01a6af25cf369ee7ad026cfe14b0b31ce6de4b781ab389511",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Detail Texturing inputs show the separate fine normal and scale. Self Shadow’s comparison of linear and derivative blending explains flattening and the flat-map check.",
+      "reason": "Checked the separation of geometric and texture waves in GPU Gems, the tangent frame in LearnOpenGL, Epic’s detail normal controls and the neutral-map test in Blending in Detail. This example tilts normals in a local frame and freezes time.",
       "version": 1,
-      "fingerprint": "a4d0f2e4c23646c469d44f9ffd282ec4e7ce4be5e804d2b1a912ca25f95ae2c8",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d9f7af22754a9f9b463cc77556eb31de05ad2f7222ef43b03a1e85df7ed74063",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The broad rolling profile and fine broken streaks of reflected light remain distinct at phone size.",
+      "reason": "Gold breaks into short flashes across a continuous dark wave under one sun. The front ridge and the much smaller surface marks remain distinct in the phone view.",
       "version": 1,
-      "fingerprint": "4172555bc3cf6cb24b7032c508b0639576d240629708b6d0921b56f4f2efc3d5",
-      "reviewed": "2026-12-27"
+      "fingerprint": "cd571dad4518bc5dfa8cbc52aec9f87985fe31e03c624e0c8885903f7b9ec363",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "At zero fine slope both frequencies left the same broad highlight bands. Adding detail broke them into glints whose spacing tightened with frequency, inside the fixed rim. The model combines procedural slopes before normalization.",
+      "reason": "The repeated tangent-space normal map perturbs reflection on the same triangle mesh. Five and seventy repeats give tiles 7.2 and 0.51 m wide. At zero strength the endpoint images matched exactly. At full strength the glints crowd together and rotating the camera carries them away. Checked enlargement and fallback.",
       "version": 2,
-      "fingerprint": "29410ece456bf2fcfdfa5918301f061783b620f241f26bbda566e7b44c8d3d10",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0cd23f2aa20342c68a97683f02d0d66d484927d0f0b765c023cfa7fd34138b39",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "At frequency 26, adding fine slope split broad diagonal highlights into glints inside the same border. The zero-gain question checks the neutral contribution of the second slope field.",
+      "reason": "At 26 repeats the near gold streak fragments as strength moves from 0 to 84%. The sky and island outlines stay put. Verified both exported settings and answers about the difference between height and a glint.",
       "version": 1,
-      "fingerprint": "c64482a47d5aa2428be40603fb8c1883ae3279909e4b56f66e2df2e40a668a64",
-      "reviewed": "2026-12-29"
+      "fingerprint": "09535f320c95159c760d705401a9758e1a406b4b803bb78499f201f628a3d12a",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The fine slope gain reaches 0.24 while the broad diagonal lighting band remains the reference. Keyboard at 320 and 1440 px · Detail slope 0% to 100%, Detail frequency 5 to 70.",
+      "reason": "Tried the arrow keys, zoom, reset, light and dark views and reduced motion. Saved setup, orbit and the separate zero-strength case loaded offline in the lesson and Studio. A labeled render and the ray exercise remain usable without WebGL at 320 px.",
       "version": 1,
-      "fingerprint": "3f276e3c858508d2d3c7a38c0f97fff087e21e97717b26d2cdf577bbf628d478",
+      "fingerprint": "e3376af9e65992ae7403c9e56645ac55c382b618801b3e079f47b72b0a4d5f44",
       "reviewed": "2026-12-30"
     }
   }

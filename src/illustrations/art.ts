@@ -388,16 +388,50 @@ export const art: Plates = {
     (p) => Math.round(p * 100) + ' pts',
   ),
   16: pic(
-    'Painted emblem',
-    'Depth edges',
-    'Pull the door forward. This filter marks neighbors whose depths differ by more than 28 cm. The door gains an outline, but the painted emblem stays flush and produces no depth edge.',
-    (b, p) =>
-      b
-        ? rect(26, 12, 188, 116, B) +
-          (p > 0.28 ? path('M73 117V26H167V117Z', C, 4) : text(120, 72, 'No edge yet', W, 12))
-        : rect(26, 12, 188, 116, D) + rect(73, 26, 94, 91, color(0.26 + 0.38 * p)) + gem(120, 72, 1.3, O),
+    'The doorway from above',
+    'Where the game would draw',
+    'Slide the wall back while the painted door stays four meters away. White means full ink. Look for the first faint line just past a gap of 20 cm. Can you ever see the sun?',
+    (mask, p) => {
+      const gap = Math.round(p * 100)
+      if (!mask) {
+        const y = 65 - gap * 0.48
+        return (
+          rect(8, y - 6, 64, 7, S, 0) +
+          rect(168, y - 6, 64, 7, S, 0) +
+          rect(72, 59, 96, 7, V, 0) +
+          line(106, 66, 134, 66, O, 2) +
+          line(32, 105, 32, y + 2, C, 1.5) +
+          dot(32, y, 3, C) +
+          line(120, 105, 120, 70, O, 1.5) +
+          dot(120, 68, 3, O) +
+          rect(23, 105, 194, 2, D) +
+          text(52, 86, 'Wall', C) +
+          text(139, 86, 'Sun', O) +
+          text(120, 51, 'Door', V, 12) +
+          text(37, 121, ((400 + gap) / 100).toFixed(2) + ' m', C, 12) +
+          text(120, 121, '4 m', O, 12) +
+          arrow(198, 83, 198, 62, W) +
+          text(198, 99, 'Camera', W, 11)
+        )
+      }
+      // The nearer and farther pixels use different denominators, as in the live pass.
+      const strength = (z: number) => {
+        const t = Math.max(0, Math.min(1, (gap / z - 0.05) / 0.0125))
+        return t * t * (3 - 2 * t)
+      }
+      const inside = strength(400),
+        outside = strength(400 + gap)
+      return (
+        rect(9, 5, 222, 102, '#000') +
+        alpha(outside, path('M70 97V15H170V97Z', W, 5)) +
+        alpha(inside, path('M75 92V20H165V92Z', W, 5)) +
+        (!inside ? text(120, 60, 'No line', S, 13) : '') +
+        text(120, 126, 'Door side  ' + (gap / 4).toFixed(2) + '%  ·  Limit  5%', W, 12)
+      )
+    },
     'Depth gap',
-    (p) => Math.round(100 * p) + ' cm',
+    (p) => Math.round(p * 100) + ' cm',
+    38,
   ),
   17: pic(
     'Ally behind cover',

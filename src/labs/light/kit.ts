@@ -66,6 +66,7 @@ export function guide(root: T.Group, p: Point, q: Point, color: number) {
     new T.LineDashedMaterial({ color, dashSize: 0.08, gapSize: 0.055 }),
   )
   root.add(line.computeLineDistances())
+  return line
 }
 const common = /* glsl */ `
  varying vec2 st;

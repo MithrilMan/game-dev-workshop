@@ -221,35 +221,6 @@ export function surfaces(s: Study) {
   `,
       )
       return 'Highlight spread up to ' + (1 + (a * 0.007) / 0.11).toFixed(1) + '×'
-    case 92:
-      panel(
-        s,
-        `
-   vec2 q=p-vec2(-.96,-.12),r=p-vec2(1.,.15);
-   float d=max(.99-dot(q,q),.67-dot(r,r));
-   float depth=d>0.?sqrt(d):-.8;
-   float sheet=.6+.01*b;
-   float alpha=sat((sheet-depth)/(a*.01));
-   float spray=smoothstep(.18,.7,cloud(p*2.7)-.12*abs(p.y))*(1.-smoothstep(.4,1.4,abs(p.y)));
-   vec2 local=dot(q,q)-.99<dot(r,r)-.67?q:r;
-   vec3 norm=normalize(vec3(local,depth));
-   float rock=.3+sat(dot(norm,normalize(vec3(-.4,.5,.82))));
-   rgb=mix(sea,vec3(.12,.19,.3)*rock*(.56+.86*cloud(p*14.)),step(0.,d));
-   rgb=mix(rgb,foam,alpha*spray);
-  `,
-      )
-      return (
-        'Full spray strength at ' +
-        a +
-        ' cm · ' +
-        (b >= 40
-          ? 'in front of both rocks'
-          : b >= 22
-            ? 'cuts the left rock only'
-            : b <= -60
-              ? 'behind both rocks'
-              : 'cuts both rocks')
-      )
     case 93: {
       const tex = field(128, 64, (x, y) => {
         const u = (x - 63.5) / 20,
@@ -349,13 +320,6 @@ export function surfaces(s: Study) {
       )
       return 'Source image remaining above the waterline ' + (100 - a) + '%'
     default:
-      panel(
-        s,
-        `
-    vec2 slopes=vec2(.42*sin(2.46*p.x+p.y),.24*cos(p.x+2.8*p.y));
-    slopes+=.0028*a*vec2(sin(b*p.x+2.*p.y),cos((p.y-p.x*.4)*b));
-  ` + normalLight,
-      )
-      return 'Fine slope gain ' + (a * 0.0028).toFixed(2)
+      throw new Error('Unknown surface study ' + s.id)
   }
 }

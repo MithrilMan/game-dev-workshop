@@ -103,7 +103,7 @@ const scopes: Record<string, Scope> = {
   },
   temple: {
     title: 'Temple viewer, passes and shaders',
-    files: filesIn('temple').filter((p) => p !== 'temple/guidance.ts'),
+    files: filesIn('temple').filter((p) => p !== 'temple/guidance.ts' && p !== 'temple/street.ts'),
     applies: (r) => r.facts.engineLab || r.facts.evolution,
   },
   evolution: {

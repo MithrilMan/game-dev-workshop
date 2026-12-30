@@ -70,20 +70,6 @@ const brick =
   return mix(vec3(.018,.021,.049),clay,h)*clamp(.85+dot(n,vec2(-2.,-3.)),.41,1.4)*(.95-.71*travel);
  }`
 
-const weave = `
- vec3 paint(vec2 uv){
-  vec2 q=(uv-.5)*vec2(1.95,1.);
-  float shape=dot(abs(q),vec2(1.));
-  float diamond=smoothstep(.011,.026,abs(fract(shape*3.)-.5));
-  vec3 base=mix(vec3(.89,.37,.075),mix(vec3(.26,.021,.111),vec3(.038,.062,.28),step(.5,shape)),diamond);
-  vec2 p=q*b;
-  vec2 thread=cos(p*6.28318);
-  float over=mod(floor(p.x)+floor(p.y),2.);
-  float fibers=mix(thread.x,thread.y,over);
-  float broad=cos(q.x*13.+q.y*.5);
-  return base*(.73+.22*broad)*(1.+a*.008*fibers);
- }`
-
 const triplanar = `
  vec3 paint(vec2 uv){
   vec3 w=pow(abs(normalize(n)),vec3(a));
@@ -249,7 +235,6 @@ const shuffle =
 
 export const paints: Record<number, string> = {
   42: brick,
-  44: weave,
   45: triplanar,
   48: layers,
   49: grain,

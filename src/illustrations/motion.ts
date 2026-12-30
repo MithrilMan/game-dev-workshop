@@ -366,6 +366,46 @@ export const motion: Plates = {
     'Particle age',
     (p) => 'Frame ' + (1 + Math.min(7, Math.floor(8 * p))) + ' / 8',
   ),
+  170: pic(
+    'Five spots on the curtain',
+    'What the player sees',
+    'Follow the middle spot. Its mask value stays at 50%. Move the cutoff from 44% to 51%, one step at a time. Here the glowing strip is six percentage points wide.',
+    (result, p) => {
+      const cut = Math.round(100 * p)
+      const state = (value: number) => (value < cut ? 'Sky' : cut > 0 && value < cut + 6 ? 'Rim' : 'Silk')
+      return (
+        text(120, 20, result ? 'Middle spot · ' + state(50) : 'Fixed mask', W, 14) +
+        loop(5, (i) => {
+          const val = [26, 47, 50, 53, 73][i]
+          const x = 34 + i * 43
+          const kind = state(val)
+          const light = 'hsl(0 0% ' + val + '%)'
+          return (
+            rect(
+              x - 21,
+              35,
+              42,
+              61,
+              result ? (kind === 'Silk' ? '#6236a0' : kind === 'Rim' ? '#ff8b21' : '#184475') : light,
+              1,
+            ) +
+            (result
+              ? kind === 'Silk'
+                ? path('M' + (x - 18) + ' 64h36', O, 3) + solid('M' + x + ' 53l10 11-10 11-10-11Z', W)
+                : kind === 'Rim'
+                  ? line(x - 17, 65, x + 17, 65, '#fff2a1', 9)
+                  : star(x - 6, 55, 0.9, W) + dot(x + 9, 77, 2, C)
+              : '') +
+            text(x, 118, result ? kind : val + '%', W, 13)
+          )
+        }) +
+        path('M99 31v-3h42v3M99 99v4h42v-4', C, 2.4)
+      )
+    },
+    'Cutoff',
+    (p) => Math.round(p * 100) + '%',
+    47,
+  ),
   171: pic(
     'Two bright objects',
     'Bloom selection',

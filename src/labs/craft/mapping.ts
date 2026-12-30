@@ -81,20 +81,9 @@ export function mapping({ root, id, a, b }: Study) {
     }
     return 'Local restarts above · Continuous field below'
   }
-  if ([44, 48, 49].includes(id)) {
-    const tile = surface(root, shader(), 0, 0, 0, 5.65, 2.76)
-    if (id === 44) {
-      const geo = new T.PlaneGeometry(5.65, 2.76, 90, 4)
-      const p = geo.getAttribute('position')
-      for (let i = 0; i < p.count; i++) p.setZ(i, 0.17 * cos((p.getX(i) * 13) / 5.65))
-      tile.geometry.dispose()
-      tile.geometry = geo
-    }
-    return id === 44
-      ? b + ' weave repeats per cloth height'
-      : id === 48
-        ? 'Steel → enamel → dust'
-        : b + ' bands · ' + a + '% distortion'
+  if (id === 48 || id === 49) {
+    surface(root, shader(), 0, 0, 0, 5.65, 2.76)
+    return id === 48 ? 'Steel → enamel → dust' : b + ' bands · ' + a + '% distortion'
   }
   if (id === 59) {
     surface(

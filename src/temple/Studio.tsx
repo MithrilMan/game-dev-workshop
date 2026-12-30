@@ -110,7 +110,7 @@ export function Studio({
     view === 'Light map'
       ? 'Turn Sun azimuth or lower Map level. Each square stores a surface seen by the sun. The camera and filter do not change this map. Switch to Scene to see where those samples land.'
       : (guide?.tryIt ?? info.tryIt)
-  const { canvas, engine, stats, failed } = useEngine(setup, playing)
+  const { canvas, engine, stats, failed } = useEngine(setup, playing, embedded === 'prepass')
   const description = !failed && stats && signalDescription(setup)
   const pointer = useRef<{
     x: number
@@ -202,7 +202,7 @@ export function Studio({
             <div className="eyebrow">
               <Box /> Real-time 3D studio
             </div>
-            <h1>The Sunken Temple</h1>
+            <h1>{key === 'prepass' ? 'The shop window' : 'The Sunken Temple'}</h1>
           </div>
         )}
         <div className="toolrow">
@@ -314,7 +314,10 @@ export function Studio({
             <canvas
               tabIndex={failed || view === 'Light map' ? -1 : 0}
               ref={canvas}
-              aria-label="Temple viewport. Arrow keys orbit, plus and minus zoom. W and S raise and lower the target."
+              aria-label={
+                (key === 'prepass' ? 'Shop window' : 'Temple') +
+                ' viewport. Arrow keys orbit, plus and minus zoom. W and S raise and lower the target.'
+              }
               aria-describedby={description ? 'signalDescription hint' : 'hint'}
               onPointerDown={(e) => {
                 if (view === 'Light map' || !e.isPrimary || e.button !== 0) return
@@ -409,12 +412,12 @@ export function Studio({
                 className={failed ? 'poster still' : 'poster'}
                 role="status"
                 style={{
-                  backgroundImage: failed
+                  backgroundImage: failed || key === 'prepass'
                     ? 'url(' + base + '/studies/' + (setup.topic ?? info.terms[0]) + '.webp)'
                     : 'url(' + base + '/art/far-1000.webp)',
                 }}
               >
-                <span>{failed ? 'Illustration · Live view unavailable' : 'Loading temple geometry…'}</span>
+                <span>{failed ? 'Illustration · Live view unavailable' : 'Loading scene…'}</span>
               </div>
             )}
           </div>
@@ -521,7 +524,7 @@ export function Studio({
             </div>
           </div>
           <div className="moreLabs">
-            <h2>{keys.length} temple experiments</h2>
+            <h2>{keys.length} rendering experiments</h2>
             {keys.map((k, i) => (
               <a
                 key={k}

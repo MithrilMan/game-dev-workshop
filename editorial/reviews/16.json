@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The emblem experiment distinguishes depth, normals and identity. A numerical near/far comparison explains threshold choice and which side gets the ink.",
+      "reason": "Used the painted sunrise to distinguish the frame, flat pigment and possible relief. Recomputed the 20 cm threshold at four meters and the loss of the same line at eight. The paving test explains why a slope can register as an edge.",
       "version": 1,
-      "fingerprint": "946acc749d72303c6fa4efbd6b8c3df371d55babbf04f36fb479f7ab920ae0be",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1fad6b9dfed01d9a934f071a5525bedc16b9cc1358d1a7a38e9ac579dc9dbf29",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero depth gap the result explicitly reports no edge. Above the 28 cm cutoff only the door outline appears, even though its painted diamond has a strong color boundary.",
+      "reason": "With the camera and door fixed, the wall retreats from 4 to 5 m. No line through 20 cm. At 21 cm a faint inside stroke appears, the outside follows at 22 cm and the near side is white by 25 cm. No rays appear. Inspected both ends, transition, reverse, enlarged and compact drawings.",
       "version": 2,
-      "fingerprint": "7d89f1150535fb9b5c99743515b7d67485d7fa1bce6665fca138a1073ec90376",
-      "reviewed": "2026-12-27"
+      "fingerprint": "505ea72a503e4b5623eee35f3b0d3418dac85cc274100d43af09d09688716d88",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic covers scene buffers, neighboring samples and custom depth. Unity’s URP depth reconstruction example demonstrates SampleSceneDepth and conversion from device coordinates to world positions.",
+      "reason": "Read Epic’s SceneTexture example comparing neighboring depth samples and Unity’s SampleSceneDepth and position reconstruction steps. The exact four directions and smoothed percentage belong to this shader.",
       "version": 1,
-      "fingerprint": "3a6d6c2701a56246565d80d736b508ffc7ae579c40fc12f3e992ffdcbda697fd",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a08aeae43683b885a72e396c0828d118534af8b09a7b562d694d16ef2f8ea27c",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The isolated perimeter and the unoutlined yellow emblem remain distinct at 320 px, demonstrating selective geometry edges.",
+      "reason": "The opening image shows an unbroken blue perimeter and a gold sun without a blue trace. The chapter treats the ring handles and hinges separately from the simplified panel. Both surfaces remain legible on a phone.",
       "version": 1,
-      "fingerprint": "ee57e372f184bef4fa0a3f12c53392ecc6555696492dc7b687b3ad0b3b127c4e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "06c092f0c5245a125f5ef7d200cfc8f5fd9d1d6d687861f3f9161eae097e305a",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The depth test is strict. A gap of 28 cm yields no contour and 29 cm outlines the door. Changing depth never outlines the painted symbol.",
+      "reason": "Moving the gap with keys leaves the gold paint on the wood and changes the wall distance and near-side percentage together. At 23 cm the inner stroke is visibly brighter. Reset restores 38 cm and a saved link restored 37 cm.",
       "version": 1,
-      "fingerprint": "d67f4faaa6921899c158bb3e54a705802e623152f5949b5ddd3b19cbf493fc6c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f95dbf9c1217dc49c8900ede012bd89f13faed5520172f3f1b95d86532915e7a",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
-      "reason": "Wider spacing thickened the contours around both sides of the blade and merged fine foliage. At zero ink opacity the scene was clean but Isolate still showed the same detected breaks.",
+      "reason": "The shader reconstructs camera depth on four sides. At 5 px spacing the lowest threshold lights up even the paving in Isolate. At 0.25 only large steps like the sword survive. At zero opacity the scene clears and the isolated image is pixel-identical. Checked both divider inputs, orbit, zoom and reset.",
       "version": 2,
-      "fingerprint": "37204938f686bbaf6163c95c683a30c027d0846033c43508f3d57fdba0250eb6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5397fe6e99ba41269de8889824affacd9712e4afe4fe5e891b103d71fb017bef",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "Larger sample spacing thickens the dark contours until separate marks on the steps merge. The camera and sword remain fixed.",
+      "reason": "At the same camera, 5% threshold and full ink, going from 1 to 5 px leaves less silver in the blade and merges strokes in the tree. Verified both exported settings and the two answers about what the missing sun would require.",
       "version": 1,
-      "fingerprint": "ba1040e190e2e0050cdfcbe76a6806749dd25e0a8c91c76c6732ccd38ba46de9",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ed4a88df4dc2c5662158012370a8c3ae5b7e7ef29623ef80cf47678777d169d5",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The hint distinguishes fine step lines from the sword edge. Sample spacing grew from one to five at unchanged threshold. Keyboard at 320 and 1440 px · Sample spacing 1 px to 6 px, Relative threshold 0.001 to 0.25, Ink opacity 0 to 1.",
+      "reason": "Checked keyboard input and pointer drag, both themes, reduced motion, narrow and enlarged views, saved article and studio offline. With WebGL disabled the opening image is labeled as an illustration and the depth gap remains adjustable.",
       "version": 1,
-      "fingerprint": "308fe6b6dc25761240d8b6e2b2861d11d8c33197d0cedc239fd966e99a293a4b",
+      "fingerprint": "eac9f1bc496aa74edb7e41700c631ad62d753a88537914c43c597101b6c7f40d",
       "reviewed": "2026-12-30"
     }
   }

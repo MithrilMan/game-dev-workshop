@@ -15,7 +15,6 @@ import {
   pct,
   type Point,
   arrow,
-  arc,
 } from './kit'
 
 const ground = -1.21
@@ -133,37 +132,6 @@ function hemisphere({ id, a, b, root }: Study) {
   return 'Blocked rays ' + (count - open) + ' / ' + count + ' · ' + pct(1 - open / count) + ' occlusion'
 }
 
-function overhang({ root, a, b }: Study) {
-  const end = 2.61 - a * 0.01
-  shape(root, new T.BoxGeometry(a * 0.01, 0.42, 0.65), end + a * 0.005, 0.78, 0, slate)
-  shape(root, new T.BoxGeometry(0.41, 2.14, 0.65), 2.75, -0.08, 0, slate)
-  floor(root)
-  let close = 0
-  for (let i = 0; i < 6; i++) {
-    const x = -2.29 + 0.79 * i,
-      y = -0.24 + 0.42 * Math.sin(i * 0.68)
-    const max = b * 0.01,
-      d = Math.min(2.545 - x, Math.hypot(Math.max(0, end - x), Math.max(0, 0.57 - y)))
-    const r = Math.min(max, d)
-    const color = max > d ? rose : mint
-    if (max > d) close++
-    for (const axis of ['x', 'y'] as const) {
-      const shell = arc(root, [x, y, 0], r, color, 0.008)
-      shell.rotation[axis] = 1.16
-      shell.material.transparent = true
-      shell.material.opacity = 0.48
-    }
-    if (max > d) {
-      const request = arc(root, [x, y, -0.02], max, paper)
-      request.material.transparent = true
-      request.material.opacity = 0.43
-    }
-    arc(root, [x, y, 0], r, color)
-    ball(root, [x, y, 0], 0.043, paper, false)
-  }
-  return close + ' / 6 probes limited by surface clearance'
-}
-
 function cast(s: Study) {
   const { a, b, root } = s
   const height = 0.96,
@@ -217,56 +185,6 @@ function cast(s: Study) {
   return 'Visible at the ring ' + seen + ' / ' + a + ' · ' + pct(seen / a)
 }
 
-function march({ root, a, b }: Study) {
-  const y0 = -0.77,
-    h = a * 0.01,
-    dx = Math.cos(b * rad),
-    dy = Math.sin(b * rad)
-  const start: Point = [-2.55, y0, 0]
-  const max = 5.1 / dx
-  const end: Point = [start[0] + dx * max, y0 + dy * max, 0]
-  ball(root, [0, y0 + h, 0], 0.5, slate)
-  ball(root, start, 0.067, paper, false)
-  ball(root, end, 0.095, sunGold, false)
-  let distance = 0,
-    i = 0
-  for (; i < 48 && distance < max; i++) {
-    const x = start[0] + dx * distance,
-      y = y0 + dy * distance
-    const d = Math.hypot(x, y - y0 - h) - 0.5
-    ball(root, [x, y, 0.06], d < 0.005 ? 0.079 : 0.043, d < 0.005 ? rose : sunGold, false)
-    if (d < 0.005) break
-    // Keep the drawn portion of a clearance circle inside the viewport.
-    const segments: Point[][] = []
-    for (let j = 0; j <= 96; j++) {
-      const t = (Math.PI * 2 * j) / 96
-      const point: Point = [x + d * Math.cos(t), y + d * Math.sin(t), 0.06]
-      if (Math.abs(point[0]) < 3.12 && Math.abs(point[1]) < 1.54) {
-        if (!segments.length) segments.push([])
-        segments.at(-1)!.push(point)
-      } else if (segments.at(-1)?.length) segments.push([])
-    }
-    for (const seg of segments)
-      if (seg.length > 1) {
-        const line = new T.Line(
-          new T.BufferGeometry().setFromPoints(seg.map((p) => new T.Vector3(...p))),
-          new T.LineBasicMaterial({ color: sunGold }),
-        )
-        root.add(line)
-      }
-    distance += d
-  }
-  const stop = Math.min(max, distance)
-  bar(root, start, [start[0] + dx * stop, y0 + dy * stop, 0], 0.015, distance >= max ? mint : rose)
-  if (distance < max)
-    for (let t = distance + 0.1; t < max; t += 0.2) {
-      const u = Math.min(max, t + 0.1)
-      bar(root, [start[0] + dx * t, y0 + dy * t, 0], [start[0] + dx * u, y0 + dy * u, 0], 0.012, slate)
-    }
-  return (
-    (distance >= max ? 'Lamp reached' : i === 48 ? 'Step budget exhausted' : 'Blocked') + ' · ' + i + ' steps'
-  )
-}
 export function visibility(s: Study) {
   switch (s.id) {
     case 134:
@@ -276,14 +194,10 @@ export function visibility(s: Study) {
     case 136:
     case 138:
       return hemisphere(s)
-    case 137:
-      return overhang(s)
     case 139:
       return engravedShield(s)
     case 146:
       return cast(s)
-    case 144:
-      return march(s)
     default:
       throw Error('Missing visibility study')
   }

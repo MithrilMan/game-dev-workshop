@@ -9,7 +9,6 @@ import {
   snow,
   violet,
   v,
-  mesh,
   sphere,
   ring,
   cuboid,
@@ -25,7 +24,6 @@ import {
   texture,
   arrow,
 } from './kit'
-import { noise } from './noise'
 function burst({ root, a, b }: Study) {
   const frame = b + Math.min(11 - b, Math.floor(a * 0.01 * (12 - b)))
   const atlas = texture(
@@ -72,36 +70,6 @@ function burst({ root, a, b }: Study) {
     'Cell ' + (frame + 1) + ' of 12 · row ' + (Math.floor(frame / 4) + 1) + ' · column ' + ((frame % 4) + 1)
   )
 }
-function dissolve({ root, a, b }: Study) {
-  for (const s of [-1, 1]) {
-    const m = new T.ShaderMaterial({
-      uniforms: { cut: { value: a * 0.01 }, width: { value: b * 0.01 }, mask: { value: s === -1 } },
-      vertexShader: `
-    varying vec3 p,n;
-    void main(){p=position;n=normalMatrix*normal;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}
-   `,
-      fragmentShader:
-        noise +
-        `
-   varying vec3 p,n;
-   uniform bool mask;
-   uniform float cut,width;
-   void main(){
-    float h=.6*fbm(3.*p.xy+1.6*p.z)+.4*fbm(5.*p.yz-2.*p.x);
-    h=clamp(.5+(h-.5)*1.6+.15*p.y,.002,.998);
-    if(!mask&&h<cut)discard;
-    vec3 base=mix(vec3(.03,.13,.36),vec3(.02,.95,.81),.55+.45*dot(normalize(n),normalize(vec3(-.4,.74,.5))));
-    if(h<cut+width&&cut>0.)base=mix(vec3(1.,.51,.05),vec3(1.,.97,.41),1.-(h-cut)/width);
-    gl_FragColor=vec4(mask?vec3(h):base,1.);
-   }`,
-      side: T.DoubleSide,
-    })
-    const crystal = mesh(root, new T.IcosahedronGeometry(1.16, 1), v(s * 1.41), m)
-    crystal.rotation.set(0.28, 0.35, 0.21)
-    ring(root, v(s * 1.41, -1.34, 0.04), 0.68, 0.02, glow(s < 0 ? violet : aqua)).scale.y = 0.14
-  }
-  return 'Noise field → surviving fragments · threshold ' + (a * 0.01).toFixed(2)
-}
 function collision({ root, a, b }: Study) {
   const hit = v(-0.72, -1.08)
   const incoming = v(2, -4.4)
@@ -142,8 +110,6 @@ export function particles(s: Study) {
   switch (s.id) {
     case 169:
       return burst(s)
-    case 170:
-      return dissolve(s)
     default:
       return collision(s)
   }

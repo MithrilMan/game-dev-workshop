@@ -1,3 +1,4 @@
+import { order } from './order'
 import { roomOffset } from './jolt'
 import { followGap } from './follow'
 import { bokehRims } from './bokehRims'
@@ -276,15 +277,31 @@ export const camera: Plates = {
     'Fade',
   ),
   201: pic(
-    'Solid screen',
-    'Dithered coverage',
-    'Raise the discard threshold to cut more holes in the purple screen. The figure shows through the holes. Every surviving square remains fully opaque.',
-    (b, p) =>
-      actor(120, 122, 1.7, O) +
-      '<g shape-rendering="crispEdges">' +
-      grid(24, 16, (x, y, i) => (b && noise(i) < p ? '' : rect(36 + x * 7, 14 + y * 7, 7, 7, V, 0))) +
-      '</g>',
-    'Discard fraction',
+    'Order of the blue squares',
+    'One patch of the moon',
+    'Each square has a turn. At 25% the first four turn blue. Follow square 8 as you move from 46% to 47%. The other fifteen keep their colors.',
+    (moon, p) => {
+      const count = Math.round(16 * p)
+      return (
+        grid(4, 4, (x, y) => {
+          const rank = 1 + order[x + 4 * (3 - y)]
+          const active = rank <= count
+          const u = 64 + 28 * x,
+            v = 6 + 28 * y
+          return (
+            rect(u, v, 27, 27, active ? '#2367ce' : moon ? '#ffeca1' : D, 1) +
+            (moon ? '' : text(u + 13.5, v + 18, rank, W, 14)) +
+            (rank === 8
+              ? path('M' + (u + 2) + ' ' + (v + 2) + 'h23v23h-23Z', moon && !active ? B : W, 1.8)
+              : '')
+          )
+        }) +
+        text(120, 134, moon ? 16 - count + ' yellow · ' + count + ' blue' : count + ' of 16 covered', W, 13)
+      )
+    },
+    'Opacity',
+    (p) => Math.round(p * 100) + '%',
+    50,
   ),
   202: pic(
     'Scene depth',
@@ -594,6 +611,50 @@ export const camera: Plates = {
       hill(119, S) +
       loop(4, (i) => clouds(40 + i * 53, 43, b ? 0.68 - p * 0.15 : 0.68, S)),
     'Gap width',
+  ),
+  219: pic(
+    'A point on the ivory knight',
+    'A point farther away',
+    'Follow the gold rays to the sensor. The little window beside it shows the spot they make. Narrow the opening without moving the lens. Watch the spot from the more distant point.',
+    (far, p) => {
+      // For the same thin lens, 1/u + 1/v is constant. Distances are drawing units.
+      const u = far ? 78 : 46
+      const v = 1 / (1 / 46 + 1 / 75 - 1 / u)
+      const half = 2 + 29 * p
+      const blur = half * (75 / v - 1)
+      return (
+        rect(80, 23, 20, 91, '#243856', 9) +
+        line(90, 22, 90, 114, '#8399c8', 5) +
+        line(90, 68 - half, 90, 68 + half, C, 6) +
+        line(165, 23, 165, 113, W, 2) +
+        alpha(
+          0.16,
+          solid(
+            'M' + (90 - u) + ' 68 L90 ' + (68 - half) + ' L' + (90 + v) + ' 68 L90 ' + (68 + half) + ' Z',
+            O,
+          ),
+        ) +
+        loop(3, (i) => {
+          const offset = (i - 1) * half
+          return (
+            line(90 - u, 68, 90, 68 + offset, O, 1.3) +
+            line(90, 68 + offset, 165, 68 - (i - 1) * blur, O, 1.3)
+          )
+        }) +
+        dot(90 - u, 68, 4, W) +
+        dot(90 + v, 68, 2.7, W) +
+        (far ? line(165, 68 - blur, 165, 68 + blur, O, 3) : '') +
+        rect(178, 41, 54, 54, '#0c1022', 7) +
+        dot(205, 68, Math.max(1.7, blur), O) +
+        text(90, 15, 'Lens', C, 12) +
+        text(165, 15, 'Sensor', W, 12) +
+        text(205, 109, 'Spot', O, 11) +
+        text(120, 132, far ? 'Rays meet before the sensor' : 'Rays meet on the sensor', W, 12)
+      )
+    },
+    'Aperture width',
+    (p) => Math.round(((2 + 29 * p) * 100) / 31) + '%',
+    95,
   ),
   220: bokehRims,
   221: pic(

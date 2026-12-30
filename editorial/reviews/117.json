@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Gives quantitative angle and distance checks under stated source assumptions and distinguishes direct illumination from a view-dependent glint.",
+      "reason": "A cup blocks the lamp while another lamp or a pale wall can illuminate the same stone. The tilted postcard separates orientation from visibility. Checked the 60 degree projection and the quarter illumination at twice the distance for the ideal bulb.",
       "version": 1,
-      "fingerprint": "64d082ff5e4d223bfbe9875f9979283652b738cf3ce8acdb7e8c13c93e48e136",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c1cfd4eabceb1fd8601f1ba0fed192d309958d2eaf6917b8d480b203f7468200",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At 85 degrees the card catches only the center ray and the readout falls to 9%. The visible normal turns with the card. The caption separates cosine illumination from the discrete ray count.",
+      "reason": "The gold width is the projection of the same card. Read 100%, 50% and 9% at zero, sixty and eighty-five degrees. The normal stays perpendicular. Compared the intermediate angles, reversal, enlargement, keyboard reset and phone rendering.",
       "version": 2,
-      "fingerprint": "053395422c765eeb32eb7cfa441cece60c342d5568da59ee60e1dbe38dc47428",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9ea6c62e8ee22580f890ecc482ba070d0cc6f389988e01dc1b10af863f07cb58",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "In the lantern study zero direct light removes the floor contrast while the fill remains. Raising it restores the cast shape, which rotates with the sun.",
+      "reason": "The projected strip narrows continuously in the drawing even between sampled rays. The extra lantern scene retains fill at zero direct intensity. Restoring 5.40 brings back the cast shadow and lit paving. Reset restored the original value.",
       "version": 1,
-      "fingerprint": "76a076bcf36d77a41c50fb831f0668e3e563a1f5c139c21ebc42ae7d1c15ee77",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d6a51bad5091ab46eb03eaf8e7d895f74d7cc47219d964844f7eb42436b52a0b",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL’s Basic Lighting explains diffuse response with the normal and light-direction dot product. Epic’s scene-lighting guide distinguishes local and directional sources.",
+      "reason": "Read the projected-area discussion in LearnOpenGL’s PBR theory, basic diffuse and specular lighting, and the directional and local lights in Epic’s guide. The distance example assumes an ideal point source.",
       "version": 1,
-      "fingerprint": "920a890b3db0ad31fb9af75bcf53f5362cab4c55501d2609e647e938db38819c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "98ff1356dbab6968f49b9f4e918f60ccac82345c3ec51ee2e5431d7ca0b41069",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "One dominant beam, a distinct blocker and a readable cast shadow establish the direct path at small size.",
+      "reason": "The warm shaft, metal bowl and narrow stem are all visible. The cast shadow on the right follows the change in width from stem to bowl and remains legible in the compact opening.",
       "version": 1,
-      "fingerprint": "ccf9df12773f8f8d552d90033ea0e4a39384b50732c4009fbb8fc1ba2b50518e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d00961e7a14a400183d41385dea621270820f526d3b8657d223c3b79e38c05ca",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
-      "reason": "At zero Sun power, Isolate went black even at full Sky fill. Restoring the sun and sweeping azimuth moved the lit patches and cast shadows across the steps. This measures a directional source, with no distance falloff.",
+      "reason": "Checked the subtraction in the HDR courtyard. At zero sun and full fill the steps remain visible in Scene while Isolate looks black. The jewel emits even without either light. Tested azimuth and intensity extremes, divider by keyboard and pointer, camera, reset and the offline studio.",
       "version": 2,
       "fingerprint": "0508415f33cf05b7d1d472e653826b930823ff41d0a795885fc0a6eed0bfd870",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-30"
     },
     "evolution": {
       "status": "verified",
@@ -53,23 +53,23 @@
     },
     "learning": {
       "status": "verified",
-      "reason": "Disabling direct light left the blue fill. Changing azimuth moved the bright face of the plinth in the isolated contribution, with the same sword position.",
+      "reason": "Compared all four course setups and their recorded versions. Sky alone leaves cool steps, while rotating the sun moves shadow across them in the isolated pair. Checked both explanations, the saved 64 degree state offline at 320 px and the light-path challenge.",
       "version": 1,
       "fingerprint": "7c2ea22d654cde41fb06eb35900eab5efafdb68a0355b60e1a958d4d74a3bd37",
       "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "The isolated sun contribution moved across the column bases and steps as azimuth changed from −65° to 65°. Shared sky fill is subtracted, so black in this view concerns the sun alone.",
+      "reason": "With sun power 4 and sky fill 1.15 the dark patch crosses the sword base as azimuth changes from −65 to +65 degrees. Scene restores the visible stone. Verified both isolated settings and both responses about why black need not mean unlit.",
       "version": 1,
-      "fingerprint": "35c369751aa130ad580dbf0b4afb58ea3a401516a5153162d11e78573466d7bd",
-      "reviewed": "2026-12-29"
+      "fingerprint": "e86cbde06eb61d41e95d7a04bb01c090618d1370f442d72b04049331234e4362",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The isolated direct term is described as the difference from a sunless render. The step example separates turning the sun from changing fill. Keyboard at 320 and 1440 px · Sun power 0 to 7, Sky fill 0 to 3, Sun azimuth -125° to 125°.",
+      "reason": "The new isolated-view text explicitly explains the zero-sun result. Tested the two themes, reduced motion, keyboard comparison and reset, enlarged camera view, narrow layout, shared links offline and the static cup fallback with WebGL disabled.",
       "version": 1,
-      "fingerprint": "9ab437e14559e70cbdae80240b3ac6ae7e5430454f091c9604bcf393ce08154b",
+      "fingerprint": "568a030d822fe6121f92bfe0c2dd922490d7778a5e91d642888fda063e7b1be4",
       "reviewed": "2026-12-30"
     }
   }

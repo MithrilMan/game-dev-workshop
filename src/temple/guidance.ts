@@ -54,6 +54,13 @@ export const guidance: Partial<Record<number, Guidance>> = {
       'Choose Isolate and compare the blade silhouette with the color changes on a flat stone face. Lower Relative threshold. Smaller depth changes turn white too. Changing Ink opacity affects the drawing in Scene, leaving detection unchanged.',
     view: 'Isolate',
   },
+  16: {
+    question: 'Where does the ink land on a narrow blade?',
+    tryIt:
+      'Start with the thin outline. In Isolate, look for a black strip between the white lines on the blade. Raise Sample spacing to 5 px. Now set Ink opacity to zero. Why do the lines disappear in Scene while they stay white in Isolate?',
+    view: 'Scene',
+    knobs: [1, 0.05, 1],
+  },
   35: {
     question: 'What color is left when you remove the lighting?',
     tryIt:

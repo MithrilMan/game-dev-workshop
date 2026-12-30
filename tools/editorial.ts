@@ -41,7 +41,8 @@ const scriptDigest = (...scripts: string[]) => sha(scripts.map((p) => read('src/
 const templeAsset = sha(readFileSync('public/art/temple.glb'))
 function workshop(id: number) {
   const key = findExperiment(id)
-  return key ? [key, experiment(key), guidance[id], initial(key, id), templeAsset] : null
+  const scene = key === 'prepass' ? scriptDigest('temple/street.ts') : templeAsset
+  return key ? [key, experiment(key), guidance[id], initial(key, id), scene] : null
 }
 const evolutionCode = new Map(
   gallery.map((place) => {
@@ -135,19 +136,26 @@ function modelDigest(id: number) {
   if (id === 248) return [study, domain(id), scriptDigest('labs/pipeline/clusters.ts'), still]
   if (id === 210) return [study, domain(id), scriptDigest('labs/motion/cloudFarms.ts'), still]
   if (id === 160) return [study, domain(id), scriptDigest('labs/motion/pennant.ts'), still]
+  if (id === 201) return [study, domain(id), scriptDigest('labs/motion/portcullis.ts', 'illustrations/order.ts'), still]
   if (id === 193) return [study, domain(id), scriptDigest('labs/motion/pottery.ts'), still]
   if (id === 176) return [study, domain(id), scriptDigest('labs/motion/eddies.ts'), still]
+  if (id === 144) return [study, domain(id), scriptDigest('labs/light/eclipse.ts'), still]
+  if (id === 137) return [study, domain(id), scriptDigest('labs/light/terrace.ts'), still]
+  if (id === 170) return [study, domain(id), scriptDigest('labs/motion/veil.ts', 'labs/motion/noise.ts'), still]
   if (id === 173) return [study, domain(id), scriptDigest('labs/motion/brazier.ts'), still]
   if (id === 150) return [study, domain(id), scriptDigest('labs/motion/sleeves.ts', 'labs/motion/kinematics.ts'), still]
   if (id === 149) return [study, domain(id), scriptDigest('labs/motion/expressions.ts'), still]
-  if (id === 40) return [study, scriptDigest('worlds/workbench.ts'), still]
+  if (id === 40 || id === 41) return [study, scriptDigest('worlds/workbench.ts'), still]
   if (id === 4) return [study, domain(id), scriptDigest('labs/craft/mill.ts'), still]
   if (id === 19) return [study, domain(id), scriptDigest('labs/craft/banners.ts'), still]
   if (id === 34) return [study, domain(id), scriptDigest('labs/craft/redPaint.ts'), still]
   if (id === 80) return [study, domain(id), scriptDigest('labs/craft/impostor.ts'), still]
+  if (id === 44) return [study, domain(id), scriptDigest('labs/craft/weave.ts'), still]
   if (id === 46) return [study, domain(id), scriptDigest('labs/craft/packedTile.ts'), still]
   if (id === 53) return [study, domain(id), scriptDigest('labs/dials.ts'), still]
   if (still && surfaces[id]) return [study, domain(id), still]
+  if (id === 97) return [study, domain(id), scriptDigest('labs/light/sunset.ts'), still]
+  if (id === 92) return [study, domain(id), scriptDigest('labs/light/coast.ts'), still]
   if (id === 100) return [study, domain(id), scriptDigest('labs/light/harbour.ts'), still]
   if (id === 103) return [study, domain(id), scriptDigest('labs/light/absorption.ts'), still]
   return [study, domain(id), scenes[id] && scriptDigest('worlds/' + modules[scenes[id].theme] + '.ts')]

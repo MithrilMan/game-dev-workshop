@@ -1,3 +1,4 @@
+import { createStreet } from './street'
 import { bloomRows } from './bloom'
 import * as T from 'three'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
@@ -9,14 +10,14 @@ import { createSparks } from './particles'
 import { fresnelRadius, probeDepth } from './surfaces'
 
 const rad = Math.PI / 180
-export async function createRenderer(canvas: HTMLCanvasElement, url: string) {
+export async function createRenderer(canvas: HTMLCanvasElement, url?: string) {
   const renderer = new T.WebGLRenderer({
     canvas,
     powerPreference: 'high-performance',
   })
   let temple: T.Group
   try {
-    temple = (await new GLTFLoader().loadAsync(url)).scene
+    temple = url ? (await new GLTFLoader().loadAsync(url)).scene : new T.Group()
   } catch (e) {
     renderer.dispose()
     throw e
@@ -27,10 +28,10 @@ export async function createRenderer(canvas: HTMLCanvasElement, url: string) {
   const sky = new T.HemisphereLight(0x8dcaff, 0xb48189, 0.65)
   const ambient = new T.PMREMGenerator(renderer)
   const room = new RoomEnvironment()
-  const environment = ambient.fromScene(room)
+  const environment = url ? ambient.fromScene(room) : null
   room.dispose()
   ambient.dispose()
-  scene.environment = environment.texture
+  scene.environment = environment?.texture ?? null
   scene.environmentIntensity = 0.26
   scene.background = new T.Color(0x99cad8)
   const meshes: T.Mesh<T.BufferGeometry, T.MeshStandardMaterial>[] = []
@@ -43,8 +44,8 @@ export async function createRenderer(canvas: HTMLCanvasElement, url: string) {
       triangles += (m.geometry.index?.count ?? m.geometry.attributes.position.count) / 3
     }
   })
-  const gem = meshes.find((m) => m.name === 'Gem')!.material
-  const emission = gem.emissiveIntensity
+  const gem = meshes.find((m) => m.name === 'Gem')?.material
+  const emission = gem?.emissiveIntensity ?? 0
   const sword = meshes.filter((m) =>
     ['Blade', 'Fuller', 'Gilt', 'Grip', 'Inlay', 'Gem', 'Pennants'].includes(m.name),
   )
@@ -54,6 +55,7 @@ export async function createRenderer(canvas: HTMLCanvasElement, url: string) {
     (sum, mesh) => sum + (mesh.geometry.index?.count ?? mesh.geometry.attributes.position.count) / 3,
     0,
   )
+  let street: ReturnType<typeof createStreet> | undefined
   const dimSky = new T.Color()
   const wireframe = new T.MeshBasicMaterial({
     wireframe: true,
@@ -189,7 +191,7 @@ export async function createRenderer(canvas: HTMLCanvasElement, url: string) {
     const w = Math.max(2, Math.round(canvas.clientWidth * scale)),
       h = Math.max(2, Math.round(canvas.clientHeight * scale))
     if (canvas.width !== w || canvas.height !== h) renderer.setSize(w, h, false)
-    const showPrepass = key === 'prepass' && !['Depth', 'Normals', 'Wireframe'].includes(view)
+    const showPrepass = key === 'prepass'
     const res = key === 'resolution' ? knobs[0] : 1
     const filter = key === 'resolution' && !knobs[1] ? T.NearestFilter : T.LinearFilter
     if (lit.texture.magFilter !== filter) {
@@ -249,6 +251,7 @@ export async function createRenderer(canvas: HTMLCanvasElement, url: string) {
       key,
       wire,
       showPrepass ? b : '',
+      showPrepass && view === 'Wireframe',
       ['metal', 'resolution', 'sunlight', 'emissive'].includes(key) ? knobs : '',
       camera.near,
       camera.far,
@@ -256,7 +259,14 @@ export async function createRenderer(canvas: HTMLCanvasElement, url: string) {
       lightKey,
       sun.shadow.radius,
     ].join()
-    if (sceneKey !== next || stream) {
+    if (showPrepass) {
+      if (sceneKey !== next) {
+        street ??= createStreet()
+        street.draw(renderer, camera, reference, lit, b, view === 'Wireframe' ? wireframe : null)
+        sceneKey = next
+        center = null
+      }
+    } else if (sceneKey !== next || stream) {
       sun.intensity = stream ? 0.32 : 3.2
       sky.intensity = stream ? 0.25 : 0.65
       scene.environmentIntensity = stream ? 0.09 : 0.26
@@ -281,7 +291,7 @@ export async function createRenderer(canvas: HTMLCanvasElement, url: string) {
         sky.intensity *= 0.12
         scene.environmentIntensity *= 0.12
       }
-      if (!wire && key === 'emissive') {
+      if (!wire && key === 'emissive' && gem) {
         scene.background = dimSky.copy(sky.color).multiplyScalar(b)
         sun.intensity *= b
         sky.intensity *= b
@@ -340,13 +350,8 @@ export async function createRenderer(canvas: HTMLCanvasElement, url: string) {
       }
       sun.shadow.intensity = 1
       sparks.object.visible = stream && !wire
-      if (showPrepass) {
-        renderer.setRenderTarget(reference)
-        renderer.render(scene, camera)
-      }
       renderer.setRenderTarget(lit)
       if (wire) {
-        prepass.polygonOffsetFactor = prepass.polygonOffsetUnits = showPrepass ? b : 1
         // Keep only visible edges. Clearing between these draws would reveal every hidden triangle.
         scene.overrideMaterial = prepass
         renderer.render(scene, camera)
@@ -356,7 +361,7 @@ export async function createRenderer(canvas: HTMLCanvasElement, url: string) {
       }
       renderer.render(scene, camera)
       renderer.autoClear = true
-      gem.emissiveIntensity = emission
+      if (gem) gem.emissiveIntensity = emission
       if (key === 'metal')
         for (const { material, metalness, roughness } of original) {
           material.metalness = metalness
@@ -395,9 +400,11 @@ export async function createRenderer(canvas: HTMLCanvasElement, url: string) {
       w,
       h,
       triangles:
-        triangles -
-        (key === 'penumbra' ? accessoryTriangles : 0) +
-        (sample.visible ? sample.geometry.index!.count / 3 : 0),
+        showPrepass && street
+          ? street.triangles
+          : triangles -
+            (key === 'penumbra' ? accessoryTriangles : 0) +
+            (sample.visible ? sample.geometry.index!.count / 3 : 0),
       live,
       hdr,
       center,
@@ -419,10 +426,11 @@ export async function createRenderer(canvas: HTMLCanvasElement, url: string) {
     indirect.dispose()
     selected.dispose()
     heights.dispose()
+    street?.dispose()
     prepass.dispose()
     depthOnly.dispose()
     sun.shadow.dispose()
-    environment.dispose()
+    environment?.dispose()
     wireframe.dispose()
     lit.dispose()
     mask.dispose()

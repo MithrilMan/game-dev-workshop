@@ -4,6 +4,25 @@ import type { Setup } from './experiments'
 export function signalDescription({ key, view, knobs: [a, b, c] }: Setup) {
   if (view !== 'Isolate') return
   switch (key) {
+    case 'focus':
+      return b === 0
+        ? 'The whole map is black because the blur is off. Moving focus alone won’t change the picture.'
+        : 'Dark means little or no blur. Teal marks surfaces closer than ' + a + ' m and orange marks those farther away. The colors get brighter as the blur grows and reach full brightness before the largest blur.'
+    case 'sunlight':
+      return a === 0
+        ? 'With Sun power at zero, both pictures are identical. The difference is black even if the sky is bright.'
+        : 'You’re looking at the light added by the sun. Choose Scene to bring back the sky fill and the glow of the jewel.'
+    case 'prepass':
+      return 'Amber marks a pixel where a line disappeared. Where two lines crossed, a surviving line can hide the loss of the other.'
+    case 'edges':
+      return (
+        'White marks the strongest lines. Ink starts to appear when a neighbor ' +
+        a +
+        (a === 1 ? ' pixel' : ' pixels') +
+        ' away differs in depth by more than ' +
+        Number((b * 100).toFixed(1)) +
+        '%. Ink opacity only affects the colored picture.'
+      )
     case 'depth':
       return 'Near surfaces look dark and far surfaces look pale. Display exponent has no effect here. Try moving the near plane, then watch the sword and the stone in front of it.'
     case 'customDepth':

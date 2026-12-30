@@ -35,10 +35,10 @@ export const worldLessons: Record<number, Lesson> = {
     'The gameplay ray stays fixed along the depth axis even when you rotate the preview. It tests the runner’s center, so a shoulder can still be hidden. Overlapping translucent faces accumulate opacity.',
   ),
   201: lab(
-    pct('Opaque coverage', 46),
-    ['Cell size', 1, 14, 5, ' px'],
-    'Watch the orange shield through the blue barrier. Enlarge the dots to resolve individual holes. Reduce their size until the pattern appears to blend.',
-    'A repeating 4 × 4 ordered threshold pattern discards fragments in screen space. Coverage changes in steps of one cell out of sixteen. Surviving samples are opaque. No temporal anti-aliasing or blending hides the grid.',
+    pct('Opacity', 50),
+    ['Cell size', 1, 14, 11, ' px'],
+    'Look for blue squares over the moon and over the red shield. Lower Opacity to 25%. Do those squares get paler, or do some disappear?',
+    'The left gate blends blue with the scene at every pixel. The right shader rounds the target coverage to a whole number of squares in a repeating four by four pattern. It discards the rest and writes solid color and depth where the gate remains. Cell size uses pixels of the rendered image, which the browser may resize. The pattern stays on the screen when the camera moves. This example never combines frames.',
   ),
   203: lab(
     ['Door position', -175, 175, -26, ' cm'],

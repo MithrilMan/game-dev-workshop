@@ -78,9 +78,9 @@ export const effect = [
   ),
   lesson(
     170,
-    'How can a crystal break up without moving a vertex?',
-    'The left crystal shows a noise field, with dark areas marking low values. Follow one dark patch to the crystal on the right. A rising cutoff rejects low values first. Nearby points often have similar values, so holes appear in patches. Because the field follows the object, the holes stay attached when you rotate it. The original mesh still exists underneath the discarded fragments.',
-    'The rim colors surviving values just above the cutoff. Its width is measured in noise values. A shallow gradient can make a wide streak where a steep one makes a hairline. Keep cutoff fixed and watch the same hole. A game must also decide whether discarded fragments cast shadows or whether the disappearing crystal can still block movement.',
+    'Can a hotter edge reveal the moon sooner?',
+    'The spell eats through a purple curtain from the hem up. Try First holes. You can already see rooftops, but the moon is hidden behind the star on the cloth. The gray copy shows how the artist planned the burn. Each spot has a number, low in the dark patches and high in the pale ones. Once Cutoff passes that number, the game skips drawing the spot and you can see through to the window.',
+    'Try Thin edge and Wide edge. The orange spreads across the embroidery. Look at the outline of the sky just above the moon. Both versions reveal exactly the same part of the sky. To reveal the moon sooner you could advance Cutoff faster. If you like the timing everywhere else, you could paint the mask a little darker just over the moon instead.',
     [
       ['First holes', [18, 4]],
       ['Thin edge', [54, 2]],
@@ -88,11 +88,11 @@ export const effect = [
       ['Gone', [100, 20]],
     ],
     [
-      'The crystal is disappearing at the right pace but the hot edge is too wide. What should change?',
-      'Reduce rim width',
-      'Advance cutoff faster',
-      'The cutoff decides survival. The rim interval only shades fragments that already survived.',
+      'The moon appears on cue. You want the hot strip to take up less of the remaining fabric. What should you change?',
+      'Reduce Rim width.',
+      'Advance Cutoff faster.',
+      'Rim width changes which visible patches turn orange. Speeding up the burn also changes when you see the moon.',
     ],
-    'Follow the mask threshold and the edge band in the erosion example.',
+    'Follow one gray patch as the erosion threshold passes its value.',
   ),
 ]

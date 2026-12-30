@@ -1,13 +1,13 @@
 import type { Exercise } from './types'
 export const pipeline: Record<number, Exercise> = {
   219: [
-    ['Blade in focus', [7.3, 90, 37], 'Isolate'],
-    ['Beyond the blade', [15, 90, 37], 'Isolate'],
-    'Watch the blade change from dark to teal as focus moves into the courtyard. At fixed aperture and framing, the dark band marks the smallest blur. Teal marks nearer surfaces and orange marks farther ones. This is a radius map from one visible layer.',
-    'The sword is sharp but the steps behind it are unreadable. How can both stay readable?',
-    'Narrow the aperture at the same focus distance',
-    'Move focus all the way to the steps',
-    'A narrower opening shrinks blur on either side of focus. Moving the plane alone can sacrifice the blade.',
+    ['Focus on the sword', [7.3, 90, 37], 'Scene'],
+    ['Focus on the pillar', [15, 90, 37], 'Scene'],
+    'Look at the blue diamond where the blade meets the handle. Then check the orange diamond on the pillar behind it, to the left. Which one has the sharper corners?',
+    'You want the sword and a distant enemy to stay readable. The camera has to stay where it is. What would you try first?',
+    'Keep focus on the sword and narrow the aperture',
+    'Keep the opening wide and move focus all the way to the enemy',
+    'Narrowing the opening reduces blur on both sides of the focus distance. Shifting focus to the enemy alone can leave you with a sharp enemy and a blurry sword.',
   ],
   220: [
     ['Three blades', [4, 90, 3], 'Isolate'],
@@ -298,13 +298,13 @@ export const pipeline: Record<number, Exercise> = {
     'Smaller steps can catch a skipped ridge. They cannot extend the available scene data.',
   ],
   252: [
-    ['Solid depth first', [0.3, 1, 39], 'Compare'],
-    ['Offset too close', [0.3, -2, 39], 'Compare'],
-    'Trace the front rim of a step against the wire-only reference. A solid depth draw hides rear lines. Pulling that depth too close also rejects front lines at the same camera. This tests visibility only.',
-    'Why can a visible line disappear on the prepassed side?',
-    'The stored surface depth can sit in front of the line',
-    'The mesh lost its rear triangles',
-    'The line must pass the depth test even on its own surface. A small offset helps separate matching depths.',
+    ['Keep the frame', [0.3, 1, 39], 'Compare'],
+    ['Lose the frame', [0.3, -2, 39], 'Compare'],
+    'Slide the divider across the middle window. Then watch the top rail of the sign on the right as you change Depth offset. Can the sign hide its own frame?',
+    'You replace the sign with a metal grille. What should the depth pass write in the gaps?',
+    'The depth of the surface visible through each gap',
+    'The depth of the nearest bar of the grille',
+    'A gap lets you see the window. Filling the whole rectangle with the depth of the grille would make it block the view like the solid sign.',
   ],
   253: [
     ['Near at 0.1 m', [0.1, 1, 64], 'Compare'],

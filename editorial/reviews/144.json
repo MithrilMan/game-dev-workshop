@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The empty-sphere example explains safe progress. The gold live path answers one visibility question and the ring analogy explains the extra estimate for partial light.",
+      "reason": "The player wants light on an entire star. Following the lamp from the mosaic separates a clear center from an unobstructed source. The room example explains a safe step. The puzzle ending asks which part of the shape a gameplay check should test.",
       "version": 1,
-      "fingerprint": "0a25c660d28485f1d4d6190c32908cdaffc4d7fecff514dbe49601e15f151842",
-      "reviewed": "2026-12-29"
+      "fingerprint": "999b4c4e183f004323dbb7a78838bdb7a222c774f16c32019cc09bd3b1b990b9",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The low blocker stops the trace in a single step. A narrow opening needs ten advances in the intermediate view, while a wider gap reaches the lamp in four. The lamp lies beyond the block in all three cases.",
+      "reason": "Advanced through all nine stops. The radius reaches the near corner on the first step, contracts from 49 cm to 10 cm under the block and reaches the far corner as the path leaves. The final 32 cm clearance exceeds the 26 cm to the lamp. Read the arrow and labels enlarged and stacked at 320 px.",
       "version": 2,
-      "fingerprint": "68290d3673ca99f7a40b9a37109cc5f7197f35a9befd72463d737dc1e4acced7",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3199e207c753c857f8794c5ddf2ff836931a726f5fcf33b55cb7c0fa4264df76",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Mesh Distance Fields describes sphere tracing through known empty space. Distance Field Soft Shadows explains the extra nearest-approach cone estimate beyond the single path shown here.",
+      "reason": "Epic describes sphere tracing via nearest-surface distances and precomputed mesh volumes. Its UE 4.27 Distance Field Soft Shadows page describes tracing toward a light, approximating cone visibility from closest approach and varying source radius.",
       "version": 1,
-      "fingerprint": "c1f71f43d59e867e4a214d2f904341f17bafdc89b90f7d18c52e7650c46cdcc8",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0848ca2d27d2c6cb698fe225e72e22d3f22d23fee06c70f05bc5a6f3c159ec80",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Three shrinking outlines and the grazing ray are visible at 320 px. This qualitative sketch leaves exact step lengths to the geometric diagram.",
+      "reason": "At phone scale the three rings in the generated sketch get smaller near the stone lip. The chapter drawing supplies the measured advances, which the sketch does not encode.",
       "version": 1,
-      "fingerprint": "46743bccb7c1084b95597f0c16bf30f3fa10c4e4fba5e2a8dcc42d60726fa42f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b06c7d64ba3b8322d1892f760e69d15d7cfb7f20c0cca40699263aded07f811f",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The first 4 px opening lets a single trace reach the lamp in 18 steps. At 28 px it needs four. The blocked state ends at the obstacle instead of counting a clear path.",
+      "reason": "Play lifted the ball, stopped on request and ran to 177 cm. At 9° the center went from blocked at 91 cm to a clear path with only 3% estimated light at 92 cm. At 105 cm, lowering the lamp to −7° moved the shadow up the mosaic. Restoring the angle returned the dim patch.",
       "version": 1,
-      "fingerprint": "dd878a45a37dfcb809d80dae422d801c0e7185f5ea84ceafd4ca22645e2c05e1",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d7ad50e535672ec7f2246351bcc8380709809082d9fd25da0d27b728a3845a2f",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "Lowering the sphere onto the ray shortened the clearance steps and left a dashed remainder after the hit. Changing slope let the trace reach the lamp again. Each circle uses the analytic sphere distance with a finite step budget.",
+      "reason": "The center trace agreed with analytic sphere intersection at all 3,844 integer settings, with at most 153 of 160 steps. At 12 settings I read the mural shader back in linear light and removed the fixed fill. Near the star center the result matched the displayed estimate to within one percentage point. The near-miss rule estimates softness and sets direct light to zero on a center hit.",
       "version": 2,
-      "fingerprint": "e69c8a7fe69424efb3d9e640d453d0df7a33e55d33d8eb3726af067134cbee77",
-      "reviewed": "2026-12-27"
+      "fingerprint": "185da6d845ba455f84face5f875e267419673068bcb8fae4f5548cf6309e2cf0",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "At a 9° slope the clear line reaches the lamp in five steps. The lower sphere blocks it after three steps, with a dashed remainder. The question uses the circle as a safe step bound.",
+      "reason": "At 9° both 140 and 105 cm left the center line clear. The ball cut into the upper dashed guide at 105 cm. The star dimmed from 100% to 48% estimated light. At 65 cm the solid line stopped on the ball. Checked both feedback choices.",
       "version": 1,
-      "fingerprint": "177b43e9c2cd51af9dcb5a252434b278a04a7285f122f24809cfe40a1d16053f",
-      "reviewed": "2026-12-29"
+      "fingerprint": "698ab8e96e46da417654879213580df71b4d16a1a4221bb83792620efc0f1a72",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The fixed lamp path changed to blocked in three steps, with text distinguishing open space from a surface hit. Keyboard at 320 and 1440 px · Blocker height 54 cm to 177 cm, Ray slope -7° to 23°.",
+      "reason": "The center clear or blocked text and step count accompanied the change of line endpoint. Tried both ranges, keyboard camera and zoom, enlargement and reset. Restored a turned near miss offline in article and Studio at 320, 390 and 1500 px. Both routes showed a labeled recording with WebGL disabled.",
       "version": 1,
-      "fingerprint": "491daabe037edc377be2b5647b16dce3b4dbeeaeabbddd884aad4a9527077515",
+      "fingerprint": "fb99ecec60ac6923da3cff7acd4339eb0d5c1282ff1548255efc970b1708d0b9",
       "reviewed": "2026-12-30"
     }
   }

@@ -1,17 +1,39 @@
-## Hide the seam where water meets stone
+## A rock that looks as though it grew
 
-A flat water surface intersects a curved rock along a perfectly sharp line. For a visible water pixel, compare the distance to the water with the distance to the opaque rock behind it. When the gap is small, blend towards a clearer edge or introduce a shallow-water color.
+Choose Sharp edge and look near the two wooden posts in the lighthouse scene. Just to their left, a small orange patch of rock sticks out of the water. Try to guess how big that rock is.
 
-A wider fade makes the transition cover more of the bank. This measurement is taken along the viewing direction. Look across a shallow beach and the measured gap can increase even though the water is barely ankle deep. True vertical depth requires different information.
+Now choose Wide fade. Look at the same patch on the right. You can follow the orange much farther down, almost to the bottom of the picture. Several smaller stones around the island have come into view too. It’s tempting to say that the tide went out.
 
-## Turn the gap into a weight
+Check the posts on the left. The water still meets the wood at exactly the same height. In fact, the entire left picture stayed the same. What changed on the right was how much of the blue water you could see in front of the rock.
 
-Imagine a material that reaches its full contribution when the sampled gap is twenty centimeters. A simple linear rule gives it half its contribution at ten centimeters and none at contact. Beyond twenty it stays at full strength. The water color and the value controlling how much of that color survives are separate choices.
+To see an actual change of tide, lower Water level. Both pictures respond this time. The posts stick farther out of the sea and more of the island is dry.
 
-Increase Fade distance in the diagram. The waterline meets the bank in the same place, but the transition extends farther into the lake. A gentle beach spends a long distance near the surface. A steep pier wall can cross the same range in a much narrower strip of the picture.
+## How can the water tell there’s a rock behind it?
 
-## Which surface supplied the depth?
+Imagine looking through the picture with one eye closed. Pick a point just beyond the dry part of the rock. A straight line from your eye through that point meets the water first. A little farther on it hits stone.
 
-Look down on a submerged step through shallow water. The step is closer to the surface than the bottom around it, so the water can fade over the step too. That may be desirable for clear shallows. A shoreline effect intended only for the beach might need a mask to exclude the stairs.
+The game has already drawn the solid parts of the scene. When it drew the rock, it kept a record of how far away the stone was at each spot in the picture. That record is the depth buffer. The water can look up the distance to the stone underneath the very pixel it’s about to color.
 
-A depth texture can report only the surfaces included when it was produced. A transparent piece of ice may be missing from an opaque depth pass. If a fade works around stone but fails around ice, inspect that texture and check that the water and background distances are expressed in compatible units.
+It also knows how far away its own surface is. Once both distances are expressed in the same units, the water can subtract one from the other. The difference tells us how much space separates the two surfaces along that line of sight.
+
+Right at the waterline the gap closes to zero. A little way out, you’re looking through a thin layer of water. Farther from the island there may be a long stretch of water in front of the seabed. We can use that difference to decide how much blue to put over the stone.
+
+## How quickly should the blue come back?
+
+Suppose we want the water to reach its usual tint after 48 centimeters. At a gap of 24 centimeters we’d keep half of that tint. At 12 centimeters we’d keep a quarter. Beyond 48 we’d stop increasing it. That’s the simple rule behind the Fade distance control.
+
+What does half mean here? The water in the demo normally contributes 86% of the final color. The solid surface behind it supplies the rest. Keeping half the tint brings the water’s contribution down to 43%. That leaves you with quite a clear view of the wood or stone behind it.
+
+Notice what happens if you increase Fade distance while leaving everything else alone. It now takes a longer stretch of water to reach full strength. On a gently sloping rock you might see a broad patch of orange. At a steep drop the same transition can fit in a very narrow strip.
+
+## Can you measure the tide this way?
+
+In the drawing, both post tops are 24 centimeters underwater. Follow the white line straight down to the first post. It travels 24 centimeters in water. Follow the slanting line in the other picture. It travels twice as far to reach the wood.
+
+Set the drawing’s Fade distance to 48 centimeters. Seen from above, the wood keeps half the usual water tint. Seen from the lower angle, it gets the full tint. The tide hasn’t moved an inch.
+
+You can try this in the harbor. Reset the live view, raise Water level to 100 cm and set Fade distance to 64 cm. The two wooden tops are now 24 centimeters underwater. From the starting camera the line through the water is about 32 centimeters long. You’ll see about half the tint on the right.
+
+Tilt the camera down toward the horizon. With the picture focused you can press the down arrow six times. The path through the water grows to 48 centimeters and the posts now get three quarters of the tint. The vertical distance stays at 24 centimeters the whole time.
+
+That’s a useful distinction if you’re building a game where the character can wade out to the island. Let the material use the view to soften the shoreline. To decide whether the character needs to start swimming, compare the height of the water with the ground under their feet. Otherwise you could put them in over their head just by turning the camera.

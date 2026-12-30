@@ -1,3 +1,5 @@
+import { portcullis } from './portcullis'
+import { veil } from './veil'
 import { potteryYard } from './pottery'
 import { eddies } from './eddies'
 import { brazier } from './brazier'
@@ -25,8 +27,10 @@ import { pose } from './pose'
 import { fibres } from './fibres'
 export function mount(root: Study['root'], id: number) {
   if (id === 210) return cloudFarms(root)
+  if (id === 201) return portcullis(root)
   if (id === 193) return potteryYard(root)
   if (id === 176) return eddies(root)
+  if (id === 170) return veil(root)
   if (id === 173) return brazier(root)
   if (id === 160) return pennant(root)
   if (id === 150) return sleeves(root)

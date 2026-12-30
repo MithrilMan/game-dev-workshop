@@ -7,7 +7,6 @@ import {
   ink,
   ocean,
   snow,
-  coral,
   v,
   mesh,
   sphere,
@@ -108,34 +107,6 @@ function fade({ root, a, b }: Study) {
     ? 'Sight blocked · opacity per face ' + (100 - b) + '%'
     : 'Center ray clear · all piers opaque'
 }
-function dither({ root, a, b }: Study) {
-  pawn(root, v(0, -0.1, -0.38), aqua)
-  for (const sign of [-1, 1]) {
-    const p = v(sign * 1.38)
-    const shield = group(root, p)
-    shield.rotation.z = PI * 0.25
-    cuboid(shield, v(), 1.18, 1.18, 0.19, amber)
-    cuboid(shield, v(0, 0, 0.14), 0.94, 0.94, 0.13, ink)
-    cuboid(shield, v(0, 0, 0.24), 0.78, 0.78, 0.09, coral)
-    sphere(shield, v(0, 0, 0.34), 0.17, gold)
-    ring(shield, v(0, 0, 0.38), 0.21, 0.025, glow(snow))
-  }
-  for (const s of [-1, 1]) cuboid(root, v(s * 2.52, 0, 0.68), 0.091, 2.59, 0.08, glow(aqua))
-  const mat = new T.ShaderMaterial({
-    uniforms: { coverage: { value: a * 0.01 }, cell: { value: b } },
-    vertexShader: 'void main(){gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
-    fragmentShader: `
-   uniform float coverage,cell;
-   const float d[16]=float[16](0.,8.,2.,10.,12.,4.,14.,6.,3.,11.,1.,9.,15.,7.,13.,5.);
-   void main(){
-    ivec2 ij=ivec2(mod(floor(gl_FragCoord.xy/cell),4.));
-    if((d[ij.x+4*ij.y]+.5)/16.>coverage)discard;
-    gl_FragColor=vec4(.11,.47,.86,1.);
-   }`,
-  })
-  plane(root, v(0, 0, 0.75), 5.03, 2.31, mat)
-  return Math.round(16 * a * 0.01) + ' of 16 cells survive · ' + b + ' px per cell'
-}
 function stencil({ root, a, b }: Study) {
   const x = a * 0.01,
     r = b * 0.005
@@ -224,8 +195,6 @@ export function visibility(s: Study) {
       return shared(s)
     case 200:
       return fade(s)
-    case 201:
-      return dither(s)
     default:
       return stencil(s)
   }

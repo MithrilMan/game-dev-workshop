@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A numerical depth-gap example explains the fade slider. Two slopes show how the same gap produces different visible widths and why missing depth matters.",
+      "reason": "A low orange stone looks bigger under the wide fade while the reference posts keep the same waterline. The chapter distinguishes the distance along a camera ray from vertical water depth and the fraction of a tint from its original opacity. The wading example explains when the distinction matters.",
       "version": 1,
-      "fingerprint": "351e1aa322eeb00f6fcff4c7838ea2f1bc1b676b1d94181e52b35b4b37f88311",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5031f8a14e139ab03798e10fbc2c3ebf43af83f9c18be0a295b7543479d58812",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "A fixed bracket identifies the 10 cm sample. The zero-distance bypass keeps full water color, while at 40 cm the marker reads one quarter and the shoreline visibly fades.",
+      "reason": "The vertical bracket remains 24 cm in both views. The white sight line doubles in length at the lower angle. At a 48 cm fade the caps keep 50% and 100% of the tint. Verified the labels and lines at phone size and in the enlarged view.",
       "version": 2,
-      "fingerprint": "8186b61f793c1bbf95b2d79aed20ef5b32b9ba97b9554f3aed533b33e30e15fc",
-      "reviewed": "2026-12-27"
+      "fingerprint": "489bd02d41170a7afb54d824b14ff9e8b41291185b41703e6cc3fb218d26259e",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The bright turquoise ring narrows along the contact with the rock and the deeper foreground remains dark.",
+      "reason": "On the phone the submerged slope remains visible beneath the turquoise band around the mossy rock. The opening uses this as an observation about appearance. It does not claim that the illustration was rendered with the shader.",
       "version": 1,
-      "fingerprint": "7e0a2c3d3ae6725a068abb81d0cf6e419bff7f2cccf6fbc60acdf283aea54ef4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "15bd2b5dfe3721a4a1b260fab1fb64f676c61ad2c7bda2e1b4eddbb8048299c1",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Half travel means a 20 cm fade distance, twice the marked depth gap. The predicted half contribution contrasts with the explicitly disabled fade at zero and quarter contribution at End.",
+      "reason": "At the 1 cm minimum both sight lines saturate. At 96 cm the straight and oblique views retain 25% and 50% respectively. Returning to 48 cm restores the two-to-one difference in tint, with no change in where the surface crosses the post.",
       "version": 1,
-      "fingerprint": "8fb286fcb578b0ef8392af048c1c40b689a62e7cd118c44cb860a4548d548a61",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c16634d7672d4d7a40459cf08d2894dac9ff6e187193a5d8ad826f06cf2cff1b",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's DepthFade, PixelDepth and SceneDepth sections establish which samples form the seam. Unity's URP depth reconstruction example covers normalized device depth and reversed-Z handling.",
+      "reason": "Epic describes DepthFade taking an existing opacity and a world-space fade distance at a translucent intersection. Unity shows how the camera projection affects scene depth reconstruction. This example uses a parallel camera and reports a distance along its rays.",
       "version": 1,
-      "fingerprint": "70ba23c5adb20c41a117d6604878c7bd72e358dc2ec0e1c9c31d62f3d2eb45f9",
-      "reviewed": "2026-12-27"
+      "fingerprint": "bbfaf4e3f14202baee6337ba37b1375c9c2b35dae6211a345e7e1b15e3d4ac21",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "At a 1 cm fade the spray cut sharply around the stones. Increasing fade softened contact without moving the pattern. Changing offset alone put the sheet behind or in front of both rocks. The shader uses the nearest opaque depth along parallel rays.",
+      "reason": "Sampled a post cap in the rendered WebGL image at four tilts against dry and fully tinted references. At water level 100 cm and fade 64 cm its measured fraction moved from 0.502 to 0.754 after six down arrows. The vertical gap stayed 24 cm. Checked the coplanar cap at 76 cm and low and high tides. The shader uses opaque depth and a flat water plane.",
       "version": 2,
-      "fingerprint": "ef2c05ac3f8ddf6b554925132b770129e77db2aa7f763c4b76876396c9a366b7",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1138d1a491bd739401fbdc8c9417600c50b4215e4dca845adadd1fa4f75ad73d",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "At fixed spray offset, 1 cm gave a hard circular cut on both stones. At 105 cm spray faded over a broader part of each rock. The question uses the gap along view rays.",
+      "reason": "With the level fixed at 16 cm, switching from 1 to 105 cm revealed the orange rock below the surface on the right. The reference stayed pixel-identical. Both answers distinguish seeing the submerged posts through a thin layer of water from moving the water itself.",
       "version": 1,
-      "fingerprint": "abec58aad6edd0adeac2fba783f7a07067eb3e3c138a25827021a54decd59561",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0363108e226fb93ecffd1715583f7cbd5c8a0b6f5b37e4df9464315c42e0dadc",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The caption locates the spray cut against the rocks. The longer fade reports full strength at 105 cm. Keyboard at 320 and 1440 px · Fade distance 1 cm to 140 cm, Spray offset -100 cm to 100 cm.",
+      "reason": "Used keyboard presets, level and distance sliders, camera tilt, enlargement and reset with reduced motion. The readout separates vertical and viewing distances. Restored offline article and Studio at 1500, 390 and 320 px in the light theme. The recorded pair and live sight-line drawing remain available without WebGL.",
       "version": 1,
-      "fingerprint": "ec5922e9b18deb7338a0fb80db17388415b0bb37dde126567abcff52dd243d53",
+      "fingerprint": "680c276b83b0acec0eb3ac37832fd86430bb33f1c537b0552973720b0656a645",
       "reviewed": "2026-12-30"
     }
   }

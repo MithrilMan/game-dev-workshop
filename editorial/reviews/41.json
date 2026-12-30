@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A midpoint calculation separates offset from amplitude. The seam and collision examples explain which representations must agree at the displaced boundary.",
+      "reason": "A ruler resting across the sun makes height testable. The pins show where the 160 by 160 grid reads the artist’s drawing. The letter cuts explain the neutral value, and the ball puzzle distinguishes rendering from collision.",
       "version": 1,
-      "fingerprint": "004d67b201a3061187169323604d201b1b2ed1a96c952f8c095dfc3f13109cd4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5a31b1718b4e8d3319b3b18b42fd2524ad887bd49ccb64563741c946666e3365",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Gold vertices coincide with the dashed baseline at zero. At full height both the top of the triangle strip and the outer profile rise and fall with the marked vertices.",
+      "reason": "In the enlarged cross section and the stacked phone view I followed the same crest between two pins 4 mm apart. The source ridge kept its height. At offsets 0, 1, 2, 3 and 4 mm the mesh reached 100, 50, 0, 50 and 100 percent, respectively. Reset restored the first pin.",
       "version": 2,
-      "fingerprint": "0a50e211d5ee90705173d440ff6bf1467ae361dfd6c8e981eff3aeaac98fae6d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f02df25ca395402be24248b2af7b6d3525a3a05c7506c24270397dc00fcef1cc",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Relief height changes vertex positions without changing the triangle count. The profile remains visible when tilt reaches its upper limit.",
+      "reason": "Keyboard Play tipped the tile, paused without drifting, then stopped at 89°. I could still flatten the sun at that angle, then restore it. Reloaded both the custom 0%, 71° setting and the raised preset offline in Studio and the article.",
       "version": 1,
-      "fingerprint": "e6053c3f69bdbc884f068ab7ffeea504608e647c3515d5bd11bdd75029a9432b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0aa9560b8f99b4e5c465dda686278635d57db17d586c60ed39aae28d57402d2e",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender's Displacement node explicitly distinguishes bump from physical displacement and calls out subdivision density. LearnOpenGL and GPU Gems explain the alternative of shifting lookups along a ray.",
+      "reason": "Blender defines Midlevel, Scale and the mesh density requirement. GPU Gems 2 chapter 8 explains mutual occlusion and distinguishes a ray method. LearnOpenGL demonstrates changing texture coordinates with the view direction.",
       "version": 1,
-      "fingerprint": "57060ca27eb96b93e6eb779384094fe83f60a10f064711446a74a3f86bc6c5ea",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ba855c13ac8b09587b73c6c4aaf49033df126d4c00f04bf8a725cdefb171d48c",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The mountain profile breaks the upper edge at several scales while the underside remains level at 320 px.",
+      "reason": "The existing generated mountain cutaway has distinct peaks and notches above the straight underside, including at 320 px. The pass at the end of the chapter explains why those gaps in the skyline matter.",
       "version": 1,
-      "fingerprint": "514f71e11b3345228e6e6a497f0643c39f59971932f85dbf630a61b932ef0b75",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b17d1c90807f2268a5635630388a09fcd2ba2034da3088e38a18413786a89dca",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "Unlike the flat shading studies, the bright central patch rises above the ring in the 89 degree view. At zero height the subdivided brass mesh is flat despite the white source.",
+      "reason": "The grid uses the same radial function as the grayscale source and rescales saved vertex heights. At 34° the two rings surrounded a convex sun. At 0° it filled the face and at 89° the crown cleared the ring. At 0% height the face was smooth and the turned profile collapsed to a line. No cast-shadow pass runs here.",
       "version": 2,
-      "fingerprint": "2d0b5b0b1fb1e79b84c4e74e28c99ba7bd7d383d37233f0db33e90281858bd84",
-      "reviewed": "2026-12-27"
+      "fingerprint": "60eaa098afa58a18f9b86f6719d7ce242cc727d96368d98da3b59edf99851d5a",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "At an 84 degree view the same flat edge rises into a ring and a raised flower. Both frames report 51200 triangles, so height is the changing variable.",
+      "reason": "Both setups held the tilt at 84° and the mesh at 51,200 triangles. The metal went from a straight strip to a hump standing above both rings while the picture stayed still. Tried both answers on the scratch. Only a sample in the groove can pick up the cut.",
       "version": 1,
-      "fingerprint": "6611e81a9c870ad8ed75c6ba229a0ccb5d186165d4846e4499e01b5275b09297",
-      "reviewed": "2026-12-29"
+      "fingerprint": "b7bc94e0ece790ac2adee2d96fc09d573361082a4aca226304db5b05eeacd7a3",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The grazing-view description locates the raised ridge. The output identifies actual vertex displacement on 51,200 triangles. Keyboard at 320 and 1440 px · Relief height 0% to 100%, View tilt 0° to 89°.",
+      "reason": "Checked expansion, Escape, theme change, both range controls and saved diagram at 2 mm. Restored the article and Studio at 320, 390 and 1500 px offline. Disabling WebGL showed the recorded ring and crown and left the ridge exercise usable.",
       "version": 1,
-      "fingerprint": "da6e6e627ec0822f729a84846c48bc495be3f3b255edcf3b0c64c243429cbf52",
+      "fingerprint": "b876ca7502bc523419a8c6cfc7d9e37e09527b5c85064d3f1c12dd2b4e7d2c6b",
       "reviewed": "2026-12-30"
     }
   }

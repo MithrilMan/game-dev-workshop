@@ -806,27 +806,40 @@ export const terrainPlates: Plates = {
     'Scuff roughness',
   ),
   92: pic(
-    'Hard water edge',
-    'Soft intersection',
-    'At the shoreline the depth gap is zero. The marked column has a 10 cm gap. Increase the fade distance to 20 cm and that column contributes half the water color. At zero distance this model skips the fade.',
-    (b, p) => {
-      const dist = b ? Math.round(40 * p) : 0
-      const opacity = (gap: number) => (dist ? Math.min(1, gap / dist) : 1)
+    'Looking straight down',
+    'Looking across the water',
+    'The post top is 24 cm underwater in both drawings. Follow the white line from the surface to the wood. Move Fade distance to 48 cm. Which view keeps more of the water tint?',
+    (oblique, p) => {
+      const gap = oblique ? 48 : 24,
+        distance = Math.max(1, Math.round(96 * p)),
+        weight = Math.min(1, gap / distance)
+      const x = oblique ? 142 - 45 * Math.sqrt(3) : 142
       return (
-        solid('M13 21L225 114H13Z', '#535f88') +
-        loop(140, (i) => alpha(opacity((i * 40) / 139), rect(85 + i, 53, 1.1, (61 * i) / 139, C, 0))) +
-        line(85, 53, 225, 53, C, 1.5) +
-        line(120, 52, 120, 68, W, 2) +
-        line(115, 52, 125, 52, W, 1.4) +
-        line(115, 68, 125, 68, W, 1.4) +
-        arrow(151, 33, 125, 52, W, 1.4) +
-        text(172, 29, '10 cm', W, 11) +
-        text(55, 97, 'Rock', W, 11) +
-        text(120, 133, 'Water at marker · ' + Math.round(100 * opacity(10)) + '%', C, 10)
+        rect(0, 0, 240, 116, '#202d4d') +
+        rect(0, 34, 240, 80, '#185071') +
+        line(0, 34, 240, 34, C, 2) +
+        text(200, 24, 'Surface', C, 11) +
+        line(x, 34, 142, 79, W, 2.4) +
+        dot(x, 34, 3, W) +
+        dot(142, 79, 3, W) +
+        line(x, 34, x - (142 - x) * 0.48, 12, S, 1.4) +
+        line(203, 35, 203, 79, O, 1.5) +
+        line(197, 35, 209, 35, O) +
+        line(197, 79, 209, 79, O) +
+        text(204, 91, '24 cm', O, 11) +
+        rect(114, 79, 56, 35, '#82442b') +
+        rect(114, 79, 56, 10, '#ffc365') +
+        alpha(0.86 * weight, rect(114, 79, 56, 10, '#1dbcd7')) +
+        text(142, 104, 'Post', W, 11) +
+        text(50, 66, gap + ' cm', W, 13) +
+        arrow(76, 62, (x + 142) / 2 - 3, 56, W, 1.2) +
+        rect(0, 114, 240, 26, B, 0) +
+        text(120, 132, Math.round(weight * 100) + '% of tint kept', W, 13)
       )
     },
     'Fade distance',
-    (p) => Math.round(40 * p) + ' cm',
+    (p) => Math.max(1, Math.round(p * 96)) + ' cm',
+    50,
   ),
   93: pic(
     'Red and green channels',
@@ -920,30 +933,38 @@ export const terrainPlates: Plates = {
     'Pan',
   ),
   97: pic(
-    'Broad slopes',
-    'Added microstructure',
-    'Each turquoise arrow starts on the same broad wave. The gold lines preserve the original normals for comparison. Add fine detail and watch the arrows tilt locally without moving their bases.',
-    (b, p) => {
-      const curve = (u: number) => 84 + 14 * sin(u * 0.057)
+    'The broad wave',
+    'With one small ripple',
+    'Follow a ray of sunlight as it bounces off the white dot. The blue arrow is the normal used for lighting. Tilt it a few degrees and watch where the gold ray goes relative to the eye.',
+    (detail, p) => {
+      const tilt = detail ? Math.round(15 * p) : 0
+      const t = (tilt * pi) / 180
+      const r = Math.atan2(82, 64) + 2 * t
+      const hit = 96 - 82 / Math.tan(r)
       return (
-        plot(101, (i) => [20 + i * 2, curve(i * 2)], S, 2) +
-        loop(14, (i) => {
-          const u = i * 15,
-            x = 20 + u,
-            y = curve(u)
-          const base = Math.atan(14 * 0.057 * cos(u * 0.057))
-          const t = base + (b ? p * 0.46 * sin(2.4 * i) : 0)
-          return (
-            line(x, y, x + 25 * sin(base), y - 25 * cos(base), O, 1.8) +
-            arrow(x, y, x + 19 * sin(t), y - 19 * cos(t), C, 1.8) +
-            dot(x, y, 1.65, W)
-          )
-        }) +
-        text(120, 16, b ? 'Fine tilt over the base' : 'Base normals', W, 10) +
-        text(120, 126, 'Same surface profile', W, 10)
+        solid('M0 113 Q85 96 120 96 T240 113 V140 H0Z', '#193c5f') +
+        path('M0 113 Q85 96 120 96 T240 113', '#72bcca', 2) +
+        line(120, 96, 120, 31, S, 1.4) +
+        text(38, 15, 'Sun', O) +
+        text(202, 15, 'Eye', W) +
+        dot(38, 32, 12, '#713c22') +
+        dot(38, 32, 9, O) +
+        path('M188 32Q202 15 216 32Q202 49 188 32Z', W, 1.5, W) +
+        dot(202, 32, 6, B) +
+        text(120, 15, 'Normal', C) +
+        arrow(120, 96, 120 + 66 * sin(t), 96 - 66 * cos(t), C, 2.4) +
+        arrow(38, 32, 100, 96 - (64 * 20) / 82, O, 2) +
+        line(100, 96 - (64 * 20) / 82, 120, 96, O, 2) +
+        arrow(120, 96, 177, 96 - 57 / Math.tan(r), O, 2) +
+        line(177, 96 - 57 / Math.tan(r), 202, hit, O, 2) +
+        dot(202, hit, 2.6, O) +
+        dot(120, 96, 3.8, W) +
+        text(120, 125, tilt ? 'Ray turns by ' + tilt * 2 + '°' : 'Ray reaches the eye', W, 12)
       )
     },
-    'Detail',
+    'Normal tilt',
+    (p) => Math.round(p * 15) + '°',
+    68,
   ),
   98: pic(
     'Capture time',

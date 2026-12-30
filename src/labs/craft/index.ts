@@ -128,10 +128,10 @@ export const lessons: Record<number, Lesson> = {
     'Below each wall is a magnified slice through the gold marker. The left lookup goes straight down. The right shader steps along the view ray and interpolates between samples at the first crossing. Only texture coordinates shift.',
   ),
   44: lab(
-    percent('Thread contrast', 72),
-    ['Weave repeats', 4, 40, 19, ''],
-    'Follow the broad diamond motif under the thread pattern. The weave can change density without resizing the dye pattern.',
-    'A fine crossed thread function modulates a lower-frequency cloth pattern. At small scales the display may undersample it.',
+    percent('Thread contrast', 94),
+    ['Weave repeats', 4, 40, 10, ''],
+    'Look inside the gold disk. Reduce Weave repeats to four to see the strands cross. Now turn Thread contrast down to zero. Can you tell the banners apart?',
+    'Both banners use one print and the same folds. The right one also samples a repeating 64 × 64 grayscale texture. The shader multiplies the print by a brightness value at each crossing. The graphics card filters the weave with mipmaps as it gets smaller. The fibers have no physical thickness.',
   ),
   45: lab(
     ['Blend exponent', 1, 16, 5, ''],

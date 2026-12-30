@@ -184,37 +184,57 @@ export const lighting: Plates = {
     'Rim strength',
   ),
   117: pic(
-    'Facing the beam',
-    'Tilted card',
-    'All rays are parallel. Rotate the card and count the amber rays that still hit it. The cyan arrow is the surface normal. The percentage uses the cosine of the angle, independent of how many rays are drawn.',
-    (b, p) => {
-      const angle = b ? Math.round(p * 85) : 0,
-        t = (angle * pi) / 180,
-        half = 46 * cos(t)
+    'Card facing the light',
+    'The same card tilted',
+    'Look down the beam. The gold strip across the top shows how wide the card looks to the light. The blue arrow points straight out from the card. Turn it to 60° and compare the two strips.',
+    (tilted, p) => {
+      const angle = tilted ? Math.round(85 * p) : 0
+      const t = (angle * pi) / 180
+      const half = 43 * cos(t)
+      const drop = 43 * sin(t)
+      const power = Math.round(100 * cos(t))
       return (
-        rect(66, 13, 108, 6, O) +
+        rect(66, 8, 108, 8, D, 2) +
+        rect(120 - half, 8, 2 * half, 8, O, 1) +
+        alpha(
+          0.16,
+          solid(
+            'M' +
+              (120 - half) +
+              ' 16h' +
+              2 * half +
+              'V' +
+              (66 + drop) +
+              ' L' +
+              (120 - half) +
+              ' ' +
+              (66 - drop) +
+              'Z',
+            O,
+          ),
+        ) +
         loop(13, (i) => {
-          const delta = (i - 6) * 8
-          const hit = Math.abs(delta) <= half
-          return hit
-            ? arrow(120 + delta, 20, 120 + delta, 74 + delta * Math.tan(t), O, 1.4)
-            : alpha(0.35, line(120 + delta, 20, 120 + delta, 121, S, 1))
+          const dx = (i - 6) * 8
+          return Math.abs(dx) <= half
+            ? arrow(120 + dx, 18, 120 + dx, 66 + dx * Math.tan(t), O, 1.4)
+            : line(120 + dx, 19, 120 + dx, 110, S, 0.85)
         }) +
         group(
           120,
-          74,
-          rect(-46, -2, 92, 7, color(0.15 + 0.85 * cos(t)), 1) +
-            line(-46, -2, 46, -2, S, 1) +
-            arrow(0, -2, 0, -38, C, 3),
+          66,
+          rect(-43, 0, 86, 6, color(0.25 + 0.7 * cos(t)), 1) +
+            line(-43, 0, 43, 0, W, 2) +
+            arrow(0, 0, 0, -34, C, 2.6),
           1,
           angle,
         ) +
-        text(32, 45, angle + '°', W, 13) +
-        text(191, 133, Math.round(cos(t) * 100) + '% direct', O, 10)
+        text(32, 61, angle + '°', W, 14) +
+        text(120, 130, power + '% of the face-on amount', O, 12)
       )
     },
     'Surface angle',
     (p) => Math.round(85 * p) + '°',
+    71,
   ),
   118: pic(
     'Direct path',
@@ -658,39 +678,46 @@ export const lighting: Plates = {
     (p) => Math.round(17 + 79 * p) + ' px',
   ),
   137: pic(
-    '1 · Measure clearance',
-    '2 · Test a sky cone',
-    'Extend the roof. The cyan circle reaches the nearest surface from the white dot. When that clearance is smaller than the cone radius, part of the sky is blocked even if the center line is clear. A full estimate samples multiple heights and cones.',
+    'Distance to the roof',
+    'One test for the sky above',
+    'The white dot sits level with the underside of the roof. Compare the space around it with the circle a growing cone needs at that height. When does the roof touch the circle? When does it reach the dot?',
     (test, p) => {
-      const edge = 44 + 137 * p
-      const x = 150,
-        y = 62,
-        radius = 35
-      const dx = Math.max(0, x - edge),
-        gap = Math.hypot(dx, y - 34)
-      const blocked = gap < radius
-      const c = blocked ? O : C
+      const width = 135 + Math.round(100 * p)
+      const gap = Math.max(0, 190 - width)
+      const s = 0.52,
+        x = 92,
+        y = 116 - 155 * s
+      const edge = x + (190 - width) * s
+      const r = 49.6 * s
+      const tint = gap < 49.6 ? O : C
       return (
         floor +
-        rect(26, 22, 12, 94, S, 0) +
-        rect(26, 20, edge - 26, 14, V, 0) +
+        rect(x + 190 * s, y, 16, 116 - y, S, 0) +
+        rect(edge, y - 15, x + 190 * s + 16 - edge, 15, V, 0) +
+        line(x, 116, x, y, W, 1.5) +
         (test
-          ? solid('M150 116L115 62H185Z', blocked ? '#ffb25b24' : '#4be3cf20') +
-            path('M115 62L150 116L185 62', c, 1.5) +
-            line(x, 116, x, edge >= x ? 34 : 12, W, 1.2) +
-            dot(x, y, radius, c, 2) +
-            line(x, y, x + radius, y, c, 2) +
-            text(73, 67, 'Radius 35', c, 11) +
-            text(142, 134, blocked ? 'Sample overlaps roof' : 'Sample clears roof', c, 11)
-          : dot(x, y, Math.min(gap, 116 - y), C, 1.8) +
-            line(x, y, gap > 116 - y ? x : x - dx, gap > 116 - y ? 116 : 34, C, 2) +
-            text(73, 90, 'Gap ' + Math.round(Math.min(gap, 116 - y)), C, 11) +
-            text(126, 134, 'Nearest surface', C, 11)) +
-        dot(x, y, 3.8, W)
+          ? solid('M' + x + ' 116L' + (x - r) + ' ' + y + 'h' + 2 * r + 'Z', '#7af4ff32') +
+            path('M' + (x - r) + ' ' + y + 'L' + x + ' 116L' + (x + r) + ' ' + y, tint, 1.6) +
+            dot(x, y, r, tint, 2.1) +
+            line(x, y, x + r, y, tint, 1.9) +
+            text(153, 64, '49.6 cm', tint, 12) +
+            text(
+              120,
+              134,
+              !gap ? 'Roof at dot' : gap < 49.6 ? 'Circle overlaps roof' : 'Circle fits',
+              tint,
+              13,
+            )
+          : (gap ? dot(x, y, gap * s, C, 1.9) + line(x, y, edge, y, C, 2) + dot(edge, y, 3.2, C) : '') +
+            text(144, 83, '155 cm', W, 12) +
+            text(120, 134, 'Gap · ' + gap + ' cm', C, 13)) +
+        dot(x, y, 4.2, W) +
+        oval(x, 115, 10, 3.4, O, 2)
       )
     },
-    'Roof reach',
-    (p) => Math.round(18 + 137 * p) + ' px',
+    'Overhang width',
+    (p) => 135 + Math.round(100 * p) + ' cm',
+    30,
   ),
   138: skyDirection,
   139: pic(
@@ -873,44 +900,44 @@ export const lighting: Plates = {
     83,
   ),
   144: pic(
-    'From surface to lamp',
-    'Step through empty space',
-    'Start at the white point. The radius of each circle is a safe step toward the lamp. Lift the block. The trace first hits it, then squeezes through a gap, then takes longer steps. This tests a single light direction.',
-    (b, p) => {
-      const gap = 4 * Math.round(-3 + 10 * p)
-      const start = 69,
-        target = 202,
-        edge = 121,
-        end = 173
-      let out = rect(edge, 14, end - edge, 56 - gap, V, 0)
-      let x = start,
-        steps = 0
-      while (x < target) {
-        const clearance = Math.hypot(Math.max(0, edge - x, x - end), Math.max(0, gap))
-        if (clearance === 0) break
-        const next = Math.min(target, x + clearance)
-        if (b) out += dot(x, 70, clearance, C, 1) + arrow(x, 70, next, 70, C, 1.8) + dot(x, 70, 2, W)
-        x = next
-        steps++
-      }
-      const clear = x === target
-      if (!b) out += line(start, 70, x, 70, clear ? C : O, 2.5)
+    'Find the nearest surface',
+    'Move toward the lamp',
+    'The white dot is where the next step starts. The circle just touches the block. The arrow shows how far you can travel toward the lamp without crossing a surface. Follow the dot through the gap.',
+    (advance, p) => {
+      const step = Math.round(8 * p)
+      const clearance = (x: number) => Math.hypot(Math.max(108 - x, 0, x - 156), 10)
+      const steps = [60]
+      for (let i = 0; i < step; i++) steps.push(steps[i] + clearance(steps[i]))
+      const x = steps[step],
+        radius = clearance(x),
+        to = Math.min(x + radius, 212)
+      const nearest = Math.max(108, Math.min(x, 156))
       return (
-        out +
-        dot(start, 70, 3, W) +
-        lamp(target, 70, 5) +
-        (clear ? '' : dot(edge, 70, 4, O)) +
+        rect(108, 9, 48, 50, V, 0) +
+        text(132, 38, 'Block', B, 12) +
+        line(60, 69, 212, 69, S, 1.3) +
+        line(60, 69, x, 69, C, 2) +
+        loop(step, (i) => dot(steps[i], 69, 2.4, C)) +
+        dot(x, 69, radius, C, 1.7) +
+        lamp(212, 69, 6) +
+        (advance
+          ? arrow(x, 69, to, 69, O, 2.8)
+          : line(x, 69, nearest, 59, O, 2.6) + dot(nearest, 59, 3.2, O)) +
+        dot(x, 69, 3.3, W) +
         text(
           120,
-          136,
-          b ? steps + (steps === 1 ? ' step' : ' steps') : clear ? 'Lamp visible' : 'Lamp blocked',
-          clear ? C : O,
-          11,
+          134,
+          advance
+            ? (to === 212 ? 'Lamp reached · ' : 'Step · ') + Math.round(to - x) + ' cm'
+            : 'Nearest · ' + Math.round(radius) + ' cm',
+          W,
+          13,
         )
       )
     },
-    'Clearance',
-    (p) => (Math.round(-3 + 10 * p) <= 0 ? 'Blocked' : 4 * Math.round(-3 + 10 * p) + ' px'),
+    'Follow the trace',
+    (p) => 'Step ' + (1 + Math.round(p * 8)) + ' of 9',
+    0,
   ),
   145: pic(
     'Light reaching the dot',
