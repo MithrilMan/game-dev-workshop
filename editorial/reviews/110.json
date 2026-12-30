@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "Concentric fronts expand around the buoy against the attenuated channel. Removal preserves broad ocean waves and deletes only the local disturbance. Brightness changes without additional displacement.",
+      "reason": "With absorption retained, stage 8 adds bright concentric bands around the buoy. Removal keeps the moving skiff and glint but clears the bands. The rings modulate surface color without moving vertices.",
       "version": 1,
-      "fingerprint": "29da09ac359584c8a8f0253a724ccff1d8aad6e4f7c26cb5c638e85cf287a55b",
-      "reviewed": "2026-12-28"
+      "fingerprint": "29a1e17f19c614ce689aa4b124c2bd2747a7f11a6c8f75032814d4765997681e",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

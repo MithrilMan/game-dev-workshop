@@ -32,6 +32,17 @@ export function launch() {
     }
     m.face(c, rib(0, lo, -1), rib(0, lo, 1), rib(0, hi, 1), rib(0, hi, -1))
   }
+  for (const s of [-1, 1]) {
+    for (let j = 0; j < 6; j++) {
+      const x = s * (0.11 + 0.19 * j)
+      m.box(x, 1.1, 0.571, 0.135, 0.041, 0.039, 0xf3b568)
+      m.pole(s * 0.68, 1.93, -1.03 + j * 0.31, 0.098, 0.021, cream)
+    }
+    m.box(s * 0.68, 2.035, -0.25, 0.04, 0.034, 1.67, iron)
+    m.box(s * 0.312, 1.52, 0.555, 0.025, 0.46, 0.017, timber)
+    m.box(s * 0.312, 1.59, 0.555, 0.534, 0.03, 0.017, timber)
+    m.tube([s * 0.62, 1.94, 0.49], [0.22, 2.73, -0.53], 0.012, iron, 0.012, 4)
+  }
   m.box(0, 1.04, -0.29, 1.33, 0.58, 1.67, 0x378a97)
   m.box(0, 1.5, -0.29, 1.27, 0.55, 1.59, 0x214061)
   for (const s of [-1, 1]) {
@@ -117,6 +128,33 @@ function house(m: Batch, side: number, z: number, h: number, tint: number) {
   m.box(x, h + 3, z, 0.22, 0.21, 6.45, iron)
   m.box(x, h + 2.7, z - 1.6, 0.57, 1.65, 0.58, timber)
   const front = x - side * 2.74
+  for (let j = 0; j < Math.floor(h / 0.28); j++) m.box(front, 1.1 + j * 0.28, z, 0.064, 0.036, d, 0x542a3f)
+  for (const s of [-1, 1]) {
+    m.tube(
+      [front - side * 0.21, 3.54, z + s * 2.39],
+      [front - side * 1.12, 3.26, z + s * 2.39],
+      0.051,
+      timber,
+    )
+    m.box(front - side * 0.16, h + 0.89, z + s * 1.45, 0.68, 0.097, 2.32, iron)
+  }
+  const bay = Math.round((4 - z) / 6.45) + (side > 0 ? 1 : 0)
+  if (bay % 3 !== 0) {
+    m.tag = bay % 3
+    m.box(front - side * 0.22, 2.24, z, 0.021, 2.32, 4.99, iron)
+    m.tag = 0
+    for (const end of [-1, 1]) {
+      const zz = z + end * 2.39
+      m.pole(front - side * 0.29, 1, zz, 2.6, 0.096, timber)
+      for (let j = 0; j < 3; j++)
+        m.box(front - side * 0.62, 1.22 + 0.33 * j, zz, 0.42, 0.3, 0.43, j === 1 ? 0x9d5433 : 0x684039)
+    }
+  }
+  if (h > 4 && bay % 3 !== 1) {
+    m.box(front - side * 0.66, 4.87, z, 1.21, 0.114, 4.12, timber)
+    m.box(front - side * 1.22, 5.51, z, 0.082, 0.08, 4.12, red)
+    for (let j = -7; j <= 7; j++) m.box(front - side * 1.22, 5.19, z + j * 0.28, 0.042, 0.64, 0.04, timber)
+  }
   for (let j = 0; j < Math.floor(h / 2.5); j++) {
     const y = 2.26 + 2.5 * j
     m.box(front, y - 1.05, z, 0.2, 0.17, d, timber)
@@ -130,7 +168,12 @@ function house(m: Batch, side: number, z: number, h: number, tint: number) {
     for (const s of [-1, 1]) m.box(x + s * 1.25, y, z + 2.67, 1.05, 1.21, 0.08, '*ec884d')
   }
   for (const s of [-1, 1]) m.box(front, 1 + h / 2, z + s * 2.5, 0.22, h, 0.22, timber)
-  m.box(front - side * 0.58, 3.61, z, 1.36, 0.15, d, 0xb7383a)
+  if (bay % 3 === 2) {
+    for (let i = 0; i < 16; i++) {
+      const u = z - 2.49 + 0.332 * i
+      m.tube([front, 3.75, u], [front - side * 1.32, 3.49, u], 0.17, i % 2 ? 0xf69956 : 0xbe2839, 0.17, 8)
+    }
+  } else m.box(front - side * 0.58, 3.61, z, 1.36, 0.15, d, bay % 3 ? 0x206764 : 0xb7383a)
   for (const s of [-1, 1]) m.lamp(front - side * 1.1, 3.17, z + s * 1.75, 0.28)
 }
 
@@ -207,6 +250,37 @@ export function port() {
       }
     }
   }
+  for (const z of [-3, -17, -36]) {
+    const high = (x: number) => 5.74 + 0.034 * x * x
+    for (let j = -13; j < 13; j++) {
+      const x = j * 0.53
+      m.tube([x, high(x), z], [x + 0.53, high(x + 0.53), z], 0.019, iron, 0.019, 4)
+      if (j % 4 === 0) {
+        m.pole(x, high(x) - 0.27, z, 0.27, 0.012, timber)
+        m.lamp(x, high(x) - 0.41, z, 0.183)
+      } else
+        m.face(
+          j % 2 ? 0xa82a44 : 0xe98b39,
+          [x, high(x), z],
+          [x + 0.26, high(x) - 0.52, z + 0.087],
+          [x + 0.46, high(x + 0.46), z],
+        )
+    }
+    for (const s of [-1, 1]) m.pole(s * 6.92, 1, z, 6.52, 0.066, timber)
+  }
+  // Candle floats use one rigid offset per hull, including the reflected pass.
+  for (let i = 0; i < 38; i++) {
+    const side = i % 2 ? 1 : -1
+    const x = side * (1.64 + 0.96 * (0.5 + 0.5 * Math.sin(i * 18.7))),
+      z = 2 - i * 1.08
+    m.tag = 10 + i
+    m.pole(x, 0.016, z, 0.068, 0.21, timber, 0.26, 6)
+    m.pole(x, 0.083, z, 0.015, 0.26, cream, 0.26, 6)
+    m.lamp(x, 0.256, z, 0.148)
+    m.pole(x, 0.422, z, 0.025, 0.165, red, 0.119, 6)
+    m.pole(x, 0.446, z, 0.037, 0.055, cream, 0, 6)
+  }
+  m.tag = 0
   tower(m, -3, -53)
   for (let j = 0; j < 3; j++)
     for (let i = -14; i <= 14; i++) {

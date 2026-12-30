@@ -79,7 +79,7 @@ for (const path of [...routes, '/404/']) {
         (path === home
           ? '/art/observatory.webp">'
           : evolution
-            ? (place ? place.frame(place.layers.length).slice(prefix.length) : '/harbor/12.webp') + '">'
+            ? (place ? place.poster.slice(prefix.length) : '/scenes/harbor-cover.webp') + '">'
             : learning?.course
               ? '/studies/' + learning.course.image + '.webp">'
               : item?.study

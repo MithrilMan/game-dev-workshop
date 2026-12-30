@@ -41,7 +41,7 @@
       "status": "deferred",
       "reason": "Keyboard input reached 0.05–2 m and 4–32 samples at both widths. The second setup restored the occlusion mask offline. Nonvisual feedback about the location of darkening still needs review.",
       "version": 1,
-      "fingerprint": "0e78bed1d0e6142290af03c475646aa6de727acac8c8ba50f3db70cb7c0caeab",
+      "fingerprint": "0ce2b11c53353feab06ebc77c6f66f8e5da4225b6e1c138beabde0c88cbe33ee",
       "reviewed": "2026-12-29"
     },
     "engine": {
@@ -53,10 +53,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "The base pair shows a dark seam around the bottom step and column feet. Removal lifts those seams under unchanged direct light. Known distances stand in for visibility samples.",
+      "reason": "Stage 6 darkens the contact line on the patterned pavement below the lowest step and at the column feet. Removal lifts these seams without erasing projected shadows. Distances approximate occlusion.",
       "version": 1,
-      "fingerprint": "e4031d6b07654c4686b8e642a2a3fd4c6cceebba22729766b7c0d9bbfba9e47c",
-      "reviewed": "2026-12-28"
+      "fingerprint": "3fedd06d52a00c3c99973a301c822f47d95dae3255ec8b9f1a4b9a816dedf67f",
+      "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",

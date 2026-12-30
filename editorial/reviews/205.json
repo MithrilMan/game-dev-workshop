@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "With the base alone as reference, the striped lighthouse fades much more than the nearest piles. The same separation appears in stage 3. Removal hardens the whole distant bank. The distance blend only approximates scattering.",
+      "reason": "Stage 3 softens the far lighthouse and roof silhouettes without blurring the nearer striped awning. Removal makes distant facades distinct again. Air color uses distance alone.",
       "version": 1,
-      "fingerprint": "654d482b8eed6ff68077d534eb6f9730a0f38517740e344e67b7d2b252b96704",
-      "reviewed": "2026-12-28"
+      "fingerprint": "4e1a46e3a447cab22040fe74d92facf41a0e1dcc04626ce7b55c7b2982e3df31",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

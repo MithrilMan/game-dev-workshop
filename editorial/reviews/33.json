@@ -41,7 +41,7 @@
       "status": "deferred",
       "reason": "Both widths supported keyboard adjustment of metal weight, roughness and panels. The second setup reported room light plus emission. Spoken comparison of the dark guard and self-lit gem remains unchecked.",
       "version": 1,
-      "fingerprint": "01148a91e901fcac28211c0cd3878feec6861e39b77278602302791213513474",
+      "fingerprint": "2908475ef6a387a2dd315bb8a90a3a37e3c5e5ff0548787ca297683e2a809d10",
       "reviewed": "2026-12-29"
     },
     "engine": {
@@ -53,10 +53,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "At fixed albedo, metalness and roughness the highlight on the relic gains a bright core and stone response changes. Removing the GGX terms restores a power lobe. The surrounding light is still stylized.",
+      "reason": "With color, metal and roughness fixed, stage 5 concentrates the bright spot high on the orb. Removing GGX keeps the city in place but changes that lobe. The environment is stylized.",
       "version": 1,
-      "fingerprint": "e4031d6b07654c4686b8e642a2a3fd4c6cceebba22729766b7c0d9bbfba9e47c",
-      "reviewed": "2026-12-28"
+      "fingerprint": "3fedd06d52a00c3c99973a301c822f47d95dae3255ec8b9f1a4b9a816dedf67f",
+      "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",

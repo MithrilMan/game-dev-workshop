@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "The beam reference gains an expanding light band centered on the moving strike. Removing the ring preserves the fixed scorch. Floor color changes without an impulse simulation.",
+      "reason": "With the beam active in stage 6, a bright ring travels over the dark rock. Removing the ring preserves the broken orange scar near the pedestal. It changes surface color, not geometry.",
       "version": 1,
-      "fingerprint": "dbef547b30ce2380ec254d5b654f026210f965c92c673e4552ab983673da79af",
-      "reviewed": "2026-12-28"
+      "fingerprint": "cfcb00ed739682f55f523a2dce0d7c8aaf270d09959fb3b9ac4f83e70cc54161",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

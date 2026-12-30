@@ -39,10 +39,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "Colored fringes are easiest to see on the nearest signs. Removing them restores channel alignment even with curvature enabled. The effect offsets only red and blue.",
+      "reason": "Stage 8 separates colors along the outer sign borders. Removing it preserves curvature but reduces the fringes. The filter shifts red and blue relative to green.",
       "version": 1,
-      "fingerprint": "5959620a4820c2a55cc00aff19c298ee31ce4331a37a04e13f1c80060ba771ea",
-      "reviewed": "2026-12-28"
+      "fingerprint": "52e16870cb575cb538df8c4eda068576aebcf61a27544d451a91e817a892a342",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

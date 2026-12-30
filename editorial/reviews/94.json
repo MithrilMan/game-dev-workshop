@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "Stage 7 breaks up the reflected windows. With sky, emission and mirror fixed the long reflections turn into strips. Removal restores mirror edges under the boat while foam remains. The water mesh stays flat.",
+      "reason": "With sky, emission and planar reflection retained, stage 7 breaks reflected lights into small bright fragments below the floating lamps. Removal restores smoother images of the buildings. The surface silhouette stays level.",
       "version": 1,
-      "fingerprint": "654d482b8eed6ff68077d534eb6f9730a0f38517740e344e67b7d2b252b96704",
-      "reviewed": "2026-12-28"
+      "fingerprint": "4e1a46e3a447cab22040fe74d92facf41a0e1dcc04626ce7b55c7b2982e3df31",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

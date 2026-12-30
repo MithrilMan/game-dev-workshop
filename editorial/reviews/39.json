@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "Stone shafts and steps acquire small directional flecks in the base comparison. Their outlines do not move. Removing this synthetic local normal map smooths the columns.",
+      "reason": "Stage 2 roughens the column shafts without moving the outline or bases. Removing it smooths those facets while the floor inlay remains. Synthetic tangent normals only perturb shading.",
       "version": 1,
-      "fingerprint": "e4031d6b07654c4686b8e642a2a3fd4c6cceebba22729766b7c0d9bbfba9e47c",
-      "reviewed": "2026-12-28"
+      "fingerprint": "3fedd06d52a00c3c99973a301c822f47d95dae3255ec8b9f1a4b9a816dedf67f",
+      "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",

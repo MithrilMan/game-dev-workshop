@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "With waves and absorption enabled, a broken pale fringe traces the islands. Removing it exposes a harder border. Water depth controls foam coverage without breaking wave simulation.",
+      "reason": "With waves and absorption, stage 7 adds white edging around the landing and the beach stones. Removal clears the fringe but preserves circular buoy accents. Depth gates a noisy foam mask.",
       "version": 1,
-      "fingerprint": "29da09ac359584c8a8f0253a724ccff1d8aad6e4f7c26cb5c638e85cf287a55b",
-      "reviewed": "2026-12-28"
+      "fingerprint": "29a1e17f19c614ce689aa4b124c2bd2747a7f11a6c8f75032814d4765997681e",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

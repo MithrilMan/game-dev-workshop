@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "Base to stage 1 turns the sky coral and cools the eaves. Isolation needs only the base. Removing the fill restores a pale sky and browner buildings even with the sun on. This is directional hemisphere fill without probe capture.",
+      "reason": "The first reveal cools the sides of the launch, darkens the shop fronts and lights the horizon coral. The boat and floats keep moving through the wipe. Removal leaves the direct sun. The ambient term is a hemisphere gradient.",
       "version": 1,
-      "fingerprint": "654d482b8eed6ff68077d534eb6f9730a0f38517740e344e67b7d2b252b96704",
-      "reviewed": "2026-12-28"
+      "fingerprint": "4e1a46e3a447cab22040fe74d92facf41a0e1dcc04626ce7b55c7b2982e3df31",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

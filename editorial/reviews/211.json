@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "In the base pair individual flecks cross the boat and dark houses. Stage 9 adds the same scattered points. Removing them leaves the fixed lanterns in place. The additive points use depth testing and do not light the docks.",
+      "reason": "Stage 9 adds sparse bright points in front of the wooden docks. Removing them leaves lamps attached to the shopfronts. The depth-tested points cast no light.",
       "version": 1,
-      "fingerprint": "654d482b8eed6ff68077d534eb6f9730a0f38517740e344e67b7d2b252b96704",
-      "reviewed": "2026-12-28"
+      "fingerprint": "4e1a46e3a447cab22040fe74d92facf41a0e1dcc04626ce7b55c7b2982e3df31",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

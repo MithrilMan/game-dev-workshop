@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "With emission kept on both sides, light extends beyond the cabin window edges in isolation. Stage 10 spreads the bright sky and lamps. Removing the halo keeps bright rectangles with sharper edges. This is a reduced resolution display-space blur.",
+      "reason": "With emission held, stage 10 spreads bright cabin panes and candle floats into the darker surround. Removal keeps the small emissive shapes with tighter boundaries. The blur is a reduced-resolution approximation.",
       "version": 1,
-      "fingerprint": "654d482b8eed6ff68077d534eb6f9730a0f38517740e344e67b7d2b252b96704",
-      "reviewed": "2026-12-28"
+      "fingerprint": "4e1a46e3a447cab22040fe74d92facf41a0e1dcc04626ce7b55c7b2982e3df31",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

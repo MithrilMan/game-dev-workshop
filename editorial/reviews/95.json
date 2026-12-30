@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "Above the patterned sand with waves enabled, the submerged part of the buoy and sand ridges bend while palm trunks stay fixed. Removing refraction restores direct lookups. The dry scene supplies only one depth layer.",
+      "reason": "With bottom bands and waves, stage 3 bends the submerged buoy stem relative to its upper red casing. Removal keeps moving highlights but straightens the submerged view. One depth layer supplies the bed.",
       "version": 1,
-      "fingerprint": "29da09ac359584c8a8f0253a724ccff1d8aad6e4f7c26cb5c638e85cf287a55b",
-      "reviewed": "2026-12-28"
+      "fingerprint": "29a1e17f19c614ce689aa4b124c2bd2747a7f11a6c8f75032814d4765997681e",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

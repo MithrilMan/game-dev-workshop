@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "Broad yellow patches cross the ground and rocks in stage two and the base comparison. Removing them restores flatter green banks. Tint changes without changing the plants.",
+      "reason": "Stage 2 warms patches of stepping stones and plants together. Removal evens the green along the trail while the portal picture stays fixed. The variation is a low frequency tint.",
       "version": 1,
-      "fingerprint": "fa4e03c090f09134f75f27ccb95a4af8b37e7630b2aeb49a01bd3ca79afc7e0b",
-      "reviewed": "2026-12-28"
+      "fingerprint": "d2945960324b72af99c7619c48470815711646ffcd5651ba34c520d28c79fc30",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

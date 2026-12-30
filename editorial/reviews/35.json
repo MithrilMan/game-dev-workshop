@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "Gray cloth and a gray sphere turn red and gold under the same key. Removing base color preserves reflections in the complete stack. The colors are authored constants.",
+      "reason": "Stage 1 reveals the patterned red hangings, striped step edges and marble compass on the floor. Removing albedo drops those surface colors but preserves the distant city and lighting. This is a lit comparison.",
       "version": 1,
-      "fingerprint": "e4031d6b07654c4686b8e642a2a3fd4c6cceebba22729766b7c0d9bbfba9e47c",
-      "reviewed": "2026-12-28"
+      "fingerprint": "3fedd06d52a00c3c99973a301c822f47d95dae3255ec8b9f1a4b9a816dedf67f",
+      "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",

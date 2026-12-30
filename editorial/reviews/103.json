@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "With sand bands held constant, the channel turns dark blue faster than the shallow sand. Removing attenuation dramatically brightens the bed. The shader estimates thickness before bending the ray.",
+      "reason": "With bottom texture, stage 4 darkens the channel between islands much more than the rim. Removal brightens submerged sand without changing the painted cliffs. Thickness is estimated before refraction.",
       "version": 1,
-      "fingerprint": "29da09ac359584c8a8f0253a724ccff1d8aad6e4f7c26cb5c638e85cf287a55b",
-      "reviewed": "2026-12-28"
+      "fingerprint": "29a1e17f19c614ce689aa4b124c2bd2747a7f11a6c8f75032814d4765997681e",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

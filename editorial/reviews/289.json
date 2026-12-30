@@ -48,7 +48,7 @@
       "status": "verified",
       "reason": "At 320 and 1440 px both shift and the illustrated alpha reached 0 and 100 by keyboard. The second setup reported a 4× GPU resolve with gold pixel alpha 0.94. The readout and answer feedback remained available offline under reduced motion.",
       "version": 1,
-      "fingerprint": "be7f4a45abb6553ee46e63899dd135a06aae8ff79bbba99004bc2aa7ad0ca1b3",
+      "fingerprint": "a30b617aec708f7cb23a316da99ab8642fcdc39ae01435ea412a54253a2abbdc",
       "reviewed": "2026-12-29"
     },
     "practice": {

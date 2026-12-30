@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "The isolated base shows the two white wake trails behind the hull. They appear in stage 8 and disappear in the removal while the rippled mirror persists. A hull-relative mask has no fluid memory.",
+      "reason": "Stage 8 splits the white wake around the red stern. Removing it clears both branches while preserving the broken shop reflections. A hull-relative mask has no flow history.",
       "version": 1,
-      "fingerprint": "654d482b8eed6ff68077d534eb6f9730a0f38517740e344e67b7d2b252b96704",
-      "reviewed": "2026-12-28"
+      "fingerprint": "4e1a46e3a447cab22040fe74d92facf41a0e1dcc04626ce7b55c7b2982e3df31",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "The isolated veil hides lower trunks more strongly than high branches. Removing it brings back the far ground beneath the arch. The falloff uses surface height.",
+      "reason": "Stage 6 adds turquoise mist to the path approaching the gate. Removal restores contrast around the steps without extinguishing the moving turquoise rim. The fog uses camera distance and height, not shadowed volumes.",
       "version": 1,
-      "fingerprint": "fa4e03c090f09134f75f27ccb95a4af8b37e7630b2aeb49a01bd3ca79afc7e0b",
-      "reviewed": "2026-12-28"
+      "fingerprint": "d2945960324b72af99c7619c48470815711646ffcd5651ba34c520d28c79fc30",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "With color and metal fixed, the sphere highlight narrows while stone highlights broaden. The removal shares one roughness value. This comparison uses two uniform finishes.",
+      "reason": "With color and metal fixed, stage 4 sharpens the band of dark reflected columns on the globe. Removal broadens the reflection while the small ticks of the moving hoop remain crisp. The city is sampled from a painted environment.",
       "version": 1,
-      "fingerprint": "e4031d6b07654c4686b8e642a2a3fd4c6cceebba22729766b7c0d9bbfba9e47c",
-      "reviewed": "2026-12-28"
+      "fingerprint": "3fedd06d52a00c3c99973a301c822f47d95dae3255ec8b9f1a4b9a816dedf67f",
+      "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",

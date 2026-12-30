@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "The neutral pieces acquire cyan and red shields and crests. Removing the colors leaves unit positions unchanged. A part mask alone cannot guarantee accessible faction recognition.",
+      "reason": "Stage 1 separates red and cyan plumes, shield fields and tabards. In Shield the embossed gold sun stays gold as the shield rises. Removal restores neutral cloth. The color mask can pick up warm trim.",
       "version": 1,
-      "fingerprint": "887e6b1a388b5b27aa741888032157c74418cd61b1629d2a1dfe64ceca436ba6",
-      "reviewed": "2026-12-28"
+      "fingerprint": "4a6f816d5bee9cc9339ebb9563dec698b45207e7becd7c329245f8384ec9c611",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

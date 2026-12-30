@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "With the scatter held constant, the dark blade faces turn luminous yellow green. Removal darkens the understory. This is a thin leaf backlight term without thickness.",
+      "reason": "With scattering fixed, stage 4 opens yellow-green highlights on the backlit leaves flanking the portal. Removal darkens the blades without dimming the crystal pair. This thin-leaf approximation ignores thickness.",
       "version": 1,
-      "fingerprint": "fa4e03c090f09134f75f27ccb95a4af8b37e7630b2aeb49a01bd3ca79afc7e0b",
-      "reviewed": "2026-12-28"
+      "fingerprint": "d2945960324b72af99c7619c48470815711646ffcd5651ba34c520d28c79fc30",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

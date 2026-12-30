@@ -163,7 +163,8 @@ try {
     if (!r.ok() && r.status() !== 304) errors.push(r.status() + ' ' + r.url())
   })
   p.on('request', (req) => {
-    if (!req.url().startsWith(origin + '/')) errors.push('External request ' + req.url())
+    // GLTFLoader decodes embedded textures through same-origin blob URLs.
+    if (new URL(req.url()).origin !== origin) errors.push('External request ' + req.url())
   })
   const go = async (path) => {
     await p.goto(origin + base + path)

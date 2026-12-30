@@ -1,20 +1,29 @@
-import { comparison } from './comparison'
+import { base } from '../catalog'
+import type { View } from './sequence'
+import { applyView, comparison } from './comparison'
 import * as T from 'three'
 import { launch, port } from './harbor'
 import { sequence } from './geometry'
 import * as shaders from './shaders'
 
-export function createHarbor(canvas: HTMLCanvasElement) {
+export async function createHarbor(canvas: HTMLCanvasElement) {
   const context = canvas.getContext('webgl2', {
     alpha: false,
     antialias: false,
     powerPreference: 'high-performance',
   })
   if (!context) throw new Error('WebGL 2 unavailable')
+  const shops = await new T.TextureLoader().loadAsync(base + '/scenery/shops.webp')
+  shops.anisotropy = 4
   const renderer = new T.WebGLRenderer({ canvas, context })
   const size = new T.Vector2(),
     boat = new T.Vector3()
-  const shared = { flags: { value: 0 }, time: { value: 0 }, size: { value: size }, boat: { value: boat } }
+  const shared = {
+    flags: { value: 0 },
+    time: { value: 0 },
+    size: { value: size },
+    boat: { value: boat },
+  }
   const scene = new T.Scene(),
     camera = new T.PerspectiveCamera(47, 16 / 9, 0.08, 245),
     mirror = camera.clone()
@@ -22,7 +31,7 @@ export function createHarbor(canvas: HTMLCanvasElement) {
     vertexShader: shaders.vertex,
     fragmentShader: shaders.landscape,
     side: T.DoubleSide,
-    uniforms: { ...shared, mirror: { value: false } },
+    uniforms: { ...shared, shops: { value: shops }, mirror: { value: false } },
   })
   const docks = port().mesh(surface),
     ship = launch().mesh(surface)
@@ -88,7 +97,11 @@ export function createHarbor(canvas: HTMLCanvasElement) {
   const compare = new T.ShaderMaterial({
     vertexShader: shaders.screenVertex,
     fragmentShader: shaders.compare,
-    uniforms: { before: { value: before.texture }, after: { value: after.texture }, divider: { value: 0 } },
+    uniforms: {
+      before: { value: before.texture },
+      after: { value: after.texture },
+      divider: { value: 0 },
+    },
   })
   const quad = new T.Mesh(new T.PlaneGeometry(2, 2), compare)
   quad.frustumCulled = false
@@ -97,7 +110,7 @@ export function createHarbor(canvas: HTMLCanvasElement) {
     renderer.setRenderTarget(target)
     renderer.render(quad, camera)
   }
-  function pose(time: number, view: number) {
+  function pose(time: number, view: number, free?: View) {
     const x = 0.53 * Math.sin(time * 8),
       z = -time * 27
     boat.set(x, 0, z)
@@ -106,7 +119,7 @@ export function createHarbor(canvas: HTMLCanvasElement) {
     const side = view === 1 ? 2.45 : view === 2 ? -2.8 : 0
     camera.position.set(x + side, view === 1 ? 1.95 : view === 2 ? 5.8 : 3.26, z + (view === 1 ? 5.85 : 7.45))
     camera.lookAt(x - side * 0.45, view === 1 ? 1.32 : view === 2 ? -0.4 : 1.04, z - (view === 1 ? 4.8 : 9.5))
-    camera.updateMatrixWorld()
+    applyView(camera, free)
     const target = camera.getWorldDirection(new T.Vector3())
     target.y *= -1
     mirror.position.copy(camera.position)
@@ -146,6 +159,7 @@ export function createHarbor(canvas: HTMLCanvasElement) {
       size,
       before,
       after,
+      camera,
       pose,
       render,
       (width, height) => {
@@ -164,6 +178,7 @@ export function createHarbor(canvas: HTMLCanvasElement) {
       for (const mat of [surface, sky.material, sea.material, dust.material, blur, finish, compare])
         mat.dispose()
       for (const target of targets) target.dispose()
+      shops.dispose()
       renderer.dispose()
     },
   }

@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "The base pair adds a connected hot core from the mouth to the crystal. Removing it leaves distinct sparks and a thin trailing strand. The strip follows a moving endpoint without fire simulation.",
+      "reason": "Stage 1 sends the bright core from the opening between the teeth to the crystal. Scrubbing Jaws moves the beam origin with the upper jaw. Removal retains the thinner arc and sparks. The beam is a strip, not a flame simulation.",
       "version": 1,
-      "fingerprint": "dbef547b30ce2380ec254d5b654f026210f965c92c673e4552ab983673da79af",
-      "reviewed": "2026-12-28"
+      "fingerprint": "cfcb00ed739682f55f523a2dce0d7c8aaf270d09959fb3b9ac4f83e70cc54161",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

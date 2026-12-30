@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "The base waterline rises along the islands. With the surface flattened on removal the broken water edge straightens. Three directional waves displace a grid without surf physics.",
+      "reason": "Stage 2 changes the water edge against pier supports and the glint around the buoy. Removal flattens the water while the skiff and buoy keep their independent rocking motion. The waves are analytic, without buoyancy coupling.",
       "version": 1,
-      "fingerprint": "29da09ac359584c8a8f0253a724ccff1d8aad6e4f7c26cb5c638e85cf287a55b",
-      "reviewed": "2026-12-28"
+      "fingerprint": "29a1e17f19c614ce689aa4b124c2bd2747a7f11a6c8f75032814d4765997681e",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

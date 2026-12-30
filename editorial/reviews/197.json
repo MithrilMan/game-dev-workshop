@@ -34,7 +34,7 @@
       "status": "deferred",
       "reason": "Keyboard adjustment reached the extremes of scout position, radius and eye height at both widths. The smaller radius preset reported visibility and memory. Nonvisual distinction between current and remembered cells remains unchecked.",
       "version": 1,
-      "fingerprint": "9749bf429f9d3d10632f293676b31a56ef8f20e3439de579005b6fb4aca44ecc",
+      "fingerprint": "8f771186d48e8b70f04bef649a4bb2b7315daf8720f114dae3b29967930b2487",
       "reviewed": "2026-12-29"
     },
     "engine": {
@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "With faction colors fixed, the left scout reveals a circle and the right guards disappear. Removing fog restores the board. The field only represents current sight.",
+      "reason": "With team colors retained, stage 2 dims the paving outside the moving scout’s circle and hides the lower guard. Removal reveals the clearing behind the patrol. This is current visibility only.",
       "version": 1,
-      "fingerprint": "887e6b1a388b5b27aa741888032157c74418cd61b1629d2a1dfe64ceca436ba6",
-      "reviewed": "2026-12-28"
+      "fingerprint": "4a6f816d5bee9cc9339ebb9563dec698b45207e7becd7c329245f8384ec9c611",
+      "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",

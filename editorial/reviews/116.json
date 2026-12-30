@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "With grass present the mushroom edges and arch rim pick up fine highlights. The full view loses these edge accents on removal. This is a grazing-angle light without cast shadows.",
+      "reason": "With scattering on, stage 7 picks out fine edges against the dark side trunks. Removal loses these accents while light remains on the portal rim. Grazing response supplies the highlights.",
       "version": 1,
-      "fingerprint": "fa4e03c090f09134f75f27ccb95a4af8b37e7630b2aeb49a01bd3ca79afc7e0b",
-      "reviewed": "2026-12-28"
+      "fingerprint": "d2945960324b72af99c7619c48470815711646ffcd5651ba34c520d28c79fc30",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

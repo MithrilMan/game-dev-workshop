@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "With beam timing held fixed, the ridge and floor edges shift together. Removing shake steadies the crop while leaving the heat distortion. A screen offset produces no parallax.",
+      "reason": "With the beam visible in stage 8 the horizon and horns jump together. Removal stabilizes the frame while scrubbing still moves the animated neck. This offset and crop cannot produce parallax.",
       "version": 1,
-      "fingerprint": "dbef547b30ce2380ec254d5b654f026210f965c92c673e4552ab983673da79af",
-      "reviewed": "2026-12-28"
+      "fingerprint": "cfcb00ed739682f55f523a2dce0d7c8aaf270d09959fb3b9ac4f83e70cc54161",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

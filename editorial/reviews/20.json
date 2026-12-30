@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "The gold arrow points to the right of the clearing and changes direction with the camera. Removing it leaves units and terrain untouched. The projected destination stays in front of the camera.",
+      "reason": "Stage 8 places the gold direction marker over the right trees, independent of the guard motion. Removal keeps the selection border and warning circle. The projected objective remains in front of the camera.",
       "version": 1,
-      "fingerprint": "887e6b1a388b5b27aa741888032157c74418cd61b1629d2a1dfe64ceca436ba6",
-      "reviewed": "2026-12-28"
+      "fingerprint": "4a6f816d5bee9cc9339ebb9563dec698b45207e7becd7c329245f8384ec9c611",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

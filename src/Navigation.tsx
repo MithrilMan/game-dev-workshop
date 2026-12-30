@@ -127,6 +127,17 @@ export function Sidebar({ current }: { current: Page }) {
         <Layers3 />
         Scene evolution
       </a>
+      <a className="section drawerOnly" href={agentsPath}>
+        <Bot />
+        Agents
+      </a>
+      <a className="section drawerOnly" href={repo} target="_blank" rel="noopener noreferrer">
+        <Github />
+        Star on GitHub
+      </a>
+      <a className="section drawerOnly" href={profileX} target="_blank" rel="noopener noreferrer">
+        <ArrowUpRight />@{xHandle} on X
+      </a>
       <hr />
       <h2>Topics</h2>
       {groups.map((g, i) => {
@@ -282,16 +293,24 @@ export function Header({ current, count }: { current: Page; count: number }) {
         <img src={base + '/mithril.webp'} width="56" height="56" alt="" />
         <span>Game Dev Workshop</span>
       </a>
-      {(current.landing || current.evolution || current.studio || current.agents || current.learning) && (
-        <nav className="frontnav">
-          <a href={indexPath}>Encyclopedia</a>
-          <a href={learningPath} aria-current={current.learning ? 'page' : undefined}>
-            Paths
-          </a>
-          <a href={labsPath}>Interactive labs</a>
-          <a href={studioPath}>3D studio</a>
-        </nav>
-      )}
+      <nav className="frontnav" aria-label="Main">
+        <a href={indexPath} aria-current={current.path === indexPath ? 'page' : undefined}>
+          Encyclopedia
+        </a>
+        <a href={learningPath} aria-current={current.learning ? 'page' : undefined}>
+          Learn
+        </a>
+        <a href={galleryPath} className="evolutionNav" aria-current={current.evolution ? 'page' : undefined}>
+          <Layers3 aria-hidden="true" />
+          Evolution
+        </a>
+        <a href={labsPath} aria-current={current.lab ? 'page' : undefined}>
+          Labs
+        </a>
+        <a href={studioPath} aria-current={current.studio ? 'page' : undefined}>
+          3D studio
+        </a>
+      </nav>
       <button
         className="search"
         aria-label="Search the catalog"
@@ -299,7 +318,7 @@ export function Header({ current, count }: { current: Page; count: number }) {
         onClick={() => setFinding(true)}
       >
         <Search />
-        <span>Search terms, acronyms, techniques…</span>
+        <span>Search terms…</span>
         <kbd>Ctrl K</kbd>
       </button>
       <div className="tools">
@@ -341,11 +360,15 @@ export function Header({ current, count }: { current: Page; count: number }) {
           </svg>
         </a>
         <i />
-        <a className="saved" href={savedPath} aria-label={'Bookmarks, ' + count}>
+        <a
+          className="saved icon"
+          title={`Bookmarks (${count})`}
+          href={savedPath}
+          aria-label={'Bookmarks, ' + count}
+        >
           <Bookmark />
-          <span>Bookmarks{count ? ' (' + count + ')' : ''}</span>
+          {count > 0 && <small>{count}</small>}
         </a>
-        <i />
         <button
           className="icon"
           aria-label={label}

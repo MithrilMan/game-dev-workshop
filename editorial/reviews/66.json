@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "With grass present, the tips fan sideways above fixed roots. Removal straightens the same blades. Scrubbing varies a shared bend phase rather than simulating stem physics.",
+      "reason": "With the scattered plants present, stage 3 shifts frond tips beside the path relative to the stiff mushroom stems. Removal leaves the wing beats and portal motion independent. Only the plant vertices use the wind offset.",
       "version": 1,
-      "fingerprint": "fa4e03c090f09134f75f27ccb95a4af8b37e7630b2aeb49a01bd3ca79afc7e0b",
-      "reviewed": "2026-12-28"
+      "fingerprint": "d2945960324b72af99c7619c48470815711646ffcd5651ba34c520d28c79fc30",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

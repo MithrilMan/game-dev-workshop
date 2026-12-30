@@ -156,43 +156,8 @@ button[aria-pressed='true'] {
 .skip:focus {
   top: 12px;
 }
-.mobile {
-  display: none;
-}
-header {
-  height: var(--bar);
-  position: sticky;
-  top: 0;
-  z-index: 5;
-  display: flex;
-  align-items: center;
-  padding: 0 2.45vw 0 0;
-  background: var(--panel);
-  border-bottom: 1px solid var(--line);
-}
-.logo {
-  width: var(--rail);
-  padding-left: clamp(18px, 1.9vw, 32px);
-  font:
-    700 clamp(18px, 1.45vw, 22px) Space,
-    sans-serif;
-  letter-spacing: -0.85px;
-  white-space: nowrap;
-  gap: 10px;
-}
-.logo:hover {
-  color: var(--ink);
-}
-.logo img {
-  width: 48px;
-  height: auto;
-  flex: none;
-}
-:where(.front) .logo img {
-  width: 56px;
-}
-.search,
-.field {
+.field,
+.search {
   height: 42px;
   background: var(--tile);
   border: 1px solid var(--line);
@@ -202,10 +167,6 @@ header {
   padding: 0 12px 0 15px;
   justify-content: flex-start;
   font-size: 14px;
-}
-.search {
-  width: min(37vw, 570px);
-  margin-left: clamp(22px, 4.1vw, 90px);
 }
 .search:hover,
 .field:focus-within {
@@ -221,22 +182,11 @@ kbd {
   border: 1px solid color-mix(in srgb, var(--line), var(--muted) 20%);
   border-radius: 5px;
 }
-.tools {
-  margin-left: auto;
-  color: var(--body);
-  gap: 22px;
-  font-size: 14px;
-  font-weight: 550;
-}
 i {
   display: block;
   width: 1px;
   height: 22px;
   background: var(--line);
-}
-.tools .icon svg {
-  width: 23px;
-  height: 23px;
 }
 .sidebar {
   padding: 24px 14px 40px;
@@ -997,28 +947,6 @@ footer {
   aside {
     display: none;
   }
-  .mobile {
-    display: flex;
-  }
-  header {
-    gap: 10px;
-    padding: 0 20px;
-  }
-  .logo {
-    width: auto;
-    padding: 0;
-  }
-  .search {
-    margin-left: auto;
-    width: min(34vw, 400px);
-  }
-  .search kbd {
-    display: none;
-  }
-  .tools {
-    margin-left: 5px;
-    gap: 14px;
-  }
   .drawer {
     margin: 0;
     height: 100dvh;
@@ -1038,25 +966,6 @@ footer {
 @media (max-width: 790px) {
   .filters .field {
     flex-basis: 100%;
-  }
-  .search,
-  .tools .saved {
-    padding: 0;
-    width: 36px;
-    height: 36px;
-    border: 0;
-    background: none;
-    color: var(--body);
-    justify-content: center;
-  }
-  .search span,
-  .saved span,
-  .tools i {
-    display: none;
-  }
-  .tools {
-    margin: 0;
-    gap: 3px;
   }
   .controls {
     gap: 20px;
@@ -1096,19 +1005,6 @@ footer {
   main {
     --pad: 17px;
     padding-top: 16px;
-  }
-  header {
-    gap: 1px;
-    padding: 0 9px;
-  }
-  .logo {
-    font-size: 17px;
-    gap: 6px;
-    letter-spacing: -0.7px;
-    margin-left: 4px;
-  }
-  .tools {
-    gap: 0;
   }
   .crumb {
     font-size: 12px;
@@ -1255,18 +1151,9 @@ footer {
   .filters button svg {
     display: none;
   }
-  .tools .icon,
-  .tools .saved,
-  .mobile,
-  .search {
-    width: 32px;
-  }
   .control {
     grid-template-columns: 70px 1fr auto;
     gap: 5px;
-  }
-  .logo {
-    font-size: 16px;
   }
 }
 @media (prefers-reduced-motion: reduce) {

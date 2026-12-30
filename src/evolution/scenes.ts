@@ -116,7 +116,7 @@ export const gallery = [
     title: 'Enchanted Forest',
     summary:
       'Follow a stone path through moving leaves. Separate the light passing through foliage from the haze between the trees.',
-    alt: 'A mint crystal suspended in a woodland arch above a mossy path',
+    alt: 'A circular woodland portal frames a luminous tree between two mint crystals',
     shots: ['Path', 'Understory', 'Canopy'],
     selected: 2,
     layers: [
@@ -124,7 +124,7 @@ export const gallery = [
         1,
         65,
         'Notice where the stepping stones stay exposed. Fans of grass fill the banks between the mushrooms.',
-        'A repeatable grass scatter rejects candidates near the winding path. It does not check collisions between plants.',
+        'Repeatable grass and fern placement rejects candidates near the winding path. It does not check collisions between plants.',
         'Reserve clear traversal corridors before scattering ground cover.',
       ),
       layer(
@@ -169,7 +169,7 @@ export const gallery = [
         64,
         116,
         'Look at the luminous slivers along mushroom caps and the arch near the dark trunks.',
-        'Grazing normals receive an extra highlight weighted toward the light. The model omits shadow tests.',
+        'Grazing normals receive an extra highlight weighted toward the light. This rim term works independently of the static tree shadows.',
         'Bias edge lighting toward one light direction to separate overlapping silhouettes.',
         1,
       ),
@@ -211,7 +211,7 @@ export const gallery = [
         4,
         36,
         'Follow the reflection bands across the relic. Gold now colors reflected light and the stone stays diffuse.',
-        'A binary mask removes diffuse light from metal and tints the specular response. The reflected hall is a procedural environment.',
+        'A binary mask removes diffuse light from metal and tints the specular response. The reflected columns are procedural and the distant city comes from a roughness-filtered painting.',
         'Separate conductors from painted stone in the material mask.',
         1,
       ),
@@ -269,7 +269,7 @@ export const gallery = [
         1,
         48,
         'Follow the broken center line and inspect where the yellow paint wears through to the road.',
-        'A procedural wear mask combines asphalt and lane paint. Only their color is layered in this pass.',
+        'A procedural wear mask combines textured asphalt and lane paint. Only their color is layered in this pass.',
         'Keep road markings independently editable and expose the wear mask.',
       ),
       layer(
@@ -403,26 +403,27 @@ export const gallery = [
   },
   {
     key: 'dragon',
+    loop: true,
     slug: 'dragons-breath',
     title: 'Dragon’s Breath',
     summary:
-      'Build a fire attack from the first beam to the mark it leaves on the ground. Separate moving sparks from the light they cast.',
+      'Build a fire attack from the first beam to the mark it leaves on the ground. Watch the beam follow the jaws, then separate moving sparks from the light they cast.',
     alt: 'A red winged dragon breathing fire at a crystal in a volcanic courtyard',
-    shots: ['Arena', 'Impact', 'Wing'],
+    shots: ['Arena', 'Impact', 'Wing', 'Jaws'],
     selected: 4,
     layers: [
       layer(
         1,
         166,
-        'Follow the white core from the jaws to the moving point above the crystal.',
-        'A segmented strip connects a fixed mouth socket and a moving target. Its width and bend vary over time without simulating fire.',
+        'Follow the bright core from the jaws to the moving strike near the crystal.',
+        'A segmented strip connects a socket on the animated jaw and a moving target. Its width and bend vary over time without simulating fire.',
         'Keep the beam attached to its source and target throughout the attack.',
       ),
       layer(
         2,
         167,
-        'Watch the orange strand lag behind the white beam as the target moves.',
-        'A tapered strip connects earlier points along the beam and rises as it ages. The renderer can reconstruct this short history from time because the motion is analytic.',
+        'Watch the orange strand lag behind the bright beam as the target moves.',
+        'The strand tapers as it rises. Each segment samples an earlier target position calculated from time. Its root follows the current jaw pose, so it only reconstructs the target’s history.',
         'Sample prior positions of the moving effect and taper the trail over its lifetime.',
         1,
       ),
@@ -437,7 +438,7 @@ export const gallery = [
       layer(
         8,
         187,
-        'Inspect the paving stones between sparks. Their brightness follows the swarm even after a spark has moved away.',
+        'Inspect the rock between sparks. Their brightness follows the swarm even after a spark has moved away.',
         'Five representative particles contribute local light with distance falloff. They cast no shadows.',
         'Assign a limited light budget to representative particles and check nearby receivers.',
         4,
@@ -445,7 +446,7 @@ export const gallery = [
       layer(
         16,
         184,
-        'Inspect the ridge behind the hottest air. Its silhouette wobbles while the foreground tiles remain sharp.',
+        'Follow a distant arch or cliff edge just above the flame. The painted backdrop ripples while the foreground rock remains sharp.',
         'A noisy screen lookup displaces the background near the projected beam. It can also distort foreground objects inside the mask.',
         'Confine distortion to hot air and test overlap with foreground geometry.',
         1,
@@ -453,7 +454,7 @@ export const gallery = [
       layer(
         32,
         185,
-        'Find the bright circle expanding across the tiles. Follow its radius as it resets.',
+        'Find the bright circle expanding across the basalt. Follow its radius as it resets.',
         'A traveling distance band marks the floor around the impact. This is a visual timing cue without physics impulses.',
         'Tie the shock front radius and fade to the hit event.',
         1,
@@ -477,19 +478,20 @@ export const gallery = [
   },
   {
     key: 'tactical',
+    loop: true,
     slug: 'tactical-battlefield',
     title: 'Tactical Battlefield',
     summary:
-      'Read a skirmish from above. Test what a scout can see, what allies share and what the player needs to know.',
+      'Follow the scout as he steps along the wall. Test what a scout can see, what allies share and what the player needs to know.',
     alt: 'Two cyan scouts and four red guards around stone walls in a clearing',
-    shots: ['Command', 'Rampart', 'Map'],
+    shots: ['Command', 'Rampart', 'Map', 'Shield'],
     selected: 2,
     layers: [
       layer(
         1,
         18,
-        'Compare the shields, helmet crests and bases. Cyan and red identify different factions even under the same lighting.',
-        'Part masks reserve particular surfaces for team color. A production game should add independent shape or icon cues.',
+        'Compare the shields, helmet crests and tabards. Cyan and red identify different factions even under the same lighting.',
+        'A mask derived from the red dye in the texture isolates the cloth and shield paint. It may also pick up warm trim. A production game should add independent shape or icon cues.',
         'Reserve consistent areas for faction colors and test additional noncolor cues.',
       ),
       layer(
@@ -536,7 +538,7 @@ export const gallery = [
         64,
         17,
         'Follow the left scout as it passes behind stone. A blue silhouette restores its position without revealing enemies.',
-        'A second pass renders only the friendly scout. Its depth is compared with the main view to mark hidden fragments.',
+        'A second pass renders only the first scout in the same animated pose. Its depth is compared with the main view to mark hidden fragments.',
         'Restrict through-wall silhouettes to authorized targets and test depth overlap.',
         1,
       ),
@@ -551,6 +553,8 @@ export const gallery = [
   },
 ].map((s) => ({
   ...s,
+  poster: data.base + '/scenes/' + s.key + '-cover.webp',
+  thumbnail: (i: number) => data.base + '/scenes/' + s.key + '-view-' + i + '.webp',
   path: galleryPath + s.slug + '/',
   frame: (i: number) =>
     data.base + (s.key === 'harbor' ? '/harbor/' : '/scenes/' + s.key + '-') + i + '.webp',

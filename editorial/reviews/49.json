@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "Wavy bands appear across beach and submerged sand. The plain reference and removal show flatter color. Procedural marks leave the mesh unchanged.",
+      "reason": "Stage 1 puts fine bands on the pale slope beside the dock. Removal smooths the exposed sand while the rock pattern stays. The bands are procedural color detail only.",
       "version": 1,
-      "fingerprint": "29da09ac359584c8a8f0253a724ccff1d8aad6e4f7c26cb5c638e85cf287a55b",
-      "reviewed": "2026-12-28"
+      "fingerprint": "29a1e17f19c614ce689aa4b124c2bd2747a7f11a6c8f75032814d4765997681e",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

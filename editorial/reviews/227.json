@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "At the same street pose the outside vertical rails bow and the distant circle remains centered. Removal straightens the rails. This is a fixed radial warp.",
+      "reason": "Stage 7 bends vertical poster frames near both corners while the central ring stays nearly fixed. Removing distortion straightens the margins without changing the camera. One radial function warps the view.",
       "version": 1,
-      "fingerprint": "5959620a4820c2a55cc00aff19c298ee31ce4331a37a04e13f1c80060ba771ea",
-      "reviewed": "2026-12-28"
+      "fingerprint": "52e16870cb575cb538df8c4eda068576aebcf61a27544d451a91e817a892a342",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

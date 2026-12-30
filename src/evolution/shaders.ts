@@ -1,13 +1,19 @@
 export const vertex = /* glsl */ `
 varying vec3 world, n, tint;
 varying float emission;
+uniform float time;
+attribute float kind;varying float store;
 attribute vec3 paint;
 attribute float lamp;
 void main(){
  world=(modelMatrix*vec4(position,1.)).xyz;
  n=mat3(modelMatrix)*normal;
  tint=paint;
- emission=lamp;
+ emission=lamp;store=kind;
+ if(kind>=10.){
+   world+=vec3(.18*sin(6.7*kind+time*12.),.032*sin(time*41.+kind*2.),.31*cos(kind+time*7.));
+   store=0.;
+ }
  gl_Position=projectionMatrix*viewMatrix*vec4(world,1.);
 }`
 
@@ -42,13 +48,13 @@ vec3 skyColor(vec3 ray){
  if(enabled(1)){
  c=mix(vec3(1.,.75,.48),vec3(.94,.39,.45),smoothstep(.0,.21,h));
  c=mix(c,vec3(.22,.19,.5),smoothstep(.13,.41,h));
- vec2 q=ray.xy*vec2(4.,25.)+vec2(1.,.2);
+ vec2 q=ray.xy*vec2(4.,25.)+vec2(1.+time*.68,.2);
  float clouds=noise(q)+.45*noise(q*2.7)+.22*noise(q*5.2);
  c=mix(c,vec3(1.,.72,.62),.56*smoothstep(.86,1.22,clouds)*smoothstep(.03,.24,h));
  }
  if(enabled(2)){
  float d=distance(ray,sun);
- c+=vec3(.36,.16,.08)*exp(-11.*d);
+ c+=vec3(.24,.14,.08)*exp(-13.*d);
  c=mix(c,vec3(1.,1.,.87),1.-smoothstep(.043,.045,d));
  }
  return c;
@@ -59,7 +65,7 @@ export const landscape =
   /* glsl */ `
 varying vec3 n,tint;
 varying float emission;
-uniform bool mirror;
+uniform bool mirror;varying float store;uniform sampler2D shops;
 void main(){
  if(mirror && world.y<0.)discard;
  vec3 N=normalize(n)*(gl_FrontFacing?1.:-1.);
@@ -72,7 +78,16 @@ void main(){
   float rim=pow(1.-abs(dot(N,normalize(cameraPosition-world))),3.);
   c+=vec3(.28,.115,.04)*rim*direct;
  }
+ vec2 grain=vec2(world.x+world.z,world.y+world.x*.371);
+ float timber=noise(grain*vec2(4.,38.))+.57*noise(grain*vec2(9.,83.));
+ c*=.81+.21*timber;
+ if(abs(world.x)>5.15)c*=.64+.36*smoothstep(.15,1.81,world.y);
  if(emission>.5)c=enabled(8)?tint*vec3(1.23,1.07,1.02):vec3(.24,.21,.23);
+ if(store>.5){
+ vec2 uv=vec2(.5+sign(world.x)*(mod(world.z-4.+3.225,6.45)-3.225)/4.99,(world.y-1.08)/2.32);
+ vec3 front=texture2D(shops,(vec2(store-1.,0.)+.017+.966*clamp(uv,0.,1.))*.5).rgb;
+ c=enabled(8)?front:front*vec3(.27,.29,.45)+vec3(.025,.034,.057);
+ }
  gl_FragColor=vec4(air(c),1.);
 }`
 export const sky =
@@ -109,6 +124,8 @@ void main(){
  c=mix(c,ref,f);
  c+=vec3(.05,.16,.18)*max(0.,waves.y);
  if(enabled(2))c+=vec3(1.,.55,.18)*pow(max(0.,dot(R,sun)),178.);
+ c*=.69+.31*smoothstep(0.,2.05,distance(world.xz,boat.xz));
+ if(enabled(64)&&enabled(2))c+=vec3(.39,.27,.19)*pow(max(0.,dot(R,sun)),39.)*smoothstep(.42,.71,noise(p*vec2(9.,46.)));
  if(enabled(128)){
   vec2 offset=p-boat.xz;
   float behind=offset.y+.4;
@@ -170,7 +187,7 @@ void main(){
  if((flags & 512)!=0)c+=texture2D(halo,coord).rgb*.72;
  if((flags & 1024)!=0){
   float l=dot(c,vec3(.21,.72,.07));
-  c=mix(vec3(l),c,1.18);
+  c=mix(vec3(l),c,1.09);
   c=(c-.45)*1.12+.45;
   c+=mix(vec3(-.015,.028,.082),vec3(.065,.025,-.03),smoothstep(.16,.84,l));
  }
@@ -180,4 +197,18 @@ void main(){
 export const compare = `varying vec2 coord;
 uniform sampler2D before,after;
 uniform float divider;
-void main(){gl_FragColor=coord.x<divider?texture2D(before,coord):texture2D(after,coord);}`
+// Filter inside the chosen buffer so no color can bleed across the comparison.
+vec3 resolveFrame(sampler2D source){
+ vec2 pixel=1./vec2(textureSize(source,0));
+ vec3 c=texture2D(source,coord).rgb;
+ vec3 n=texture2D(source,coord+vec2(0.,pixel.y)).rgb,s=texture2D(source,coord-vec2(0.,pixel.y)).rgb;
+ vec3 e=texture2D(source,coord+vec2(pixel.x,0.)).rgb,w=texture2D(source,coord-vec2(pixel.x,0.)).rgb;
+ vec3 weights=vec3(.2126,.7152,.0722);
+ vec2 slope=vec2(dot(n-s,weights),dot(w-e,weights));
+ float contrast=length(slope);
+ if(contrast<.09)return c;
+ vec2 dir=slope/contrast*pixel;
+ vec3 along=(texture2D(source,coord-.72*dir).rgb+texture2D(source,coord+.72*dir).rgb)*.5;
+ return mix(c,along,.64*smoothstep(.09,.31,contrast));
+}
+void main(){gl_FragColor=vec4(coord.x<divider?resolveFrame(before):resolveFrame(after),1.);}`

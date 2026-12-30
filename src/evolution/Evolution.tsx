@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState, useRef } from 'react'
 import {
   ArrowUpRight,
   Check,
@@ -22,7 +22,7 @@ export function EvolutionFeature({ featured = false }: { featured?: boolean }) {
     <a className="evFeature" href={featured ? gallery[0].path : galleryPath}>
       <img
         loading={featured ? 'eager' : 'lazy'}
-        src={gallery[0].frame(12)}
+        src={gallery[0].poster}
         width="1360"
         height="765"
         alt="A red launch sailing between lanterns toward a lighthouse at sunset"
@@ -55,14 +55,14 @@ export function Evolution({ place, notify }: { place?: Location; notify: (s: str
       </span>
       <h1>Scene Evolution</h1>
       <p>
-        Seven worlds. Sixty techniques. Build each scene in stages, isolate a single change or remove it from
-        the finished image.
+        Seven worlds. Sixty techniques. Watch each layer arrive in motion, fly through the scene or isolate a
+        single effect.
       </p>
       <EvolutionFeature featured />
       <div className="evCards">
         {gallery.slice(1).map((s) => (
           <a href={s.path} key={s.key}>
-            <img src={s.frame(s.layers.length)} width="640" height="360" alt={s.alt} loading="lazy" />
+            <img src={s.poster} width="640" height="360" alt={s.alt} loading="lazy" />
             <div>
               <span className="evOver">
                 {s.layers.length} layers · {term(s.layers[s.selected].id).title}
@@ -87,6 +87,7 @@ function Player({ place, notify }: { place: Location; notify: (s: string) => voi
     return { ...initial, mask: buildTo(n), selected: Math.max(n - 1, 0), compare: s.compare, split: s.split }
   }
 
+  const toolbar = useRef<HTMLDivElement>(null)
   const [origin, originAt] = useState('')
   useEffect(() => originAt(location.origin), [])
   const [state, set] = useState(initial)
@@ -98,7 +99,9 @@ function Player({ place, notify }: { place: Location; notify: (s: string) => voi
   useEffect(() => {
     function read() {
       if (location.hash === '#content') return
-      play(false)
+      play(
+        !stills && !location.hash && !!place.loop && !matchMedia('(prefers-reduced-motion: reduce)').matches,
+      )
       run(false)
       const saved = decode(location.hash)
       set(stills ? asStages(saved) : saved)
@@ -106,9 +109,10 @@ function Player({ place, notify }: { place: Location; notify: (s: string) => voi
     read()
     window.addEventListener('hashchange', read)
     return () => window.removeEventListener('hashchange', read)
-  }, [stills])
-  function change(edit: Partial<Setup>) {
-    if ('mask' in edit || 'mode' in edit || 'selected' in edit) run(false)
+  }, [stills, place.loop])
+  function change(edit: Partial<Setup>, advancing = false) {
+    if (!advancing && ('mask' in edit || 'mode' in edit || 'selected' in edit || 'compare' in edit))
+      run(false)
     show('')
     set((prev) => ({ ...prev, ...edit }))
   }
@@ -120,18 +124,6 @@ function Player({ place, notify }: { place: Location; notify: (s: string) => voi
   const building = mode === 'Build'
   const cumulative = building && mask === buildTo(count)
   const baseOnly = building && mask === 0
-  useEffect(() => {
-    if (!tour) return
-    if (count === layers.length) {
-      run(false)
-      return
-    }
-    const timer = setInterval(() => {
-      if (document.hidden) return
-      set((prev) => ({ ...prev, selected: count, mask: buildTo(count + 1) }))
-    }, 2300)
-    return () => clearInterval(timer)
-  }, [tour, count])
   function toggleTour() {
     if (tour) {
       run(false)
@@ -144,10 +136,14 @@ function Player({ place, notify }: { place: Location; notify: (s: string) => voi
       ...prev,
       mode: 'Build',
       compare: false,
+      time: start && prev.time < 100 ? prev.time : 0,
       mask: buildTo(start),
       selected: Math.max(0, start - 1),
     }))
     run(true)
+    const controls = toolbar.current
+    if (controls && controls.getBoundingClientRect().top + (controls.clientWidth * 9) / 16 + 65 > innerHeight)
+      controls.scrollIntoView({ block: 'start' })
   }
   function build(n: number) {
     change({ mode: 'Build', mask: buildTo(n), selected: Math.max(n - 1, 0) })
@@ -226,7 +222,7 @@ function Player({ place, notify }: { place: Location; notify: (s: string) => voi
       )}
       <div className="evGrid">
         <div className="evMain">
-          <div className="evControls">
+          <div ref={toolbar} className="evControls">
             <div role="group" aria-label="Comparison mode">
               {modes.map((m) => (
                 <button
@@ -245,24 +241,26 @@ function Player({ place, notify }: { place: Location; notify: (s: string) => voi
                 </button>
               ))}
             </div>
+            <button
+              className="evAuto evPrimary"
+              disabled={status === 'loading'}
+              aria-label={tour ? 'Pause sequence' : 'Play sequence'}
+              onClick={toggleTour}
+            >
+              {tour ? <Pause /> : <Play />}
+              {tour ? 'Pause sequence' : 'Play sequence'}
+            </button>
             <button aria-pressed={compare} onClick={() => change({ compare: !compare })}>
               <Columns2 />
               Split
             </button>
           </div>
           <div className="evViewer">
-            <Viewport {...{ place, setup: state, status, setStatus, change, playing, play }} />
+            <Viewport {...{ place, setup: state, status, setStatus, change, playing, play, tour, run }} />
           </div>
           <div className="evTimeline">
             <div>
-              <button
-                className="evAuto"
-                aria-label={tour ? 'Pause sequence' : 'Play sequence'}
-                onClick={toggleTour}
-              >
-                {tour ? <Pause /> : <Play />}
-                {tour ? 'Pause sequence' : 'Play sequence'}
-              </button>
+              <b>Build sequence</b>{' '}
               <span>
                 {cumulative
                   ? baseOnly

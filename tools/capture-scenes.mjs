@@ -37,7 +37,7 @@ try {
   const selected = process.argv.slice(2)
   if (selected.some((k) => !keys.includes(k))) throw Error('Unknown scene')
   for (const key of selected.length ? selected : keys) {
-    const steps = await page.evaluate(async (key) => {
+    const { steps, shots } = await page.evaluate(async (key) => {
       const { createScene } = await import('/src/evolution/load.ts')
       const { gallery } = await import('/src/evolution/scenes.ts')
       const place = gallery.find((s) => s.key === key)
@@ -46,13 +46,14 @@ try {
       const { initial, buildTo } = sequenceFor(place)
       const canvas = document.querySelector('canvas')
       const engine = await createScene(canvas, key)
-      window.captureStage = (i) => {
-        engine.draw(0, buildTo(i), 0, initial.time / 100, initial.shot)
+      window.captureStage = (i, shot = initial.shot, time = initial.time) => {
+        engine.draw(0, buildTo(i), 0, time / 100, shot)
         const result = canvas.toDataURL('image/png').split(',')[1]
-        if (i === layers.length) engine.dispose()
+
         return result
       }
-      return layers.length
+      window.release = () => engine.dispose()
+      return { steps: layers.length, shots: place.shots.length }
     }, key)
     const frames = []
     for (let i = 0; i <= steps; i++) {
@@ -60,11 +61,34 @@ try {
       const image = sharp(Buffer.from(data, 'base64'))
       frames.push(
         await image
-          .resize(i === steps ? (key === 'harbor' ? 1360 : 1104) : key === 'harbor' ? 640 : 560)
-          .webp({ quality: i === steps ? (key === 'harbor' ? 88 : 83) : key === 'harbor' ? 75 : 68 })
+          .resize(key === 'harbor' ? 640 : 560)
+          .webp({ quality: key === 'harbor' ? 75 : 68 })
           .toBuffer(),
       )
     }
+    await mkdir('public/scenes', { recursive: true })
+    const covers = {
+      harbor: [0, 28],
+      forest: [0, 53],
+      temple: [0, 34],
+      neon: [0, 36],
+      coast: [0, 43],
+      dragon: [2, 18],
+      tactical: [3, 42],
+    }
+    for (let i = 0; i <= shots; i++) {
+      const cover = i === shots
+      const data = await page.evaluate(
+        (args) => window.captureStage(...args),
+        [steps, ...(cover ? covers[key] : [i])],
+      )
+      const name = 'public/scenes/' + key + (cover ? '-cover' : '-view-' + i) + '.webp'
+      await sharp(Buffer.from(data, 'base64'))
+        .resize(cover ? 1360 : 240)
+        .webp({ quality: cover ? 89 : 76 })
+        .toFile(name)
+    }
+    await page.evaluate(() => window.release())
     if (errors.length) throw new Error(errors.join('\n'))
     const directory = key === 'harbor' ? 'public/harbor/' : 'public/scenes/'
     await mkdir(directory, { recursive: true })

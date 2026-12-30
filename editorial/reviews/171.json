@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "With lane paint visible the signs gain a halo but the center stripe stays crisp. Removal leaves sharp neon frames. The selection mask feeds a short display-space blur.",
+      "reason": "With lane markings retained, stage 6 spreads light from the hanging signs and train windows. Removal leaves the luminous strips and narrow rear lights. The filter samples bright pixels around each fragment.",
       "version": 1,
-      "fingerprint": "5959620a4820c2a55cc00aff19c298ee31ce4331a37a04e13f1c80060ba771ea",
-      "reviewed": "2026-12-28"
+      "fingerprint": "52e16870cb575cb538df8c4eda068576aebcf61a27544d451a91e817a892a342",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

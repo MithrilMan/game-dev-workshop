@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "The lower half of the metal relic warms with albedo and local occlusion held fixed. Removal cools the underside. A height and orientation term imitates one floor bounce.",
+      "reason": "With albedo and occlusion, stage 8 warms the shaded risers and underside of the orb. Removal cools these recesses without changing the city. Height and orientation stand in for one bounce.",
       "version": 1,
-      "fingerprint": "e4031d6b07654c4686b8e642a2a3fd4c6cceebba22729766b7c0d9bbfba9e47c",
-      "reviewed": "2026-12-28"
+      "fingerprint": "3fedd06d52a00c3c99973a301c822f47d95dae3255ec8b9f1a4b9a816dedf67f",
+      "reviewed": "2026-12-30"
     },
     "learning": {
       "status": "verified",

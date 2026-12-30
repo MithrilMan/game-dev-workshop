@@ -1,4 +1,12 @@
 import * as T from 'three'
+import type { View } from './sequence'
+export function applyView(camera: T.Camera, free?: View) {
+  if (free) {
+    camera.position.set(free[0], free[1], free[2])
+    camera.rotation.set(free[4], free[3], 0, 'YXZ')
+  }
+  camera.updateMatrixWorld()
+}
 type Target = T.WebGLRenderTarget
 export function comparison(
   canvas: HTMLCanvasElement,
@@ -6,14 +14,15 @@ export function comparison(
   size: T.Vector2,
   before: Target,
   after: Target,
-  pose: (time: number, view: number) => void,
+  camera: T.Camera,
+  pose: (time: number, view: number, free?: View) => void,
   render: (mask: number, out: Target) => void,
   resize: (width: number, height: number) => void,
   combine: (split: number) => void,
 ) {
   let lastLeft = '',
     lastRight = ''
-  function draw(left: number, right: number, split: number, time: number, view: number) {
+  function draw(left: number, right: number, split: number, time: number, view: number, free?: View) {
     const width = Math.max(
       480,
       Math.min(1760, Math.round(canvas.clientWidth * Math.max(1.25, devicePixelRatio))),
@@ -25,8 +34,8 @@ export function comparison(
       resize(width, height)
       lastLeft = lastRight = ''
     }
-    pose(time, view)
-    const stamp = time + ':' + view + ':'
+    pose(time, view, free)
+    const stamp = time + ':' + view + ':' + (free?.join(',') ?? '') + ':'
     if (split > 0 && lastLeft !== stamp + left) {
       render(left, before)
       lastLeft = stamp + left
@@ -38,8 +47,8 @@ export function comparison(
     combine(split / 100)
   }
   // An explicit one-pixel readback waits for the GPU. Never put this stall in the playback loop.
-  function measure(left: number, right: number, time: number, view: number) {
-    pose(time, view)
+  function measure(left: number, right: number, time: number, view: number, free?: View) {
+    pose(time, view, free)
     const pixel = new Uint8Array(4)
     const sample = (mask: number, target: T.WebGLRenderTarget) => {
       const start = performance.now()
@@ -61,6 +70,10 @@ export function comparison(
     return { left: median(a), right: median(b), size: size.x + ' × ' + size.y }
   }
   return {
+    currentView(): View {
+      const e = new T.Euler().setFromQuaternion(camera.quaternion, 'YXZ')
+      return [camera.position.x, camera.position.y, camera.position.z, e.y, e.x]
+    },
     draw,
     measure,
   }

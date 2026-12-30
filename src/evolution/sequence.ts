@@ -3,7 +3,10 @@ import { locationFor, type Location } from './scenes'
 export const modes = ['Build', 'Isolate', 'Remove one'] as const
 export type Mode = (typeof modes)[number]
 
+// Position, heading and elevation. Older links contain only the shot number.
+export type View = [number, number, number, number, number]
 export type Setup = {
+  free?: View
   mask: number
   selected: number
   mode: Mode
@@ -13,14 +16,18 @@ export type Setup = {
   shot: number
 }
 export function encode(s: Setup) {
-  return '#mix=' + [s.mask, s.selected, modes.indexOf(s.mode), s.split, +s.compare, s.time, s.shot].join(',')
+  const cam = s.free ? '&cam=' + s.free.join(',') : ''
+  return (
+    '#mix=' + [s.mask, s.selected, modes.indexOf(s.mode), s.split, +s.compare, s.time, s.shot].join(',') + cam
+  )
 }
 
 export function sequenceFor(place: Location) {
   const { layers, shots } = place
   const full = layers.reduce((v, l) => v | l.bit, 0)
   const buildTo = (count: number) => layers.slice(0, count).reduce((v, l) => v | l.bit, 0)
-  const initial = {
+  const initial: Setup = {
+    free: undefined,
     mask: full,
     selected: place.selected,
     mode: 'Build' as Mode,
@@ -47,7 +54,17 @@ export function sequenceFor(place: Location) {
     )
       return initial
     const [mask, selected, mode, split, compare, time, shot] = values.map(Number)
-    return { mask, selected, mode: modes[mode], split, compare: !!compare, time, shot }
+    const coords = new URLSearchParams(hash.slice(1)).get('cam')?.split(',').map(Number)
+    const free =
+      coords?.length === 5 &&
+      coords.every(Number.isFinite) &&
+      coords.slice(0, 3).every((n) => Math.abs(n) <= 120) &&
+      coords[1] >= 0.22 &&
+      Math.abs(coords[3]) <= Math.PI &&
+      Math.abs(coords[4]) <= 1.5
+        ? (coords as View)
+        : undefined
+    return { mask, selected, mode: modes[mode], split, compare: !!compare, time, shot, free }
   }
   function makeBrief(s: Setup, origin: string) {
     const { right } = pair(s)

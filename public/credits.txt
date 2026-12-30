@@ -45,8 +45,17 @@ The editorial catalog is based on the author's independent study index.
 The procedural ruins in tools/ruins.py and their Blender Cycles renders,
 the real-time temple.glb exported by tools/export-temple.py,
 the vector studies and the simulations were created for this project.
-All seven Scene Evolution environments use original procedural meshes and
-shaders. Images under harbor/ and scenes/ are rendered from those scenes.
+Scene Evolution uses original geometry and shaders. The painted panoramas,
+portal, shop fronts, signage and surface textures in scenery/ were created
+with OpenAI ImageGen for this project. The dragon and knight started from
+original ImageGen references and were modeled and textured in AssetForge
+with VecShape and UltraTex. AssetForge fitted the dragon skeleton with
+TokenRig and the humanoid rig with Make-It-Animatable. The dragon combines
+idle and wingbeat motion. The knight uses a UniMate guard motion. Both
+have custom animation edits for this workshop. The skinned GLBs were
+optimized with glTF Transform and meshoptimizer. Frames in harbor/ and scenes/ come from the
+same real-time scenes. The sky paintings are distant scenery, not simulated
+terrain. The portal shows a picture on a depth-tested disc.
 The mithril controller emblem (mithril.webp) was created for the workshop
 with OpenAI ImageGen. The compact vector mark is an original adaptation.
 The observatory panorama and the concept illustrations in studies/ were generated with OpenAI ImageGen.
@@ -58,6 +67,7 @@ Inter — The Inter Project Authors. SIL Open Font License 1.1, see inter-LICENS
 Space Grotesk — The Space Grotesk Project Authors. SIL Open Font License 1.1, see space-grotesk-LICENSE.txt
 Lucide and Feather icons — see lucide-LICENSE.txt
 Three.js — see three-LICENSE.txt
+Meshopt decoder — Arseny Kapoulkine, MIT, see meshoptimizer-LICENSE.txt
 React and React DOM — see react-LICENSE.txt
 
 Sources and videos belong to the credited authors. Videos are hosted externally.

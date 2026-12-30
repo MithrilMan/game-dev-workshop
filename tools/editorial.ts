@@ -45,12 +45,13 @@ const evolutionCode = new Map(
       'shaders',
       'sequence',
       'load',
-      ...(place.key === 'harbor' ? ['renderer'] : ['stage']),
+      ...(place.key === 'harbor' ? ['renderer'] : ['stage', 'actors']),
       place.key,
     ]
     const sources = scriptDigest(
       ...names.map((name) => 'evolution/' + name + '.ts'),
       'evolution/Viewport.tsx',
+      'evolution/CameraBar.tsx',
       'evolution/Evolution.tsx',
       'evolution/evolution.css',
       'temple/Divider.tsx',
@@ -58,7 +59,20 @@ const evolutionCode = new Map(
     const frames = Array.from({ length: place.layers.length + 1 }, (_, i) =>
       sha(readFileSync('public' + place.frame(i).slice(base.length))),
     )
-    return [place.key, sha([sources, place.layers, place.shots, place.selected, frames])]
+    const files: Record<string, string[]> = {
+      dragon: ['wyrm.glb', 'dragon.webp', 'terrain.webp'],
+      tactical: ['guard.glb', 'terrain.webp'],
+      forest: ['terrain.webp', 'realms.webp'],
+      temple: ['terrain.webp', 'realms.webp'],
+      harbor: ['shops.webp'],
+      neon: ['shops.webp', 'signs.webp'],
+      coast: ['coast.webp'],
+    }
+    const scenery = (files[place.key] ?? []).map((name) => sha(readFileSync('public/scenery/' + name)))
+    return [
+      place.key,
+      sha([sources, place.layers, place.shots, place.selected, place.loop ?? false, frames, scenery]),
+    ]
   }),
 )
 const benchCode = scriptDigest('labs/OrbitBench.tsx', 'labs/studies.ts', 'labs/lessons.css')
@@ -106,6 +120,7 @@ const modules = {
 const articleCode = scriptDigest(
   'App.tsx',
   'Navigation.tsx',
+  'header.css',
   'styles.css',
   'agents.css',
   'Offline.tsx',

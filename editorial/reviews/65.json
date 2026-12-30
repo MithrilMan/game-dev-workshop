@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "Grass fans appear on both sides of the stepping stones. The unscattered base and the removal keep the mushrooms and route. The seeded path exclusion cannot prevent all plant overlap.",
+      "reason": "Stage 1 fills the moss banks with ferns while leaving the center stones exposed. Removal keeps the red mushrooms and tree inside the gate. The seed and path exclusion do not guarantee separation between plants.",
       "version": 1,
-      "fingerprint": "fa4e03c090f09134f75f27ccb95a4af8b37e7630b2aeb49a01bd3ca79afc7e0b",
-      "reviewed": "2026-12-28"
+      "fingerprint": "d2945960324b72af99c7619c48470815711646ffcd5651ba34c520d28c79fc30",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

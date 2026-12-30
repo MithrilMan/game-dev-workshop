@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "The helmet stays visible while hidden fragments of the scout behind the left wall turn cyan. Removal leaves the wall solid. Only the friendly scout enters the separate depth pass.",
+      "reason": "With teams on, stage 7 restores the hidden legs and lower shield of the stepping scout in cyan. Removal exposes the wall again, leaving the visible helmet intact. The extra depth pass reuses only the first instance’s joint matrices.",
       "version": 1,
-      "fingerprint": "887e6b1a388b5b27aa741888032157c74418cd61b1629d2a1dfe64ceca436ba6",
-      "reviewed": "2026-12-28"
+      "fingerprint": "4a6f816d5bee9cc9339ebb9563dec698b45207e7becd7c329245f8384ec9c611",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

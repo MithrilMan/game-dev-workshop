@@ -46,10 +46,10 @@
     },
     "evolution": {
       "status": "verified",
-      "reason": "A narrow moving web appears under water over a textured, refracted and attenuated bed. Removal keeps the waves but loses the web. The pattern approximates focusing without tracing light paths.",
+      "reason": "With sand, refraction and absorption retained, stage 6 adds narrow irregular light lines on the submerged slopes. Removal keeps the wider wave glints. The focusing pattern is synthetic.",
       "version": 1,
-      "fingerprint": "29da09ac359584c8a8f0253a724ccff1d8aad6e4f7c26cb5c638e85cf287a55b",
-      "reviewed": "2026-12-28"
+      "fingerprint": "29a1e17f19c614ce689aa4b124c2bd2747a7f11a6c8f75032814d4765997681e",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",

@@ -17,6 +17,9 @@ export async function publishWorker(prefix: string, ids: number[]) {
       .map((f) => '/learn/' + f),
     '/api/scenes.json',
     ...gallery.map((s) => '/api/' + s.slug + '.json'),
+    ...readdirSync('dist/scenery')
+      .sort()
+      .map((f) => '/scenery/' + f),
     ...readdirSync('dist/scenes')
       .sort()
       .map((f) => '/scenes/' + f),
@@ -27,6 +30,7 @@ export async function publishWorker(prefix: string, ids: number[]) {
     '/MIT.txt',
     '/CC-BY-4.0.txt',
     '/three-LICENSE.txt',
+    '/meshoptimizer-LICENSE.txt',
     '/llms.txt',
     '/api/catalog.json',
     '/inter-LICENSE.txt',
@@ -77,7 +81,12 @@ export async function publishWorker(prefix: string, ids: number[]) {
     hash.update(data)
     size += data.length
   }
-  const config = JSON.stringify({ prefix, files: core.map((f) => prefix + f), pack: prefix + pack, pictures })
+  const config = JSON.stringify({
+    prefix,
+    files: core.map((f) => prefix + f),
+    pack: prefix + pack,
+    pictures,
+  })
   const worker = readFileSync('tools/sw.js', 'utf8')
   const version = hash.update(config).update(worker).digest('hex').slice(0, 16)
   writeFileSync(
