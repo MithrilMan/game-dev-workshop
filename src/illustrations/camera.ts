@@ -515,28 +515,48 @@ export const camera: Plates = {
     'Shadow weight',
   ),
   214: pic(
-    'Uniform fog',
-    'Density with altitude',
-    'Read the horizontal bars from the ground up. Each equal climb multiplies density by the same fraction. The tower emerges at the top even while the base stays buried.',
-    (b, p) => {
-      const density = (i: number) => (b ? Math.exp(-i * 0.26 * p) : 1)
-      return (
-        hill(104, D) +
-        rect(47, 30, 34, 85, S) +
-        solid('M38 31L64 10 90 31Z', V) +
-        loop(4, (i) => rect(60, 40 + 18 * i, 8, 11, O)) +
-        loop(
-          11,
-          (i) =>
-            alpha(0.82 * density(i), rect(0, 105 - i * 10, 118, 10.3, C, 0)) +
-            rect(132, 106 - i * 10, 91 * density(i), 6, C, 1),
-        ) +
-        text(63, 131, 'Fog layer', W, 10) +
-        text(177, 131, 'Density →', C, 10)
-      )
+    'Fog density at each window',
+    'Light that gets through',
+    'Each floor up halves the fog density in this example. Slide the upper lamp away from its observer. When do both paths let the same fraction of light through?',
+    (paths, p) => {
+      if (!paths)
+        return (
+          rect(14, 21, 44, 108, S, 2) +
+          solid('M7 23L36 3L65 23Z', V) +
+          loop(4, (i) => {
+            const y = 116 - 27 * i
+            const density = 2 ** -i
+            return (
+              rect(30, y - 7, 12, 14, O, 2) +
+              text(82, y + 4, i * 10 + ' m', W, 12) +
+              rect(108, y - 5, 65, 10, D, 1) +
+              rect(108, y - 5, 65 * density, 10, C, 1) +
+              text(206, y + 4, density * 100 + '%', W, 12)
+            )
+          })
+        )
+      return loop(2, (i) => {
+        const y = 36 + i * 64
+        const meters = i ? 100 : Math.round(100 + 200 * p)
+        const transmission = 2 ** (-meters / (i ? 100 : 200))
+        const x = 26 + 0.62 * meters
+        return (
+          text(35, y - 17, i ? '0 m' : '10 m', W, 12) +
+          text(148, y - 17, meters + ' m path', W, 12) +
+          line(27, y, x, y, C, 2) +
+          oval(18, y, 9, 6, W) +
+          dot(19, y, 3, B) +
+          rect(x - 2, y, 4, 10, S, 0) +
+          dot(x, y, 6, O) +
+          rect(13, y + 15, 107, 9, D, 2) +
+          rect(13, y + 15, 107 * transmission, 9, O, 2) +
+          text(177, y + 24, Math.round(1000 * transmission) / 10 + '% through', W, 11)
+        )
+      })
     },
-    'Falloff',
-    (p) => Math.round(100 * Math.exp(-10 * 0.26 * p)) + '% at the top',
+    'Upper path',
+    (p) => Math.round(100 + 200 * p) + ' m',
+    0,
   ),
   215: pic(
     'Cloud silhouette',
@@ -794,17 +814,59 @@ export const camera: Plates = {
     0,
   ),
   225: pic(
-    'Fixed 50° horizontal view',
-    'Adjustable horizontal view',
-    'Keep the camera in place. As the angle widens, more trees fit along the edges and the middle character shrinks. The frame stays the same size.',
-    (b, p) => {
-      const angle = b ? 50 + 50 * p : 50
-      const scale = (1.5 * Math.tan((25 * pi) / 180)) / Math.tan((angle * pi) / 360)
-      const row = loop(15, (i) => tree(-104 + i * 32, 110, 0.8, i % 2 ? S : V))
-      return group(120, 70, group(-120, -70, row + actor(120, 111, 1.33, O)), scale)
+    'Banners seen from above',
+    'Through the camera',
+    'The two dots mark the suns on the banners. Open the angle until the edges of the blue triangle reach them. Where do the suns appear in the camera picture?',
+    (view, p) => {
+      const angle = 60 + 18 * p
+      const spread = Math.tan((angle * pi) / 360)
+      // The discs sit 8 cm in front of the poles.
+      const bearing = 3.5 / 5.07
+      const seen = spread >= bearing
+      if (!view) {
+        const half = 94 * spread
+        return (
+          rect(80, 10, 80, 101, '#353857', 1) +
+          solid('M120 106 L' + (120 - half) + ' 12H' + (120 + half) + 'Z', '#25659e') +
+          loop(2, (i) => {
+            const s = i ? 1 : -1
+            const x = 120 + 66 * bearing * s
+            return (
+              line(120, 106, 120 + s * half, 12, '#72deff', 2) +
+              rect(x - 8, 32, 16, 16, '#bf203b', 2) +
+              dot(x, 40, 4, O) +
+              text(x + 24 * s, 44, 'Sun', W, 12)
+            )
+          }) +
+          dot(120, 106, 6, W) +
+          text(120, 132, 'Camera · ' + angle.toFixed(1) + '°', W, 14)
+        )
+      }
+      const focal = 120 / spread
+      return (
+        rect(0, 0, 240, 111, '#91bdde', 1) +
+        solid('M0 70L47 36L100 67L165 32L240 50V111H0Z', '#837196') +
+        solid('M0 111L120 55L240 111Z', '#cd9880') +
+        group(
+          120,
+          55,
+          rect(-39, -17, 78, 27, D, 0) +
+            rect(-12, -27, 24, 37, B, 0) +
+            solid('M-16 -27L0 -47L16 -27Z', D) +
+            rect(-8, -11, 16, 21, O, 1) +
+            poly(0, 0, 4, 4, W),
+          focal / 205,
+        ) +
+        loop(2, (i) => {
+          const x = 120 + (i ? 1 : -1) * focal * bearing
+          return group(x, 52, solid('M-8 -36H8V11L0 19L-8 11Z', '#bf203b') + dot(0, -16, 3.8, O), focal / 105)
+        }) +
+        text(120, 132, seen ? 'Sun centers in view' : 'Sun centers outside', W, 13)
+      )
     },
-    'Field of view',
-    (p) => Math.round(50 + 50 * p) + '°',
+    'Sprint effect',
+    (p) => Math.round(p * 100) + '%',
+    100,
   ),
   226: pic(
     'Bright source',
@@ -978,6 +1040,34 @@ export const camera: Plates = {
       path('M67 50H86V70H67Z', B, 4) +
       path('M67 50H86V70H67Z', W, 2),
     'Grade amount',
+  ),
+  235: pic(
+    'Starting exposure',
+    'With compensation',
+    'Each pair shows two neighboring patches. The numbers are example light values before clipping. The swatches show what you see when the display cuts off at 1.',
+    (adjusted, p) => {
+      const gain = adjusted ? 2 ** (4 * p - 2) : 1
+      const pair = (x: number, title: string, a: number, b: number) =>
+        text(x, 23, title, W, 14) +
+        [a, b]
+          .map((sample, i) => {
+            const value = sample * gain
+            const shade = Math.round(255 * (1.055 * Math.min(value, 1) ** (1 / 2.4) - 0.055))
+            const left = x + (i - 1) * 51
+            return (
+              rect(left, 34, i === 0 ? 102 : 51, 68, 'rgb(' + [shade, shade, shade] + ')', 0) +
+              text(left + 25.5, 123, value.toFixed(3).replace(/0$/, ''), W, 13)
+            )
+          })
+          .join('')
+      return rect(0, 0, 240, 140, '#101623') + pair(62, 'Feathers', 0.1, 0.2) + pair(178, 'Snow', 0.6, 0.8)
+    },
+    'Compensation',
+    (p) => {
+      const stops = Math.round(p * 400 - 200) / 100
+      return (stops > 0 ? '+' : '') + stops + ' EV'
+    },
+    75,
   ),
   236: pic(
     'Limit at reference white',

@@ -334,7 +334,7 @@ export function Bench({ id }: { id: number }) {
           <p>{method}</p>
           {custom && status === 'ready' && (
             <p>
-              Drag the view or use the arrow keys to {id === 237 ? 'pan both pictures' : 'orbit'}. Press + or
+              Drag the view or use the arrow keys to {id === 237 ? 'pan both pictures' : id === 225 ? 'look around' : 'orbit'}. Press + or
               − to zoom and Home to center the view.
             </p>
           )}

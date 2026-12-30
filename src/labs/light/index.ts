@@ -26,21 +26,20 @@ export const lessons: Record<number, Lesson> = {
   86: study(
     pct('Warp strength'),
     ['Field scale', 1, 12, 4, ''],
-    'Trace the pale center vein. Start with zero warp, then raise the strength. Increasing field scale turns broad bends into tight curls.',
-    'Two noise samples offset the coordinates before the vein pattern is evaluated. The slab itself stays rectangular.',
+    'Use the red stones to find the middle of each tile. Watch the white vein and the thin gold lines beside it. Try changing Field scale at zero strength and again at full strength.',
+    'The shader draws the same bands on two flat tiles. Two smooth noise patterns tell it how far to look across and up or down for the color of each point on the right. The readout is a bound on either offset, in fractions of the tile width. The frame and its gold trim always use the original coordinates.',
   ),
-  87: study(
-    pct('Edge displacement'),
-    ['Main lobes', 2, 27, 9, ''],
-    'Look for the amber molten rim as the cut in the steel changes. Compare a few deep bites with many small ones.',
-    'A bounded combination of angular waves perturbs the radius. The mask can undulate but cannot split into separate islands.',
-  ),
-  88: study(
-    pct('Rain level', 48),
-    angle('Reflected window'),
-    'Sweep the bright window over the paving. Pools first collect in the low spots and make the reflected bars sharper.',
-    'The same procedural mask darkens diffuse stone and narrows a synthetic window reflection. It stores no water between frames.',
-  ),
+  87: {
+    controls: [pct('Offset strength', 65), ['Cells across the hole', 2, 27, 9, '']],
+    observation: 'Follow the red X near the bottom of each map. Turn Offset strength down to zero, change the cell count and then bring the noise back. Does the compass move?',
+    method: 'A clean circle 20 cm across cuts the first map. On the second, smooth noise shifts the test for each point by up to 4 cm in either direction. The cell count spans the original diameter. The glowing strip follows the same test. This is a fixed pattern on a flat sheet, with no simulation of fire.',
+  },
+  88: {
+    controls: [['Time', 0, 100, 58, ' s'], ['Lantern position', -65, 65, 0, ' cm']],
+    cycle: { axis: 0, milliseconds: 12000, once: true },
+    observation: 'Press Play and watch the lantern in the paving. Rain stops at 40 seconds. At 58 seconds, slide the lantern from the middle to either edge. Where can you still see the panes?',
+    method: 'A shallow hollow and the joints dry more slowly. A mask darkens damp stone and sharpens a reflection by sampling a less blurred version of the lantern. We reflect the view direction toward the lamp on a flat plane. Only this lamp appears in the reflection. The drying times are invented and no water flows between stones.',
+  },
   89: study(
     ['Projector X', -190, 190, 56, ' cm'],
     ['Mark diameter', 55, 260, 184, ' cm'],
@@ -158,12 +157,12 @@ export const lessons: Record<number, Lesson> = {
     'Reduce the fine chop to reveal two long swells. Shift the phase to move the crests through the wire grid.',
     'A 64 × 64 inverse FFT reconstructs a periodic height field from a small authored spectrum. The phase control scrubs an illustrative cycle without a wind model.',
   ),
-  111: study(
-    pct('Shutter opening'),
-    pct('Bounce strength', 70),
-    'Open the shutter to widen the direct pool of sunlight. Watch the shaded wall above it respond to light returned by the floor.',
-    'A moving aperture controls both the direct footprint and an analytic one-bounce estimate. There is no delayed cache update.',
-  ),
+  111: {
+    controls: [pct('Shutter opening', 50), pct('Bounce strength', 100)],
+    cycle: { axis: 0, milliseconds: 4900, once: true },
+    observation: 'Press Play and watch the sun and moon on the wall as daylight crosses the rugs. Leave both rugs in the light and turn Bounce strength down to zero. What stays bright?',
+    method: 'Sunlight falls straight down through a ceiling shutter above the frame. We calculate one diffuse reflection from each sunlit rectangle to the flat wall. Each rug has one average color. The wall also receives a little constant light. There are no obstacles between floor and wall, and the light updates immediately.',
+  },
   118: study(
     pct('Wall reflectance', 72),
     ['Lamp position', -190, 190, -63, ' cm'],

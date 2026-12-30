@@ -108,6 +108,7 @@ function modelDigest(id: number) {
   if (id === 143) return [study, domain(id), scriptDigest('labs/light/contact.ts'), still]
   if (id === 145)
     return [study, domain(id), scriptDigest('labs/light/capsules.ts', 'labs/light/footprint.ts'), still]
+  if (id === 111) return [study, domain(id), scriptDigest('labs/light/gallery.ts'), still]
   if (id === 120) return [study, domain(id), scriptDigest('labs/light/gate.ts')]
   if (id === 288) return [study, domain(id), scriptDigest('labs/pipeline/gatehouse.ts'), still]
   if (id === 223)
@@ -124,6 +125,7 @@ function modelDigest(id: number) {
       scriptDigest('labs/pipeline/followRunner.ts', 'labs/pipeline/viaduct.ts', 'illustrations/follow.ts'),
       still,
     ]
+  if (id === 225) return [study, domain(id), scriptDigest('labs/pipeline/citadel.ts'), still]
   if (id === 239)
     return [
       study,
@@ -132,6 +134,7 @@ function modelDigest(id: number) {
     ]
   if (id === 179) return [study, domain(id), scriptDigest('labs/motion/grain.ts', 'illustrations/samplePattern.ts'), still]
   if (id === 247) return [study, domain(id), scriptDigest('labs/pipeline/shield.ts'), still]
+  if (id === 265) return [study, domain(id), scriptDigest('labs/pipeline/relay.ts'), still]
   if (id === 258) return [study, domain(id), scriptDigest('labs/pipeline/porcelain.ts'), still]
   if (id === 248) return [study, domain(id), scriptDigest('labs/pipeline/clusters.ts'), still]
   if (id === 210) return [study, domain(id), scriptDigest('labs/motion/cloudFarms.ts'), still]
@@ -152,8 +155,12 @@ function modelDigest(id: number) {
   if (id === 80) return [study, domain(id), scriptDigest('labs/craft/impostor.ts'), still]
   if (id === 44) return [study, domain(id), scriptDigest('labs/craft/weave.ts'), still]
   if (id === 46) return [study, domain(id), scriptDigest('labs/craft/packedTile.ts'), still]
+  if (id === 60) return [study, domain(id), scriptDigest('labs/craft/sundown.ts', 'illustrations/order.ts'), still]
   if (id === 53) return [study, domain(id), scriptDigest('labs/dials.ts'), still]
   if (still && surfaces[id]) return [study, domain(id), still]
+  if (id === 87) return [study, domain(id), scriptDigest('labs/light/burnedChart.ts'), still]
+  if (id === 88) return [study, domain(id), scriptDigest('labs/light/pavement.ts'), still]
+  if (id === 86) return [study, domain(id), scriptDigest('labs/light/marble.ts'), still]
   if (id === 97) return [study, domain(id), scriptDigest('labs/light/sunset.ts'), still]
   if (id === 92) return [study, domain(id), scriptDigest('labs/light/coast.ts'), still]
   if (id === 100) return [study, domain(id), scriptDigest('labs/light/harbour.ts'), still]

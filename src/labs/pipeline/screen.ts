@@ -13,8 +13,6 @@ import type { Study } from '../../worlds/primitives'
 const shaders: Record<number, string> = {
   221: `for(int i=0;i<16;i++)col+=race(uv+vec2(.26*A*B*(float(i)/15.-.5),0.),.5)/16.;`,
   222: `for(int i=0;i<16;i++)col+=race(uv,.5+.51*A*B*(float(i)/15.-.5))/16.;`,
-  225: `float ratio=tan(radians(a*.5+9.*B))/tan(radians(59.));
- col=race(.5+(uv-.5)*ratio,.5);`,
   226: `col=race(uv,.5);
  for(int i=0;i<7;i++){
   float t=float(i)*.27-.62;
@@ -56,11 +54,6 @@ const shaders: Record<number, string> = {
  col=mix(col,vec3(1.,.95,.35),arrow(uv,vec2(.34,.32),dx));`,
   257: `float shift=A*.28;
  col=mix(race(uv,.54-shift+shift*B),race(uv,.54),.48);`,
-  265: `vec2 scale=vec2(a,.5*a);
- vec2 p=vec2(.25+.5*fract(uv.x*2.),uv.y);
- vec2 q=(floor(p*scale)+.5)/scale;
- vec3 current=race(q,.56);
- col=uv.x<.5?current:mix(current,race(q,.56-B*.22),.55);`,
   266: `vec2 scale=vec2(a,.5*a);
  vec2 p=vec2(.15+.5*fract(uv.x*2.),uv.y);
  vec2 q=(floor(p*scale)+.5)/scale;
@@ -226,7 +219,7 @@ export function screen({ root, id, a, b }: Study) {
  ${road ? 'source=vec2(' + ([226, 231].includes(id) ? '.15+.7*A' : '.64') + ',.718);' : ''}
  vec3 col=vec3(0.);
  ${shaders[id] ?? samplingCases[id]}
- ${[256, 260, 261, 262, 263, 264, 265, 266, 267].includes(id) ? 'if(abs(uv.x-.5)<.002)col=vec3(1.);' : ''}
+ ${[256, 260, 261, 262, 263, 264, 266, 267].includes(id) ? 'if(abs(uv.x-.5)<.002)col=vec3(1.);' : ''}
  gl_FragColor=vec4(clamp(col,0.,1.),1.);
  }`,
   })
@@ -238,7 +231,6 @@ export function screen({ root, id, a, b }: Study) {
   if (id === 262) return 'Stair steps / Search radius ' + a + ' px'
   if (id === 263) return 'Single frame / Phases × ' + a + ' at ' + b + '% weight'
   if (id === 264) return 'Source grid / Jitter phases × ' + b
-  if (id === 265) return 'Current / History shifted by ' + (0.0022 * a * b).toFixed(1) + ' source pixels'
   if (id === 266) return 'Old exhaust retained / ' + b + '% rejection in plume cores'
   if (id === 267) return 'Gold sample / Gold + cyan · ' + (b * 0.0065).toFixed(2) + ' px horizontal offset'
   if (id === 234) return (a ** 3).toLocaleString('en-US') + ' RGB table entries'
@@ -254,7 +246,6 @@ export function screen({ root, id, a, b }: Study) {
       (((id === 221 ? 0.26 : 0.51) * a * b) / 100).toFixed(1) +
       '% of frame during exposure'
     )
-  if (id === 225) return 'Horizontal field of view · ' + (a + 0.18 * b).toFixed(1) + '°'
   if (id === 226) return 'Seven ghost images along the sun–center axis'
   if (id === 231) return 'Dust stays on the lens · Light moves with the sun'
   if (id === 238) return 'Toe → dark bumper · Shoulder → bright sky'

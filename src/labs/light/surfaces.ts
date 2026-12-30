@@ -162,50 +162,6 @@ export function surfaces(s: Study) {
         paving,
       )
       return 'Blend midpoint ' + a + '% height · transition spans ' + (0.8 + b * 0.6).toFixed(1) + '%'
-    case 86:
-      panel(
-        s,
-        `
-    vec2 uv=p*b*.43;
-    vec2 q=p+a*.018*(vec2(cloud(uv),cloud(uv+7.))-.5);
-    float v=q.y+.28*q.x;
-    float thick=pow(abs(cos(v*5.7)),13.);
-    float thread=pow(abs(cos(v*26.)),20.);
-    rgb=mix(ink,sea,.22+.64*cloud(q*1.8))+.44*teal*thick+.45*gold*thread*thick;
-    rgb+=foam*ridge(v,.014);
-  `,
-      )
-      return 'Lookup shift per axis up to ' + ((a * 0.9) / 6.4).toFixed(1) + '% of slab width'
-    case 87:
-      panel(
-        s,
-        `
-    float t=atan(p.y,p.x);
-    float r=length(p);
-    float offset=.64*sin(b*t)+.21*cos((b+7.)*t)+.15*sin((b*3.+1.)*t);
-    float d=r-.98-.0044*a*offset;
-    vec3 iron=vec3(.14,.2,.26)*(.76+.22*noise(p*24.)+.3*sin(p.x*3.+p.y))*(1.-.44*grid(p*.75,.009));
-    rgb=mix(iron,ink,smoothstep(-.006,.006,-d));
-    rgb+=gold*(exp(-abs(d)*13.)*.55+ridge(d,.027))+.68*foam*ridge(d,.009);
-  `,
-      )
-      return 'Radius changes by up to ' + ((a * 0.44) / 0.98).toFixed(1) + '%'
-    case 88:
-      panel(
-        s,
-        heights +
-          `
-   float wet=smoothstep(z-.07,z+.07,mix(-.07,1.13,a*.01));
-   vec2 glass=p-vec2(b*.035+.21*noise(p*5.),0.);
-   float softness=mix(.63,.033,wet);
-   vec2 d=abs(glass)-vec2(.86,1.21);
-   float pane=1.-smoothstep(-softness,softness,max(d.x,d.y));
-   float mullions=smoothstep(.04,.05+softness,min(abs(glass.x),abs(glass.y)));
-   rgb=basalt*(1.-.68*wet)+vec3(.53,.81,1.)*pane*mullions*(.11+.78*wet);
-  `,
-        paving,
-      )
-      return 'Rain level ' + a + '% · low spots fill first'
     case 89:
       return stencil(s)
     case 91:

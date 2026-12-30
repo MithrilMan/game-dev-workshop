@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The white route to the floor and orange return to the shaded card now match the shutter drawing. The hallway experiment separately tests changes to wall color and update delay.",
+      "reason": "A red spell could light the stairs directly or through the steps. White daylight over two rugs makes the difference visible. Turning off the reflection leaves the rugs bright. Closing the shutter distinguishes immediate updates here from a lingering tint in cached GI.",
       "version": 1,
-      "fingerprint": "e635e3f2202da10b6139f0e44fc9ba6c1c58a752062ff79e6e842fdd4ee1b3e8",
-      "reviewed": "2026-12-29"
+      "fingerprint": "b2fe929fa538adb091f4fe3ceeaaa41410b963b318567b5ae879a77b64d00c87",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "With the shutter closed both the floor patch and the reflected path vanish. Opening it reveals a white incoming arrow and an orange second leg to the shaded card. Intensities are identified as illustrative.",
+      "reason": "In the enlarged section and the stacked phone view the vertical white arrow ends at the same spot on the rug. Only the added red path goes back up and left to the wall, outside the beam. The tint illustrates strength.",
       "version": 2,
-      "fingerprint": "6d4fec19bb7942c9eeb69606257451fe5e02baef22cb0590a350487d4d2add5e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7e22189f4949e56356fbdfd4c343844194d1a150831fea9b95d800c0a3dab121",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Closing the shutter removes the floor patch and the orange arrow to the shaded card together. Reopening it restores the indirect route with explicitly illustrative brightness.",
+      "reason": "At 0 both wall sections match. Increasing bounce in quarter steps restores the red arrow and brightens the second wall without changing the rug. Checked reversal, reset and the saved 50% diagram.",
       "version": 1,
-      "fingerprint": "315ce810676ad9cbd89768df5051f6a883271f78bdbabd82c6ed96cc6d6008c4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a693fc5dd5a4e3b65a5d18b91080b95ca56e3e804b6ab6ae122182f0d70dd4ed",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Lumen technical details discuss light leaks through thin surfaces. The Lumen lighting and final gather update controls document the trade between caching and change propagation.",
+      "reason": "PBRT explains the distance and cosine terms behind the wall calculation. Epic describes color bleeding, delayed propagation under Lighting Update Speed and the risk of leaks in simplified geometry. The example does not run Lumen.",
       "version": 1,
-      "fingerprint": "bc416638af4c4836505920506196e871d1aa0f3085917f2ca64a658650e93018",
-      "reviewed": "2026-12-29"
+      "fingerprint": "cbea5373a59eddca07515cc7ed8b13c8d84651442adc2720ed22240f6b9ef989",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The bright spell and spread of red across several planes give the reader a concrete lighting update to predict. A still cannot isolate bounced light.",
+      "reason": "The underside of the stairs, banister and steps catch red from the hovering spell. The opening asks why a still cannot identify the path that red followed.",
       "version": 1,
-      "fingerprint": "450445a191f27072c58702a092d0707102d25f989576cd9237a05474cdfda9f6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8c1b5d9142a1f268486a78ecaf50ee4afd64e5fdde0aeac18230ed5a9b9e0a51",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "Closing the shutter removed both the sunlit floor strip and the wall glow. With the shutter open, zero bounce strength removed only the wall glow. This immediate analytic return omits lighting cache updates.",
+      "reason": "At five shutter settings from closed to open, WebGL samples on the sun and crescent agreed with independent numerical integration of the rectangles within one 8-bit code per channel. Disabling the reflection preserved floor pixels and had no effect with the shutter closed. Checked Play, interruption, camera, expansion, offline links, reset and the recorded fallback in Chrome. This is a single diffuse return with no cache or intervening objects.",
       "version": 2,
-      "fingerprint": "c6d5eaae1f23cc6c2f4bdf12d902372c90d8b62e67d46982cdd23f1f099123d6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0cae45e2827268a7d8b45cb2f5d4078ae7c8d87a187802f8bcf43ad469ebad65",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "Opening the shutter with bounce strength at 90% produced a lit floor strip and warm glow on the wall above it. The question separates direct illumination from the immediate one-bounce estimate.",
+      "reason": "At 50% opening the sun mural is pink and the crescent only slightly warm. At 100% the crescent is blue and the red rug is equally lit. Tested both exported presets in the article and Studio and both answers about white cloth retaining the path while changing its color.",
       "version": 1,
-      "fingerprint": "e058c63c11137dfcace234e49a88527334f863460987c0e09a2bb59a59aa9c1d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "07c26e4991faec4fc201dfba49c361fa139840c6faf1b8734f75b0278fcf1433",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The shutter opened with bounce strength at 90. The explanation identifies reflected floor light reaching a wall outside direct sun. Keyboard at 320 and 1440 px · Shutter opening 0% to 100%, Bounce strength 0% to 100%.",
+      "reason": "The sun and crescent are distinguishable by shape and position. Both coverage percentages and the named rugs fit at 320 px. Tested keyboard sliders, Play and Stop with reduced motion, both themes, diagram zoom and reset, restored camera and controls offline at 320, 390 and 1500 px. The still and caption identify the half-open state without WebGL.",
       "version": 1,
-      "fingerprint": "a7f32b137141e21f8da4313562bee4296443edc47ff74d79973956dd12e44572",
+      "fingerprint": "b5d68162ac5acb97ff7aafebe28c887fe01159ee387113d53dd42352e127eee6",
       "reviewed": "2026-12-30"
     }
   }

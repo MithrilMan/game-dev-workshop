@@ -1,3 +1,4 @@
+import { relay } from './relay'
 import { teaService } from './porcelain'
 import { gatehouse } from './gatehouse'
 import { impact } from './impact'
@@ -21,5 +22,6 @@ export function mount(root: Study['root'], id: number) {
   if (id === 239) return exposure(root)
   if (id === 288) return gatehouse(root)
   if (id === 258) return teaService(root)
+  if (id === 265) return relay(root)
   if (id === 259) return mosaic(root)
 }

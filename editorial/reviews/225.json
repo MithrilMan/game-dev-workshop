@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The car crop gives a visible consequence of adding 18° to the horizontal baseline. A fence post and bridge distinguish changing angle from moving the eye.",
+      "reason": "A sprint on a bridge leads to the angle on either side of the gate. The guard at two meters and gate at thirty distinguish stepping back from changing the lens. The closing comparison deliberately varies the player’s base angle.",
       "version": 1,
-      "fingerprint": "5eb19191bf05fa9d25ffeed84c2283dc0ee481459ba251fabb7b8136bd9f33c1",
-      "reviewed": "2026-12-29"
+      "fingerprint": "b5219e92af854449d2e838b531b0943881ded640496806584b5156877df801fa",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At 50° horizontal field of view the compositions match. At 100° more peripheral trees fit and the central character occupies less of the frame.",
+      "reason": "Matched the two sun centers to the field edges from above. At 51% they are just outside and at 52% inside, consistent with the positions of the discs in the live projection. The centered diamond stays put at both endpoint angles in narrow and enlarged views.",
       "version": 2,
-      "fingerprint": "b900cae4bcad39d7793614dbcdebd2af965d48bee0d53c006a44ccad539b380e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "76fe41761a1d373add0b230075ccce462bce26621d19d2f432fdf4dc4e701511",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Widening the horizontal angle adds peripheral landmarks while reducing subject size. Returning to 50° matches the fixed view without moving the camera.",
+      "reason": "Started the two-second widening from the keyboard, stopped at 30%, replayed to 78 degrees and interrupted with the slider. Pointer look moved the gate off center. Home restored direction and zoom. Changing zoom to 110% reduced the effective horizontal angle to 72.7 degrees.",
       "version": 1,
-      "fingerprint": "1a03b14c27903929738e79037593bf5d9ba573ca7ffa1432576d7444da56f041",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d906e505f18a0da76d4c639ea351a1aef642ca8e7a29b735e0221a4cf12daf65",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity Camera.fieldOfView defines a vertical angle and its aspect-ratio dependency. Epic’s glossary explains angular coverage. The road’s horizontal baseline is explicit.",
+      "reason": "Epic defines the angle at the lens. Unity specifies a vertical FOV and the dependence on aspect ratio. Three.js documents the perspective camera and effective vertical field with zoom. The sprint curve and two-second demonstration are design choices.",
       "version": 1,
-      "fingerprint": "34f532c26c71b9ad8fb8fe2878408acd39b1464035aa68266370f492737f3550",
-      "reviewed": "2026-12-29"
+      "fingerprint": "fba4e54daa09fe345c13ba97a0a28c215f600316ec076773941ac4cc0c1e41b3",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The central castle and peripheral flags show which landmarks a narrower horizontal angle would omit. The caption refers specifically to the side guides.",
+      "reason": "The original castle painting leaves the two large red banners outside the inset outline and the gateway inside. The landmarks hold up at phone size. The illustration introduces framing without claiming a measured angle.",
       "version": 1,
-      "fingerprint": "52a6a865b8e62e087c96a108b85a09668a417562f6f591d31f134cf263905759",
-      "reviewed": "2026-12-27"
+      "fingerprint": "37982b3222ee9a6426e2aa55ff2ce8134cd5adf1c2ca3dca6bd87b0cf7312432",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "The narrow end crops the rear lights. At the wide end peripheral lamps and both road edges return. At a 78° base, changing speed response moves the effective angle from 78° to 96° without introducing parallax.",
+      "reason": "Checked the perspective projection at 40° through 118°. Read back gold at the projected sun center as the sprint crossed 52%, and the same diamond pixel at center even when zooming. The camera only turns in place. The example isolates widening from actual running.",
       "version": 2,
-      "fingerprint": "83359ddec00ec90b7c0f26cb3776aec86cef9e3fb3a55848694a0a466934da2a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "36848479c467b97dc103a336a38fc094cca80bb493e039d9d83f2d36a799311d",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "At a 60° baseline the plate is below the crop. Full response fits the plate and rear lights while the road keeps the same vanishing point.",
+      "reason": "At a fixed 60° baseline the lanterns frame the walking view and both sun banners enter at 78°. The gate shrinks around its diamond. Both answers about the guard distinguish peripheral coverage from being able to see around a post.",
       "version": 1,
-      "fingerprint": "84b7508eb8bbfb7e17cd872ed81e99471b0e17e11ad6a354a0112842a07c8a09",
-      "reviewed": "2026-12-29"
+      "fingerprint": "5739232939f3e7e0d980a07eae16a4a59f57090b971ec9098f7a0218b78db0b6",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The widened field reports 78° horizontally. The framing question identifies both taillights and the plate. Keyboard at 320 and 1440 px · Horizontal FOV 40° to 100°, Speed response 0% to 100%.",
+      "reason": "Checked reduced motion with no autoplay, keyboard stepping and reset, enlarged and phone views, both themes, the numeric directions of the field change, offline saved controls in article and Studio, and the still with WebGL unavailable.",
       "version": 1,
-      "fingerprint": "bcf2faa73a312ef63bb3ad457e86a2220de7eb305d0086b00fa69100b239d9ba",
+      "fingerprint": "e2fbffa55618bbf36318d962fc990ff0c35b544046eb3ac13d18dfda00431dcd",
       "reviewed": "2026-12-30"
     }
   }

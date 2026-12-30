@@ -1,3 +1,4 @@
+import { edgeBadge } from './edgeBadge'
 import { bevelProfile } from './bevelProfile'
 import {
   pic,
@@ -361,32 +362,7 @@ export const art: Plates = {
     'Shell expansion',
     (p) => Math.round((1200 * p) / 41) + '%',
   ),
-  15: pic(
-    'Input brightness',
-    'Edges above cutoff',
-    'Compare neighboring shades. The disk differs from its background by 25 percentage points, the inner rim by 60 and the outer rim by 90. Raise the cutoff until even the strongest edge disappears.',
-    (b, p) => {
-      const edges = [25, 60, 90].filter((step) => step > p * 100).length
-      return (
-        rect(18, 8, 204, 124, B, 6) +
-        (b
-          ? (p < 0.9 ? poly(120, 67, 45, 6, C) + poly(120, 67, 42, 6, B) : '') +
-            (p < 0.6 ? poly(120, 67, 37, 6, C) + poly(120, 67, 34, 6, B) : '') +
-            (p < 0.25 ? dot(120, 67, 18, C, 2.4) : '') +
-            text(120, 124, edges + (edges === 1 ? ' edge' : ' edges'), C)
-          : rect(18, 8, 204, 124, color(0), 6) +
-            poly(120, 67, 44, 6, color(0.9)) +
-            poly(120, 67, 36, 6, color(0.3)) +
-            dot(120, 67, 18, color(0.55)) +
-            text(120, 70, '55', B, 11) +
-            text(120, 44, '30', W, 10) +
-            text(62, 70, '0', W) +
-            text(120, 124, 'Rim 90%', W, 10))
-      )
-    },
-    'Cutoff',
-    (p) => Math.round(p * 100) + ' pts',
-  ),
+  15: edgeBadge,
   16: pic(
     'The doorway from above',
     'Where the game would draw',

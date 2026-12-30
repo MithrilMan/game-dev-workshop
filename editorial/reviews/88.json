@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The rain control connects narrow highlights to a smoother surface. Local drying and a mixed-material street distinguish water supply from accumulated state.",
+      "reason": "A walk past a lamp separates the patch of warm light from the inverted panes. The chapter explains why porous stone can look darker beside a brighter reflection, connects the drying clocks and asks what information a cart splashing water away would require.",
       "version": 1,
-      "fingerprint": "29a7d360a6f4ab20bf24b691d96644fef4495e2a17225f5b0a1fcd75abf415b1",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5537ff54eff6af09d02c59ec05e85df4d0e5fe4fe493c0eed10e3d7b1095d0b9",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At 76% rain the count reads 11 of 15, with four pale dry stones left. At full rain all fifteen show darker bases and thinner highlights at the same angles.",
+      "reason": "In the enlarged and phone graphs a single elapsed time picks out two heights. At 18 s the raised stone reads zero and the bottom of the hollow reads 70%. The shared endpoints are fully wet at zero and dry by 60 s.",
       "version": 2,
-      "fingerprint": "ae13af1cc2e70557a2683bfff0c419c1b97167d2f9dccdc7d9bb7d5e2a87d8e9",
-      "reviewed": "2026-12-27"
+      "fingerprint": "713a5428615b09813e7669b9ee2bc71e5abdafd14f523a6c6471d081fe2c0776",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "An amber lantern reflection extends toward the viewer through dark paving and breaks at the uneven pale dry strip on the right at 320 px.",
+      "reason": "The amber lamp by the shop appears again in a wet strip near the viewer. The pale stones at the right and the patch of light near the doorway give two useful references for the opening comparison.",
       "version": 1,
-      "fingerprint": "0aa67f2f0211cfc10b16ed48eb3c1f2be12c3737f6150c2f2cc51148a7d829e1",
-      "reviewed": "2026-12-27"
+      "fingerprint": "06e0efb66c738b8251db59fc0f6bae4dd5fb4514d6419833c5427f4a6c7ac5b3",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Rain coverage changes how many stones switch to the dark, glossy state. The visible count separates the number of wet tiles from the intensity of a single reflection.",
+      "reason": "Checked the moving dots at 17, 18 and 19 s. The raised value goes from 6% to zero and stays there while the hollow continues from 72% through 70% to 68%. Reversed the slider, reset to 18 s and restored 30 s offline.",
       "version": 1,
-      "fingerprint": "63578515e497da3bedd4b3cbad195aa6c589202775d4f269a40d860bd04f0ec3",
-      "reviewed": "2026-12-27"
+      "fingerprint": "160ad855228df0920c5009d8821998d05640438972be43df142074269f3bd18a",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Lagarde's wet surfaces analysis compares wet and dry diffuse and specular parameters and distinguishes a separate water layer. Epic's masks and parameter collections support combining local coverage with global weather.",
+      "reason": "Lagarde separates diffuse darkening, smoother reflections and uneven drying. Epic documents grayscale masks, per-pixel layer blending and shared material parameters. The 18 and 60 second drying times are teaching choices.",
       "version": 1,
-      "fingerprint": "f6b621b573e347f2214e7c09387b134606b6141ac0991fe33c12ebb38ef48af2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "37e94423de02ad23c48f3a56eca586948dadf7ed17f2ff6acd9a3e784c39a0c1",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "Low rain revealed a broken reflection in the joints. At full rain the paving darkened and the window bars sharpened. Moving the window swept the highlight over the same cracks. The height mask has no water history.",
+      "reason": "At 58 s the lamp moved from a clear reflection beside the yellow leaf to broken lines at both ends of the rail. Moving back restored identical pixels. WebGL readback confirmed unchanged shutters over time, matching dry frames at 0 and 100 s and reflected pane locations from three lamp positions and two oblique views. Checked Play, camera, zoom, reset and the recorded still. The shader reflects only the lamp and uses a timed mask without flow.",
       "version": 2,
-      "fingerprint": "ad99b6ff3160e1265b1e2f942e00d389a6d875910cfc8ff54736e8231956b5cc",
-      "reviewed": "2026-12-27"
+      "fingerprint": "92616e9957e8f8272bc1024804c7b7dfb9c01669b2206c2b8a2593a49c1c8b7e",
+      "reviewed": "2026-12-30"
     },
     "evolution": {
       "status": "verified",
@@ -53,16 +53,16 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "With the window at 25°, weak highlights in the joints became a sharp four-pane reflection over darker stones. This links diffuse and reflection changes without implying retained water.",
+      "reason": "Compared dry paving with the instant rain stops at 40 s in the article and Studio. A warm patch became an inverted lantern with its ring at the bottom, while stones on both sides darkened. Tried both answers and brought the light back over the hollow at a fixed time.",
       "version": 1,
-      "fingerprint": "3efd4ae28fb01b91db336eb872b2f246059590d44c2394991f49f9ca04062bf7",
-      "reviewed": "2026-12-29"
+      "fingerprint": "3a89b3b6978b2de4805726b617c359a472d3f08d3fa6754a40b6ae6f200a7a0b",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The paving joint anchors the reflected bars. The 92% rain state identifies low spots as the first to fill. Keyboard at 320 and 1440 px · Rain level 0% to 100%, Reflected window -65° to 65°.",
+      "reason": "The readout explicitly marks the end of rain and time since it stopped. Both sign and units fit on the lantern slider at 320 px. Tested keyboard and pointer, reduced motion, both themes, offline article and Studio links at 320, 390 and 1500 px and the still with WebGL disabled.",
       "version": 1,
-      "fingerprint": "4f6d72bbd52e0994ed5e703bc7df802a154182608cbce85c27033e071f441922",
+      "fingerprint": "d3a879969c850aa2eba1206b447f224bc9757511f305d99419d513b9fca1477b",
       "reviewed": "2026-12-30"
     }
   }

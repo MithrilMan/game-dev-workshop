@@ -178,19 +178,6 @@ const mask = `
   float vein=1.-smoothstep(.007,.028,min(abs(x),abs(fract(y*4.-abs(x)*3.)-.5)*.136));
   return mix(vec3(.035,.181,.045),vec3(.29,.83,.11),clamp(y*.46+.33+vein*.38,0.,1.));
  }`
-const dither = `
- float bayer(vec2 p){
-  vec2 q=mod(floor(p),2.);
-  return 2.*abs(q.x-q.y)+q.y;
- }
- vec3 paint(vec2 uv){
-  vec2 pixel=floor(uv*95.);
-  float offset=(4.*bayer(pixel)+bayer(pixel*.5)+.5)/16.-.5;
-  float shade=clamp(.85*uv.y+.15*uv.x,0.,1.);
-  float level=floor(shade*(a-1.)+.5+side*offset*b*.01)/(a-1.);
-  return mix(vec3(1.,.32,.14),vec3(.023,.029,.251),level);
- }`
-
 const aligned = `
  vec3 paint(vec2 uv){
   vec2 pt=mix(localPos.xy,worldPos.xy,side);
@@ -242,7 +229,6 @@ export const paints: Record<number, string> = {
   51: glass,
   52: curtain,
   59: mask,
-  60: dither,
   63: aligned,
   71: terrain,
   72: shuffle,

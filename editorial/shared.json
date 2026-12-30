@@ -63,19 +63,19 @@
   },
   "orbit": {
     "status": "verified",
-    "reason": "Timed the 1,600 step vase replay in Chrome. It finished in 3.93 s for a 3.8 s cycle. Checked moving frames and the last sample for the throw, sleeve and curl field too. The walk resumed from 25% and cycled. Keyboard changes to the time slider and preset switches stopped playback in all five studies.",
+    "reason": "The bridge uses the same pointer and keyboard controls to turn in place. Dragged right, centered with Home, checked plus and reset, stopped playback with a slider and restored a saved direction. Switched back to the lag and impact examples and compared their reference markers.",
     "reviewed": "2026-12-30",
     "files": {
-      "src/labs/OrbitBench.tsx": "71839553ce2104990ec643a80b5984a1620461519872e3ae5b7f38e8bdeb2ff0",
+      "src/labs/OrbitBench.tsx": "98ede948d0449a16f8b48af95fb17da798942c3d96e5b2446335fa6925fc9bff",
       "src/labs/spatial.ts": "e0fab312274e6c585303ebd780fb240906bec26819fd1430157e66235ecf9be3"
     }
   },
   "runtime": {
     "status": "verified",
-    "reason": "Checked the gate at widths 320, 375, 390 and 393 with pixel ratios from one to three. Samples inside the right moon remained yellow or solid blue. Browser resizing can still shift an individual row. Returned to the terrace and eclipse studies and confirmed the ring and shadow comparisons after changing lessons.",
+    "reason": "At 60 and 78 degrees the new projection preserved the central diamond. On returning to the other cameras the shield still showed normals and shifted highlights, the gate kept half coverage at either cell size and the tower reconstructed its cables.",
     "reviewed": "2026-12-30",
     "files": {
-      "src/labs/runtime.ts": "aed4beed43b846716fb94c6a027c33ac215bc5375b6a83e9e565e89c13d58fa1",
+      "src/labs/runtime.ts": "3e6f9730ca8c22e2ac3e08504bdd2620146cf998e9e8b19f73cf3096a85bfef8",
       "src/worlds/primitives.ts": "fd89fd98aeb713fe6b934b03c0bbf8ec149f7fcfb1876bd9bef11bcae52f5a0e"
     }
   },
@@ -153,7 +153,7 @@
   },
   "craft": {
     "status": "verified",
-    "reason": "Compared the new sun banners against the independent plain reference. Switched to the adjacent craft studies. The projection axes blend across the rounded block in 45, channel extraction reveals nine dots in 46, steel comes through the enamel in 48 and straight grain bends around the knot in 49.",
+    "reason": "Visited both setups across Studio. The packed tile still isolates its dark ring and white dots, the cloth goes from six to twenty repeats, the right dial acquires a streak, the leaf cuts out and the ordered marks scatter in the tiling study. The new sunset is the only one with sky palette strips.",
     "reviewed": "2026-12-30",
     "files": {
       "src/labs/craft/banners.ts": "5d00954f159e9886044f521a76a8c098fb90c236ad4f271656de4f7e21268443",
@@ -161,41 +161,46 @@
       "src/labs/craft/impostor.ts": "31cbfb25b1b20a3629bf41f517348ac8fd29df418b70002cffc0d0f35fbf1183",
       "src/labs/craft/kit.ts": "701118d87b5b50aa667d4b24349f7ea5abe4bb752cc6f01a9b01cf2ac5fca42d",
       "src/labs/craft/land.ts": "789579a28a99933ad957732bd12fe3cc8a7dcbeb70cb1c398ff69371b729ee43",
-      "src/labs/craft/mapping.ts": "88ddac83cbe805f58195eb68633214bfc06f9205bdcf2fb88f8a84d44d5aa511",
+      "src/labs/craft/mapping.ts": "bf4fdaffb92c5fddaa46dfefe187e14db7ea2c6e383a8b4b608425d7f35bc3c9",
       "src/labs/craft/mill.ts": "88c6ffcf36c304dfc30d60597a75b7ceaa2c64e2e9685347426c9f071db6c85d",
       "src/labs/craft/models.ts": "c763c4a57e6c9a6b954c9bfbc301f552292b1437653b9bf0f762d3637480aafa",
       "src/labs/craft/packedTile.ts": "b3a0abf0b79c37e1cdfb4a0f69b5ba1a3b509dcdbaf12e99e8c712d626e09d6e",
-      "src/labs/craft/paints.ts": "da6c3224d2ec7c27cf6507452aa686bd3beca5f0c15b6df3903127ada7f7d394",
+      "src/labs/craft/paints.ts": "eefb085409eefd9a92464b769d5c5f2562a717d4793ba6d7bf296851c5f42ee7",
       "src/labs/craft/plants.ts": "83193bad12dd9073719726fe181c2324c480023c036d7ab8badc302f6fc6b3be",
       "src/labs/craft/redPaint.ts": "df3f947e5dc9abddcd47f2b0ca6563fc63c518add999b3a910dfee3306ca45c4",
-      "src/labs/craft/render.ts": "2ea7e3929c65549be3c3306c9e03dffe5f73b3893fffdd5e61385fba94840361",
+      "src/labs/craft/render.ts": "7c61adf99752b3df37949c35ba0bc00d372aacbbfd05da9b9f6397242693320d",
       "src/labs/craft/subdivision.ts": "7ee2937b276a204e5dcf3d55a9576470c76a50e57664d21b2129c602ae2a64dc",
+      "src/labs/craft/sundown.ts": "77bcd09aa3962226bfa11ff0260a3d022a2a1103714c0b39c5601ee29a620c73",
       "src/labs/craft/weave.ts": "60fd27feab06caa16f7adae3a430c10777822209779ccbbeb85d4570db58ee0c"
     }
   },
   "light": {
     "status": "verified",
-    "reason": "Checked the revised guide helper on the banking glider. Dashed wingtip links stayed aligned with the reflected tips on both banks. Compared the sphere and two lamp edges in the new shadow study. Switched back to the terrace, the contact-hardening disk and soft-shadow rays in Studio.",
+    "reason": "Tested both settings of the burned charts and checked the neighboring paving fill, drying lantern and projected cross. Replacing the radial waves leaves sediment, wet joints and brick gaps visible in the other studies.",
     "reviewed": "2026-12-30",
     "files": {
       "src/labs/light/bridgeMaps.ts": "b35ab0af17ef403128c9fc0929cc8147806d8dbdc4c611805419c6017b24fc65",
+      "src/labs/light/burnedChart.ts": "86e5b98f379b8041e147670d0e44dee73370db8b9f34749bb3d93efebf74cc87",
       "src/labs/light/capsules.ts": "472c172df488125ed8e7cc4c8ff551c5be141964aebd09a0db9a455b12882ce7",
       "src/labs/light/coast.ts": "0571a45a5e8f469feccd61257d8412077be2f4edc6f4bda3b7fb3c00b03e1ba4",
       "src/labs/light/contact.ts": "cbf09a2b40bdc86b19232b9c8eaf3214b5ddc583bd592724cbaa558e79d4e7fa",
       "src/labs/light/eclipse.ts": "98fc3768dd19dd97ae4221f11683078379535fec43d846ff1ff360ef4589e064",
       "src/labs/light/engravedShield.ts": "eb6dd1faaa63db4991cf2c6377570d5222137c5cd7c5cf77cf2b31572f808b49",
       "src/labs/light/footprint.ts": "0a489f9003d87910e63cfb1815abce1ff373e5122dec306ce63aa9758725d85f",
+      "src/labs/light/gallery.ts": "d980e9e52aa2c0d1574aac3a07bf684f1ed85e594095cd30ca363b682e01f9b8",
       "src/labs/light/gate.ts": "e304b68a8109aa72e79c8de4777b7f746a6f48100b8af22c497edc8a4e01f1e4",
       "src/labs/light/harbour.ts": "8bf410e33b7af09db5797a0f96f10d37c33d4f608caf0be7c85956bac6a64801",
-      "src/labs/light/kit.ts": "12727dbafd06cd526908e5d09c710597f58c66d38b566b20f2646c797837602c",
+      "src/labs/light/kit.ts": "46d971c504ab1cbd56962bf8049fd913205eb468541e8983b836d09a151d042a",
+      "src/labs/light/marble.ts": "2dfccf292acd86b72cf38e253370b1db71d64c82a0e8113dfc2746b7ebae51b9",
       "src/labs/light/ocean.ts": "48114bf442cacb92ac914fc9a97d2aa6c28b2469661866ffec1476c345d035ea",
       "src/labs/light/optics.ts": "513d8c6d5637194c29441509b7f4c2efdd17326fa23e2403be39df7c798c8395",
+      "src/labs/light/pavement.ts": "d9705cfc6f7832cdd6d2f9f3b7bcf7d1820e8d8ac4e3abbc3c9fda59b4bc9608",
       "src/labs/light/pool.ts": "58f23dfc1927af5626656fa85a11cf5f7230151995bfcba3fc70951c3f3a2a73",
-      "src/labs/light/radiance.ts": "21ae2d53efb7767951d1d1d40ec66fe5d90ca618b86c1c14036bd7c924860fa8",
-      "src/labs/light/render.ts": "0e38c1e2ad5802a5bfcf0551fb2a718d25a5cc70af16d6b4ffa20af47364a3aa",
+      "src/labs/light/radiance.ts": "a1bd1416390a8ff94562086e053edca9aef0d9ec9e14b95e7e0df25c331ba9c8",
+      "src/labs/light/render.ts": "09cde1b62ff68fee04848ada1e1a923f5d41272757d81b737255ec94bcb3c4e2",
       "src/labs/light/softbox.ts": "24efeb6577bb29ed4045c802a90992b1ab72a6dad2d3f8c0f83b8c36f0917a08",
       "src/labs/light/sunset.ts": "ea6c56132aead584e4464488a88c23121bd6d7525b4c3f410d65f26aca4220e6",
-      "src/labs/light/surfaces.ts": "111ff83acc972bcb32c591482c6bab6f9528fdd7cfcbe96b65c547235b080afd",
+      "src/labs/light/surfaces.ts": "3915453cbb08f68a62ca130b79c25b2bd4d579b9210c059cf9bb0d52a190df6e",
       "src/labs/light/terrace.ts": "7eaaaf8873f542fe79b4afcedab2a0863705fa75ecc20916ac2c674caa16a00e",
       "src/labs/light/visibility.ts": "5f82e32aca453b97af4752bff5855ff753ca08d1508f5ab7814ff5c6acdf492e",
       "src/labs/light/waterLens.ts": "c6a6dd69b5c55ab7f8489f4d0f7ddd8f0b87fdac021ec3f90c6cf942ebd599b3"
@@ -247,9 +252,10 @@
   },
   "pipeline": {
     "status": "verified",
-    "reason": "Verified that moving the teapot filter off the road shader leaves both history comparisons intact. The double car aligns at zero residual in Temporal Reprojection and the shifted history still trails in the reconstruction example. The independently mounted mosaic keeps its thin center stripe with extra lookups.",
+    "reason": "Switched between the new perspective view and the highway passes. The car and skyline blur together during a pan and the seven flare images change direction as the sun moves. The tower still combines four observations at the same source width.",
     "reviewed": "2026-12-30",
     "files": {
+      "src/labs/pipeline/citadel.ts": "702d47beb68b2885ed0e88e80a87fd2505384a9825c8de97a14ddb6f374b5efd",
       "src/labs/pipeline/clusters.ts": "af3c0496bef13591fd928efafb6ce15b5be965d0b58379ceab8c3fb33992de78",
       "src/labs/pipeline/exposure.ts": "77a3c310f4ebf60f07aeaa7b1d22462acba0ef820abe03b8cabc11a1993cefa8",
       "src/labs/pipeline/followRunner.ts": "7651ce5fbb690c2641392be01d2c7fdda9ae6698bd716abb4418a331f82e385b",
@@ -259,8 +265,9 @@
       "src/labs/pipeline/mosaic.ts": "bca3e5e9e0f4f5d1a6f90fb6bfc675dd7cb1596a6e4b601866afd01fd9d2720d",
       "src/labs/pipeline/passArtwork.ts": "edecea24558885ba0bac337f135b9752f989e02789c6ddd70fb4f8eefb6b6d7e",
       "src/labs/pipeline/porcelain.ts": "98943c7b7f86c516f8505443add2384bd4b90a327fed19722c69ceaedaf3194b",
-      "src/labs/pipeline/render.ts": "d5e194e9548a907cf867180ead901dc7ea673692bbf4ba949fb4b59e421fc853",
-      "src/labs/pipeline/screen.ts": "9bc5f15d3c492ed59af202cbf08ebbcc7a61acc1ea81bacfaa630a9f1b7e408f",
+      "src/labs/pipeline/relay.ts": "58f57e8af7ca80d69b18a28b626496718501fed9ef6b6f45e01703b3c22e18f9",
+      "src/labs/pipeline/render.ts": "7adc6d64e1d772d01292bc30ad8f3838cceb8ef7186084edff857c1aa18b1f31",
+      "src/labs/pipeline/screen.ts": "d783a312ff57ec73872d94cb2add2a0d0d48b8fa49a54b1fb91ba67a48807045",
       "src/labs/pipeline/shield.ts": "a6f2a28da5a6fd6ee7726f428726f75fa2a6c95663c79e0024fee1159967ea97",
       "src/labs/pipeline/space.ts": "a1761654c7c1ed1e99aafe3733f05e6d06effb47e11392267946cc2f48be9889",
       "src/labs/pipeline/streaming.ts": "37ecbdca7a1c15c079c13035cd6954d9390f14f3a9b7f75a7ee739a60c5bd431",

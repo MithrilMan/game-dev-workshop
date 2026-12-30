@@ -27,6 +27,12 @@ This repository is a public, English-language visual wiki for people learning ga
 - If a shared change alters a lesson's teaching signal, inspect that ID independently and record its actual result. Keep the component open until the impact is understood. Register new shared dependencies in `tools/editorial-shared.ts` and lesson-specific data in `tools/editorial.ts`.
 - Regenerate the report after editing. Revisit stale evidence, and follow the migration rules in [maintenance](docs/maintaining.md#editorial-inventory) when criteria or data change. Keep the README coverage current.
 
+### Keeping a long review focused
+
+- Work from the current inventory, one entry at a time. Read the chapter, relevant controls, sources and prior evidence once. Reuse unchanged shared context. Reopen a reference for a new claim, an uncertain interpretation or a changed source.
+- Keep detailed logs and original captures locally. Inspect the decisive states side by side, then open full-size crops for fine details, layout, unexpected results and failures. Report observations and exceptions. A contact sheet cannot replace exercising the controls.
+- Reuse a successful build for checks on the same revision. Run the required checks for the changes made. Repeat a check when its inputs change, it fails or a specific risk remains. At each checkpoint inspect the staged diff, open reviews and next entry.
+
 ## Evidence and visual coverage
 
 - Run `npm run editorial` after changing a lesson, rendering code or the rubric. Inspect changed rows in `editorial/coverage.json` or `editorial/index.html`. Commit both with the corresponding reviews in `editorial/reviews/`. Keep working captures and temporary batches out of Git.

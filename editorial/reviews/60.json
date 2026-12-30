@@ -4,51 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The sky comparison explains error distribution. A numeric two-level example distinguishes local brightness, screen anchoring and temporal integration.",
+      "reason": "A stripe where the mast ends leads from nearest color to a choice for sixteen pixels. The two purple spots at the end explain why replacing the smooth source with a rounded sky loses the information needed to place the dots.",
       "version": 1,
-      "fingerprint": "f31398c7cace953b0d9be35cf4e854cf8b59dbe414680c5e881aa082f02441d4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7f0b428c66aa42de2ce27ab396889ea74fdbb716f40b664575b562ce2b4f54eb",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Both sides change the number of levels. The right retains more apparent gradation through the visible dither pattern at two levels.",
+      "reason": "The Effect lab rounds the channels in the temple. At two levels the right column breaks up into coarse grain, much less visible at twelve. Checked the divider endpoints, reset and enlarged comparison. The sailboat uses ordered thresholds instead.",
       "version": 1,
-      "fingerprint": "acf878db2760641301353bed8c687bd455234431d1d0421b9313c07682e70ffb",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4b36e04fa935bf435e45a6a0223420c1c80f00cb0f7bd7a05db21434197696c9",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity's Dither node includes the screen-space threshold array and subtraction step. Godot's alpha hash output provides a related coverage technique with a different threshold pattern.",
+      "reason": "Princeton compares quantization, random noise and the same four by four Bayer order. Unity illustrates screen thresholds normalized by 17. This sky uses cell midpoints in sixteen steps. Godot describes the related use of a dither pattern for alpha hashing.",
       "version": 1,
-      "fingerprint": "665259b14b58b41f53d824e6ea965b34a454374175a28f21c0709d6034d9bd0c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a936ba6dcd77f8744381f3e258ab7e1e83edb66b07a6dcdf0affc62f0e4dd095",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "At 320 px the checker pattern is still visible against the upper sky, giving a concrete example of spatial color mixing.",
+      "reason": "The original seascape shows separate peach and violet squares across the upper sky, still distinct on a narrow phone. The opening describes the sunset while the boat belongs to the interactive picture.",
       "version": 1,
-      "fingerprint": "bd03b3f40f4fae02fc3d19b103c42afe7fc388f2e7a24e74ef987f8ae0907d1a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "fb7273b053b62e33e161bd01249aed3625a6de7ab42f0cb09b2d909c6b04677e",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "At zero dither both skies have the same bands. At two levels the right sky mixes the two colors in a repeating pattern and ten levels narrow the steps. Ordered thresholds trade bands for visible texture.",
+      "reason": "Read 396 sky locations per side at each palette size from 2 through 10 and dither amounts 0, 20, 50 and 100. Every sample belonged to the strip. At zero the two skies agreed. At full strength the abrupt edge above the flag spread into dots, while sail stripes stayed crisp.",
       "version": 2,
-      "fingerprint": "437ab321eff4d1c96416b99e6617f815a67db24dc0d104d0caf2a0e54edb84dc",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0c9a8e6332ddec705224cce7b664505d9f27c4f0eee2e5ebf5bc83fec1b6819e",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "Four hard color steps remain on the left. The right breaks the bands into an ordered mixture without additional output levels.",
+      "reason": "Compared both two-color presets and the feedback for both eyedropper choices. The two strips still have only purple and peach even though the patterned patch suggests a third shade. Sampling a scaled screenshot could give a different answer.",
       "version": 1,
-      "fingerprint": "35a74a481f203b12c6d378f2f481e79691e9d98d86349f31531477f017f07870",
-      "reviewed": "2026-12-29"
+      "fingerprint": "da5ef861089490579a7c1138369aaecf37789bb6ec5e9c4f6e4f80759a78c388",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The gradient description distinguishes ordered dots from bands while both sides retain four output levels. Keyboard at 320 and 1440 px · Output levels 2 to 10, Dither amount 0% to 100%.",
+      "reason": "Read the count and position of the dots at 320 pixels. Checked the color strip, mast reference, both themes, reduced motion, keyboard sliders and zoom, separate diagram setting, offline Studio and article links, and the still with WebGL unavailable.",
       "version": 1,
-      "fingerprint": "8fb4b9eadf6290d1315d69598a7e37a5b99da0cd3eb432a405519374958a43b0",
+      "fingerprint": "fdf42944c0991d62e04ebf2f7848d709f4f8cc7189ebbd53487bf07a928974e5",
+      "reviewed": "2026-12-30"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At 25% the first tile had no peach dots and the second had four. From 49% to 50% the left flipped all sixteen together while the right kept eight, then gained one at 54%. Checked both solid endpoints and the small repeating sample beside the target, including enlargement.",
+      "version": 2,
+      "fingerprint": "85c51c4a42ca8d56a7a2b66146b8c4c7b69fb54835ee7b01ae2aebab57f961c3",
       "reviewed": "2026-12-30"
     }
   }

@@ -38,12 +38,12 @@ export const lessons: Record<number, Lesson> = {
     observation: 'Press Play and watch the runner’s boots. When they stop, does the bridge stop moving across your screen? The cyan diamond marks the center. The black tick above the runner shows how far ahead they are.',
     method: 'A runner travels six meters in two seconds, then stops for two seconds. The camera moves faster when the gap is larger. Each point of Smoothing adds 4 milliseconds to the time it takes to halve a stationary gap. Zero locks the camera to the runner. The readout measures world distance. Use Reset to restore the original framing before checking the far ledge.',
   },
-  225: lab(
-    ['Horizontal FOV', 40, 100, 78, '°'],
-    pct('Speed response', 70),
-    'Watch how much of the roadside enters the view as speed increases. The vanishing point stays fixed.',
-    'A focal-length ratio rescales a wide pinhole view around its center. Only the crop changes. Moving the camera instead would introduce parallax.',
-  ),
+  225: {
+    controls: [['Base horizontal FOV', 40, 100, 60, '°'], pct('Sprint effect', 0)],
+    cycle: { axis: 1, milliseconds: 2000, once: true },
+    observation: 'Press Play or move Sprint effect. Watch the little diamond on the gate and the red banners at the edges. How far did the camera travel?',
+    method: 'A perspective camera stays at one spot on the bridge. The sprint adds up to 18° to its horizontal field of view. Play stretches that change over two seconds so you can follow it. The readout shows the actual angles after zoom. Home resets the viewing direction and zoom.',
+  },
   226: lab(
     source,
     pct('Ghost intensity', 81),
@@ -196,9 +196,9 @@ export const lessons: Record<number, Lesson> = {
   ),
   265: lab(
     grid,
-    pct('Motion-vector error', 21),
-    'Use the current car on the left as a reference. Look for two bumpers on the right as motion error grows. A sharper input can still disagree with its history.',
-    'This DLSS input study resamples a low-resolution current frame and a deliberately misregistered history. It runs no NVIDIA model and predicts no vendor output.',
+    pct('Missed motion', 0),
+    'Follow the cable with the red lights to the left of the tower. Now try missing half the camera movement. Look for a second beacon at the top. This exercise runs without NVIDIA software.',
+    'Each panel shows the same drawing at twice the input width. The left repeats each current sample four times. The right fills three positions in each block with samples from three earlier images. The camera shifted right by eight input pixels. Fractional shifts blend neighboring samples. The new strip on the right has only current data. This simple rule demonstrates an input problem. It cannot predict how a trained model will respond.',
   ),
   266: lab(
     grid,

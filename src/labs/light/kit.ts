@@ -102,7 +102,7 @@ const common = /* glsl */ `
 `
 // Work in linear light. The shared renderer draws directly into an sRGB canvas.
 export function panel(
-  { root, a, b }: Study,
+  { root, a, b }: Pick<Study, 'root' | 'a' | 'b'>,
   code: string,
   functions = '',
   values: Record<string, T.IUniform> = {},

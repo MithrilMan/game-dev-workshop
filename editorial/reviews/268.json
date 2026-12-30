@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The diagram’s fixed dimensions and the temple’s viewport-dependent dimensions illustrate the same area ratio. Two worked frame budgets expose fixed costs and controller delay.",
+      "reason": "A fireball obscures the market while the crosshair stays sharp. The worked example separates the time to shade pixels from fixed costs. It explains the first late frame and the softer skyline after the flash, then asks what happens during repeated attacks.",
       "version": 1,
-      "fingerprint": "0f682fded2f6d73261f533f26bc4f32168e1edd975416f6c0e553aa7abfa603e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0abe31c03aa7ef885022af76e83dc02e7babdd0ca699b7f61dc54a349572caa3",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The target occupies the same output area on both grids. At 50% per axis, 22 by 11 pixels replace 44 by 22, matching the indicated quarter of the original count.",
+      "reason": "Inspected the tower windows and fixed sight in all eleven frames. Both grids have 60 × 20 pixels on the first flash at 20 ms. Frame 4 drops to 48 × 16 for 15.7 ms on the dynamic side, while the other time bar still passes the white mark. Times are explicitly modeled.",
       "version": 2,
-      "fingerprint": "931c9599baaba0868c84ecbe35b99ccce20d31ccfb0c6f020a4f22136d4d2b14",
-      "reviewed": "2026-12-27"
+      "fingerprint": "bc8eedb8a7ddd8c64e33bcb89f5c5611fbd0ba01f400f10b40a55a6c5c4cc416",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At half scale the displayed dimensions halve on each axis and the pixel count drops to 25%. The caption cautions that total frame time includes other work.",
+      "reason": "Stepped forward, rewound and reset the frame selector. Frame 8 still draws 48 × 16 after the flash disappears. The 11.8 ms and 12.9 ms results allow 90% on frame 9 and full scale on frame 10. Reset returns to frame 4.",
       "version": 1,
-      "fingerprint": "30f5652eb702e4bfe2146de7b43c2dee504ed18b115472f95fb1d7fa36aef29d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c72382cecef23364e04e7ad056c2bbe9785d320ab9615550d897ff69ffcfb0bc",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Dynamic Resolution overview bases primary screen percentage on prior GPU workload. Its upscaling guide explains output reconstruction independently of the illustrative frame budget.",
+      "reason": "Epic documents a GPU frame budget, screen percentage limits and action after consecutive late frames. The upscaling reference explains why a temporal reconstruction can retain additional information. The illustrated one-frame response and recovery thresholds are specific to this model.",
       "version": 1,
-      "fingerprint": "f93a2cb5967db0b18fea30dbd757beb0230d15fb54f3399c690cb5cf127429af",
-      "reviewed": "2026-12-29"
+      "fingerprint": "106317ccad021980c501c19b97735addb6e7cc5ac1ee99d6fa5673f9d4ca2264",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The crosshair remains distinct against the exaggerated low-resolution explosion. The caption separates scene and UI scale. Checked at 320 px on the ImageGen study.",
+      "reason": "The crosshair has a thin clean edge against blocky rooftops, scattered debris and soldiers. The chapter treats drawing the sight at output size as one possibility, not proof of a timing controller from a still.",
       "version": 1,
-      "fingerprint": "f0f6c6c0278c420a542c325738ade5f1cafaa4b8a7a33a0a2ecbf752be3241c1",
-      "reviewed": "2026-12-27"
+      "fingerprint": "50e04ba0a7281314ff85526308c2a8d02bf103ed82a3c0c8894f46a9942dcd8d",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
-      "reason": "At 0.5 scale the 324 by 230 view used 162 by 115 source pixels. The thin blue blade softened and the source squares grew in the magnified view. The slider demonstrates the resolution change manually, without a timing controller.",
+      "reason": "The 598 × 318 WebGL scene became 299 × 159 at half scale and 30 × 16 at minimum. Switching from nearest to bilinear softened stairs and sword edges in Scene and left the Isolate crop byte-identical. Tested reversal, field of view, orbit, divider, full screen and restored offline views. The temple draws both sizes and supplies no benchmark.",
       "version": 2,
       "fingerprint": "a29373e7a8d4fef877b6421137cb4df9b0770c4e5e08f38bb97e01b3a6d3f0e9",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "The magnified source changes from 777 × 390 to 389 × 195. The blade crosses fewer texels at the same field of view, with rounding on the odd dimension.",
+      "reason": "The outlined blue stripe just below the gold guard narrows from about four source squares to two at the same camera. Checked both presets, both answers about CPU pathfinding and the separate manual scale control in the article and Studio.",
       "version": 1,
-      "fingerprint": "fb28f0491dfc543d30749b72f87c04a6cf36a9db78c0da93c391f6e0b4c7f4f2",
-      "reviewed": "2026-12-29"
+      "fingerprint": "956661925a19763247c47fb4000a7205c92edec8e0c8bfd88ccb6a4e3f08fdb4",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At sixfold inspection zoom the half-scale source read 142 by 115 on the narrow screen and 285 by 152 on desktop. Filtering stayed fixed. Keyboard at 320 and 1440 px · Linear scale 0.05× to 1×, Bilinear filter Off to On, Field of view 24° to 72°.",
+      "reason": "Home and Page Up advanced the eleven numbered frames. Fits and Over budget supplement the color of each bar. Inspected expanded and stacked diagrams, both themes, reduced motion, pointer and keyboard comparison, offline restored camera and diagram at 1500 and 320 px. With WebGL disabled the annotated timing example remained available.",
       "version": 1,
-      "fingerprint": "3590ab60f532f1d3255bdf3831cbf982110464d759bfb0d345c7c753f7f6ff9e",
+      "fingerprint": "b52822a30c993d3b8e0c6fea745ab5a6cc6be9ad085beebdbb23b0ac3dfbbe5d",
       "reviewed": "2026-12-30"
     }
   }

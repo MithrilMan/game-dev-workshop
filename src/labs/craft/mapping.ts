@@ -117,8 +117,6 @@ export function mapping({ root, id, a, b }: Study) {
       return 'Clear · Scattered'
     case 59:
       return 'Alpha field · ' + (a / 100).toFixed(2) + ' cutoff'
-    case 60:
-      return 'Nearest level · Ordered dither'
     case 72:
       return 'Periodic · Stochastically shifted'
     default:

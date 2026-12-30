@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A numerical brightness profile explains directional gradients, thresholding and sampling width. The diagram distinguishes outer contours from paint.",
+      "reason": "A finger crossing the painted star motivates a comparison with neighboring pixels. Equal values on the star and studs produce different contrasts. A moving shadow then motivates switching inputs, and a fold explains the role of normals. The Sobel example stays distinct from the four-neighbor tests.",
       "version": 1,
-      "fingerprint": "a17cc84c05004202c39f29c685eb360e66800176c414a725c1451ed2ad08351d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "174a2684d2cd511cea6945e9b46669652b221f36bc6af8995445f1835c61b2b4",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The labeled brightness steps predict three edges at zero cutoff. At 76 points only the 90-point outside contour remains, and at 100 the image reports zero edges.",
+      "reason": "Independently rasterized the input and result from the live SVG and checked all 9,216 pixels at ten cutoffs. The maximum absolute change to the four neighbors predicts the mask exactly. At 60 only the outer circle remains. Enlarged and stacked diagrams retain both legends.",
       "version": 2,
-      "fingerprint": "a62fe8c28e7de0efca206a2e315d61a55244d8f888c9743f569609930bf72111",
-      "reviewed": "2026-12-27"
+      "fingerprint": "53721a4ab5ab4ec7b8a9ddc01e3a860702f93b7570a477eef7e4108dd064193a",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "UCLA's Edge Detection Operator applies Sobel to neighboring depth and normal samples. Epic describes access to scene buffers, while Freestyle's Edge Types provides the geometry-based comparison.",
+      "reason": "ACM Studio applies Sobel to neighboring depth and normal values and Epic describes scene textures available to post processing. Blender distinguishes silhouettes from creases selected by angle, an alternative using mesh information.",
       "version": 1,
-      "fingerprint": "8cee256f62b413f5db7dd09fd3df32658fd95a09e0aed1a4a3136d167261f82f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "faf15873a762bfc9a3098de7ec7b93bde656a51a7a93e891ef99757440a57c6a",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The thin internal star and stud contours remain readable alongside the circular perimeter at phone size.",
+      "reason": "The circular rim, eight round studs and five-pointed star give the reader the same landmarks as the simplified brightness image. The question asks how to choose lines rather than attributing the artwork to a filter.",
       "version": 1,
-      "fingerprint": "fb2d8c1f7a7e8164ebd5bf5abcc788009c32781b9bca298ce5b2b61226bc2d00",
-      "reviewed": "2026-12-27"
+      "fingerprint": "400a54d4ee5af7ca3eb94b840e31ec1dc86d9d5df2027563a2eec925c47191dd",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The cutoff can be tested at 25, 60 and 90 points. Each crossing removes one contour, and the zero count explains the blank result at maximum.",
+      "reason": "Inspected both sides of each 20-point boundary. The 1,424 marked pixels at zero fell to 1,200 without studs, 864 without the star, 484 with just the outside and zero at 80. The original shield remained fixed. Reversed the control and used reset.",
       "version": 1,
-      "fingerprint": "6e33795459b4f82672c87a8b858bec773078841f9ad0fdf7ae50201d12bb2607",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e1136f07bc2a1a4ab423911a98d9925a41b015e4bdd2b0d1ec9dbd071f2c035d",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
-      "reason": "With one-pixel spacing and a 0.25 relative threshold the isolated detector preserved the outline of the sword and pennant while suppressing most paving details. At low thresholds even sloped surfaces triggered the depth test.",
+      "reason": "Compared Scene with Isolate, reconstructed normals and depth at a fixed camera. Changing ink opacity from 0.9 to zero to one left the isolated canvas identical while removing and restoring dark strokes in Scene. Six-pixel spacing broadened the marks around foliage. Checked both threshold extremes, camera, divider, expansion, offline restoration and fallback.",
       "version": 2,
       "fingerprint": "25a10c21e97529f28e97302562f7e8e9abe3e54738a623dc87635b3097c91057",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "The less selective threshold adds short edge marks across the stairs and foliage to the strong depth breaks already visible around the sword.",
+      "reason": "At one-pixel spacing the 18% setting preserves the blade and the cloth silhouette. At 2.5% short marks appear across the leaves just above the base. The smaller spacing keeps the foliage legible on a narrow phone. Checked both presets, the exported values and both choices on rejecting a moving shadow.",
       "version": 1,
-      "fingerprint": "52805a780ba25065e5ab258e141fa7c4eb0bbd45ffda5d1344afed1a75b4e3e2",
-      "reviewed": "2026-12-29"
+      "fingerprint": "b2d0dae5c8ac8dcc0560910d6be012edf0312d93e992d226d84dc12d99db5794",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The depth discontinuity view identifies neighboring depth steps as the source of additional strokes at higher sensitivity. Keyboard at 320 and 1440 px · Sample spacing 1 px to 6 px, Relative threshold 0.001 to 0.25, Ink opacity 0 to 1.",
+      "reason": "Labels, brightness values and hollow markers distinguish suppressed lines without color. Tested keyboard cutoff, reset and expanded view, both themes, reduced motion and divider drag. Verified 320 and 1500 px offline article and Studio states and the shield illustration with WebGL disabled.",
       "version": 1,
-      "fingerprint": "cfd2763dbf3ae814ed1c1b543a3b2c92653e1718b578e2fdff172c2f6884c6f7",
+      "fingerprint": "fe9d5f571f8f2e18b91ec2b3aefd753a8dab1984cf95a40ad0bc96ede2c2960a",
       "reviewed": "2026-12-30"
     }
   }

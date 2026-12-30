@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A bounded distance example identifies the affected band. Two related thresholds generate an ember rim and expose the difference between field width and screen width.",
+      "reason": "The treasure map separates two choices. At 25% strength the 10 cm burn can reach 11 cm, while a finer field alone cannot guarantee protection for a mark 12 cm away. Detached holes and the glowing strip follow the same distance test.",
       "version": 1,
-      "fingerprint": "caccfecf013dc9f4372cf3c65eae8ba8dd4fcb8ce51570829ba983b5f9e0aba5",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0eab4557415a276451573d80ce7a3a07af5b5df8ce5c625405d32b5c499eeade",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Only the outline changes from circle to notched perimeter. The solid center persists even at maximum amplitude, separating an edge perturbation from overall surface noise.",
+      "reason": "The white 10 cm guide stays put. The orange band extends in both directions. At 25% the inner limit is 9 cm and the outer limit is 11 cm in both stacked and expanded views.",
       "version": 2,
-      "fingerprint": "913a58c4f73ca11b38fe774e1cedc80e2fc3b305a03fd1b8aec73f4318d5f792",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0d25bcc4dfbe82f82ba8b16d54f8ed29dac40eb6cfb223d4e8988aea7369943f",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Amplitude controls excursions around an initially round boundary. Even at maximum the middle stays filled, isolating a change in radius by direction.",
+      "reason": "At zero the two disks coincide. Half strength gives 8 to 12 cm and full strength gives 6 to 14 cm. Reversing the slider and resetting restored the original quarter-strength band.",
       "version": 1,
-      "fingerprint": "b06da57ea8257850f8caf47cb5d31f8951f1de5f70145aa8137086af4a130a2b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f81eefaae1b8fe54d2fdf2918f7d9d08e3b1ae631b84fa2aae868185e6f7524f",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "The Book of Shaders demonstrates changing contours with noise. Blender’s Noise and Wave texture references distinguish noise scale and detail from distortion of a repeating pattern. The radial boundary is the lesson’s application.",
+      "reason": "The Book of Shaders demonstrates treating noise as a distance field. Blender distinguishes the base noise scale from additional octaves and describes distorting a regular wave. This cut uses a single smooth value field.",
       "version": 1,
-      "fingerprint": "08816e6cb67c364fc1f72e68b948fc6e254d1d32a87a44433220a8d284610ee4",
-      "reviewed": "2026-12-29"
+      "fingerprint": "969e951dfec2b2e2bb4eb2cc15e163a843b99fabf60746553ed05a5df9a7905b",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The isolated black opening separates the broad circular form from the fine, locally varying threshold along the edge.",
+      "reason": "The parchment has an uneven dark rim and bright embers that turn around notches. An oversized compass cut gives a concrete reason to compare the two charts.",
       "version": 1,
-      "fingerprint": "e32fe4c08e9bfacaea16d9d8bf1ada18507feb4c1798761c43f0bacba1d7d6ed",
-      "reviewed": "2026-12-27"
+      "fingerprint": "88bd32ef619a06f7b2c3a8b7ade8fc6e4beedc5138723ac8280c25af28e10937",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "Both lobe settings gave a circular rim at zero displacement. Increasing displacement produced deeper cuts, with many more narrow peaks at 27 main lobes than at two. Angular waves perturb one continuous contour.",
+      "reason": "Read back 16 WebGL states using four strengths and four grid counts. The first map was identical throughout, both holes stayed circular at zero and the cut stayed inside the stated radial limits allowing for pixel smoothing. Increasing the grid count at full strength opens detached holes. This is a threshold on a flat map.",
       "version": 2,
-      "fingerprint": "1db021b139ce566f9a2b58ca1b5405f177b21d4634a7c24fdc831d0a72bdf402",
-      "reviewed": "2026-12-27"
+      "fingerprint": "84afc17ed947ae654ef6e9747f7a05f80033385975a361c112f0368d619ee6d8",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "Three broad lobes became 23 narrow spikes at the same 40.4% radius bound. The continuous edge supports the single-radius explanation and rules out detached holes in this model.",
+      "reason": "Both presets keep the maximum offset at 4 cm. Switching from 3 to 27 cells turned broad bays into small holes beside the coastline. Checked the red X, both answers about protecting it and both settings in the article and Studio.",
       "version": 1,
-      "fingerprint": "fdd33d7ccc66b064f73ab270b5c26b0bf59a303111ea5a9e767a09ca42c8ebb2",
-      "reviewed": "2026-12-29"
+      "fingerprint": "62b32a82cf5a6e297b1cd4bf517e80ae634d8405ad8aec49263366e6f150228b",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The controls distinguish lobe count from edge displacement, with a stated maximum radial change of 40.4%. Keyboard at 320 and 1440 px · Edge displacement 0% to 100%, Main lobes 2 to 27.",
+      "reason": "Inspected the two charts, named numeric limits and recorded fallback at 320 px. Exercised keyboard sliders, camera, expansion, reset and saved controls in both offline views with reduced motion and both themes.",
       "version": 1,
-      "fingerprint": "bbfe24621fbbfc6bc70340433ff3f2daf6ae62adbb3288f2da2781886c47e596",
+      "fingerprint": "37d0ffb113349fd3ca0d0449677a0303cf56bfc111af9fe8f79d566af13331d5",
       "reviewed": "2026-12-30"
     }
   }

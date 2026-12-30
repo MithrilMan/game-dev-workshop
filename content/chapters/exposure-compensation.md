@@ -1,19 +1,37 @@
-## Give the automatic camera a brighter target
+## Why would the camera get snow wrong?
 
-A snowy field can lead a meter to choose an exposure that makes the snow look gray. Positive compensation tells the system to aim for a brighter result. In a common photographic convention, one positive stop doubles the scene signal before the display curve, subject to exposure limits.
+Imagine you’re playing a game where a raven guides you through a mountain pass. When it spreads its wings, you’re supposed to follow it. You’d like to see that first movement, when a few feathers lift away from its back.
 
-Look at the snow and the sky together. A highlight-compressing curve may show a smaller change in the sky than in the midtones. Compensation moves the overall exposure target. It cannot independently lift a face in shade while preserving every other patch of the frame.
+The camera has to decide how bright to make the view. In a game with automatic exposure, a piece of code called a meter looks at the light in the scene. A simple meter tries to bring a typical brightness in the frame close to a middle gray. That’s a reasonable guess in a village with a mix of roofs, stone and sky.
 
-## Predict which detail will disappear
+Now turn toward the mountains. Snow fills most of the picture. The meter sees a lot of light and turns the exposure down. It has no way of knowing that you expect a snowfield in sunshine to look almost white. The snow comes out gray and the folds in the raven’s wing get hard to see.
 
-Take two neighboring pixels on pale marble. Suppose their linear values are 0.6 and 0.8 on a scale where the image clips at one. With a one-stop increase, their values become 1.2 and 1.6 before clipping. Both reach the same displayed white. A darker pair starting at 0.1 and 0.2 reaches 0.2 and 0.4, leaving a visible difference.
+You could brighten the sun, but the sunlight was fine when you were looking down the street. Instead, you can tell the camera to go a little brighter than its estimate. That instruction is exposure compensation. As you look around, the meter can keep adjusting underneath it.
 
-In the live temple, switch to Isolate and raise Exposure from zero to +1 EV. The new white areas mark pixels where all three exposed channels reach at least one before the curve. A floating-point target can still hold their differences.
+## How much is one stop?
 
-In the separate image comparison, drag the divider over the stone first and then the shaded foliage. That filter starts with an existing image, converts the stored colors to linear values and clips after multiplication. Lowering exposure here cannot recover the sky detail that was lost when the original image was made.
+The control is usually marked in EV, short for exposure value. Zero compensation means you accept the starting exposure. Set it to +1 EV and you go up one stop. A patch of wing that had a light value of 0.10 now has a value of 0.20. Another stop takes it to 0.40. Each step doubles what you had. Go down a stop and you halve it.
 
-## A bias can follow the meter
+These are linear values, which means that twice the light gives you twice the number. The numbers tell you what happens inside the renderer. To see why the picture on your screen can tell a different story, look at the two patches of snow below.
 
-Pan a game camera from a snowfield towards a dark pine forest. In automatic mode the meter’s estimate changes as the forest occupies more of the view. A fixed positive compensation can remain in force throughout, placing the result above the meter’s changing recommendation until an exposure limit intervenes.
+## Where did the footprints go?
 
-A locked exposure would preserve the same overall multiplier through the pan. Choose the lock if the changing brightness of the landscape itself is the observation you want to compare.
+Suppose the hollow of a footprint reads 0.60 and the sunlit snow beside it reads 0.80. In the example we’ve given the display a hard limit. Anything that reaches 1 comes out white.
+
+At +1 EV the two values are 1.20 and 1.60. The game still has two different numbers, but you see exactly the same white in both patches. That’s how a footprint can vanish even as the feathers get easier to see. Bring compensation back toward zero and watch for the first hint of an edge between the whites.
+
+Many games keep those higher values around long enough to make a better choice. A process called tone mapping can squeeze a wide range of bright values into the space near white. There may be just enough room to show the hollow of the print.
+
+## Try it on the temple steps
+
+The temple lets you hold the starting exposure still. There’s no automatic meter working against you as you experiment. Switch between No offset and One stop up. The bright shapes in Isolate mark parts of the picture that would hit the limit of our simple display. White means that all three color channels reached 1 or more. A colored mark means only some did.
+
+Pick a white patch near the sword and switch to Scene. Can you still see a joint between two stones there? Try turning Compression all the way down and back up. You’re changing what happens to the bright values after exposure. Switch back to Isolate and you’ll find the same patch marked either way.
+
+The Effect lab starts later, with a finished picture. Try darkening the marble. If two spots were already saved as the same white, all you can get from them is the same gray. Moving the slider back restores the original picture because the lab keeps a copy of it.
+
+## Which detail does the player need?
+
+Try the mountain pass again. If the whole view feels dim and a small lift lets you read both the wing and the trail, keep it. Then walk back into the village and check the sunlit walls. The offset will follow you there too unless the game changes it.
+
+If the snow already looks right and only the wing is hard to read, look at the raven in the illustration. A thin blue reflection picks out the edges of its feathers. Giving the wing something bright to reflect could make that first movement visible while leaving every footprint on the path intact.

@@ -1,3 +1,4 @@
+import { order } from './order'
 import { grain } from './grain'
 import {
   pic,
@@ -23,7 +24,6 @@ import {
   tree,
   lamp,
   solid,
-  wall,
   V,
   C,
   G,
@@ -661,19 +661,35 @@ export const materials: Plates = {
     (p) => ((9 + 30 * p) / 9).toFixed(1) + '×',
   ),
   58: pic(
-    'Painted sign in shadow',
-    'Self-emission',
-    'Turn up emission. The symbol brightens without a lamp. The wall stays dark because this example adds light only at the sign and omits indirect illumination and bloom.',
-    (b, p) =>
-      wall(30, 14, 180, 112, D) +
-      rect(70, 38, 100, 64, B, 6) +
-      group(
-        120,
-        70,
-        path('M8 -24L-16 4H0L-8 24 16 -4H0Z', '#454d6d', 3, '#222740') +
-          (b ? alpha(p, path('M8 -24L-16 4H0L-8 24 16 -4H0Z', W, 3, C)) : ''),
-      ),
-    'Emission',
+    'Mask painted on the crystal',
+    'Crystal in a dim cave',
+    'White lets the full emission through. Gray lets half through. Black keeps it out. Change the strength and compare the middle crack with the two smaller branches. The colors illustrate the mask without a halo.',
+    (lit, p) => {
+      const body = 'M63 37L138 6L177 46L163 90L109 135L66 91Z'
+      const crack = 'M84 109L97 81L123 68L118 49L145 13'
+      const forks = 'M97 81L90 63L64 51M123 68L147 72L170 63'
+      return (
+        path(body, '#8297b8', 1.4, lit ? '#1d314d' : '#030406') +
+        (lit
+          ? solid('M63 37L138 6L119 48L85 64Z', '#3c5371') +
+            solid('M119 48L138 6L177 46L147 72Z', '#344465') +
+            solid('M109 135L123 68L147 72L163 90Z', '#112039') +
+            solid('M66 91L90 63L97 81L84 109Z', '#455673') +
+            solid('M123 68L84 109L109 135Z', '#283654') +
+            path(forks, '#091026', 4) +
+            path(crack, '#091026', 6) +
+            alpha(p * 0.5, path(forks, '#60ffff', 3)) +
+            alpha(p, path(crack, '#60ffff', 5))
+          : path(forks, '#808080', 3) + path(crack, '#ffffff', 5)) +
+        line(29, 47, 61, 51, S, 1) +
+        text(27, 38, lit ? Math.round(50 * p) + '%' : '½', W, 13) +
+        line(143, 111, 100, 84, S, 1) +
+        text(162, 119, lit ? Math.round(100 * p) + '%' : '1', W, 13)
+      )
+    },
+    'Strength',
+    undefined,
+    100,
   ),
   59: pic(
     'Soft alpha mask',
@@ -688,5 +704,39 @@ export const materials: Plates = {
         return rect(72 + 6 * x, 16 + 6 * y, 6, 6, b ? G : color(value), 0)
       }),
     'Alpha cutoff',
+  ),
+  60: pic(
+    'Closest color',
+    'Ordered dither',
+    'Imagine a uniform patch of sky. Set the target a quarter of the way from purple to peach. Count the peach pixels in the large square, then look at the same pattern drawn small.',
+    (pattern, p) => {
+      const count = pattern ? Math.round(16 * p) : p < 0.5 ? 0 : 16
+      const peach = (x: number, y: number) => order[(x % 4) + 4 * (3 - (y % 4))] < count
+      const tile = grid(4, 4, (x, y) =>
+        rect(13 + x * 25, 10 + y * 25, 24, 24, peach(x, y) ? '#ff9960' : '#2d236e', 0),
+      )
+      const dots = grid(20, 8, (x, y) =>
+        peach(x, y) ? 'M' + (136 + 4 * x) + ' ' + (90 + 4 * y) + 'h4v4h-4Z' : '',
+      )
+      const channel = (a: number, b: number) =>
+        Math.round(255 * (1.055 * (a + (b - a) * p) ** (1 / 2.4) - 0.055))
+      const target =
+        'rgb(' + [channel(0.026, 1), channel(0.017, 0.317), channel(0.155, 0.117)].join(',') + ')'
+      return (
+        rect(12, 9, 102, 102, S, 0) +
+        tile +
+        text(63, 131, count + ' peach', W, 14) +
+        text(176, 23, 'Target', W, 13) +
+        rect(133, 29, 86, 30, target, 1) +
+        text(176, 83, 'Actual', W, 13) +
+        rect(136, 90, 80, 32, '#2d236e', 0) +
+        '<g shape-rendering="crispEdges">' +
+        solid(dots, '#ff9960') +
+        '</g>'
+      )
+    },
+    'Toward peach',
+    (p) => Math.round(p * 100) + '%',
+    25,
   ),
 }

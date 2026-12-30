@@ -683,69 +683,97 @@ export const terrainPlates: Plates = {
     'Mud level',
   ),
   86: pic(
-    'Input coordinates',
-    'Warped coordinates',
-    'Follow the gold intersections as displacement grows. The two grid directions share the same offset at each crossing. Sampling a texture at those shifted coordinates stretches some patches and compresses others.',
-    (b, p) => {
-      const point = (u: number, v: number) => {
-        const k = b ? p : 0
-        return [
-          27 + 18.6 * u + k * 13 * sin(0.55 * u + 0.9 * v),
-          24 + 9.2 * v + k * 10 * cos(0.76 * u - 0.57 * v),
-        ]
-      }
+    'Where to read the color',
+    'Where to paint it',
+    'Set the offset to zero, then move it to 40 pixels. The ring on the left looks farther down the straight pattern. The ring on the right stays put and takes the color it finds.',
+    (result, p) => {
+      const amount = Math.round(p * 40)
+      const sampleY = 44 + (result ? 0 : amount)
+      const vein = (offset: number, tint: string, w: number) =>
+        plot(
+          81,
+          (i) => {
+            const u = (i - 40) / 40
+            const rise = result ? amount * 0.5 * (1 + cos(pi * u)) : 0
+            return [120 + 2.55 * (i - 40), 84 + offset - rise]
+          },
+          tint,
+          w,
+        )
       return (
-        loop(11, (i) => plot(51, (j) => point(i, j / 5), C, 1.6) + plot(51, (j) => point(j / 5, i), V, 1.6)) +
-        loop(5, (i) => {
-          const [x, y] = point(1 + 2 * i, 5)
-          return dot(x, y, 3.8, O)
-        })
+        rect(9, 8, 222, 102, '#095355', 7) +
+        vein(-14, O, 2) +
+        vein(14, O, 2) +
+        vein(0, '#023538', 18) +
+        vein(0, W, 12) +
+        (!result && amount > 12 ? arrow(120, 41, 120, sampleY - 11, W, 2) : '') +
+        dot(120, sampleY, 8, B, 6) +
+        dot(120, sampleY, 8, '#ff7468', 3) +
+        text(120, 131, (result ? 'Vein rises ' : 'Read down ') + amount + ' px', W, 14)
       )
     },
-    'Displacement',
+    'Offset',
+    (p) => Math.round(p * 40) + ' px',
+    100,
   ),
   87: pic(
-    'Circular threshold',
-    'Noisy threshold',
-    'Increase the noise amplitude. Each direction gets a different cutoff radius, cutting notches and adding spikes along the edge without punching holes in the center.',
-    (b, p) =>
-      plot(
-        121,
-        (i) => {
-          const a = (i * pi) / 60,
-            r = 43 + (b ? p * (7 * sin(13 * a) + 6 * cos(21 * a) + 4 * sin(33 * a)) : 0)
-          return [120 + r * cos(a), 70 + r * sin(a)]
-        },
-        O,
-        3,
-        D,
-      ),
-    'Amplitude',
+    'The original hole',
+    'Where the edge could move',
+    'Look straight down at the map. Black is always inside the hole. Only points in the orange ring can switch between paper and air. The white circle marks the original edge.',
+    (adjust, p) => {
+      const room = adjust ? Math.round(p * 100) * 0.04 : 0
+      const inner = 10 - room,
+        outer = 10 + room
+      const label = (n: number) => Number(n.toFixed(2)) + ' cm'
+      return (
+        rect(4, 6, 128, 128, '#ffe2a6', 3) +
+        dot(68, 70, outer * 4.4, '#df622c') +
+        dot(68, 70, inner * 4.4, '#141423') +
+        dot(68, 70, 44, W, 1.5) +
+        line(68, 70, 112, 70, W, 1.6) +
+        dot(68, 70, 2.5, W) +
+        (room === 0
+          ? text(185, 61, 'Radius', W, 12) + text(185, 83, '10 cm', W, 16)
+          : text(185, 31, 'Inner limit', W, 12) +
+            text(185, 52, label(inner), O, 14) +
+            text(185, 94, 'Outer limit', W, 12) +
+            text(185, 115, label(outer), O, 14))
+      )
+    },
+    'Offset strength',
+    (p) => Math.round(p * 100) + '%',
+    25,
   ),
   88: pic(
-    'Dry, rough stone',
-    'Darkened, glossy patches',
-    'Compare the reflections of the same pale sky. A wet tile is darker between highlights, but the strip of light is narrower and brighter. Increasing coverage changes which stones receive both effects.',
-    (b, p) => {
-      let wetCount = 0
-      const ground = grid(5, 3, (x, y, i) => {
-        const wet = b && noise(i) < p
-        if (wet) wetCount++
-        const left = 17 + x * 42,
-          top = 11 + y * 33
-        return (
-          rect(left, top, 39, 30, wet ? '#273555' : color(0.35 + 0.14 * noise(i)), 4) +
-          line(left + 3, top + 3, left + 36, top + 3, wet ? '#536581' : '#94a0bd', 1) +
-          alpha(
-            wet ? 0.93 : 0.22,
-            soft(wet ? 0.35 : 3.1, line(left + 6, top + 20, left + 32, top + 12, wet ? C : W, wet ? 2.2 : 7)),
-          ) +
-          (wet ? line(left + 19, top + 16, left + 29, top + 13, W, 1.5) : '')
-        )
-      })
-      return ground + text(120, 128, wetCount + ' / 15 stones wet', wetCount ? C : W, 11)
+    'Raised stone',
+    'Bottom of the hollow',
+    'Start the clock when the rain stops. The white dots mark how wet each surface still is. Follow them to 18 seconds. The two drying times are examples.',
+    (hollow, p) => {
+      const t = Math.round(p * 60)
+      const dry = hollow ? 60 : 18
+      const wet = Math.max(0, 1 - t / dry)
+      const x = (n: number) => 46 + 2.92 * n
+      const y = 106 - 64 * wet
+      const end = x(dry)
+      return (
+        text(126, 21, Math.round(100 * wet) + '% wetness', W, 15) +
+        text(21, 46, 'Wet', C, 11) +
+        text(21, 110, 'Dry', W, 11) +
+        rect(46, 42, 175.2, 64, '#27324e', 0) +
+        solid('M46 42L' + end + ' 106H46Z', '#296270') +
+        line(46, 42, end, 106, C, 2) +
+        line(end, 106, x(60), 106, C, 2) +
+        [0, 18, 60]
+          .map((n) => line(x(n), 108, x(n), 113, S, 1.5) + text(x(n), 129, n + ' s', W, 12))
+          .join('') +
+        line(x(t), 34, x(t), 111, W, 1.3) +
+        dot(x(t), y, 6, B) +
+        dot(x(t), y, 4, W)
+      )
     },
-    'Rain coverage',
+    'After rain',
+    (p) => Math.round(p * 60) + ' s',
+    30,
   ),
   89: pic(
     'Projector footprint',

@@ -324,6 +324,14 @@
     "guide": "Look for the pivot that lets a branch turn without detaching its base."
   },
   {
+    "title": "Physically Based Rendering · Radiometry",
+    "url": "https://www.pbr-book.org/4ed/Radiometry,_Spectra,_and_Color/Radiometry",
+    "terms": [
+      111
+    ],
+    "guide": "For the geometry behind the example, see the illustrations of distance and the angle at which light reaches a surface."
+  },
+  {
     "title": "Epic Games · Lumen technical details",
     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-technical-details-in-unreal-engine",
     "terms": [96, 111, 251, 283],
@@ -458,6 +466,14 @@
     "url": "https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/GameFramework/USpringArmComponent/CameraLagSpeed?application_version=5.5",
     "terms": [224],
     "guide": "Check which way to turn Camera Lag Speed in Unreal. Larger positive speeds make the camera catch up sooner."
+  },
+  {
+    "title": "Three.js · PerspectiveCamera",
+    "url": "https://threejs.org/docs/pages/PerspectiveCamera.html",
+    "terms": [
+      225
+    ],
+    "guide": "Find the vertical angle, aspect ratio and zoom. This bridge uses a perspective camera with the same controls."
   },
   {
     "title": "Unity · Camera field of view",
@@ -820,6 +836,22 @@
     "guide": "Compare filtering the depths with filtering the results of individual shadow tests."
   },
   {
+    "title": "Epic Games · Temporal Upscalers",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/temporal-upscalers-in-unreal-engine",
+    "terms": [
+      265
+    ],
+    "guide": "Look at the depth and velocity views. The reprojection view lets you check where a point in one frame lands in another."
+  },
+  {
+    "title": "NVIDIA · Streamline programming guide for DLSS",
+    "url": "https://github.com/NVIDIA-RTX/Streamline/blob/main/docs/ProgrammingGuideDLSS.md",
+    "terms": [
+      265
+    ],
+    "guide": "Find the required buffers, then check the units for motion vectors and the small sampling offsets called jitter."
+  },
+  {
     "title": "NVIDIA · DLSS",
     "url": "https://developer.nvidia.com/rtx/dlss",
     "terms": [265, 280],
@@ -1018,6 +1050,14 @@
     "url": "https://dev.epicgames.com/documentation/unreal-engine/layered-materials-in-unreal-engine?lang=en-US",
     "terms": [48, 62, 84, 85, 88],
     "guide": "Compare mixing finished colors with mixing the material properties before lighting."
+  },
+  {
+    "title": "Inigo Quilez · Domain Warping",
+    "url": "https://iquilezles.org/articles/warp/",
+    "terms": [
+      86
+    ],
+    "guide": "Follow the position through the examples, from a single offset to a second warp that bends the first one."
   },
   {
     "title": "Blender · Wave Texture Node",
@@ -1708,6 +1748,14 @@
       201
     ],
     "guide": "Find the four lowest numbers in the Bayer matrix. Our drawing counts the rows from the bottom."
+  },
+  {
+    "title": "Princeton University · Ordered Dithering",
+    "url": "https://www.cs.princeton.edu/courses/archive/spring14/cos426/assignment1/examples.html",
+    "terms": [
+      60
+    ],
+    "guide": "Compare the same photograph after plain rounding, random dithering and ordered dithering. Look for large bands and for small repeating shapes."
   },
   {
     "title": "Unity · Dither node",

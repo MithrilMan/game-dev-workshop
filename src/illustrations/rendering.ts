@@ -1,3 +1,4 @@
+import { frameBudget } from './frameBudget'
 import { inlay } from './inlay'
 import {
   pic,
@@ -110,7 +111,6 @@ function coveragePixel(samples: number[][], left: number, right: number, unit: '
     text(179, 114, Math.round(100 * fraction) + '%', C)
   )
 }
-const scaledRows = (p: number) => 5 + Math.round(p * 17)
 export const rendering: Plates = {
   289: pic(
     'Two tests for the same pixel',
@@ -658,31 +658,44 @@ export const rendering: Plates = {
     (p) => 1 + Math.round(3 * p) + ' / 4',
   ),
   265: pic(
-    'Motion alignment',
-    'Inputs to reconstruction',
-    'Move the old antenna from gray toward cyan. At 6.5 pixels the amber estimate lines up with the current frame. The network uses motion and history as inputs. This diagram stops before inference.',
-    (b, p) => {
-      const x = 42 + Math.round(18 * p) * 8
-      return b
-        ? nodes(['History', 'Network', 'Output']) +
-            arrow(120, 25, 120, 49, C) +
-            text(120, 18, 'Color + motion', C)
-        : tiles(13, 7, () => D) +
-            line(146, 28, 146, 118, C, 6) +
-            line(124, 48, 168, 48, C, 6) +
-            alpha(0.65, line(42, 28, 42, 118, S, 5) + line(20, 48, 64, 48, S, 5)) +
-            alpha(0.75, line(x, 28, x, 118, O, 4) + line(x - 22, 48, x + 22, 48, O, 4)) +
-            arrow(42, 86, x, 86, W, 2) +
-            text(
-              120,
-              137,
-              Math.abs(146 - x) < 2 ? 'Aligned' : (Math.abs(146 - x) / 16).toFixed(1) + ' px error',
-              W,
-              11,
-            )
+    'Super Resolution',
+    'With Frame Generation',
+    'Imagine the game draws a new view every 40 milliseconds. At 20 ms, which screen has already moved the tower? Compare again at 40 ms. The diamonds mark extra pictures in this timing example.',
+    (extra, p) => {
+      const now = Math.round(80 * p)
+      const step = extra ? 20 : 40
+      const time = step * Math.floor(now / step)
+      const x = 200 - 2 * time
+      const generated = time % 40 !== 0
+      return (
+        rect(6, 5, 228, 82, '#395e93', 4) +
+        dot(181, 42, 18, '#ffecb6') +
+        solid('M6 87V73L32 51L54 66L73 58L93 78L121 57L142 68L173 51L212 72L234 56V87Z', '#27365c') +
+        group(
+          x,
+          0,
+          line(-32, 86, 0, 45, W, 1.4) +
+            line(32, 86, 0, 45, W, 1.4) +
+            solid('M-16 87L-3 32H3L16 87Z', B) +
+            path('M-10 83L7 66L-5 50L4 39M10 83L-7 66L5 50L-4 39', W, 2) +
+            line(0, 19, 0, 39, B, 4) +
+            line(-18, 50, 18, 50, B, 4) +
+            dot(0, 20, 10, '#ed4b36') +
+            dot(0, 20, 5, W),
+        ) +
+        line(24, 103, 216, 103, S, 1.8) +
+        loop(5, (i) => {
+          const cx = 24 + 48 * i
+          const c = i * 20 === time ? O : W
+          return i % 2 === 0 ? dot(cx, 103, 5, c) : extra ? solid('M' + cx + ' 97l6 6-6 6-6-6Z', c) : ''
+        }) +
+        path('M' + (24 + 2.4 * now) + ' 92v21', C, 2) +
+        text(120, 132, (generated ? 'Extra picture' : 'Game frame') + ' · ' + time + ' ms', W, 14)
+      )
     },
-    'Motion estimate',
-    (p) => (Math.round(18 * p) / 2).toFixed(1) + ' px',
+    'Time',
+    (p) => Math.round(p * 80) + ' ms',
+    25,
   ),
   266: pic(
     'Spatial input',
@@ -725,24 +738,7 @@ export const rendering: Plates = {
     'Subpixel jitter',
     (p) => (0.75 * p).toFixed(2) + ' px',
   ),
-  268: pic(
-    'Native sample grid',
-    'Internal resolution',
-    'At 50% per axis the same display area uses a quarter of the pixels. A game can lower this scale when frames take too long. Work outside pixel shading still affects frame time.',
-    (b, p) => {
-      const n = b ? scaledRows(p) : 22
-      return (
-        group(
-          24,
-          0,
-          tiles(2 * n, n, (x, y) => (Math.hypot((x + 0.5) / n - 1, (y + 0.5) / n - 0.5) < 0.37 ? V : D), 0.8),
-          0.8,
-        ) + text(120, 125, 2 * n + ' × ' + n + '   ·   ' + Math.round(100 * (n / 22) ** 2) + '% of pixels', W)
-      )
-    },
-    'Render scale',
-    (p) => Math.round((scaledRows(p) / 22) * 100) + '% per axis',
-  ),
+  268: frameBudget,
   270: pic(
     'Base texture',
     'Mip chain',

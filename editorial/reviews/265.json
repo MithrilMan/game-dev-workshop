@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The antenna explains the use of earlier samples. The doubled bumper shows misregistration in a simple blend, and the chapter separates that result from inference and frame generation.",
+      "reason": "A missing wire gives a reason to compare a 1080p input with 4K. The pinhole experiment shows a benefit of older observations, then the red beacon illustrates a wrong lookup. The text separates that exercise from inference and from making intermediate pictures.",
       "version": 1,
-      "fingerprint": "21780f9575dc0ac3a75851b0d2ab63a41a96e25e645bae0bd9e63c1f7da22867",
-      "reviewed": "2026-12-29"
+      "fingerprint": "fc98a4ef456acb55130849ce248688ede92a3b19521db928e9d2e90b0f487b93",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The amber history antenna meets the current cyan one at 6.5 px of motion and overshoots it at 9 px. The adjacent network block identifies where those inputs would be used.",
+      "reason": "Checked the time cursor before and at 20, 40 and 60 ms as well as both ends. Only the screen with extra pictures advances at each diamond. The two towers meet on the game frames at 0, 40 and 80 ms. The timing is illustrative.",
       "version": 2,
-      "fingerprint": "b97a54e7f6d8af50b69f4e24b42a3d279cae48bcba9b289d68c02f57c2f9ab2f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e047ade75dbb0f193c93bc926dcb441ee4ce4450d6c669d2f0bcbc7790217858",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "NVIDIA’s Super Resolution description identifies lower-resolution samples, motion and prior feedback. It lists frame generation separately. Epic supplies temporal reconstruction context.",
+      "reason": "NVIDIA separates Super Resolution from Frame Generation. Its Streamline guide identifies the depth, motion and color buffers and units for jitter. Epic shows how to inspect velocity and reprojection. Neither the interleave pattern nor the timing chart is a vendor measurement.",
       "version": 1,
-      "fingerprint": "9758a706652f8b9f953204c8cd993002773bf92955e27ea38aa7d9ba633d5e64",
-      "reviewed": "2026-12-29"
+      "fingerprint": "8d1c82f3c9c827bded26b74f54f86b41c4c9fc273e9ae4cc98bcec15f8c8c7f9",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The narrow cables, bright points and open sky create a readable test scene, with no claim of actual DLSS output. Checked at 320 px on the ImageGen study.",
+      "reason": "The wires and red markers against open sky remain recognizable at phone size. This original image sets up the flight. The paired test uses its own drawing, with no inference claims.",
       "version": 1,
-      "fingerprint": "18d4310358accb5b64715b24cfb56cbec1e8df7c294565fdfc3b46e687fd9f17",
-      "reviewed": "2026-12-27"
+      "fingerprint": "76a446177a08f3a473594f2138022692773b57f5c0cb1129953f5071a876dd36",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The estimate can undershoot, align at 6.5 px, then overshoot the antenna. The alignment readout tests motion input quality before network inference.",
+      "reason": "The keyboard time control holds both pictures at the same position through 19 ms, then the extra picture moves left while the first view stays put. Restored a separate 40 ms cursor and the camera after an offline reload.",
       "version": 1,
-      "fingerprint": "d327ece69b313307ecb37a1aeaea9cd73f88a3cf339a36b039e3f7ed7a46758b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0b724fc2f68676f7129837d022f60e54f9d3e38b5e43f8f182e6b4d765db724e",
+      "reviewed": "2026-12-30"
     },
     "study": {
       "status": "verified",
-      "reason": "The sun and car are blocky at 24 columns and much clearer at 150. Motion error zero aligns both crops, while full error splits the right car even with the current reference unchanged. No DLSS inference occurs.",
+      "reason": "At 56 columns a cable almost missing from the left appears beside the red markers on the right. Checked every output pixel against the source drawing at six widths including 24 and 150, with zero, half and all motion missed. The last eight source columns always reuse the current picture. This is a sample alignment exercise without DLSS.",
       "version": 2,
-      "fingerprint": "363b4ba4328b3f0516ba691b0f28f2911a5e634b6815c7adf2294fd016014be1",
-      "reviewed": "2026-12-29"
+      "fingerprint": "381700e70af6eb3a44c2aaccc957db1a5819d0c24febc0a353df592e957a8a33",
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "With 120 source columns, the right bumper splits under motion error while the left car stays sharp. This deliberately misregistered blend tests an input failure only.",
+      "reason": "The two presets keep 56 columns and the same camera. Ignoring the eight-pixel pan gives the beacon a second position only on the right. Checked the wall question both ways. Correct motion alone cannot supply an earlier observation of a hidden lamp.",
       "version": 1,
-      "fingerprint": "6583a6ac3f92f80b704edaa00a6853934ce9ac760a51acf3a181bc69ba9aef58",
-      "reviewed": "2026-12-29"
+      "fingerprint": "9ac8f0c90a0ebfc6fd2cf6141dbe5779fee8a38eb4f4f86b5feebabc9bcfe8fc",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The bumper is a fixed reference for the history offset. The output reports 22.4 source pixels of motion error. Keyboard at 320 and 1440 px · Source width 24 to 150, Motion-vector error 0% to 100%.",
+      "reason": "Inspected the tower and timeline at 320 pixels and enlarged. Diamonds, timestamps and captions distinguish new views without relying on hue. Tried keyboard, reset, light and dark views, reduced motion, saved Studio and article setups offline and the described still without WebGL.",
       "version": 1,
-      "fingerprint": "306ddaa45ba32dc7b191293bdabef3cc8ffb3ed3cf9d321148b23637988401ea",
+      "fingerprint": "8e01a9fd3009423118ccc3e30e6d9d0894aab0abec5331541195002fb0153320",
       "reviewed": "2026-12-30"
     }
   }

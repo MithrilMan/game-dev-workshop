@@ -1,17 +1,41 @@
-## Spend fewer pixels during the explosion
+## A deadline for the next picture
 
-A renderer aiming for a steady frame interval can monitor recent GPU time and lower the internal resolution when a dense effect fills the view. Rendering at eighty percent on each axis produces about sixty-four percent as many pixels, before any fixed costs or reconstruction work.
+Imagine trying to follow the archer on the roof while you turn. At 60 frames per second, the game has roughly 16.7 milliseconds to produce each new view. If a frame takes too long, the old view may sit on screen a little longer. Your hand keeps moving across the mouse pad and suddenly the archer seems to jump past your sights.
 
-After the explosion the controller can raise resolution again. Rapid changes may produce distracting pulses of sharpness, so systems often smooth the response. A scene dominated by CPU simulation or geometry work may gain little because the expensive part barely depends on pixel count.
+Why would one fireball make that happen? Think of the smoke as a stack of translucent sheets. To draw one patch of the market, the graphics processing unit (GPU) might have to work out the color of a roof and then blend in half a dozen sheets of smoke. Up close, the plume can cover almost every pixel on the screen.
 
-## A frame that takes twenty milliseconds
+There's a useful choice here. You can draw the world into a smaller picture first, then enlarge that picture to fill the screen. A game can draw the crosshair and menus at the final size afterward. That's why a crisp sight can sit on top of a very coarse scene like the one in the illustration.
 
-A target of sixty frames per second leaves roughly 16.7 milliseconds per frame. Suppose a scene takes twenty milliseconds of GPU time. Twelve milliseconds go to work that scales directly with the internal pixel count and the remaining eight stay constant in this simplified budget.
+## Can the game see the fireball coming?
 
-At eighty percent on each axis, the twelve-millisecond portion falls to about 7.7 milliseconds. Add back the fixed eight and the total is about 15.7. Now suppose only four of the original twenty milliseconds scaled with pixel count. The same choice would leave roughly 18.6 milliseconds, still above the target. An expensive scene needs a breakdown of the cost before a scale change becomes predictable.
+Try the two little skylines below. They show the same flash at the same instant. One game draws every frame at full size. The other remembers how long the last frame took and uses that information to pick a size for the next one. The white mark on each bar is our deadline.
 
-## A controller sees the past
+Move the Frame slider back to frame 1. On a keyboard, try Home and then Page Up to move forward one frame at a time. Both games take 14 milliseconds. Step forward to frame 3, when the flash begins. Which game makes the deadline?
 
-In the diagram, move Render scale and follow the size of the internal cells against the unchanged display rectangle. The readout gives the actual grid dimensions, from 10 × 5 samples to 44 × 22. At 22 × 11 you have half the resolution on each axis and a quarter as many samples. Repeat the test in the live temple using Linear scale at 0.5. The source dimensions now depend on your viewport, so an odd number of pixels may introduce rounding. A game usually has to infer what the next frame will cost from timing data gathered on earlier frames.
+Both take 20 milliseconds. The game using dynamic resolution picked a size based on a perfectly ordinary view of the towers. By the time it learns that frame 3 was expensive, that frame is already drawn.
 
-A brief explosion may be over by the time the controller reacts. Holding the reduction for too long leaves the quiet scene blurry. Restoring detail too eagerly can cause a second drop during the next burst. Compare one isolated explosion with a continuous barrage when choosing how quickly to respond.
+Advance one more frame. The dynamic version now uses 48 pixels across and 16 down. It still fills the same space as the 60 by 20 picture at full scale. Look at the roof peaks and the narrow windows. What happened to the crosshair?
+
+## Why a small change can save so much work
+
+We kept 80% of the width and 80% of the height. Multiply those together and you get 64% of the original pixels. For a full-sized example, a scene drawn at 1920 × 1080 would drop to 1536 × 864.
+
+The time bars use an invented budget so you can follow the arithmetic. During the flash we allow 8 milliseconds for work that stays the same and 12 for work that scales with the pixel count. At 80% scale that second part takes about 7.7 milliseconds. Add the 8 back and the total comes to 15.7. That's just inside the deadline.
+
+Suppose the same 20 milliseconds included only 4 milliseconds of work that got cheaper with fewer pixels. We'd spend 16 plus about 2.6. We'd still be late. A good way to find out which kind of problem you have is to force a much lower scale for a moment and measure the GPU time on the same scene.
+
+## What does half size cost you?
+
+In the live example, choose Full scale. The Isolate view magnifies the center of the temple scene six times. Follow the bright blue stripe down the sword. The fine grid shows the actual pixels in the picture before it's enlarged.
+
+Switch to Half scale. The squares are now twice as wide and twice as tall. The stripe has fewer chances to land inside one of them, especially down near the point. Look at the dimensions in the corner. Each side is about half as long, rounded to whole pixels, so the renderer has about a quarter as many pixels to fill.
+
+Choose Scene and turn Bilinear filter off. Each source pixel supplies a block of the enlarged picture. Turn the filter back on to blend neighboring colors. The steps look softer. Check Isolate again and you'll find the very same samples. Smoothing the edges can't tell you exactly where the fine blue line used to end.
+
+You're setting the scale by hand here. The demo also draws a full-size view so you can drag a divider across the two versions in Compare. Measuring the speed of this page would include that extra work.
+
+## When should the tiles come back?
+
+Return to frame 8 in the skyline. The flash is gone. The dynamic version still uses the smaller grid because the previous frame took 15.7 milliseconds, close to the limit. Now there's time to spare. Whenever a frame takes less than 13 milliseconds, our example raises the scale by ten percentage points on the next frame, up to full size. Watch it climb back over frames 9 and 10.
+
+Imagine a second fireball arriving just then. Returning to full size too eagerly could make the roofs pulse in and out of focus with every shot. Waiting too long leaves them soft while you're trying to find the archer again. That's a reason to test a whole fight as well as a single spectacular explosion.

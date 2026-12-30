@@ -4,58 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A half-density example distinguishes altitude falloff from accumulated transmission. Two landmarks and a layered skyline pin down what a single curve can express.",
+      "reason": "The bell tower makes equal fractional changes concrete. The two guards then separate fog outside a window from transmission along a path. A slanted view from the gate explains why endpoint altitude alone is insufficient.",
       "version": 1,
-      "fingerprint": "1a7044e97a6012e5d8eff1de3ef34aa2fa2356133eb44a4bb3d551c33bfba0ae",
-      "reviewed": "2026-12-27"
+      "fingerprint": "fc2b3d3b3b00e0c24cbe4ed1eb9efc3662c9c233ca6ad3363d6cd6fffec91425",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The ten density bars line up with elevations on the tower. The base remains full as the upper bars decay to a small fraction of it, making the vertical falloff measurable.",
+      "reason": "Four windows ten meters apart line up with density bars of 100%, 50%, 25% and 12.5%. The second panel separates these local values from the fractions transmitted to each eye. The upper lamp moves horizontally, with room for its 300 m limit.",
       "version": 2,
-      "fingerprint": "868acc0a15488007b5c1de9ac98bd2c36f66d4a6d721a2bc799d41b0f4e6201d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5397bb3c229ef0a81cad889c547aaef6ff7f009bb237f9e15dd8f0026542e4ad",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The falloff control changes the ratio between successive height bars. The fixed bottom bar shows why increasing falloff clears the tower top first.",
+      "reason": "At 100, 200 and 300 m the upper path passes 70.7%, 50% and 35.4%. The lower 100 m path stays at 50%. Reversed the move, restored the link and reset to equal distances.",
       "version": 1,
-      "fingerprint": "f890047241e9e1f4929c23b7d1ae00c33ad27749187ffe6f905c1d58b8e33703",
-      "reviewed": "2026-12-27"
+      "fingerprint": "049273bc4278d10cad8f5786db8b735fd89a45d865fd198cdabc04eb41e2f321",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Flax’s Exponential Height Fog description identifies the exponential altitude profile. Epic’s Fog Height Falloff property distinguishes its gradient from layer placement. The ten-meter halving interval is illustrative.",
+      "reason": "Flax describes the exponential profile and the color added by fog. Epic separates density from the height falloff control. The window spacing and the 100 m transmission example are chosen for the lesson.",
       "version": 1,
-      "fingerprint": "aef5f2e2d80c46bcf5203a83845a95c7ef195a54a62dcc0213a74ef38c9afde2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1add881e13245e9eb0e9ab30d0f3e57e53877af749aaa676847bd0ffd0035312",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The same buildings fade from crisp rooflines into a dense low layer. The artwork teaches the vertical trend without claiming a particular curve from appearance.",
+      "reason": "The lowest walls fade into pale haze while the roofs and bell towers remain distinct. The image poses a navigation question without inferring a density law from a still.",
       "version": 1,
-      "fingerprint": "9637b4a318b2b2ea353ac15187463de2b5a3c77857c8eb3b35e1200af398d050",
-      "reviewed": "2026-12-27"
+      "fingerprint": "aea44eb64a3f18906b920480390b6cfa6dfff1b4cc5f74195b26122b643ab8bf",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
-      "reason": "At zero falloff the uniform haze almost hid the upper arch. Raising falloff to two per meter cleared the upper foliage but retained a dense floor layer. The profile uses one exponential along each ray.",
+      "reason": "Read the integrated exponential in the mist shader and tested its limiting cases. At zero falloff, raising the layer left Isolate byte-identical. At positive falloff it darkened the transmission view from the ground up. Zero density gave an unchanged white field even at maximum falloff. Checked camera, comparison, reset, expansion and the offline saved setup. The mixing color is constant.",
       "version": 2,
       "fingerprint": "8c2080dc121385084420da0022cb61f875f851b47a9433f5a95c3056fde59389",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "At fixed reference density the uniform setting washes out the whole courtyard. High falloff restores foliage above the arch while the floor remains veiled.",
+      "reason": "Both article and Studio presets keep density at 0.15 per meter at 1.2 m. Changing only falloff from zero to 1.6 restores the upper arch and leaves while the foot of the pillar stays veiled. Both answers explain why a double path through half-density air gives equal transmission.",
       "version": 1,
-      "fingerprint": "0186551f555d9887e26bee091f4417278684aa94a630a34445e7751fedbdb566",
-      "reviewed": "2026-12-29"
+      "fingerprint": "dbfdbe1fa62f51b47fcba47f84f4e6a65e4e825684fb7ce9e822f009094348ad",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The caption distinguishes a rapid vertical falloff from uniform air while the density at layer height remains 0.15. Keyboard at 320 and 1440 px · Density 0 /m to 0.45 /m, Layer height -2 m to 5 m, Falloff 0 /m to 2 /m.",
+      "reason": "Distance and percentage labels distinguish the two sights independently of bar colors. Checked keyboard and pointer, reduced motion, both themes, enlarged diagram, phone and desktop offline views. The bell tower and the lamp test remain when WebGL is disabled.",
       "version": 1,
-      "fingerprint": "7ec735aef2c526573579dc25279f4f52f4ee77ebcdc317f87db3bd09ceb3883e",
+      "fingerprint": "682099e37357edccf3c6a0725c9ed06a3a34868e8894cdcb69e3209b66a65787",
       "reviewed": "2026-12-30"
     }
   }

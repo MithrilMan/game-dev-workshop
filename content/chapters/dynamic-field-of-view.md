@@ -1,17 +1,37 @@
-## Make the sprint feel faster
+## A sprint without taking a single step
 
-Widen a camera’s field of view while holding its position fixed. More of the surroundings enter the image, the center subject appears smaller and objects near the edge occupy a different projected scale. A gradual widening as a sprint begins can amplify the impression of speed.
+Choose Walking view. There’s a small bright diamond in the middle of the gate. Keep looking at it and press Play. If you prefer to step through the change yourself, move Sprint effect slowly to the right.
 
-Compare two runs covering the same distance in the same time. Look at how much peripheral scenery passes and how easily you can judge a jump. Large changes can disrupt aiming or comfort. Preserve the player’s chosen baseline and distinguish horizontal from vertical angles when tuning across aspect ratios.
+The diamond stays in the middle, but the whole castle shrinks around it. The two nearest lanterns slide inward. First a sliver of red appears at each edge of the picture, then you can see the gold suns on the banners.
 
-## Zoom out or step back?
+Now for the trick. The camera has been standing on the same paving stone the entire time. Even the shadows haven’t moved. The only thing that changed was how wide an angle the camera could see.
 
-Widen Field of view in the illustration and count the trees that enter the frame. In the road study, keep Horizontal FOV at 60° and raise Speed response. The extra 18° at full response let you see more of the car while the camera stays put. Now imagine a nearby fence post that lines up with a distant bridge. If you did the same with a stationary perspective camera facing the fence, the post would still conceal the same point on the bridge. The rays through the camera center have kept their directions relative to the world.
+A game can do this while you’re actually moving. Think about the view through the windscreen of a car. The mountain straight ahead might look much the same for several seconds. A fence post right beside you flashes by. Show more of those nearby objects while someone is running and you give them more clues about how fast they’re going.
 
-Move the camera back instead and the post can shift against the bridge. The two objects also change apparent size by different proportions because they started at different distances. This difference is especially visible in a third-person sprint where a camera pullback reveals space behind the character’s shoulders.
+## Where were the banners hiding?
 
-## Which angle is changing?
+Imagine standing on the bridge with both arms pointing toward the gate. Now spread them apart, keeping your elbows straight. Everything between your hands is in view. Your left hand marks the left edge of the picture, your right hand the right edge.
 
-A view has both a horizontal span and a vertical span. Imagine holding the vertical angle fixed and moving from a narrow display to a wide display. More scenery fits on the sides while the top and bottom of the view stay in place. Holding the horizontal span fixed gives a different crop.
+In Walking view the angle between your arms is 60 degrees. That gives you 30 degrees on each side of the gate. Each gold sun sits a little under 35 degrees off to one side. You can see the lanterns farther along the bridge, but the suns are just outside your reach.
 
-Check the moment a sprint ends on both displays. A distant target grows as the view narrows again, even if it stays still in the world. A transition during a precision jump can therefore make the landing ledge appear to rush forward.
+In the drawing, bring Sprint effect down to zero. The tip of the blue triangle is where you’re standing. The two dots show the centers of the suns. Move the slider to about halfway and watch the sides of the triangle pass through the banners. On the right you can see the exact moment each gold disk starts to peek into the picture.
+
+At full sprint, the camera sees 78 degrees across. Both suns fit comfortably inside the 39 degrees you have on either side. The screen hasn’t got any wider, so the game has to fit all those extra directions into the same space. That’s why the gate looks smaller.
+
+## Would walking backwards look the same?
+
+Suppose a guard is leaning against one of the lanterns and you want to get both the guard and the gate into a portrait. You can widen your view or walk back a few paces. Either way the guard gets smaller in the picture. So how could you tell which one the photographer did?
+
+Compare the height of the guard with the height of the gate. When the camera stays put and the lens takes in a wider angle, everything scales around the center by the same amount. On this bridge the gate in Sprint view is about seven tenths as wide on your screen as it was in Walking view. The guard would shrink by the same proportion.
+
+Now imagine the guard is two meters away and the gate is thirty meters away. Walk two meters backwards. You’ve doubled the distance to the guard. You’ve barely changed the distance to the gate. The guard looks much smaller relative to the gate now. A nearby post might even line up with a different window on the castle.
+
+That’s a useful distinction when you’re designing a chase camera. If you want more room around the player without changing how their silhouette lines up with a doorway, try widening the angle first. If you need to see what’s behind their shoulder, you may need to move the camera.
+
+## What does 60 degrees mean in your engine?
+
+Reset the study and look at the two numbers under the bridge. They describe the very same picture. It’s twice as wide as it is tall, and the camera sees 60 degrees from left to right and about 32 degrees from top to bottom.
+
+Some camera controls, including the one in Three.js used here, take the vertical angle. Typing 60 into one of those controls gives you a much wider picture than the Walking view in this example. Check which angle your game uses before copying a setting you liked elsewhere.
+
+Try changing the base angle too. At 40 degrees the gate looms over the road. At 100 degrees you can already see both banners before you start running. Now try Play from each position. The game adds the same 18 degrees both times. Would you keep the same sprint effect for both players?

@@ -70,35 +70,32 @@ const cast = (w: number, h = 60) => {
 }
 export const lighting: Plates = {
   111: pic(
-    'Shutter closed',
-    'Light reaches the card',
-    'Open the shutter. A strip of direct light lands on the floor and a weaker orange path reaches the shaded card. Both disappear when the opening closes. The arrows show the route and brightness is illustrative.',
-    (b, p) => {
-      const open = b ? p : 0,
-        edge = 111 + 91 * open
+    'Direct light alone',
+    'Add the reflection',
+    'A side view through the red rug. Daylight falls straight down on the same spot in both pictures. Follow one route from there to the wall. The arrow shows the path and the tint suggests its strength.',
+    (adjust, p) => {
+      const k = adjust ? p : 0
       return (
-        rect(12, 21, 216, 96, '#27314d', 4) +
-        rect(111, 25, 91, 67, B, 0) +
-        rect(111, 25, 91 * open, 67, '#ffb963', 0) +
-        alpha(0.75 * open, solid('M111 92H' + edge + 'L' + (edge - 21) + ' 114H90Z', O)) +
-        rect(edge, 25, 91 * (1 - open), 67, '#495573', 0) +
-        line(edge, 26, edge, 91, W, 1.3) +
-        solid('M28 42H80L71 49H22Z', S) +
-        rect(34, 56, 28, 44, '#707a94') +
-        alpha(
-          open,
-          rect(34, 56, 28, 44, '#ff965e') +
-            soft(7, rect(34, 56, 28, 44, '#ff965e')) +
-            arrow(112 + 40 * open, 58, 102 + 33 * open, 103, W) +
-            arrow(102 + 33 * open, 103, 63, 78, O) +
-            dot(102 + 33 * open, 103, 3, W),
-        ) +
-        text(47, 32, 'Shade', W, 10) +
-        text(47, 130, 'Card', W, 10) +
-        text(151, 130, open ? 'Bounce' : 'No bounce', open ? O : W, 10)
+        rect(10, 8, 220, 111, '#202d47', 5) +
+        rect(133, 8, 56, 100, '#564841', 0) +
+        rect(12, 8, 121, 7, S, 0) +
+        rect(189, 8, 39, 7, S, 0) +
+        rect(25, 16, 16, 93, '#727693', 0) +
+        rect(25, 108, 198, 10, S, 0) +
+        rect(63, 103, 145, 7, '#882439', 0) +
+        rect(133, 103, 56, 7, '#ff6248', 0) +
+        text(161, 26, 'Sun', W, 13) +
+        arrow(161, 34, 161, 99, W, 2.5) +
+        alpha(k, rect(25, 16, 16, 93, '#ff9878', 0) + arrow(157, 101, 42, 55, '#ff9778', 3)) +
+        text(85, 39, k > 0 ? 'Reflected' : 'In shade', k > 0 ? '#ffbba1' : W, 12) +
+        dot(161, 103, 3.5, W) +
+        text(33, 134, 'Wall', W, 12) +
+        text(142, 134, 'Red rug', W, 12)
       )
     },
-    'Shutter opening',
+    'Bounce strength',
+    undefined,
+    100,
   ),
   112: ball,
   113: pic(

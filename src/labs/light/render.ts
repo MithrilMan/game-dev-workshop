@@ -1,3 +1,7 @@
+import { burnedChart } from './burnedChart'
+import { pavement } from './pavement'
+import { gallery } from './gallery'
+import { marbleDoor } from './marble'
 import { eclipse } from './eclipse'
 import { terrace } from './terrace'
 import { harbour } from './harbour'
@@ -19,6 +23,9 @@ export function draw(s: Study): string {
 }
 
 export function mount(root: Study['root'], id: number) {
+  if (id === 87) return burnedChart(root)
+  if (id === 88) return pavement(root)
+  if (id === 86) return marbleDoor(root)
   if (id === 100) return harbour(root)
   if (id === 105) return pool(root)
   if (id === 137) return terrace(root)
@@ -26,5 +33,6 @@ export function mount(root: Study['root'], id: number) {
   if (id === 143) return contact(root)
   if (id === 144) return eclipse(root)
   if (id === 145) return capsules(root)
+  if (id === 111) return gallery(root)
   if (id === 120) return bakedGate(root)
 }

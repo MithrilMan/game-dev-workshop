@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "At zero scene light the strip can still emit. Isolating it before the halo and checking the nearby guard distinguish the emissive mask, image blur and any actual lighting of neighboring geometry.",
+      "reason": "The phone and paper distinguish emitted and reflected light. The crystal explains multiplication by a mask, then the sword separates the source from a halo. The folded map tests what would be needed to see the route by that light.",
       "version": 1,
-      "fingerprint": "fca676cc85608d0ee243574a1d7fa5b011fc4c0cd9a25f84887261e0ced12f67",
-      "reviewed": "2026-12-29"
+      "fingerprint": "9b766c45f9459f7f3815645bd755f129d7a81f55b8d6395db4441d108f3d5439",
+      "reviewed": "2026-12-30"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At minimum the two bolt shapes match. Emission brightens only the cyan symbol, keeping surrounding brick values unchanged and separating emission from bloom or an indirect bounce.",
+      "reason": "The crystal silhouette and fork positions match. The white seam and gray branches produce labeled 100% and 50% contributions at full strength. Both guides and values remain visible in the enlarged and stacked views.",
       "version": 2,
-      "fingerprint": "6dbdbe5d727fea29ecd40b73bce9fca1ed35268d8938dfdc2fb62cce4cb91082",
-      "reviewed": "2026-12-27"
+      "fingerprint": "166a0a37c4f3cc54981025ccb72737c8a3e466094717b3f7f273e427c6736da9",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "A continuous cyan branch and finer forks cut across near-black stone. Even the thin seams stand out against the cave at phone width.",
+      "reason": "The brightest turquoise seam forks across a dark faceted crystal. The smaller branches motivate giving part of one surface a lower mask value.",
       "version": 1,
-      "fingerprint": "d7af123780d7a7925be6a5756733646ba121fe9a3535029c1170d0fb66f9361d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d21eec432d1c49ed81a2010bd514d4e40eeb520e3a666e96cfa364937956a734",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Rotating the lamp behind the control piece leaves the emissive pawn bright cyan. At zero emission the two return to matching dark lacquer. No indirect illumination is added.",
+      "reason": "At 50% strength the central seam reads 50% and the forks 25%. Zero removes both contributions but leaves the facets and mask intact. Tested reversal, reset and restoration.",
       "version": 1,
-      "fingerprint": "456d6b31401e517154cad059feceea5a6fc03d65844e7f295a91d49e5ee69272",
-      "reviewed": "2026-12-27"
+      "fingerprint": "2c33d117d14d8f4c84e2189693694f07c89bdeb1e3dc73375ceb73f15f1edf09",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender documents emission color and strength in its Emission and Principled shaders. Epic demonstrates texture masks for restricting emissive regions, which explains how the strip is selected.",
+      "reason": "Epic describes the product of a mask, color and scalar intensity. Both Blender node references identify emission color and strength. Lighting the hand or the map is explicitly a separate requirement.",
       "version": 1,
-      "fingerprint": "5193a3f9016e0bb1dd8e6933156fbea0dad5cdb5d651c0ed07ff18716e4ecee6",
-      "reviewed": "2026-12-29"
+      "fingerprint": "65abf95b238eee3e09ed86920b631dcf3629d1f97d712984d18722c42e611abb",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
-      "reason": "With all scene lights off and Halo at zero, only the cyan gem surfaces remained. Halo spread the image without illuminating the guard. Zero emission removed both. Isolate distinguished 0.4× from 2× even when the displayed gem looked saturated.",
+      "reason": "With scene lights at zero the two diamonds and thin blade streak remain. Raising Halo spreads them in Scene but produces a byte-identical isolated image. At zero emission both disappear even at maximum Halo. The effect is a screen blur with no transfer to the guard. Checked all three controls, camera, divider, expansion and offline views.",
       "version": 2,
       "fingerprint": "e628377333656162056cc50a08d5a2be7a4007b38311b7434c588dfaa5d3f6a2",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-30"
     },
     "evolution": {
       "status": "verified",
@@ -53,16 +53,16 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "With room illumination absent and halo off, emission reveals turquoise markings against black. It does not expose the surrounding temple.",
+      "reason": "Both presets retain 0.12× illumination and zero halo. Only the gem surfaces brighten, while the gold and leaves remain visible at the same brightness. Tested both choices about lighting fingers and the two exported settings in the article and Studio.",
       "version": 1,
-      "fingerprint": "d2e65562be9f0e1b92feb3b4862cd684dcfe21bd11ac0b7bc53c3edd038abc96",
-      "reviewed": "2026-12-29"
+      "fingerprint": "e56315539f2486efe98589a7b05a3cce6dda428583e82de0981f1a84d86a209c",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The unlit scene and emission-only comparison identifies the gem and blade as the shapes that remain visible against black. Keyboard at 320 and 1440 px · Emission 0× to 2×, Scene lights 0× to 1×, Halo 0× to 6×.",
+      "reason": "The numbered mask and branch lines stay distinct at phone width. Used keyboard sliders and divider, pointer drag, reset, both themes, reduced motion and saved offline links at 320 and 1500 px. The cave illustration and adjustable mask remain with WebGL disabled.",
       "version": 1,
-      "fingerprint": "bd8da6a5c9ab72ac47025ed80e74576d07ce898100e0ec211264e7e486026069",
+      "fingerprint": "624c5da1c18f18d529f55f9cbf00dcd604316285987bdf9ed55d905d22879f91",
       "reviewed": "2026-12-30"
     }
   }

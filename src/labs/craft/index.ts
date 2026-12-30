@@ -188,10 +188,10 @@ export const lessons: Record<number, Lesson> = {
     'The shader discards samples strictly below the cutoff. At zero even the black background survives. At one only fully opaque samples remain. Softness changes the input gradient.',
   ),
   60: lab(
-    ['Output levels', 2, 10, 4, ''],
-    percent('Dither amount', 82),
-    'Compare the banded sky on the left with its dithered copy. Reduce the level count and watch the checker structure emerge.',
-    'A repeating four-by-four Bayer threshold perturbs a scalar gradient before quantization. It trades broad steps for a spatial pattern.',
+    ['Sky colors', 2, 10, 4, ''],
+    percent('Dither amount', 100),
+    'Follow the stripe that meets the top of the mast. Pull Dither amount down to zero and bring it back up. Watch the sky on either side of the mast as you do it.',
+    'Each panel has a sky with the colors shown above it. The left sky rounds to the nearest color along the gradient. On the right a repeating grid of four by four pixels changes the point at which each pixel rounds up. The boat, sun, land and sea have their own colors. Zooming enlarges the pixels of the drawing.',
   ),
   61: lab(
     ['Wall modules', 3, 7, 5, ''],

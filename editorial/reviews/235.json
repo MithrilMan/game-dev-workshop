@@ -4,51 +4,58 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A marble pair distinguishes reaching one in a floating-point target from losing the values to clipping. The snowfield and forest separate a bias from a lock.",
+      "reason": "The raven needs a readable wing and a visible trail. Followed the meter through a turn toward snow, checked the two stops from 0.10 to 0.40 and traced why bright footprints can disappear on a hard-limited display. The fixed temple and the finished image start at different points in that process.",
       "version": 1,
-      "fingerprint": "1d9790ee9ffc81cc23c2be1349375ecb216bef8205ddc3d26139073a72ba1287",
-      "reviewed": "2026-12-29"
+      "fingerprint": "944c3515fbd577cc7af0f5e90346709002b2c85d4171ca66f8ac93b2b23d22b3",
+      "reviewed": "2026-12-30"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At negative three EV the structure sits in shadow. Positive three clips the pale marble, consistent with the stated display-image approximation.",
+      "reason": "In the extra Effect lab, moving from −3 to +3 EV took the column bases from dark stone to areas of flat white. Checked the divider, reset, enlarged view and narrow comparison. The filter starts from decoded display pixels and has no access to the original high values.",
       "version": 1,
-      "fingerprint": "40692089bb250e3dd4c555dce50e6f1c0d0686dea55999a402c4296c31e31a6a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f3f92940547a1f3a27e38acca4a0addb1c31757dcd198a8e1fa690f6854fecd9",
+      "reviewed": "2026-12-30"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Auto Exposure section on compensation specifies an extra power-of-two scale on metered exposure and notes the override exception. The example uses that stated convention.",
+      "reason": "Checked Epic’s Auto Exposure discussion of gray metering and the 2^ExpComp scale against the stop calculations. Post Process Effects describes local exposure as a separate adjustment for retaining detail across bright and dark areas.",
       "version": 1,
-      "fingerprint": "70735500bc842f2da97bd269a0bf323fb57552fe861425fe25705df2815abb0a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "9d43de08d0387196bf8ccfcb872069deb540f23d6a8efb4fc20bece95b74989d",
+      "reviewed": "2026-12-30"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The bright snow and dark raven remain separated with detail on both surfaces, making the metering challenge visible. Checked at 320 px on the ImageGen study.",
+      "reason": "The wing has blue-lit feather edges against dark plumage, with bright snow on the perch. The text points back to those edges as an alternative to lifting the entire valley. The footprint numbers are explicitly illustrative.",
       "version": 1,
-      "fingerprint": "432cc4a46f2144f7e21232de7d3c17ba4f5284bc3ed9b437b6251d04864f9d3f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "cda98b72525f721582483b6a0162419d25f9412d70abcaf472b47f8dd8f72845",
+      "reviewed": "2026-12-30"
     },
     "engine": {
       "status": "verified",
-      "reason": "At 0 EV few channels reached the limit around the plinth. At +1 the top lit up in the clipping mask, and +2 extended clipping across the paving. Both sides receive the same stop multiplier. No automatic meter runs here.",
+      "reason": "Tested both exposure extremes on the temple and inspected the per-channel step before tone mapping. At +1 EV changing white point and compression left the isolated mask pixel-identical, while disabling compression lost bright detail on the front steps in Scene. Tested Compare and camera controls, then restored article and Studio settings offline.",
       "version": 2,
       "fingerprint": "359fe852d5dba9fa92517558101150d0b6db2cd5152d9fa0c8cdd2b3fffcfa56",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-30"
     },
     "practice": {
       "status": "verified",
-      "reason": "With mapping controls fixed the top of the plinth changes from dark to white in the pre-curve mask at +1 EV. The stop doubles input without running a meter.",
+      "reason": "Compared the exported Isolate presets at 0 and +1 EV. The plinth below the sword goes from black to a broad white ring, with fixed camera, white point and compression. Switching to Scene reveals stone detail inside that ring. Both answers explain why the threshold alone cannot predict final white.",
       "version": 1,
-      "fingerprint": "289625496ea03755619c1865bf65cfd90eccdf3cf7f58ffdf23bead1982c5924",
-      "reviewed": "2026-12-29"
+      "fingerprint": "b5996d8d3a395282184c480f1b7f34d79e758a946e74e9a501134e3d48388ef6",
+      "reviewed": "2026-12-30"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "A one-stop offset doubles input before mapping. The named clipping mask distinguishes this from changing the white point. Keyboard at 320 and 1440 px · Exposure -4 EV to 4 EV, White point 1 to 10, Compression 0 to 1.",
+      "reason": "Checked both themes, reduced motion, keyboard presets, divider, diagram, lab and reset. The signed EV readout and paired numbers remain visible at 320 pixels. Saved article and Studio views restored offline at 320 and 1500 pixels. With WebGL off, the raven still is explicitly labeled as an illustration.",
       "version": 1,
-      "fingerprint": "b5db3c262e21ca9866c71128abb9d3f4cc6c78aaec18b23133d4e114eca19c9c",
+      "fingerprint": "7593e741bc35e6da8e1b3b16fad49ea4bb448a4b8382334d4534d159e63cd09d",
+      "reviewed": "2026-12-30"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The wing patches separate at +1 EV while the 1.20 and 1.60 snow patches share a seamless white. Checked the enlarged plate and narrow display from −2 to +2, equal pairs at zero, and a single arrow step from +1 to +0.96. Only the compensated samples move.",
+      "version": 2,
+      "fingerprint": "d17cbb3daa1abd79e1fee0d124f67b0666fd76a1d5c3e159d310a4c0b400df86",
       "reviewed": "2026-12-30"
     }
   }

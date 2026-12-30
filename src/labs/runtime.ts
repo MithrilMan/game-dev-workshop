@@ -54,6 +54,7 @@ function clear(root: Group) {
 export async function makeView(canvas: HTMLCanvasElement, id: number) {
   if (id === 92) return (await import('./light/coast')).coastView(canvas)
   if (id === 97) return (await import('./light/sunset')).sunsetView(canvas)
+  if (id === 225) return (await import('./pipeline/citadel')).citadel(canvas, clear)
   if (id === 247) return (await import('./pipeline/shield')).deferredView(canvas)
   const { draw, mount } = await modules['./' + domain(id) + '/render.ts']()
   const renderer = new WebGLRenderer({ canvas, antialias: true, stencil: id === 203 })

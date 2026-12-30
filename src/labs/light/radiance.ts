@@ -111,21 +111,6 @@ function linking({ root, a, b }: Study) {
 export function lights(s: Study) {
   const { a, b, id } = s
   switch (id) {
-    case 111:
-      panel(
-        s,
-        room +
-          `
-   float x=-2.87+a*.021;
-   float opening=step(-2.87,p.x)*step(p.x,x);
-   float direct=opening*floorPixel;
-   float returned=b*.01*a*.01*exp(-.73*sq(p.x-(x-2.87)*.5)-max(0.,p.y));
-   rgb+=direct*base*vec3(3.,2.3,.92);
-   rgb+=returned*vec3(1.7,.87,.17)*(1.-floorPixel);
-   rgb=mix(rgb,mix(vec3(.19,.12,.08),foam,opening),rect(p-vec2(-1.82,1.19),vec2(1.05,.23)));
-  `,
-      )
-      return 'Return gain ' + pct(a * b * 0.0001)
     case 118:
       panel(
         s,

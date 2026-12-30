@@ -96,9 +96,9 @@ export const demos: Record<number, Demo> = {
   60: {
     ...image(
       'Dither',
-      'Compare the bands on the left with the patterned transitions on the right.',
-      ['Levels', 2, 12, 4],
-      'Both sides quantize RGB. A varying threshold is added on the right before rounding.',
+      'Lower the number of levels and look at the shadows on the columns. Compare the patches of flat color on the left with the grain on the right.',
+      ['Levels per channel', 2, 12, 4],
+      'This time the red, green and blue channels each have their own set of levels. The right picture adds a small amount of noise before rounding. The same noise value shifts all three channels at a pixel.',
     ),
     compare: ['Dither off', 'Dither on'],
   },
