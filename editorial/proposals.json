@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "proposals": [
+    {
+      "id": "GDW-001",
+      "title": "Hear the warning and time the reply",
+      "terms": [
+        290,
+        291,
+        292,
+        293
+      ],
+      "status": "implemented",
+      "replay": "/terms/audio-ducking/#audio=480,12",
+      "check": "Compare the 480 and 680 ms dips, then reduce depth to zero. Test the beat and bar rules at 2,125 and 3,875 ms. Check the voice limit and return beat in the tower studies.",
+      "observed": "The gate gained 12 dB in the warning window. Common-entry mixes matched. The tower demonstrates voice refusal and a displaced accent.",
+      "limit": "Physical listening on headphones and a small speaker remains open.",
+      "requesterReview": {
+        "status": "verified",
+        "scope": "The initial gate pair and four corrections were rechecked. The independent review covered the two gate lessons only."
+      },
+      "releaseCommit": "cc8b06fa527fe6ba8a7c4a71f1b5c638ca1e4fba"
+    },
+    {
+      "id": "GDW-002",
+      "title": "Break a trail without erasing its tail",
+      "terms": [
+        167,
+        5
+      ],
+      "status": "implemented",
+      "replay": "/terms/ribbon-trails/#lab=0,0,750,1",
+      "check": "At 750 ms switch join policy, then switch from teleport to a continuous sweep over the same gap.",
+      "observed": "The disputed pair adds two triangles or zero on teleport. The tail survives. Both policies add two on a continuous sweep.",
+      "limit": "A visible connection cannot establish damage or gaze.",
+      "requesterReview": {
+        "status": "pending"
+      },
+      "releaseCommit": null
+    },
+    {
+      "id": "GDW-003",
+      "title": "Meter the tunnel exit",
+      "terms": [
+        239
+      ],
+      "status": "implemented",
+      "replay": "/terms/auto-exposure/#study=88,100,0,0,1",
+      "check": "Step cover through 88, 89, 90 and 98%. Compare edge and center lamps against each weighting baseline. Set adaptation to zero.",
+      "observed": "The two open samples feather and then disappear. The weighted mean rises by 2/32 or 6/32. Gain stays at one at zero adaptation.",
+      "limit": "The CPU reconstruction uses a fixed grid and an 8-bit base image.",
+      "requesterReview": {
+        "status": "pending"
+      },
+      "releaseCommit": null
+    },
+    {
+      "id": "GDW-004",
+      "title": "Check a cuff at game size",
+      "terms": [
+        148,
+        2
+      ],
+      "status": "implemented",
+      "replay": "/terms/skinning/#study=90,6,1,1,1",
+      "check": "Compare the two diameters at 90 degrees, magnify the 12 px raster and return to rest.",
+      "observed": "The bent section retained 70.7% and 100% of its diameters. The twist retained 70.7% of both.",
+      "limit": "One section cannot establish whole-mesh volume or player recognition.",
+      "requesterReview": {
+        "status": "pending"
+      },
+      "releaseCommit": null
+    },
+    {
+      "id": "GDW-005",
+      "title": "Plant a boot on moving support",
+      "terms": [
+        156,
+        153
+      ],
+      "status": "implemented",
+      "replay": "/terms/foot-placement/#study=6,0,0,0",
+      "check": "Compare both anchors at tick 6 and lift, stop the tread and repeat with the short request at both search intervals.",
+      "observed": "Peak world-anchor slip is 12 cm. Support-relative slip stays at zero. Searching every six ticks misses the brief request.",
+      "limit": "Planar leg solve with discrete pose selection, no balancing.",
+      "requesterReview": {
+        "status": "pending"
+      },
+      "releaseCommit": null
+    },
+    {
+      "id": "GDW-006",
+      "title": "What does the player think the character saw?",
+      "terms": [
+        294
+      ],
+      "status": "implemented",
+      "replay": "/terms/eyeline-match/",
+      "check": "Keep her gaze level and swap the ferry for the stranger. Then keep the key and compare looking up with looking down.",
+      "observed": "The same face leads into two possible encounters. Changing her gaze changes how the key on the pier relates to her look.",
+      "limit": "This revision focuses on the edit. The previous exercise on story state was removed after reader feedback. Interpretation is up to the viewer.",
+      "requesterReview": {
+        "status": "verified",
+        "scope": "The revised explanation and visual approach were accepted as the example for subsequent lessons. No independent technical test was reported."
+      },
+      "releaseCommit": null
+    },
+    {
+      "id": "GDW-007",
+      "title": "Test the last safe move",
+      "terms": [
+        164
+      ],
+      "status": "implemented",
+      "replay": "/terms/telegraphing/#lab=1,500,102,1,500",
+      "check": "Compare prompts and step through impact with both actions. Retry at 540 ms or from 103 cm.",
+      "observed": "Cancel reaches 149 cm and clears the rim. Finish reaches 148 cm and is hit. Both fail at 540 ms and both clear from 103 cm at 500 ms.",
+      "limit": "The example uses a point, complete 10 ms steps and an inclusive boundary.",
+      "requesterReview": {
+        "status": "pending"
+      },
+      "releaseCommit": null
+    },
+    {
+      "id": "GDW-008",
+      "title": "Separate impact detection from display order",
+      "terms": [
+        174
+      ],
+      "status": "implemented",
+      "replay": "/terms/particle-collision/#study=1,1,3",
+      "check": "Sample every 20, 10 and 8 ms. At arrival three compare accepting all snapshots with accepting only newer ones.",
+      "observed": "Only the 10 ms sample catches overlap. Swept entry stays at 9 ms. The reordered display shows 50 mm or 100 mm.",
+      "limit": "One full-state stream, no physical bounce or network transport.",
+      "requesterReview": {
+        "status": "pending"
+      },
+      "releaseCommit": null
+    },
+    {
+      "id": "GDW-009",
+      "title": "Reopen a partial study link consistently",
+      "terms": [
+        46
+      ],
+      "status": "implemented",
+      "replay": "/terms/channel-packing/#orbit=4,0,100",
+      "check": "Choose Metalness, follow the camera-only fragment, reverse the omission and navigate back.",
+      "observed": "Camera-only restored roughness at 58%. Model-only restored the default orbit with the correct pressed state.",
+      "limit": "This check covers the procedural study and fragment state.",
+      "requesterReview": {
+        "status": "verified",
+        "scope": "Fresh, same-tab and history captures matched in the local article."
+      },
+      "releaseCommit": "cc8b06fa527fe6ba8a7c4a71f1b5c638ca1e4fba"
+    },
+    {
+      "id": "GDW-010",
+      "title": "Follow a reflected turn marker",
+      "terms": [
+        96,
+        251
+      ],
+      "status": "implemented",
+      "replay": "/evolution/neon-district/#mix=255,2,1,26,1,36,0&cam=0,1.75,3.4,-0.26,-0.12",
+      "check": "Reveal the trace and follow the same road point from A to B and back with wetness enabled.",
+      "observed": "At 36% the trace crosses at step 21, leaves the frame at step 15 and crosses again at 21.",
+      "limit": "A crossing cannot identify the object or prove people recognize the turn.",
+      "requesterReview": {
+        "status": "pending"
+      },
+      "releaseCommit": null
+    }
+  ]
+}
