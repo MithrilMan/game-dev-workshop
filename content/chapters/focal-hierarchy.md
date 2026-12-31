@@ -1,17 +1,35 @@
-## Who gets the first half second?
+## Where did you look first?
 
-A bright exit sign, a glittering chest and a moving guard all compete in a corridor. Decide what the player should notice before stepping through the door. If the guard matters first, a narrow strip of light behind that moving silhouette may do more than increasing its brightness.
+Glance at the illustration for a second and look away. What could you point to from memory? The doorway? The blue lights? The face above them?
 
-Now play the encounter past the guard. Does the exit become obvious when the movement stops? A good hierarchy can change over time. One useful test is to show a screenshot briefly to someone new and ask what they saw first, then what they would do.
+There’s a clue to how the artist arranged this scene in the size of those things. The guardian takes up a huge part of the picture. The opening underneath it would fit under your fingertip. Yet the opening has a pretty good chance of catching your eye.
 
-## A small door can outweigh a monument
+It’s a patch of warm light surrounded by cool, dark stone. The steps pick up that same glow. Follow their edges uphill and you arrive at the opening. The artist has given several different reasons to look at one small place. Once you’ve found it, there’s still a guardian to discover.
 
-In the paired diagram, set Emphasis low and glance at the three doors. Decide where your eye stops before you adjust anything. Raise the control and notice how much of the composition can stay unchanged while the arch becomes easier to pick out. Its size, position and distance from the viewer are fixed.
+## Give the other doors a chance
 
-In the painting, the path already points towards the arch. Increasing the difference between the opening and its immediate surround gives those converging lines a destination. Brightening an entire facade might increase the amount of light in the picture while making the entrance harder to distinguish from its neighbors.
+In the drawing, bring Emphasis down to zero. Imagine that you’ve just arrived and you have a second to pick a door. Which would you try? There’s no right answer here.
 
-## What happens when the door is locked?
+Raise Emphasis slowly. All three openings stay the same size and in the same places. The outer entrances lose some of their contrast against the wall. A warm path and a bright stone appear at the middle one. Would you make the same choice now?
 
-Imagine that opening the arch requires pulling a lever beside the path. Making the arch overwhelmingly prominent may send players running straight past the only usable object. A small repeated motif on the door and lever can suggest their relationship. A glint on the handle can draw attention to the immediate action.
+This version changes several things at once. That’s useful when you’re composing a picture. It’s awkward when you want to understand which change helped.
 
-Once the lever moves, let its highlight settle and bring light up behind the opening. The composition now supports a sequence of decisions. Watch where a new player pauses. Finding the arch instantly and then searching every wall for a minute indicates a different design problem from missing the arch entirely.
+## Can you make a light stand out without turning it up?
+
+Try Rival lights in the courtyard. Look away for a moment, then try Guide the eye. Watch the middle arch closely as you switch back and forth. Its light stays at 80% in both versions. All you’ve done is dim the lanterns on either side.
+
+It’s tempting to solve every missed landmark with a brighter lamp. Do that to the exit, the merchant and the save point and you can end up right back where you started. Often the cheapest way to help one object stand out is to find the thing that’s competing with it and quiet that down.
+
+Try giving all three arches equal light. The path still points to the middle, and the middle door is also dead centre in the picture. If a friend chooses it, you don’t yet know which of those two things helped.
+
+## What should the player see second?
+
+Suppose the entrance is locked. The player has to pull a lever beside the steps. Now your friend spots the entrance immediately, runs straight to it and spends the next minute pushing against the stone.
+
+You could put a small gold carving on the lock and repeat it on the lever. Let the handle catch the light as the player comes up the stairs. Once they pull it, the handle drops into shadow and light pours through the opening. The point of interest has changed because the player’s next decision has changed.
+
+## Try it with someone who hasn’t seen the room
+
+Start them at the bend in the path. Let them play for a few seconds without mentioning the door. Ask what they noticed and what they thought they could do there. Watch where they actually go.
+
+Someone who never saw the entrance needs a different clue from someone who found it immediately and mistook it for a painted wall. The courtyard lets you experiment with the picture. That last distinction takes a player.

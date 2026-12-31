@@ -1,17 +1,31 @@
-## Paint the river’s direction, then watch the bend
+## Draw the river from above
 
-Think of a flow map as a plan of the river covered in tiny arrows. Two texture channels can encode the horizontal and vertical components of each arrow. The material uses the sampled vector to make foam appear to move downstream, splitting around an island and reuniting beyond it. To find the foam arriving at a particular spot, the shader looks a short distance upstream.
+Imagine standing on the rock in the picture and tossing a handful of leaves into the stream. Some drift past your left foot, others go around to the right. A leaf in a quiet pocket beside the rock hardly moves.
 
-Inspect the vectors before judging the animated texture. In a common centered encoding, a mid-gray pair represents still water. Sampling those values as display colors can introduce an unintended current. The arrows describe a chosen flow and contain no automatic response to a newly fallen tree.
+An artist could describe that current by drawing arrows on a plan of the river. Each arrow answers a local question. If a leaf were here right now, which way would it start moving? A long arrow means it would go farther in the same amount of time. A dot means it would stay put.
 
-## Decode one arrow from the picture
+To give that plan to a game, we need a way to store an arrow in a pixel.
 
-Compare the color cells with the arrows in the illustration. Under a centered convention, doubling a channel and subtracting one turns the stored range into a signed component. Red at three quarters and green at one half become a horizontal component of one half and a vertical component of zero. That arrow points horizontally with half the length of a unit arrow.
+## Two numbers are enough
 
-Keeping the length lets the artist distinguish slow pools from fast channels. Normalizing every vector would discard that distinction unless speed came from another source. Check the texture’s vertical convention too. A positive green component can mean up or down depending on how the image and shader define their axes.
+Try giving directions on a sheet of squared paper. “Three squares right and one down” gets you to a particular corner. Draw a line there from your starting point and you have an arrow. You only needed a horizontal instruction and a vertical one.
 
-## Which way should you look up the foam?
+An image already has somewhere to put two numbers. Each pixel has a red channel and a green channel. In the drawing below we use red for horizontal movement and green for vertical movement. The blue channel stays the same throughout.
 
-Imagine a white dot on a black texture moving to the right. To draw the dot at its new position, the shader looks back to the left for its earlier value. This is why the offset used to fetch a moving pattern often carries the opposite sign from the painted direction of travel.
+Turn Flow speed down to zero. See how every square has the same color? Both channels are at their halfway value. We’ve agreed that halfway means “stay here.” That leaves room on either side for opposite directions.
 
-Run the current around a tight bend. Neighboring arrows pull samples apart, eventually stretching a recognizable foam patch into a streak. A second copy of the pattern can take over while the first resets. The map describes the local flow, while the animation scheme decides how that flow becomes visible.
+## Read one corner before you look at the arrow
+
+Turn the speed up. Find the yellow square at the top right. Yellow means there’s a lot of red and a lot of green. In this example, extra red sends you right and extra green sends you down. Check the arrow in the same corner. Which way would you expect the one at the top left to point?
+
+If you want to try the arithmetic, use a scale from zero to one. Double each stored value and subtract one. Red at 0.75 becomes 0.5. Green at 0.5 becomes zero. Together they describe a push to the right with half the strength of a unit arrow. Some tools count upward instead of downward, so check which direction the artist meant by positive green.
+
+This convention also explains a particularly odd bug. A quiet pool starts drifting even though the artist painted both channels exactly halfway. If the game treated the image as a photograph, it might have converted the colors for lighting calculations. The numbers you wanted to use as directions have changed. Importing the map as data keeps them intact.
+
+## When does the paint start moving?
+
+The live example puts a stripe of gold dye under a map of arrows. Select Time zero and change Eddy strength. The arrows turn, but the stripe should stay straight. You’re changing the instructions for the current before you give it any time to carry the dye.
+
+Now select Advance dye. The game looks a short distance upstream at each point to see what color would arrive there. Two bends appear in the stripe. Turn the eddies down to zero and the whole pattern can travel together.
+
+A map like this describes the current at a place. It doesn’t remember where a particular leaf has been. And if you try to move the dye a long way in a single step, the stripe can stretch badly. The Flow Mapping example takes that problem a little further and shows how a second copy of the pattern can help.

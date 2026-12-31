@@ -939,6 +939,33 @@ export const camera: Plates = {
     (p) => Math.round(p * 4) + ' px',
     50,
   ),
+  230: pic(
+    'Before the pan',
+    'After the pan',
+    'Follow the dark speck in the gold ring. As the camera turns, the lighthouse slides past it. We have enlarged one frozen pattern so you can follow the same speck across the picture.',
+    (after, p) => {
+      const x = 157 - (after ? 100 * p : 0)
+      return (
+        rect(0, 0, 240, 140, '#94aec4') +
+        rect(0, 105, 240, 35, '#38607a', 0) +
+        solid('M0 130 L43 121 L99 98 L172 95 L240 109 V140 H0Z', '#213645') +
+        solid('M' + (x - 12) + ' 42 h24 l8 65 h-40Z', '#ebebdf') +
+        rect(x - 17, 35, 34, 10, '#24394a', 1) +
+        rect(x - 11, 19, 22, 17, '#ffe5a0', 0) +
+        solid('M' + (x - 17) + ' 19 l17 -13 l17 13Z', '#263747') +
+        rect(x - 3, 56, 6, 9, '#354554', 0) +
+        grid(30, 17, (u, v, i) =>
+          alpha(0.36 * noise(i), rect(u * 8, v * 8 + 2, 8, 8, noise(i + 430) < 0.5 ? '#fff' : '#000', 0)),
+        ) +
+        rect(112, 74, 8, 8, '#122036', 0) +
+        dot(116, 78, 11, '#172230', 4) +
+        dot(116, 78, 11, '#ffcb51', 2)
+      )
+    },
+    'Pan right',
+    (p) => Math.round(100 * p) + '% of turn',
+    41,
+  ),
   231: pic(
     'Clean glass',
     'Illuminated dust',
@@ -1133,7 +1160,7 @@ export const camera: Plates = {
   238: pic(
     'Linear clipping',
     'Filmic roll-off',
-    'Follow increasing brightness from left to right. The straight response hits a flat ceiling. A filmic response bends gradually near black and white. This example uses a normalized sigmoid.',
+    'Read the strip below each curve from left to right. The higher the gold line, the paler the strip. Look for the point where the clipped strip turns solid white. Can you still see a change in the other strip?',
     (b, p) => {
       const sigmoid = (x: number) => 1 / (1 + Math.exp(-(5 + 7 * p) * (x - 0.45)))
       const y = (x: number) =>
@@ -1143,7 +1170,12 @@ export const camera: Plates = {
         line(22, 21, 222, 21, S, 1) +
         text(48, 15, 'White', W, 10) +
         plot(101, (i) => [22 + i * 2, y(i / 100)], O, 3) +
-        text(120, 130, 'Scene brightness →', W, 10) +
+        loop(100, (i) => {
+          const value = (112 - y(i / 100)) / 91
+          const gray = Math.round(245 * value)
+          return rect(22 + i * 2, 114, 2.4, 9, 'rgb(' + [gray, gray, gray] + ')', 0)
+        }) +
+        text(120, 136, 'Scene brightness →', W, 10) +
         (b
           ? dot(46, y(0.12), 4, C) +
             text(40, 66, 'Toe', C) +

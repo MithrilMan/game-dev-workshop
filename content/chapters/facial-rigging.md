@@ -1,19 +1,29 @@
-## A face needs controls an animator can reason about
+## Can you make her smirk?
 
-To say a word, a character may rotate the jaw, close the lips, raise one cheek and keep the eyes focused on another actor. A facial rig maps those intentions to joints, shape weights and other deformations. One control may coordinate several changes that should normally travel together.
+Try to copy the smile in the illustration with the mask on the right. Leave the jaw closed at first. As you turn up Lip curl, the mouth widens and both corners rise. Now open the jaw a little and try again. You can get a shy smile or a broad grin. Can you get just the one raised corner?
 
-The live mask gives you a jaw and a curl shared by both corners. Try to make a one-sided smile. No combination of those two sliders will get you there. Adding a separate left and right influence would give the animator that choice.
+That missing gesture tells you something quite specific about how the mask was built. Both corners take their orders from the same slider. You could spend an afternoon adjusting the timing and you’d still never get the guard’s expression.
 
-On a full facial rig, try closing the lips with the jaw partly open, then smile on only one side. These combinations reveal whether controls can move independently where expression demands it. Examine the corners of the mouth and eyelids for gaps or intersections throughout the motion.
+A face in a game is a surface made of many small triangles. An artist could pose a mouth by moving the points of those triangles around. Doing that for every syllable of every line would be miserable work. A rigger builds a set of handles that the animator can use again and again. Each handle knows which parts of the face it should move, in which direction and by how much.
 
-## Keep a blink out of the smile
+## Which movements belong together?
 
-Move Blink on the drawing. The lids close while the mouth keeps its curved pose. That independence lets an animator carry one emotion across several natural blinks. If the only available smile target also closed the eyelids, a casual blink and a burst of laughter would compete for control of the same feature.
+Compare Closed jaw and Open jaw. The chin drops and the lower lip moves away from the upper one. Look closely at where the opening is widest. The middle of the lip travels quite a distance, while the two ends of the mouth barely move. One control can give different parts of the face very different jobs.
 
-Some coupling is useful. A raised cheek can push up the lower lid in a broad smile. A rig can include that contribution while preserving an independent blink and a way to adjust the cheek. The important property is that the artist can reach the intended combination predictably.
+Now imagine the guard blinks just before she finishes speaking. You’d probably like to decide exactly when her eyelids come down without having to rebuild her smile. Try that in the drawing below. Follow the little gold handles on the eyelids, then repeat the movement while watching the three around the mouth.
 
-## A line of dialogue tests several systems
+## What connects the handles to the skin?
 
-Imagine saying “maybe” through a smile. The lips need to meet briefly for the first sound. The jaw then opens, and the mouth must close again for the middle consonant. Keeping every point of the smile fixed through this sequence would make parts of the word difficult to read.
+A jaw is a good candidate for a joint. Picture a hinge near each ear. When the jaw rotates, the chin follows it closely. Skin farther up the cheek follows less. An artist can paint a weight on each point of the surface to specify how much influence the joint has there.
 
-Play a close-up silently and watch where the lips seal. Next isolate the jaw motion and inspect whether the lips follow it enough to maintain contact with the teeth. A missed closure might come from timing, a restricted control or two shapes fighting over the same region. Those problems need different fixes.
+For the smirk, it might be easier to sculpt a second version of the face with the corner lifted, the cheek bunched up a little and a crease beside the nose. The artist keeps the same points as in the resting face. Now the computer knows where each point started and where it should end up. Sliding halfway toward this shape moves each point halfway along its own path. You’ll hear artists call this a blend shape or a shape key.
+
+A rig can use both approaches. A single smile control might even bring several sculpted shapes into play. The mask here uses simple moving parts and curves so you can see the relationship between the controls. It leaves out the way skin folds and stretches.
+
+## Give the guard one more line
+
+Try saying “maybe” while smiling. Feel your lips meet for the first sound, part for the vowel and meet again for the b. You can do much of that while the corners of your mouth stay raised.
+
+If you were reviewing the rig, that little word would make a useful test. Can the animator bring the lips together with the jaw still slightly open? Does the smirk survive? If the lip goes through the teeth only when two controls are used together, the artist might sculpt a small correction that fades in as those poses overlap.
+
+For the guard, you already know the first change to ask for. Give the animator a way to lift one corner on its own. The whole meaning of the line depends on it.

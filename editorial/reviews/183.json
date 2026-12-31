@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Interprets the diagram’s velocity profile and distinguishes a smoothly cycling texture from the continuous history of a floating prop.",
+      "reason": "The foam loop explains why the color comes from upstream, then uses a recognizable red leaf to show where crossfading fails.",
       "version": 1,
-      "fingerprint": "9d2754025cf2294ead6db9a6f58e85910fb3ec39249f95c414a6a180c80dd106",
-      "reviewed": "2026-12-27"
+      "fingerprint": "237949248c7b2ef21a701a2d9d532b2649cd2846b2f4dd79dade3b3c4d9694f2",
+      "reviewed": "2026-12-31"
     },
     "diagram": {
       "status": "verified",
-      "reason": "On the dotted start column all seven marks initially align. The middle mark travels farthest and those by the rocks barely move, tracing the velocity variation across the channel.",
+      "reason": "All seven marks share the start column at zero. The central mark travels farthest while the bank marks hardly move.",
       "version": 2,
       "fingerprint": "8957cd803d61b47519c5386261488f775a84f8ffb3278a18bcc2c77bb058d032",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing travel time pulls the initial straight row into a bow. The seven markers share a start time, so the center's lead reflects the illustrated current profile.",
+      "reason": "Reversing Advection time returns the curved line of gold marks to the dotted column. Both banks stay in place.",
       "version": 1,
       "fingerprint": "1b20ddc57dba538832d6ef3b404d6345b7d2407a50f2b506f024b5234cebaa67",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "sources": {
       "status": "verified",
-      "reason": "Catlike Coding’s Texture Distortion covers flow-map UV offsets and a seamless animation loop. VFXDoc supplies the underlying texture-coordinate operation.",
+      "reason": "Catlike Coding explains the half-cycle blend. VFXDoc describes manipulating the coordinates that select the surface color.",
       "version": 1,
-      "fingerprint": "b405effb4c3fb827a8d7db6e378d830e05ad000463cc885b1a5a385439f3037c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "dbbe1480a3b695a1159f8ebd58429575f059100175ffde2c7af1bdc371475bd1",
+      "reviewed": "2026-12-31"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The overhead view reveals diverging local streaks and a shared downstream wake. The rock remains a clear fixed reference.",
+      "reason": "Streaks split around the central stone and rejoin downstream, a motion a single sliding sheet cannot supply.",
       "version": 1,
-      "fingerprint": "1f0c5201608898d96c5f4ad36a1187104dc4ca498dbcc2c1973bb2031c5f1d89",
-      "reviewed": "2026-12-27"
+      "fingerprint": "2bd8bea3265ffeb17d2ad4457e33d6e2ff4c014b17946f898a0b356ba04a54a9",
+      "reviewed": "2026-12-31"
     },
     "study": {
       "status": "verified",
-      "reason": "At zero flow both stripe patterns coincide. Strong flow exposes doubling in the mixed view at 85% phase. Across the cycle boundary the left snaps back while the second lookup fully carries the right. This is texture animation on a fixed surface.",
+      "reason": "At quarter phase high strength gave double streaks on the right. Removing the velocity made the patterns coincide. The shader blends two samples on fixed geometry.",
       "version": 2,
       "fingerprint": "d86f09a57a5ea8859dd7fd265e8a882defbd96ac56d01b5ebc7e102a881eba39",
-      "reviewed": "2026-12-29"
+      "reviewed": "2026-12-31"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 150% strength the left stripes snap from bent to straight across the wrap. The right view stays curved with the second lookup at full weight on both sides.",
+      "reason": "Compared the end of one cycle with the first instant of the next. The left streak loses its bend. The right holds its curve across the reset.",
       "version": 1,
-      "fingerprint": "e577ecedeb5eb2271c37dab0174ceb2a63986631369d702febbeed6a3f38cc89",
-      "reviewed": "2026-12-29"
+      "fingerprint": "cb011c6a7209d97cafcb14d5ebaa678107335b76ce3780d41e6989240add8325",
+      "reviewed": "2026-12-31"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The blend status reports zero first cycle and full second cycle after wrap, alongside a description of the left reset. Keyboard at 320 and 1440 px · Cycle phase 0% to 100%, Flow strength 0% to 150%.",
+      "reason": "Inspected the narrow comparison, enlarged channel, keyboard changes, offline restore and fallback over the river.",
       "version": 1,
-      "fingerprint": "7c5aa36b2b41d24311f94cc3ccfdd1868fd1d64b027959c66ae91eabd60e7bb9",
-      "reviewed": "2026-12-30"
+      "fingerprint": "91f7e1e6db6e6affe7ef25e58125777640efe7a3d28a9fdeed81a7da6f5f398a",
+      "reviewed": "2026-12-31"
     }
   }
 }

@@ -1,19 +1,33 @@
-## Make smoke go around a box
+## What’s in the space between the curls?
 
-Picture a grid storing the velocity of air and the amount of visible smoke. The velocity transports the smoke. Forces such as buoyancy change the velocity, and in an incompressible model a pressure solve corrects motion that would locally squeeze or expand the fluid.
+Take a look at the bottle. You can point to the parts of the picture that contain purple smoke. Now try to point to a place where the air is moving. That’s harder. A perfectly clear patch of air could be rushing past the mouth of the bottle. You’d only notice when the next wisp bent sideways.
 
-Place a solid box in the rising plume and the boundary conditions should redirect the flow around its sides. A coarse grid can miss narrow openings and smear small curls. Rendering the resulting density is a separate step, so attractive shading alone says little about how the smoke moves.
+A game can keep track of those two things separately. Imagine covering the picture with little squares. In each square, write down how much smoke is there. Then draw an arrow for the direction and speed of the air. A square with no smoke can still have a long arrow.
 
-## What the swirl is carrying
+## First, let the air carry something
 
-Follow the cyan patch as you move Advection time in the drawing. The orange center stays fixed. Different parts of the patch turn through different angles and the compact blob stretches into a curved streak. This illustrates transport by a prescribed flow. It leaves out the step that would determine the velocity from pressure, forces and obstacles.
+Move Advection time in the drawing. The blue puff starts to the right of the gold dot. Follow its outer edge as it goes around. That part sweeps ahead while the inside lags behind. The result is a curl.
 
-A useful mental separation is the difference between the air and the dye in it. A clear region can have a strong velocity even when it contains no visible smoke. Release a second puff there and it immediately reveals the motion that was already present.
+Carrying something along with a flow is called advection. The drawing gives us the current in advance. We could use those same arrows to carry purple smoke, a patch of heat or a second color of dye. But where would the arrows themselves come from if someone opened a door or blew across the bottle?
 
-## Why pressure enters the picture
+## How the arrows change
 
-Imagine four neighboring cells all sending air towards the center of a box. Without a compensating outward flow, that central region would gain material. For an incompressible flow the solver looks for a pressure field whose influence on velocity brings the net flow closer to balance throughout the grid.
+Take one short step forward in time. A gust can push the air near the door. A moving pocket of air also carries its motion into the next part of the room. When the game updates the arrows, it may find that several now point into the same square and hardly anything is flowing out.
 
-In the live study the two jets inject colored dye into a common velocity grid. Each step transports the velocity, applies a pressure correction and then moves the dye. The readout shows the root mean square (RMS) of divergence. Squaring the local imbalances before averaging keeps a source in one cell from canceling a sink in another. A smaller reading means better local balance across the grid, even if some cells still have large errors.
+Imagine that square is a tiny box full of water. For more water to come in, some water has to leave. In many smoke effects the air moves slowly enough that the game makes much the same assumption. This is called treating the fluid as incompressible.
 
-The smoke density itself can still vary. A bright patch of dye can arrive on one side while clear air leaves on the other. To examine a simulation, compare a velocity view with a density view. A disappearing wisp might reflect excessive smoothing during transport even when the air continues to circulate.
+The game works out how pressure could redirect the flow to bring those amounts closer to balance. Changing one square affects its neighbours, so the calculation can take several passes over the grid. Then the game uses the revised arrows to move the smoke. The next step starts with the motion left over from this one.
+
+## Try two jets of dye
+
+In the live example, take Simulation step back to one. Find the two spots where the colors enter. Advance a little at a time. Both dyes travel through the same moving fluid, so the jets can affect each other even though the game keeps track of the two colors separately.
+
+Compare No pressure solve with Twenty iterations. Both show step 56. This time, watch the shapes of the two plumes and the number underneath them. Each run has used its own pressure setting from the start. You’re seeing many small decisions accumulate.
+
+## What does that number tell you?
+
+Divergence measures how much the flow out of a small region exceeds the flow in. It can be negative too. If you simply averaged those differences, a square gaining fluid could cancel out a square losing it. The root mean square, or RMS, squares each difference before averaging and takes the square root at the end. A smaller reading here means the flow is closer to balance across the grid.
+
+It’s quite possible to have a low reading and a fast current. Picture water racing through a straight pipe. As much goes out of a section as comes in, even when it’s moving very quickly.
+
+The example gives you a flat grid of 104 by 52 cells. It has no trapdoor and no hot air rising from a bottle. To answer the opening question you’d need to know what the air on either side of the door was doing. A convincing curl in a still picture can’t tell you that.

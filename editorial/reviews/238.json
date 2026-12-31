@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Tracing two neighboring steps up the curve explains local contrast. Separate exposure and curve tests show why changing the shoulder can affect a bright costume.",
+      "reason": "Followed silver and ivory into the shoulder and separated changing exposure from changing curve shape. The live road has its own rational curve.",
       "version": 1,
-      "fingerprint": "484e3c27509d602ad4414923dad518602cb7ca54229ca9f489a0c8ce628ba68d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "318fe3a9cd0763a8aefe5325f1608558d0633ba4b9ba25db34e475fb88dcf464",
+      "reviewed": "2026-12-31"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The clipped reference flattens abruptly. Labels locate the toe and shoulder of the alternative curve, whose middle steepens as the ends roll off.",
+      "reason": "With the new shade strips the flat top of the straight response matches a solid white band. The curved strip still changes at the same input.",
       "version": 2,
-      "fingerprint": "e8a94a708c522e6a14caecac8806d625c2bafcb99ff905c19218ad99699b1151",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6d3e186f8b3e864c0006420fc0d04dde848ae94dadde455ad60e4faa53656d5b",
+      "reviewed": "2026-12-31"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Curve slope changes midtone response between the compressed ends. Comparing it with the unchanged straight ramp makes the normalized sigmoid’s role visible.",
+      "reason": "Raising slope narrows the middle transition and extends dark and pale areas on the bent curve only.",
       "version": 1,
-      "fingerprint": "6cbb5805dadf890ba14a2e6fe5816dd9aabd81a206d50538c90b92497213b9fc",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6ee55b7cf1b5c9036384597b256b6935d0ab6ba7e3d856db92ca72e704d14efc",
+      "reviewed": "2026-12-31"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Film property table identifies slope, toe and shoulder. The filmic guide shows their effects and the Academy’s rendering-transform overview places the tone scale within a broader output process.",
+      "reason": "Epic documents slope, toe and shoulder and illustrates their effects. The Academy places the tone scale within the larger output transform.",
       "version": 1,
-      "fingerprint": "b68948f644133366f99efcef0b12e3ffa28f7b5ccc6345d050316c8fc0a77043",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4081e709eea719913c4774339f932b3ce2d05243d9bcd7cff40a4bfce6a0b7ce",
+      "reviewed": "2026-12-31"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Pale fabric, sparkling thread and velvet shadows show both ends of the tonal range. Checked at 320 px on the ImageGen study.",
+      "reason": "Lit embroidery and shaded folds on the same dress put both ends of the graph in one view.",
       "version": 1,
-      "fingerprint": "8528355ed098b811dd77d9f935fe5022edf1f5b1ebb7fb5b18c096e4d139d225",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b6d7b46ef4a6d5496d74f13cf2ea4ddcdc68fb4e48fd062ef519c46d59ab59a2",
+      "reviewed": "2026-12-31"
     },
     "study": {
       "status": "verified",
-      "reason": "With the toe off, bumper detail lifts. At maximum toe the asphalt and bumper merge into shadow. Removing roll-off instead clips the sun surroundings and strengthening it dims the bright sky. The curve is synthetic.",
+      "reason": "Shadow toe darkens the lower bumper and road together. Roll-off changes the sun from glaring white to pale yellow and affects the city too.",
       "version": 2,
       "fingerprint": "064fb266d823ec34e1e5a25543e42943ad205084cccf3716a863921ed3b02ff4",
-      "reviewed": "2026-12-29"
+      "reviewed": "2026-12-31"
     },
     "practice": {
       "status": "verified",
-      "reason": "The bright patch around the sun contracts as roll-off increases with the toe held at 35%. The bumper also darkens, so the curve influences more than highlights alone.",
+      "reason": "The two presets reduce the bright band around the sun at fixed 35% toe. The feedback points to the toe for lost bumper detail.",
       "version": 1,
-      "fingerprint": "b176dae5b405f56aa96aeca3a40bb9be82739cf3a9827671c558c9261a9456c2",
-      "reviewed": "2026-12-29"
+      "fingerprint": "86a2154e643b2f52305dc7d0d2143eae3237771e4d450c96609f436e56f5392c",
+      "reviewed": "2026-12-31"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The output explicitly links the toe to the bumper and shoulder to the bright sky for the stronger highlight rolloff. Keyboard at 320 and 1440 px · Shadow toe 0% to 100%, Highlight roll-off 0% to 100%.",
+      "reason": "Checked the strips and labeled bends at phone width and enlarged, keyboard adjustments, offline Studio reset and dress fallback.",
       "version": 1,
-      "fingerprint": "8a00c16900dbb28164fad594cd46d448f552bdbfe42f47d7734cb7b82bb2715d",
-      "reviewed": "2026-12-30"
+      "fingerprint": "4b852bd648cec30d8e2e563fa1b64dd4b8bae37f5c1d2d422ac5a9f4d57404f5",
+      "reviewed": "2026-12-31"
     }
   }
 }

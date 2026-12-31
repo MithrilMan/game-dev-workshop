@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Separates the distribution of wave energy from the transform used to evaluate it, including the limited scope of the Short waves diagram.",
+      "reason": "The rope separates height measurements from wave strengths. Verified the two long waves, 27 additional components and inverse row and column transforms in the grid. Confirmed the boat and breeze question in both desktop and phone layouts.",
       "version": 1,
-      "fingerprint": "92ed04a25c468628a9f2b1b476d66103de817a5461cd104ac711d5005194d74a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "57418bdc46c6cf3180767f7c9b4db0e647e7cd0acb5ca270114b1c2ed6bc164b",
+      "reviewed": "2026-12-31"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Changing the short-wave bar from zero to nine adds golden ripples over the unchanged cyan swell. The three-component sum is distinguished from the separate inverse FFT study.",
+      "reason": "The short bar changes from zero to nine while the two longer bars hold at 22 and 13. Gold ripples depart from the same cyan profile.",
       "version": 2,
       "fingerprint": "3594de29a53956625922ac43012a21a68b44c61e7eba2845b20f908ee3381844",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The sailboat sets the scale. Long dark ridges and short glints on their faces survive the reduction to phone size.",
+      "reason": "A small sail gives the sunset swells scale. The glints in the reflection provide the short-wave cue.",
       "version": 1,
-      "fingerprint": "8da394db50e9dc41ba75527808a8347d2ca42c8f9570b18c1968bb217a159dd0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f82bc4fbac877f4d2b81dd1d0c223f1245e6f261628e0bc37ec9fdc4b337ca56",
+      "reviewed": "2026-12-31"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Reducing short waves to zero reveals the long and mid swell. The added fine oscillations are explicitly described as a three-wave reconstruction, distinct from the separate FFT study.",
+      "reason": "The middle short-wave setting reveals local reinforcement and cancellation. Returning to zero overlays the two profiles.",
       "version": 1,
       "fingerprint": "7fe75aa4c182db1d682578e5c5277d7786ef4eced9ae89feea1207d79a2e3d74",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "sources": {
       "status": "verified",
-      "reason": "FFT Water explains inverse reconstruction from frequency components. NVIDIA’s Triton description confirms a practical cuFFT ocean. Catlike Coding’s wave sums provide the simpler comparison.",
+      "reason": "The FFT Water implementation describes frequency to height reconstruction. Triton uses cuFFT at sea scale. Catlike Coding and GPU Gems explain the simpler sum.",
       "version": 1,
-      "fingerprint": "deb2806c02042ca8a4fdf4e6eef77e9f5c2cc9f4dc60b6065c5b18ea49fa50a8",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4ac8450affad6eb75ac6c044b0486401bf4b7e5d1fb1bf4a313d65559270780e",
+      "reviewed": "2026-12-31"
     },
     "study": {
       "status": "verified",
-      "reason": "Removing short-wave energy exposed the smooth long modes. Restoring it added fine crests to the same grid, and phase moved the crests without moving the camera. A 64 × 64 inverse FFT reconstructs an authored spectrum.",
+      "reason": "Removing short waves revealed two smooth crossing swells. Phase moved the ridges on the same grid. The 64 by 64 inverse transform wraps heights at both seams.",
       "version": 2,
       "fingerprint": "f0ea657f09389e81be27de77f2c71c9d7243b3a830165e64154c4c1e145811e4",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "practice": {
       "status": "verified",
-      "reason": "At phase 88°, adding short modes broke smooth swells into small crests on the same grid. The question concerns spectrum selection before the inverse transform, with authored frequencies.",
+      "reason": "At 88 degrees the grid gains fine crests over broad ridges. Both answers distinguish reducing one band from scaling the whole surface.",
       "version": 1,
-      "fingerprint": "8392cfbd17bc356e900b104698843591f2a04efb4114942bf194148e0ba1c75c",
-      "reviewed": "2026-12-29"
+      "fingerprint": "f94a1d1031e649f3a7024890ee759da7fa6e1020e260813f9a1868df38ed805b",
+      "reviewed": "2026-12-31"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The fine chop setup reports 95% short-wave energy across a fixed 4,096-bin field and identifies the broad ridge as reference. Keyboard at 320 and 1440 px · Short-wave energy 0% to 100%, Wave phase 0° to 300°.",
+      "reason": "Checked narrow bar labels and enlarged profile, arrow adjustments, reset, offline Studio grid and the sailboat fallback.",
       "version": 1,
-      "fingerprint": "29c2adf8a201a26187ebd44e8176cb7bcdef02cb4b7ec66ee4f3fc4b4ee3c77b",
-      "reviewed": "2026-12-30"
+      "fingerprint": "639c3de43bdcb8c5f74d38c9a7cbd40b41c0faf712819de7672c6d73c3502053",
+      "reviewed": "2026-12-31"
     }
   }
 }

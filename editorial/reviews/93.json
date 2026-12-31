@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The river now distinguishes downstream motion from the upstream texture lookup at the outset. A signed two-channel example and the white dot explain direction, speed and stretching.",
+      "reason": "A single colored square becomes a signed arrow. Checked the 0.75 and 0.5 decode, vertical convention, data import and distinction from animating the pattern.",
       "version": 1,
-      "fingerprint": "3323958963d228308712eade370ee619b8ccefa83390ba2d1f77034dcb9b4f6a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "061bc26f64e895aae97e8f393c4b8673cb9cb9d1025b5413c342a2fafce9b32b",
+      "reviewed": "2026-12-31"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At rest all cells have identical channel values and all vectors collapse. At high speed the yellow upper right corner has a downward-right arrow, matching the two positive channel offsets.",
+      "reason": "At zero the colored cells match and only dots remain. The top right turns yellow with a down-right arrow, the top left red with an up-right arrow.",
       "version": 2,
       "fingerprint": "df1be1157f30314b7fc375b8bce27bb3aa416f68af753586eb539dbce6663a3e",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "sources": {
       "status": "verified",
-      "reason": "Catlike Coding’s Texture Distortion decodes two flow components and subtracts the time-scaled vector when sampling. GPU Gems chapter 1 supplies context for water texture coordinates and animated wave detail.",
+      "reason": "Catlike Coding documents the non-sRGB flow data and subtracting the vector. GPU Gems discusses water detail and texture coordinates.",
       "version": 1,
-      "fingerprint": "21b96a6fc094906149e5f8a34dc2ec9176d4fd3f62d62ee875e6eb7763e444d9",
-      "reviewed": "2026-12-29"
+      "fingerprint": "63cf23928fe82e05d2053da607bb265b1660ea87fb335a76625455182d0c391b",
+      "reviewed": "2026-12-31"
     },
     "artwork": {
       "status": "verified",
-      "reason": "At narrow width both branches of the current remain visible around the obstacle. The foam shows the intended motion field.",
+      "reason": "Two channels around a rocky island give opposing directions to compare before reading the map.",
       "version": 1,
-      "fingerprint": "c572826203e931b2d273081f8315315adaf0f02ed986b72404a5d3fa2e81c146",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a478cb9e868fc75361fedec2f7782fb386edb1b8ac80298dbe38ebbb132174aa",
+      "reviewed": "2026-12-31"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The speed control increases both arrow length and channel deviation from neutral. The caption gives the screen axes, so the yellow corner can be decoded as positive right and down.",
+      "reason": "Raising Flow speed from rest increases the arrow lengths from the same centers. Reset restored the prior strength.",
       "version": 1,
       "fingerprint": "7c4776649593bd59ed5a540d599486e7a393baa19f9fec2fcbfad8c0c6e33be3",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "study": {
       "status": "verified",
-      "reason": "At time zero the arrows turned with eddy strength while the gold stripe stayed straight. Advancing time bent the stripe across both eddies. At zero eddy strength the dashes translated uniformly. One upstream texture lookup models advection.",
+      "reason": "At time zero increasing eddies turned the arrows but left the gold line straight. At mid time it bent in two places. Removing eddies restored a uniform current.",
       "version": 2,
       "fingerprint": "67518a00bae01c3b9a4029fc25e792f36157b531bb7e71fe00a0650a5f464584",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "practice": {
       "status": "verified",
-      "reason": "With eddies at 90%, arrows stayed fixed as time bent the straight gold stripe into a deep central dip. At zero time the upstream offset vanishes. The example uses one lookup step.",
+      "reason": "Time zero and Advance dye keep the eddy field at 90%. The straight stripe bends over the same arrows. Feedback distinguishes changing a field from applying it.",
       "version": 1,
-      "fingerprint": "760c854c4f9194f4f6a0306cbbe37b601d4c0af5470b6882504e174f2bd1be01",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0fcd62620c2318c345bbbf2f47df5531afda452bb2bda58613820311a4fd0b47",
+      "reviewed": "2026-12-31"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The text explains the upstream lookup bending the dye stripe as time advances while eddy strength stays at 90. Keyboard at 320 and 1440 px · Advection time 0% to 100%, Eddy strength 0% to 100%.",
+      "reason": "Read the paired grids at 320 pixels and enlarged, tested keyboard eddies, offline Studio reopening and the static island fallback.",
       "version": 1,
-      "fingerprint": "ba13fffff5f830c44af0fd93d223efe5c47d7cda8dfd447f9dcde1e6daf27955",
-      "reviewed": "2026-12-30"
+      "fingerprint": "b13660103e6f18c7ca153a3f1708b2b089f48a5329bce12737406785be653cf7",
+      "reviewed": "2026-12-31"
     }
   }
 }

@@ -4,38 +4,38 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The guard creates a reason to shift emphasis back to the exit. The lever example explains how a visually dominant arch could lead a player past a needed action.",
+      "reason": "Separates noticing an opening, recognizing it as usable and finding a lever. The tests ask about a player’s decision without assuming everyone looks at the same place.",
       "version": 1,
-      "fingerprint": "6ec144f6fb2f0b505ceb003967e4b27de7ad4cc31a6cb7340383b1abdb07a0ac",
-      "reviewed": "2026-12-30"
+      "fingerprint": "bf72c2f5d6a28e5f2d3123b78dd341ef6486f117f3d07bcd17bcac4d976f97d4",
+      "reviewed": "2026-12-31"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The three violet arches begin with equal contrast. The gold path leads to the center gem as the outer portals fade into the masonry.",
+      "reason": "The three violet arches start equally lit. A path and gem emerge as the outer arches fade. The center stays where it was.",
       "version": 2,
       "fingerprint": "575adf2e6f198145bc5242d21c20062491b3be0b759b32b43ae26d683ac8caab",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The steps catch just enough light to lead to the golden doorway. Even at 320 px the much taller hooded figure stays secondary.",
+      "reason": "The bright steps and small gold opening beneath the much larger guardian set up a choice between size and contrast.",
       "version": 1,
-      "fingerprint": "40c23cb3c85aea2724fa17765b93853ad417140e2634f37d5f82318603ed9331",
-      "reviewed": "2026-12-27"
+      "fingerprint": "08f9e6bb3f9193b29a774e04ee54e31ca08aa854c8ca7e1ef5a5e894a927f2fb",
+      "reviewed": "2026-12-31"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Home gives all three entrances equal weight. End emphasizes the route by lighting the central path and dimming the alternatives. This tests those cues together.",
+      "reason": "Checked both independent courtyard lights and the diagram. With Arch light down the side entrances stood out. Adjusting Emphasis instead changed several cues at once.",
       "version": 1,
       "fingerprint": "c832ceccc07f8276a5c638d8e17bfe7bb412460f17044c1b7aacbf4dcff8778e",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "sources": {
       "status": "verified",
-      "reason": "Riot’s hierarchy in a fight supports changing visual priorities. The newly related trail gives a motion example without presenting a measurement of attention.",
+      "reason": "Riot discusses which effects should dominate a fight. Valve’s character guide covers value and focal points. Xbox addresses contrast and legibility. None predict a particular player’s gaze.",
       "version": 1,
-      "fingerprint": "dbb3ab2a81d5fc2acc5ee6539c8b57f2ba982ee83a5bc560c15484df1d3a9801",
-      "reviewed": "2026-12-30"
+      "fingerprint": "8dc18553c00a525e59813c066fbe1baf7cb405a9c3435199507a118e58d09033",
+      "reviewed": "2026-12-31"
     },
     "engine": {
       "status": "verified",
@@ -46,17 +46,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "In the article and offline Studio the side openings darkened from 95 to 8. The center stayed lit at 80, with the same stairs and silhouette. The new moving example uses the same courtyard.",
+      "reason": "Both presets hold Arch light at 80. The side lights dim from 95 to 8. Both feedback paths explain why rerouting the path with equal lights tests more than choosing the centre.",
       "version": 1,
-      "fingerprint": "b9fb75ad7ffa64663c86121041ec0d4cf16ab4173af45ac7c0c0af94ccdd6c12",
-      "reviewed": "2026-12-30"
+      "fingerprint": "888ebe060a19fd2e77834123985571ddb4df6c331a39c9abaeeace3f91266ff7",
+      "reviewed": "2026-12-31"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Keyboard presets and both range endpoints worked in the article and narrow Studio. Arch light and side lanterns have separate labels and numeric outputs. The observation identifies the fixed central arch.",
+      "reason": "The canvas remained usable with WebGL disabled. Checked keyboard lights and reset, enlarged gates and restored 80/8 settings on the offline article and Studio at 320 and 1500 pixels.",
       "version": 1,
-      "fingerprint": "0f3b9f1044e0970a76aaef27153c1317414f617d7aba8bdfba305597fa95b059",
-      "reviewed": "2026-12-30"
+      "fingerprint": "0b1e16be6f88be59718ef793e9d6b98db0d25f42c0dc4f675cb3ca219b57a320",
+      "reviewed": "2026-12-31"
     }
   }
 }

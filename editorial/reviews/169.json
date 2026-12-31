@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The chapter now reconciles the eight-frame illustration with the twelve-cell live atlas. Skipping ten cells predicts the discrete switch at half age and the later section covers filtering bleed.",
+      "reason": "The paper window leads to UV addresses and lifetime. Checked quarter-width steps and the different timings of the eight and twelve frame examples.",
       "version": 1,
-      "fingerprint": "9c3557b73e00ffd2d818b3a57c3c63af1ed96858e44723ef838b44e69698b3c9",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d516e0cca6c29b147c58aee80b6d9d75779614d62f20580212b9a1aa90909f3d",
+      "reviewed": "2026-12-31"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The first highlighted atlas cell contains the large spark. The active cell advances to a wide thin ring with a small spark, matching the enlarged particle image and frame number.",
+      "reason": "At 49% the fourth cell is selected. At 50% the fifth lights up at the start of row two while the ring stays centered.",
       "version": 2,
       "fingerprint": "7585a33b35d6211db56cebe10284bc2b9657a187c48152066b8928e657a19264",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Particle age selects discrete cells, including the jump to the next row. The displayed frame index and enlarged ring let readers associate the particle with one atlas drawing.",
+      "reason": "Scrubbing the ring to its end expands the outline and shrinks the star. Returning to zero restores the first highlighted cell.",
       "version": 1,
       "fingerprint": "43491b942f0d5f58a9fe710745c0a70102f97f5eda4a5309f941655ae7cc07e1",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "sources": {
       "status": "verified",
-      "reason": "VFXDoc’s Flipbooks and Sub-UVs explains tiled frames and optional interpolation. Unity documents the texture sheet module. The local four-by-three atlas selects one whole cell after skips.",
+      "reason": "VFXDoc describes flipbook grids and blending. Unity illustrates the two-row sheet. Epic distinguishes a particle from its sprite renderer.",
       "version": 1,
-      "fingerprint": "5c7827bed0e4069dbafd3093028022e4628d568ae3ac85fbc6a003005cd13bb2",
-      "reviewed": "2026-12-29"
+      "fingerprint": "c1af561f072b5b0f565f646e6dd0887960cce15ebdcff870128057ad4da3284e",
+      "reviewed": "2026-12-31"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Four frames in each row progress from ignition through fire and dense smoke to embers. The sequence remains visible at phone size.",
+      "reason": "The eight burst stages share space for growth. The tiny opening spark and spread of the smoke illustrate the cropping problem.",
       "version": 1,
-      "fingerprint": "060fbaf059515027f03b7fc076889c5565159629e6cd47778862fa45a8087709",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4191c533f4c88b688d12820a2e142ebd4f0bac0dcf98606accacfefb135804e1",
+      "reviewed": "2026-12-31"
     },
     "study": {
       "status": "verified",
-      "reason": "Skipping one cell starts the burst in cell two and finishes in twelve. At 54% age increasing skips to ten moves the highlighted image from cell seven to twelve. The sprite always shows one atlas rectangle.",
+      "reason": "The live four-column sheet highlights bottom row cells eleven then twelve. Each enlarged image matches its selected cell, including the final frame at full age.",
       "version": 2,
       "fingerprint": "ad75cf3f0e47b2879231c76bffe3c83e0d86d3f65f043a397af8565eaccb2315",
-      "reviewed": "2026-12-29"
+      "reviewed": "2026-12-31"
     },
     "practice": {
       "status": "verified",
-      "reason": "With ten skipped frames, 49% and 50% age select column three and four of the bottom row. The enlarged sprite steps from cell 11 to 12 with no intermediate blend.",
+      "reason": "Ten skipped cells leave two drawings. Crossing halfway switches from larger puffs to small remnants, with no intermediate blend. Checked the quarter-life question.",
       "version": 1,
-      "fingerprint": "ed554823f1499dcb10295f09935c496a64ec8e7f8a3c33ab4af7c79fa76dac08",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a8725158a8525464b2af9c19e9575b38a7b21cb69869de133da2c4c662a98797",
+      "reviewed": "2026-12-31"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The frame change gives an exact address for the final cell, row three and column four of the sheet. Keyboard at 320 and 1440 px · Particle age 0% to 100%, Cells skipped 0 to 10.",
+      "reason": "Checked cell counts and highlighted positions on a narrow phone, keyboard age and skip, enlargement, restored Studio state offline and disabled controls without WebGL.",
       "version": 1,
-      "fingerprint": "51a7dac896c331a151456980ca662472238d2663746fb1529688351a1175d4d3",
-      "reviewed": "2026-12-30"
+      "fingerprint": "885bdb79389271c4e151494ba7817eb76bc0159e744b2c32f130b85afa921388",
+      "reviewed": "2026-12-31"
     }
   }
 }

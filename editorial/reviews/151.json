@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The coupled lip corners expose a missing control on the teaching rig. The spoken example tests why independent lip closure matters during a smile.",
+      "reason": "The guard needs an asymmetric smile. The two sliders cannot produce it. The spoken word then tests whether lip closure can coexist with a raised corner.",
       "version": 1,
-      "fingerprint": "4b88066a58ceadd1ac4fae2b744344f73b9c3bd6010ceb09c342b7d803675447",
-      "reviewed": "2026-12-29"
+      "fingerprint": "085444a692eab300b1ddc446d9f57e09ba32acbb320b57c8f6604064e205317e",
+      "reviewed": "2026-12-31"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The gold eye controls descend from open eyes to slits. The smile on the blinking face persists with all three mouth controls unmoved, isolating two independent rig controls.",
+      "reason": "Following the lid handles from open to shut left all three gold mouth handles in the same position.",
       "version": 2,
       "fingerprint": "4b61633ea7f53a31390b59ca5ee7d5c76824e22fd4ea1afcfd423ea91159b626",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The blink slider closes and reopens the eyes without shifting any smile handles. Independent gold control groups make the limited facial rig readable.",
+      "reason": "The blink opens again without relaxing the smile. The rest face stays fixed.",
       "version": 1,
       "fingerprint": "b668a42b3b29120cbac67b22eb53b61a268715d0209614407e9ee071835acf79",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems chapter 4 discusses cheeks, eyes and mouth in combined expressions. Blender’s Shape Keys introduction explains relative facial influences. The shared curl is a property of the teaching rig.",
+      "reason": "NVIDIA describes combining and sculpting expressions. Blender documents relative shape keys and their use in facial animation.",
       "version": 1,
-      "fingerprint": "b7a58d4b7eb145957e17f79314410158139a3c54b2ee0aa59e0c6738f2208f45",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d6e33a7e252d11d3bc3075dab2a7f14e2fbd887d7acbf0ee2fe9fb87bda33369",
+      "reviewed": "2026-12-31"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Visible arcs of small controls follow the facial features. The asymmetry of the smile gives a concrete movement to study.",
+      "reason": "The unequal corners on the elf give the animator a gesture the symmetric mask cannot match.",
       "version": 1,
-      "fingerprint": "376b5924bf99d28f22b0e0041eda9e48a05dabe260d59e22fd189995e754c7fd",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f146fe568d5d79730778b2b470b71ee6de39d8824a706a58edf5bf26e5bf3734",
+      "reviewed": "2026-12-31"
     },
     "study": {
       "status": "verified",
-      "reason": "Opening the jaw lowers the chin and exposes a wider dark gap. Curl changes both corners together even with the jaw already open. The left mask stays neutral and the rig cannot pose one corner separately.",
+      "reason": "Chin and lower lip descend together. Curl widens the mouth and raises both corners even at full jaw opening. The rest mask stays neutral.",
       "version": 2,
-      "fingerprint": "6bea63a633a1aee73b8b67eb86b719262d5f9a483651a4d156ee136407adb26d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "6308a10f23c3fd20add92a53ec5e4689b1df28c0b5274c26ef8159451e08e279",
+      "reviewed": "2026-12-31"
     },
     "practice": {
       "status": "verified",
-      "reason": "At fixed 65% curl, opening the jaw lowers the chin and separates the lips while the eyes and neutral mask stay fixed. The question identifies the shared lower-face driver.",
+      "reason": "The jaw presets change the gap at the centre at 65% curl. Checked both answers about why opening the jaw cannot produce asymmetry.",
       "version": 1,
-      "fingerprint": "b79063d57c330756bc0be7110c798af8e0b0509870e947bfd61fb6011b86bc13",
-      "reviewed": "2026-12-29"
+      "fingerprint": "e3e48e2ff66386c6e825e2b6c685da28135c41d57aaccf31a1c3f0d15922499c",
+      "reviewed": "2026-12-31"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The lower lip follows the jaw while curl stays at 65. The resting mask is identified as the reference. Keyboard at 320 and 1440 px · Jaw opening 0% to 100%, Lip curl 0% to 100%.",
+      "reason": "Inspected gold controls in the enlarged diagram, keyboard sliders at 320 pixels, saved offline mask pose in Studio and labeled fallback.",
       "version": 1,
-      "fingerprint": "b7f7f3be94f022087bd03fa430a27b01ee4822794b57e5d3e1e25412cb846d05",
-      "reviewed": "2026-12-30"
+      "fingerprint": "095a8819eba39df86e0f8b28be90c0039afede42ba942297ec6432bf22bb8b84",
+      "reviewed": "2026-12-31"
     }
   }
 }

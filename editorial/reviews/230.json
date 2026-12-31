@@ -4,31 +4,31 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The reader can vary strength without reseeding, then deliberately rearrange the specks. Sky, stone and indirect-light noise distinguish masking from a noisy lighting estimate.",
+      "reason": "The lighthouse pan distinguishes paint on a wall from a frozen frame of grain. The scene and isolated noise tests separate cell size, offset strength and reseeding.",
       "version": 1,
-      "fingerprint": "cbc4ebaf0f082c0d1964f743eea81701ee658d47f3cdf248899075c555b98de1",
-      "reviewed": "2026-12-29"
+      "fingerprint": "e534d8d738136c67b4c4458bf229f66a70c4aa5213c988060538341cbcc5189d",
+      "reviewed": "2026-12-31"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Noise becomes visible on the sky and pillars at maximum strength. The caption identifies a static seeded pattern.",
+      "reason": "In the extra Effect lab the sky beside the column grows noisy from zero to full Grain. The static pattern makes the divider comparison repeatable.",
       "version": 1,
-      "fingerprint": "b24cd73fd09ec377c7a967295ea5d48b086f854c533638e1905f581fb9d32b69",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e587a1b7056c18b656b7027e3777dcd0ac58694c23649fb722221791439e72c1",
+      "reviewed": "2026-12-31"
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity Grain describes a noise overlay. Epic’s film grain settings distinguish grain size and strength, which the live sample varies independently.",
+      "reason": "Unity describes grain as a noise effect. Epic separates on-screen texel size and intensity. The monochrome hash is specific to this study.",
       "version": 1,
-      "fingerprint": "5ea0fa0cb34bfdb2e7ac3b0c32336e485ea36ac2f54940d38c402bf78d6fad76",
-      "reviewed": "2026-12-29"
+      "fingerprint": "86c1a498417c1d3932fc44dbcb6b802eae9f9640c1e22136d2602dbbbca472dc",
+      "reviewed": "2026-12-31"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Individual flecks survive the small crop in the fog and across the tower, distinct from the shape of the waves. Checked at 320 px on the ImageGen study.",
+      "reason": "The speckled sky, tower silhouette and small lit window set a concrete test for excessive grain.",
       "version": 1,
-      "fingerprint": "b883a61d09203b74655a3a2e85890715245810160e8b8c5d4bb1f62e419eec38",
-      "reviewed": "2026-12-27"
+      "fingerprint": "78931f6b2cb8c6b6621a2a5758afdd50b8533f24cea5852e8022eed19eb5449f",
+      "reviewed": "2026-12-31"
     },
     "engine": {
       "status": "verified",
@@ -39,17 +39,24 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At a fixed sample index and amount, fine gray noise resolves into large square cells at 8 px. The isolated field avoids confusing grain with stone texture.",
+      "reason": "The one and eight pixel presets show isolated fine specks then broad squares. Both answers distinguish reseeding from amplifying the offsets.",
       "version": 1,
-      "fingerprint": "e460ed307bbb2369af373c43eee17bf4b634d7e2e6076b5d340afab3757a0eef",
-      "reviewed": "2026-12-29"
+      "fingerprint": "9fdbdf313163774c7dc2aace7d9e9e8661bd2d3b96166fd68d18c473721b26f1",
+      "reviewed": "2026-12-31"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Grain size changes from one to eight with sample four fixed. The text explains grouping more pixels under one offset. Keyboard at 320 and 1440 px · Grain size 1 px to 8 px, Amount 0 to 0.6, Sample index 0 to 60.",
+      "reason": "Checked the outlined speck on a narrow screen, keyboard pan and enlarged view, restored diagram and temple offline and read the WebGL warning over the lighthouse.",
       "version": 1,
-      "fingerprint": "fe334449192bfdceb85a7667582161b4e50cddbd1cfc478491b4cab04a0d83a8",
-      "reviewed": "2026-12-30"
+      "fingerprint": "4560bcbf8bcd00d2345b2f0483da335763f2bfd67b88dd91886c4c24f7291020",
+      "reviewed": "2026-12-31"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At 41% the tower crosses the circled square. It starts to the right and finishes on the left while the highlighted speck stays fixed.",
+      "version": 2,
+      "fingerprint": "968fae6734f0dc34b7bfff0442093037a3c54a5b2f0980dc291184ade4067a4f",
+      "reviewed": "2026-12-31"
     }
   }
 }

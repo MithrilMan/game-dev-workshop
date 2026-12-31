@@ -1,17 +1,29 @@
-## How to keep a current from stretching forever
+## Why sliding a picture isn’t enough
 
-Push a texture along a velocity field. At first a stripe bends neatly around a rock. After a while neighboring samples have traveled so far in different directions that the stripe becomes a long smear. Resetting the displacement abruptly would make the whole river jump.
+Imagine drawing the surface of a river on a long strip of transparent plastic. Pull it downstream over a painting of the riverbed. Seen from above, the flecks of white paint look a little like moving foam.
 
-One common solution runs two offset animation phases. Blend towards the second sample while the first returns to its starting position, then trade roles. The flow map supplies local directions. The timing and blending scheme decides how long a particular patch of texture stays recognizable.
+Now put a rock in the middle of the river. The painted flecks go straight through it. You’d like some to go around the left side, others to go around the right, and the ones caught near the bank to linger there a while.
 
-## Read the amber streaks as a clock
+A flow map gives the game a set of local directions. Think of little arrows painted across the water. Each tells the game which way the pattern should travel there. A longer arrow can make it travel faster. The companion entry on Flow Maps shows how a picture can store these arrows.
 
-At the start of the illustration, the amber marks lie in the same column. Increase Advection time and compare the middle row with those near the banks. Their different travel distances over the same interval describe the speed profile. Connect the marks mentally to see what would happen to a thin stripe of foam crossing the river.
+## Why the foam stretches
 
-A uniform offset would keep that stripe straight. Where the middle moves much faster than the banks, the stripe develops a long bend. Increasing the time exaggerates the separation between neighbors even when the underlying vector field is perfectly steady.
+In the drawing, seven marks start in a line across a channel. Advance Advection time. Advection is the name for being carried along by a flow. Here the middle of the channel runs faster than the edges. Imagine a thin thread joining the seven marks. With every second you give the current, that thread would have to stretch a little farther.
 
-## Hide a reset without hiding the flow
+That’s a problem if your foam started out as a nicely painted patch of tiny bubbles. Eventually those bubbles turn into long streaks. You could put them back where they started every few seconds. Now you’ve got the jump we saw at the rock.
 
-Imagine two transparent sheets carrying the same painted streaks. Start one halfway through the other’s cycle. As one sheet reaches its most distorted state, fade it away and let the other carry the picture. The invisible sheet can then return to its starting coordinates. Staggering their resets avoids moving the whole picture backwards in a single frame.
+## Where does the game look for the foam?
 
-Watch a bright patch for several cycles. If the water grows dull whenever the two copies are equally visible, averaging has reduced their contrast. Distinctive leaves or pieces of debris may even appear twice. Use a separate tracked object for a leaf that players need to follow.
+Pick a spot in the middle of the current. Suppose the pattern should travel two centimetres to the right in a second. What belongs at your spot a second from now? A good first guess is whatever was two centimetres to the left. The game can look there in the original texture and draw that color at your spot.
+
+This explains a detail that can seem backwards when you first try it. To make the pattern travel downstream, you look upstream for the color. How far you look depends on the local arrow and how long you’ve let the pattern run.
+
+In the live example, the arrows curl around a centre. Compare Before wrap and After wrap. On the left, the gold streaks go from strongly bent to their original shape in one step. The game has gone back to reading the pattern at its starting positions.
+
+## Let a second copy take over
+
+Try the same two presets while watching the right half. The streaks there keep their bend. The game reads the same texture twice, with one copy half a cycle ahead of the other. When the first copy needs to jump back, the second is halfway through its journey and supplies the entire picture. Half a cycle later they trade places.
+
+Set Cycle phase to about a quarter and look closely at the bright streaks. Both copies are visible now. Turn Flow strength down to zero and they fall together. Turn it back up and you may spot a faint double image. That’s the cost of hiding the restart.
+
+For foam, two overlapping streaks can look perfectly natural. For a little red leaf the player is following down the stream, a second leaf appearing out of nowhere would be rather odd. Give that leaf a position of its own and let the moving texture take care of the water underneath.

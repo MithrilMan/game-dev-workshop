@@ -167,10 +167,10 @@ export const action: Record<number, Exercise> = {
     ['Closed jaw', [0, 65]],
     ['Open jaw', [100, 65]],
     'Follow the chin and lower lip together. The corners retain their curl while the jaw opens. The left mask provides a neutral reference for this simple control rig.',
-    'Which motion does one jaw control coordinate?',
-    'Lip separation and chin descent',
-    'Eyelid closure and lip curl',
-    'Several lower-face parts respond to a common driver. Independent corner control lets the expression survive a change in jaw position.',
+    'The actor needs to smirk on one side. Why won’t either slider do it?',
+    'Lip curl always lifts both corners.',
+    'You have to open the jaw first.',
+    'The jaw opens a gap in the middle. Lip curl moves the two corners by the same amount at every jaw setting. A separate control for one side would let the actor smirk.',
   ],
   152: [
     ['Matching reach', [17, 100]],
@@ -454,7 +454,7 @@ export const action: Record<number, Exercise> = {
   183: [
     ['Before wrap', [100, 150]],
     ['After wrap', [0, 150]],
-    'Compare the gold streak on each side across the reset. The left snaps straight. The right draws from the other cycle while the resetting lookup has zero weight. The surface stays still.',
+    'Switch back and forth. Watch the bend in the gold streaks on the left disappear in a single step. Can you spot the same jump on the right? The surface stays still on both sides.',
     'What hides the reset on the right?',
     'A second offset cycle carrying the visible pattern',
     'An extra row of moving water vertices',

@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Compares height and local compression as foam triggers, then traces transport and decay at a pier.",
+      "reason": "A shoreline needs a different source of foam from a crest. The article separates bubble texture, mask coverage and a possible history of drifting foam.",
       "version": 1,
-      "fingerprint": "c7f99df0b7e7da01272d940ce9dcc579f6905758e469791e7f384fb4e8ae40fd",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0804d7752b26278a56180aea795f82037939b1aaaf705335d9f497e306eb6547",
+      "reviewed": "2026-12-31"
     },
     "diagram": {
       "status": "verified",
-      "reason": "White streaks shrink from broad arcs to short marks near the tops of the same crests. The wave shapes remain stationary while the cutoff changes.",
+      "reason": "The new cutoff crosses unequal crests. From 59 to 60 percent the left white segment and its cap disappear together. At 75 only the tall centre crest survives.",
       "version": 2,
-      "fingerprint": "85aac3139906edd4006fd4b16f3ac3ab3b27bea373cc0aac294936be507a75d1",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a25dde10b8999c155bf1830d0e7efe09b969b8dfcd6cc2ec2fc1b9678ea5b2b9",
+      "reviewed": "2026-12-31"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Broken white bands cling to the rocks and the shore while the channels between them stay dark and clear at 320 px.",
+      "reason": "The rock bands are separated by clear water, useful for distinguishing the coverage pattern from individual bubbles.",
       "version": 1,
-      "fingerprint": "1a5c359993de88120757ae3014a1d053d98960e875ac335634d91bb976980c42",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c53e0e3c5e06650dfe57c495d8434b5e8469609cc646aea0f81a366398ee3171",
+      "reviewed": "2026-12-31"
     },
     "interaction": {
       "status": "verified",
-      "reason": "A higher cutoff leaves only short white marks near the tops of the waves. Holding the crest shapes fixed isolates the threshold operation.",
+      "reason": "Reversing the cutoff restored the caps at their original positions. At 95 percent no marks were left on the strip.",
       "version": 1,
-      "fingerprint": "0073f600425604225b5789ff514be0c1762fae5ca1c8a4da2f0b6621ef451130",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c20f35b3cc69f3e51f912849a6f11706ac09a503d722393779da0283958f4a29",
+      "reviewed": "2026-12-31"
     },
     "sources": {
       "status": "verified",
-      "reason": "Cyanilux’s depth-intersection foam examples identify shoreline and obstacle masks. Epic explains grayscale texture masks. GPU Gems supplies the wave shapes used for the illustrative height test.",
+      "reason": "Cyanilux shows intersection foam, Epic covers grayscale masks and GPU Gems provides the background on wave sums. The local rule is an explicit approximation.",
       "version": 1,
-      "fingerprint": "247f7a85b92585db167ce36bb270bf25e525444f88594515da2e16abbd320637",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9253bc1c8e33274a535645961d50fa9621db4d3633f9687b5e1ad49be7a123d6",
+      "reviewed": "2026-12-31"
     },
     "study": {
       "status": "verified",
-      "reason": "Raising the threshold removed foam from the lower blue regions and finally the crest tips. Changing phase shifted the remaining white patches with the high points. The mask uses wave height and noise as a breaking proxy.",
+      "reason": "The scene mixes two wave functions and subtracts noise before a soft cutoff. Phase changes the waves and redistributes the white patches. There is no persistent foam.",
       "version": 2,
       "fingerprint": "e63cd0da6d65cb59c53a6ecf86b16295283d1ea3105e9dc7f8c33588ed835dfd",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At phase 88°, broad white bands shrank into scattered tips when the cutoff rose from 35% to 80%. The answer identifies the risk of treating a smooth high point as a breaker.",
+      "reason": "At 88 degrees the loose mask covers wide bands. Raising the cutoff to 80 leaves small broken tips. The answers distinguish height from real breaking.",
       "version": 1,
-      "fingerprint": "765ba16dadd5ac1708c85250b6ef809f85e23751c2757bafa99bc6f2d945cc2c",
-      "reviewed": "2026-12-29"
+      "fingerprint": "925825167618b744a22fd12acc256351e611070a60939583b06f3fe10dd1bca4",
+      "reviewed": "2026-12-31"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The readout identifies the 80% crest cutoff as a height proxy and the observation holds wave time fixed. Keyboard at 320 and 1440 px · Crest threshold 0% to 100%, Wave phase 0° to 300°.",
+      "reason": "Verified the line and mask alignment at phone width, keyboard thresholds, enlarged view, restored Studio state and rocky coast fallback.",
       "version": 1,
-      "fingerprint": "4c12e2b1a35421393c49a5e447fbf92c019c20dafadf3b7f334654c3a9fdb441",
-      "reviewed": "2026-12-30"
+      "fingerprint": "ac3b21ff49d613242ffd6cbe7c8513ba90a4a8a9f05e26e72a54200cd2dc6181",
+      "reviewed": "2026-12-31"
     }
   }
 }

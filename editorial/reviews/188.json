@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The pressure example now follows velocity transport, projection and dye transport in order. The RMS explanation distinguishes a low residual from cancellation or a dim patch of dye.",
+      "reason": "Distinguished smoke from air velocity and a given vortex from an evolving grid. Checked the pressure loop, final divergence measurement and the reason a fast current can still balance.",
       "version": 1,
-      "fingerprint": "97526fac4f80b36623976eedfb4ea2fa92d408b547d2f9d4d4b68a1448183743",
-      "reviewed": "2026-12-29"
+      "fingerprint": "05018cf645acad5da0ebccec69e350b7008b23423ecd49862abcc014454929aa",
+      "reviewed": "2026-12-31"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The smoke begins to the right of the gold center, travels clockwise along the arrows and stretches into a curved patch. The outside edge leads the inside in this prescribed flow.",
+      "reason": "The cloud starts right of the gold pivot. The outside leads clockwise into a thin curl, while the reference cloud holds its original position.",
       "version": 2,
       "fingerprint": "16fd7f096b434b8210a96ccf9cb643f6c73a828f224699fde72fedddcd71be85",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The bright violet plume starts at the bottle neck and unfurls into broad curls on a dark field. Its changing width reads clearly at phone scale.",
+      "reason": "The purple curls and clear spaces above the bottle give separate clues about dye and invisible motion.",
       "version": 1,
-      "fingerprint": "b18577d33ca491eb201e8162adff67c4444151d29bf2aabde581741aa83dbb44",
-      "reviewed": "2026-12-27"
+      "fingerprint": "997fe6371d309a5057050ef91bc65c868ac2d5a33a5cf4710daca0d075f459bc",
+      "reviewed": "2026-12-31"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing advection time shears the smoke along a fixed clockwise field. The caption specifies that the current is prescribed, so the slider illustrates transport alone.",
+      "reason": "Advection time stretches the puff around the dot, then reversing it restores the compact shape. The arrows stay fixed.",
       "version": 1,
       "fingerprint": "b76e9935293d736099130a0fba0aff3faea575cd3e335509a7cd7cf6a5e4c688",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems chapter 38 explains incompressible grid pressure, divergence and projection. Epic’s example instead uses a water height map. The two-dye solver measures divergence after its last pressure correction.",
+      "reason": "GPU Gems covers grid advection and pressure projection. Epic’s height render targets demonstrate a different water model.",
       "version": 1,
-      "fingerprint": "ce34ab7db5ef17a84ecd6c207515c6ff3711693f6b14b9f9ca81616ca957634d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "308ca983ad20294753115c8e674cb70773a91ba04faa0eeadc853ef304e684c2",
+      "reviewed": "2026-12-31"
     },
     "study": {
       "status": "verified",
-      "reason": "The early dye spots become curved plumes by step 56. At step 40 pressure iteration limits reduce RMS divergence from 0.1312 to 0.0515. The same corrected velocity carries both dyes on a finite grid with zero boundaries.",
+      "reason": "At step 56 the measured RMS divergence fell from 0.1390 with zero iterations to 0.0500 with twenty. Both dye colors bend on the same corrected grid. This is a planar solver.",
       "version": 2,
       "fingerprint": "baa9e1d9bdbb45bcef1c0de250517a9d5a1b239ac43d2569367145e5987c5da9",
-      "reviewed": "2026-12-29"
+      "reviewed": "2026-12-31"
     },
     "practice": {
       "status": "verified",
-      "reason": "After 56 steps the two compact patches turn into curved plumes with 20 pressure iterations. RMS divergence falls from 0.1390 to 0.0500, leaving a measurable residual.",
+      "reason": "The two step 56 runs change only iteration count. The jets spread farther and the measured imbalance drops. Both answers distinguish speed from balance.",
       "version": 1,
-      "fingerprint": "57caee29e03d2c0bc283a8f39dbef6b5a973f7b4ed5f1b7425c8df606b5d4a2c",
-      "reviewed": "2026-12-29"
+      "fingerprint": "4f275cfef013ec15afa0131b5ec203efeb1df864441b29f87f40600a63d2008a",
+      "reviewed": "2026-12-31"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At the same simulation step the twenty-iteration state reports RMS divergence 0.0500 on a 104 by 52 grid. Keyboard at 320 and 1440 px · Simulation step 1 to 56, Pressure iterations 0 to 20.",
+      "reason": "Read the numeric divergence on the narrow screen, checked keyboard steps, enlarged vortex, offline Studio and bottle fallback.",
       "version": 1,
-      "fingerprint": "911151ed2c2c85e2486215cb5c1c31a000660896393365cab4170d2ec5badf86",
-      "reviewed": "2026-12-30"
+      "fingerprint": "6bcb352b2201460d68e00ee2ad004c4a89905dfdac37bf9739033ae4bff32110",
+      "reviewed": "2026-12-31"
     }
   }
 }

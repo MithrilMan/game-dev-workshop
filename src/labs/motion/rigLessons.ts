@@ -31,7 +31,7 @@ export const rigs: Record<number, Lesson> = {
   151: lab(
     pct('Jaw opening', 65),
     pct('Lip curl', 38),
-    'Open the jaw and inspect the lower lip and chin. Raise the corners independently. The mask on the left stays at rest.',
+    'Open the jaw on the right. Watch the chin and the middle of the lower lip. Then try lifting just one corner with Lip curl.',
     'One control coordinates lower-face motion, while another reshapes the corners. The moving parts are a teaching rig with no speech model.',
   ),
   152: lab(

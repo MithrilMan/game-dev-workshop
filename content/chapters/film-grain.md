@@ -1,17 +1,29 @@
-## Grain should have a scale
+## A storm you can turn off
 
-A film-like texture can break up very smooth gradients and give a digitally clean picture a rougher surface. Its apparent character depends on the size of the grains, how they vary between frames and how strongly they respond to different brightness levels.
+Suppose you’re making a game about a lighthouse keeper. You want the opening scene to feel like an old photograph coming to life. The sea is rough and the clouds look right, yet the picture feels almost too clean. An artist asks for a little grain.
 
-Watch a quiet sky beside a detailed face. Frozen grain can look like grime on the display, while excessive animated grain can overwhelm skin detail or compression. Applying it after temporal reconstruction often helps preserve the intended pattern because the reconstruction no longer tries to remove it as noise.
+If you’ve ever enlarged a photograph taken on film, you may have noticed a fine, irregular texture even in a patch of perfectly clear sky. It comes from the way film records the image. A game can suggest that look by making some tiny patches of the finished picture a touch brighter and others a touch darker.
 
-## A flat sky and a busy stone
+That last detail matters. A fleck of paint on the lighthouse belongs to the building. A fleck of grain belongs to the image. There’s an easy way to tell them apart.
 
-In the image comparison, set Grain low and sweep the comparison divider across the sky. Then find a stone with plenty of cracks and compare it at the same setting. The variation in the stone can disguise a pattern that is easy to spot in the sky. Raise Grain until it begins to compete with the natural texture on the stone.
+## Turn the camera
 
-The image comparison uses a repeatable, monochrome pattern. Adjusting Grain changes the strength of the same specks. In the live temple, hold Grain size and Sample index fixed to make the same test with Amount. Change only Sample index to move the specks. This gives you a stable comparison at a specific pixel. An animated grain pass could refresh the pattern for each frame and would need to be judged in motion as well.
+Imagine pausing the grain effect on one frame while you’re still free to look around. Pick out a dark speck against the sky. If you turn the camera to the right, the lighthouse travels left across your screen. Where would you expect to find that speck when the tower passes underneath it?
 
-## When noise has another cause
+Move the slider slowly in the illustration. The gold ring stays at the same spot on your screen. Try stopping with the speck on the pale wall, then keep going until it’s back in the sky. If it were a chip in the paint, it would have gone with the wall.
 
-Imagine a dark room lit indirectly through a narrow window. A renderer estimating the light with very few samples may leave noisy patches on the back wall. As more samples accumulate in a stationary view, that variation can diminish. A grain pass added to the finished image can remain visible even after the underlying light estimate settles.
+## How big is a grain?
 
-Try disabling the finishing effect before changing the lighting quality. A second check is to compare two captures at equal display size. A very fine pattern can vanish when one version is resized, making its lighting look cleaner even if both started with identical samples.
+In the temple, choose Fine grain. You’re looking at the pattern by itself against gray. Switch to Coarse grain and you’ll see little squares. Each square now covers eight pixels in each direction. All the pixels inside it get the same adjustment. This exaggerated setting makes it easy to see how the effect works.
+
+Select Scene and turn the camera a little. You can repeat the lighthouse experiment on a column. Then leave the camera still and change Sample index. The little squares stay the same size, but a bright patch here gives way to a dark one there. You’ve asked for another arrangement of the grains.
+
+Try Amount instead. The same specks get stronger or fainter. Bring it to zero and look at Isolate again. You should see an even field of gray. Any detail left on the column in Scene now comes from some other part of the image.
+
+## How much is enough?
+
+The Effect lab gives you a still picture and a divider. Set Grain low and pull the divider across the sky. Then try the same thing on a cracked stone. You may have to look much harder to find the difference on the stone. Its own texture gives your eye plenty to follow already.
+
+Go back to the lighthouse. The little window is a signal the player needs to spot at a distance. If the grain is so coarse that every other bright patch in the storm starts to look like a light, you’ve given the player a new problem.
+
+There’s one last check you’d make in the game itself. Play the scene at its intended size and speed. A fixed pattern can look like dirt on the screen. A fresh pattern every frame can shimmer so much that it draws your eye away from the window. These examples hold each pattern still so you can inspect it. To judge the final shot, you need to watch that light through a few seconds of moving weather.

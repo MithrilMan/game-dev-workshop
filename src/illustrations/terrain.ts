@@ -49,10 +49,6 @@ const terrain = (f: (i: number) => number, c = G) =>
 const bank = (w: number) =>
   solid('M0 140V76Q120 28 240 76V140', '#20617b') +
   loop(60, (i) => dot(i * 4, 76 - 96 * (i / 60) * (1 - i / 60), w * (0.2 + 0.8 * noise(i)), W))
-const waves = (t: number, a = 8) =>
-  loop(6, (i) =>
-    plot(91, (j) => [12 + j * 2.4, 28 + i * 16 + sin(j * 0.21 + t + i * 0.8) * a], i % 2 ? C : '#439dc2', 2),
-  )
 const mountain = (i: number) => 96 - 64 * Math.exp(-((i - 24) ** 2) / 73)
 const plank = (x: number, y: number) => rect(x, y, 42, 29, V) + rect(x + 5, y + 5, 32, 19, D)
 const winding = (v: number) => plot(80, (i) => [20 + i * 2.52, 69 + 29 * sin(i * 0.112 + v)], V, 22)
@@ -1233,18 +1229,35 @@ export const terrainPlates: Plates = {
     60,
   ),
   106: pic(
-    'Wave crests',
-    'Foam threshold',
-    'Only the highest parts of the waves turn white. Raising the threshold breaks the foam into smaller streaks.',
-    (b, p) =>
-      waves(1, 11) +
-      (b
-        ? grid(90, 6, (x, y) => {
-            const d = sin(x * 0.21 + 1 + y * 0.8)
-            return d < -0.15 - p * 0.83 ? dot(12 + 2.4 * x, 28 + 16 * y + 11 * d, 2, W) : ''
-          })
-        : ''),
+    'Where foam can form',
+    'Foam on the water',
+    'Move the gold line up through the waves. The white marks on the strip pick out water above that line. Watch which crest loses its foam first.',
+    (result, p) => {
+      const height = (i: number) =>
+        98 - (1 - cos((i * pi) / 35)) * [22, 36, 28][Math.min(2, Math.floor(i / 70))]
+      const cutoff = 102 - 80 * p
+      const water = solid(
+        'M15 100 ' + loop(211, (i) => 'L' + (15 + i) + ' ' + height(i) + ' ') + 'V103H15Z',
+        '#245887',
+      )
+      return (
+        text(120, 14, result ? 'White = foam' : 'Gold = cutoff', result ? W : O, 11) +
+        water +
+        plot(211, (i) => [15 + i, height(i)], C, 2) +
+        (result ? '' : line(10, cutoff, 230, cutoff, O, 2) + rect(15, 111, 211, 12, '#080e20', 0)) +
+        loop(211, (i) =>
+          height(i) < cutoff
+            ? result
+              ? dot(15 + i, height(i), 3, W)
+              : rect(15 + i, 111, 1.1, 12, W, 0)
+            : '',
+        ) +
+        text(120, 136, result ? 'Same three waves' : 'Foam mask', W, 10)
+      )
+    },
     'Threshold',
+    (p) => Math.round(p * 100) + '%',
+    62,
   ),
   107: pic(
     'Hard shoreline',
