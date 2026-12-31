@@ -1,29 +1,35 @@
-## One foot on the curb
+## The animation was fine on the studio floor
 
-A flat-ground walk cycle has both legs expecting the same ground height. Probe the surface beneath each foot and a curb appears as two different target heights. A small pelvis adjustment can let both legs reach naturally before the ankles align with the local ground slopes.
+Imagine recording an actor walking across a flat room. You have the rhythm of the strides, the swing of the arms and the little shift of weight as each foot lands. Play that motion on a game character and the walk looks convincing. Then the player steps onto a curb.
 
-Watch the planted shoe as the character moves forward. Following a fresh probe every frame can slide the foot across a step edge. Use the timing of the authored stance to hold a contact, then release it for the swing so the toe can clear the next step.
+For a moment, one foot belongs on the pavement and the other is still on the road. Move the entire character up to clear the curb and the lower foot floats. Keep the character down and the higher foot cuts into the pavement. The two feet need different answers.
 
-## Where is the bottom of the shoe?
+## Find the stone first
 
-Follow the arrow down to the raised step in the diagram. A ground query gives a point on the step, yet the ankle joint usually sits above the sole. Placing the joint directly at the hit would bury much of the shoe. The target needs an offset consistent with the boot and its orientation.
+A game can send a short, invisible line down toward the ground near the place where the boot is about to land. When the line hits a step, the game gets a point on the surface. This kind of query is often called a raycast.
 
-Test a character wearing thick boots and another in sandals on the same stairs. If one set of feet sinks by a constant amount on every step, inspect the sole offset before changing the leg solver. If only the toes penetrate on sloped ground, investigate the orientation of the target instead.
+Raise the step in the drawing. Watch the sole on the unadjusted side disappear into the stone. On the other side, follow the gold probe down to the tread, then look back up at the knee. Something had to give to get the sole onto that step.
 
-## A stair edge has two answers
+## Work backwards from the boot
 
-Pause with the ball of the foot over the next tread and the heel over empty space. A probe under the heel can report the lower step. A second probe under the toe can report the higher one. A rigid shoe cannot follow both heights as though the step were a smooth ramp.
+You know where the hip is and where you want the foot to end up. The thigh and shin have fixed lengths. Which way should the knee bend to join them? Solving for the joints from a desired end position is called inverse kinematics, usually shortened to IK.
 
-Use the intended contact to decide which part supports the weight at that moment. A toe pushing off can tolerate a raised heel. A descending heel strike needs a different pivot. Watch how the foot rolls through the edge and whether the pelvis responds smoothly to the changing support.
+There’s a small but important distance between the bottom of the boot and the ankle joint. If you send the ankle itself to the stone, the sole will end up buried. Changing from slippers to heavy boots is a good way to catch a mistake in that offset.
 
-## A planted foot on moving ground
+Now try Downhill sole and Uphill sole. The step height stays at 42 centimetres. Watch the arrow that sticks out at a right angle to the surface. That direction is called the surface normal. It helps the game turn the shoe so the toe and heel can both meet the slope. The live example gives the leg a known surface and keeps the foot planted throughout.
 
-On a moving platform, a motionless ankle can be a sign of foot sliding. Compare the sole marker with the diamond on the tread at ticks 0, 6 and 12. Both boots begin and finish the plant at the same spot. Which one moved across the tread in between?
+## What counts as standing still?
 
-Foot locking needs a frame of reference. Store the plant in the support’s coordinates, then transform it back into the world for the leg solver each tick. On stationary ground this gives the same target as keeping the initial world point. At lift, release the lock. Move the tread under the boot again and the free swing should be independent of that motion.
+Try standing on an escalator. Your foot moves across the room, yet you’d be alarmed if it moved across the step. That’s the next problem a game has to solve once a boot has landed.
 
-## Is the turn late, or is the foot still planted?
+In the moving tread exercise, find the diamond on each step. Compare ticks 0, 6 and 12. Both boots start in the right place and both line up again at the end. Stop halfway. Which boot actually stayed planted?
 
-At 60 ticks per second a pose search interval of six ticks spans 100 ms. A turn requested at tick 1 reaches the next search at tick 6, five ticks later. The selected path can change while the right foot is still committed to this step. The search chooses a clip. Contact timing determines when to free the foot.
+One version holds the boot at a fixed point in the room. The other remembers where the boot landed relative to the step and carries that point along as the step moves. Set Tread to Stationary and the difference disappears. This is what animators mean by locking a foot to its support.
 
-Request the turn for ticks 1 through 4 only. With the slower search, both samples straddle the brief request and the character never selects the turn. Searching every tick catches it. Neither search changes the lift at tick 12. A real game might buffer input, blend the new pose or deliberately interrupt the plant to make a faster turn.
+## When can you let go?
+
+The player asks to turn just after the boot lands. A game that picks recorded poses to match the requested motion might already have found a good turning animation. Does that mean the planted foot should swivel immediately?
+
+The exercise runs at 60 ticks per second. With a search every six ticks, a turn requested at tick 1 can be selected at tick 6. The boot stays planted until tick 12. Try a turn that lasts only through tick 4. The slower search misses it entirely. Searching every tick catches it, but the boot still lifts at the same time.
+
+A real game could remember a brief request or break the step early to make a dodge feel quicker. When you see a boot slide, pause just before it happens. Was the ground wrong, did the support move, or did the character try to turn while the foot was still carrying weight? Each one calls for a different fix.

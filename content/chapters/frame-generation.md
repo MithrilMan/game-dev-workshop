@@ -1,17 +1,31 @@
-## More displayed frames than simulation updates
+## Two photographs and a missing moment
 
-Suppose two rendered frames show a car at different positions. A frame generator estimates an intermediate picture using evidence such as motion vectors and changes in the images. Displaying that picture between rendered frames can make the car’s travel appear smoother.
+Imagine taking two photographs of a ball. In the first it’s on the left of a ledge. In the second it’s farther to the right, at exactly the same height. Where was it halfway between the photographs?
 
-Follow the background uncovered behind the car and the speedometer drawn over it. Those regions require different treatment from the body of the car. A generated frame contains no new game simulation step. Measure responsiveness separately from displayed frame rate, especially when the underlying render rate is low.
+If it rolled along the stone at a steady speed, you could put it halfway across and be exactly right. But what if the first picture caught it just as it bounced off the ledge, and the second caught it when it landed again?
 
-## Halfway is a prediction
+Try the slider in the drawing. At the start and the end, the pictures agree perfectly. In the middle they disagree by the entire height of the bounce. The two photographs alone can’t settle the question.
 
-A car moves eighteen pixels between two consecutive rendered pictures. Under steady motion, an intermediate image halfway through the interval would show the car nine pixels farther along. The gold figure in the diagram uses this same assumption. In the road study, set Between frames to 50%. The left side averages pictures without moving their contents and shows two faint cars. The right side uses the known travel of an isolated car layer to position a single car. A practical generator must estimate correspondence from the inputs it receives.
+## Why you can’t just fade one picture into the other
 
-Estimating where pixels travel lets a generator bring corresponding details together. A rotating wheel is a harder case than the car door. Several nearly identical spokes can appear at the same locations after a turn, making the apparent motion ambiguous. A sparkle visible only between the two source pictures may leave no evidence in either one.
+Try First instant in the driving example. The two halves show the same car. Now choose Halfway. Count the cars on each side.
 
-## Count the intervals as well as the pictures
+On the left, each picture contributes half of its color at every spot on the screen. In the first picture the road was empty where the second car appears. Mix the two and you can see the road right through the car. You get two ghosts and neither is in the place you wanted.
 
-Imagine rendered pictures arriving at a steady sixty per second. They are about 16.7 milliseconds apart. Filling every gap with one evenly spaced extra image would give a display interval of about 8.3 milliseconds, assuming the system can sustain that schedule and the screen can show it.
+On the right, the example knows how far the car moved. If the car travelled eighteen pixels to the right, the halfway picture would put it nine pixels to the right of its starting point. Try taking Travel down to zero. Why do the two methods suddenly agree?
 
-The moment a steering input reaches the game still depends on input sampling, simulation, rendering and presentation. A method that needs both pictures to estimate the midpoint must also schedule their availability. Watch a smooth replay to judge motion, then drive the same corner yourself to judge response.
+## Where does the motion come from?
+
+Our example gets a considerable head start. It has the car and the road separately and knows exactly where to put the car. A frame generator working on a busy street has a harder job.
+
+The engine can supply motion vectors, little arrows that describe how points on a surface moved between views. A generator can also compare the images themselves to estimate how visible patterns travelled. That second technique is called optical flow. With a good estimate you can move corresponding details toward one another before combining the images.
+
+Look at the patch of road that comes into view behind the car. There’s no matching patch in the earlier picture because the car was in the way. Or think of a bright glint that appears only halfway through a turn. Like the bounce, it might leave no trace in either picture.
+
+## What does the frame counter tell you?
+
+At a steady 60 rendered frames a second, consecutive pictures are about 16.7 milliseconds apart. Fit one extra picture evenly into each gap and the screen can show a change about every 8.3 milliseconds, provided the whole system and the display can keep up.
+
+The important word there is “show.” To estimate the middle picture from both neighbours, the generator needs the later one available. The game has to schedule when those pictures reach the screen. Meanwhile it has its own schedule for reading the brake pedal, working out how the tyres respond and rendering the result.
+
+Try judging the same corner twice. Watch a replay and follow a fence post as it crosses the screen. Then drive the corner yourself and brake at the post. How smooth the fence looks and how quickly the car responds are both worth knowing. A single frame counter can’t answer both questions.

@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The view-angle exercise follows a partially visible bound and a clump of moving grass. A rear-view mirror explains why each view can require its own test.",
+      "reason": "Used a branch crossing the view before the trunk to motivate enclosing bounds. The six-plane explanation distinguishes the horizontal model from occlusion and other cameras.",
       "version": 1,
-      "fingerprint": "fd40f8224eb87130e5680e550cac4dbabe552b5570740c810c793069ee5fd2f7",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6554f6555b4412a518dd8008bfe8783c0006b2494cc5d6271f049c2707ae4cff",
+      "reviewed": "2026-12-31"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Opening the view wedge increases the included bounds from 12 to 18 of 20. Partly intersecting markers are retained along the edges, clarifying the conservative test.",
+      "reason": "At minimum angle the first two middle circles overlap the gold boundaries while both square centres remain outside. Both survive. The total rises from 12 to 18.",
       "version": 2,
-      "fingerprint": "9cc69cf4f3345d93995a04c4fdec2c48c8d76f32dc17c3048fde4bbd7787f983",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f454d6a53b2842acadbfdc76e99f79cb68fefaeebcab763afd23fafa08cd766b",
+      "reviewed": "2026-12-31"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Widening the view admits bounds that straddle a wedge edge. Checking the tower center separately explains why the example tests a circular extent.",
+      "reason": "Following the second column through the sweep shows outer bounds rejoining the bright set. Reversing restores the smaller count.",
       "version": 1,
-      "fingerprint": "7d8f4fbb9ee18c53d7ab89af5d9aadfe6bb5ace471545b7ff85f02a2807977ac",
-      "reviewed": "2026-12-27"
+      "fingerprint": "95788962fac8349ae8f384232b3ac008e7f41449031797c5c90cd36a8e56dffe",
+      "reviewed": "2026-12-31"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL describes all six frustum planes and the signed-distance test for a bounding sphere. Unity’s occlusion-culling overview separates ordinary frustum rejection from visibility behind another object.",
+      "reason": "LearnOpenGL gives the plane and sphere test. Unity distinguishes frustum rejection from occlusion. Epic discusses the work avoided by culling.",
       "version": 1,
-      "fingerprint": "a5f228ba5b882ff6874e499838f642d706feec3939805a902c9354cd90a140ec",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8d868fca59d90a7aff560ddd1e64303a4339d0c6016562494cd5f9bda75e0aa1",
+      "reviewed": "2026-12-31"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The camera and lit footprint distinguish a plan view of the frustum from a visibility test through foliage. Checked at 320 px on the ImageGen study.",
+      "reason": "The view wedge includes overlapping trees and leaves trees behind the camera dim.",
       "version": 1,
-      "fingerprint": "b07b76704c95e60658401ca95392efbe53758b6be16b48ca7547e1d039fa940d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8210d4ce94bdff5a71c3409cc25a44451d1283aa7e68b52d076e30df2a338fcd",
+      "reviewed": "2026-12-31"
     },
     "study": {
       "status": "verified",
-      "reason": "Yaw moves the highlighted candidates from one side of the eye to the other. The narrow cone keeps seven and the wide one 26 at default yaw. Overlapping edge bounds survive the two horizontal side tests.",
+      "reason": "Swinging yaw across its limits changes which side stays bright. The tower loop tests two signed distances with a 0.24 allowance, leaving rejected towers dim for inspection.",
       "version": 2,
       "fingerprint": "7d859f17097404bf3188705872dffc029a4955529637540959155c19c068b035",
-      "reviewed": "2026-12-29"
+      "reviewed": "2026-12-31"
     },
     "learning": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At zero yaw, widening from 28° to 94° expands the candidates from eight to 26. A bright bound can overlap a gold side line while its center lies outside.",
+      "reason": "The fixed-eye presets retain eight then 26 of 39 sites. Checked the question about why a centre-only test loses visible edges.",
       "version": 1,
-      "fingerprint": "3362e86477c8cacd5815a2008ddc9c922723dc0bd5218fb1fc6d783de009c43d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "684b2789ac57fdcac290e0569dd7fd473b48d1bdb5e996c158ad5e1c39380ae4",
+      "reviewed": "2026-12-31"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At the wider cone the count gives 26 of 39 bounds intersecting the side planes, describing bounds rather than individual pixels. Keyboard at 320 and 1440 px · Camera yaw -38° to 38°, Field of view 24° to 100°.",
+      "reason": "Read the count, square centres and bounds at narrow and enlarged sizes. Tested keyboard view angle and yaw, restored Studio offline and inspected the forest fallback.",
       "version": 1,
-      "fingerprint": "dde01f13d3cfc487f37440ddd67ad67acd2bc19dd93f37b1b4cfb2af4305907c",
-      "reviewed": "2026-12-30"
+      "fingerprint": "571e5770af585447cb4654c1cc0daf5f047d98562ec3cf235572eb03a4318377",
+      "reviewed": "2026-12-31"
     }
   }
 }

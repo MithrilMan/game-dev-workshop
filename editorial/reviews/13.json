@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "At a view cosine of one half the successive powers give one half, one quarter and one sixteenth. This explains the narrower rim and why an inward-facing change of slope can create a line inside the silhouette.",
+      "reason": "The painted equator demonstrates why the viewing direction matters. Checked the power calculation, the raised emblem counterexample and the distinction from a physical reflection.",
       "version": 1,
-      "fingerprint": "2254b644ca263171966fe5abaa4ae5de91a56c8d25bb72b10dd4dcecc79317e8",
-      "reviewed": "2026-12-29"
+      "fingerprint": "344a4bf8bc484edabbe6892af48f8956810781f409b7d22411955dc7261aca8f",
+      "reviewed": "2026-12-31"
     },
     "diagram": {
       "status": "verified",
-      "reason": "In section the center normal faces the viewer, while the top and bottom normals turn aside. Increasing the rim exponent narrows the cyan glow to the corresponding silhouette.",
+      "reason": "The central normal faces the viewer in section. The sideways normals correspond to the thin surviving rim as exponent increases.",
       "version": 2,
       "fingerprint": "75cd9c1f3aef3aec930e82344cc62f319ca09c53f274d2f69620984471f7a5e3",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving the exponent from 0.50 to 3.50 shrinks the bright area toward the perimeter. The sight lines stay still, separating the stylized falloff from a camera change.",
+      "reason": "Reversing the exponent broadens the cyan gradient without changing the three section arrows.",
       "version": 1,
       "fingerprint": "8b259d25a2b85ec94dd1094f2535fb95eb579883b60872227daaa6f3120eb683",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender’s Layer Weight node describes the facing response. Godot defines the view and normal vectors in view space, which is the common frame needed for the angular example.",
+      "reason": "Godot documents view-space VIEW and NORMAL. Blender describes Facing as a blend from frontal to grazing views.",
       "version": 1,
-      "fingerprint": "49e088d71758241c7642e30698d46c0f2bd70ffb468b1b6c50ea641d221980d3",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ddc3507f758cff9cbafcd11351b9ded4a0dd49a9bc877198c22068611d79963d",
+      "reviewed": "2026-12-31"
     },
     "artwork": {
       "status": "verified",
-      "reason": "A continuous cyan rim encloses a nearly dark center at phone width, making the viewing-angle cue legible.",
+      "reason": "The continuous cyan edge and unlit centre model the intended shield accent.",
       "version": 1,
-      "fingerprint": "51d8842ef3430b0200b67653f7294343d3e7c10e4875709fd78940aa96434bf4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5641d2cdb8ef28cce76d99bf1bd9f7d611a20ee589d3e3eaf280d5334c178a71",
+      "reviewed": "2026-12-31"
     },
     "engine": {
       "status": "verified",
-      "reason": "Higher Exponent narrowed the white mask inside the sample sphere, while the nearby faceted surfaces produced broken patches. With Rim strength at zero the cyan line disappeared from Scene and the mask survived.",
+      "reason": "Zero Rim strength removed cyan in Scene but left the isolated mask pixel-identical. The sphere shows a continuous contour while the architecture shows faceted patches.",
       "version": 2,
       "fingerprint": "4c8a924ec7077891453d601bd574ce5daaa4d7f7ff977fd54828f6b88bdf0eaa",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "practice": {
       "status": "verified",
-      "reason": "Raising the exponent shrinks a broad white grazing region to a thin ring in the isolated mask. The center stays black.",
+      "reason": "At fixed cutoff and strength, the broad white region narrows to a contour at exponent four. Feedback distinguishes mask width from emitted color.",
       "version": 1,
-      "fingerprint": "0be3b7739319b9d84df72d38d5657d93f793e9400e785af4a59cdcc4accb4164",
-      "reviewed": "2026-12-29"
+      "fingerprint": "6ad1db25cfb8aa8010173075623506e30f1c9ce68b6f9ab2a80fc7d2fcfbb63a",
+      "reviewed": "2026-12-31"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Exponent rose from 0.5 to 4 at fixed cutoff. The mask description locates the surviving rim near the contour. Keyboard at 320 and 1440 px · Exponent 0.25 to 8, Cutoff 0 to 0.95, Rim strength 0× to 4×.",
+      "reason": "Checked directional arrows and band on phone and enlarged, keyboard cutoff and strength, offline Studio settings and sphere illustration fallback.",
       "version": 1,
-      "fingerprint": "580ca7e4465d121f1524fa89da183233b65f0e93bd1d0f56bcc86bbf4df80556",
-      "reviewed": "2026-12-30"
+      "fingerprint": "bf695e8dd652035dfa0d4dd87dc771d27792b9b6c72aec30a422f44e6208bc54",
+      "reviewed": "2026-12-31"
     }
   }
 }

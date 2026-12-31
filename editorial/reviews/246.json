@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The seven-column count separates candidate lights from shader work. Transparent banners in a market then distinguish repeated layers from repeated lighting.",
+      "reason": "The visor gives a specific shading decision to trace. The chapter contrasts saving surface properties with calculating lit color now and explains the role of light lists.",
       "version": 1,
-      "fingerprint": "3c59b9030b41b3d8447540a5a373c845e069bbe51f02fc045bed0737f010a028",
-      "reviewed": "2026-12-29"
+      "fingerprint": "27944bc66f01868e5af7f1af60a83abab42ae35334ebc16470e14fbd593b733e",
+      "reviewed": "2026-12-31"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The active lamp markers are attached to individual objects. As lights enter the lists, their respective spheres brighten on the matching draws, making per-object shading traceable.",
+      "reason": "As each numbered lamp comes on, one more matching sphere is shaded. The three off states and final three draws keep their locations.",
       "version": 2,
       "fingerprint": "d00fbb67a54b113b35a9b3b8c71503df34ada0d6c9b9949b09faed098d87c610",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "sources": {
       "status": "verified",
-      "reason": "Rechecked the market example against the forward loop in LearnOpenGL and the light lists in Olsson et al. Epic covers draw submission and the choice of a forward path. Selecting nearby lights is separate from deciding when to shade the stall.",
+      "reason": "LearnOpenGL contrasts forward and deferred lighting. Epic covers draw submission. Olsson and coauthors explain assigning lights to groups for either path.",
       "version": 1,
-      "fingerprint": "8448032b7061beab594e00ab34ef8bd921c50b3465c03d418b1828d005982929",
-      "reviewed": "2026-12-30"
+      "fingerprint": "be66d117312934ae5d11a8018903e9321b0a135fa73e1ca8c0a022f3cfe8fbea",
+      "reviewed": "2026-12-31"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The three lights have clearly distinguishable red, cyan and gold contributions to the three overlapping helmets. Checked at 320 px on the ImageGen study.",
+      "reason": "The three lanterns reflect off the metal edges below, anchoring the question of when a shader combines colored contributions.",
       "version": 1,
-      "fingerprint": "b2f3a5f806a70d3929a3020c08af11d6f179095f6ce9a735b10e18637fa97951",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3bb8f4b2b08ead257a038a56e494e2efa26bb2169cba54f395aed7aae6780a9e",
+      "reviewed": "2026-12-31"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Stepping through the lamp count lights one additional sphere per assignment. One lamp per object keeps the example focused on when shading occurs.",
+      "reason": "Checked zero through three lamp assignments using the discrete thresholds. Turning them off removed the colored response without changing the layout.",
       "version": 1,
       "fingerprint": "0d0a49afbb0440a69da1d8fc73daa708ad9db9f7ef9dacb43dd3ad9fdfad1d71",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "study": {
       "status": "verified",
-      "reason": "One to eight lights increase the displayed possibilities from seven to 56 and tint different columns. Changing column spacing preserves 35 candidates at five lights even as illumination changes. This is a geometric count before culling.",
+      "reason": "At fixed lamp count spreading the columns changes which surfaces pick up warm and cool highlights. Three.js point lights illuminate real meshes, while the readout counts columns times lights.",
       "version": 2,
       "fingerprint": "ec78b7c17552b4ae2227c5ce5ed631ebe851d71c33ec39ce830519414fcb26be",
-      "reviewed": "2026-12-29"
+      "reviewed": "2026-12-31"
     },
     "practice": {
       "status": "verified",
-      "reason": "With the same seven columns, six lights tint the end columns that receive little light from the single central lamp. The count of 42 is a pairing estimate.",
+      "reason": "The stationary seven columns produced 7 then 42 candidate pairs. The check distinguishes that product from the number of draws.",
       "version": 1,
-      "fingerprint": "f1c42eb60d19a44389a807f6b45b7b572500951a7a6457535d11fc7603812cfd",
-      "reviewed": "2026-12-29"
+      "fingerprint": "936c2afd0f5ba7d727c8f6db7152fdc1bf88186c801c91fff8413f62e1d65ca5",
+      "reviewed": "2026-12-31"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The light count rises to six against seven fixed columns. The output gives all 42 candidate pairs. Keyboard at 320 and 1440 px · Lights 1 to 8, Object spread 0% to 100%.",
+      "reason": "Checked the count and light markers at phone width, keyboard lamp count and spread, enlarged diagram, offline Studio reopening and helmet fallback.",
       "version": 1,
-      "fingerprint": "612fd1faa7fe2ea708df20cd4a533b48cf55b0b5ae429f6b5ca619929655b065",
-      "reviewed": "2026-12-30"
+      "fingerprint": "674acece24851068c3ab7280902c88576eea214a33f10ddab0f3e9143b395891",
+      "reviewed": "2026-12-31"
     }
   }
 }

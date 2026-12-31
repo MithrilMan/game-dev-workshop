@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The temple survey is identified as fixed memory. The Effect lab patrol test instead accumulates exploration and keeps live unit information separate from known terrain.",
+      "reason": "The inked bridge and patrol counter introduce memory, the two maps isolate it, and the final crossing tests the decision to disclose a distant change.",
       "version": 1,
-      "fingerprint": "f80826594a89e45a15adab9fc7fb07ad567f1c28a8fa995218345946a0d0ed56",
-      "reviewed": "2026-12-29"
+      "fingerprint": "20b864f1b4106278d4c2c07254275935f5a06c27aca4e338cb03def1f4a16ee7",
+      "reviewed": "2026-12-31"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The same path passes through full color and dim memory. The unknown area is visibly separate on a narrow phone. ImageGen attribution is present.",
+      "reason": "The clearing, gray trail and unexplored margin around the knight correspond to the three knowledge states.",
       "version": 1,
-      "fingerprint": "af198c0f7d77f62b430f5e5d1b86cda5fad64bf57eb374e4d39b924a50397d2d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0f2f10f67e444c13d639d814b827197f521f8870eda129e0df6702ca02f5f419",
+      "reviewed": "2026-12-31"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The patrol is visible at twelve cells, lost at four and recovered at seven while the explored area persists. Keyboard movement and observer controls work at phone and desktop widths.",
+      "reason": "The Effect lab hid the patrol at four cells and revealed it again at seven. Removing the second observer brought visible area back to 148 cells while 731 explored cells remained.",
       "version": 1,
-      "fingerprint": "4f50bf8c0c7c012623d1114b8f85214f37685f4ad349cb250a6305ab24dea709",
-      "reviewed": "2026-12-27"
+      "fingerprint": "90de4a5915fe1c3d62f91f384461259740e72ebb2eb82d1acd7a467c65ce20d3",
+      "reviewed": "2026-12-31"
     },
     "sources": {
       "status": "verified",
-      "reason": "Keesing describes separate explored and current fog masks. OpenRA’s shroud traits provide unit visibility context. The fixed temple survey and accumulating tile set implement different memory rules.",
+      "reason": "Keesing describes explored and current textures, Red Blob Games covers obstruction and OpenRA distinguishes revealing shroud and unit visibility.",
       "version": 1,
-      "fingerprint": "3f037c1de8799070f5f165bfa44e3f39dc34da94c25a87bdd9b6e8709a6c5c27",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a3a93c7b78feec40bd8db1455182f72ce4ced28b30da5daf235541b206b89788",
+      "reviewed": "2026-12-31"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Reducing radius from six meters to one placed the previous survey center outside current range. The canvas description explicitly distinguishes remembered, visible and unexplored ground. Keyboard at 320 and 1440 px · Scout position -5 m to 5 m, Sight radius 1 m to 14 m, Eye height 0.35 m to 7 m.",
+      "reason": "Checked the patrol status labels and counts, map symbols in enlarged and narrow views, keyboard steps, offline restoration and knight fallback.",
       "version": 1,
-      "fingerprint": "63d5af38005462b41291bf8aad6422e7611b7b86b198bd10acd558f5d522c0d1",
-      "reviewed": "2026-12-30"
+      "fingerprint": "734e5ba945b3d11f8171fd49a449672f08e47e90ce384b946d36c9f9558f0c90",
+      "reviewed": "2026-12-31"
     },
     "engine": {
       "status": "verified",
-      "reason": "At a 1 m radius, the white footprint shrinks around the scout while the larger gray survey remains fixed. Moving across the courtyard shifts current sight but does not accumulate history. The blue temple uses one remembered visit.",
+      "reason": "The white footprint narrowed around the scout against a fixed survey. The height-map lookup treats overhead masonry as solid. The separate map retained additional explored tiles after removal of an observer.",
       "version": 2,
       "fingerprint": "bc00de3b75b6ceed8217640d7db12fa38e2d878391f85e2cda15ab13940686fc",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "evolution": {
       "status": "verified",
@@ -60,10 +60,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At a fixed scout position and eye height the white sight region contracts from 6 m to 1 m and exposes gray remembered ground. Only a predefined earlier survey supplies memory.",
+      "reason": "With the scout fixed, shrinking the radius from 6 m to 1 m reveals the gray survey. Both answers explain why only that footprint persists.",
       "version": 1,
-      "fingerprint": "5ab14fedf9a27d5d1905b06cfcce8aefaa5af593501981690221b15595f11be9",
-      "reviewed": "2026-12-29"
+      "fingerprint": "b1e12d48a2da3559373b02448fe2abc9d13b5209e69562ee23b87f734582916e",
+      "reviewed": "2026-12-31"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "A single step hides the patrol on both grids. The second removes the bridge on the sight-only map but leaves its striped tile gray on the explored map.",
+      "version": 2,
+      "fingerprint": "0268e2ba953543a2f8c5ca967b97700bdf91b9c780811233b622ee68d4155f43",
+      "reviewed": "2026-12-31"
     }
   }
 }

@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A leaning pine separates per-instance changes from shared mesh edits. A forest viewed from two distances distinguishes submission cost, culling and overdraw.",
+      "reason": "The pine placement list explains shared shape and per-tree variation before comparing a single drawn mesh with the two live batches.",
       "version": 1,
-      "fingerprint": "8b8441ee90dcb739e0ebd9ae775d09d4f9c6fcf9ae4113511757c569d38c5106",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5fb675c4c6355074d179a3d9ed3b0b85a5510dbecf436a3f42bcb8150605eaaf",
+      "reviewed": "2026-12-31"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The mesh count stays at one as the instance count reaches fifteen. Different tint and scale preserve the tiered branch shape of the source tree.",
+      "reason": "One through fifteen placements retain the same three tiers at different sizes while the stored mesh count stays one.",
       "version": 2,
       "fingerprint": "bbc9e2ff8833604ede24732f9acb11035cfa152d277fc99ae35983d5692b5703",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing the pool fills additional sites. The readout separates tree population from the two instanced parts, which stay constant as the view rotates.",
+      "reason": "The tree-count slider fills fixed slots and reverses down to one tree. The reference stays unchanged.",
       "version": 1,
       "fingerprint": "2d995233621f1498c202c2dd9cde74f062ad0227c531e94e186c8c74baa4abf4",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "sources": {
       "status": "verified",
-      "reason": "Foliage Mode still documents grouped static mesh instances and cluster culling, including abrupt disappearance at the distance limit. Read the Draw Calls section of Epic’s rendering guidelines and checked the separate grass and SpeedTree material for the plant geometry context.",
+      "reason": "Epic covers static mesh instancing, grouping and draw calls. The two GPU Gems chapters give vegetation examples. Counts come from the island itself.",
       "version": 1,
-      "fingerprint": "5c3f39cca2959d2193555765de19e6f7444f19d2947487a2ee5ecdf83bcf0539",
-      "reviewed": "2026-12-30"
+      "fingerprint": "9ffca64e45bf85e576ff176455e23f8762817db8aec8191cf47d07fc1dfea745",
+      "reviewed": "2026-12-31"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The repeated tiered crowns remain recognizable at several sizes in the 320 px image, illustrating a shared silhouette without claiming a draw-call count.",
+      "reason": "Foreground branches have the same silhouette as the pines below. The bent trunk makes repetition easy to imagine at close range.",
       "version": 1,
-      "fingerprint": "c75e7976999fbbda4b72821dda6bd1b89f012f60cd367e7360fd94e473f385a3",
-      "reviewed": "2026-12-27"
+      "fingerprint": "214eeaff6bb5fdc19695bfe2856bfbac97105cddb1c71293e033f115d9f14cf8",
+      "reviewed": "2026-12-31"
     },
     "study": {
       "status": "verified",
-      "reason": "Five and 306 accepted trees at the candidate limits still use two batches, one for trunks and one for crowns. Turning the island reveals the depth of the forest. Counts are not measured frame times.",
+      "reason": "Confirmed separate trunk and cone InstancedMesh groups. Orbit exposes the hill behind the trees. The limits yielded 5 and 306 accepted positions, both with two groups.",
       "version": 2,
       "fingerprint": "914a8fc40950b878d9b21f0b5079597ab6fe2ebc8a2762d59757d126681ae3e1",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "learning": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "Tree population rose from 21 to 306 in the same island view while trunks and crowns stayed in two batches. The question separates draw submission from per-instance vertex work.",
+      "reason": "The presets at 25 degrees gave 21 and 306 trees with two batches. Both answers separate repeated vertex work from storage.",
       "version": 1,
-      "fingerprint": "d507eef3ad2f4eb2a903c3865f9f5042815881f70fb5d1e94d6ae1b0fb20064a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "201b832bf852bdbd4fcba9f3147031f557314314daeb6ebddfbd799541239d0b",
+      "reviewed": "2026-12-31"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The higher population reports 306 trees but only two batches, identified as trunks and crowns. Keyboard at 320 and 1440 px · Tree candidates 5 to 360, View angle -180° to 180°.",
+      "reason": "Verified narrow count labels, keyboard orbit, enlarged plate, scene restoration offline and unavailable controls over the forest still.",
       "version": 1,
-      "fingerprint": "9e22160078a9a1479b8969bd450f4dc5db4039eb59b223fc6d78bc6dd9f5ad90",
-      "reviewed": "2026-12-30"
+      "fingerprint": "2460e5977b5d8b35e54142dff914aeded99dd046a8db3f79a018dd5cf8175675",
+      "reviewed": "2026-12-31"
     }
   }
 }

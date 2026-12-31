@@ -20,13 +20,11 @@ import {
   soft,
   box,
   tree,
-  actor,
   hill,
   lamp,
   solid,
   sphere,
   tiles,
-  floor,
   V,
   C,
   G,
@@ -40,16 +38,6 @@ import {
   hue,
   type Plates,
 } from './ink'
-const nodes = (list: string[]) =>
-  loop(list.length, (i) =>
-    group(
-      41 + 79 * i,
-      75,
-      rect(-33, -23, 66, 46, i === 2 ? V : D, 6) +
-        text(0, 4, list[i], i === 2 ? B : W, 10) +
-        (i === 2 ? '' : arrow(34, 0, 45, 0, C)),
-    ),
-  )
 // Encode the direction of the sphere normal in RGB at each sample.
 const normalMap = (x: number, y: number, r: number) =>
   dot(x, y, r, V) +
@@ -698,19 +686,30 @@ export const rendering: Plates = {
     25,
   ),
   266: pic(
-    'Spatial input',
-    'Temporal variant',
-    'Imagine smoke changing shape. Raise the reactive mask so the temporal blend relies less on amber history and more on the current cyan frame. The example weights are illustrative. A spatial upscaler uses only the current frame.',
-    (b, p) =>
-      b
-        ? nodes(['History', 'Blend', 'Resolve']) +
-          text(120, 16, 'Old / current contribution', W, 10) +
-          rect(42, 23, 156, 14, C, 0) +
-          rect(42, 23, 125 * (1 - p), 14, O, 0) +
-          rect(87, 110, 66, 17, O) +
-          text(120, 122, 'Reactive', B, 10) +
-          arrow(119, 109, 119, 99)
-        : nodes(['Color', 'Upscale', 'Sharpen']),
+    'Smoke crossing a wall',
+    'One possible temporal blend',
+    'The puff moved right. Watch the brick it left behind. As you raise the reactive mask, the old puff fades from the result. The percentages illustrate the blend here, not settings inside an AMD upscaler.',
+    (result, p) => {
+      const wall = (y: number, old: number, now: number) =>
+        rect(10, y, 220, 43, '#251d22', 0) +
+        grid(5, 3, (x, j) => rect(12 + x * 43 + (j % 2) * 6, y + 2 + j * 14, 40, 11, '#995348', 1)) +
+        alpha(old, puff(59, y + 22)) +
+        alpha(now, puff(174, y + 22))
+      const puff = (x: number, y: number) =>
+        dot(x - 11, y + 3, 14, '#bbffee') + dot(x + 10, y + 3, 12, '#bbffee') + dot(x, y - 4, 17, '#bbffee')
+      const old = 0.8 * (1 - p)
+      return result
+        ? text(120, 20, 'Result', W, 13) +
+            wall(32, old, 1 - old) +
+            rect(20, 88, 200, 12, C, 0) +
+            rect(20, 88, 200 * old, 12, O, 0) +
+            text(62, 121, Math.round(100 * old) + '% old', O, 12) +
+            text(169, 121, Math.round(100 * (1 - old)) + '% current', C, 12)
+        : text(120, 16, 'Earlier frame', O, 12) +
+            wall(22, 1, 0) +
+            text(120, 84, 'Current frame', C, 12) +
+            wall(90, 0, 1)
+    },
     'Reactive mask',
   ),
   267: pic(
@@ -830,7 +829,7 @@ export const rendering: Plates = {
   275: pic(
     'All candidates',
     'Intersecting bounds',
-    'Widen the camera cone. A tower stays in the list as long as part of its circular bound intersects the view. A center-only test would discard some towers too soon.',
+    'Start with the narrowest view. In the first column, find the two circles nearest the middle. Their centers lie outside the gold lines. Why are both still bright on the right?',
     (b, p) => {
       const slope = 0.17 + p * 0.43
       let count = 0
@@ -954,15 +953,27 @@ export const rendering: Plates = {
     (p) => 10 * fullRateWidth(p) + '%',
   ),
   280: pic(
-    'Two rendered frames',
-    'Synthetic frame',
-    'Choose a time between two rendered poses. The gold figure estimates a position assuming steady motion. No new game update or input sample is added between the violet poses.',
-    (b, p) =>
-      floor +
-      alpha(b ? 0.5 : 1, actor(36, 110, 1.23, V) + actor(204, 110, 1.23, V)) +
-      arrow(36, 20, 204, 20, C) +
-      (b ? actor(36 + 168 * p, 110, 1.23, O) + dot(36 + 168 * p, 20, 5, O) : ''),
+    'Straight-line estimate',
+    'If the ball bounced up',
+    'The red rings mark the positions in the two pictures we have. Where should the gold ball go between them? Both paths fit the same endpoints. The arc is one possible motion we could have missed.',
+    (arc, p) => {
+      const x = (t: number) => 30 + 180 * t
+      const y = (t: number) => 96 - (arc ? 252 * t * (1 - t) : 0)
+      return (
+        rect(0, 0, 240, 140, '#101828') +
+        line(6, 110, 234, 110, S, 2) +
+        loop(31, (i) => dot(x(i / 30), y(i / 30), 1.35, W)) +
+        dot(30, 96, 13, '#ff7388', 3) +
+        dot(210, 96, 13, '#ff7388', 3) +
+        text(30, 129, 'Start', W, 11) +
+        text(210, 129, 'End', W, 11) +
+        sphere(x(p), y(p), 10, O) +
+        text(120, 14, arc ? 'Possible flight' : 'Even motion', W, 11)
+      )
+    },
     'Time between frames',
+    (p) => Math.round(p * 100) + '%',
+    50,
   ),
   281: pic(
     'Uniform clusters',

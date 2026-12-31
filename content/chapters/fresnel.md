@@ -1,17 +1,33 @@
-## Look down into the pond, then across it
+## Two views in one place
 
-Near your feet the bottom of a calm pond may be easy to see. Farther away the same water reflects the sky strongly enough to hide the bottom. The angle between the view and the local surface normal changes across the image, changing the fraction of light reflected at the interface.
+Pick a pebble in the foreground. Some of the light reaching you has bounced off that pebble and travelled up through the water into the air. Some has come from above the lake and bounced off the surface instead. At the place where you’re looking, those two contributions overlap.
 
-Tilt a small patch with a ripple and its reflection changes even if the viewer stays still. The strength near a head-on view depends on the materials meeting at the interface. A decorative rim based on viewing angle borrows this behavior but can use quite different colors and intensity.
+You can try a version of this with a phone beside a window. Tilt the glass slowly. There’s an angle where the room behind you becomes surprisingly easy to see over the text on the screen. With the lake, you get a whole range of viewing angles in a single picture.
 
-## Measure the angle from the normal
+Depth matters too. On the far side the bottom could be many metres down. To see what angle alone does, imagine a shallow pool with the same pebbles and the same depth all the way across.
 
-Picture an arrow pointing straight up from the pond. A ray arriving vertically makes a zero-degree angle with that arrow when measured back towards the source. A path almost parallel to the water approaches ninety degrees. Increase Incidence angle and compare the weight of the path returning into air with the one crossing into the water.
+## Which angle do we measure?
 
-The drawing illustrates the rising reflected share using a simplified curve. It is not a measurement of a particular pond. Looking straight at an ordinary air-to-water boundary still gives a small reflection, even though the view below can dominate. A different pair of materials can start at a different value.
+Imagine a pencil standing upright on the water. It points straight out of the surface, in the direction a graphics programmer calls the normal. If you look down along the pencil, your viewing angle from that normal is zero. Lower your head toward the surface and the angle approaches ninety degrees.
 
-## Why a stronger reflection can look darker
+The drawing follows light coming from air toward water. Start at zero. The reflected ray goes straight back along the incoming path. The other ray continues into the water. Tilt the incoming ray toward the surface and watch how much of the light takes each route.
 
-Stretch a black cloth above part of the pond. A patch reflecting the cloth can become darker at a grazing angle even while a greater fraction of light is reflected. Very little arrives from that dark direction. A neighboring patch reflecting a bright cloud can appear dazzling under the same surface rule.
+## A small reflection can be easy to miss
 
-Roughen the water with small waves. The reflected cloud breaks into pieces as each patch presents a different local orientation. Fresnel behavior determines the share returned at a given interface angle. The distribution of surface orientations helps determine where the returning light spreads. Both decisions shape the appearance of the pond.
+At a clean air to water boundary, roughly two percent of the light reflects at a head-on angle. That’s enough to see a bright cloud reflected over a dark patch of lake bottom. It can be almost impossible to spot a dim reflection over pale, sunlit stones.
+
+The starting fraction depends on the two materials. One property that helps describe how light travels through a transparent material is its refractive index. For this example we take air to be about 1, water 1.33 and a typical glass 1.50. Changing from water to that glass roughly doubles the head-on reflection, from two percent to four.
+
+## Why use a ball to study a lake?
+
+Look at the blue sphere in the live example. The middle faces you squarely. Toward the outline the surface turns away until you’re looking almost along it. You can compare the angles without moving the camera.
+
+Try Water and Glass in Isolate. This view shows the fraction reflected, with lighter shades for larger fractions. Look at the middle first. The difference is small. Near the edge both materials reflect a much larger share. Switch to Compare. The left side uses the head-on fraction everywhere. The right lets it vary over the curve.
+
+The sphere stands in for a single surface. The example uses a shortcut called Schlick’s approximation to estimate the change with angle. It mixes a simple sky with blue light from below. It doesn’t trace light all the way through a glass ball.
+
+## Can a stronger reflection make the edge darker?
+
+Bring Sky brightness down to zero and keep some light coming from below. Look at the rim in Scene, then check it again in Isolate. The rim still reflects the largest fraction. It now reflects a black sky, and very little of the blue from below makes it through there.
+
+Next time a dark shape crosses the reflection on a lake, look up. There might be a stand of trees on the bank doing exactly what that black sky did.

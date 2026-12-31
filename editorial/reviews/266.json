@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The wall and smoke can share inadequate motion data. The exhaust example identifies exactly which stale contribution the illustrative mask reduces.",
+      "reason": "The brick wall example connects missing smoke motion with stale color and separates upscaling, source width and generated pictures.",
       "version": 1,
-      "fingerprint": "608387a9d380671c079c41fe94cfee3a1cdd3d1d1ed46c74243ee1f125d7b8b1",
-      "reviewed": "2026-12-29"
+      "fingerprint": "79eb2a7ceb552fbd452510ac2b83c0d272fc475539bacb64b7ea415998006c8e",
+      "reviewed": "2026-12-31"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The single-frame branch has no path for previous data. On the temporal side the amber share of the blend shrinks as the cyan current sample gains influence.",
+      "reason": "The earlier puff on the left fades as the puff on the right solidifies. At full mask the old brick is visible. The example weights are explicitly illustrative.",
       "version": 2,
-      "fingerprint": "a66f9790c3e90e1baedc51c1b91a144cb2a1f58ee91aa811f6395d95ede4d553",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8a1a588b4901b16a99f32920a7998c35add18852fa0c5609b8e4315edcbb7abe",
+      "reviewed": "2026-12-31"
     },
     "sources": {
       "status": "verified",
-      "reason": "AMD’s FSR 2 Reactive mask entry names particles lacking suitable depth or motion data. The FSR Upscaling overview places this input within the broader family.",
+      "reason": "AMD’s FSR 2 documentation names particles without usable depth or motion vectors for reactivity. The family overview and Epic distinguish temporal inputs and upscaling.",
       "version": 1,
-      "fingerprint": "4a4a14d5323cc4eb65e1e1cce5ddb78a20224270d051da22060d749125e53ea7",
-      "reviewed": "2026-12-29"
+      "fingerprint": "79fcf3d8f5f477cc0f5eb84cc9966e36136a93c44e72ff49fbe05223fb141eba",
+      "reviewed": "2026-12-31"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The wall joints remain visible through the translucent green cloud, making the competing history cues clear. Checked at 320 px on the ImageGen study.",
+      "reason": "The green smoke changes independently of a visible brick pattern behind it, matching the motion-vector problem.",
       "version": 1,
-      "fingerprint": "8a078fde55fd90e6989d6fb40345746f421dbf92b9b43b8f95d07109fb96c2df",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e425464205f1b4f006d17f52f3273c282bf9c65bebfad9f31efb18867ad3f120",
+      "reviewed": "2026-12-31"
     },
     "interaction": {
       "status": "verified",
-      "reason": "A stronger reactive mask trades retained history for current color. The unchanged spatial path and illustrative blend weights clarify which method can use that control.",
+      "reason": "From zero to full mask the old share drops from 80% to zero while both source frames stay fixed. Reversing restores a second puff.",
       "version": 1,
-      "fingerprint": "4016c9341aaaa0f3c7527a7a0727451ac32d7c520c2a233039a0ac79117eb7ac",
-      "reviewed": "2026-12-27"
+      "fingerprint": "35006f0988b5b31c7e788285d666365937c78e853f93c196a60487cce644fa9e",
+      "reviewed": "2026-12-31"
     },
     "study": {
       "status": "verified",
-      "reason": "Low source width turns exhaust into coarse blue squares. The mask at zero retains the earlier glow in both views. Maximum response favors the centered plume on the right without shifting the car. This isolates a temporal FSR input.",
+      "reason": "At low width both road samples became blocky. Raising the reactive weight suppressed the old exhaust only on the right. The shader mixes known plumes without an AMD runtime.",
       "version": 2,
       "fingerprint": "0b31de1bc0912c1cf7a76b1ec93f02a1bdc7748556a8e89d9232803448ea930e",
-      "reviewed": "2026-12-29"
+      "reviewed": "2026-12-31"
     },
     "practice": {
       "status": "verified",
-      "reason": "At the same width, maximum reactivity removes the old cyan patch from the right and concentrates the plume under the bumper. The left retains the old position.",
+      "reason": "At 100 source pixels the reference retains the cyan patch. The reactive panel moves the emphasis to the current plume without shifting the car. Feedback explains preserving useful history elsewhere.",
       "version": 1,
-      "fingerprint": "d0951b524fd7c64cfef3e5b75f68c7c99ac62700141dcf6d0c7944d4c73fe8ef",
-      "reviewed": "2026-12-29"
+      "fingerprint": "19f4b9c89e837c5b816c23af5843958a6c12ba22625435f34ae8886f4dff4ff4",
+      "reviewed": "2026-12-31"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The exhaust comparison identifies retained history on the left and complete rejection in plume cores on the right. Keyboard at 320 and 1440 px · Source width 24 to 150, Reactive mask 0% to 100%.",
+      "reason": "Checked numerical shares, labels and exhaust comparison at phone width, keyboard control, enlarged plate, offline settings and wall fallback.",
       "version": 1,
-      "fingerprint": "6f69f575bbbf60449eb4514a8b1275f3e601eb3a4eb04fc124ee150db24ead38",
-      "reviewed": "2026-12-30"
+      "fingerprint": "5f18ddd0e10882b216db8894de6ba42ccfb86f2938a41598dbb04a584c93eda0",
+      "reviewed": "2026-12-31"
     }
   }
 }

@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The returning tread hides drift at the endpoints. The chapter distinguishes support locking from selecting a turn and explains why a brief request can be missed.",
+      "reason": "A curb requires separate contacts. Verified the sole offset, contact normal and the distinction between choosing a turn and releasing the anchor.",
       "version": 1,
-      "fingerprint": "d6bff69eb2f787adc0d261e2e68436c047f87cd74e052d214adec9e4a2cff86c",
-      "reviewed": "2026-12-30"
+      "fingerprint": "429ea7758f935f6e6658d3f22a725e1249e306bc540b331df5f1f95c79cea2ca",
+      "reviewed": "2026-12-31"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both feet begin on level ground. Raising the step puts the uncorrected pink sole below its top, while the cyan sole reaches the level located by the gold probe.",
+      "reason": "With the step raised the gold probe ends on the upper surface. The cyan foot clears the stair by folding the knee while the pink foot sinks below it.",
       "version": 2,
       "fingerprint": "119d35795a028a6b4f9d7a1d831a1037275ad9342d23d955d05d502b3df8ce82",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Two boots meet different stone treads. The contact along each sole and the height difference can both be traced at phone width.",
+      "reason": "The right boot is a step higher and its thick sole illustrates why an ankle target needs an offset.",
       "version": 1,
-      "fingerprint": "1de41975181b12b118618fd0cb2388b953825f826d8e0f671daa590ccb672004",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8fdda80665a256856a05a123bdc543b9dc77fc93327e19780cf0f4f057b61d98",
+      "reviewed": "2026-12-31"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic distinguishes Search Throttle Time from Blend Time. Moving Platforms carries a target in support space until liftoff. Checked the rebuilt references for both Foot Placement and Motion Matching.",
+      "reason": "Epic describes leg IK goals and the independent pose search throttle. The moving support example records the plant relative to the tread. Blender explains the joint chain.",
       "version": 1,
-      "fingerprint": "4e5571e3dc312e0c8ed00fe35cddf3c7b335b75758edef326964044281466e0a",
-      "reviewed": "2026-12-30"
+      "fingerprint": "a53dfe50f8b28c184c6c83758370d484e4fc4292f5db0307f471c81ecfb8d336",
+      "reviewed": "2026-12-31"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Tick 6 showed 12 cm world-anchor slip and zero relative slip. The stationary control removed the difference. Only the every-tick search caught the short request at ticks 1–4.",
+      "reason": "At tick 6 anchor A slipped 12 cm relative to the moving step. B held at zero, and stopping the tread removed the difference. Only the frequent search caught ticks 1–4.",
       "version": 1,
       "fingerprint": "527e746974b2b284c62a870f90d0042ab1715b58776e8e804f4abd7029cce016",
-      "reviewed": "2026-12-30"
+      "reviewed": "2026-12-31"
     },
     "study": {
       "status": "verified",
-      "reason": "The dotted baseline stays level as the tread rises from 0 to 62 cm and the right knee folds. At 38 cm elevation each slope endpoint turns the sole and its perpendicular arrow together. The foot remains in stance.",
+      "reason": "Raising the surface to 62 cm bends the right leg while the left stays planted. Slope turns the boot and normal as a unit. The live pose takes a prescribed target, with no terrain query.",
       "version": 2,
       "fingerprint": "e244b5238461c2bd4c70b3eee0859237b0fb425749c8b5dbe655c501d310e973",
-      "reviewed": "2026-12-29"
+      "reviewed": "2026-12-31"
     },
     "practice": {
       "status": "verified",
-      "reason": "The original stance still changes the sole normal between −24 and +24 degrees with the height fixed at 42 cm. The new step isolates a different failure with both soles level.",
+      "reason": "Both presets hold the step at 42 cm. The sole and its normal turn from −24 to +24 degrees in tandem. Both answers address orientation versus height.",
       "version": 1,
-      "fingerprint": "f2d22629846fd6a6f0e76d005a0a5184dcfce7c848d759d3fbe77deed818c2c4",
-      "reviewed": "2026-12-30"
+      "fingerprint": "5bdadf8058e613c589b1732ca8b360b225c9f12bfac4060b54e70f095a75c846",
+      "reviewed": "2026-12-31"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Shape markers and a 19-row table followed keyboard steps. The saved free swing with a brief request reopened and reset in offline Studio, both themes, 320 and 1440 px, with and without WebGL.",
+      "reason": "Checked narrow and enlarged step, keyboard height and slope, jump controls and secondary exercise options, plus restored offline pose and boot fallback.",
       "version": 1,
-      "fingerprint": "1bac5633aad01a15b3ab11b3ecb66f644a31308ea3193ceacccfd1e24ad66798",
-      "reviewed": "2026-12-30"
+      "fingerprint": "01f31642843263a2ec4484bd57b05416fc4b93c3fc01021972931c54bbeba3f1",
+      "reviewed": "2026-12-31"
     }
   }
 }

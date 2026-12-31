@@ -1,19 +1,31 @@
-## Shade the surface as you draw it
+## Follow the glint on one visor
 
-A triangle covers part of a market stall. The forward shader evaluates its cloth material and the relevant lanterns while processing the surface, then writes a lit color. A transparent awning can use a specialized shader and blend over the stall in a suitable drawing order.
+Pick a bright spot on the curved metal. To work out its color the game needs quite a few things. Which way does that patch of metal face? How polished is it? Where are the lanterns? And from where are you looking at the helmet?
 
-If a nearer wall is drawn later, much of that earlier shading may be wasted. Drawing opaque surfaces in a helpful order or using an early depth pass can reduce this cost. Light lists can also keep each stall from evaluating every lantern in the market.
+The game already has some of that information when it draws the helmet. Its model is made of triangles. As the graphics processor works out which parts of the screen a triangle covers, it can also work out the position and orientation of the surface at each of those places.
 
-## A lantern reflected in three materials
+A small program called a shader can now read the material, check the lights and calculate the color for that spot. The blue lamp might contribute a narrow, bright reflection. The red one might barely reach the same spot. Add their contributions and the visor has a lit color ready to put in the picture.
 
-Imagine the same lantern illuminating a painted stall, a polished helmet and a wet patch of canvas. The pigment on the stall scatters light broadly. The helmet needs a sharp reflection and the canvas may combine a dull base with a glossier surface layer. In a forward pass each shader can use the material information it has at hand to calculate that response immediately.
+## Why call it forward?
 
-Now place a sheet of tinted glass across the stall. With the opaque surfaces drawn first, a transparent pass can combine the reflection of the lantern on the glass with the stall already visible behind it. Several overlapping panes require care because changing the order of those combinations can change the final color.
+We’ve gone straight from drawing a piece of the helmet to shading it under the lights. Another perfectly reasonable approach would be to save the material properties and surface directions for the visible parts of the scene, then come back later and work out the lighting for the picture as a whole. That second approach is called deferred shading.
 
-## Two ways to make the alley expensive
+The two approaches can produce very similar pictures. The useful question is when the game needs the lights. In the drawing below, each lamp can reach just one sphere. Switch on a lamp. Find the arrow that tells you which sphere needs it, then follow that sphere into its draw on the other side.
 
-Try the seven columns first. Changing from one light to six raises the counter from seven to 42 possible pairs. Move Object spread. Some columns now catch different colors, yet the counter stays at 42 because it counts possibilities before any rejection. It cannot tell you the number of shader invocations.
+## What happens when the lights overlap?
 
-Now add ten lanterns above a single helmet. The same small piece of geometry now has many lighting contributions to evaluate. Next remove the extra lights and hang several transparent banners in front of one another. Each layer may need shading at the same screen location even with very few lamps.
+The live scene has seven columns. Choose One light and look for a bright patch on a column near the middle. Now choose Six lights. Some of those surfaces can catch several colors at once.
 
-Choosing a smaller set of nearby lights for each region helps with the first problem. Reducing unnecessary overlapping layers helps with the second. A forward renderer can use clustered light selection while still producing shaded color as it draws each material.
+Look underneath the scene. Seven columns and six lights give you 42 possible pairings. That number is easy to misread. Did the graphics processor draw the columns 42 times?
+
+It can draw a column and go through several lights inside the same shader. And plenty of the possible pairings might contribute nothing at all. Try moving Object spread while leaving the number of lights alone. A column can move out of the bright part of a lamp’s reach. The number of possible pairs hasn’t changed.
+
+That’s why the readout counts possibilities rather than drawing commands or time spent rendering. It also counts just the columns. You’re seeing actual lights on the ground around them too.
+
+## A whole street of lanterns
+
+Imagine taking the helmets outside into a night market. There might be hundreds of lamps along the street. Checking every lamp for every little patch of metal would be wasteful when most of them are several stalls away.
+
+One solution divides the view into small regions and prepares a list of lights that could reach each one. The shader looks up the list for the part of the visor it’s drawing. You’ll come across the term clustered shading for techniques that group work this way. The game can still calculate the lit color as it draws the helmet.
+
+Now hang a pane of tinted glass in front of the stall. The renderer can draw the helmets first, then shade the glass and blend its reflection with the picture behind it. Hang three panes in a row and you may have to shade all three in the right order. A shorter list of lamps helps with the lighting calculations, but you still have three layers to see through.

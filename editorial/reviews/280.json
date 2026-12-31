@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The diagram estimates a pose while the two road views contrast a crossfade with known motion. The 60 Hz example separates display cadence from steering response.",
+      "reason": "The ball shows ambiguous motion between observations. Checked the midpoint car and the 60 to 120 display example separately from the input schedule.",
       "version": 1,
-      "fingerprint": "4468a32c6db685348a4211a363fa7ef2c03377268a26a6286ccee2527912467e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "7da9e5b52d4668d037cdfdc125733027254f60e7c50a018f48c2810968bec271",
+      "reviewed": "2026-12-31"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Two violet positions anchor the interval. The amber reconstruction sits between them and moves to either endpoint, illustrating an intermediate view without another simulation update.",
+      "reason": "The two gold positions meet at both red rings but separate vertically at 50%. The arc is identified as a possibility, not a reconstruction from the endpoints.",
       "version": 2,
-      "fingerprint": "cede3f3be930d84b9dc11341878e6db2073e950602117cd2ee5dab74adc48a88",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9e0a45bab6220d8ed2cf1e508f8ce3e7a6db2e908a89dca664ce5840ecac2269",
+      "reviewed": "2026-12-31"
     },
     "sources": {
       "status": "verified",
-      "reason": "AMD describes interpolating intermediate images from consecutive sources. NVIDIA lists frame generation separately from Super Resolution, supporting the distinction between cadence and reconstruction.",
+      "reason": "AMD describes interpolation between consecutive rendered images. NVIDIA distinguishes generating frames from increasing output resolution.",
       "version": 1,
-      "fingerprint": "fb740a03975002611ba5912116902e79a2a3545a8a87d6286e21fc6033c76321",
-      "reviewed": "2026-12-29"
+      "fingerprint": "31331638ea14e4d8931834eef752ab4b47199bd3da8de28dd838e672c6b68c25",
+      "reviewed": "2026-12-31"
     },
     "artwork": {
       "status": "verified",
-      "reason": "A dotted arc and differently colored middle sample show a candidate pose. The two endpoints alone cannot establish that trajectory. Checked at 320 px on the ImageGen study.",
+      "reason": "The two positions and possible high arc match the ambiguity in the opening problem.",
       "version": 1,
-      "fingerprint": "b004b556a890181b9eb8e3b5f94cfa6f2b09bcb20d118379111f00cf75f35b79",
-      "reviewed": "2026-12-27"
+      "fingerprint": "bc3cbd0757112eb3a3e95502ee19f5784b353befa97dfa71f9ea84055a016dd7",
+      "reviewed": "2026-12-31"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The time control positions the estimate between two unchanged poses. The stated constant-motion assumption explains why this interpolation adds no input sample.",
+      "reason": "Scrubbing from start to finish makes the midpoint error grow then shrink back to zero with matching horizontal positions.",
       "version": 1,
-      "fingerprint": "ed2289a79fae7fbf795f0753b7f89a615ee6340788b29a660ce25f0df5760f62",
-      "reviewed": "2026-12-27"
+      "fingerprint": "dfda9cd2e3e0a2697d106f4189c54e66e792e9a2a09cf956b04f06100a4b9817",
+      "reviewed": "2026-12-31"
     },
     "study": {
       "status": "verified",
-      "reason": "The first and last poses coincide across panels, as does zero travel. Large travel makes the left double exposure obvious near the midpoint while the right holds one car. Interpolation uses a known layer displacement.",
+      "reason": "The shader mixes two complete road pictures on the left and positions the car at an interpolated location on the right. Zero travel removes the double image. No optical flow or additional simulation runs.",
       "version": 2,
       "fingerprint": "2acdbe0f04735848bbde6f18d3da645a81e46876642f14816ab3643a52591b00",
-      "reviewed": "2026-12-29"
+      "reviewed": "2026-12-31"
     },
     "practice": {
       "status": "verified",
-      "reason": "The initial poses agree. Halfway through the same long trip the blend shows two translucent cars and the right pane shows one centered car. This uses known motion.",
+      "reason": "At 90 travel the left half gains a second translucent car at the midpoint. The right shows a single centered car. The answer separates an image estimate from another input sample.",
       "version": 1,
-      "fingerprint": "df4cf7868a7aec1289d8fd6842a251dba26f29b2c7d0ddb81b0e5222f61c5bd7",
-      "reviewed": "2026-12-29"
+      "fingerprint": "33ef49ed4e3642905e5dab8817cf024772d9107c0b73488fa8b6de81c0e2aa91",
+      "reviewed": "2026-12-31"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At halfway the text identifies two faded poses versus one intermediate car at unchanged travel, with the layer motion supplied. Keyboard at 320 and 1440 px · Between frames 0% to 100%, Travel 0% to 100%.",
+      "reason": "Read the endpoint labels and percentage on the narrow page. Checked keyboard travel and reset, enlarged trajectories, offline Studio and illustration fallback.",
       "version": 1,
-      "fingerprint": "84740aa573f5affce447eaf993c4e4635989ff13ad1509dce6369b3beccb7f5e",
-      "reviewed": "2026-12-30"
+      "fingerprint": "1ae2bc4d8cda7df9acffc055fa90ff7fbc0ea96207f1b8183b477a351e14adae",
+      "reviewed": "2026-12-31"
     }
   }
 }

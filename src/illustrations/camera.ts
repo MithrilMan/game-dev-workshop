@@ -228,6 +228,42 @@ export const camera: Plates = {
       floor,
     'Impact position',
   ),
+  197: pic(
+    'Current sight only',
+    'With explored ground',
+    'Move the gold scout left, away from the bridge. Bright tiles are in sight. Gray tiles on the second map remember the route. Black tiles show no information. Watch the red patrol and the bridge separately.',
+    (memory, p) => {
+      const scout = 5 - Math.round(4 * p)
+      const sight = (x: number, y: number) => (x - scout) ** 2 + (y - 2) ** 2 <= 5
+      const patrol = sight(7, 2)
+      return (
+        rect(0, 0, 240, 140, '#111724') +
+        grid(9, 5, (i, j) => {
+          const x = 12 + i * 24,
+            y = 6 + j * 22
+          const live = sight(i, j)
+          const seen = (i - Math.max(1, Math.min(5, i))) ** 2 + (j - 2) ** 2 <= 5
+          if (!live && !(memory && seen)) return rect(x, y, 23, 21, '#03050a')
+          const bridge = i === 6 && j === 2
+          return (
+            rect(x, y, 23, 21, live ? (i === 6 ? '#26749a' : '#398671') : i === 6 ? '#293240' : '#474958') +
+            (bridge
+              ? rect(x, y + 3, 23, 15, live ? '#ffe9b8' : '#afb0ba', 0) +
+                loop(4, (n) => line(x + 4 + n * 5, y + 3, x + 4 + n * 5, y + 18, D, 1.3))
+              : '') +
+            (i === scout && j === 2 ? dot(x + 11, y + 10, 9, D) + dot(x + 11, y + 10, 6, O) : '') +
+            (i === 7 && j === 2 && live
+              ? rect(x + 3, y + 2, 17, 17, D) + rect(x + 5, y + 4, 13, 13, '#ff6576', 1)
+              : '')
+          )
+        }) +
+        text(120, 131, patrol ? 'Patrol in sight' : 'Patrol out of sight', W, 12)
+      )
+    },
+    'Steps back',
+    (p) => Math.round(4 * p) + ' of 4',
+    50,
+  ),
   198: pic(
     'Open sight line',
     'Wall height test',

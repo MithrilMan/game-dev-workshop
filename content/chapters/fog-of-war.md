@@ -1,19 +1,39 @@
-## A map remembers. An army has to look again.
+## What should stay on the map?
 
-A scout discovers a bridge and a hostile patrol. You send the scout home. The bridge remains on your map. Do the soldiers stay there too? That is a game design decision, and the answer changes whether scouting is a one-time chore or a continuing source of tactical information.
+Imagine drawing a map by hand as your scout travels. When she reaches the river, you ink in the bridge. You might put a red counter on the far bank for the patrol. A minute later the scout has gone and you’re looking at that counter. Does it mean “there are soldiers here” or “there were soldiers here a minute ago”?
 
-A common approach keeps three states for each patch of terrain. Unknown ground has never been observed. Explored ground can show a remembered layout. Visible ground can show the present state of units and buildings. A remembered building may become outdated. Showing its destruction immediately could reveal that a battle took place behind the fog.
+A player about to send a caravan across would very much like to know the difference.
 
-## Try losing sight of something
+One common rule is to keep the bridge on the map, dim the ground around it and remove the patrol as soon as the scout loses sight of it. The game still knows where the soldiers are. You have to decide whether to risk the crossing with the information you have.
 
-In the temple, choose Isolate and shrink Sight radius. White shows what the scout sees now. Gray comes from a single earlier survey at the entrance. Move away and back. The gray survey never grows, so you can compare different sight settings against the same remembered ground.
+## Take a few steps back
 
-Open the Effect lab for a map that accumulates exploration. Reset it and find the patrol marked by a gold ring. Reduce the sight range to four cells. The patrol goes out of sight, but its tile remains dimly recognizable. Increase the range to seven cells and the patrol returns. Now move the scout towards the tall wall and compare an open direction with one blocked by stone.
+Bring Steps back to zero in the drawing. The gold disc is your scout. The striped tile is the bridge and the red square is the patrol. Start walking back to the left.
 
-Watch the visible and explored cell counts while adding the second observer and removing it again. The bright area can shrink, while the remembered area can only grow in this example. The path you took matters. A copied link restores the current observers and sight settings. It cannot reproduce the entire journey.
+The patrol goes out of sight first. Keep going until you can’t see the bridge either. Compare the two maps. Both have lost the patrol, but only one still gives you enough information to plan a crossing. Can you tell which parts of the far bank you’ve never visited?
 
-## Three questions behind one overlay
+## Two questions for each tile
 
-Line of sight asks whether an observer can see a location through the current obstacles. Shared vision decides whose observations you can use. Fog of war decides which information survives when all those observations stop. A game can change any one of these rules independently. A radar pulse might temporarily reveal a moving contact without uncovering terrain.
+A game can divide the ground into tiles and keep two simple records. The first answers “Can anyone on my team see this tile right now?” Every time the scout moves, the game updates that answer using her range and whatever gets in the way. A second scout could see around a corner the first one can’t.
 
-The Effect lab samples a flat grid against a few walls. Trees there are scenery. The temple tests a height map of the masonry, so lifting the scout’s eyes can clear a low obstruction. A bridge recorded only by its top height can still block a view beneath it. Other games may use elevation, hiding places or different sensors. The visible softness of an edge can be purely cosmetic, so a player should still have a clear cue when a target becomes selectable.
+The other record answers “Have we ever seen this tile?” Each time you see somewhere new, the game adds it to that record. Losing sight of the place doesn’t erase it.
+
+Together those answers give you the three areas in the illustration of the knight. You have current information in the bright clearing, a memory of the gray trail and no information at all in the dark beyond it.
+
+## Try losing the patrol without moving
+
+Open the Effect lab and press Reset. Find the enemy marked by a gold ring. Take Sight range down to four cells. The patrol disappears. Look at the ground where it was standing. Can you still make out the terrain?
+
+Bring the range up to seven and the patrol comes back. Add a second observer, then remove it. Compare the two counts on the map. The number of visible tiles can go down. The number you’ve explored can only grow during this trip. A shared link can restore the settings, but it won’t replay your whole journey.
+
+## Why the temple behaves differently
+
+Try Wide sight and Narrow sight in the temple. In Isolate, white marks the ground you can see now. Gray comes from an earlier visit near the entrance. The example deliberately keeps that one visit as its entire memory, so you can repeat a comparison from exactly the same starting point.
+
+That’s why some white areas turn black when you reduce the radius. They’re outside the saved visit. In the Effect lab those places would have joined your growing map.
+
+## What if the bridge can be destroyed?
+
+Suppose the soldiers blow it up after you leave. If the bridge disappears immediately from your map, you’ve learned something important from miles away. If it stays there, the caravan might arrive at a ruined crossing.
+
+A game could draw the bridge as a faded sketch and tell you when it was last seen. Now you can make a choice. Is it worth delaying the caravan to send the scout back? That moment of uncertainty is one reason to have fog of war in the first place.

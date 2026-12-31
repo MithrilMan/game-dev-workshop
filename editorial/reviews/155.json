@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The lever and bracing hand expose the cost of shifting a torso for one target. The counter example separates geometrically feasible contacts from maintaining balance.",
+      "reason": "The mug sets up the difference between moving an arm and moving its origin. The lever then tests competing contacts and why pulling may require a new stance.",
       "version": 1,
-      "fingerprint": "b750e5e8ca773429990eef003bb177b78b57c5b396c495e872f14e2fb6e05261",
-      "reviewed": "2026-12-29"
+      "fingerprint": "5b517f907e2eb06fa0bc38b852f4561318fe51a4fcd4aa32ef579c6585b56ff4",
+      "reviewed": "2026-12-31"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The initial pink reach deficit closes when the torso leans and pelvis shifts. Both knees move, yet the cyan feet keep their ground positions under the fixed hand target.",
+      "reason": "Body shift closes the pink gap as the shoulders move toward the gold goal. Both cyan soles hold their positions while the knees adjust.",
       "version": 2,
       "fingerprint": "ba6ca52c1ba01659ba99d3453fa35fedebccd801a97572ef852ebdf7b7c92c8a",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing body shift trades the pink shortfall for a hip and knee adjustment. The stationary soles let the reader judge the coordinated reach in this pose sketch.",
+      "reason": "At zero the illustrated poses agree. A partial shift reduces the gap before the larger lean closes it. Returning the slider restores the gap.",
       "version": 1,
       "fingerprint": "dc95c1ce0f2fdb557799b21a825804a7a6df68d85f92804494d1fb67eae43bbc",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "sources": {
       "status": "verified",
-      "reason": "The Blender IK introduction describes targeting the end of one chain. Epic’s IK Rig Solvers section on Full Body IK covers multi-goal influence, bone limits and stiffness.",
+      "reason": "Blender describes IK targets for a chain. Epic describes multiple goals and bone settings in the Full Body IK solver. The planar example limits the degrees of freedom.",
       "version": 1,
-      "fingerprint": "1ea5a59daf58137f2c7db925649190b2e120accf19f579d5cf34e099297a9f03",
-      "reviewed": "2026-12-29"
+      "fingerprint": "bafcabde9c2f5d338db9cecea369ebaadb8e20bd74cb5cf6ac45dddb4e83c026",
+      "reviewed": "2026-12-31"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The two floor anchors and the elevated target make simultaneous constraints legible. The torso leans into the reach.",
+      "reason": "Two marked foot contacts make it possible to trace the reach back from the lever through the shoulders and legs.",
       "version": 1,
-      "fingerprint": "b5489d5ae597dfcb599f66344455b01ccd77543839c6baf9f2424e1f849d2090",
-      "reviewed": "2026-12-27"
+      "fingerprint": "35174a96c83f42da806411bbfa1c8cbf45b9d678dc15efcd4411c161f86cb289",
+      "reviewed": "2026-12-31"
     },
     "study": {
       "status": "verified",
-      "reason": "At 184 cm reach a fixed pelvis leaves 45 cm of error. Full freedom shifts it 44 cm while the feet remain on their blocks. The closest target needs no shift and the farthest retains a gap in this planar model.",
+      "reason": "The far target allowed a 46 cm hip shift before the rear leg ran out of reach. The nearest had zero shift and zero gap. The code searches sideways offsets and solves the chains in plane.",
       "version": 2,
       "fingerprint": "0d4174003da40e0c396d42363c25d9f24cdfbb300e90cf56db709ecfc5a84f3e",
-      "reviewed": "2026-12-29"
+      "reviewed": "2026-12-31"
     },
     "practice": {
       "status": "verified",
-      "reason": "The feet stay on their blocks while the pelvis moves 46 cm and the 235 cm reach misses by 50 cm instead of 96. The trailing leg limits the planar search.",
+      "reason": "At 235 cm reach the hand gap falls from 96 to 50 cm with hip movement enabled. Feedback connects the remaining gap to the planted rear leg.",
       "version": 1,
-      "fingerprint": "1c8341cf526346a316d5b4a2e66725b15d060b60da44fee6dc8111135176de66",
-      "reviewed": "2026-12-29"
+      "fingerprint": "902514d16605b4beb7cc3da6222c7312fd11bc848d58dbd30f0de1f23db32bec",
+      "reviewed": "2026-12-31"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The output distinguishes a 46 cm pelvis shift from the remaining 50 cm hand gap at the target. Keyboard at 320 and 1440 px · Reach 40 cm to 235 cm, Hip freedom 0% to 100%.",
+      "reason": "Checked both distance readings on the phone and enlarged diagram, keyboard reach and freedom controls, offline Studio reset and the illustrated fallback.",
       "version": 1,
-      "fingerprint": "9e66307d4967a6f89cd208bbcbb5a94f53381ab291975a775df9c5cec8721f02",
-      "reviewed": "2026-12-30"
+      "fingerprint": "19d363eca13c95ae8450acbc3baa719437168b492d4a30bdd7e921d2dd5194f6",
+      "reviewed": "2026-12-31"
     }
   }
 }

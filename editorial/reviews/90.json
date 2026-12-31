@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The incidence slider is identified as schematic. A paired sky and black cloth experiment distinguishes reflectance fraction from observed brightness and roughness.",
+      "reason": "The lake separates angle from depth and sky luminance. Verified the two head-on values from the index ratio and the stated limit of a single boundary.",
       "version": 1,
-      "fingerprint": "f14d2fcd01d366ebf8adbd821141166d507b7d517d6f86741baeabc45c124b4d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "94a854f7d10ec9232380d9bbddf299c6753d5da7d01e76faca9493ea9ab09ef2",
+      "reviewed": "2026-12-31"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The reflected path overlaps the incident path at zero incidence. Near grazing the gold return widens and rises from 2% to 64% while the transmitted fraction drops to 36%.",
+      "reason": "At normal incidence the return ray overlaps the incoming ray. At 85 degrees the reflected share is 64% in the approximation and the lower path reads 36%.",
       "version": 2,
       "fingerprint": "1c975fc50dbbc036a612532941fba44462001135ddaaf763ed5013f4568e5621",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Foreground pebbles give way to an inverted mountain and tree line toward the far shore, a clear angle-dependent comparison at 320 px.",
+      "reason": "Visible foreground pebbles give way to a mountain reflection at a shallower view across the lake.",
       "version": 1,
-      "fingerprint": "795339819f8861963c9773df686ff93410397846dcbb5e9a4e79b09a1b47f814",
-      "reviewed": "2026-12-27"
+      "fingerprint": "30c8e4494be8fc3b9f198d7621f9f16468245e58928153936c4b3f52483e71cf",
+      "reviewed": "2026-12-31"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The angular control runs from normal incidence to 85 degrees. The rising reflected share is paired with a falling transmitted share under the stated lossless water approximation.",
+      "reason": "The gold ray widens as incidence increases. Reversing the angle restores the 2% head-on share.",
       "version": 1,
       "fingerprint": "e5e19bae8cc3c25c88ea16df2910d34a82f763551f9c0d72888f177c32c22810",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL's Fresnel term connects incident angle and base reflectance. Blender's Layer Weight separates Fresnel from an artistic facing blend. The pond rays show a qualitative trend.",
+      "reason": "LearnOpenGL describes angle-dependent reflection and its starting value. Blender documents Fresnel and Facing separately.",
       "version": 1,
-      "fingerprint": "a7d8837b6469e649d2d806defabbdbfdd32cb0526bcda8394e514eb1af5d6673",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4af2ccf9e64a4febbc77b66dbe8e4c87d358fbecb1c9d658919a17848d254daf",
+      "reviewed": "2026-12-31"
     },
     "engine": {
       "status": "verified",
-      "reason": "On the curved sample, the isolated head-on fraction measured about 2% at index 1.33 and 4% at 1.50 after linearizing the display. The outer ring stayed more reflective even when zero sky brightness made it darker. Compare uses a constant head-on weight on the left.",
+      "reason": "With the water preset, removing the sky darkened the sphere rim in Scene while Isolate stayed pixel-identical. Checked the Schlick weight and constant reference in the shader.",
       "version": 2,
       "fingerprint": "0b07cf9459e0abb37969466acc607578228071183bca210fdafa6467c541d207",
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-31"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "In Isolate, the center lightened slightly from index 1.33 to 1.50 while both rims stayed brightest. The shader gives about 2% and 4% head-on. A dark sky tests fraction versus reflected brightness.",
+      "reason": "Water and Glass change the isolated centre from the darker 1.33 case to the lighter 1.50 case. The bright rim survives in both. The question tests a black sky.",
       "version": 1,
-      "fingerprint": "5f4e6e09f7574b8b5316c5656cd22be2f3249d0f508d2c92908f1891e00ed2de",
-      "reviewed": "2026-12-29"
+      "fingerprint": "f970eb1c2b7b6f5861cdd021587c84a9c877c727b19afbccea87bdc4d3e17368",
+      "reviewed": "2026-12-31"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The water and glass indices accompany a description of stronger head-on reflection with nearly full reflection at both rims. Keyboard at 320 and 1440 px · Refractive index 1.10 · F₀ 0.2% to 2.50 · F₀ 18.4%, Sky brightness 0× to 8×, Light from below 0× to 2×.",
+      "reason": "Verified both ray labels on mobile, keyboard index and sky, enlarged diagram, offline camera and the lake fallback.",
       "version": 1,
-      "fingerprint": "6fbcb07ddee8c39c0bb1e0ecad43d35ecbdef0508ea4966cd32c9ff74099d738",
-      "reviewed": "2026-12-30"
+      "fingerprint": "597a1301f8e0ceeb5243aa034d968e64df27793fbb2f98e736ed0fa3c59826a6",
+      "reviewed": "2026-12-31"
     }
   }
 }
