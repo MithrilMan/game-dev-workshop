@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Tracks bead spacing under steepness and explains the inverse position problem for buoyancy on a horizontally displaced surface.",
+      "reason": "Follows a floating marker through four quarter cycles and relates horizontal motion to the narrowing crest.",
       "version": 1,
-      "fingerprint": "32b8ae1bf18f3d2202d6089e353ade6b92184e03359613b1c3503a9d3e608806",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4bca9503ff78f96398c141dfb065dbab4a12612a12474790032d5c365c29fcce",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At full displacement several gold dots crowd the narrow wave peaks. The dots spread along the wider troughs while retaining their vertical coordinates relative to the reference.",
+      "reason": "Raising steepness takes the circled dot left of its fixed guide at the same height. Points gather at the crest and separate below.",
       "version": 2,
-      "fingerprint": "de738f4d6244149067d24e334f6ce7925eea8109ad08454fe45a1c951ff5065e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "81b8cda9f4a6e7f6b307138f3826c66d0b8d25237b6ac9ef93ac52c06a605ad1",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Backlit foreground waves show steep tips and broad troughs against the sky, with the smaller crests still readable at phone width.",
+      "reason": "The sailboat gives scale to the pointed sunlit ridges and wide troughs.",
       "version": 1,
-      "fingerprint": "b87a8a8b29018833d2a0269efed8f85421cece7a4da41f7485823463c07771fe",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f0c62aad06868b71f28ad3cb281c8305f67c1207fb34c071cf4193652757c48f",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing steepness changes the marker offset at the starting phase. The phase control returns to the same position after one turn, as expected for the periodic path.",
+      "reason": "At quarter turns saw 0.31 down, 0.20 across in reverse, 0.31 up and the original offset again.",
       "version": 1,
-      "fingerprint": "6e96e9b2b4b0a2adf40d672b39dd22c77362aa33570d7a7209491fa1aad61afb",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c72a6297b6401c3f875ba19250107c30c2c75f948e95d6a00a9ac8483c2aa022",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems chapter 1, Gerstner Waves, relates horizontal displacement to sharp peaks and broad troughs. Catlike Coding develops vertex motion, wave direction and combined waves.",
+      "reason": "GPU Gems describes horizontal displacement and the steepness limit. Catlike Coding shows the phase and the evolving surface.",
       "version": 1,
-      "fingerprint": "a84e1e2a0baf915eb4cc00fcb2871597820da83841e26a87fd1a70dad05e7e83",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ca1eeaa40bf227a3c5be35a58039291500efa540f715370eb1a870ddb8430196",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Steepness shifts the marker sideways from 0 to 0.16 at fixed height. Advancing phase changes both coordinates. The two phase endpoints coincide after a full cycle. The marker follows a parametric wave, not a floating rigid body.",
+      "reason": "Landscape offsets mesh samples in both axes from a common phase. A full cycle returns the marker to its start. The marker is a surface sample.",
       "version": 2,
       "fingerprint": "d542f9194b8ddde10e352879a42e3980115be2bd4dbc03e432a6dd2156cddb36",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "Phase zero held marker height at 0.00 while its across offset rose from zero to 0.20. Grid lines pinched at crests. The marker is partly hidden by a crest, so the offset readout anchors the comparison.",
+      "reason": "At phase zero the marked point changes from zero lateral motion to 0.20 across at 95%, with zero rise.",
       "version": 1,
-      "fingerprint": "47680fb92b1eb975e8c529a140392ebe049ba368fad21335b7bf29046606c642",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0500fba85a06fe8480914f70060139319e3e918eff00fafdeb9e9976ef3730cc",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The phase-zero marker reports 0.20 across and zero upward motion, separating lateral travel from vertical lift. Keyboard at 320 and 1440 px · Steepness 0% to 100%, Wave phase 0° to 360°.",
+      "reason": "Marker and readings remained available at phone width. Checked keys, reset, offline Studio restoration and fallback.",
       "version": 1,
-      "fingerprint": "e46c0dacb0689cfd21313557b42a62c6076b04f87e0590707a59de93deec45d5",
-      "reviewed": "2026-12-30"
+      "fingerprint": "88057f27d873be0b051e772798662bf82dd0497ad5d4cc7e4ccff468120af23e",
+      "reviewed": "2027-01-01"
     }
   }
 }

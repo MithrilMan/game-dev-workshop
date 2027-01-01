@@ -1,19 +1,33 @@
-## Why cathedral beams look like a fan
+## Start at the bottom of the picture
 
-Sunlight entering through a high row of windows travels in almost parallel directions across the room. Perspective can make the illuminated paths seem to spread from a common point, much as parallel railway tracks appear to meet in the distance. Dust provides the scattered light that makes those paths visible.
+Cover the sky in the illustration with your hand. Look for the brightest patches of land. Even without seeing the clouds you can make a pretty good guess about where sunlight got through.
 
-The live example puts a small light close to a slotted roof. Here the paths really do diverge. Move Sun position and follow the dark spaces as they pivot around that nearby source. The model exaggerates the opening of the fan so you can trace each gap.
+Now uncover the sky. You can trace a bright path all the way up from the valley floor. For that to happen, light has to reach your eyes from somewhere along the path itself.
 
-Move sideways behind a pillar. A beam fixed in the space should become hidden at the appropriate depth. A radial image effect may keep drawing across the pillar. The name describes the dramatic appearance and leaves several implementation choices open.
+Think of a torch in a dusty attic. From the side you can see specks crossing the beam. Each speck scatters a little light in your direction. With enough tiny particles you stop picking them out individually and start seeing a continuous shaft.
 
-## Look for the dark spaces first
+## The dark spaces matter
 
-Cover the upper half of the valley illustration, leaving just the terrain and the lower portions of the rays. The bright patches on the ground suggest where sunlight made it through the clouds. Trace their edges upwards. The darker gaps between shafts tell you which parts of the air were shaded by the cloud deck.
+Dust can be floating everywhere in the attic, even in the places that look dark. If a roof beam blocks the sunlight, the dust in its shadow has much less light to send your way.
 
-A completely open sky may light the valley more strongly and still produce a less dramatic picture. The fan depends on differences between neighboring paths. A break in an otherwise solid bank of cloud can supply a much clearer shape than a sky full of tiny, evenly distributed holes.
+Try opening the gaps in the cloud drawing. Follow a dark strip between two shafts. Can you make the valley look brighter while making the individual shafts harder to pick apart? With no clouds at all, you might have a very bright day and no striking shafts to look at.
 
-## Direct the eye without covering the subject
+You’ll also hear these called crepuscular rays. The nickname “god rays” is popular among game artists, especially for a dramatic fan like this one.
 
-Imagine using a beam to lead the player to a tower. First arrange the opening so the tower catches sunlight and the hillside behind it stays dark. Then add enough illuminated haze to connect the opening to the tower. If the tower loses its windows and turns into a bright smudge, too much scattered light may be filling the view in front of it.
+## Why do they seem to spread apart?
 
-For a close shot, move the camera until the sun leaves the frame. The bright patch on the tower can remain even if an image-based fan fades away. Check both layers when deciding how long the cue must survive.
+Think about railway tracks stretching into the distance. The rails stay the same distance apart, but in a picture they seem to meet at the horizon. Sunlight reaching a valley travels along almost parallel paths. Perspective can make those paths appear to meet in the sky in much the same way.
+
+The live example takes a shortcut you could try at home with a lamp and a piece of card. Cut slots in the card and hold it close to the lamp. Now the light really does spread out as it passes through the slots. Move Sun position and look at the slant of the beams. We put the light nearby on purpose so you can follow what happens at each opening.
+
+## What does the game have to calculate?
+
+Choose Narrow openings. Pick one spot in the air that looks dark, then try Wide openings. Did your spot light up? The example takes 24 little steps through the air along a line of sight. At each step it looks back toward the lamp. If the way through the roof is clear, that bit of air can add light to the picture.
+
+Another way to suggest the fan is to start with a picture of the bright sky and the dark shapes in front of it. Sample that picture repeatedly along lines pointing toward the sun. As those samples mix, the bright and dark shapes stretch into streaks. It’s a useful illusion when the view gives you a clear picture of the source.
+
+## Will the light still lead the player there?
+
+Imagine the village is your next destination. As you walk downhill the ridge hides the sun. The fields can still be lit, but a streak effect that depended on the bright sky in your picture may have very little left to work with.
+
+Try composing that shot with the sky out of view first. If you can still find the village by its patch of sunlight, the shafts can help you discover it from farther away without being the only clue to where you’re going.

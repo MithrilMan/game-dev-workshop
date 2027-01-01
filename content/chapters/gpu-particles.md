@@ -1,23 +1,27 @@
-## What does the GPU actually do?
+## One fire, hundreds of little journeys
 
-A blacksmith strikes an anvil. Hundreds of sparks fly out, but the game only needs one event to say that the hammer landed. That split between a meaningful event and many visually rich consequences is a good starting point for deciding where to run a particle system.
+Suppose lighting the brazier opens a gate. The moment it catches, the game has enough information to open the gate and start the effect. From then on you could lose half the sparks and still play exactly the same game.
 
-A particle is a small record. It can hold a birth time, position, velocity, size and color. The emitter initializes those records. A simulation updates them, while a renderer turns the results into points, textured cards, ribbons or meshes. A GPU simulation can keep this data close to the hardware that draws it.
+Look closely at one spark. It starts near the flame, rises, drifts sideways and fades. You can describe that little journey with a handful of numbers, including a birth time and a starting speed. In graphics we call one such item a particle. The part of the effect that produces new ones is the emitter.
 
-## Predict the size of the shower
+Now consider what the graphics processor needs to work out where that spark is. If it knows how long the spark has been alive and how the air is moving, it can make a good guess without waiting to find out where any other spark went. A GPU is very good at doing many such calculations at once.
 
-Set Birth rate to 200 sparks per second and Lifetime to 1 second in the temple. The stream includes births before the clock starts, so you can count about 200 active sparks even while paused. Double the lifetime and you expect about 400. Now halve the emission. You are back near 200, but the plume looks different. Fewer sparks leave the source each second and older ones have time to travel farther.
+## How many are in the air?
 
-That estimate assumes continuous emission, a fixed lifetime and no early death. A single explosion is a burst, so the number alive follows the burst schedule. A configured particle cap can also cut the stream short.
+Imagine the fire has been burning for a minute. It gives off 200 sparks every second and each lives for one second. There are about 200 in the air. As the next hundred arrive, the oldest hundred go out.
 
-## When a smaller cloud costs more
+What if you want the sparks to reach higher? Give each one a second longer to live. You’ve just doubled the number in flight, even though the fire still produces exactly the same number per second. Try changing the lifetime below and watch which end of the age chart fills up.
 
-Imagine replacing tiny sparks with large translucent smoke cards. Even with fewer particles, several cards may cover the same region of the screen. Each can shade many pixels before its contribution is blended with the rest. Moving simulation work to the GPU does little to solve that particular cost.
+## Where would a gust show up first?
 
-For a collision that has to change a score or damage a player, decide where the authoritative state lives. A CPU-side event can trigger the visual shower without waiting for thousands of particle positions to come back from the graphics device.
+In the 3D example, pause the motion and compare Still air with Crosswind. Look at the bottom of the shower first. The new sparks continue to appear in the same places. Look higher up and the whole trail leans to one side.
 
-## Where the spark positions come from
+Each spark here gets a little program called a vertex shader to calculate its position. The CPU supplies the time and the settings. The shader works out the age of a spark from its place in the stream of births. It also uses a number tied to that birth to give it a repeatable path. That’s why you can switch back and find the same curl in the shower.
 
-In the temple the CPU supplies a clock, the number of live sparks and shared settings. The GPU’s vertex shader works out each spark’s age and position from its birth order and a repeatable seed. Pause the stream and reverse Wind. An older spark two seconds into flight shifts twice as far as one a second old. No spark needs to know where its neighbor was last frame.
+Crosswind adds 0.9 metres of sideways travel for every second of life. A two second old spark shifts 1.8 metres. One that just appeared barely moves. Try reversing the wind while paused. The whole trail swings across at once because you’ve changed the wind for the entire history of every spark. A real gust arriving now would take time to bend the trail.
 
-That shortcut has a cost. A collision that permanently changes a spark’s path would require a way to store or reconstruct what happened. Open the separate Effect lab to see a two-dimensional CPU calculation with floor bounces. Its Lifetime uses milliseconds, so 1,000 ms corresponds to one second in the temple. The two examples use different motion models and cannot establish a CPU versus GPU speed ratio.
+## When a spark matters to the game
+
+The example can draw the entire shower in one go because it can reconstruct any moment from the clock. Other GPU systems keep positions and speeds from one frame to the next. That lets them remember, for instance, that a spark hit a stone and bounced. The separate Effect lab lets you play with bounces in a small simulation on the CPU. Its live count illustrates the same lifetime calculation. It won’t tell you which processor is faster.
+
+Suppose a single ember can now set the player's cloak on fire. How will the game know that it touched the cloth? Getting that information back from the GPU can introduce a delay. For a hazard that needs an immediate response, you could track a few dangerous embers in the game and let the GPU fill in the harmless spray around them. The player gets a shower of sparks and the game can say exactly what started the fire.

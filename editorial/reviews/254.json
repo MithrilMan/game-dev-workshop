@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Aligned samples on a rug explain how packed attributes differ from color. A four-byte attachment at 1080p quantifies the storage cost and identifies which costs remain unknown.",
+      "reason": "The shield and stack of sheets explain why one pixel address identifies several different properties before lighting. The four gear views are separate renders.",
       "version": 1,
-      "fingerprint": "e5c812a38dcfe2934a7423d221660598227a46f369c0017f75392e04518533c0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3a0ddabd42ec5a361e0fd1cffadb6d94f0e44ccb8af3c8461408073364ec8d1d",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The ring locates one point across the object and its stored attributes. The encoded normal varies across the curved face while the albedo and roughness samples stay uniform.",
+      "reason": "Moving the ring across the shaded sphere changes the sampled normal color while albedo and roughness stay uniform.",
       "version": 2,
       "fingerprint": "5c3c4bcbdf79352e719815ce349cb6880d974e2d9ad5fcb28ae67fb27000ef51",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "The Unity URP layout identifies the albedo field and separate normal and smoothness data. LearnOpenGL reads multiple attachments at the same coordinate, supporting the chapter’s diagnostic example of inspecting a surface before lighting.",
+      "reason": "Unity documents albedo, normals and smoothness. LearnOpenGL separates the geometry pass from subsequent lighting.",
       "version": 1,
-      "fingerprint": "d58635ed006cd4b1befc3b35cbc5c8b8145189bfda284abb40bccd91137b17a5",
-      "reviewed": "2026-12-30"
+      "fingerprint": "0001e6b965581d29ce4c0eea8841b5db8393e6cc5607cd09f74dd1feb4a5149a",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "A single shield perimeter and central medallion make it easy to compare the material and normal-style representations. Checked at 320 px on the ImageGen study.",
+      "reason": "The two halves of the shield share the same scale relief despite the change from bronze to encoded directions.",
       "version": 1,
-      "fingerprint": "14d8199371a31f8e0d610ba009f0aa2484a8600b14f2eadfc2f433051d2656bb",
-      "reviewed": "2026-12-27"
+      "fingerprint": "fa851c40b34b6e35e2bc040d61cac620c5d2d41011a6f8f818d62e864511f8da",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Sweeping across the sphere links the same sample in each record. Only the normal changes with curvature on this uniform material.",
+      "reason": "The three small rings tracked the large ring to both ends of Sample position. Reset returned them to their original locations.",
       "version": 1,
       "fingerprint": "65d0a65b26d3358f96d9a3403aeacce14be4772cb25f1ad29585eded03639b81",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Base color, normal and shaded views preserve the same teeth. In the depth channel the light side reverses between +33° and −33°. Extreme turns expose opposite sides in normal colors. Each view is a separate material override.",
+      "reason": "The tooth layout persists across material overrides. Turning the depth view changes which rim is light. Shaded output uses the same geometry.",
       "version": 2,
       "fingerprint": "4efeab89f5095afa761b5d1b1509bd3e4257a5fdb32afc55267e26027b357dc7",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "learning": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At the same 33° turn, gold teeth become pink fronts and cyan side faces. The silhouette stays aligned while one override replaces the other.",
+      "reason": "At 33 degrees the same gold tooth becomes pink on its front and cyan on its side. Both answer paths distinguish paint from orientation.",
       "version": 1,
-      "fingerprint": "255915a7abf3d5d67d0ebe166242d31e24fe5dd76e94ad390a2c78fd2f6badcb",
-      "reviewed": "2026-12-29"
+      "fingerprint": "9b920fd47bbd3e46e68b7c09b7d80a0fcc22a1a6b1faa79c453217dc99c32cf3",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The gear remains at 33° while the channel switches from paint to normals. The caption explains how matching paint can hide different face directions. Keyboard at 320 and 1440 px · Buffer channel 0 to 3, Model turn -75° to 75°.",
+      "reason": "Inspected the labels on the narrow page, all four keyboard channels, zoomed records, offline gear pose and shield still.",
       "version": 1,
-      "fingerprint": "c3c225b185764e62446ea8e39d0fabb5bda8331d4964730931d78e5415fb0d5a",
-      "reviewed": "2026-12-30"
+      "fingerprint": "ed979682c0925d875093e173d9b401f67351683b28fb7fe2cc9b27c515897ff5",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The cyan accent and sign lettering expose the cost of filtering only visible contrasts. A moving cable distinguishes a cleaner still from temporal stability.",
+      "reason": "The roof and window panes illustrate why contrast alone cannot distinguish a sampled step from a deliberate edge. The wire exposes the single-frame limit.",
       "version": 1,
-      "fingerprint": "98686de3927388675bfa9ce705a71c37671fe588f69c32cabb300f8c9dcf9950",
-      "reviewed": "2026-12-29"
+      "fingerprint": "654b09cc24fd188b0d71fb963bb2cdf18fa229bf3bd0c90dbaef966f526cab53",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The hard staircase and the colored accent provide two edge types. Softening the steps also weakens fine contrast, exposing a visible cost of the simplified image filter.",
+      "reason": "In the enlarged grid the right staircase gains intermediate shades while the short cyan stroke also loses its hard edge.",
       "version": 2,
       "fingerprint": "cc7ff721e6f6877065a981ae96b71e2ea46f3e4e5ad8d2093f61aba5cf9b84ea",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic describes FXAA as a spatial approach to contrast edges. Unity’s anti-aliasing guide contrasts it with TAA and the need for motion vectors.",
+      "reason": "Epic describes spatial filtering of high contrast edges. Unity compares FXAA with temporal methods requiring motion vectors.",
       "version": 1,
-      "fingerprint": "a26cec25de9d0973a02ea032774ebc27452805bd249ec89a82f70fee543bc496",
-      "reviewed": "2026-12-29"
+      "fingerprint": "3608dc97599c5117390ee10c822e6a3a9ec801ffd793680beb561be11ddb4eb6",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The sharp stepped eave and smaller dark mullions offer two different sizes of high-contrast feature to inspect. Checked at 320 px on the ImageGen study.",
+      "reason": "The black roof against orange and the fine window dividers offer two contrasting reasons for a sharp edge.",
       "version": 1,
-      "fingerprint": "b6ba0c5a4afa63eb64ffbef8ddc88303a5160500fc0253ca09533c228bfb7edc",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7394325949e1a9908274cf914848c888b0ee29b366f5bede18b62774f8bf5519",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing the blend softens both staircase and thin accent. The caption flags the exaggerated loss of fine detail in this edge-filter example.",
+      "reason": "Reducing the diagram blend restores both the white steps and the thin stroke. The reference stays fixed.",
       "version": 1,
       "fingerprint": "a4e67e5b0a16aeaed6071a149d0702196ea5b05e1163094393f85597be623eda",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "A low threshold and strong blend soften the right staircase and its thin accent. Maximum threshold or zero strength restores the hard left pattern. Immediate horizontal and vertical neighbors supply the contrast estimate.",
+      "reason": "The shader compares four neighbors and uses an inclusive threshold. Zero blend restored matching hard edges. The local filter leaves out the full endpoint search.",
       "version": 2,
       "fingerprint": "d36c38420a483fe75a1fcabe28ad756558e427ed648d23d07d971db31700fc38",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At full blend the strict threshold leaves identical stair steps. A lower threshold softens the cyan accent along the right stripe without changing the source.",
+      "reason": "At full blend changing the threshold from 100% to 8% softens the right stripe only. The answer explains the absence of triangle data.",
       "version": 1,
-      "fingerprint": "309081bc559a6b04e2b612bd0fda219a2aa1857116bf2c9c44ed4592f806ec65",
-      "reviewed": "2026-12-29"
+      "fingerprint": "5a5ae9cb07b2fd4ad8cb0ab35bc05946fbf5b43e8d3c09bede0eb149cf112fe2",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The sensitive setting explicitly states that contrast over 8% qualifies for blending and identifies the unchanged wing as reference. Keyboard at 320 and 1440 px · Contrast threshold 0% to 100%, Blend strength 0% to 100%.",
+      "reason": "Checked the contrast readout at phone width, keyboard control and reset, enlarged pixels, offline Studio and roof fallback.",
       "version": 1,
-      "fingerprint": "43e7acf24ada60da1b7494f1d578b9b39590ef66e2f9f8b23b5172fb55528e5b",
-      "reviewed": "2026-12-30"
+      "fingerprint": "d0b6951eb3806a22ee13b948382f20c42f6cc4a9d9b11cbc4e6ebd8ddc492c8e",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Follows a multi-bounce route past a partition and describes an exposure-locked bounce comparison for rooms with different reflectance.",
+      "reason": "Connects a green tint beside a rug to a path that reaches a hidden floor, then estimates how much light survives.",
       "version": 1,
-      "fingerprint": "8e4aad131aa7164964a1b4c7339bebdbf4bc6db6f681eed1a5cb01f4214b4415",
-      "reviewed": "2026-12-27"
+      "fingerprint": "692ac208f8d8e84855ac5b492103455a10ccef9f099311c1e482a75c3426ed0e",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The first added segment reaches the ceiling and the second reaches the shadowed side of the partition. Only the third bounce deposits a violet patch on the far floor.",
+      "reason": "One bounce lights the ceiling, two reach the hidden face, three leave a purple patch on the floor. The wall stays fixed.",
       "version": 2,
       "fingerprint": "24f7268266539c9194b955497a1f2bfd7897841e619ac7856f831f6a9805b8c7",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "PBRT chapter 13 derives the surface transport problem and introduces path integration. Lightmass and Lumen show how precomputed and dynamic methods address diffuse exchange.",
+      "reason": "PBRT explains indirect transport. Epic documents real time Lumen and baked lighting alternatives.",
       "version": 1,
-      "fingerprint": "5cce6c10721e1f40a9baf00516240b2cfa5100b375ab1beea83b73e051cdb5b8",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9acc329e325e25a15dbce61552eae06d0966f108b7e2b26337bd54cdb1f2fbab",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The green tint is strongest near the carpet, distinct from the direct sun patch and stool shadow.",
+      "reason": "The colored light beside the rug is visible on the adjacent wall.",
       "version": 1,
-      "fingerprint": "bd2eff85ef1283019d7ca02fe10fe4b6dd9d8ed727be9d1b852ce0e87a9bb337",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4cf6cfe46b91b32a331631f972554bf2b79dbc5f27952dfbfd64fd59acca6783",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The count adds one segment at a time after the first wall hit. Only the third bounce carries violet to the far floor, allowing a single route to be traced in order.",
+      "reason": "Zero reflectance removes the returned glow. Following four hops at 74% leaves 20% and preserves the starting source.",
       "version": 1,
       "fingerprint": "1b746561ca558c8fdf3b22832c34b4a75d9c6c5aeeef1d72c38e2ecc9cc80a13",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Advancing the bounce limit added a marked patch and an arrow at each hop. At 74% reflectance the second retained 44% of the starting energy. Zero reflectance left the direct patch alone. The transfer factor is illustrative.",
+      "reason": "The radiance study places patches on a fixed route and retains 0.9 times reflectance per hop. Arrows trace the model, with no visibility solve.",
       "version": 2,
       "fingerprint": "ddda65b2af944d52593b3dde592b8a7f3915a1fabcc48998ae6c2129d3dc8a13",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 74% reflectance, two arrows led from the first patch to a second return at 44% energy. The calculation compounds a fixed transfer factor without solving geometry.",
+      "reason": "At 74% reflectance the single directly lit patch gains two returns. The last reads 44% of the original.",
       "version": 1,
-      "fingerprint": "de131c3b66ae0d8b2829b5db553e890c673075f2e0a0d05ad1803900d7f38997",
-      "reviewed": "2026-12-29"
+      "fingerprint": "bf0230b28f820bbfae5ef24e5fc3b5d27f190744fb794bb65dd4a548ec03d263",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The two-hop energy reading of 44% accompanies a description tracing successive returns from the directly lit patch. Keyboard at 320 and 1440 px · Bounce limit 0 to 4, Surface reflectance 0% to 100%.",
+      "reason": "Compared mobile patches and enlarged diagram, keyboard steps, offline restoration and the WebGL fallback.",
       "version": 1,
-      "fingerprint": "cdbef455048ca53371082e2d6c3cbe884c8fedf2b3dd659e51a6f637986e730e",
-      "reviewed": "2026-12-30"
+      "fingerprint": "da6199e5751fa94f457bc75c00258b915d6426452577536e18a37bfc5020284d",
+      "reviewed": "2027-01-01"
     }
   }
 }

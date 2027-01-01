@@ -413,6 +413,31 @@ export const motion: Plates = {
     (b, p) => (b ? soft(10, alpha(p, dot(68, 70, 38, C))) : '') + gem(68, 70, 1.7, C) + dot(175, 70, 18, W),
     'Halo strength',
   ),
+  172: pic(
+    'One second of life',
+    'Your lifetime',
+    'Both fires produce 200 sparks per second. Each column holds half a second of births, youngest on the left. A dot stands for ten sparks still alive.',
+    (right, p) => {
+      const columns = right ? 1 + Math.round(5 * p) : 2
+      return (
+        text(120, 17, columns * 100 + ' live sparks', W, 13) +
+        loop(6, i => {
+          const x = 14 + i * 36
+          return (
+            rect(x, 26, 32, 71, D) +
+            (i < columns
+              ? loop(10, j => dot(x + 10 + (j % 2) * 12, 36 + Math.floor(j / 2) * 13, 4, i === 0 ? W : O))
+              : '') +
+            text(x + 16, 111, String((i + 1) / 2), W, 10)
+          )
+        }) +
+        text(120, 130, 'Age up to (seconds)')
+      )
+    },
+    'Lifetime',
+    p => (1 + Math.round(5 * p)) / 2 + ' s',
+    60,
+  ),
   173: pic(
     'One spark',
     'Contacts reported to the game',

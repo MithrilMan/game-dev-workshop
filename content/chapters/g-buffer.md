@@ -1,17 +1,31 @@
-## Inspect the room before anyone turns on the lights
+## What color is a scale in the dark?
 
-Open the base-color view of a deferred renderer and the room may look flat. Switch to the normal attachment and the walls appear as patches of direction-coded color. A different attachment may store roughness and other material data. These aligned images describe the visible surfaces at each sample.
+Pick a scale just below the rim. Imagine it’s in the shadow of the scale above it. In the finished picture it might look almost black. Can you tell from that dark patch whether the metal itself is dark, whether it faces away from the torch or whether something is blocking the light?
 
-If a floor reflects like a mirror, look at its recorded roughness before adjusting the lights. A missing value at this stage travels to every later pass that reads it. More attachments allow richer materials while increasing the data written and read for the frame.
+That’s a lot to ask of one color. When the game draws the shield, though, it has the answers to several of those questions right at hand. It knows the material the artist chose and which way the little pieces of metal face. It could save that information before it works out the lighting.
 
-## Read straight down the stack
+That’s the idea behind deferred shading. The game puts off the lighting calculation until it has a record of the surfaces the camera can see. The G-buffer is where it keeps that record.
 
-Pick a pixel just inside a red rug. At that location the base-color image might contain a deep red, the normal image might indicate a surface facing upwards, and the material image might record high roughness. Step one pixel sideways onto a polished red floor. The colors may look almost identical while the roughness changes abruptly.
+## Lay the pictures on top of each other
 
-Those images are often called attachments because they are separate storage destinations for one rendering stage. An individual channel might hold a scalar such as roughness. Two channels might encode a direction for later reconstruction. A bright green patch in a debug view can therefore be a useful measurement with no connection to the color of the rug.
+Imagine a stack of transparent sheets the size of your screen. Put a pin through all of them at the spot you picked on the shield. Each hole now marks a different piece of information about the very same spot.
 
-## How much space does another property need?
+Try moving the ring across the ball in the drawing. Watch the highlight on the left. Then follow the matching rings on the right. Which of the three sheets changes as the surface curves away from you?
 
-At 1920 by 1080 pixels a single extra four-byte attachment requires about 8.3 million bytes for one sample per pixel, before alignment or compression. Doubling both dimensions raises that figure to about 33.2 million bytes. The lighting pass may then need to read those values again.
+## Why does one of the pictures look like a rainbow?
 
-A renderer can sometimes recover a surface position from the depth buffer and the camera projection, saving a dedicated position image. That exchanges storage for reconstruction work. How much time this saves depends on the hardware and which later passes actually need the data.
+The first sheet shows the base color, often called albedo. Our ball uses the same paint from one side to the other. The last sheet records roughness, a property that affects how spread out a reflection looks. That stays constant here too.
+
+The middle sheet stores a direction. Imagine a small pin sticking straight out of the surface at each point. That direction is called the surface normal. On a ball, the pins fan out. The drawing turns the numbers describing each direction into red, green and blue values so we can see them. A patch of pink tells you something about the tilt of the surface. Nobody had to paint the metal pink.
+
+## Follow one tooth around the gear
+
+Switch between Paint channel and Normal channel in the live example. Find a tooth where you can see both its front and its side. The two faces can have the same paint and quite different normal colors.
+
+Set Buffer channel to 2 for depth and turn the model. Watch the teeth on the near side trade places with those on the far side. Channel 3 shows a shaded result. By now you know a few of the things a lighting calculation needs at the same location to get from a flat color to that result.
+
+Here the example draws the gear again for each view. A renderer can write several pictures together while drawing the geometry. Exactly what goes on each sheet varies. Some games even store smoothness where another might use roughness, so check the label before interpreting a bright patch.
+
+## Back to the torch
+
+Suppose a bright line appears across the middle of a scale that should be smooth. Pause there and check its normal image. If a sharp change in direction runs along that same line, you have a good reason to inspect the model or the surface detail the artist supplied. Turning down the torch might hide the line, but the next light that passes the shield could bring it straight back.

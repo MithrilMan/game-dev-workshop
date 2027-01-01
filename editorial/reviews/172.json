@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The temple’s birth clock and shader reconstruction predict both live count and wind drift. The CPU Effect lab uses milliseconds and bounces. The comparison explicitly rules out throughput inference.",
+      "reason": "Follows a brazier from the gate event to individual spark ages and asks what changes if a spark can hurt the player.",
       "version": 1,
-      "fingerprint": "0240ccb2c97c6ffbc1bf42292b35198c622dfb3c03487f6e981e4a02b5fd66bb",
-      "reviewed": "2026-12-29"
+      "fingerprint": "17a511461d6e812579f78eedab118acb5c6d319819d7afe28b1ab959c55d67e5",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "A dense central source, individual curved trajectories and cooler falling embers remain distinct on the phone crop. The generated study is identified separately from the simulator.",
+      "reason": "The glowing brazier and fading spray show how a single event generates many independent paths.",
       "version": 1,
-      "fingerprint": "3e493bf4b2cd31eaeb935a15936b78e57f027399309084f04085866b3aad9b5e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9706bc374233d581f35d782cc07da8a641add9833aebf513d32b5b82d68b9b22",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "With emission fixed at 200 per second, doubling lifetime from one to two seconds changes the live estimate from 200 to 400 on both viewport sizes. The note identifies CPU simulation.",
+      "reason": "Reversing wind swaps the lean and zero births clears Isolate. At 200 per second the separate CPU lab reads about 200 then 400 as lifetime doubles.",
       "version": 1,
-      "fingerprint": "173f79274ef5c7e397870c6fa1226a89fdb9d30fae72fba25ea7d38bf4abb3e3",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a928db2b5ff87ce99eb5c6071f18128a7d5ddfeac0bbc4d85f7433f89894c145",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Godot’s GPUParticles3D reference relates amount, lifetime and emission. Epic’s Niagara scalability notes explain remaining CPU emitter overhead. The local vertex shader derives age from the clock and birth index.",
+      "reason": "Godot documents GPU particle systems. Niagara’s overview and scalability guidance distinguish particle work from system overhead.",
       "version": 1,
-      "fingerprint": "b6edeb2991e965568a2658ef09d45f29112ed0e0435f755105e6a14b168d8a9e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "89c9ad1e82b14fd17971634b13c7bfdd8fd48fd8ab3af293fba327fdc0d4301a",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Still air and crosswind had distinct status text. At 0.9 m/s over 2.9 s the canvas description gives zero drift at birth and up to 2.61 m for older sparks. Keyboard at 320 and 1440 px · Birth rate 0 /s to 400 /s, Lifetime 0.5 s to 5 s, Wind -2 m/s to 2 m/s.",
+      "reason": "Exercised both experiments by keyboard, enlarged the chart, inspected narrow controls, offline restored views and the WebGL fallback.",
       "version": 1,
-      "fingerprint": "69556a4f03c20fd2d7e71ed7e01721b0c96eb67353525c7b9674c9d3851168dc",
-      "reviewed": "2026-12-30"
+      "fingerprint": "ee582c0e0fc69f07ab90cf94bb2082f3ebcc442ecc6137f394fe472fd18aea61",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "With motion paused at 2.9 seconds lifetime, zero rate produced an empty isolated frame and 400 births per second gave 1160 sparks. Wind moved the upper trail farther than the new births. The vertex shader evaluates paths without collisions.",
+      "reason": "Inspected the point shader and paused emission. The clock fixes the birth sequence. Wind adds speed times age, preserving the young cluster even at both extremes. No collision history.",
       "version": 2,
       "fingerprint": "8fa9c3d8e7ef3b39b4fe2c965d35a6a377a0a9ef5ad15c78bc07637266a7c71f",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -60,10 +60,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At a fixed 240 births per second and 2.9 s life, the paused isolated stream leans sideways most at the top. The shader multiplies wind by age without collision handling.",
+      "reason": "At 240 births per second and 2.9 seconds of life, crosswind shifts the upper spray right while the bottom remains near the inlays.",
       "version": 1,
-      "fingerprint": "2df1adf7e6de3de110b2042ba1fe166a66d4dd2755f33096dfc1cc0330326428",
-      "reviewed": "2026-12-29"
+      "fingerprint": "40d19365dc8722513fdbaca7624c32c093a47104b6a81d21a520727ce9f33489",
+      "reviewed": "2027-01-01"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Ten dots per half second make 100 live sparks at minimum and 600 at maximum. One second matches the reference and the CPU lab count.",
+      "version": 2,
+      "fingerprint": "63ec60452019a093f7a469f58a0d11093ffdbd352826b10622e203f49e68bd21",
+      "reviewed": "2027-01-01"
     }
   }
 }

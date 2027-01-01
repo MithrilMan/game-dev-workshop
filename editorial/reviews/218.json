@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The text distinguishes nearly parallel sunlight seen in perspective from genuinely diverging paths under the slotted roof. Moving the source explains the shifting gaps, and the pillar and off-screen tests expose limits of radial image effects.",
+      "reason": "Distinguishes scattered light in air from a bright strip on the floor and explains why distant shafts can look like a fan.",
       "version": 1,
-      "fingerprint": "da001271983ee355f9423676120b7c2a68a3537c2051de98423b211c0c92c59a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "48ca3fa1818379265091afa0801d896351a692011ea42956e9b8aa69a910810a",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Three gaps in the cloud deck feed separate fans of light. The rays end behind the hill silhouettes, placing the openings and illuminated valley in depth.",
+      "reason": "Opening the gaps broadens three wedges about fixed axes. The cloud and hill silhouette stay in place.",
       "version": 2,
-      "fingerprint": "d33f4914631f785ea6c07fe1c153109fedc776af865aca25299c9107d75d37bf",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8771ff36a95f8bf71d8fb1f42ea6446682d63423da4814d75e0cd1d111b4a6fc",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Separate fans of light pass through the cloud breaks, reaching different sections of the valley beside the river. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "reason": "Bright shafts against the mountain make the intervening shade easy to locate.",
       "version": 1,
-      "fingerprint": "241c89cc5e0ec5b2ba5c26634c5515ab96c6b9fc23754e90264fc288559bdecd",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d728d8595a27b3259878296830920bcb224144fe97a9cdba287a4006d52d8c4d",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems 3 describes radial sampling toward an image-space source. Epic’s light shaft and volumetric fog documentation distinguishes image-based effects from scattering and shadowing inside a volume.",
+      "reason": "Epic covers volumetric fog and screen shafts. GPU Gems describes radial sampling as an image technique.",
       "version": 1,
-      "fingerprint": "8010b017dd9e7a6f72aa733fc0c46bc065590d2699d6b0fec6b09a2baf0b5d4b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "e360c2ff1e9d01d4cd8188664fcfe9d30d2f87d7cdedf44dacdb377a90bce188",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Closing the cloud gaps removes the shafts. Widening them exposes more lit air along the same perspective directions, separating opening size from beam angle.",
+      "reason": "Changing source position reversed the slant. Narrow gaps nearly extinguished the lit bands.",
       "version": 1,
-      "fingerprint": "d2d372b69ff84fb1407df0400d3304dd8d442e8f4d00547940564dbd08c20eb0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c755e4db8c998afb5e07c335ee14630b2df6c6a5531eccd2be9b29ed5a547f6d",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "A 4% opening leaves hairline beams and an 80% opening floods most of the view. Moving the source reverses the slant through the same apertures. The bounded model uses 24 visibility tests per ray.",
+      "reason": "The volume shader tests visibility at 24 points along the view. Gaps admit more light at the same sample count. A nearby source produces real divergence.",
       "version": 2,
       "fingerprint": "52efec642493f2982eaaa8be207af14b6b8dff8c6661f2a3e018a108dd588834",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Narrow illuminated lines become broad wedges between dark strips when the apertures open. Their divergence is real for this nearby emitter, unlike the perspective fan of sunlight.",
+      "reason": "With the source at −24%, 11% gaps give thin lines while 65% gaps light much of the air and leave strips of shade.",
       "version": 1,
-      "fingerprint": "3efff30b77ad24ad69924637f9daabe3e3e20cdf27bcbe9affe15725ba475664",
-      "reviewed": "2026-12-29"
+      "fingerprint": "6b6dcab1f5da4ea614b99dddf66cdbad084a87507ca215c720c5c0cc7351b220",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The wider opening reports a 65% gap with 24 visibility tests per ray. The caption describes the changing intervals between beams. Keyboard at 320 and 1440 px · Gap width 4% to 80%, Sun position -80% to 80%.",
+      "reason": "Verified mobile stripes and readings, keyboard and reset, restored Studio offline and inspected the illustrated fallback.",
       "version": 1,
-      "fingerprint": "2b2e5e4b04c307d540ca1fb0f76eff592092493eb59ddd6cdba7e0d60c0b4b18",
-      "reviewed": "2026-12-30"
+      "fingerprint": "cef743366f69d4315374e1a7c98633d65aea3c6e96947593a4308295791cc533",
+      "reviewed": "2027-01-01"
     }
   }
 }

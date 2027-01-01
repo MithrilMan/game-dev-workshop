@@ -1272,14 +1272,16 @@ export const terrainPlates: Plates = {
   108: pic(
     'Vertical motion',
     'Gerstner displacement',
-    'Compare the spacing of the gold markers. Horizontal motion packs them into each crest and spreads them across the troughs. The same markers keep their original heights in both views.',
+    'The white line marks where the circled dot started. Follow it sideways, then compare the spacing between dots at the top and the bottom of each wave. Their heights stay the same.',
     (b, p) => {
       const point = (i: number) => [15 + i * 2.5 + (b ? p * 12 * cos(i * 0.18) : 0), 74 - 27 * sin(i * 0.18)]
       return (
+        line(60, 33, 60, 114, W, 1) +
+        text(60, 23, 'Start', W, 11) +
         plot(85, point, C, 3) +
         loop(29, (i) => {
           const [x, y] = point(i * 3)
-          return dot(x, y, 2.4, O)
+          return dot(x, y, 2.4, O) + (i === 6 ? dot(x, y, 5, W, 1.5) : '')
         })
       )
     },

@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Tracing a chair vertex through instance transforms explains which data is shared. An empty backstage camera distinguishes submission savings from visibility costs.",
+      "reason": "Uses repeated owl statues to explain what artists can vary per copy and separates CPU submissions from work per pixel.",
       "version": 1,
-      "fingerprint": "5ac2f840ee6db857fad94995b2da5ecf4778ef213acf63c044069cec5b3c5b57",
-      "reviewed": "2026-12-27"
+      "fingerprint": "fef5537ab3e1f3156426b4e2e56c75362354bedc16c22e2de10db2f84d9d6455",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At five copies, separate gold submission paths contrast with a single branching path. The destination copies keep the same size and tint variations in both views.",
+      "reason": "One box gives one marker in both views. Five keep the same sizes and tints with five markers above and one below.",
       "version": 2,
       "fingerprint": "7bd512113b7acae5deade1f817cab9fc130e2d8db398385d3d3ac21f066cd7d5",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The number of crystals increases in steps of six while the draw count stays at one for the repeated mesh. Rotation reveals the rows hidden in the rear view.",
+      "reason": "Rotated the rows and varied the column count. Six positions per column remain, with individual heights and colors.",
       "version": 1,
       "fingerprint": "195c0de512d7bd63dbcb1511e32404285550f674dd20d4d3756885d845847bc9",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Instanced Static Mesh Component guidance addresses combining identical meshes and per-instance data. The optimization guide explains draw-call costs and how material IDs can affect batching.",
+      "reason": "Epic’s instanced mesh guide and draw cost discussion support sharing a mesh and separating submissions from geometry cost.",
       "version": 1,
-      "fingerprint": "1053a1247bc5ff13297e8f218ba7f32bd60bcf770e5902b34172d2b680304759",
-      "reviewed": "2026-12-27"
+      "fingerprint": "2edf704168204f3bb51281d1700bd5237ef539260133e2239fdb64df1b2c8ec4",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Repeated pedestal silhouettes and different scarf colors separate shared geometry from per-instance appearance. Checked at 320 px on the ImageGen study.",
+      "reason": "Repeated owls in the courtyard make the scarf a useful candidate for a per-instance tint.",
       "version": 1,
-      "fingerprint": "1e655981006b4ec8dbdee066b87f314ece6ad29b3678e88aac8033a1c07ee6d1",
-      "reviewed": "2026-12-27"
+      "fingerprint": "cea6f954747afb6b1acff0f5849a258907e2c73666d62ebee0ff4eaff19705c1",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Changing columns takes the crystal field from 12 to 84 instances. Turning it lines up the six rows. Only the crystals share the reported instanced draw, excluding the plinth.",
+      "reason": "The courtyard builds one InstancedMesh of octahedra using individual matrices and colors. The plinth remains a separate object. No timing is inferred.",
       "version": 2,
       "fingerprint": "13d903671c2ebb854ff73536c519b5580116c88db3767fd55d3b784f7fadd685",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The two edge columns expand to a field of 84 crystals at the same angle. Both readouts report one crystal draw. The separate base is outside that count.",
+      "reason": "Increasing columns from two to fourteen at 25 degrees turns 12 crystals into 84 while the crystal draw stays at one.",
       "version": 1,
-      "fingerprint": "9c5982afca0cbc46e490547884f04b8e6b2764490fddf6ed293c2f9030f94b2f",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1f80893876bc211defd6bbafe1ac520621b33dd009a09940f0fd14fa471ed426",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The labeled draw remains one instanced draw as six rows grow from twelve to 84 crystals. Keyboard at 320 and 1440 px · Columns 2 to 14, View angle -180° to 180°.",
+      "reason": "Checked keyboard, smallest viewport, enlarged boxes and saved Studio settings offline. Fallback retains the repeated subjects.",
       "version": 1,
-      "fingerprint": "5534779613a942601b5718a2c055afde5454fcd980c76cea38833669a516f572",
-      "reviewed": "2026-12-30"
+      "fingerprint": "36f5d62ae5ddcb15f9fe14f228b1b3ddf347c3995c4aed032e0e18d19a8ac50b",
+      "reviewed": "2027-01-01"
     }
   }
 }

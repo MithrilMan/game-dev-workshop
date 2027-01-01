@@ -252,8 +252,8 @@
   },
   "pipeline": {
     "status": "verified",
-    "reason": "Switched between the new perspective view and the highway passes. The car and skyline blur together during a pan and the seven flare images change direction as the sun moves. The tower still combines four observations at the same source width.",
-    "reviewed": "2026-12-30",
+    "reason": "Only the FXAA readout branch changed. At 100% and 8% the article and Studio report the inclusive threshold used by GLSL step. Checked phone, desktop and disabled WebGL. No other lesson branch or shader changed.",
+    "reviewed": "2027-01-01",
     "files": {
       "src/labs/pipeline/citadel.ts": "702d47beb68b2885ed0e88e80a87fd2505384a9825c8de97a14ddb6f374b5efd",
       "src/labs/pipeline/clusters.ts": "af3c0496bef13591fd928efafb6ce15b5be965d0b58379ceab8c3fb33992de78",
@@ -267,7 +267,7 @@
       "src/labs/pipeline/porcelain.ts": "98943c7b7f86c516f8505443add2384bd4b90a327fed19722c69ceaedaf3194b",
       "src/labs/pipeline/relay.ts": "58f57e8af7ca80d69b18a28b626496718501fed9ef6b6f45e01703b3c22e18f9",
       "src/labs/pipeline/render.ts": "7adc6d64e1d772d01292bc30ad8f3838cceb8ef7186084edff857c1aa18b1f31",
-      "src/labs/pipeline/screen.ts": "d783a312ff57ec73872d94cb2add2a0d0d48b8fa49a54b1fb91ba67a48807045",
+      "src/labs/pipeline/screen.ts": "d98e98a11bd9d15940831797775bedf2c4081686078f6b7750817c8af8feb179",
       "src/labs/pipeline/shield.ts": "a6f2a28da5a6fd6ee7726f428726f75fa2a6c95663c79e0024fee1159967ea97",
       "src/labs/pipeline/space.ts": "a1761654c7c1ed1e99aafe3733f05e6d06effb47e11392267946cc2f48be9889",
       "src/labs/pipeline/streaming.ts": "37ecbdca7a1c15c079c13035cd6954d9390f14f3a9b7f75a7ee739a60c5bd431",

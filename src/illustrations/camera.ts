@@ -85,28 +85,38 @@ export const camera: Plates = {
     'Piece separation',
   ),
   191: pic(
-    '18 bricks',
-    'One parent, two clusters',
-    'Pull the two branches apart. Each set of nine bricks still moves as one piece after the gold parent connection breaks.',
+    'One wall',
+    'After the release',
+    'Count the bricks that can move on their own. First the two panels separate. Then only the left panel breaks up. The dots show which groups are still intact.',
     (b, p) => {
-      const shift = b ? 13 * p : 0
+      const stage = b ? Math.round(2 * p) : 0
+      const shift = stage ? 13 : 0
+      const split = stage === 2
       return (
-        grid(6, 3, (i, j) =>
-          rect(25 + i * 32 + (i < 3 ? -shift : shift), 71 + j * 18, 30, 16, b ? (i < 3 ? V : C) : S),
-        ) +
-        (b
-          ? loop(2, (i) => {
-              const x = i ? 167 + shift : 70 - shift
-              return (
-                (p === 0 ? line(120, 16, x, 43, W, 1.6) : '') +
-                line(x, 43, x, 64, W, 1.6) +
-                dot(x, 43, 6, i ? C : V)
-              )
-            }) + (p === 0 ? dot(120, 16, 6, O) : text(120, 19, 'Parent released', O))
-          : '')
+        grid(6, 3, (i, j) => {
+          const loose = i < 3 && split
+          const x = 26 + i * 32 + (i < 3 ? -shift : shift)
+          const y = 61 + j * 18
+          return loose
+            ? rect(x + 2 + (i - 1) * 7, y + 1 + (j - 1) * 5, 26, 13, V)
+            : rect(x, y, 30, 16, i < 3 ? V : C)
+        }) +
+        loop(2, (i) => {
+          if (!i && split) return ''
+          const x = i ? 169 + shift : 73 - shift
+          return (
+            (stage === 0 ? line(120, 12, x, 35, W, 1.6) : '') +
+            line(x, 35, x, 56, W, 1.6) +
+            dot(x, 35, 6, i ? C : V)
+          )
+        }) +
+        (stage === 0 ? dot(120, 12, 6, O) : text(120, 16, split ? 'Left panel released' : 'Wall released', O)) +
+        text(120, 134, ['1 body', '2 bodies', '9 bricks + 1 panel'][stage], W, 12)
       )
     },
-    'Cluster separation',
+    'Break stage',
+    (p) => Math.round(2 * p) + ' of 2',
+    50,
   ),
   192: pic(
     'Before impact',
@@ -654,7 +664,7 @@ export const camera: Plates = {
               'M' +
                 (66.5 + 53 * i - 5.85 * p) +
                 ' 42l' +
-                (i * 35 - 35) +
+                (i * 35 - 35 - (16 - 5.85) * p) +
                 ' 98h' +
                 32 * p +
                 'L' +
@@ -1265,17 +1275,27 @@ export const camera: Plates = {
   ),
   242: bloomPixels,
   243: pic(
-    'Point light',
-    'Star glare',
-    'Increase glare. Light from a single source spreads along six streaks. Their directions stay fixed as they extend beyond the circular glow.',
-    (b, p) =>
-      glow(120, 70, 38) +
-      (b
-        ? loop(6, (i) =>
-            group(120, 70, solid('M0 -1.6L' + 51 * p * (i % 3 === 0 ? 2 : 1) + ' 0L0 1.6Z', O), 1, i * 60),
-          )
-        : ''),
-    'Streak length',
+    'Clear view',
+    'Light scattered across the road',
+    'Follow the same arrow beside the headlamp. The veil adds equal light to the road and the paint. The gap stays at two units. How much brighter than the road does the arrow look now?',
+    (veiled, p) => {
+      const extra = veiled ? Math.round(8 * p) : 0
+      const shade = (light: number) => {
+        const c = Math.round(255 * (1.055 * (light / 16) ** (1 / 2.4) - 0.055))
+        return 'rgb(' + [c, c, c] + ')'
+      }
+      return (
+        rect(8, 8, 224, 85, shade(2 + extra)) +
+        solid('M112 78V49H89L130 19L171 49H148V78Z', shade(4 + extra)) +
+        glow(42, 34, 28) +
+        dot(42, 34, 7, W) +
+        text(120, 110, 'Road ' + (2 + extra) + '     Paint ' + (4 + extra), W, 12) +
+        text(120, 130, 'Paint is ' + Math.round(200 / (2 + extra)) + '% brighter', O, 12)
+      )
+    },
+    'Light added',
+    (p) => Math.round(8 * p) + ' units',
+    50,
   ),
   244: pic(
     'Dark blue stone',
@@ -1321,7 +1341,7 @@ export const camera: Plates = {
   245: pic(
     'Outside the display gamut',
     'Mapped toward white',
-    'The triangle marks colors the display can reproduce. Pull the dots toward white until all their centers fit. This sketch uses uniform compression and omits luminance.',
+    'A ring means the sample is outside the triangle. Move all seven toward the white point. Which color has to travel farthest? The tints are clues to the direction of change. This sketch leaves brightness out.',
     (b, p) => {
       const k = 1 - (b ? p * 0.68 : 0)
       let inside = 0
@@ -1331,7 +1351,8 @@ export const camera: Plates = {
         const height = (y - 8) / 95
         const fits = height <= 1 && x >= 112 - 82 * height && x <= 112 + 82 * height
         if (fits) inside++
-        return dot(x, y, 5.5, hue(i * 51)) + (fits ? '' : dot(x, y, 7.5, W, 1.3))
+        const tint = 'hsl(' + i * 51 + ' ' + 81 * k + '% 67%)'
+        return dot(x, y, 5.5, tint) + (fits ? '' : dot(x, y, 7.5, W, 1.3))
       })
       return (
         path('M30 103L112 8 194 103Z', W, 1.5, D) +

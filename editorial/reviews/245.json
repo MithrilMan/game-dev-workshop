@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The diagram omits brightness. The live fit can collapse colors on a shared ray, motivating the earlier onset of compression in the dashboard example.",
+      "reason": "The pigment comparison separates matching a single color from preserving neighboring differences. The triangle and road use different mapping rules.",
       "version": 1,
-      "fingerprint": "64a042a3639ac7e3bbc91aff10ff43d263eb4fe7c71047127cf18db8fd90a9ef",
-      "reviewed": "2026-12-29"
+      "fingerprint": "58340e23ccb2141611176eab093302b1e08f99e9556597feb127dc0e6f219239",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Seven ringed samples begin outside the triangle. Moving toward white puts three inside at 35% compression and all seven inside at 91%, with the rings and count in agreement.",
+      "reason": "At 35% three dots lose their outer rings. With stronger compression all seven fit and their tints approach neutral.",
       "version": 2,
-      "fingerprint": "b8068f7752cd2dbd1629ab2f5e7d4cfa521c1323a39fa923de1f9fda02412c21",
-      "reviewed": "2026-12-27"
+      "fingerprint": "74878fec3835d4b1a8f42d11e6a645c353765f75673f2ead4dd6a3d66eb4fe07",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "The Academy’s gamut compression paper describes the target-gamut constraint and appearance tradeoff. Epic’s HDR documentation identifies display gamut as an output characteristic.",
+      "reason": "Epic distinguishes display gamut in HDR output. The Academy discusses compression toward a target boundary. The road uses a simpler RGB limit.",
       "version": 1,
-      "fingerprint": "11df9310e7a7c8f486e75c8cd8d152bb266c9f4f5fa3fbd05fc1c97436d5e2f8",
-      "reviewed": "2026-12-29"
+      "fingerprint": "57170bfce72adb5fb16c757de1be2aa9033aeccfff240adcbe701c5fd8669b87",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The two color pairs lose saturation together. The caption avoids implying actual measured gamut boundaries. Checked at 320 px on the ImageGen study.",
+      "reason": "The difference between bright powder and muted swatches motivates reserving the strongest paint for the highlight.",
       "version": 1,
-      "fingerprint": "9056509be3133a28e7e10bda51360dc2400e0d709553ba5aa82bccc23d1810e4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5d03c65d026d58fb7500cc51bdd26fd9dcc625a8aeb3238307cc1fc25981907c",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing compression brings successive points inside the triangle until the counter reads seven. The caption confines the exercise to uniform compression without luminance.",
+      "reason": "Reversing compression restores all seven rings and the zero count. The left reference triangle never changes.",
       "version": 1,
-      "fingerprint": "2a080141f22a8550e29f4d7c66f08a1defbdaaa542b25d442da26dfa74499dc1",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f3ed483df74fb12bef358304b1cc0e860682a79e13489d08df40164ac4d1270b",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The ordinary sunset grows intensely saturated as the boost reaches four times. Without fitting, the region around the sun becomes flat red. Full compression restores a pale gradient using an RGB bound.",
+      "reason": "The shader scales color away from gray then limits the offset by available channel range. The right edge of the sky regains a gradient at maximum compression.",
       "version": 2,
       "fingerprint": "df9318d8a953b3f1270e5f07433a0ee7821c17406ce018755cabfb8ceb12e24a",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The boosted sunset clips to a broad solid red area around a yellow sun. Full fitting replaces that patch with a gradient toward a pale center while the road stays aligned.",
+      "reason": "At the same chroma boost the clipped yellow sun and red sky become a white sun and pale pink gradient. The question concerns the visible range of shades.",
       "version": 1,
-      "fingerprint": "50858d03d5d32d61dfdc503fc2a3b8b089f863715b54f77e991c46e4c9c757e9",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d310994d1b0e0aa5c3258024a34c4bb5f82922ca4fa242a33a938dd1c66c8e62",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The sunset comparison reports 3.76 times chroma before compression and distinguishes fitting colors from clipping channels. Keyboard at 320 and 1440 px · Chroma boost 0% to 100%, Compress to fit 0% to 100%.",
+      "reason": "Read ring outlines and counts enlarged and at phone width. Checked keyboard controls, offline Studio state and pigment fallback.",
       "version": 1,
-      "fingerprint": "7af1f6618c1c7c4a7bcde337f35766739ecd5dcb000d24793c48e3673c4c82a8",
-      "reviewed": "2026-12-30"
+      "fingerprint": "60b9cf019c1d473de027bfa681fe62fb0cb2b1ee26b09e036de4f1c7a9116bda",
+      "reviewed": "2027-01-01"
     }
   }
 }

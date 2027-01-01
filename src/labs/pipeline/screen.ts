@@ -227,7 +227,7 @@ export function screen({ root, id, a, b }: Study) {
   if (id === 256) return 'Ordered alpha  /  Weighted accumulation'
   if (id === 280) return 'Crossfade  /  Motion interpolation'
   if (id === 260) return 'Center test / Coverage samples per pixel × ' + a
-  if (id === 261) return 'Unfiltered / Contrast above ' + a + '% eligible for blending'
+  if (id === 261) return 'Unfiltered / Contrast ≥ ' + a + '% eligible for blending'
   if (id === 262) return 'Stair steps / Search radius ' + a + ' px'
   if (id === 263) return 'Single frame / Phases × ' + a + ' at ' + b + '% weight'
   if (id === 264) return 'Source grid / Jitter phases × ' + b

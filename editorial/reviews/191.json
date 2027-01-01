@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Counts the diagram’s eighteen bricks and follows two stages of release, separating hierarchy from anchors and damage rules.",
+      "reason": "A parapet breaks at two scales. Tracks the parent, panels and loose bricks back to the choice of fracture hierarchy.",
       "version": 1,
-      "fingerprint": "7cc0a19f68400cf13b60d834ad58a792d342adb82c26d2f1174b31c89b11956f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "fe1a49c1248ab805fd2ad064c63e3482c996789d0457afe45c07e679d1be9e59",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both walls contain 18 bricks. The gold root links two nine-brick children at rest. Once released, each colored half travels with its own node and preserves its brick spacing.",
+      "reason": "At 24% the wall is one body. At 25% two panels separate. At 75% nine bricks and the intact right panel make ten.",
       "version": 2,
-      "fingerprint": "e18508d2ecdd0774ec9825cabe2ad45f32a02859c98215c9461cadab6cb46ac3",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f1e28cc58d5699192fc37329c4a6617c669bebee4634ee60a3367db8fc4c021d",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Break stage switches from one wall through four groups to separate blocks. Rotating the intermediate state keeps the child pieces together.",
+      "reason": "Changing separation moves the groups apart. Rotation reveals spaces between blocks and reset closes the view again.",
       "version": 1,
-      "fingerprint": "a856382b26775bb0dfce49e57e49617fc2730d053feb7a960170d4331ff428c9",
-      "reviewed": "2026-12-27"
+      "fingerprint": "682d8df72ec7205094cb16a539eb7bd2da31ad431feadb11536c90e9ffe18465",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic identifies the Geometry Collection as the container for geometry and simulation properties. The clustering guide describes hierarchy branches, intermediate levels and flattening.",
+      "reason": "Epic’s destruction overview and clustering guide distinguish the collection from the levels of its hierarchy.",
       "version": 1,
-      "fingerprint": "172a64d3d22c54dcc1b32cd9f95839ca5a441559936f6c5df7de825dac131e6e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5e8e277003852556c36177e65c0e3cb7d32f6c20b2da9dc8cfea993c5891af33",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The middle stage preserves the carved arches within one piece. The transition from assembly to cluster to fragments remains clear at 320 px.",
+      "reason": "The broken span and intact parapet establish what the smaller chunks belonged to.",
       "version": 1,
-      "fingerprint": "2d2455be98007c9d861ecc1f7591572539187c494810e0ac797ab227ea1dbbf6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "89050ad8755788d47d3c952d5deb8ca45e790e9f395ec3ba9aa74fb63b2427ba",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The middle state splits the wall into four color groups. The final state separates 24 pieces while preserving those colors. This is a staged hierarchy, independent of impact dynamics.",
+      "reason": "Courtyard offsets 24 meshes in four groups. Parent colors survive separation and rotation. No strain or material fracture is simulated.",
       "version": 2,
       "fingerprint": "cb938ee9606b7a662e0406738ccf7b2560f605f6b1e57de6a1f61bbdd09b9258",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The four colored panels separate into 24 pieces without losing their parent colors. At the same view angle internal seams open only at the second stage.",
+      "reason": "Four groups open into 24 pieces without changing their original colors or the viewing angle.",
       "version": 1,
-      "fingerprint": "baadd5e16ef63982d2429d88d676ea9bb75f4a820bb89d6cdd4c3239a5b08af1",
-      "reviewed": "2026-12-29"
+      "fingerprint": "f32a681bdb1fa7dab0a8ec47cfbe15f789161332be3f59ba8e36c1f831de7822",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The comparison distinguishes parent groups from 24 loose pieces and describes following one group through separation. Keyboard at 320 and 1440 px · Break stage 0 to 2, View angle -180° to 180°.",
+      "reason": "Followed the wall on phone, used keys and reloaded the saved study offline. The fallback retains the bridge illustration.",
       "version": 1,
-      "fingerprint": "f8e4be9de5e966e5f6d4f49de807019347afde52d90f1a22d05b6536086ae72e",
-      "reviewed": "2026-12-30"
+      "fingerprint": "0fe0a22d4aa009448c96655d888ee7f01305cf4ec548413d3b8f69e6f26eb519",
+      "reviewed": "2027-01-01"
     }
   }
 }

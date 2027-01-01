@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The veiling-light example calculates relative contrast loss. Changing the number of spokes independently of streak length clarifies the artistic control over a directional glint.",
+      "reason": "Starts with a nearly lost turn arrow and separates the loss of local contrast from the visible spokes around the source.",
       "version": 1,
-      "fingerprint": "41359dd021b6cd80c4ee8992ca872d690519e76ee539f4204bf35df13c3cd1b4",
-      "reviewed": "2026-12-29"
+      "fingerprint": "00cc615a6f51c7ec4e2165f264315a80886c4d93e7a7b9d403235cada0fa025b",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Six tapered rays extend beyond the fixed circular glow. Their distinct directions make the star pattern easy to separate from the underlying diffuse halo.",
+      "reason": "With zero veil both arrows match. Adding eight units changes 2 and 4 to 10 and 12. The second arrow fades to 20% relative contrast.",
       "version": 2,
-      "fingerprint": "81a9d4d16e048a3fce19d0e734c6ea8c067fe84519a670523c1c76af5789c13d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9c1f96a4c875151571c4d59978f124a8083971c9c4476aab929236e06c762ed2",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Four intersecting streaks are centered on the crown tip. Seven rays cross the dark background and the downward ray continues into the jewel. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "reason": "The long rays around the crown highlight provide a reference for the narrow spokes.",
       "version": 1,
-      "fingerprint": "9d96dbb8c476005f13768026ccb7442d46736f9a0623d60f7e161bdc76356930",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ddeecfbd78bb4c444d55bc8b3ca97323332753c06f7af4a1b5c33a506f83e761",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender Glare distinguishes Streaks, Simple Star and Fog Glow. Epic and LearnOpenGL describe the broader bloom effect used for comparison.",
+      "reason": "Blender distinguishes streaks from fog glow. Epic and LearnOpenGL describe bloom separately.",
       "version": 1,
-      "fingerprint": "db13f4aa3138e511a8abfcd5c51539c041b1dd9f84381ba3fdc925adb33362d0",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ebc3831a1040a4df8d576340015b6b2d669cc99a65cdac26046a644b102c0776",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The streak-length control extends rays on six fixed axes. With the control at zero the round source remains, isolating the directional part of glare.",
+      "reason": "Changing length extends the tips while spoke count changes angular spacing. Reversing restores the pair.",
       "version": 1,
-      "fingerprint": "e1ddb09311e55695aa20abd2d77873ef298259d5c3280c0597332087e91f7bbc",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3adceb92692ea1733c82b5ce373a10f8447b85564c70fe3274e1e903442aaca6",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The default six rays change to a horizontal pair or a twelve-ray star. At minimum length the disk dominates while maximum length reaches the road. The pattern is angular and has no wavelength model.",
+      "reason": "The screen shader draws angular lobes with radial decay over the road. The sun stays in place. These are stylized streaks.",
       "version": 2,
       "fingerprint": "29020d9602d63a966523381fb5fdb389496e1947735c8b95febd66bd9ead0d86",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "A single horizontal streak through the sun becomes an eight-direction star at fixed decay. Some rays intersect the skyline without changing the source disk.",
+      "reason": "At constant length the horizontal pair becomes eight rays 45 degrees apart around the same sun.",
       "version": 1,
-      "fingerprint": "8fba3b9090ca6ef16735d2ea069fc1ae1041770f35a1db5eacefc6586514c71d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "3f4e7f9870f9635171118d285c553de626fc2f093498ea88ecf3f7333cfb4526",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The eight-ray result reports 45° spacing, separating the count from source position and decay. Keyboard at 320 and 1440 px · Aperture spokes 2 to 12, Streak length 0% to 100%.",
+      "reason": "Checked narrow stacked arrows, keyboard adjustment, enlarged view and saved offline settings. Fallback identifies the illustration.",
       "version": 1,
-      "fingerprint": "5d30d8edd0f12062177c25c4c977eb2bfbc2c94a8f052b729faa57fc3cd2cd6b",
-      "reviewed": "2026-12-30"
+      "fingerprint": "9f51ebe89c3dbbb192dc582c26a3b31c3291889ec6389497653dcf33224bff68",
+      "reviewed": "2027-01-01"
     }
   }
 }
