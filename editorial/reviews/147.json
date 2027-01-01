@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Tracks the wrist under parent and child rotation and explains why identical rotations can miss a target on a larger rig.",
+      "reason": "A sword grip leads from relative joint turns to the problem of reaching a shield with a longer arm.",
       "version": 1,
-      "fingerprint": "bc0f1c6db9f0acbb01116f060884da8af5d5fc87f0e716635b9ecbe508e7faa4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "10be6910fd439ae91e831fbefdf093b79a1b8ff087a4704a5d20b2fb5511fca7",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The cyan joint moves along the dots when the violet arm rises. The two links keep the same relative angle, so the claw inherits the shoulder rotation without opening the elbow.",
+      "reason": "The claw inherits the shoulder swing while the two links retain their bend.",
       "version": 2,
       "fingerprint": "98f7a54a9f6ceda195b765be607dbe3ec63237b9d0ce76803a3abd96df322537",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Shoulder rotation carries the second link along the elbow arc. The angle between parent and child survives the full sweep, making inheritance visible in a two-link chain.",
+      "reason": "The lower shoulder limit gives 19° on the right at 55° elbow. Elbow moves both claws.",
       "version": 1,
       "fingerprint": "ccb317c561140031b4bb0044d9feb03ae0f7899f1ff47cd7600a46664ef7655d",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL’s skin, bones and keyframes section introduces hierarchical transforms. Blender’s Armature Deform Parent shows how geometry is attached to the resulting rig.",
+      "reason": "LearnOpenGL describes nested bone transforms and Blender explains attachment.",
       "version": 1,
-      "fingerprint": "b098a862417b0ff80e2ddc7237e56799be3fa53582c23f3390049a2afdfd2591",
-      "reviewed": "2026-12-27"
+      "fingerprint": "fe6fa33b2f2ebbcdbd559b9ba36a88820f445333a91ff21a24c4a2ab5e35a505",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Joint centres and connecting bones are visible against a posed wooden swordsman. The shared grip ties the exercise to a real pose.",
+      "reason": "The raised sword shows which chain supports the grip.",
       "version": 1,
-      "fingerprint": "526c6980ba9a3f79c3c92bda5576350d5f36899368230ca9f0f118f35dd0d54d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9accd1b22467df849b42bebeda7f6d685980dde2daac2216880875e9485f68cf",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Both elbow endpoints turn both claws around their respective upper arms. At the default 32° elbow, sweeping the shoulder leaves the left heading at 32° and takes the right from −4° to 66°. These rotations share one plane.",
+      "reason": "The planar group hierarchy adds local angles. The reference arm omits the shoulder turn.",
       "version": 2,
       "fingerprint": "fc970eb4e41fb240fd618cd4220828ad1fa4b795a728dd5b2258cc20454e9d0b",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "With elbow bend held at 55°, the left claw keeps its heading while the right reaches 89° after a 34° shoulder turn. The two planar rotations add down the chain.",
+      "reason": "With both elbows at 55° the right claw heads at 89° when the shoulder adds 34°.",
       "version": 1,
-      "fingerprint": "991f2be9f9b45c3ece6ce6d88f41fa07d95ca099e5e0a90a23f168abd2721a12",
-      "reviewed": "2026-12-29"
+      "fingerprint": "c8ea83035b30b4a1f87a1a7e2014f38d47cea4447fd013a8034a5741384313c1",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Raising the shoulder changes the reported wrist heading from 55° alone to 89° with the parent rotation included. Keyboard at 320 and 1440 px · Shoulder -36° to 34°, Elbow -55° to 55°.",
+      "reason": "Keyboard angles, offline article and Studio, phone view and independent arm fallback checked.",
       "version": 1,
-      "fingerprint": "44a289c4cf8709defd28d1d3fb486c3a707c252a04b0e00c6993d22d910c2702",
-      "reviewed": "2026-12-30"
+      "fingerprint": "b88a2910f55585934464838cfc245c2bcfee0fee3236cff463a6697731286b5a",
+      "reviewed": "2027-01-01"
     }
   }
 }

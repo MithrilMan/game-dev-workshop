@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The slope limit connects a numerical cosine test to visible ledges. The upside-down shelf example distinguishes angle, altitude, shelter and normal detail.",
+      "reason": "A ledge and cliff at similar height illustrate the normal test and reversed cosine cutoff.",
       "version": 1,
-      "fingerprint": "0a1ec9bcb8fba8e5db09df691acf945b64f2ee5329083cbe039f9e4bed63b0b3",
-      "reviewed": "2026-12-27"
+      "fingerprint": "59982e63300e7c4bdc546f3f7327ae3bef2e04afb281330e4ceacc4d6f02a1ca",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At the smallest angle the horizontal foothills pass, while the sides remain amber. Raising the threshold expands the white snow to match the accepted turquoise segments.",
+      "reason": "Turquoise shelf segments gain snow first. At the upper limit the band reaches steeper flanks.",
       "version": 2,
       "fingerprint": "e98ac17a25b869f931e882b76b843e5837d0b760cb42100505eaf66eb9301f83",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Several bright snow shelves at different heights are interrupted by dark vertical cliffs. The repeating change in slope remains clear at phone width.",
+      "reason": "The snowy terraces expose steep dark sections between ledges.",
       "version": 1,
-      "fingerprint": "caaea7013308ca582b13cfa19d7e2c955ff722d2d35efd5cc8206be47d38cca2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5d916755b558bcc65819d2c297c127ae5c157cdeb040216145f84288e3e127ad",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Steepness controls the snow blend independently of camera angle. Turning reveals a dark steep face against a white valley at the default limit.",
+      "reason": "Rotating reveals bare high faces at 53°. The limit endpoints span zero to full coverage.",
       "version": 1,
       "fingerprint": "8ebc60ba20d8736e0f79b3418e65aec2087beb4b36d48178cd21a72e044944fd",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's Stylized Rendering Landscape shows the angle check against the world Z axis and the bias that sharpens its mask. Landscape Materials supplies the subsequent layer blending step.",
+      "reason": "Epic’s stylized landscape compares normals with world up before material layers are mixed.",
       "version": 1,
-      "fingerprint": "8978bd6620fe5ded64b0b892d16c36306310484783484cf20ede0333d60e9473",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ec10629e1de94c49fd036d998c0482b8f8bc8d5e23a7fb33e19cda3f77a08f1f",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Increasing the slope limit spreads white from flat ground to the steep hill faces. The high ridges can remain dark while lower flat ground is white. This is a normal test.",
+      "reason": "The island uses the local upward component. It does not infer actual exposure to weather.",
       "version": 2,
       "fingerprint": "84c889fa20ac359360a2b02cd625a1c813e043486987f4b26d5b7605810fc88b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 17° low shelves were already white. At 53° snow reached most of the same hill except for steep dark flanks. A cave floor tests the missing shelter information.",
+      "reason": "At a fixed view the move from 17° to 53° increases mean snow from 16% to 90%.",
       "version": 1,
-      "fingerprint": "b93853161d39b55ba2fe0077450b2a093f32e5675975889aeb84b531dec37ced",
-      "reviewed": "2026-12-29"
+      "fingerprint": "13230ebfa15b7c4cf2cec5f70538ee96c2eb2fb958705c9fb1c658b8fd412664",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At fixed view angle, raising the limit to 53° admits steeper faces and the readout gives 90% mean snow weight. Keyboard at 320 and 1440 px · Steepness limit 0° to 90°, View angle -180° to 180°.",
+      "reason": "The phone angle readout, keyboard turn, offline scene and independent slope sketch were checked.",
       "version": 1,
-      "fingerprint": "f02c70a27c5859c895f57e8023cecdddd9f446e6c9fea635153af8bbe1edf54b",
-      "reviewed": "2026-12-30"
+      "fingerprint": "39e7c3e89e3e88cc2293ab44a4cdfd3d5b50eb57f17fc5da0df13af05f6819df",
+      "reviewed": "2027-01-01"
     }
   }
 }

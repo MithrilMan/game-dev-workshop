@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The cuff separates loss of size from loss of circular proportions. Equal center weights explain the invariant when the transition widens, and the chapter separates raster size from mesh length.",
+      "reason": "Two copies of a stitch explain linear blending and the collapse of an equally weighted ring under twist.",
       "version": 1,
-      "fingerprint": "cdcf9af0d871c1be50d1cf9fa6b0b108f2230c5013c0913a93cd565a04a06244",
-      "reviewed": "2026-12-30"
+      "fingerprint": "e712acd908eebf225c60397fca11530d753a7547660ca5968c537f01e2fb4419",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "In the straight sleeve the dot colors grade from violet to cyan. Bending preserves the separate end sections while intermediate ribs fan out around the elbow.",
+      "reason": "The gradient marks a transition between bones. End rows rotate intact while the elbow folds.",
       "version": 2,
       "fingerprint": "26906354f285f3b01749345c48321a000d3388f0a85883234ebc0df8f2e5a2be",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At 90 degrees the bend retained 70.7% and 100% of opposing diameters, the twist 70.7% of both. Widening the blend preserved these lengths. The 12 px magnification retained actual raster samples.",
+      "reason": "The cuff at 90° reads 70.7% and 100% in bend, 70.7% twice in twist. Both blend limits preserve those values.",
       "version": 1,
       "fingerprint": "cd0eaf4b92d026d2ee85d8b7a9ed167fdf7cef8967637e62b20767e0be59d6cf",
-      "reviewed": "2026-12-30"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Kavan et al. section 2.2 and GPU Gems support averaging transformed positions. Valve pages 16–19 compare model and design silhouettes. The percentage readings come from the exercise mesh.",
+      "reason": "GPU Gems and Kavan et al. explain averaging transformed positions. Valve gives silhouette context.",
       "version": 1,
-      "fingerprint": "be776a416c33c5aa95ecf20f21a3e95245882a12752802be3e4d9a0753249ee3",
-      "reviewed": "2026-12-30"
+      "fingerprint": "9d1e872b18f05f6308742bf32b4a53959aaaf3e747f2d57bb7d5bcf1d2a76d42",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Grid topology, elbow folds and the colour gradient read together at phone size. Colour represents influence, not an actual measured weight map.",
+      "reason": "The sleeve grid identifies a row carried across two influences.",
       "version": 1,
-      "fingerprint": "506624e3709a8f3c3bd9ba20279e50b44fe6ab56ce75bfeab5c487e94f898ed4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "faa0fcbdaec836124df26b138f6343e4870f6eaba08e1c5388a12afe948312ce",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The straight sleeve restores full width across the center. A 102° bend shrinks that gauge to 63%. At the default bend, changing the transition from one ring to 23 changes the color span while keeping the pinch at 80% in the linear blend.",
+      "reason": "The CPU position average shrinks the equal-weight centre. Straightening the arm restores 100% across 23 mixed rings.",
       "version": 2,
       "fingerprint": "9ba98e3fa0b44864d5b89f1e20abd718d761fd9c362fb6658266eb1355654d59",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "In the sleeve example the narrow and wide transitions still produced 1 and 23 mixed rings. The secondary test fixes one cross-section to examine rotation axis instead of blend width.",
+      "reason": "At 102° widening the blend from one to 23 mixed rings still gives 63% centre width.",
       "version": 1,
-      "fingerprint": "032f999f0fcf52804a10f7a29d0aeba30a8c023589b6cbed24bf6b81adc34f68",
-      "reviewed": "2026-12-30"
+      "fingerprint": "6cf38f5dafa992ea6378550b22b8ae385f8583a941c1e1b12721f0c1055c0706",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The angle keys, dashed rest outline and diameter table worked without WebGL. At 320 and 1440 px the saved slice reopened in offline Studio, including the magnified 12 px view.",
+      "reason": "The cuff raster and table, keyboard steps and saved Studio state worked offline at 320 and 1440 px with WebGL disabled. The main study also restored.",
       "version": 1,
-      "fingerprint": "95341451e49295ade616e42ea56eea93f14259c392ef45c39bca2c01c419721a",
-      "reviewed": "2026-12-30"
+      "fingerprint": "1fb257dc8a80b23d95abeabbcd37a858696329db1935fc5eabc1ba1ab1fc3e72",
+      "reviewed": "2027-01-01"
     }
   }
 }

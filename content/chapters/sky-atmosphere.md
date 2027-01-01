@@ -1,17 +1,17 @@
-## Connect the horizon to the mountains
+## Wrap a thin shell around an orange
 
-A low sun shines through a longer stretch of atmosphere than a sun overhead. The same atmosphere also lies between the camera and distant peaks. A sky model can use a consistent description of scattering and absorption for both paths, helping the horizon and landscape agree as daylight changes.
+Stand a tiny figure on the peel. Draw one line straight up through the shell and another almost along the surface. The second line spends much longer inside the shell. On Earth it also travels a long way through the denser air near the ground.
 
-Advance the sun towards sunset. Check the color near the sun, the sky overhead and the haze over dark ridges separately. A painted sky may already contain a sunset glow. Adding a second atmospheric contribution over it can exaggerate the brightness near the horizon.
+Air molecules scatter shorter wavelengths such as blue more readily than red. Look away from the sun and you see some of that scattered blue light. Look towards a low sun and much of the blue has already left the direct beam. The remaining light looks warmer.
 
-## Follow a ray around a planet
+## Watch the colour arrive
 
-Imagine an orange wrapped in a thin transparent shell. From a point on the skin, a line straight out passes through a short stretch of shell. A line almost tangent to the orange travels much farther inside it. In an atmosphere, the lower layers also tend to be denser. A long grazing path through those layers can have an especially strong effect.
+Advance Sunset progress in the drawing. Compare the horizon with the sky directly overhead, called the zenith. Which changes colour first?
 
-In the orbital illustration, trace the narrow rim around the dark planet. Look just beyond the rim and the line of sight can miss the atmosphere altogether. A planetary model uses the curvature and altitude of the layers to describe this transition as the camera travels from the ground into space.
+Try Low sun and High sun in the experiment. Keep Aerosol load at 35 percent and follow the strip just above the ridge. Then bring the sun down again and increase the amount of suspended particles. Look at how far the bright region around the sun spreads.
 
-## Does the light in the street agree?
+The example samples the air at several altitudes and estimates how much sunlight gets there before scattering once towards you. This is a map of viewing angles. The disk stretches near the top, so judge the colour around it rather than the shape of the sun.
 
-Move Sunset progress in the diagram. Compare the horizon with the region directly overhead, called the zenith. The changing band suggests what to look for in a game with a moving sun.
+## Look down at the level
 
-Choose a white wall facing the sun and a second wall in open shade. The first receives direct sunlight as well as light from the sky. The second relies more heavily on the sky and its surroundings. If both stay locked in midday colors through a beautiful sunset, check when the game updates its lighting and reflection data.
+Find a white wall facing the sunset and a second one in open shade. The first gets direct sunlight. The second depends more on light from the sky and its surroundings. They needn't turn orange together. If both stay locked in midday colours, check whether the lights and reflections are updating along with the sky.

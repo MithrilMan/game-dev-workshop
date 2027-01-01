@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Emitter width matches the illustrated control. The rays from opposite source edges bound a region of partial visibility, and the hand and lamp comparisons separate blocker distance from emitter size.",
+      "reason": "The tabletop viewpoint connects partial visibility to apparent source size and contact.",
       "version": 1,
-      "fingerprint": "1c1614df385a94821a4cd13bcfd6a0857ce6687e4a3a2383d859ccd398c36e57",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0a9b1e2dd69c51fa279a40165ee3de901dfef75a22ae73f4405182437f8d9380",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The point gives one sharp transition per side. Widening the panel separates the rays skimming each blocker edge, and the partial shadow fills the distance between their floor intersections.",
+      "reason": "The grazing rays spread apart as the panel widens. The point reference keeps a crisp boundary.",
       "version": 2,
       "fingerprint": "b76cf3af8532cb748697793c90d9596121fb1a8943b578c13520868ca221406f",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "A hard edge directly under the pot broadens into the purple shadow on the right. The change in sharpness survives downsampling.",
+      "reason": "The teapot base and handle shadow show different distances from contact.",
       "version": 1,
-      "fingerprint": "6177e17a4492591ad12ce1be993cb453a76d6468715b59b08e35163bf04b404e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "79e27f187272153d5941e01ba259bf87029ece8e3298a93f61791e47ae95ab14",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing emitter width from 6% to 96% of the blocker spreads the two grazing rays apart at the floor. Their landing points bound the partial shadow in this cross-section.",
+      "reason": "Raising the ball widens the soft region. Moving the source to opposite limits swaps shadow sides.",
       "version": 1,
       "fingerprint": "231fa009e3aaddd89ca4208a89031378e278d4d561bad2f54f7a689d18cd110e",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Distance Field Soft Shadows comparisons show how widening Source Radius spreads a penumbra away from contact. Checked the matching source controls against Light Properties and Shadowing in 5.6. Light a Scene covers the lighting setup.",
+      "reason": "Epic relates source size and separation to penumbra width in its soft shadows and light properties guides.",
       "version": 1,
-      "fingerprint": "754f1cb11d896442c699bf20afd6e4ea84d12d5354b3e7c92ccbef003a1efc6a",
-      "reviewed": "2026-12-30"
+      "fingerprint": "2b420090aacc9cecf542488dc0bce8b0ac48206accfc22a140d2d3b8e260b740",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "A point source left a crisp circular shadow on the plate. A disk of radius 1.6 m softened the edge at the same gap. Lifting the ball broadened the penumbra, and moving the light switched the shadow side. The 64 visibility tests affect the plate alone.",
+      "reason": "Isolate measures 64 visibility tests per plate pixel. The courtyard retains separate lighting.",
       "version": 2,
       "fingerprint": "8d35fb1c550f997942c2d1750064b42b655e22dee7e3931f5506d9d4d1dfcd4d",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "In Isolate at a 0.38 m gap, changing radius from zero to 1.6 m replaced a crisp disk with a gray transition on the plate. The question connects gray to partial visibility across 64 rays.",
+      "reason": "At the same 0.38 m gap the 1.6 m disk replaces the crisp black oval with a grey transition.",
       "version": 1,
-      "fingerprint": "d842605e5abd959bd979555e660c433f61c5c73380ca6c40040b3f5fe1ae087e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "dbdb5f644862e1d37ebced0c71c49708b0d96b6174eaef8537cae40997e9e9ea",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The plate description explains partial disk visibility as the gray transition. Only light radius changes at fixed ball gap. Keyboard at 320 and 1440 px · Light radius 0 m to 1.8 m, Gap below ball 0 m to 1.1 m, Light offset -2 m to 2 m.",
+      "reason": "Phone view, split by keyboard and pointer, camera, offline settings and no-WebGL fallback checked.",
       "version": 1,
-      "fingerprint": "c8fe344ec9d648b5b69691718fa7b65dfa2ad9501488f188e1d0bef031821686",
-      "reviewed": "2026-12-30"
+      "fingerprint": "529d55358c410b3c35aeab0a8265eb40bb8f75a590a48305cad8232fb5f02c79",
+      "reviewed": "2027-01-01"
     }
   }
 }

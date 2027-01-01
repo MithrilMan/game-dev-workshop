@@ -4,52 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The negative-inside island now leads to a test point inside a cylinder cut. The text explains why a conservative bound can require extra steps and identifies the separate circle probe under Effect lab.",
+      "reason": "The island and lake let a reader predict which sign should survive a cylindrical subtraction.",
       "version": 1,
-      "fingerprint": "a1c468b1a895817bd4fd5023a490f4656dc6469bbd806438bfbbf7c4ec32daba",
-      "reviewed": "2026-12-29"
+      "fingerprint": "7954e015917392d99ecb22a6ce7af40d9681053e79a01dbc6a54e58a6952bb52",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing the radius from 32 to 112 reduces the distance by 80 units at the same external probe. The boundary and sign are labeled.",
+      "reason": "At a fixed probe, increasing radius by 80 lowered the reading from +109.3 to +29.3. Band changes left +58.3 intact.",
       "version": 1,
-      "fingerprint": "ac64d11d6e28e9bdfd32852d606a15a71f992a03b98f845f2d7e11cfb990a0b6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f82b02f59a06f62f5e48f0406a3a196d80c00d44918026a3cf0dbb5e4444b8c9",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "The Book of Shaders builds a circle from distance. Epic’s Mesh Distance Fields and GPU Gems 2 chapter 8 describe safe steps in empty space. The two sign tests apply that reasoning to the local sphere and cutter.",
+      "reason": "The Book of Shaders constructs circles by distance. Epic and GPU Gems explain bounded steps.",
       "version": 1,
-      "fingerprint": "71a920f2ddac9a6249f0bf471fe5a83772b2350c72f5daff5182e2b13e7947e4",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1bf9b365e12fb6b993ce3706d8702f58e142374f772c59eea05bedda42fa2e07",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The white contour stays legible inside nested outer bands. These illustrate distance outside the shape, with the sign convention left to the text.",
+      "reason": "Repeated star contours introduce equal distances around a noncircular shape.",
       "version": 1,
-      "fingerprint": "9cb8e563146d44d3caea80011b1f1ea4559c49681eb35d5b87a73b669297aa1b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "17967b5a8f5fb6d9d793b23741d66f355fac794f5de2b3f0349b00c6d8cbe57a",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "At zero radius the orb is solid. Widening the cutter exposes the sword and a gold inner wall before removing the orb. Four steps leave a thin crescent where most rays run out of budget in orange. At 80 steps the rim returns.",
+      "reason": "At cutter 0.5 and offset zero, four steps left most of the isolated rim orange. At 80 the turquoise annulus resolved.",
       "version": 2,
       "fingerprint": "8af33d7d1217d83ba6ca500b7e39c97f38deeca5db9c4eeaafb6bde5f4b3d915",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "With 72 steps and centered cutter, radius 0.50 m exposed the sword and gold inner wall through the solid orb. The sign question describes the retained region of a traced difference.",
+      "reason": "A centred half-metre cut exposes the sword and the inside gold rim at fixed step budget.",
       "version": 1,
-      "fingerprint": "16de41e836c2fb5e9704c893b52ebbb5715be9e1c3f997bbcbb493e8224ec4fd",
-      "reviewed": "2026-12-29"
+      "fingerprint": "fee3040a31421d7f9807ae77eb8d0596c2dd446f49083faf24c9e33a77c64004",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The centered half-unit bore exposes an inner wall at the same 72-step budget. The text distinguishes the traced boundary from mesh geometry. Keyboard at 320 and 1440 px · Cutter radius 0 m to 1.1 m, Cutter offset -0.9 m to 0.9 m, Step budget 4 to 80.",
+      "reason": "Phone and enlarged readings, keyboard probe, offline camera and no-WebGL drawing checked.",
       "version": 1,
-      "fingerprint": "8ce60a28691069ecb08a6641a6b1a3613bd92f81345b9d8e1518892ed1427688",
-      "reviewed": "2026-12-30"
+      "fingerprint": "53e0a31e0e3dfd7d161e6ed7ca7921180df9c73ce5d6df038bbe57209e43eebc",
+      "reviewed": "2027-01-01"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At ten units the disc reads −40 and the annulus +10. On the cut, 20 and 50 read zero and 35 is equally far from both boundaries.",
+      "version": 2,
+      "fingerprint": "0e37af7d416738e980c3962cbc9082deedddce93d6e5ae5b40ad44323b870f86",
+      "reviewed": "2027-01-01"
     }
   }
 }

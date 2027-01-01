@@ -1,17 +1,17 @@
-## Where snow settles on a cliff
+## Balance an arrow on the rock
 
-Compare the surface normal with the upward direction. A horizontal shelf faces up and scores highly. A vertical wall scores near zero, even halfway up a snowy mountain. This simple relationship lets snow follow the ledges of a changing mesh without repainting every rock.
+Point an arrow straight out of a surface. On level ground it points upwards. On a vertical cliff it points sideways. This arrow is the surface normal. Comparing it with the world's up direction gives us a convenient way to measure tilt.
 
-A slope test knows orientation but has no knowledge of the sky. A ledge inside a cave may qualify as readily as an exposed summit. Combine orientation with shelter or artist masks when accumulation matters. Use a smooth transition if tiny changes in the rock normals make snow sparkle.
+In the drawing, start with a low Slope limit. Find a turquoise stretch of ground and look for the matching snow on the other side. Pick an amber stretch. How far do you have to raise the limit before snow reaches it?
 
-## Put a number on a ledge
+## A high peak can still be bare
 
-Take a shelf that tilts sixty degrees away from horizontal. Its upward-facing normal tilts sixty degrees away from vertical. For unit vectors, the dot product with the upward direction is the cosine of that angle, or one half. A rule accepting values above one half keeps gentler slopes and rejects steeper ones.
+Choose Gentle slopes. Find a low white patch and a high dark face. Switch to Steep slopes. The limit has risen from 17 to 53 degrees. Turn the island and try to find ground that's still too steep. The mask is the pattern of places that passed this test.
 
-Move Slope limit in the illustration and track a flank halfway down the mountain. Allowing a greater angle admits that flank. If you are editing the raw dot-product cutoff in a material graph, the corresponding change goes in the opposite direction. A wider range of angles requires a lower minimum cosine.
+If you're building the material yourself, you might see a number called a dot product instead of an angle. For unit arrows it reads one when both point up, half at 60 degrees and zero on a vertical wall. To admit steeper slopes you raise the angle limit but lower the minimum dot product.
 
-## Which normal should decide?
+## Try it inside a cave
 
-A broad stone slab can point upwards while its tiny engraved ridges face sideways. A mask driven by the overall shape gives the whole slab a chance to collect snow. A mask driven by every tiny change in the shading normal can produce a salt-and-pepper pattern. Choose the scale of the supporting surface before adding finer breakup.
+Imagine cutting a tunnel through the mountain. Its floor points up too. Would you expect snow there? For an outdoor snow system I'd combine the slope test with a check for exposure to the sky or give the artist a way to erase the snow locally.
 
-Turn the slab upside down. Its downward normal now gives a negative value. Taking the absolute value would allow snow to settle on the underside as easily as the top. That choice may be useful for selecting all horizontal faces of a building, but it loses the distinction that gravity makes important here.
+I'd also start with the overall slope of each ledge. Letting every tiny scratch in the rock decide whether snow sticks can turn a broad white shelf into a mess of speckles.

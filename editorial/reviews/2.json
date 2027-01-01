@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A raised spear shows why gap width at display size matters. A roof occlusion and attack windup test identity and intention separately.",
+      "reason": "The guard separates identifying a weapon from seeing a thrust in time to respond.",
       "version": 1,
-      "fingerprint": "45aeab73b1ff25ec335e1e2774830be69cbe1ca5f6c4311ed34c0df436face6a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "85a84350a20261352336e94bb7ff1112f36f3d7f813dbdf7f496d6cf8d426f93",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At minimum the weapon tip almost merges with the helmet. At 35 px separation the shaft and tip read clearly through the gap beside the head, even in one color.",
+      "reason": "At minimum the shaft almost touches the head. Moving it out lets the background show through.",
       "version": 2,
       "fingerprint": "f0a289027a7b247366dfbaa67bb337e3a6e29cc14df31a0f59012250ff9231ea",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Moonlight separates the staff from the leading foot and leaves a clear opening under the trailing cloak at phone width.",
+      "reason": "Moonlight makes the staff and the space beside the head easy to trace.",
       "version": 1,
-      "fingerprint": "8dfa6567834a75ab3dca96f89f1156cee44c402a4d7b459de67e4e1ca8e45d64",
-      "reviewed": "2026-12-27"
+      "fingerprint": "691556e00c8cb55191c8b2d7647197ed676f3745811d777a45d37215bd5989f4",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Riot distinguishes signature shapes and secondary details, and names facing direction as a silhouette cue. The linked Valve and Riot readings remain about the lance and pose comparison.",
+      "reason": "Riot and Valve discuss silhouettes and visual identity in play.",
       "version": 1,
-      "fingerprint": "a23a63e11f89683d18b7b506db065b912ac5957bd15760460f1f0f9b1d36ea29",
-      "reviewed": "2026-12-30"
+      "fingerprint": "a63f2f3f61ba24b828d8cec26c1983eee5da823c75739d7afee590f1168cb697",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving the shaft from its starting pose to a 35 px offset gradually uncovers the helmet outline. The unlit figure tests readability from this single angle.",
+      "reason": "Reach varies from 14 to 182 cm. At short reach the shaft overlaps more of the pose.",
       "version": 1,
       "fingerprint": "1d71cba3f881cb8b05efb6f4611ad79d4f1b764bd5edfed15f917e3bf44948ec",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The extended spear clears the helmet at the front, merges with it around 50° and emerges on the opposite side at 90°. Short reach hides the shaft earlier. Solid ink tests only the outer contour.",
+      "reason": "The same meshes are projected in solid ink. Turning removes a gap without retracting the arm.",
       "version": 2,
       "fingerprint": "8145bafbed1f1b3f25d59e1ce610f390d2efb88ed156c03f036eb4f8321c8603",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "A clear strip of yellow between lance and body nearly closes in profile. The arm is foreshortened rather than retracted.",
+      "reason": "With reach held at 165 cm the lance moves from one side to the other, passing over the head near mid-turn.",
       "version": 1,
-      "fingerprint": "5dbdb96bd9c2ad2d971bfbd2888b8e274d7e90813504e42d1b01b56b16cab7eb",
-      "reviewed": "2026-12-29"
+      "fingerprint": "46af0c3c03e9853bb66786ce73142d0c0bd0ef1239c0752d043839f5c03f3476",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The sentry readout kept 165 cm reach at a 90° turn. The description explains why the lance can disappear. Keyboard at 320 and 1440 px · Arm extension 0% to 100%, Turn 0° to 90°.",
+      "reason": "The solid ink comparison, keyboard turn, offline settings and no-WebGL lance sketch stayed usable at phone width.",
       "version": 1,
-      "fingerprint": "82048884748ffe1e01609b90d7b2f517d48590bab2630935ba21bb3c50d79513",
-      "reviewed": "2026-12-30"
+      "fingerprint": "8cbdc47ddb9392720323da9675613c8121d7fbe3d8c4a73183b5cab5f9815daf",
+      "reviewed": "2027-01-01"
     }
   }
 }

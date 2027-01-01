@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The orbit exercise connects the length of a grazing path with a bright horizon. A white wall at dusk separates sky rendering from ambient lighting updates.",
+      "reason": "A line along the peel of an orange explains the low sun path before comparing lit and shaded walls.",
       "version": 1,
-      "fingerprint": "9b74ef7543547619ef576857f3568ec5fd1b9e2af56594dbbad2f8b63ca02621",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0e930ba1820d81a3c1f7deab34d72a098538d3ab8a92fa992883f483978ce48b",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "With a high sun the sky matches the blue reference. Lowering it warms the horizon first while blue remains higher up, showing a qualitative change in sky color.",
+      "reason": "As the disk falls the horizon warms first while the upper sky remains blue.",
       "version": 2,
       "fingerprint": "028be7f85ff59ed5e05b576855e6157593d6fc82736f3e2ba47eb55cd0196346",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The narrow electric blue band is continuous along the arc of the planet, meeting the warm sunrise against a dark sky. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "reason": "The thin illuminated planetary rim gives a grazing path through the air.",
       "version": 1,
-      "fingerprint": "a8ea252d906a2a1346a4121d9028a59bf151b74cb36378f1a2a80d79a9e67362",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8dacd56a53e29826b017ef9aeed89d34f4d8f48a8faedf8ba7902ee852983635",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Sunset progress ties the falling disk to a warmer horizon. The caption identifies the sky as an illustration of the longer atmospheric path.",
+      "reason": "Raising aerosol load broadens the pale region. The high sun stretches on the angular map.",
       "version": 1,
       "fingerprint": "e9161b2c41eb92d389524171ff5b1ba01e071860cfd87b61196abc9c2df13c7a",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems 2 explains density, scale height and light paths. Epic’s atmospheric settings identify separate Mie and aerial perspective controls. The diagram is a qualitative sky-color comparison.",
+      "reason": "GPU Gems explains altitude-dependent scattering. Epic describes molecular and aerosol controls.",
       "version": 1,
-      "fingerprint": "60496f5ac728b1cbd610c2c6dd9f108222a75d49cdb60dfab9184626504e6d87",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e1d2f2ddb0b1080d204a0f8c3aeebf967f7f40b0a255b1cffc90cbc97cb3a8e2",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At zero elevation a narrow orange band outlines the ridges. At 52 degrees the disk stretches high in the blue angular map. More aerosol broadens the bright region near the sun at low elevation.",
+      "reason": "The spherical estimate uses fourteen view steps and six sun samples per step with one scattering event.",
       "version": 2,
       "fingerprint": "a4c9f36c718a0c32e03c2e8a9632aced0ccdbb724189ac8c67147b69d4895b2d",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The orange horizon at one degree gives way to a blue sky at 45 degrees. The mountain edge stays put and the high disk is stretched by the map.",
+      "reason": "At 35% aerosol, 1° gives a warm band on the ridge, 45° a high bright region in blue.",
       "version": 1,
-      "fingerprint": "c337283668a4845b78521426f10650a9161979c996d78abb8232d1f748230823",
-      "reviewed": "2026-12-29"
+      "fingerprint": "9ffcc0bfc38a6df4e85e2dc2a68d34b3728b21881105d6df747830a0b6143fb7",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The high-sun result gives 45° elevation and the two sampling counts. The description identifies the horizon and overhead comparison. Keyboard at 320 and 1440 px · Sun elevation 0° to 52°, Aerosol load 0% to 100%.",
+      "reason": "Elevation, keyboard reset, phone readout, offline links and the illustrated sunset fallback checked.",
       "version": 1,
-      "fingerprint": "6a80755c38569f3eaf46a9e6b45e5b8c5953e85215908e3f333420a3739d47c2",
-      "reviewed": "2026-12-30"
+      "fingerprint": "bdd33b439e7ebf7bf812d98b3db84964e8042189f50b7a1f5de321c3c3f1fdc3",
+      "reviewed": "2027-01-01"
     }
   }
 }

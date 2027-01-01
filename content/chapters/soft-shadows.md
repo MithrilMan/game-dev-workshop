@@ -1,17 +1,17 @@
-## Half a lamp is still a light
+## Look at the lamp from the tabletop
 
-Place a hand between a desk lamp and a table. At some points on the table the hand covers the entire luminous surface. Near the edge of the shadow it hides only part of the lamp. The visible fraction changes gradually across a region called the penumbra.
+Imagine sliding your eye along the table from the darkest part of the shadow into the light. First the ball hides the entire lamp. Then a sliver of light appears. More of the lamp comes into view until you can see the whole thing. The distance you travel during that partial view is the width of the penumbra.
 
-Move the hand closer to the table and that transition narrows. Enlarge the lamp and it generally broadens. A uniform blur can soften a hard outline, but compare the fingertips with the wrist when they sit at different heights. Their transitions should often have different widths.
+In the drawing follow the lines from the two ends of the lamp past the same edge of the blocker. Where do they meet the floor? Increase Emitter width and watch how far apart the landing points move.
 
-## Read the shadow from the table
+## Make the light bigger
 
-In the diagram, follow a line from one end of the emitter past the edge of the blocker. Repeat from the opposite end. The two lines meet the table in different places. Between those points, an observer on the table could see some of the source around the blocker. The endpoints mark the limits of partial visibility for that edge.
+Choose Point source. There are only two possibilities at each point on the plate. Either the ball blocks the direction to the source or it doesn't. Now choose Wide disk. The lamp's centre and the ball haven't moved. Where did the grey band come from?
 
-Change Emitter width while keeping the blocker fixed. As the source grows, the two lines fan apart. The transition can become so wide that a small blocker fails to hide the whole source anywhere. Its shadow then has no fully dark center even in a scene with just one lamp.
+The experiment tests 64 positions on a circular light for each spot on the plate. Some paths get past the ball and others stop. The plate shows the resulting variation. The courtyard around it keeps its own lighting.
 
-## Softness carries a scale cue
+## Lift the ball
 
-Compare the shadow of a railing cast by a nearby window with its shadow in direct sun. The sun is enormous, yet it occupies only a small angle in the sky. A window seen from a few steps away can span a much larger angle and make the softer shadow.
+Leave the disk wide. Lower Gap below ball to zero and inspect the contact. Then lift the ball slowly. A small movement across the table now changes your view around the ball more gradually. The soft part spreads out.
 
-For an everyday check, put the same desk lamp at two distances and compensate its brightness between shots. As the lamp moves away it appears smaller to the blocker. Watch the edge sharpen even though the luminous panel has kept its physical dimensions.
+If the shadow looks too blurry in a level, check the lamp from the object's position. A nearby window can fill half your view. The sun is enormous but looks tiny in the sky. It's the angle the source fills that matters here.

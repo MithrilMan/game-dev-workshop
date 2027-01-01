@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The porch and alley compare visible sky. The temple test now explains why step tops and sides respond differently while the simple hemisphere fill cannot detect overhead shelter.",
+      "reason": "The door and covered passage separate incoming sky directions from actual shelter.",
       "version": 1,
-      "fingerprint": "3d7b42ad581c172341be84184ca9bde6746b415c5d0d20823a151845e3510118",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1c1269372d276fa5e716bdc19e0566c7ba3ca1860097fa1b45d03f648741d778",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The sun ray stays intercepted by the same roof. At high sky intensity the exposed strip and sky-facing side of the sheltered sphere turn cyan, with separate incoming arrows from the open side.",
+      "reason": "The roof stops the sun throughout. At full fill arrows from open sky brighten the exposed patch and one side of the sphere.",
       "version": 2,
       "fingerprint": "1778d18cddd3d41c67615dca0dc4ed269ca0c0eaa480951e2b01ef65ad8b7010",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Both the blue shaded wall and the deeper porch shadow are readable despite the bright daylight at the left.",
+      "reason": "The darker porch gives the reader a second surface with less sky access.",
       "version": 1,
-      "fingerprint": "f20370650399a7deb3e926a0bc21fdf53e0add16ddf9fd78ca43543c6ca43e20",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5a7a86ab61031d43d2169b50fb06ba371700a94f78c7e134d502d42f89a767f4",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "As sky intensity returns from zero, the open floor and one side of the sheltered sphere brighten. The short sun arrow remains stopped at the roof, isolating sky fill.",
+      "reason": "Direct Isolate stays black under either sunless preset. Adding sun brings direct light back.",
       "version": 1,
       "fingerprint": "02d7f3e8ed50a370ce6123c3fde7c8e46290a6b7598eea965bc261d0ea055847",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Sky Lights documents stationary shadowing and the interaction with scene geometry. LearnOpenGL’s diffuse irradiance treatment explains incoming directions. The simple hemisphere in the temple omits those visibility tests.",
+      "reason": "Epic discusses Sky Light occlusion. LearnOpenGL integrates incoming diffuse illumination.",
       "version": 1,
-      "fingerprint": "854ee3736cb8fdff8179bab7beef0cf01a1082b6e1c0759b1e04340ab1a8c141",
-      "reviewed": "2026-12-29"
+      "fingerprint": "e3e2682d50d61d6cf23843178277f1bbfb8d5f5eab6702e2dcd4d326bdf33b0e",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "With sun and sky both at zero the stone went black, leaving emission and background visible. Raising only Sky fill lit the upward-facing paving blue. The hemisphere has no shelter test or hidden room light.",
+      "reason": "The orientation blend fills upward surfaces without a roof query. The isolated signal shows direct light only.",
       "version": 2,
       "fingerprint": "d90874284944b1e49d92d64348cac337829c9799d35f96be1b35ec7328495f73",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "With sun power zero, raising sky fill brought back cool paving and warmer upright stone faces while the gem stayed luminous. The shelter question targets the missing roof test in this hemisphere model.",
+      "reason": "At zero sun the sky control brings blue treads back from black while the cyan gem stays visible.",
       "version": 1,
-      "fingerprint": "13ffaf7c2248e231d8aae61bcf011af9ab89fb86fd09d3b2060dfd3a12f93704",
-      "reviewed": "2026-12-29"
+      "fingerprint": "03ed9c6fbe5d38ff7e71dafefc25e5ab0b16382d74fd9d779d37f110b75b648d",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "With sun power zero the description distinguishes cool upward faces, warmer sides and persistent gem emission as fill increases. Keyboard at 320 and 1440 px · Sun power 0 to 7, Sky fill 0 to 3, Sun azimuth -125° to 125°.",
+      "reason": "Camera, split, keyboard and phone settings survived offline. The roof illustration worked in fallback.",
       "version": 1,
-      "fingerprint": "f77d0a7815e0cd64383fd52c964584d56484027bb59636db910d4aeecaf521d5",
-      "reviewed": "2026-12-30"
+      "fingerprint": "fc71641abb27f9d1f6c3552518bab5c453501c16b8a51474280cc56f13f8fbff",
+      "reviewed": "2027-01-01"
     }
   }
 }

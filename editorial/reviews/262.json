@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The handrail example introduces crossing edges and area estimates. The wing study explicitly substitutes run-length differences for the full pattern and table search.",
+      "reason": "Follow a railing up a step to infer the slope and try the same reasoning on the stripe.",
       "version": 1,
-      "fingerprint": "b809aa24ab233488a0487400e95132d42bf231d7961ad8537aea91b89b1cbf20",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ae63fe30770a45f8d107a92476e5f79ee27b66063d6d1bc60bed18327131756f",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Two corners bracket the measured run of the staircase. As it grows from two to six pixels, the softened pixels on the companion edge follow the new pattern.",
+      "reason": "Increasing the horizontal span separates the turns. The intermediate shades follow that span.",
       "version": 2,
       "fingerprint": "562c4fc12f07ca836bf2b7f41cba46ab758d11b6d0fdb34e690a1bb35b94ac9f",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "The SMAA authors describe subpixel features and geometric pattern detection. Epic’s FXAA overview provides a simpler spatial filtering comparison.",
+      "reason": "The authors describe pattern searches and area weights. The engine comparison situates spatial filtering.",
       "version": 1,
-      "fingerprint": "126da4cb1140d6cf567125ca827db4f1f5986b8c5b401452f4ae942b2152302f",
-      "reviewed": "2026-12-29"
+      "fingerprint": "afbf0c7baf05f0acf2d8fdca0e1ddc06ca00dec3fb8e601514740e234a8238d7",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The turquoise and gold diagonals have distinct slopes and legible step lengths at small size. Checked at 320 px on the ImageGen study.",
+      "reason": "The stepped roofline against the snowy peaks makes the high contrast diagonal easy to find.",
       "version": 1,
-      "fingerprint": "357da2866de7f9538a67ad441775fca90198b948f97dd5167d2460961db73eba",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d40e62fc8fdebce1527500e97f033f5e2d79ca4a9491ded3d14191461aeb07a0",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing run length moves the highlighted corners and redistributes the edge blend. The caption identifies the weights as examples of partial coverage.",
+      "reason": "Zero weight restored both sharp boundaries of the stripe at the long setting.",
       "version": 1,
       "fingerprint": "5ff595dd9fbb4cc964026abff1551a75f072cf31138446176ae01c98b3aaba74",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "With a one-pixel search only short portions soften. A ten-pixel search spreads the ramp farther along the right stripe. Zero weight restores the reference. The approximation measures horizontal runs without SMAA area tables.",
+      "reason": "The paired row search blends opposite ends of each rise. The solid stripe and sky interiors stay clean at full weight. No area texture or diagonal pass.",
       "version": 2,
       "fingerprint": "d35f6edcfc834c26cb27c09db372d533094e92ed2081be8525aebcb7b511f733",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "With full coverage weight the longer search extends blending along the right-hand steps. The left stair pattern stays fixed. The model measures horizontal runs only.",
+      "reason": "At ten pixels the right edge has a longer gradation near the turns than at one. Both left staircases match.",
       "version": 1,
-      "fingerprint": "1fa1e06a4d01d5ca312b7abd6e2b038a9d8f8de17ffa70e79e59b9f64b785b07",
-      "reviewed": "2026-12-29"
+      "fingerprint": "15941aa8272ff4cd63ec8a31d9f5d4cc951dac5582788f5a29cc7c67979c71b8",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The step-end description and ten-pixel search radius distinguish increasing the search distance from changing coverage. Keyboard at 320 and 1440 px · Search distance 1 to 10, Coverage weight 0% to 100%.",
+      "reason": "Compared mobile and large views, enlarged steps, keyboard adjustment, saved offline settings and the still fallback.",
       "version": 1,
-      "fingerprint": "ff8929b00a90ec92d50702b14ce09424d27146936bdc83fc1c330e62385cbb89",
-      "reviewed": "2026-12-30"
+      "fingerprint": "dcd78e03b7129f475681ae1a3b72a73428a4bde947fadfbac5a265424e7c5f9a",
+      "reviewed": "2027-01-01"
     }
   }
 }

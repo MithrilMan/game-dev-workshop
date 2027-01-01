@@ -1,17 +1,17 @@
-## Why a sword follows the hand
+## Rest your elbow on an imaginary shelf
 
-A character skeleton is a hierarchy of coordinate frames. Turning the shoulder carries the elbow, wrist and fingers along because each child transform is evaluated relative to its parent. A sword attached to a socket on the hand inherits that entire chain.
+Hold your forearm at a right angle to your upper arm. Raise your upper arm without changing that bend. Your hand travels quite a distance even though you haven't moved your wrist at all.
 
-Play a swing while displaying only the joints and sword. If the blade points the wrong way, check the hand attachment and joint orientation. If the sword travels correctly but the wrist collapses, the problem is likely in how the visible mesh follows those joints.
+Try Shoulder angle in the drawing. Watch the second link travel with the first. The shoulder is the parent and the elbow is its child. We describe the elbow's turn relative to the upper arm. When the upper arm moves, it takes that frame of reference with it.
 
-## What the elbow inherits
+## Read the two claws
 
-Change Shoulder angle and follow the orange wrist point. The whole bent arm swings around the shoulder. The forearm keeps the same bend relative to the upper arm, yet the wrist changes both its world position and the direction in which it points. The clip can create that broad motion by changing a single joint.
+Choose Level shoulder. Both elbows bend 55 degrees. Before choosing Raised shoulder, try to predict the direction of the right forearm after its upper arm turns another 34 degrees.
 
-Now imagine rotating only the forearm. The hand still follows, but the shoulder remains in place. Information traveling down the hierarchy gives the animator a predictable way to layer a wrist flourish on top of a full swing. Holding the wrist at a fixed point while the shoulder moves requires additional coordination.
+Follow the dotted guides. The right forearm ends up at 89 degrees, almost vertical. Its elbow still bends 55 degrees relative to the upper arm. Turn Elbow yourself. Both claws respond, but neither shoulder needs to move. The angles add so neatly here because the entire chain lies in one plane.
 
-## Transfer the swing to a larger character
+## Make the sword meet the shield
 
-A tall opponent can inherit the timing of the swing while tracing a wider arc because its arms are longer. If the blade must strike a particular shield, playing identical rotations on both skeletons will rarely give identical contact.
+An animation can store joint poses at selected times, called keyframes, and calculate the poses between them. Attach a sword to the hand and it inherits the motion of the whole chain. If the grip points the wrong way, check that attachment before editing the swing.
 
-Compare their resting poses before copying animation. One skeleton may describe raising the arm as a rotation about a different local axis. Retargeting accounts for those reference frames and may adapt the reach. Watch the tip of the blade and the planted feet to judge the result, since both have to meet objects outside the joint hierarchy.
+Give the same movement to a taller swordsman. A longer arm draws a larger arc and the blade may now pass through the opponent's shield. When adapting the animation, watch the point of contact. The elbow angles can look perfect while the sword misses its mark.

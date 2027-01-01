@@ -1,17 +1,17 @@
-## What survives a turn?
+## Take all the detail away
 
-A guard holding a spear across the body reads instantly from the side. Turn the guard towards the camera and the shaft shrinks to a dot. The pose has erased the very feature that separated the guard from a swordsman.
+Fill the guard and the spear with one solid colour. You've just made a silhouette. You can still see the outside edge, and wherever the background shows through it draws another useful shape. The wedge between an arm and the body might tell you exactly where the elbow is.
 
-Fill the whole character with black and scrub through a walk cycle from the actual game camera. Count the moments when hands disappear into the torso. Moving an elbow out a little or tilting the shaft may recover more information than enlarging the weapon. Check the idle pose too. Players often meet the guard standing still.
+In the drawing, bring the shaft close to the head. Can you tell where the weapon ends and the helmet begins? Open the gap again. Notice how much you learn from a little strip of empty space.
 
-## One outline can answer two questions
+## Try to hide an extended arm
 
-First identify the kind of enemy. Then identify what it is about to do. A long helmet crest may be all you need to recognize the captain, yet the difference between standing guard and preparing a thrust could depend on a much smaller opening between wrist and waist.
+Choose Reach out and look at the distance between the lance and the helmet. Keep Arm extension at 90 percent. Slowly turn the sentry towards Turn sideways. Stop where it's hardest to recognise the weapon. Does it stay hidden all the way to the end?
 
-Compare the two lance poses in the drawing. Trace the boundary of the blank space beside the shaft. Once that opening closes, the eye has to reconstruct the weapon from the few parts that still protrude. Keeping the tip clear can communicate the weapon’s direction even when the middle of the shaft is hidden.
+A hand held well away from the body can sit directly in front of it from your viewpoint. The solid ink removes shading and colour so you can see exactly what survives that overlap. Sometimes a small change in the elbow or a tilt of the shaft buys more space than making the whole weapon larger.
 
-## Put the cutout back in the level
+## Which message matters first?
 
-A gap several pixels wide in a concept sheet can shrink below a single pixel in a tactical view. Reduce the cutout to the expected character height and lay it over the brightest and darkest parts of the arena. A gap survives only if enough of the background shows through to separate the shapes.
+A tall crest might be enough to tell players that this is the captain. To tell them a thrust is coming, you might need a different gap between the wrist and the waist. Check both the idle pose and the instant before the attack.
 
-Finally, cover the lower body as a low roof might. If the attack cue lives entirely in the stance, players behind the roof will miss it. Change the shoulder line or lift the spear tip during the windup to carry the same intent higher in the frame.
+Try the cutout at game size with the lower half hidden by a low wall. If the warning lived entirely in the stance, move some of it up into the shoulder or the spear tip. Give players a chance to see the attack before they have to dodge it.

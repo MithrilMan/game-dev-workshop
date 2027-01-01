@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Provides a measured fade example and compares opaque and transparent surfaces to diagnose missing depth evidence.",
+      "reason": "A dust card crossing a step motivates a ten-centimetre example and the missing glass depth case.",
       "version": 1,
-      "fingerprint": "627814580698204d243ef8297f0c50a73e3e943e922cd9b626712386a784a29b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9b62a7f96378db9ba1a84d1bbd0b92ba340e398069e961754e637078d3107a7d",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The sharp purple floor cut disappears progressively from the bottom up as the fade widens. The caption distinguishes the drawn height proxy from the depth gap used in a shader.",
+      "reason": "Widening the fade softens the lower purple contact without lowering the upper opacity.",
       "version": 2,
       "fingerprint": "871f3ad2b9002768a5be970bd13c881488e9b5de2e2464efba4101c7cce9d7a3",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Widening the fade softens the floor contact before the upper dust. The caption identifies height as a side-view proxy for the scene depth difference.",
+      "reason": "Height changes the centre gap from −35 to 97 cm. Clear of the ledge both puffs look alike.",
       "version": 1,
       "fingerprint": "66514469422d855ed077dacb8eec167bd37681cb3091781288d8b363fb78b688",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s DepthFade identifies the translucent intersection and world-space fade distance. Unity’s URP depth reconstruction example demonstrates camera depth sampling and coordinate conventions.",
+      "reason": "Epic explains depth fade. Unity shows how to reconstruct depth from a camera sample.",
       "version": 1,
-      "fingerprint": "c1253654e26712898fdcc5dd89dd053b5770aba8791308dd6f83d12ce80d7b7e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "53705b5af817e356f76e4eb64196fd6ad59557d4b7740b046f8eedb4576232dc",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The low angle exposes dust meeting both the floor and the rock face. The overlap gives a clear location to inspect for hard edges.",
+      "reason": "Dust against sharp rocks gives a visible boundary to judge.",
       "version": 1,
-      "fingerprint": "50f522fb1c7e9d1a8773796cd196de61192d5d369d1dd74178e5c695bfe7509d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "491f4ef5f234b20dc58245ab68aa9557da5f04f045c582e16c3cfbb1a52422f5",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Lowering the sprite puts its center 35 cm behind the ledge. Raising it gives 97 cm clearance and both views look alike. At the default gap a long fade softens only the right contact against the synthetic depth slope.",
+      "reason": "The shader fades against a synthetic slope and leaves hidden dust out of both views.",
       "version": 2,
       "fingerprint": "bffa10f747d11c46d71394fa931cd6303aad26679ebef715135ce4326a1cb179",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At a zero center gap the left crop remains hard while an 80 cm fade nearly removes the bright contact on the right. The shader uses a synthetic slope and positive depth gap.",
+      "reason": "At zero centre gap an 80 cm fade removes the abrupt base on the right while one centimetre leaves a cut.",
       "version": 1,
-      "fingerprint": "70a1f313999b78311183455990cc30bf8556a57d1a0c4ba674edd2e32a88bba5",
-      "reviewed": "2026-12-29"
+      "fingerprint": "12cb78b15538583b82809e77640b87c3486ff1f35aae5c742402ae13a783eb1b",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The center gap stayed at zero. The right-hand dust fades across 80 cm at the ledge, distinguishing fade distance from separation. Keyboard at 320 and 1440 px · Sprite height -60 cm to 72 cm, Fade depth 1 cm to 80 cm.",
+      "reason": "Keyboard height, phone gap value, offline links and the floor illustration in fallback were exercised.",
       "version": 1,
-      "fingerprint": "bf576083f26506581937377af268006e1bd692a56babc1701a98f3758fe15f6d",
-      "reviewed": "2026-12-30"
+      "fingerprint": "4c30caf480309d7b16481ffd6b236dcb8348f49b9b448758d5f42862bc86f861",
+      "reviewed": "2027-01-01"
     }
   }
 }

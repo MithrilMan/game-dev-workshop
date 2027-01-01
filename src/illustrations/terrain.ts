@@ -609,6 +609,32 @@ export const terrainPlates: Plates = {
     'Frame',
     (p) => Math.min(7, Math.floor(p * 8)) + 1 + ' / 8',
   ),
+  83: pic(
+    'Solid disc · radius 50',
+    'After cutting a hole · radius 20',
+    'Move the white point outwards. Gold measures the shortest trip to an edge. A negative reading means solid material. At the centre of the hole the point is in empty space, even though it started inside the disc.',
+    (cut, p) => {
+      const r = Math.round(p * 100)
+      const distance = cut ? Math.max(r - 50, 20 - r) : r - 50
+      const edge = cut && r < 35 ? 20 : 50
+      return (
+        dot(59, 66, 50, '#186769') +
+        oval(59, 66, 50, 50, C, 2) +
+        (cut ? dot(59, 66, 20, B) + oval(59, 66, 20, 20, C, 2) : '') +
+        line(59, 66, 159, 66, S, 1) +
+        line(59 + r, 66, 59 + edge, 66, O, 4) +
+        line(59 + edge, 60, 59 + edge, 72, O, 2) +
+        dot(59 + r, 66, 5, B) +
+        dot(59 + r, 66, 3.5, W) +
+        text(178, 30, 'Distance', W, 13) +
+        text(178, 52, (distance > 0 ? '+' : '') + distance, O, 19) +
+        text(178, 102, distance === 0 ? 'On edge' : distance < 0 ? 'Inside' : 'Outside', W, 14)
+      )
+    },
+    'From centre',
+    (p) => Math.round(p * 100) + ' units',
+    10,
+  ),
   84: pic(
     'Dry paving',
     'A mask reveals wet stone',

@@ -117,6 +117,13 @@ vec3 wing(vec2 p){
 vec3 sampleWing(vec2 p,float width){return wing((floor(p*vec2(width,width*.5))+.5)/vec2(width,width*.5));}
 float edge(vec3 c){return dot(c,vec3(.2126,.7152,.0722));}
 `
+// A single stripe with two clean edges. The search measures each run on the pixel grid.
+const stripedWing = /* glsl */ `
+vec3 stripe(vec2 pixel){
+ float row=pixel.y-floor((pixel.x+2.)/5.)-14.;
+ return row<0.?vec3(.26,.86,.78):row<4.?vec3(1.,.75,.28):vec3(.11,.2,.39);
+}
+`
 const samplingCases: Record<number, string> = {
   ...Object.fromEntries(
     [270, 271].map((id) => [
@@ -144,15 +151,24 @@ const samplingCases: Record<number, string> = {
  vec3 t=sampleWing(p+vec2(0.,1./16.),32.),u=sampleWing(p-vec2(0.,1./16.),32.);
  float dx=abs(edge(l)-edge(r)),dy=abs(edge(t)-edge(u));
  col=uv.x<.5?m:mix(m,dx<dy?(l+r)*.5:(t+u)*.5,.75*B*step(A,max(dx,dy)));`,
-  262: `vec2 p=vec2(fract(uv.x*2.),uv.y);vec3 m=sampleWing(p,45.);
- float l=0.,r=0.;
- for(float i=1.;i<=10.;i++){
-  if(i>a)break;
-  if(l==i-1.&&distance(m,sampleWing(p-vec2(i/45.,0.),45.))<.01)l+=1.;
-  if(r==i-1.&&distance(m,sampleWing(p+vec2(i/45.,0.),45.))<.01)r+=1.;
- }
- vec3 n=sampleWing(p+vec2(0.,sign(r-l)/22.5),45.);
- col=uv.x<.5?m:mix(m,n,B*.65*abs(l-r)/(1.+l+r));`,
+  262: `vec2 p=floor(vec2(fract(uv.x*2.),uv.y)*40.);vec3 m=stripe(p);
+ col=m;
+ // Measure the shared boundary, not the entire background run on either side.
+ // This particular stripe rises to the right, so opposite ends shade opposite rows.
+ if(uv.x>=.5)for(int side=-1;side<=1;side+=2){
+  vec2 dy=vec2(0.,float(side));
+  vec3 n=stripe(p+dy);
+  if(distance(m,n)<.01)continue;
+  float l=0.,r=0.;
+  for(float i=1.;i<=10.;i++){
+   if(i>a)break;
+   vec2 dx=vec2(i,0.);
+   if(l==i-1.&&distance(m,stripe(p-dx))<.01&&distance(n,stripe(p+dy-dx))<.01)l+=1.;
+   if(r==i-1.&&distance(m,stripe(p+dx))<.01&&distance(n,stripe(p+dy+dx))<.01)r+=1.;
+  }
+  float coverage=.5*max(0.,float(side)*(r-l))/(1.+l+r);
+  col+=B*coverage*(n-m);
+ }`,
   263: `vec2 p=vec2(fract(uv.x*2.),uv.y);vec3 m=sampleWing(p,34.);
  for(int i=0;i<12;i++){if(float(i)>=a)break;
  vec2 j=fract(vec2(float(i)*.618,float(i)*.373)+.5)-.5;
@@ -213,7 +229,7 @@ export function screen({ root, id, a, b }: Study) {
  const vec2 aspect=vec2(2.,1.);
  float hash(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.54);}
  ${id === 234 ? 'uniform highp sampler3D lut;' : ''}
- ${road ? highway : sampling}
+ ${road ? highway : id === 262 ? stripedWing : sampling}
  void main(){
  vec2 uv=v;
  ${road ? 'source=vec2(' + ([226, 231].includes(id) ? '.15+.7*A' : '.64') + ',.718);' : ''}

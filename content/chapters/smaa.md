@@ -1,19 +1,17 @@
-## A staircase can reveal a diagonal
+## Read the staircase
 
-Look at a magnified diagonal line on a pixel grid. The lengths of its horizontal runs and the points where neighboring edges meet provide clues about the continuous shape that produced it. SMAA searches those patterns and uses precomputed information to choose blending weights near the boundary.
+Suppose the handrail goes up one row of pixels every five columns. From the middle of any one step you see a perfectly horizontal edge. You have to follow it to the ends to find the clues that it's part of a slope.
 
-Check a shallow diagonal and a small corner beside it. Preserving the corner while smoothing the long slope is harder than blurring both. The basic spatial pass uses one image, while additional SMAA variants can bring in more samples over space or time.
+Lengthen the highlighted run in the drawing. Look at the turns at its ends. The distance between them tells you something about the slope. If the edge rises one row over a longer run, the climb must be shallower.
 
-## What can a run of pixels tell us?
+## How much of a pixel belongs to the rail?
 
-Suppose a handrail rises by one pixel every five pixels across the screen. A short horizontal stretch between two changes in height could be part of a shallow slope. If the stretch turns sharply around a right angle instead, the corner may be a deliberate feature that should remain sharp.
+Imagine the true edge crossing the corner of a pixel. A little of the rail's colour mixed into the background could suggest that small overlap. Farther along the run, the rail might cover nearly the whole pixel. Applying the same blur everywhere would lose that difference.
 
-Follow the marked run in the illustration to its ends. The edge map describes where neighboring samples differ. A search along the edge finds how far it continues and which way the crossing edges turn at its ends. For recognized patterns, the algorithm can use stored area estimates to decide how strongly the colors on each side should contribute.
+SMAA first finds edges, searches along them and uses the pattern of distances and crossings to look up blending weights. That long name refers to using the shape of the pattern to infer detail smaller than a pixel.
 
-## The neighboring pixel gets a share
+## Follow the gold stripe
 
-Imagine a diagonal crossing only a narrow corner of a dark pixel. A little light from the bright side can suggest that partial coverage. Applying the same blend everywhere along the run would give the edge a uniform fuzzy border. Varying the weights lets a shallow slope progress more gradually across the grid.
+Compare Short search and Long search. Watch the ends of the horizontal steps in the right picture. You're looking at a close view of the gold stripe on a wing. With a longer search, more of the transition can vary along each run. Lower Coverage weight to zero and the original steps come back.
 
-On the live wing, compare Search distance one and ten at full Coverage weight. The model measures matching colors to either side and uses the difference in run lengths as a shortcut. It omits the precomputed areas and diagonal searches of the full method.
-
-The spatial evidence has a limit. A thin rail can disappear between sample locations during a pan. An edge search has very little to work with in the missing section. When comparing two SMAA options, check whether either also uses samples from other frames or additional coverage positions.
+This study looks along the boundary between two rows. Near one end it brings a little colour down from above. Near the other it brings colour up from below. It assumes the stripe rises to the right. It leaves out SMAA's area tables and diagonal searches. The distinction matters when comparing results. Try a thin rail during a pan as well as a still wing. If pieces of the rail vanish between samples, a spatial pass working on that one image has very little evidence to work with.

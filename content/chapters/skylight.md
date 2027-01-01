@@ -1,19 +1,17 @@
-## What lights the north side of the house?
+## Look out from the door
 
-Direct sunlight misses one side of a house, yet the wall is easy to see outdoors. A large portion of the sky remains visible from it. Sampling the sky over many directions supplies broad illumination whose color and strength can differ overhead and near the horizon.
+Imagine mounting a wide-angle camera on the front door. It might see a bright patch of sky between the roof and the trees. Light from that patch can reach the paint. Put an identical door at the back of a covered passage and it may see almost nothing but walls.
 
-Walk beneath a deep porch. The wall there sees less sky and should generally receive less of that contribution. A constant ambient color fills every recess equally. Visibility from geometry, probes or other occlusion estimates helps the sky respect shelter.
+In the drawing the amber ray from the sun stops at the roof. Raise Sky intensity. Follow the arrows coming in from the open side. Which part of the sphere can still catch that light?
 
-## An open courtyard and a narrow alley
+## Turn off the sun
 
-Imagine two identical pieces of white pavement at noon, each shielded from direct sun. One sits beneath a small awning in an open courtyard. The other lies between two high buildings. The alley floor sees only a thin strip of sky. It can receive much less skylight, even with the same weather overhead.
+Choose No sky fill. Both light controls are at zero. The courtyard goes dark but the gem still makes its own light. Before choosing Sky alone, pick a step. Do you expect the tread and the upright face to come back the same colour?
 
-There is also a direction to this fill. A vertical door facing the courtyard opening can be considerably brighter than the same door facing a nearby wall. Pale surrounding buildings can return some extra light by reflection. That contribution depends on the buildings as well as the sky.
+The experiment uses a shortcut. Imagine blue light coming from the upper half of the world and warmer light bouncing up from the ground. A surface facing straight up gets the sky colour. The upright face gets a mixture. Turn Sun azimuth while Sun power is zero. It shouldn't matter where an unlit sun points.
 
-## Test the shelter before changing the color
+## Walk under the porch
 
-Raise Sky intensity in the illustration and compare the sheltered and exposed patches. In the temple, set Sun power to zero and change Sky fill. The tops of the steps face the blue sky and the vertical faces pick up more of the warm ground color. This simple blend uses orientation alone. It cannot see the roof that shelters a step.
+There's a catch. Two parallel steps get the same fill here even if one is under a roof. The calculation only asks which way the step faces. It never checks what's overhead.
 
-In an engine, turn off the sun for a moment and lock exposure. Look for an orderly progression from the open pavement towards the back of a covered walkway.
-
-If the deepest recess changes by nearly as much as the open sky-facing ground, inspect how the skylight is being shadowed. A brighter sky can make an outdoor character easier to follow, but a closed cellar that brightens with it may lose the visual contrast that tells players they have gone underground.
+In a game level, keep exposure fixed and walk from the courtyard to the back of the porch. If the floor stays equally bright, check how the game accounts for shelter before darkening the whole sky. You want to keep the light that makes the front door easy to find.

@@ -252,7 +252,7 @@
   },
   "pipeline": {
     "status": "verified",
-    "reason": "Inspected the isolated Lumen branch of streaming.ts. At the same bounce, 35%, 60% and 100% now show four, seven and twelve gold tabs with corresponding red strips. Verified rounding transitions at 4/5 and 95/96 and zero bounce in the article, plus Studio restoration offline. The other pipeline geometry branches are unchanged.",
+    "reason": "Only 262 selects the striped wing and paired row search. At 1 and 10 pixels the stripe interior stays gold while the shading at turns spreads along the step. Other pipeline IDs keep the previous shader strings.",
     "reviewed": "2027-01-01",
     "files": {
       "src/labs/pipeline/citadel.ts": "702d47beb68b2885ed0e88e80a87fd2505384a9825c8de97a14ddb6f374b5efd",
@@ -267,7 +267,7 @@
       "src/labs/pipeline/porcelain.ts": "98943c7b7f86c516f8505443add2384bd4b90a327fed19722c69ceaedaf3194b",
       "src/labs/pipeline/relay.ts": "58f57e8af7ca80d69b18a28b626496718501fed9ef6b6f45e01703b3c22e18f9",
       "src/labs/pipeline/render.ts": "7adc6d64e1d772d01292bc30ad8f3838cceb8ef7186084edff857c1aa18b1f31",
-      "src/labs/pipeline/screen.ts": "d98e98a11bd9d15940831797775bedf2c4081686078f6b7750817c8af8feb179",
+      "src/labs/pipeline/screen.ts": "f87be742f23763aa06f9c4663c0c608d825e1879831dcd9e84f0150b4fccbcc9",
       "src/labs/pipeline/shield.ts": "a6f2a28da5a6fd6ee7726f428726f75fa2a6c95663c79e0024fee1159967ea97",
       "src/labs/pipeline/space.ts": "a1761654c7c1ed1e99aafe3733f05e6d06effb47e11392267946cc2f48be9889",
       "src/labs/pipeline/streaming.ts": "c1f85235247f45138045ff73a57de891a385f4500bbf6db93881f0d1ce5a3b71",
