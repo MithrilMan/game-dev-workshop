@@ -287,7 +287,7 @@
   },
   {
     "title": "Epic Games · Subsurface shading",
-    "url": "https://dev.epicgames.com/documentation/unreal-engine/subsurface-shading-model-in-unreal-engine?lang=en-US",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/subsurface-shading-model-in-unreal-engine",
     "terms": [50],
     "guide": "Look for light crossing a thin part of the model and emerging away from the point of entry."
   },

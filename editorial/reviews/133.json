@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The hand and foreground pole distinguish radius from depth leakage. The chapter now compares the pixel-based drawing with the temple’s projected metric radius and fixed-radius sampling test.",
+      "reason": "A pedestal that seems to float motivates depth tests, metric reach and the missing information at the screen edge.",
       "version": 1,
-      "fingerprint": "0625cdc7d3979fad4d4597bd81a7c0026ae33d08f795bd71535bbd91a33abd0e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "8ecdd533bd84cd3500370f6f1d9c9b977b6123aaf2ad722775336e13239e2b25",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The depth columns all land on the low floor at minimum radius. The widest neighborhood puts four gold squares behind the first surface, matching the four depth probes that reach the higher step.",
+      "reason": "The wider span reached four step columns and left four gold squares beyond first depth, up from none.",
       "version": 2,
       "fingerprint": "c585d5ea75802a01e2bf71d0ce6ebfe7ba772b4d34e5c6096f72e91d1ae6b216",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing radius from 20 to 80 px sends four of eleven candidates behind the depth step. The square markers count potential blockers before any distant-depth rejection.",
+      "reason": "Raising radius spread shade out from the joint. Strength zero cleared it in the combined view.",
       "version": 1,
       "fingerprint": "56cb4c8a54a83954c1986487cfe4425d98a2faec882a17ab4c1b0e186454522e",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL’s SSAO sampling code scales view-space offsets by radius and applies a depth range check. Epic’s Ambient Occlusion section describes local contact. The temple shader projects a metric radius from reconstructed depth.",
+      "reason": "LearnOpenGL describes range checks. Epic covers contact shading. The temple projects a distance in metres.",
       "version": 1,
-      "fingerprint": "04b5678b6f1d5529c383e5cf38f01fdc4de8b7e393dbe8788716d962183a115a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "f461812e080b2f5bc7424d10739e358a0a3e895c83dcb771399494a396c702f7",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The floor and riser frame the two groups of sample dots clearly at 320 px, with a white center at the seam.",
+      "reason": "The low perspective frames the strip of floor next to a raised border and the open paving.",
       "version": 1,
-      "fingerprint": "4d6f1f501ecdc685838817c07379a094cc04d2eb81059e8d075596fdad2e21a9",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5d891acd6472e6536e97da4a0eb8af102e226e2e745a663e3801ba817bd5150f",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "Four depth taps left grain across the pedestal and in the creases. At 32 the dark lower joint remained with less speckle. Orbit changed the sampled neighborhood. The camera depth cannot supply hidden blockers.",
+      "reason": "The depth spiral and range filter retain a shadow around the plinth while speckle falls with more taps. Final shading multiplies the combined view.",
       "version": 2,
       "fingerprint": "3979d6099016321ca4e12eab4174f0af32678038aba45ad92cc0c1788f790064",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The dark joints of the pedestal remain in the isolated depth estimate at 32 taps while the grain around the base drops noticeably from four. The radius stays at 0.85 m and missing depth stays unavailable.",
+      "reason": "At 0.85 m and equal strength the isolated stone lost grain at 32 taps while the dark seam stayed.",
       "version": 1,
-      "fingerprint": "903750cdd578ffe3e17e4c5222edda26e8bae7a192cd6908b30602e5b4e464f9",
-      "reviewed": "2026-12-29"
+      "fingerprint": "71962e43da72eac2f388b1aac41e67ac6c854e78d779951eba8b5af579d934f3",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Four and 32 taps shared a 0.85 m radius. The mask description locates the seam and the caption separates sampling density from kernel width. Keyboard at 320 and 1440 px · Sample radius 0.05 m to 2 m, Strength 0× to 4×, Samples 4 to 32.",
+      "reason": "Checked phone and desktop isolate, keyboard and drag comparison, offline orbit and non-WebGL still.",
       "version": 1,
-      "fingerprint": "7ebb4a25bdad5a7be330e669903533f6980f7c04e770c733e7be7063443b5874",
-      "reviewed": "2026-12-30"
+      "fingerprint": "9d4be918ae69781093cc4268b2d87b8c378573ed22fe1487f89a7c44f36d963b",
+      "reviewed": "2027-01-01"
     }
   }
 }

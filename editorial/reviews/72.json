@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The text now distinguishes a three-corner thought experiment from the four shifted samples in the square demonstrations. A pale pebble shows how averaging can reduce contrast.",
+      "reason": "Connects a memorable stone cluster to correlated offsets and the loss of local contrast when samples disagree.",
       "version": 1,
-      "fingerprint": "4503c2d25b47f8bdcc4e53d0a95248a50d6bc35ac34648575e7a313a65c5338f",
-      "reviewed": "2026-12-29"
+      "fingerprint": "7c74653a3d4cee20a4fb63c9e60d37439c54b90d7df05ecfd6e59232976ed08a",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The zero-offset views share the same diagonal bright veins. At high variation the repeated ridges lose alignment and blend into neighboring patches. The drawing samples one periodic pattern with four weighted offsets.",
+      "reason": "At zero the vein diagonals matched. At full variation the lower rows broke into shorter blended patches.",
       "version": 2,
       "fingerprint": "dd89162cbb0fa325a8fa305d5c13bb2b6812831a1dbcb7301fdb7bd200898204",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Deliot and Heitz describe histogram transforms and mip color shifts. GPU Gems discusses compatible tile edges and neighboring stamps as distinct methods. The example uses its own four-corner weighted blend.",
+      "reason": "Deliot and Heitz cover contrast correction. The four-corner blend is local. GPU Gems describes related tiling.",
       "version": 1,
-      "fingerprint": "e45ae3880da41c6447d4627ff20bee49ecceff84c94e5c84c3ebef9401ad0ac2",
-      "reviewed": "2026-12-29"
+      "fingerprint": "5df2eebd44407565cded0da28553944b8e3d266d640b2ee6f7219ccf27088ded",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "At 320 px the rock triples are recognizable despite their varying angles and spacing. This shows the intended visual result without prescribing a sampling algorithm.",
+      "reason": "Repeated pale triangles beside flowers make the unwanted rows easy to find.",
       "version": 1,
-      "fingerprint": "958d654af2ab644ceb62300e6bbbfd6827646218f429e4ab7fb722f9d7da642b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3fd2a6e2ecf6e8b97b74d76ce519da2f0865065a307312351851260605f7c570",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Home recovers the tiled diagonal veins. At the shared halfway setting individual veins change course and blend across patch borders, legible even in the small raster on a phone.",
+      "reason": "Varying patch count changed repetition scale. Zero offset restored both regular grids.",
       "version": 1,
       "fingerprint": "85fff34248d8275cfdaf9e947badad3697cb0cfc1fa403c37e9323bcab1cc426",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Zero offset matches the regular pebble grid. At full offset the right repeats are harder to follow and some edges fade. Two patches make blending especially visible. The weighted samples lack histogram correction.",
+      "reason": "The weighted shifted copies show pale ghost stones where a bright sample meets bare ground. No histogram transform.",
       "version": 2,
       "fingerprint": "9c0d72a2d1215aa7569a8dd0a75e5ffb1258d3a4876930200cdfd9d892757c9a",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Five repeats initially matched on both sides. Full offset left the reference intact while the right showed broken diagonals and faded pebble outlines. The answer addresses contrast loss in the uncorrected blend.",
+      "reason": "With five patches the right diagonal of large pebbles softened and broke up as offset rose. The left held.",
       "version": 1,
-      "fingerprint": "9ded8c9d32d4da0b831175b33d9b6bad88ef8d6688217226b7d41123203a032d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "4adfcc8ecd028b2046aaaf78a74fb59511c303c395110cc8e2ccd9c80f540cbf",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At five patches, the offset comparison describes a broken diagonal and ghost pebbles from overlapping shifted copies. Keyboard at 320 and 1440 px · Random offset 0% to 100%, Patch count 2 to 8.",
+      "reason": "Checked phone pattern and keyboard extremes, enlarged veins, saved links offline and no-WebGL state.",
       "version": 1,
-      "fingerprint": "ab2a63d3efb797e57d14cc1f5367b44a12753225e912baf0da74cb9b3a0bf788",
-      "reviewed": "2026-12-30"
+      "fingerprint": "e24d1c0cb46e167d774fb9139439d832fd5db0db0529a389d3837907983f4877",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -1,17 +1,17 @@
-## Bending a bridge without stretching its posts
+## Walk the centre line
 
-A spline provides positions and tangents along a route. A rail mesh can follow the route by placing successive cross sections along the curve and rotating them to match the local direction. On a tight bend the outer edge naturally travels farther than the inner one.
+Imagine carrying a long ruler across your shoulders as you walk along the road. Keep it level and look straight ahead. Have a friend mark the ground under each end every few steps. By the time you reach the summit they'll have traced both curbs.
 
-Stretching a complete fence this way can turn round posts into ovals. Bend the continuous rail, then place rigid posts at measured distances along the curve. Inspect sharp changes of direction for a pinched inside edge and steep sections for an unexpected roll.
+A spline is a curve you can shape with a few control points. The game can ask where you would be along it and which way you'd be facing there. That direction is called the tangent. In the drawing, watch how the little dashes turn with it.
 
-## Predict the inside edge
+## Give the ruler a bit more length
 
-Increase Bend in the diagram and follow the short road markings. Each dash points along the local tangent, the direction the path takes at that point. Imagine placing a ruler across the road at each dash. Connecting the left ends of those rulers traces one curb and connecting the right ends traces the other.
+Switch from Narrow road to Wide road. The live example joins successive pairs of ruler marks into a strip of triangles. Follow the coloured border on the inside of the first bend. While the far end of your ruler sweeps a long arc, the near end barely moves. Reverse Bend and see which edge has the shorter journey now.
 
-On a circular turn with a centerline radius of five meters, a road six meters wide leaves two meters of radius at the inside curb and eight at the outside. Widen it until the inside radius approaches zero and successive cross sections crowd together. Adding more segments cannot create room for the road to fit.
+Take a circular bend with a radius of five metres along the middle. If the road is six metres wide, each curb is three metres from the middle. That leaves a radius of two metres on the inside and eight on the outside. At ten metres wide the inner end would simply pivot on one spot.
 
-## Why equal steps can give uneven dashes
+## What should bend with the road?
 
-A spline often has a parameter running from zero at one end to one at the other. Advancing by a tenth of that parameter can cover different amounts of ground along the curve. Use accumulated distance along the route when a lane stripe, rail tie or post needs a predictable spacing.
+For the mountain pass you could ease the turn by moving a guide point, or narrow the road locally. This example lets the edges cross if you ask too much of them. It won't flag a bad corner for you.
 
-The tangent alone also leaves room to roll the cross section around its length. A road may deliberately bank into a corner, while a pipe with a painted stripe should avoid sudden twists. Give the profile a consistent orientation through the turn and inspect it near steep sections where the usual up direction becomes ambiguous.
+A guardrail presents a different choice. The rail can follow the curve, but its round posts would stretch if you bent the whole fence together. Place separate posts at measured distances along the curve and let just the rail bend between them.

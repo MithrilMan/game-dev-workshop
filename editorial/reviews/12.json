@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Glint height in the drawing moves the accent, while Star shape changes its profile in the live comparison. Reducing the portrait to inventory size tests whether that profile can still be read.",
+      "reason": "The owl spotting movement ties glint shape to gameplay size and whether a blink should cover it.",
       "version": 1,
-      "fingerprint": "f5caf26b6339a4ee0e4ee1c9e460d9a2c308446a6f49ac021dcf0ecb2297c389",
-      "reviewed": "2026-12-29"
+      "fingerprint": "9fab2e0054e15e126baea0ad4ba3eb35f231e78c53545e34788d8e3314139d93",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "A compact star grows across the pupil in place of a soft spot at the same location. The eye outline and iris diameter stay fixed.",
+      "reason": "Glint height enlarged the points over a fixed pupil. The left soft spot stayed put.",
       "version": 2,
       "fingerprint": "5c4b9b50c3dca01e5098c191edf99d47442db9852cef467660cccadcf4b093fa",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "A large four-point white star fills the dark pupil and remains distinct from the smaller glint in the amber iris at phone width.",
+      "reason": "The white four-point sparkle is distinct from the orange iris.",
       "version": 1,
-      "fingerprint": "a26d8c9f1eae38eae808f372093591d856a5f9abf7f60c0a5c611a3fe56a928a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8276d7138af195eb31ac10f4b38e4a15bdfc994cb3beadf7c6c11fc8dfb659a8",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Glint height runs from 19 to 43 px, so even the minimum keeps a small sparkle. The fixed soft spot gives a reference for judging the graphic treatment.",
+      "reason": "Angle moved both marks to the side. Reducing shape restored matching spots.",
       "version": 1,
       "fingerprint": "94a06c780221ccc3f9ceeb2d7ed6e70447b71a080cd9961d1037621c54bda744",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Tanaka and colleagues describe controlling highlight shape and placement on hair. Blender documents converting shading to color for further processing, and Valve supplies the gameplay-scale readability context.",
+      "reason": "Tanaka covers shaped highlights. Blender shows remapping shading and Valve discusses readability at play scale.",
       "version": 1,
-      "fingerprint": "4b962c3e4ccf099e892287f47fce779278227cfc73e054024d4190a16f413417",
-      "reviewed": "2026-12-29"
+      "fingerprint": "33354f47c5ffb0c352db64206d644091c5c948d964897b67084846acde008063",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At zero star strength both irises show the same soft spot. Only the right gains four points at full strength. Changing angle moves both marks together in eye coordinates, independent of physical reflection.",
+      "reason": "Eye coordinates position both glints while the shader blends the profile on the right independently.",
       "version": 2,
       "fingerprint": "97a09890474c30e44acc833b896adc5e03418dd2955fb960be10acef7588f65b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The right eye gains four sharp points around the same highlight center. The left eye retains a round soft halo at both settings.",
+      "reason": "At 22 degrees the right mark grew points at the same centre as the left round mark.",
       "version": 1,
-      "fingerprint": "0b44cd6c46a2b6b8f95cb2ec48ed7a98120652865939fe82c4dd33a57248c7de",
-      "reviewed": "2026-12-29"
+      "fingerprint": "068e9bfe9a38a3163c73cad2d15c5d59ce23bbd9a9f99025717b73ff2dc2a535",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The left reflection is explicitly fixed and soft. The second preset names the four points of the changed glint. Keyboard at 320 and 1440 px · Catchlight angle -70° to 70°, Star shape 0% to 100%.",
+      "reason": "Inspected mobile iris and enlarged drawing, keyboard, offline saved angle and fallback.",
       "version": 1,
-      "fingerprint": "ce1b04eadd780ca8704b360c4a0bcbe0208b2b919c950b97f31f0fdf3677fd57",
-      "reviewed": "2026-12-30"
+      "fingerprint": "75a9fc4ceabdff78bfdd63a18152efc74536a778364f095fcfd9ca145fdf8a94",
+      "reviewed": "2027-01-01"
     }
   }
 }

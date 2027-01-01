@@ -1,17 +1,17 @@
-## Hide the repeating red stone
+## Keep the stones, lose the rows
 
-One distinctive red stone in a tiled ground texture can reveal a perfect grid across an entire valley. A stochastic shader chooses different sample offsets for nearby regions, then blends their contributions so the same stone rarely appears at the same place in neighboring repeats.
+You could slide the whole texture sideways. That would move the first triangle, but every other triangle would move by the same amount. You could give each square of the hillside its own random shift. Now the rows would break up, at the cost of cutting stones in half along every join.
 
-Ordinary averaging can wash out the contrast that made the gravel convincing. Some methods correct the distribution of values during blending. Compare both the broad pattern from above and the sharpness at foot level. A broken grid is only a success if the gravel still looks like gravel.
+Try following one bright vein in the drawing as you increase Offset variation. The trick is to let several choices of where to read the texture overlap.
 
-## Walk across one hidden boundary
+## Four choices under your feet
 
-Imagine a triangle laid over a patch of sand. Give each corner its own offset into a tileable sand image. At a corner you see that location’s version of the texture. Move towards the middle and the two other versions contribute more. Neighboring triangles sharing the same corner choices can meet without a hard seam.
+Picture a square painted on the ground. Each corner has its own randomly chosen offset into the same texture. Those choices stay put as you walk. Near one corner you mostly see its version of the stones. Towards the centre, all four versions contribute. The next square shares two corners with this one, so both sides agree along their common edge.
 
-The illustration and the live example use squares instead. Up to four shifted copies contribute inside each square. Follow a bright vein in the illustration as you raise Offset variation, then find a fading pebble in the live comparison. A pebble in one copy can land on bare ground in the other three. Its outline survives as a pale stain.
+In Regular tiles, pick out a diagonal row of large pebbles. Switch to Shift samples. Can you still follow the row on the right? Try changing Patch count. It changes how frequently you walk from one set of offsets to the next.
 
-## Why the middle of a blend can look dull
+## Look for a disappearing pebble
 
-Imagine a texture with equal numbers of nearly black and nearly white grains. Averaging unrelated pairs often combines a dark grain with a light one, producing gray. Blending even more versions can draw values closer to their average. The mean brightness can stay correct while local contrast disappears.
+One copy can put a white stone where the other three put dark soil. Average the colours and you get a faint grey stone. The valley can have just the right overall brightness and still look strangely washed out close up.
 
-Methods that preserve the texture’s distribution aim to restore that lost range. Check whether the solution also keeps the material channels aligned. A dark wet pebble should stay smooth where it is dark. Independent random offsets for its color and roughness can put the shiny patch on a completely different grain of sand.
+Some methods compensate for this by restoring the range of light and dark values lost in the blend. The example leaves the fading visible. I'd try the technique on the heather and gravel first. Across a paved path where a straight row of joints is exactly what you want, I'd keep the regular layout.

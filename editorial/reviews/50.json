@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Scatter radius spreads exit positions in the diagram. Diffusion radius softens a wax stripe by channel in the study while the surface glint remains sharp. The distinction keeps a blur approximation separate from tracing paths inside wax.",
+      "reason": "The card shadow links light entering next door to the glow on wax and a comparison with plaster.",
       "version": 1,
-      "fingerprint": "3a157195d9d6b0bde92b6edfa14da13eeb237a4eff17bd0deaac6cbd599f06f0",
-      "reviewed": "2026-12-29"
+      "fingerprint": "897a4205a89adf2f088fc1d165ab70c971aa66a8890038c709e1c4edab2466ba",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "A single incoming ray meets one marked point. Longer pink paths leave the surface farther apart as the radius grows. The control image still returns the ray locally.",
+      "reason": "The incoming line stayed fixed while the pink exit paths spread apart below the interface.",
       "version": 2,
       "fingerprint": "5ce7cb030d0c5d1dabd05c87e7d54ae89f49bec12bdd24f2d477462aee0982a9",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Warmth spreads below the candle rim while narrow white glints trace the drips, clearly separating two light responses at 320 px.",
+      "reason": "The pool of wax has a bright edge above a soft red glow in the candle body.",
       "version": 1,
-      "fingerprint": "c3f00f96ec5b3a2eb73d2963438e29674be2f85846b34ffd9179cfc717ceb7c4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "04569ecb567167040c5e5dd42273059c9f0faa4cb1a9ae2197a41af60e5a436c",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing scatter radius spreads the four exit points and the soft surface patch together. The incoming ray stays attached to the white entry throughout this section view.",
+      "reason": "At zero the stripes matched. Moving the source carried both glints to the rim even at wide diffusion.",
       "version": 1,
       "fingerprint": "ec91b918953abe286e317de0e5ae9168d5a2f5fdd9df8b526bc2578338a34e00",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s subsurface shading model describes light spreading beneath the surface. Blender’s Principled subsurface radius specifies per-channel travel distances, which motivates the different widths in the illustration.",
+      "reason": "Checked the canonical Epic subsurface model page for light passing through thin material and Blender for channel radius.",
       "version": 1,
-      "fingerprint": "8fbb79bac808cc853b5a0210d69d029204a71e5509b9f1d57d1fbd47717da1e1",
-      "reviewed": "2026-12-29"
+      "fingerprint": "b3231c88af79b7dca3175a22d449c2784da7b58b8ff2aa7ebe09f32cef2f738e",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At zero diffusion both wax discs carry the same narrow stripe. Raising radius spreads the right red component while a small highlight stays sharp and follows either light position. The profiles approximate surface diffusion.",
+      "reason": "Separate channel widths soften the stripe while a separate surface glint remains sharp. No volume paths are traced.",
       "version": 2,
       "fingerprint": "1abd52358be422c7fb58bcfe1d28bb64f3fa059a0e5afbb0bd06774a30699e93",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The right diffuse stripe spreads and loses its narrow red peak. A small white reflection remains localized over the broad patch.",
+      "reason": "At position 12 broadening the red stripe on the right preserved a bright compact white glint on both discs.",
       "version": 1,
-      "fingerprint": "90623a8fcd064adaccabe4c0fd38818a928e8d6f49ad5b8dfb79496adce01b9e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a64fff51059fa53f21f840175464d2f49f13de04d1274a497d8f4c7472d2e9fd",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The description distinguishes red spreading farther through wax from the sharp glint at a fixed light position. Keyboard at 320 and 1440 px · Diffusion radius 0% to 100%, Light position -100% to 100%.",
+      "reason": "Checked phone and enlarged paths, keyboard, Studio offline retrieval and still fallback.",
       "version": 1,
-      "fingerprint": "75676600a51e0789be3988ccefc9329ffc44bab626b1be52cb7ae9b3c8daff98",
-      "reviewed": "2026-12-30"
+      "fingerprint": "e9c0f0f9db95e29f218c3531e4a712c825b86781b0926c13e871d92338517114",
+      "reviewed": "2027-01-01"
     }
   }
 }

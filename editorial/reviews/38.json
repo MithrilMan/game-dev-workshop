@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Separate controls for source size and reflection weight demonstrate two ways a highlight changes. A curved panel example connects highlight motion to surface orientation.",
+      "reason": "A bright skylight on dark paint leads to the choice between dimming a reflection and softening its image.",
       "version": 1,
-      "fingerprint": "73b62a9b27ecd7123c0564f924c7308a907331131714904a0aa3ebbd35fe0493",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8dc0d9e809967fb90ea2bbf05243827903b53e23873e348b46c4abca1631e1d3",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both compact lamps start alike. The longer tilted lamp and its corresponding streak grow along matching axes while the circular sample stays put.",
+      "reason": "Extending the tilted lamp lengthened the streak in its direction without changing the ball.",
       "version": 2,
       "fingerprint": "cf85654c95e6da9e7235cc1f321b96853b5ed88a6d30e15d5efffe3103b6884f",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Bent window bars remain distinct on the unmarked upper right of the purple helmet, giving the dome a readable curve at phone size.",
+      "reason": "The window bars bend over the dark helmet, showing the reflected source.",
       "version": 1,
-      "fingerprint": "3efdb7794cc0ff2ddab258380e72541f0bfc2a55d9492ff919bfdc4a2987d4b0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f327bb7837079b9a50154a8f11e08f160660cbe9d05efccc3ea4e10d8f92fc2c",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Lamp rotation moves both reflections. Specular weight can remove the right glint independently of the violet body color.",
+      "reason": "Turned the key behind both objects. The weighted pawn retained a rim and both forms stayed put.",
       "version": 1,
       "fingerprint": "d240dff4695229c5deb3df0a84fd9a4d828721f0c59d4ae758110795b4b24bfa",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's Specular section separates reflectance level from roughness. LearnOpenGL's reflectance equation puts that response in the context of incident light, supporting the source-shape exercise.",
+      "reason": "Epic separates Specular from Roughness. LearnOpenGL relates reflected light to illumination from the environment.",
       "version": 1,
-      "fingerprint": "04c18c103b9245d33002472e830cc5dc46f9b0241c0bf37234d8d55203b5128c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9fd93890483f06f0ed1d50cbc98fc5af653add30d9df44d70df7420031dd0761",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Zero specular weight gives matching dark purple pieces. At full weight only the right crown carries the room highlights. With the key behind it the rim still catches light.",
+      "reason": "The two materials share the room and key. Weight changes the contribution of the reflected room while angle moves the key.",
       "version": 2,
       "fingerprint": "6979c32a66a8938d9155b32de013931c2c74ac713ec2adbc3cd1d8771966cc38",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At minimum both pawn heads read as matte purple. White highlights and a narrow reflection along the neck appear only on the right at full weight.",
+      "reason": "At 30 degrees both crowns began dark. Full weight added white points only to the right crown.",
       "version": 1,
-      "fingerprint": "8caec8d5072e7aafb2549f069fa0c7b49e576fed33c04abd6503113dfa668d03",
-      "reviewed": "2026-12-29"
+      "fingerprint": "83f4ce2bbbbe1d457e6e044c5352faf907257908138cec77cf5944c1ad63914e",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The text assigns the white glint to the right pawn and distinguishes its weight from the purple body and fixed 30° light. Keyboard at 320 and 1440 px · Specular weight 0% to 100%, Light angle -180° to 180°.",
+      "reason": "Inspected narrow controls, keyboard angle, magnification, saved offline settings and the illustration fallback.",
       "version": 1,
-      "fingerprint": "75600a016db872fad2805f0d5b4194791473763ff7cca184210f4b0aef89a315",
-      "reviewed": "2026-12-30"
+      "fingerprint": "ef9ce09e97bc9c0f39f777d777df5985055929cdff74985ee9f93ffccf16d382",
+      "reviewed": "2027-01-01"
     }
   }
 }

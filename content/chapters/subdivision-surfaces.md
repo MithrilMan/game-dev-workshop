@@ -1,17 +1,17 @@
-## Controlling a rounded corner
+## Draw the shape with fewer points
 
-Start with a simple box and subdivide it with a smoothing scheme. The points move as the surface gains faces, so the box may start to resemble a cushion. Add a loop of edges close to one rim and that corner holds its shape more tightly.
+Imagine making a wire frame for the case. You'd put long straight runs across the sides and a few wires close together around the lip. That rough description of the shape is often called a control cage.
 
-The spacing of the control edges now describes how rapidly the surface should turn. Slide the loop away and watch the highlight spread. This is why a sparse control cage can be easier to art direct than thousands of final vertices. Check irregular junctions for pinching under a moving light.
+A subdivision rule uses the faces, edges and corners of the cage to calculate a new mesh. In the Catmull–Clark method used here, each four-sided face becomes four smaller ones. Positions are also worked out from neighbouring points. A corner with neighbours on several sides gets pulled inwards as the surface smooths out.
 
-## Two ways to add faces
+## Where should the turn start?
 
-Imagine one square face in a regular grid. A subdivision step can split it into four smaller faces and another step into sixteen descendants. The amount of geometry increases quickly even in the middle of a perfectly flat panel. There the new points can remain in one plane and leave the picture unchanged.
+Bring the support lines closer to the corners in the drawing. The rounded outline has less room to drift away from the straight sides. A row of connected edges that runs around a case like this is called a loop. Adding one close to the lid is a way to tell the smoothing rule where the shoulder belongs.
 
-Adding a supporting edge to the original cage changes the arrangement that the smoothing scheme starts with. Move Edge support in the drawing and compare the corner with the middle of a side. The support adjustment changes the curve itself. Increasing the number of refinement steps mainly gives a closer approximation to the curve defined by that cage.
+Try Loose cage and Support near ends. Both use three passes. Look along the side towards the top and judge how abruptly the outline turns. The left view lets you see what changed in the cage.
 
-## End a crease without denting the hood
+## Would another pass help?
 
-A car hood may have a narrow fold beside the headlight that gradually disappears towards the windshield. Two tightly spaced edges can establish the sharp end. Let them spread apart as the hood opens into a broader smooth surface.
+Set Refinement to zero, then work up to four passes. The fourteen faces of this cage become 3,584. Even a perfectly flat patch can pick up a lot of faces while looking much the same.
 
-Those edges eventually have to connect to the rest of the cage. A junction with an unusual number of neighbors can redirect the curvature locally. Slide a reflected strip of sky across that junction. If the strip suddenly hooks sideways, move the junction into a flatter area or redistribute its neighbors. More subdivision can make an unintended dent beautifully smooth while leaving it quite visible.
+If you can see short straight segments along a curve you like, another pass might be worth it. If the entire lid looks too soft, go back to the cage. Moving the support loop changes the shape that all those little faces are trying to approximate.

@@ -1,19 +1,17 @@
-## Estimate a corner from the depth image
+## Borrow the camera's view
 
-Pick a point on the visible floor beside a column. Construct sample locations around it and project them into the depth image. If a location sits behind another nearby surface, it can provide evidence of occlusion. Combining many tests produces a local darkening around the column base.
+If you put a tiny camera on the paving, the pedestal would fill much of its view on one side. Out in the courtyard it would see more open sky. That difference helps explain why the paving often looks darker close to the stone.
 
-Move the column just outside the image. The visible floor still touches it in the world, but the depth image has lost the blocker. Watch for fading at the border and a halo around foreground silhouettes where distant surfaces can be mistaken for neighbors.
+Drawing the view from every spot would be expensive. Screen-space ambient occlusion, or SSAO, makes a guess from an image the game already has. For each pixel the depth buffer tells us how far away the first visible surface is. Look down the columns in the drawing. Which ones reach the floor and which stop on the step?
 
-## Notice which side of the step changes
+## Try to put a point inside the step
 
-Adjust Screen radius in the illustration. On a continuous flat patch, the reconstructed depths should mostly agree with an open surface. Near a step, some sample positions fall behind the visible front of a neighboring object. Those comparisons give the shader a reason to darken the lower surface.
+The right panel tests points above the floor. If a column hits the step before it reaches a test point, that point is hidden. Widen Screen radius. The gold squares mark places where a nearby surface might be blocking light.
 
-A larger radius reaches across a wider patch of the image. Imagine a palm resting on a desk. Very short distances can pick out fine gaps between the fingers. A broad search may turn the entire hand into one dark blot. The unit matters here. In the illustration the radius is in pixels. Ten pixels cover more of a distant wall than of a nearby hand.
+In the temple, choose Isolate and compare Four taps with Thirty-two taps. A tap is one look at the depth image. Follow the lower joint, then look a little farther out on the stone. Taking more samples within the same reach can quiet the grain while keeping the seam.
 
-The temple uses meters. Its shader projects the requested distance into the camera image, so the search covers fewer pixels with depth. A sample also loses influence as its reconstructed distance approaches the limit. Try increasing Samples while leaving Sample radius alone. The extra taps can reduce speckle without turning a fingertip-sized search into a palm-sized one.
+## A bigger search answers a different question
 
-## A foreground pole is a revealing test
+The drawing measures reach in pixels. The temple starts with a distance in metres and works out how wide that looks from the camera. Increase Sample radius and look at how far the shade spreads. The shader also discounts distant surfaces so a pole across the courtyard is less likely to darken the wall behind it.
 
-Stand where a slender pole crosses a bright wall several meters away. A simple depth comparison can mistake the pole for an immediate neighbor of the wall because their screen pixels touch. A check on the actual depth separation helps keep the wall clear.
-
-Now inspect the same pole where it enters the ground. There, nearby samples should produce a tight darkening. Filtering the noisy result without respecting depth edges can spread darkness across the outline. Check both ends of the pole before deciding whether the radius or the filtering is responsible.
+Orbit until a corner slips out of sight. Even thirty-two taps can't describe a hidden wall. For a seam that flickers near the edge of the frame I'd check that loss of information before spending more on samples. The demo darkens the combined picture for clarity. In a lighting pass you can restrict the effect to indirect light.

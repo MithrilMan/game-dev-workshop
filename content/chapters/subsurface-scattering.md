@@ -1,17 +1,17 @@
-## Why an ear glows against the sun
+## Go in here, come out over there
 
-Hold a thin leaf or an ear between the camera and a bright light. Some light enters, changes direction repeatedly inside and exits at a different point. Along thin regions it travels a short enough path for a visible amount to emerge, often strongly colored by the material.
+Picture a little patch of wax just on the bright side of the shadow. Some light bounces off its surface. Some gets in. Inside the wax it can change direction many times before it escapes, and the wax absorbs some of it along the way.
 
-The distance light travels sets a scale for the effect. A tiny figurine and a giant statue made of the same wax should transmit light through different proportions of their bodies. Too much spreading softens small facial features and makes skin look waxy. Check the nose and eyelids against a backlight.
+A few paths end up on the other side of the shadow edge. From there you can see light that entered next door. Follow the pink paths in the drawing as you increase Scatter radius. How far apart are the places where they come out?
 
-## Trace the path under the surface
+## Which part should stay sharp?
 
-In the diagram, follow light arriving at one small patch. Some paths leave near where they arrived. Others travel farther through the material before emerging. Increase Scatter radius and compare the width of the exit region with the size of the original illuminated spot. The illustration collects many possible paths into a simple spatial pattern.
+In the live comparison, find the narrow stripe and the small white glint. Switch from Local light to Spread below surface. Watch the red part of the stripe spread across the right disc. Now slide the light towards the other side and keep an eye on the glint.
 
-Think of a narrow shadow cast across wax. Some light entering beside the shadow can emerge inside it. A wider spread lets that contribution reach farther under the shadow. Different wavelengths can travel different distances, which gives the transition a tint even under a white lamp.
+The glint represents light reflected at the surface. It never took that winding journey through the wax, so it can still carry a sharp image of a lamp. Blurring the finished picture would soften that reflection too.
 
-## Keep an eye on the sharp glint
+## A test with two candles
 
-Watch the white glint as you increase Diffusion radius in the live comparison. The stripe under it spreads while the small reflection stays crisp. Light reflected at the outer interface can carry a sharp image of a source without taking the long trip through the wax. Blurring the whole picture would soften both the glow and those reflections.
+Imagine making a copy out of painted plaster. A large lamp can cast a soft shadow on both candles. Keep the lamp and card fixed and compare the extra coloured spread you get with wax.
 
-For a practical comparison, slide a card between a lamp and a small wax figure. Keep the lamp and card fixed and replace the wax with painted plaster of a similar color. Compare the shadow edge on each material. A broad source softens shadows on both. Additional spreading inside the wax changes how that same shadow sits on the form.
+This example approximates that spread by sharing illumination between neighbouring points, over a different distance for each colour. It doesn't trace paths through a solid candle. If you're lighting a thin wax rim from behind, its thickness also matters. Check how much light can get through the rim before applying the same glow to the thick base.

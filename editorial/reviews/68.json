@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The yellow patch decodes a two-channel blend. A path width calculation and three-way junction connect scale, normalization and texture sampling.",
+      "reason": "A cart road separates where to paint a mixture from how much detail to put in its gravel.",
       "version": 1,
-      "fingerprint": "65a061c4f8c56181e3daeed82f86f6049ae36f017327ef8ee15876c03b20ce83",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0e87d95c18c4a3f96b9e1e48609b954ba882d74bc6ab543972e6fae8172e3bde",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The white probe connects one RGB texel to one ground cell. At the initial sample, 20% green and 80% blue give the same percentages for grass and stone. The endpoints isolate dirt and stone.",
+      "reason": "The white probe moved from pure dirt to pure stone. At column 15 green 20 and blue 80 matched the ground weights.",
       "version": 2,
       "fingerprint": "04d94ab69c83f497593efa196cce4204255ff5bead1d011efee739228ed525f6",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Trail width spreads soil from a winding centerline. The reverse angle reveals the painted far slope without lowering any vertices.",
+      "reason": "Trail width ranged from no soil to 44 percent mean. Turning the camera left that mean alone.",
       "version": 1,
       "fingerprint": "47e722399c359f131a84969e3d2b1b3e5fd85a796a1fdd060d889e9010b3e3ef",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's Landscape Layer Weights and Ordering explains how target weights control surface mixtures. Using Texture Masks supplies channel packing. The three-color mapping is one illustrative convention.",
+      "reason": "Epic documents landscape weights and channel packing separately. Soil is assigned locally.",
       "version": 1,
-      "fingerprint": "044c65cb8388c3d53750290904f0caca395995e98b99d5624da23d4e42b5b382",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0b7f0a7c6ce2ec75b2110ea1adf64bd63245761746eef282ce5197d0040da7ac",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The meandering path and corner boulders occupy corresponding regions across both halves, with color-coded weights readable at 320 px.",
+      "reason": "The red bend follows the route of the path through grass beside it.",
       "version": 1,
-      "fingerprint": "18cafc48495cc6bc5234b6256558b293e5e693f07e90f91e10285d1758e1cb31",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d54fdd23065784d183a4c1f95ddfe1244dfd88947292dfc683a2edbb4c6fa938",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At zero width the orange trail disappears. Widening it paints a continuous soil band over the same hill silhouette. The reported weight measures the blend across grid samples.",
+      "reason": "The grid mixes soil into each vertex colour using distance to the path. Changing width leaves heights alone.",
       "version": 2,
       "fingerprint": "56f0bbd1be5ce2de7a1f2a7994e75df77b043431a110d276616a2d435a6b512b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Soil rose from 4% to 31% mean weight as the ochre trail broadened over the same hill. Procedural vertex colors demonstrate sharing influence without displacing terrain.",
+      "reason": "At the same angle the path widened and mean soil weight rose from 4 to 31 percent with the same summit outline.",
       "version": 1,
-      "fingerprint": "b5f5c266f07becf5b7c07881f9a2d43f74e9c8ff440ff06ce61c070deb728f2b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "22d50f3dc25c63e0f44918e50cef140558c2d27cf294e3c7b335b420aa5fd090",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The wider footpath reports 31% mean soil weight. The text directs attention to unchanged terrain shape. Keyboard at 320 and 1440 px · Trail width 0% to 100%, View angle -180° to 180°.",
+      "reason": "Checked the channel labels at narrow width and enlarged, keyboard, offline restore and fallback.",
       "version": 1,
-      "fingerprint": "d719e396d4700c5e698e167741649e0ae9c239d82a0b31f0c9a84ae9829f48e7",
-      "reviewed": "2026-12-30"
+      "fingerprint": "0a6b735b205d51b6123715e7ec8f609eee26d23f95711b3bfc4d35682e5f66ae",
+      "reviewed": "2027-01-01"
     }
   }
 }

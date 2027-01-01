@@ -4,59 +4,59 @@
   "reviews": {
     "practice": {
       "status": "verified",
-      "reason": "At two voices the bell row was rejected in A. In B it took slot two precisely where the ratchet stopped. The unchanged winch and the silent rejected stem support the distinction between refusal and masking in the answer check.",
+      "reason": "With two voices rejection kept the ticks. Stealing preserved the winch and admitted Bell at 800 ms. The two mixes matched at three.",
       "version": 1,
-      "fingerprint": "a8eee8658711579f536c718263ca8cba975c0e4689745bd8e3d0c689cd64e547",
-      "reviewed": "2026-12-30"
+      "fingerprint": "5692c50955fb54a764ff5afa9574365da1330bbfde76d55573f0dd239ee29d16",
+      "reviewed": "2027-01-01"
     },
     "explanation": {
       "status": "verified",
-      "reason": "The diagnostic starts by isolating the output and checking the request. The one-slot case explains why the ratchet loses before the alarm arrives. The text distinguishes group occupancy from CPU cost and explains why a retired voice does not resume here.",
+      "reason": "Starts with a missing warning and uses post-decision solo to separate rejection from masking before changing voice limits.",
       "version": 1,
-      "fingerprint": "97f8577fb2cdf2970e236aeee44de73f453a8bd9c449f686558d15e80fcaa1da",
-      "reviewed": "2026-12-30"
+      "fingerprint": "7aea187ecbbba944282f72b4421971a1d7dc88bb63cad1d83cf4b22dd428a0aa",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The paired before and after diagrams retain the winch in slot 1 and switch only slot 2 from ratchet to bell in B. Checked the arrow, labels and rejected outcome at 320 and 1440 px and opened the enlarged view.",
+      "reason": "Before and After keep slot 1 on winch. Only B replaces the ratchet in slot 2, legible at both widths.",
       "version": 2,
       "fingerprint": "95556245ee2fb69ccd20c66ba49fcd8e49e2c4c46cba69fdbfcf11add88cc916",
-      "reviewed": "2026-12-30"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The original ImageGen panorama keeps the bell hammer, central ratchet and cable spool identifiable on mobile. The caption separates visible motion from the number of admitted voices. Credits cover both artwork and audio.",
+      "reason": "The hammer near the bell and the adjacent gears give two sources to identify before listening.",
       "version": 1,
-      "fingerprint": "89a65193459cf94898bd45526d641fd3f3369cabd62caeb6ccf13c2609f23e58",
-      "reviewed": "2026-12-30"
+      "fingerprint": "5b951f195c12e9ffe9a0f7ff3f98b09fc6728383d89a13ae96b9f141e67bdedb",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Keyboard capacity changes reached both limits. At three voices the bell started under either policy. The two-voice steal preset survived an offline reload and the article-to-studio link. Reset restored a silent bell.",
+      "reason": "Tested both policies with limits one through three, solo, replay and silent saved settings in article and Studio.",
       "version": 1,
       "fingerprint": "b649fc954acc3d87a2bcc6a301c6afe4142f5e7fc3eda2a9aabd923bcfbf3a60",
-      "reviewed": "2026-12-30"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The refused bell stem contained zeros. Stealing admitted the bell at frame 38400 and the ratchet stopped. The winch stayed identical in this pair. Three slots preserved the ticking under either rule. The study uses one fixed priority group.",
+      "reason": "Isolated bell was all zero or first nonzero at frame 38400 at 48 kHz. Ratchet stopped in the latter pair. Peak below 0.42.",
       "version": 2,
       "fingerprint": "acdf077ce72c16e6b99a419e77cb567297183ac7e507961371dc044662418db2",
-      "reviewed": "2026-12-30"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic documents Max Count, Prevent New and Stop Lowest Priority. FMOD Studio 2.04 Mixing covers instance limits and stealing. MDN documents scheduled stops. The fixed voice ranks, one group and 4 ms retirement fade are choices in this model.",
+      "reason": "Epic describes voice limits and Stop Lowest Priority, FMOD covers stealing and MDN covers scheduled stops. The fixed ranks are local.",
       "version": 1,
-      "fingerprint": "be7ab9a38f34ae807985368840ded43715e8bce5f7d12ccd0a0946ce753af46a",
-      "reviewed": "2026-12-30"
+      "fingerprint": "a6252dc6cc1319347a31448d01944792253c6f1b67d89991c4fadd9c1a0131b1",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "At phone and desktop sizes the text table identified the refused or displaced voice even without audio. Checked keyboard transport, hidden round and reduced motion. Separate headphone and small-speaker identification remains untested.",
+      "reason": "Checked keyboard, fallback, event text and offline phone and desktop playback. Blind listening on headphones and a small speaker still needs a listener.",
       "version": 1,
-      "fingerprint": "748e5af62b2e736568a8f88191bdab3f105728b2323132035bc0f0e9bc974fa4",
-      "reviewed": "2026-12-30"
+      "fingerprint": "70192882b17891d0805960a787380da170a1fa34d0a31bcd171921b03ae91611",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -1,17 +1,17 @@
-## A glint with a job to do
+## Why does a white dot look wet?
 
-The white crescent on a potion bottle tells the player it is glossy even at inventory size. A physically small reflection might vanish at that scale. An artist can widen the reflection, clip it into a clean shape or paint a mask that keeps it away from the label.
+Look at a portrait taken beside a window. Even in the black pupil you can often pick out a tiny image of the window. It's reflected in the clear curved surface over the eye. Artists call that bright mark a catchlight. It's one of the clues that makes a painted eye look round and moist.
 
-Spin the bottle in front of a dark wall. A glint painted directly onto the bottle turns with the glass. One driven by view and light directions slides over it. Choose the motion deliberately. A fixed crescent can work beautifully on an icon and look like a sticker in close-up.
+Once the viewer recognises that clue, you have room to play with its shape. Grow the star in the drawing. Watch the dark area left around the points. At what size does your attention shift from the eye to the star itself?
 
-## How much of the pupil can the star cover?
+## Let the owl notice something
 
-In the diagram, move Glint height towards its smallest setting. The live example above changes the shape instead, from a soft spot to a star. Now imagine shrinking that portrait to inventory size. Look for the point where the four arms stop reading as a star and become one bright dot. Increase the size and see how much of the dark pupil stays visible. The usable range depends on both the shape of the mark and the size of the eye on screen.
+Try Soft spot and Four points. The glint on the right changes outline without travelling across the eye. Now move Catchlight angle. Both marks travel together, even though only one has points.
 
-Compare that range on a large face portrait and on a tiny portrait beside a health bar. A small version can use shorter, wider arms or omit a second decorative fleck. Keeping every line in exact proportion can make the highlight lose its identity first.
+The shader draws the marks relative to each eye. It can choose where to put the reflection and how to draw it independently. You could have the star appear for just the instant the owl spots movement, then let it settle back into a soft spot. A star that pulses every second would tell a different story.
 
-## Separate a constant shine from a momentary sparkle
+## Try it at the size people will play
 
-Imagine the owl spotting a mouse. The usual catchlight can stay in place while a star briefly expands and contracts to mark the instant of recognition. That extra motion becomes a cue about the owl’s attention. Repeating it on a timer would give the same star a different meaning.
+At a few pixels across, the thin tips can disappear first. A smaller portrait may need shorter, thicker points. Check that you can still tell which way the owl is looking.
 
-Play a blink across the effect. If the star belongs to the eye, the eyelid should progressively cover it. A star that crosses the closed lid looks like a symbol drawn in front of the character. Either treatment can work once you know which story the mark should tell.
+Then let the owl blink. If the glint belongs to the eye, the lid should cover it. If you want a little symbol of surprise that hangs in the air even after the eye closes, draw it in front of the lid instead.

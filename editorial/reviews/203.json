@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The arch exercise shows where a stencil comparison passes. A foreground guard and a second overlapping portal expose order and bit ownership constraints.",
+      "reason": "The card over a photo leads to a per-pixel decision and a guard who needs a separate depth test.",
       "version": 1,
-      "fingerprint": "59727fc182f93eec7b94151530b6e5c35de43f36cb9adcf77597ff9349438927",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b424e4cd243f3f0b5041c40631abcdd5ef5cd77aeccabac67634d7b1d2641efd",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The 1 inside the arch and 0 outside identify the stencil test. Matching portions of the stationary landscape become visible only inside the moving opening.",
+      "reason": "The arch carried 1 over the two trees in turn. The outside stayed at 0 and hid the sun at both ends.",
       "version": 2,
       "fingerprint": "91c6c6a6e9ae7df49234e67eee7ee53998c45342404864ae5239b71185448a43",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL’s Stencil Testing describes per-fragment tests and the stored stencil value. Epic’s Custom Depth Stencil example shows how an engine exposes the additional mask for subsequent effects.",
+      "reason": "LearnOpenGL covers stencil operations. Epic shows using the mark for later effects.",
       "version": 1,
-      "fingerprint": "55bddf8cd50c2e95409f564014ce6af0e3de5ae39791bd698059bda7056cda56",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0b7be23a33ed5fbf2e90e9cdcf00dbf3e0beadaa05976347b1c1a2de4da71f04",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "A circular hard boundary separates warm sand from the surrounding blue cave. The bronze rim and independent scenes remain clear at phone size.",
+      "reason": "The sunny courtyard ends at the gold ring in the ice wall.",
       "version": 1,
-      "fingerprint": "504e08bc281e4fbd929a6e4009d52c033452b437857db83b6098326d4a1c5efa",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ac7de65eb4d775624dda32c81da18628c2c826112eccb657d84fa4db928aa923",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Sliding the mask past a tree lets the reader predict its disappearance from the 1 and 0 regions. The control demonstrates a binary stencil pass.",
+      "reason": "Widening the opening exposed the sun beside the right tower without scaling the tower.",
       "version": 1,
       "fingerprint": "55bd7e712ec81815406146265da2a3bd4fce22df2531837cf7c68cc3c925f695",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Both position extremes frame different towers, while the width extremes reveal a single narrow peak or neighboring spires and the sun. The view stays fixed and stencil value one gates the landscape.",
+      "reason": "The arch writes stencil 1 with colour and depth writes disabled. The second pass tests equality over one skyline.",
       "version": 2,
       "fingerprint": "a97485d4c894f2819df5375faa5031cbc07e70a14cf2c71f7e8508510572ed2c",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Sliding the same narrow arch exposes different towers on either side of the fixed skyline. The stencil equality test controls the opening without moving a camera.",
+      "reason": "Moving the 130 cm window changed the visible tower at fixed scale and position of the skyline.",
       "version": 1,
-      "fingerprint": "ec81064e0de6bf9c0837c6387c8dd94eafd50c2fb8d19870fb6c8e2d34b2ca39",
-      "reviewed": "2026-12-29"
+      "fingerprint": "7212a2f8e6de507a0307f3ed71fb90b82a80a6bd2d1254a0db0aad9d168cc507",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The readout identifies ID one and matching samples. The moving arch and fixed opening width are described separately. Keyboard at 320 and 1440 px · Door position -175 cm to 175 cm, Door width 60 cm to 245 cm.",
+      "reason": "Checked keyboard position, magnified numbers, narrow layout, offline Studio and still fallback.",
       "version": 1,
-      "fingerprint": "d43364d47ffa2b548bf53334cbdb2fdf311f2f9c7c67b98a81c6de35d8af0a89",
-      "reviewed": "2026-12-30"
+      "fingerprint": "9ba21947f3667c1a9d69ecade9f62d90d69bea191af69f03b24e3ceeb073a492",
+      "reviewed": "2027-01-01"
     }
   }
 }

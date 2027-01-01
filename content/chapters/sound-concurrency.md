@@ -1,17 +1,17 @@
-## Solo the silence
+## Where did the bell go?
 
-Play A once, then select Bell and play again. The hammer hits in the picture but the isolated output is silent. The solo button monitors the result after the game has made its decision. It does not audition the raw bell recording.
+There are two quite different reasons you might miss that warning. The bell could be ringing quietly under the machinery. Or the game might have asked for the sound and been turned down. Before reaching for a volume control, find out which happened.
 
-That distinction gives you a useful debugging test. If the warning is present when isolated but disappears in the full mix, another sound might be masking it. Try ducking the machinery. If there are no warning samples at all, moving the faders cannot help. In a real project, also check whether the event fired and whether its route is muted. Here the event list confirms the request and its rejection.
+Think of a voice as one place to play a sound. This tower has two. The winch takes one when the bridge starts moving. A quarter of a second later the ratchet takes the other. All those ticks come from one repeating sound. When the hammer strikes at 800 milliseconds, who gets a place?
 
-## Make room without adding a slot
+## Listen on the other side of the decision
 
-Switch to B. The winch has medium priority, the ratchet low and the bell high. The bell takes the ratchet’s place at 800 ms. The two active sounds are now the winch and the alarm. Listen to the ratchet by itself. Its regular series of ticks ends early. The winch keeps the same timing and level.
+Play A again with Bell selected. Solo lets you hear what made it into the mix for that part. Check the measurement. Every sample is zero. Reject new kept both places occupied, so even turning the winch all the way down would leave you with silence on the bell track.
 
-This is voice stealing. It trades one ongoing sound for a more important arrival. The visible mechanism keeps turning either way. If the ratchet were a persistent loop, stopping its voice could leave it silent long after the bell finishes. Decide whether a loop should resume, restart later or stay gone. This example never brings a retired voice back.
+Now try B. The designer has ranked the alarm above the winch and the winch above the ratchet. The alarm can take the ratchet's place. This is called voice stealing. Play just the ratchet and listen for the point where its ticks end. The little fade as it stops is part of this example. The gears can keep turning on screen.
 
-## Try to make the rules agree
+## Who should give way?
 
-Raise the limit to three. Every request fits. Both policies now produce the same mix. Lower the limit to one and watch the earlier decision at 250 ms. Even the priority rule declines the ratchet because it ranks below the winch. The higher-priority bell can still replace the winch later.
+With three voices both rules let the warning through. Try just one. Can the ratchet steal the winch's place? Check the earlier row of the event table before looking at the bell.
 
-Listen without looking and identify the missing part. A busy mix can make a wrong admission policy sound almost reasonable. Pair the audible result with a log of requests, decisions and active voices before choosing which sound to sacrifice.
+For a real drawbridge I'd also want to know what happens if the bridge is still rising when the bell dies away. Here a stolen voice stays gone. If those ticks tell the player the bridge is moving, you might want to bring them back in time with the teeth.

@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Tangent-aligned dashes demonstrate distance along a spline. A tight bend and vertical pipe show limits of inside radius and cross-section orientation.",
+      "reason": "The ruler across a road explains how the inside curb can run out of room on an otherwise smooth turn.",
       "version": 1,
-      "fingerprint": "116979825a6512b3458cabff4199e7b0c378b85995a2325851ea13cbc887bf9a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3fae92f7a737978367ba0ba50b2a51008b0821e3fc4ce87ce5a4128f6a065df9",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The five knots line up in both views. The road develops two bends and its dashed center follows the changing local direction while the narrow guide remains visible for comparison.",
+      "reason": "Both sets of five knots lined up. At zero bend all dashes ran straight and at full bend they followed two turns.",
       "version": 2,
       "fingerprint": "848d4de1bb18caf518bade17c5e311a15587d1f4bdab277180a93e892760c47a",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The paired stone curbs track both reversals of the S bend, keeping the width and direction of the road readable into the distance at 320 px.",
+      "reason": "The opposed rows of stones trace different distances around the same turn.",
       "version": 1,
-      "fingerprint": "21f0e6616bc35214c7345815bc344ca147e9b30720e091f002d189ce5a41146b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "034bfa25c46b99d16a4f65b181ddf7f2d0993cc8739dbd18f9fc4f28b7b32f1f",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing bend moves guide points and redirects the center marks along the road. The ribbon makes the effect on a strip of geometry clear without simulating traffic.",
+      "reason": "Reversing the bend exchanged the inner and outer edges while preserving the number of knots.",
       "version": 1,
       "fingerprint": "bc50ce5bed58f7049a5d0169e90153bdd53d21a8d661aa39e13e6be93f3d9f82",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's spline overview separates a path from a two-point deforming mesh component. Rendering Components specifies positions and tangents at each end. The curb exercise extends this to a ribbon of finite width.",
+      "reason": "Epic describes the spline route and end tangents of a deformable segment. The ribbon here samples the curve directly.",
       "version": 1,
-      "fingerprint": "8380a20aca9b6c70136896ac6d1f611c0f7f39e0be57d84f4d5062a87fc43529",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3056b780be5dea184ec3fcf0007740ef6c11c6211bd0df56f8fe9bf309f179eb",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Zero bend lines up all five control points. Reversing bend swaps the inside edges. Widening the strip pushes the colored borders apart without changing the center dashes at fixed bend. A sampled ribbon models the road.",
+      "reason": "Cross sections offset from the Catmull–Rom centre form a strip. Equal and opposite full bends both gave 6.35 m.",
       "version": 2,
       "fingerprint": "0a9e268ad4ec3a3725a29957e289ac4b532188d7b01f4d0f7e175d219a74e543",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Width 22 to 90 cm tightened the inside curb but kept the 6.20 m center path and 19 dashes. The exercise ties spacing to the guide curve of the sampled ribbon.",
+      "reason": "Widening from 22 to 90 cm kept 19 dashes along 6.20 m and spread the coloured edges apart.",
       "version": 1,
-      "fingerprint": "9b5b4588a7b78fc6552086e7a35b03ca067d120d1c66c8bf06d753d34435dcb0",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1f506d2cbf730791a831c1f4e5a99e14055658e835ff31ca5b37e0c8caf0cd52",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The wide road reports 6.20 m and 19 center dashes. The inside bend is the reference for border movement. Keyboard at 320 and 1440 px · Bend -100% to 100%, Road width 15 cm to 95 cm.",
+      "reason": "Checked keyboard reversal, expanded and narrow figures, offline links and the disabled WebGL view.",
       "version": 1,
-      "fingerprint": "f9d18268352f9c41ad0718d58744837626c533e42598861331db86e808c3a7cc",
-      "reviewed": "2026-12-30"
+      "fingerprint": "ac78594541aa7b631b1361e3b61d82ee3915d63bd83ecf2fcb79fcbd27d61820",
+      "reviewed": "2027-01-01"
     }
   }
 }

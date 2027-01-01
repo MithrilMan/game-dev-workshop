@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Comparing edge support with subdivision level separates curve design from sampling density. A hood reflection reveals trouble at a loop junction.",
+      "reason": "A rounded case motivates choosing support loops for shoulder shape or another pass for faceting.",
       "version": 1,
-      "fingerprint": "26a7661544d5d699de916798c775fe6bf389fd5a3f85c741e210f5823b862033",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0f80873b43c06a7694d422e840b9c72a2f67ffd81d0acb4c59c5061c6e11894a",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Bringing the cyan support lines closer to the gold corners tightens the rounded contour at all four corners. The caption identifies this as a cross-section sketch.",
+      "reason": "Closing the gap from 43 to 9 pixels brought the contour nearer all four corner markers.",
       "version": 2,
       "fingerprint": "4aba39f77eb3c8816bdea8509a10575161b2bcd9453e6d97837a66b55b6f51ca",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing support reduces the displayed gap from 43 to 9 px. The outline approaches the corner dots in this cross-section, which the caption identifies as a sketch of subdivision.",
+      "reason": "Increasing passes from zero to four changed 14 faces to 3584. Support alone left the count unchanged.",
       "version": 1,
       "fingerprint": "f347fa3c9745d214f50e63f020047c0a2c38c00430b477e66d6fca586fed5b22",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender's Subdivision Surface Edge Loops comparison holds the subdivision level constant while changing support loops. Mesh Structure supplies the underlying face and loop vocabulary.",
+      "reason": "Blender compares support loops at the same level and explains quad mesh structure.",
       "version": 1,
-      "fingerprint": "a25152c2a4c91073aff8aad125dfe52e7017d3914c74c21a34d887138501f766",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d19b5d58180eefd83dcf73079b63754a3e0544ecbf5592382633027b1207e63d",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "At 320 px cyan edges remain distinguishable on the flat panels and form much denser bands around the rounded corners.",
+      "reason": "The visible grid bends around the corner of the box and continues over its top.",
       "version": 1,
-      "fingerprint": "3561fbaf144bbef2d43faf412d540cf90cc4038b7c7e8cb578fc2f8dae79e28f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "205e135b53477e914f1e0e052669825faf0861a146f7b47c8880bfa19f5f43e7",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The 14 control quads match the unrefined body. Four passes yield 3584 quads and a rounded silhouette. Closing the support rings toward the ends sharpens the shoulders at fixed refinement. Finite passes approximate the limit.",
+      "reason": "Finite Catmull–Clark steps rounded the end of the quad cage. Bringing the loops near the ends constrained the turn.",
       "version": 2,
       "fingerprint": "1816d4753e54b63aa13251c2e90ab43d3305faacf9da65ab9f18ecbbd5603b85",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "End support loops square the shoulders of the rounded block while both views report 14 control quads and 896 refined quads. This isolates placement from refinement.",
+      "reason": "At 896 quads moving just the rings tightened the shoulder and lengthened the straight side.",
       "version": 1,
-      "fingerprint": "91bb6d67e5dc739ace68efdd331d724f4f711e0d5c095516ffecf21747e8f779",
-      "reviewed": "2026-12-29"
+      "fingerprint": "860c630ea0f6512fe3cf0f4f894bc705bd8d6412a08da640465cb82e80a2bd92",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Corner support tightened both ends while refinement stayed at three. The readout separates 14 control quads from 896 refined quads. Keyboard at 320 and 1440 px · Refinement 0 passes to 4 passes, Corner support 0% to 100%.",
+      "reason": "Checked narrow cage comparison, expanded section, keyboard, offline state and illustrated fallback.",
       "version": 1,
-      "fingerprint": "f9ef681465d7c80d0923d4a34fdfdfd7690a5a5415be489ca099db521ce55416",
-      "reviewed": "2026-12-30"
+      "fingerprint": "118228661555238dad1b28afc8f9b20e69a9b624dd57b0ae5646b519e51a4c84",
+      "reviewed": "2027-01-01"
     }
   }
 }

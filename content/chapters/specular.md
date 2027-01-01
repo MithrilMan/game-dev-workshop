@@ -1,17 +1,15 @@
-## A black glossy object can reflect a white lamp
+## Two ways back to your eye
 
-Look at a black ceramic mug beside a window. The body absorbs much of the light that enters it, yet the window remains bright in the reflection at its surface. Darkening the base paint does little to erase that first reflection.
+Imagine covering a dark book with a clear plastic sheet. Seen from one angle the cover looks nearly black. Tilt it towards the window and you can lose the title in the glare. You could replace the page underneath with an even darker one and still see that bright patch.
 
-In many material models a specular setting controls reflection near a head-on view, while roughness distributes that reflection across angles. Change each separately under a fixed light. Watch the peak and the width of the highlight. Numeric defaults depend on the shader’s convention for encoding reflectance.
+Some light travels into the material, where the pigment absorbs much of it. Some reflects at the surface before it ever reaches the pigment. This second contribution is the specular reflection. On a curved helmet each little patch faces a slightly different way. Only some patches are angled just right to reflect the window into your eye.
 
-## Make the lamp bigger first
+## What made that streak so long?
 
-Move Source length in the illustration. The highlight takes on a longer shape while the object stays round. A polished helmet under a line of ceiling lights can carry a row of separate bright marks. Replacing the lights with one continuous panel can join those marks without changing the helmet material.
+Stretch the lamp in the illustration. More patches of the same round surface can now reflect some part of it towards you. That's one reason to look around a room before editing a highlight. A long ceiling light can produce a long streak even on a very smooth object.
 
-Open the studio for a different experiment. Keep the light angle fixed and increase Specular weight on the adjustable piece. Look for a pale reflection emerging over its dark purple color. The bright shapes in the environment are the same for both pieces. This experiment varies how strongly their reflection contributes to the final color.
+In the live example, look at the crown of the right pawn. Keep Light angle at 30° and switch from No specular weight to Full weight. The room becomes visible on the purple surface. Turn the light and follow the reflection. The material underneath keeps its colour.
 
-## Read a surface through a moving line
+## Which control would you reach for?
 
-Stand beside a car and follow a straight reflection of a fluorescent tube across the hood. A broad curve makes a smooth sweep in the reflection. A small dent can introduce an abrupt hook where the surface directions change quickly. The reflection is sensitive enough to reveal defects that the body color hides.
-
-Move the light slowly before deciding where to edit the model. A bright mark that follows the changing mirror direction is responding to the lighting. A white mark that remains exactly over one rivet through the entire turn may have been painted into the texture. Examine the two layers independently.
+Suppose the helmet looks as though it's made of polished glass and you want worn plastic. If you can make out every window bar too clearly, try roughness first. Tiny variations in surface direction spread the reflection and soften the bars. Reducing the specular weight in this study changes how much the reflection contributes. You can dim a sharp image quite a way and still recognise the window.
