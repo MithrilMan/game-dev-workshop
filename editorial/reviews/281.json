@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The fixed patch budget is explicitly a shortcut. A close carving at the frame edge motivates projected error and overlapping stones illustrate why material costs remain.",
+      "reason": "The stone cheek and ear motivate different precision within one object. A chip illustrates projected error. The local marker is separated from real Nanite visibility, streaming and shading work.",
       "version": 1,
-      "fingerprint": "e3b3e6a6c9f3a223e5d0f38bb16a735f98c8eb850b89d80c2ffee78813f7b804",
-      "reviewed": "2026-12-29"
+      "fingerprint": "443916d26e6ecc56fe5b265282a51bc9b607774f7610cb4c478167f4cb56dca0",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Against uniform subdivision, the nearby cyan region refines before the farther purple one. The local contrast illustrates a detail budget applied to parts of a mesh.",
+      "reason": "The left grid keeps a fixed subdivision. The cyan near patches divide before the far purple ones as demand rises. Even at full demand the distant patches have larger triangles.",
       "version": 2,
       "fingerprint": "b8a85f1b8c9471867ada54ce2dbc0e95a7aa03e3c6669c6c0b3600fa46497c0b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Nanite overview describes hierarchical clusters built at import. Its technical guide links minimum residency to streaming and possible detail pop-in.",
+      "reason": "Epic’s Nanite overview and technical details describe hierarchical clusters, streaming and overdraw. The author-defined patch ranking does not claim to implement that engine.",
       "version": 1,
-      "fingerprint": "47419c5b6178d2b641e07f3aad2a47adc60778607b38ad2f7b18cce4797e2dd8",
-      "reviewed": "2026-12-29"
+      "fingerprint": "52e25b9d235915177ace0e27b133d6beef4c305cce8f812bc104ad02885bb4f7",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The same view contains dense and coarse overlays with clear visual anchors in the foreground and background. Checked at 320 px on the ImageGen study.",
+      "reason": "Compared the dense cheek overlay with the large triangles on the distant stone. The question then moves both scales onto one statue.",
       "version": 1,
-      "fingerprint": "a97ed371f9f86cb7d09f4bb29e3886266cab3fa9b4a5476efaf4f332dd42c4cb",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f98c8178fed8ac84d38addc06e86b24eeef1957820c14f9aac2aa932990d2f5a",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing demand refines the near side first and then the distant side. The caption limits the demonstration to local detail choice and excludes streaming and culling.",
+      "reason": "At zero budget I moved the marker across the entire cliff. The rock stayed coarse at 24 triangles. At twelve patches the whole strip gained facets and reached 1,176.",
       "version": 1,
       "fingerprint": "e196078d4e5f7ab926f6ec265ef497c7778ab5c8cd7cf05db50d33969be5d0f6",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The fine budget changes the cliff from 24 broad triangles to 1,176 small ones. Moving the center sends the seven default detailed patches to opposite ends without altering their count. A distance ranking substitutes for Nanite selection.",
+      "reason": "A detailed section is a seven by seven grid of quads. At four detailed and eight coarse sections the computed 408 agrees with the screen. Three detailed sections in Learn gave 312 at either end.",
       "version": 2,
       "fingerprint": "fcd5012ac27c1700aca4f6e09b0fc0873887192b156bae132af82a5b28e56de8",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "learning": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "Moving the marker from left to right transfers the fine facets between cliff ends. Both readouts show four detailed patches and 408 triangles. This ranking omits real streaming.",
+      "reason": "Both four-patch presets retain 408 triangles. The small turquoise facets and irregular edge move from left to right with the marker. Checked the budget explanation in both answers.",
       "version": 1,
-      "fingerprint": "14663b1b781e1cdc94ede901db5a231162d74e9be71426fdcb43da43267abce5",
-      "reviewed": "2026-12-29"
+      "fingerprint": "b70dcbcaf5bcd882b1c19bd2e2256172f39ad9973dd8cfe84dbaa8635b56eb0e",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The priority marker moves between cliff sides while the budget readout gives four of twelve detailed patches and 408 triangles. Keyboard at 320 and 1440 px · Fine cluster budget 0 to 12, View center 0% to 100%.",
+      "reason": "Checked mobile marker and counts, demand keys and zoom, offline restoration and the stone illustration without WebGL.",
       "version": 1,
-      "fingerprint": "3ae0f1114a2615f4ca0bfcbd63335a2b34d1cb9fde02b4ea8e11b5c4504a2b56",
-      "reviewed": "2026-12-30"
+      "fingerprint": "4c0df403bf71abe8b9f3b3efa3eea1bdef508387ba401f4df798101cc833bc72",
+      "reviewed": "2027-01-01"
     }
   }
 }

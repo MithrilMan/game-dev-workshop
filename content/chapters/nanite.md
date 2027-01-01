@@ -1,19 +1,23 @@
-## Zoom into a carved doorway
+## Would you miss a crack?
 
-From a rooftop the carved doorway occupies a handful of pixels. Up close, one side of the arch can fill the image while the opposite side remains far away. A hierarchy of geometry clusters allows Nanite to select different amounts of detail across the same asset as the view changes.
+Picture two versions of the cheek. In one, a chip breaks the edge of the stone. In the other, a simpler surface bridges the chip. From across the valley, the difference between their outlines might be a fraction of a pixel. Stand under the statue’s nose and you might be able to fit your hand in the gap.
 
-Compare a solid stone arch with a pile of overlapping leaves. The arch hides much of its own geometry behind a clear surface. Many small layers of leaves may remain visible through one another. Inspect the cluster and overdraw views to find out which kind of work survives in each case.
+You could build a detailed statue and a simpler one and switch between them as a whole. What happens when you need the detailed cheek and could happily live with the simpler ear at the same time?
 
-## Which chip in the stone deserves triangles?
+## Let different parts make different choices
 
-Choose a carved flower beside the doorway. From the rooftop, removing a tiny notch between two petals might shift the visible contour by a fraction of a pixel. At arm’s length the same change could remove a clearly visible shadow and a piece of the outline. What matters is how large the difference would appear in the current picture.
+When preparing a mesh, Nanite groups triangles into clusters and builds a hierarchy with simpler representations. During rendering, the size of the difference a simplification would make in the current picture helps determine how much detail to keep. This difference is often described as projected error.
 
-During asset preparation Nanite builds groups of triangles at different scales. Follow the small groups on the near side of the diagram towards the coarser shapes farther away. The engine can use a finer representation for one region while keeping another comparatively simple. Streaming supplies the needed data and visibility tests help avoid work on regions the camera cannot see.
+Increase Projected detail demand in the drawing. Watch the region on the left first. It represents the near part of the surface. By the time the far side begins to subdivide, the near side already contains many small triangles. Compare that with the uniform grid beside it.
 
-In the cliff study, the gold marker is a shortcut for choosing which patches get more triangles. Moving it leaves the total budget unchanged. Real selection depends on the projected error of the geometry. A carving at the edge of the frame can still need fine detail when it fills enough pixels.
+## Move the detail without buying more
 
-## A wall made of overlapping stones
+In the cliff study, choose Prioritize left and look along the top edge of the rock. Four sections have fine facets. Predict what will happen to the triangle count when you choose Prioritize right.
 
-Build a test arch by stacking detailed stone pieces. View it straight on and then along its face. A continuous opaque front surface can hide much of the geometry behind it. Several nearly coincident layers can leave many candidates close enough to the visible surface that rejecting them early becomes difficult.
+The count stays put. Each coarse section uses two triangles and each fine one uses 98. With four fine and eight coarse sections, that’s 408 either way. Now reduce Fine cluster budget to zero. Moving View center can no longer bring the little ridges back.
 
-Try the same view with a simple material. If GPU time falls sharply while the pattern of geometry stays similar, the original material deserves separate attention. A system that manages geometric detail still has to shade the surfaces that survive.
+The gold marker makes the exercise easy to steer. This model simply favours nearby sections. A real carving can need fine detail at the very edge of your picture. Nanite also handles visibility, streaming geometry into memory and the joins between levels, all outside this exercise.
+
+## Take a second look at the ruins
+
+Imagine ivy covering the statue. Through every little gap you can see another leaf or a piece of stone. Even a very good choice of triangles may leave many surfaces competing for the same pixels. Compare Nanite’s cluster and overdraw views. Where do you see lots of geometry, and where do you see layers of it piling up? Those questions can lead you to quite different changes.

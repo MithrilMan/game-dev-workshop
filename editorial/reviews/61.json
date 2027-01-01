@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A two-meter bay within an eight-meter facade distinguishes the opening from the full frame. Rotated pivots, collision lips and a landmark arch cover different failure modes.",
+      "reason": "A misplaced gate makes the width of a whole module matter. A narrow opening can sit in a two-metre bay. The corner and cart test extend the idea beyond a straight wall.",
       "version": 1,
-      "fingerprint": "a33ff39ad665a08937dd78d0db8fe29779084a839b7f1f57a5623c1b42e44594",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ad396d518373f176562d30f26eb7c31ce9b4d4f6af6fcab2b64224cc70dedf8f",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The amber pointer and door move together from the first bay to the fourth. All panel seams continue to meet the upper row, which makes the shared module width visible.",
+      "reason": "Across the four slots the amber pointer always points at the lower doorway. The upper windows, seams and total span stay fixed. Verified the three slot changes.",
       "version": 2,
       "fingerprint": "daa7695a02d70d9685ab3d9f6dd736ddfeed661d60e701c385865a810eb0653b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Successive gold wedges mark the same arch and pier design as it recedes across the valley, preserving the repeat at phone size.",
+      "reason": "The keystones repeat across the spans, making the question of where the next arch would meet an existing support visible.",
       "version": 1,
-      "fingerprint": "1fd91cf86ad7d8b5df20a34ac173d4d10997bf4d9045be61497da9500e5883f4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "82fc7d3111b41ae45713058b9ed1fa3f1d71905342d9a927f91c19ce457df97d",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Grid Snapping and Pivot Points sections describe actor placement and rotation. Polycount indexes modular production examples and KitBash3D shows kit development. The facade dimensions are illustrative.",
+      "reason": "The modular environments reference and Epic’s grid snapping page support compatible placement and pivots. KitBash3D provides production context. The wall dimensions are a worked example.",
       "version": 1,
-      "fingerprint": "1790147a3a89e558828fe0f1da7a8f2e70db774b33064aaa1d03b4144314d952",
-      "reviewed": "2026-12-29"
+      "fingerprint": "39a4aee7360434ef0c7a61911298c15d037afdb57de7cb6e7fbbf79ecf81cb11",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Stepping through entrance slots swaps a whole lower panel each time. The four allowed positions illustrate a grid constraint without implying arbitrary placement.",
+      "reason": "Changed Door position at five modules from bay one to five. In Learn the first two positions both occupied bay one of three before the centre preset moved the stairs.",
       "version": 1,
       "fingerprint": "621775fdd8a43f0a63592833def03de75ac7e39dc0f7c50f48835f4afbb3aed4",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Three to seven bays keep both towers attached. The entrance snaps to either end, and positions 1 and 2 share the first bay on a three bay wall. The kit models a straight span with fixed sockets.",
+      "reason": "The seven control positions round to available bays. The central setting chose two of three, three of five and four of seven. The end towers meet the straight span in each case.",
       "version": 2,
       "fingerprint": "e8bec1a14b4596d0150b84de5739f3458105799b99a88fa63dcbac91c25d6048",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "learning": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "With five bays, the arch and steps moved from bay 1 to 3 without disturbing the parapet or towers. The width question addresses the outer joints on this straight wall.",
+      "reason": "At five bays the steps go from the left to the third socket. A slit window fills the old position while both towers stay put. The question uses the outside width of a module.",
       "version": 1,
-      "fingerprint": "a5d6dcbf2eea288c0e269b75271e04256448368d9723dac7f19cea5a4f115cee",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0c456d6825de49615fe0049b98201f8d464e770d3d898b21c19c6b9554e1ecf7",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The readout locates the entrance in bay three of five. The caption describes the arch and steps trading positions. Keyboard at 320 and 1440 px · Wall modules 3 to 7, Door position 1 to 7.",
+      "reason": "Checked the mobile doorway and arrows, reset, keyboard selection and offline Studio state. The crossing remains visible when WebGL is disabled.",
       "version": 1,
-      "fingerprint": "06bbc059a5272e15461ade878f4fcce5db9eacceb80df5f7f65bf0e46225125a",
-      "reviewed": "2026-12-30"
+      "fingerprint": "8123e12c781b710bf566be3f0518c8275e6e6879deb9afe635549bee5beac6f4",
+      "reviewed": "2027-01-01"
     }
   }
 }

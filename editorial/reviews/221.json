@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Contrasting the sliding road image with a real tracking pan clarifies relative motion. Halving exposure predicts six pixels of travel and a passing sign illustrates missing visibility.",
+      "reason": "Tracking the eye explains the sharp dragon. Comparing windows, car and lamp posts draws out what moves relative to the camera. The hidden letter tests the limits of a single image.",
       "version": 1,
-      "fingerprint": "bf9604f19575a4006f6a72ae59d487fb5dcc4bdb7be7a4e295d60e266cf8f90a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "4ded823893a1ba203d8359352ce275d4a22aabeb13c399be8ea346b0c5c1acef",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The pan direction and leftward window trails agree. The reticle stays sharp through the 40 px example, separating camera motion from movement of a screen overlay.",
+      "reason": "At 20 ms the windows trail 20 px left. At 40 ms they nearly cross one building. The reticle stays sharp and the pan arrow points right.",
       "version": 2,
       "fingerprint": "75ee5057ca2f17253f94bd45d981cff2343aec662affa2d01b2290ed008c79d3",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Wing edges, face and body texture remain distinct on the dragon in front of horizontal smears in the forest. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "reason": "The fine scales on the head are distinct against the horizontal forest streaks. The written exercise makes the tracking assumption explicit.",
       "version": 1,
-      "fingerprint": "79f51ce788cdb8821cf95bfb31d739f2153b9a6bd94bb7c84a980335139d69fe",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3182f09dae9dd4abc741d93d4e38b4620bef62c1645538563dbd3f7b9ac54fbf",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "A zero shutter interval restores sharp windows. Longer intervals spread the skyline left beneath a stable reticle using the stated 16 samples.",
+      "reason": "Measured 10.4% travel for both 80/50 and 40/100. Those images agreed. At full travel individual lamp echoes appear. Zeroing either control returned a sharp image.",
       "version": 1,
       "fingerprint": "74020a453b82b8a6f7a615d49ff0cba7cefcf9928858dc3ec3bb7fd41cecb375",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s post-process motion blur overview and Setting Up Motion Blur distinguish screen velocities from rendering temporal samples during an exposure.",
+      "reason": "Epic’s post processing guide describes exposure and its motion blur setup explains velocity-buffer limitations. Sixteen whole-image samples are specific to this model.",
       "version": 1,
-      "fingerprint": "1c7ec1d16616ad1672f11bb25e0124c3449a69d04ce66d3e0c46d88197353a94",
-      "reviewed": "2026-12-29"
+      "fingerprint": "cf1c338d66cf54c2952efcef6dd7bc44bc3dec2932a9ceb02b65405f25487a4c",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The initial 5% sweep extends to 20.8% with a full shutter. Zero pan or zero interval restores both the plate and skyline. Sixteen translated samples leave repeated vertical edges at high travel.",
+      "reason": "The shader averages sixteen equally spaced translations of the same view. The whole car blurs with the road. At full controls travel is 26% of the frame and the discrete samples show up.",
       "version": 2,
       "fingerprint": "89889b9fdebc12f4af6cd2cb94a4b19476a3b093654e3c8da52b7bf7b05dbb61",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At fixed pan speed a longer exposure stretches windows, lamp posts and the rear plate together. Distinct repeated marks reveal the finite samples.",
+      "reason": "At 80% pan the instant frame has distinct posts and taillight bars. Both smear over 13.5% of the frame with the longer shutter. The check tests the product of the controls.",
       "version": 1,
-      "fingerprint": "31804304efd2e7e0385f35e4fbc012b058ed9008d2f84e73ca230fde38588c19",
-      "reviewed": "2026-12-29"
+      "fingerprint": "456a0b52a3ad1befa58e025c2ffc887f17c6222cbce5c163cf7e91440ce489c2",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The readout reports 13.5% whole-frame travel during exposure. The note pairs gaps between posts with taillight streaks. Keyboard at 320 and 1440 px · Shutter interval 0% to 100%, Pan speed 0% to 100%.",
+      "reason": "The arrows and time label fit the enlarged pair. Tried the road by keyboard, on narrow screens, in offline Studio and with the dragon fallback.",
       "version": 1,
-      "fingerprint": "13f68e6a92f231f2d6b37e087830e29739489541648bd412671714d668c6e6fe",
-      "reviewed": "2026-12-30"
+      "fingerprint": "e5adb3d1d34015e597a8bdb8d60ef8293183b080c9ddac7e685bac2425d6d0d8",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The cable example explains geometric sample coverage. The last paragraph asks what happens inside a leaf card and the new related entry opens that specific case.",
+      "reason": "A pixel straddling a kite edge turns into a count of covered positions. The string and glint distinguish missed geometry from shading inside a triangle.",
       "version": 1,
-      "fingerprint": "a9ed68d987f6474646179d7d7491b5173fe95a2129be136e4c15edc972816994",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9bfe094e79cac14997e681f8ac79f667c8b76b738658ca876d6080277568dcf2",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The single center sample gives a binary result. Four simultaneous tests resolve intermediate values, including one lit dot and a quarter-strength swatch at the default.",
+      "reason": "At 43% three white dots give 75%. At 44% two give 50%. The centre changes between 50 and 51%, and the four-position swatch falls to 25% at 57%.",
       "version": 2,
       "fingerprint": "ade21f0f1607f6602e4fd2482d174496fbdba72f5cd30b88776ed0cba4cb4819",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Sliding the diagonal past individual dots produces quarter steps in the four-sample result. The center-only result instead changes once, within the same frame.",
+      "reason": "Tilted the edge from 6° to 60° at eight samples. The staircase steepens on both sides. Returning to one position removes the intermediate cells.",
       "version": 1,
       "fingerprint": "37ab3f5347b5c8c660599357c4a0376b2174c5fd241b9250c7dbcf415ae5e56c",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL explains subsample coverage and shared shading. Epic distinguishes geometry aliasing from material aliasing. Checked the new link to the separately sourced alpha-mask lesson.",
+      "reason": "Epic’s anti-aliasing overview and LearnOpenGL’s multisampling discussion distinguish coverage, shared shading and resolve. No browser sample count is inferred.",
       "version": 1,
-      "fingerprint": "460ef61cd49c3893c4de281725e9513ddb1a0cd69edbc7f113a8a7cd990c7178",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a086bacda5978111df50b79adfbbd08ece1fbb74311fd39e99ad994e2f353463",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The diagonal fabric edge separates yellow sample positions in the central cells. Several clear four-dot groups survive the crop. Checked at 320 px on the ImageGen study.",
+      "reason": "The diagonal fabric edge cuts through the overlaid grid. Four gold dots per full cell let a reader estimate partial coverage before seeing the calculation.",
       "version": 1,
-      "fingerprint": "b1dbe65a97d749e77a820c719066e9c0d7338be51c1bf79ea0f83a6f53bb90a9",
-      "reviewed": "2026-12-27"
+      "fingerprint": "846d6d1238a027e5784626d89d2164db01a3778941f6adc10ada75a0f34dc94f",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Tilting the edge changes a shallow staircase to a steep one. A single position matches the reference and eight create several intermediate colors on the right. The shader evaluates a synthetic pattern in a 27-cell grid.",
+      "reason": "A shader tests a fixed pattern per cell on two 27 by 27 grids. The right uses the fraction of hits before the overlay. It matches the centre reference at one, independent of hardware MSAA.",
       "version": 2,
       "fingerprint": "cde82cd64bc7a52358ef64e50816a12eb698ddaf53ccfb0a6aada3cb72a34563",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "One center test matches across both halves. Eight positions give the right grid intermediate edge squares while the diagonal angle and interior colors stay fixed.",
+      "reason": "At 24° the one-sample stairs match on both sides. Eight positions give mixed colours on the right while the left retains sharp steps. Checked the six-of-eight question.",
       "version": 1,
-      "fingerprint": "8512aa90c9f546fee8e3ecdb485e29f1141022920d26fdfff8d9746a0646c6eb",
-      "reviewed": "2026-12-29"
+      "fingerprint": "46dd69f4470105782ec09c334781708360b1257544f7187ab87fc953406632dd",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The two labeled grids compare a single center test with eight coverage positions per pixel at the same angle. Keyboard at 320 and 1440 px · Coverage samples 1 to 8, Edge angle 6° to 60°.",
+      "reason": "Used keyboard steps at the four-dot thresholds, enlarged the pixel, checked narrow grids and restored the saved angle offline. With WebGL off, the kite remains.",
       "version": 1,
-      "fingerprint": "3aeaa7e7355f1f16e6c605517d69491c8f4e7223e28895c961ab1d023db0b85c",
-      "reviewed": "2026-12-30"
+      "fingerprint": "1c83c7edec44eafdb95027099bed32f7da26b4371b72727a363f4c8900eb6dc1",
+      "reviewed": "2027-01-01"
     }
   }
 }

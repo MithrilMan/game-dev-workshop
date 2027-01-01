@@ -1,17 +1,23 @@
-## Where was this button one frame ago?
+## Put a dot on the fox’s nose
 
-A gold button on a character’s sleeve moves as the elbow bends and the camera pans. Project the same material point using the current and previous poses and camera transforms. Their difference tells a temporal algorithm where to look for the button’s earlier image.
+Take two pictures a frame apart. Suppose the dot was 100 pixels from the left edge and is now 112 pixels from it. Draw an arrow from the old spot to the new one. Its length and direction tell you the dot moved twelve pixels to the right in the picture.
 
-A camera-only vector would miss the bend. Grass displaced in a shader also needs a previous position that includes its wind animation. Inspect a motion-vector view during a pan and a stationary-camera animation separately. Color conventions and direction signs vary between tools, so check the legend.
+Now start with the new picture. Where should you look for that dot in the old one? Twelve pixels to the left. Both directions are useful. Before reading a motion vector from a game, check which end of the arrow the game starts from.
 
-## From two positions to one arrow
+## Follow the mark on a crate
 
-Suppose the button was at pixel 100 along a row and is now at pixel 112. Its forward displacement is twelve pixels to the right. A shader starting at the current pixel and searching the previous picture needs to travel twelve pixels to the left. Both arrows describe the same motion from different starting points.
+Try Motion in the drawing. The white mark on the crate goes up and to the right. The horizontal number grows, but why is the vertical number negative?
 
-Change Motion in the diagram and follow the endpoints of the arrow. The driving study uses the forward convention too. At 60% Travel the car moves 21.6% of the frame width. An 80% pan shifts the scene back by exactly that much. A stationary plate on screen can therefore belong to a moving car. A renderer may express displacement in pixels or as a fraction of image width and height. Sending a value measured in one convention to a pass expecting the other can turn a small camera movement into an enormous jump.
+Here we count rows from the top of the image downwards. At full travel the mark is 134 pixels farther right and 37 rows nearer the top. The arrow shows the move from the previous picture to the current one. Other tools may give you the distance as a fraction of the screen instead of a pixel count.
 
-## A good vector can lead to bad evidence
+## Let the camera do some of the work
 
-A loose strap passes in front of the button for a moment. When the button returns, the previous position of that point on the sleeve still exists mathematically. The old picture at that location contains the strap. A temporal filter needs an additional test before accepting the stored color.
+In the driving study, choose Stationary view. Compare the arrow on the car with the dots over the skyline. Now choose Track the car. Which set of marks has turned into arrows?
 
-Now imagine a bright glint sliding across a completely stationary button as a lamp moves. The surface point has zero screen displacement, yet its color changes sharply. A surface motion vector describes the path of the geometry. Tracking a reflected image or a changing shadow can require other information.
+At 60% Travel the car would move right by 21.6% of the picture width. At 80% Camera pan the whole scene moves left by the same amount. The car stays in place on screen while the skyline slides past. This example only handles horizontal movement. For the fox you’d also need the changing pose of each leg.
+
+## When the old picture lies
+
+A game can use a vector to line up a new image with a previous one and combine information from both. Imagine the fox has just come out from behind a tree. Follow the nose back by exactly the right distance. The old picture shows bark.
+
+Before trusting that old colour, the renderer needs a way to tell whether it found the same surface. Checking how far the visible surface was from the camera can help. You’ve found a place where getting the motion right solves only half the problem.

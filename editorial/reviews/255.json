@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The button example reverses the search direction explicitly. The car follows the forward convention and its pan cancels displacement. A glint can still change on stationary geometry.",
+      "reason": "The fox and car pose the same question about a stationary point. The twelve-pixel example reverses the lookup direction, and a tree explains why a previous colour can be wrong.",
       "version": 1,
-      "fingerprint": "c5a2f53776ba825a3cc670ec91ec4678b9d9c1a97b50fa6efa16cbe6152e85f1",
-      "reviewed": "2026-12-29"
+      "fingerprint": "657c079826b34497e87fd9b0816242abea43a5bae5a9d5082ee7db1015091887",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The gold vector joins earlier and current crate locations. The final rightward rise reads +134 px horizontally and −37 px vertically in the specified screen convention.",
+      "reason": "The crate travels from the white reference towards the upper right. Its final offset is +134 and -37 px with rows counting down. Zero collapses the endpoints.",
       "version": 2,
       "fingerprint": "b4a2000d46e6fe86fd7d8641e5a2923ab11dd1f50828eb6434c7c6eef82f65f8",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing motion lengthens the arrow and updates its signed components. The upward component becomes negative in the declared positive-down convention.",
+      "reason": "Repeated the 60/80 setting and waited for the readout. Car 0.0%, background -21.6%. At full pan the car moved left by 5.4%.",
       "version": 1,
       "fingerprint": "05b606290713ff1efd1b83215dabf4cf482d1dae158d24682930cc18b74ae66f",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Microsoft’s temporal sample describes dynamic-object motion combined with camera motion. Epic’s velocity discussion explains the limits of a single vector for secondary effects.",
+      "reason": "Epic’s velocity buffer and temporal super resolution material and the temporal antialiasing reference support use of previous image data and the need to reject bad history. Arrow sign is declared locally.",
       "version": 1,
-      "fingerprint": "c07bc40165d4340bcfba1bd0009be997874b7cb7d16e113bee64d652c1f0fe65",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ccaabffe79b327e2b026a8c48c0cef6b9c60a09069fc616fe4eddfe93ff7f27d",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The horizontal arrows on the back differ visibly from the sloping arrows around the legs. They are illustrative motion cues. Checked at 320 px on the ImageGen study.",
+      "reason": "The back and paws carry different arrows. They support separate point motion instead of a single translation for the fox.",
       "version": 1,
-      "fingerprint": "501a95f55f6cf28fbb2eda107616df2444dbb67bc5310862b833c34d0c003cba",
-      "reviewed": "2026-12-27"
+      "fingerprint": "75ec222d9e8a59fa1c150c5bb817bc21d703b597813370af76b8b53f685d2684",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "With zero travel the car and skyline shift left together. Without pan the skyline collapses to dots. Full pan reverses the default car vector. At 60% travel and 80% pan the corrected readout is 0.0% against −21.6% background displacement.",
+      "reason": "The road uses horizontal translation. The gold displacement is travel scaled by 0.36 minus pan scaled by 0.27. At zero travel and 80% pan the car and skyline both move left by 21.6%.",
       "version": 2,
       "fingerprint": "c627692428482b63c0ee74a861facc0ada6b6670de3e190c8e678aea415938ea",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "A car displacement of 21.6% is canceled by an equal pan at 80%. Background arrows point left while the car arrow contracts to a dot. Only horizontal motion is modeled.",
+      "reason": "At travel 60, moving pan from zero to 80 replaced the long car arrow with a dot while the skyline arrows pointed left. The answer distinguishes road speed from displacement in the frame.",
       "version": 1,
-      "fingerprint": "c8585af090d6ad57b1dd3f03fc7ad894fe797cd39708f4ec01f8cd6ab645e912",
-      "reviewed": "2026-12-29"
+      "fingerprint": "7df7ff8831808262dcba8bc1e8ab81a46f9d3ceecbe986e6f9be196a4436f9ab",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The tracking output separates zero car motion from background motion of −21.6% of frame width. Keyboard at 320 and 1440 px · Travel 0% to 100%, Camera pan 0% to 100%.",
+      "reason": "Checked the signed offsets enlarged, slider keys, mobile tracking preset, restored offline Studio state and the fox fallback.",
       "version": 1,
-      "fingerprint": "8ee1ff33ed43bd9118b48d6c2c286ed0c04348604b8d552bac1b91278ad64d35",
-      "reviewed": "2026-12-30"
+      "fingerprint": "3227e9e8d9f67e5a7bff1f044eb61f9ad8d7691f0af9626aff43a59b7f376eec",
+      "reviewed": "2027-01-01"
     }
   }
 }

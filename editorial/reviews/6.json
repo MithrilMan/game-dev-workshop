@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Closing the gap beside the beacon shows how two silhouettes can merge. A moving foreground tree explains why a clean view from one point can fail, and the doorway example separates visible space from collision clearance.",
+      "reason": "Tracing the sky gives the rider a reason to protect a specific gap. Moving off centre separates the shape of the opening from the apparent clearance around the dome.",
       "version": 1,
-      "fingerprint": "22e155d3d87f226a5d0f71851fd5f921af7eeb4fc4bfe3e45ea5fda12da48870",
-      "reviewed": "2026-12-29"
+      "fingerprint": "74dd0dfced203ca131a33991872a1f48b430c4f46edecab58d9b6ead96d56659",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The towers touch at zero gap and hide the diamond completely. Separating them reveals the same beacon in a widening frame of sky.",
+      "reason": "At zero the towers meet over the gold diamond. Opening the gap reveals it and then sky on either side. The reference stays closed through 80 px.",
       "version": 2,
       "fingerprint": "3af078a36df5daa410eb7d1f9d49a00a89b521a2d483b07843637a6aab229ccb",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "A narrow opening between the towers widens around the gold dome, leaving its outline and even the smaller flanking domes clear at 320 px.",
+      "reason": "The towers frame a wedge of light and a readable golden dome. The suggested balcony would change that contour.",
       "version": 1,
-      "fingerprint": "7d24141f24aecd35941d6c6ca9f3c176a99aa7985ce986cdc7defa42041e786c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "08bb9525a468d6d1ee51cbc6f4d5e1e07dd0bb1be420b478ccca9f499154d920",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving back from 80 px to zero lets the viewer find where the tower edges swallow the beacon. The gap measures space in the image only.",
+      "reason": "With a 308 cm gap I shifted fully both ways. The diamond remained visible close to opposite edges. At zero width it vanished.",
       "version": 1,
       "fingerprint": "e36f33ee7b914116316f73a076aeb51e756b0243fa00ebceddea657b12a20ce8",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Riot’s distinction between primary and secondary shapes still complements the pose and gap references. Adding another lesson to the Riot record changed no reading for this exercise.",
+      "reason": "Riot and Valve discuss readable silhouettes. Animation Mentor explicitly discusses negative space between forms. The junction is a composition exercise using those principles.",
       "version": 1,
-      "fingerprint": "dd4f5884e201751561fff9d85b2bf6f6053624801ffe168c5e3535c002543e80",
-      "reviewed": "2026-12-30"
+      "fingerprint": "06f78fecd68c0be411c782a392dd8f26254e3b16c06f847c721b3843f34e1ee7",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The towers close completely at zero. At a 166 cm opening the beacon goes from clear to partly obscured to hidden as the viewer shifts. Near and distant layers slide by different amounts to model parallax.",
+      "reason": "The two layers translate with factors 1.4 and 0.2. At shift 90, 154 cm partly reveals the beacon where 136 hides it. This is a relative-motion model, not a walkable level.",
       "version": 2,
       "fingerprint": "f7bcf1e18651f09fa319e9919b9b03cc2417a987e4a911b6533d5f59515ff383",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Moving the foreground opening replaces the yellow marker with empty sky and the moon. Changing the view can lose a distant cue without changing the gap width.",
+      "reason": "At 136 cm the beacon is framed head-on but hidden at viewer shift 90. The same opening reveals the moon instead. The question asks how to protect the landmark from more angles.",
       "version": 1,
-      "fingerprint": "0985f2e83205ff0a4b5e44967d252d5316b45aec59098e8fc2a8752f4a2dcb76",
-      "reviewed": "2026-12-29"
+      "fingerprint": "54f997dc7e09cb24f89318ed4c40983168634faa56ec2eae8eb0e94988de6dba",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The text reported a hidden beacon even with the opening still at 136 cm, separating alignment from width. Keyboard at 320 and 1440 px · Tower gap 0% to 100%, Viewer shift -100% to 100%.",
+      "reason": "Reviewed the diamond and gap labels enlarged and on phone, adjusted the shift by keyboard, reopened offline in Studio and verified the palace fallback.",
       "version": 1,
-      "fingerprint": "d9ca65c9e311a83f2e82b7d0ca8f35f14c40c99393193eabc1b5add432a12319",
-      "reviewed": "2026-12-30"
+      "fingerprint": "638dd019399284f0abd6bcdeee0cb597c48e3d674c4b1ad9296c4748eff3e3b8",
+      "reviewed": "2027-01-01"
     }
   }
 }

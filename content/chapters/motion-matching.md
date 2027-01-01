@@ -1,17 +1,23 @@
-## Choose the next footfall from a library
+## Search for a moment inside the turn
 
-A running character receives a sharp left input halfway through a stride. The system can search recorded motion for frames with a compatible current pose, similar foot velocities and a future path bending left. A good match provides a natural entry into a turn already performed by an actor.
+Imagine watching a whole afternoon of recorded runs one frame at a time. Pause anywhere. Where are the feet relative to the hips? Which way are they moving? Where will the runner be in half a second?
 
-Give the desired path too much weight and the chosen pose may jump. Favor the current pose too strongly and steering feels sluggish. Try a turn at several points in the stride. Gaps in the recorded library often appear only when a particular foot is planted.
+You can answer that last question by looking ahead in the recording. Store the answers alongside each frame. During a game you have the character’s current pose and movement, but only a prediction of the future, based on the controls. The search compares those two sets of answers and picks a place in the recordings from which to continue.
 
-## Why the nearest pose can be a poor choice
+## Steer between two paths
 
-Two recorded frames show a runner with the left foot ahead and the right heel raised. In one, the runner is accelerating. In the other, the runner is about to plant hard and stop. A search based only on joint positions can consider these nearly interchangeable even though their next few frames imply opposite intentions.
+Try Desired turn in the drawing. The gold dots show where you want to go. Start straight and ease them away from the middle. Does the cyan line follow every tiny adjustment?
 
-Including velocities and samples of the future trajectory gives the search additional evidence. During play the game estimates the desired future from current movement and input. For the recorded library it can inspect what actually happened in the frames after each candidate.
+Here the five choices are equally good matches for your current pose. Only the path matters. The middle recording wins until a neighbour gets closer. A continuous movement of your thumb can change the winner in a single step.
 
-## What changes at the switch?
+## Ask for a straight run on the other foot
 
-Move Desired turn gradually through the diagram. A highlighted path changes when a different candidate better fits the amber points. The diagram isolates trajectory choice. In the live search, keep the desired turn straight and change the leading foot. The straight clip starts on the left foot. Asking for a right lead can make a turning clip win, even though its path misses the straight request. A complete search also considers the current body state and can discourage needless changes when the current clip is already close.
+In the live search, choose Left lead. Follow the white request up the middle and check the gold footprint at the end of the selected path. Before choosing Right lead, guess which part of the display can stay exactly where it is.
 
-Try a recorded library containing only gentle curves and ask for an immediate reversal. The closest continuation can still take several steps to turn. A transition blend can smooth the join and a small warp can align a step, but a convincing hard stop may require recording the missing braking action itself.
+The white request stays straight. The cyan winner bends 28 degrees to the left. Our only straight run leads with the left foot. Of the two runs with the preferred right foot, the other bends 29 degrees to the right. One degree decides between them.
+
+The example gives each candidate a penalty for the wrong turn and another for the wrong foot. It puts the two errors on comparable scales, squares them and adds them. The lowest total wins. A real search can compare many more details, including the velocities of the feet.
+
+## When a good score still feels wrong
+
+Try steering through the same corner at different points in the stride. If the runner responds beautifully on one foot and hesitates on the other, inspect the available turns for each foot. A smoother blend may hide the join. Recording that missing turn can give the search a much better answer in the first place.

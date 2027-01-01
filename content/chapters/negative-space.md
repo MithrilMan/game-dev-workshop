@@ -1,17 +1,23 @@
-## A doorway made of empty space
+## Try drawing only the sky
 
-Two leaning trees can point at a pass without a painted arrow. The useful shape is the wedge of uninterrupted sky between their trunks. Filling it with branches may improve each tree in isolation while making the route harder to see.
+Put a finger over the palace in the picture above. Look at the shape left between the two towers. Where is it wide? Where does it narrow? Take your finger away and notice how much of that shape you need to recognise the dome.
 
-Trace that wedge as the camera approaches. A nearby branch crosses the screen much faster than the mountains beyond it and may close the gap at the exact moment the player must turn. Try pruning one branch, moving the near tree or opening a second gap that takes over the cue.
+An artist can design that opening just as deliberately as the buildings that make it. The same trick works at a much smaller scale. A sliver of daylight between a sword and a leg can tell you at a glance which way the blade points.
 
-## Watch the shape of the opening
+## Find the moment the shapes touch
 
-In the paired diagram, use Gap to bring the two towers together. Stop as soon as the beacon starts to touch an edge. A thin strip of sky around its top can matter more than a much larger patch of empty sky elsewhere. That strip tells you which part of the silhouette belongs to the distant structure.
+Open the Gap in the drawing until you can see the whole beacon. Now close it slowly. Stop where one edge of the beacon just meets a tower. Does it still feel like a distant object, or does it look attached to the wall?
 
-When two outlines just meet, they can appear joined even though the objects are hundreds of meters apart. Artists call this sort of accidental contact a tangent. Try a slight overlap and then a clear separation. Either can communicate depth more decisively than a barely touching pair of contours.
+Artists call this awkward meeting of outlines a tangent. Try a little more overlap, then try a clear strip of sky between the shapes. Either arrangement can be easier to read than two edges that just kiss.
 
-## An opening can make a promise
+## Step off the middle of the road
 
-Imagine two pillars at ground level with a bright patch of road beyond them. From the approach, the shape between the pillars looks wide enough for a rider. If the horse stops at an invisible collision boundary, the image has offered a route that the movement system refuses.
+Choose Framed beacon in the live study. Look at the strips of sky to either side of the gold shape. Keep Tower gap exactly where it is and try Passing by. Which strip of sky runs out first?
 
-Compare the opening with the rider’s width from the actual chase camera. A broken fence or a fallen beam across an impassable gap can change the shape enough to signal a barrier. For the real route, leave a recognizable piece of road visible through the opening even while the rider approaches at an angle.
+As you move sideways in a real street, a nearby post crosses your view much faster than a distant dome. This difference is called parallax. The study slides the towers and the beacon by different amounts to show it. It reports the width of the opening separately from how much of the beacon you can see.
+
+Try widening the gap while you’re still off to one side. Then move all the way to the other side. Can you find a width that keeps the beacon clear throughout the move?
+
+## Where does the player need the clue?
+
+Walk the road from both edges and pause where you’d decide to turn. A narrow opening that works right there may be worth more than a spectacular view thirty metres earlier. Before moving a whole tower, try cutting back the balcony. Sometimes the most useful thing you can add to a scene is a little more sky.

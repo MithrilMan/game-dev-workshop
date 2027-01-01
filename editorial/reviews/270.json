@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Forcing level five reveals why a floor needs local mip selection. The 1024-wide chain explains the additional texel count and grazing angles motivate directional filtering.",
+      "reason": "The rook gives a reason to compare taking one sample and averaging a patch. The stack of reductions explains why the first uniform level depends on the size of the checks.",
       "version": 1,
-      "fingerprint": "e85a1ceb99aa7b59b249afee66ddcfec44f663d20c909ec325a552271837ebb9",
-      "reviewed": "2026-12-29"
+      "fingerprint": "8772758b31dc2da4b658019d366171e6ad881ca7dd93f5f8fe15f7bccb957692",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The smaller levels preserve large squares until averaging combines unlike texels. With 16 checks across, even the first reduction turns uniformly gray.",
+      "reason": "Two checks across survive down to the two-by-two copy. Sixteen checks merge into grey at the first reduction. Tested all four pattern sizes and their transitions.",
       "version": 2,
       "fingerprint": "2d119bdddce50c23aa4408887eda2f701927c860300f4c26bf8e76ffd7c7084e",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL describes successively smaller texture levels. PBRT selects filtered levels from texture differentials. Epic’s streamer gives the separate residency context.",
+      "reason": "LearnOpenGL and PBRT cover filtered reductions and footprints. Epic’s streamer discusses availability, a different decision from the forced sampling level here.",
       "version": 1,
-      "fingerprint": "a3b773188e7320d15c87bb4f27cd97fd2a5c69f29613244c5da97f9218bd6424",
-      "reviewed": "2026-12-29"
+      "fingerprint": "c789c387779e62992b25fd5fbde5595f3dcbb20a693b939e164f7a8533913937",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "A clear foreground pattern merges toward the far arches, motivating prefiltering without depicting a particular mip selection. Checked at 320 px on the ImageGen study.",
+      "reason": "The foreground squares beside the rook occupy large areas, then compress to narrow rows along the hall.",
       "version": 1,
-      "fingerprint": "d76d1c863fa6902875abb58482263ececfebc85a148b3bcfbea9a894ca2389b2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "535b75458384fb1fe118ae6af69a61d19b239c1d99663e9ebe283e3671948521",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing the check frequency shifts the first uniform gray level up the chain. Aligned reductions make the averaging of neighboring light and dark texels visible.",
+      "reason": "Forcing level six leaves barely distinguishable squares. Changing tilt at level five changes row spacing without restoring the missing triangles.",
       "version": 1,
       "fingerprint": "72014be7cc515994184ba8ef02c9a706cf65c4be2999ac62e4a2d4d3ebd5bedd",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "With level zero the near tiles retain their outlines and the far grid aliases. Level six loses even the near triangles. Tilt changes the density of distant rows independently. A single forced mip bypasses local selection.",
+      "reason": "The GPU builds the chain and the shader forces its level across the floor. The nearest rows blur too, unlike a local automatic choice. Zero and six bracket the default level two.",
       "version": 2,
       "fingerprint": "0b487329c7ab815e4e5412eb6333b6dc691116c7310cfa60b80928e544d6ce23",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "With tilt held at 82%, level five softens the distant rows and erases the nearest triangles as well. The same mip is forced across the entire floor.",
+      "reason": "With tilt held at 82, level zero keeps the tiny triangles in front. Level five loses them everywhere. The quiz asks why different areas need different levels.",
       "version": 1,
-      "fingerprint": "ae01aa28e708ce6a8bfdebbfe7400b05681fec9a33b0743e5527694cad0d009d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "6e24ad2212a4d25b8979913bde6b54e9656556484db9f6c05e8d7e8702ac557d",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The status identifies forced mip five. The caption compares distant rows with near triangle detail under the same viewing conditions. Keyboard at 320 and 1440 px · Mip level 0 to 6, Surface tilt 0% to 100%.",
+      "reason": "Checked the mip labels enlarged, forced levels by keyboard, restored the oblique floor offline on mobile and inspected the illustrated fallback.",
       "version": 1,
-      "fingerprint": "7c73040f77dd4e67c2b91621ac7354470e8ee961d4fbd784c064a3b24b3dd976",
-      "reviewed": "2026-12-30"
+      "fingerprint": "9cab86fc049f24942875c2f6fb7793deafdf95bdf0a99fb67f79807aff408324",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -1,17 +1,21 @@
-## Why a checkerboard turns gray
+## Take one step to the left
 
-Far away, a screen pixel can cover many black and white checks. A single lookup might hit either color and alternate rapidly as the camera moves. Smaller prefiltered copies of the texture store averages over larger source regions, so the distant checkerboard approaches a stable gray.
+Suppose you choose the colour directly under the centre of that distant pixel. You happen to land on black. Take a small step and the centre lands on white. Keep walking and the far end of the hall starts sparkling, even though the floor is perfectly still.
 
-The renderer chooses a mip level from the projected texture footprint and can blend between levels. Biasing towards a sharper level may recover contrast in a still shot while bringing back shimmer during a pan. Inspect both views before treating softness as a filtering mistake.
+Now imagine cutting a tiny window in a card and looking through it at the floor. If the window shows equal amounts of black and white, a steady grey is a reasonable way to represent the whole patch. How can the game find that average without visiting every square on every frame?
 
-## How a chain of smaller images pays for itself
+## Make a stack of smaller floors
 
-Start with a square texture 1024 texels across. The next level has 512 texels on each side and therefore one quarter as many texels in total. The next has one sixteenth of the original count. Continue down to a single texel and all the smaller levels together add roughly one third of the original texel count.
+Start with the sixteen-by-sixteen texture in the drawing. Each little stored colour is called a texel. Combine neighbouring texels in blocks of two by two, storing their average. The next picture is eight texels across. Repeat until there’s just one texel. This stack of progressively smaller images is a mip chain.
 
-Follow the shrinking copies in the illustration. A distant pixel can use one lookup into a coarse level to represent a large patch of the original. The renderer avoids fetching every fine texel in that patch during each frame. The price includes the storage of the smaller copies and the work of filtering them when the texture is created or changed.
+Set Texture frequency to two checks across. Even the tiny two-by-two copy can still show the pattern. Now go to sixteen checks across. Predict what happens in the very first reduction. Every block contains two light and two dark texels. They all give the same answer.
 
-## Watch the choice move across a floor
+## Which copy would you put under the rook?
 
-In the tiled study force Mip level to five. Even the nearest tiles lose their triangular markings because that level applies everywhere. Now imagine walking forward across a checkerboard floor with automatic level selection. The region in front of you should reveal increasingly fine checks while the distant end stays steady. Temporarily tinting each level differently in a test material makes the transitions visible. Blending between adjacent levels can soften an abrupt line across the floor.
+In the live study, choose Finest level and look for the small triangles on the nearest tiles. Follow the rows towards the far edge. Now choose Coarse level. What did you give up at your feet to simplify the distance?
 
-At a very shallow angle, a pixel footprint can be long in one direction and narrow in another. A square mip level that steadies the long direction can blur the narrow one. Anisotropic filtering addresses that imbalance by gathering an elongated region.
+This example forces one level across the floor. A game normally estimates how much texture a pixel covers by looking at how quickly the texture coordinates change across neighbouring pixels. That lets it choose different levels near and far, even on a single floor. It can blend between adjacent levels to soften the transitions.
+
+## Look along the floor again
+
+Raise Surface tilt. At a shallow viewing angle the little window can cover a long strip of floor while remaining narrow across it. A square average wide enough to handle that long direction can wash out detail sideways. If the floor looks soft only when you look along it, that’s a good reason to explore anisotropic filtering.

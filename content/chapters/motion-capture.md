@@ -1,17 +1,21 @@
-## The performance and the skeleton differ
+## What did the cameras actually see?
 
-A performer picks up a cup. Cameras or sensors record evidence of movement, and a solving step estimates a coherent pose over time. That performance then has to fit the proportions and joint conventions of the game character. The actor’s reach and the character’s reach may differ considerably.
+Put a small reflective marker on the outside of your elbow and bend your arm. The marker travels with your skin. The point your arm rotates around is somewhere inside it. That little difference matters when you want to animate bones.
 
-Watch the instant the fingers close around the cup. A small mismatch that was invisible during the approach suddenly matters. Retargeting, contact constraints and animation cleanup can preserve the intent of the gesture while adapting it to the virtual prop.
+In one common optical setup, several cameras see the same markers from different directions. Together those views let the system estimate where the points are in three dimensions. A calibration pose helps establish how the markers relate to the performer’s skeleton. From there, software estimates a sequence of joint poses that fits the measurements. Animators call that step the solve.
 
-## A marker is evidence about a joint
+## Could two poses fit the same dots?
 
-An optical marker on the outside of an elbow sits above the skin. The joint rotates around a point inside the arm. A capture setup can use several landmarks and a calibration pose to estimate where that internal center lies. The drawing connects a few visible points to make the large pose easy to read.
+Move Capture time in the drawing. Watch the two points that rise past the shoulder. Now look at the connected arm. The lines show one interpretation of the points.
 
-Cover the wrist point with your finger. The remaining landmarks constrain the shoulder and elbow, but several hand orientations can fit them. A solver may use nearby frames and joint limits to choose a plausible answer. A smooth result still needs checking against the performance, especially where a prop hid the actor’s hand.
+Rest your own elbow on a table, hold your forearm upright and turn your palm away from you. How much did the positions of your elbow and wrist change? A single point at each joint can tell you where the forearm goes while leaving you guessing which way the palm faces. Extra markers can help resolve that ambiguity.
 
-## Preserve a planted interval
+## Where did the reach fall short?
 
-Film a person stepping onto a marked spot and waiting there while the torso turns. During that interval the planted shoe should remain at the mark. If the tracked points wobble around it, investigate the capture or solve. If the solved skeleton stays put and the game character slides, investigate the transfer to its legs and root motion.
+The live study uses 21 invented samples so you can examine one part of the transfer. Choose Matching reach. Look for the cyan wrist at the gold target. Now choose Shorter arm. Both figures are still on sample 17. The upper arm and forearm still point the same way. Follow the gap from the wrist to the target.
 
-Smoothing a track can remove distracting jitter, but too much smoothing can soften the instant a heel strikes the ground. Keep a reference recording of the performance so the cleaned motion retains the timing that made the step look decisive.
+Take Arm scale past 100%. The hand now reaches too far. Applying motion to another skeleton is called retargeting. Copying the angles alone works beautifully in this example right up to the moment the hand has to be in a particular place.
+
+## Put the cup back
+
+Compare the performer, the solved skeleton and the game character at the instant of contact. If the solve already misses, check whether the shelf hid a marker. If only the game character misses, you could guide its hand to the cup with inverse kinematics. For a very short character, try a different performance. Reaching up on tiptoe might be the most convincing part of the shot.

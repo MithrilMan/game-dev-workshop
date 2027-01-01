@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Shows why partial marker observations need a solve and uses a planted step to distinguish capture, retargeting and smoothing errors.",
+      "reason": "An empty grasp separates tracking, solving and transfer. Turning a palm with the wrist in place illustrates why two points alone leave orientation uncertain.",
       "version": 1,
-      "fingerprint": "2be211a4f54cdef22a3d9fec3fd81b330c2558618371fd35e60c376d856f4eac",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4abf354970465236a74f44265b3c51d9e3f6c679031ff7263856a0bfcf6f8e43",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The isolated wrist and elbow samples move from below the shoulder to above it. Connecting those same dots in the fitted view reconstructs the raised arm without moving the legs.",
+      "reason": "From zero to one second the same elbow and wrist points rise on both sides. The linked figure adds segments without moving the feet.",
       "version": 2,
       "fingerprint": "89068cc294126bc8e93d6b77c8f6c00ac904f0585ac471c2f1caac0a389c0cd9",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "OptiTrack’s skeleton tracking guide covers marker sets and fitting a skeleton. Epic’s Game Animation Sample shows recorded movement in use. Take Recorder covers recording in the engine.",
+      "reason": "OptiTrack documents anatomical marker placement and skeleton setup. Epic’s animation sample and Take Recorder provide context for use and recording. No performer data is claimed here.",
       "version": 1,
-      "fingerprint": "61b813c4992338fe4ef1efed40685758c6798db5b752b61e0af02dbef1a9b9f1",
-      "reviewed": "2026-12-27"
+      "fingerprint": "39131ee4391231167d3bbe1c290c5612a1f5a38f4603d24f660a950fdd5ac152",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The performer, cameras and digital runner form distinct silhouettes at 320 px. The shared stride connects the captured data to the pose.",
+      "reason": "The marked suit and linked running pose make the distinction between observations and estimated joints visible.",
       "version": 1,
-      "fingerprint": "e5d36bc39afc31e2447b950d67b957f21871df5d1773c778f70a3ecdc0d759e7",
-      "reviewed": "2026-12-27"
+      "fingerprint": "aafb5ebd2af0883a6e78cd0b6254d36503ace88563c3ed7960a29b3362caf20b",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Scrubbing the one-second mock capture moves the same two arm markers in both views. The fitted links clarify what the pose reconstruction adds to the observations.",
+      "reason": "At the same sample a 135% reach overshoots, also by 58 cm. Scrubbing samples at 65% moves the arm and changes the gap.",
       "version": 1,
       "fingerprint": "c8f625f09d1037ea79f3c1ea432e90fb53509ebc36812765bcf288f7199ec98c",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The first and last generated samples move the hand from low to overhead. At sample 11 both scale extremes produce 51 cm of error, but the short arm falls inside the target and the long arm reaches past it. These are synthetic markers.",
+      "reason": "The 21 poses are synthetic. Scaling both arm segments about the same shoulder moves the hand along the reach. The readout is unsigned, so the wrist’s position relative to the target distinguishes the two errors.",
       "version": 2,
       "fingerprint": "3e3da65fa43f3a4570d27b54dc509ad1dca28f9baf463ca2870bfc62dae718fa",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The cyan hand hits the gold marker at sample 17 with matching proportions. Scaling to 65% leaves a 58 cm gap at the same sample, illustrating retargeting on generated data.",
+      "reason": "At sample 17 matching proportions put the cyan wrist on target. A 65% reach leaves it 58 cm short. The answer explains why matching segment directions cannot guarantee contact.",
       "version": 1,
-      "fingerprint": "cdbf96f4fb0af751482a6face78ab067c84b76c4d3915bf6a2385ef85f716c56",
-      "reviewed": "2026-12-29"
+      "fingerprint": "831283c90eb72ba36cc85ffafbe99e139d027428c4acee5582394d2c22242fe7",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The retarget description compares wrist and marker at one sample. The shorter arm reports a 58 cm hand error. Keyboard at 320 and 1440 px · Sample 0 / 20 to 20 / 20, Arm scale 65% to 135%.",
+      "reason": "Inspected the gap on phone and in the saved Studio view offline. Verified sample keys, enlarged marker diagram, reset and the disabled WebGL view.",
       "version": 1,
-      "fingerprint": "9f410aa70667284cc5049a0bbf9daa3e6493359d74d578f416c94d17ef81827a",
-      "reviewed": "2026-12-30"
+      "fingerprint": "1df1a163f4557d84b9f34c4875c3f32c926375d85a5f7e79310d790f15d28b2f",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A straight request can lose to a turning clip on foot preference. The omitted braking action explains why no cost tuning can supply every requested transition.",
+      "reason": "An awkward planted foot motivates searching inside a recording. The lesson distinguishes known recorded futures from the predicted route and explains a one-degree difference between the two right leads.",
       "version": 1,
-      "fingerprint": "8e6203092283142e6f2e725495c6f92bff774c1e5ea32410b0a1936e0ff4b370",
-      "reviewed": "2026-12-29"
+      "fingerprint": "4d58c17b51766c0308d8c45f0c8db1f903a09c42ad41ba3ea622b3d5f7941a30",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At the midpoint the gold request runs straight along clip 3. At the two extremes clips 1 and 5 light up. Continuous steering and discrete clip selection are separate, with pose cost held constant.",
+      "reason": "Gold targets move smoothly while the selected path steps across clips one to five. At the centre Clip 3 matches Straight. Checked both sides of each switch.",
       "version": 2,
       "fingerprint": "f391f352d986e7cc910e455e24eb6eed7a968986887254d51958309a896d5459",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At the shared midpoint the control reads Straight and the selected path reads Clip 3. Steering to either extreme switches clips in steps. The caption holds the pose cost constant.",
+      "reason": "At right lead, sweeping steering from -65° to +65° chose the -28° and +29° runs. Swapping the preferred foot at zero moved the gold footprint and the winner together.",
       "version": 1,
       "fingerprint": "1330f4ab2e0433484900f0c829f4c5c6da3e2af75d5e733e24d6bf54eb5f5b36",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Motion Matching Node describes the search interval independently of blending. The same source still documents trajectory channels here. Candidate costs and bias remain local examples.",
+      "reason": "Epic’s Motion Matching overview describes database features, trajectories and poses. Its Game Animation Sample shows the system in use. The five paths and weights belong to the exercise.",
       "version": 1,
-      "fingerprint": "72c19014d7a32327d52ae36fc1953bca1f4d079a40a4e706c0b403308392b689",
-      "reviewed": "2026-12-30"
+      "fingerprint": "49cd83c4b727eeb7018f30b2210456539ce52a4cba426e0aa22776d63837f6d2",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The highlighted route is easy to separate from the alternatives. The caption avoids implying that path matching alone selects a pose.",
+      "reason": "Several routes diverge from the runner. The highlighted route and spaced dots make the future path a specific prediction.",
       "version": 1,
-      "fingerprint": "3a00dde7c42e135d29790ce8dedc234220671cd8b03b011729e674abf8637d4d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5d332282acb51f767f898082a7f905222ca37c3891e48c15f3ff13b19a32c68c",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "With the default foot preference, the extreme requests select −28° and +29° right-lead clips. At a 16° request the left preference instead selects 0°. Matching weighs both inputs across only five alternatives.",
+      "reason": "Inspected the normalized squared turn and foot terms. At right lead and a straight request the -28° candidate costs 0.19, slightly less than +29°. The study ranks five authored paths without blending animation.",
       "version": 2,
       "fingerprint": "b927c285b0639e88639229d9214b1feb21edd1deb2b0491648759f20572eba52",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At a straight request the right-foot preference switches the chosen path from 0° to −28° while the white dots stay vertical. The five-candidate cost trades heading against lead foot.",
+      "reason": "With the same straight white request, left lead selects zero degrees and right lead selects -28°. The quiz explains how a nonzero steering error can win.",
       "version": 1,
-      "fingerprint": "70b71c29b2bab4d822acd76aba2d9f9ac1ca0b0cf48cb3c222d35492a506028d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "9c034a5dc19296f90808dd883cb1b8ffab78939500da596fb04c8a5f3ccd1e5e",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "With the request held straight the selected clip reports the right lead, −28° path and 0.19 cost. Keyboard at 320 and 1440 px · Desired turn -65° to 65°, Lead foot bias -100% to 100%.",
+      "reason": "Verified the path labels enlarged, foot and turn controls from the keyboard, phone and offline Studio views, and static paths when WebGL was disabled.",
       "version": 1,
-      "fingerprint": "1054551b4bec2078124f073a4d956c45dc0169c3d4d20ac41af47273ee174ed2",
-      "reviewed": "2026-12-30"
+      "fingerprint": "e08e8abb1a51f4505db56bb674e7bf213c39a77ca16cc5bdb5b12653dd977615",
+      "reviewed": "2027-01-01"
     }
   }
 }

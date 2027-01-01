@@ -4,59 +4,59 @@
   "reviews": {
     "practice": {
       "status": "verified",
-      "reason": "For a 2,125 ms lock the grid showed the same request under both rules and movable reply markers at 2,500 and 4,000 ms. The two feedback paths separated the 375 ms wait from the over-limit 1,875 ms wait.",
+      "reason": "At 2,125 ms both setups retain the click. The 375 ms wait meets the hypothetical 600 ms limit and 1,875 ms misses it. Tried both answers with the same request.",
       "version": 1,
-      "fingerprint": "eb36e8e02d4b0f24b025499fad47f3d57cb0666408a210b76b19fa80d56b0168",
-      "reviewed": "2026-12-30"
+      "fingerprint": "b438d08b7b672ea3c8fa6443e6fc66662ab4265fdf8ffc64b67f97efa68a67db",
+      "reviewed": "2027-01-01"
     },
     "explanation": {
       "status": "verified",
-      "reason": "The text now asks how the delay feels. Both rules led to 4,000 ms for requests at 3,501, 3,875 and 4,000 ms. At 3,500 ms only the beat rule answered immediately. A shared reply cannot recover the request time.",
+      "reason": "The latch confirms input immediately. The lesson leaves perceived timing open and contrasts beat and bar deadlines with the interval after 3,500 ms through 4,000 ms where the two rules agree.",
       "version": 1,
-      "fingerprint": "120efd15823207de8db4051a8cc7be80d9e9b41a842a3d2bf148388088beb3da",
-      "reviewed": "2026-12-30"
+      "fingerprint": "c4ac522908e0d68e06d1a500ae5da23d90c3f98863af6d52f6af7b7db50ce543",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The paired grid holds the gold request just beyond 2 s. The turquoise line ends at the first short division in A and at the tall 4 s line in B. The 375 and 1875 ms labels were legible on a phone and in the enlarged view.",
+      "reason": "The gold request follows the 2 s line in both panels. The first cyan endpoint meets the short 2.5 s mark, the second the tall 4 s line. Checked the two wait labels enlarged and on phone.",
       "version": 2,
       "fingerprint": "a1df266882ca28210ba44a44743a6d2243aa2e6179a27d855fc9b0ffcdc9b435",
-      "reviewed": "2026-12-30"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "At 320 px the lit lock remains distinct from the struck first bell in the row of four. The caption connects the lamp to confirmation and the hammer to the accent. The original ImageGen illustration is credited.",
+      "reason": "The gate lamp and hammer above the first bell in a group of four distinguish the two kinds of feedback.",
       "version": 1,
-      "fingerprint": "0260b4223878fb8a27062b128904d3d0cbbbd0fd8f1c743e67a3ee84313ce086",
-      "reviewed": "2026-12-30"
+      "fingerprint": "cb5976b6f3083241b7a6fbabe763f5bcde4d6db013b4c72bfc137d421dd68350",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "In the offline article and studio the rule selector moved the reply while the dry click stayed put. At the 3,875 ms shortcut the wait stayed at 125 ms through both rules. Reset restored the beat preset.",
+      "reason": "Replayed on the keyboard offline in both views. The 3,875 ms request gave 125 ms under both rules. Reset restored frame 120,000. Checked mute, solos, blind mode and the silent fallback.",
       "version": 1,
       "fingerprint": "fac8ce817f5b7bffa90d477567757f33be455768a9e3e73e54140f7f58dc94a0",
-      "reviewed": "2026-12-30"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Isolated reply samples matched the source from frames 120000 and 192000. The backing and lock were unchanged. Both mixes matched for the 3,875 ms request. Zero and 4,000 ms allowed immediate entry, unlike a bar request at 2,001 ms.",
+      "reason": "At 48 kHz the reply matched its source from frame 120,000 or 192,000, with identical backing and lock. At 3,875 ms the mixes matched. At 3,500 ms only the beat rule entered immediately. At 3,501 both entered at frame 192,000. Peak below 0.451 in the checked renders.",
       "version": 2,
       "fingerprint": "99fa0b25b41b7c2e31e746817514892381b72c58f30815058bfd69e6421586ca",
-      "reviewed": "2026-12-30"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "FMOD Studio glossary §28.143 identifies eligible beats or bars. Epic Quartz explains clock-based scheduling. The 600 ms limit and inclusive boundaries belong to the pre-scheduled example. The claim about perceived connection is a listening question.",
+      "reason": "FMOD glossary §28.143 covers eligible beats and bars. Epic Quartz explains clock scheduling. W3C separates offline rendering from playback, and Xbox covers complementary cues. The deadline is illustrative.",
       "version": 1,
-      "fingerprint": "f926a6a112b801d2b3c274a895bb8a68a2dc6a5726e3396248ad848c9f2ef01d",
-      "reviewed": "2026-12-30"
+      "fingerprint": "bdaeade5c7247c0aac0fe13aba589f44af427bdcd4f1244da56472b41823c268",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "The request and reply table remained usable with reduced motion, narrow width and no audio. Tested keyboard rule selection, mute, replay and silent restoration. Perceived timing on headphones and a small speaker is untested.",
+      "reason": "Keyboard replay, reduced motion, narrow event table, silent deep link and unavailable audio checked. Perceived timing on headphones and a small speaker still needs a listening check.",
       "version": 1,
-      "fingerprint": "9903529fead0d81c5c7d60f0725f5fb8eb2b3a5e0dc4bc049098d9c61860088c",
-      "reviewed": "2026-12-30"
+      "fingerprint": "5c51ab517470b6747ba089871a72722318a3680d0f60b02cbd519c1a9d20e4b6",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -1,17 +1,25 @@
-## Listen for two answers to one action
+## One action, two replies
 
-Solo the score and count four pulses at a time. Beat one has a stronger attack. Play the full mix. The dry click marks the lock request, while the bright rising phrase answers it. Listen once without looking at the grid. Does the phrase seem connected to the latch or to the start of another bar?
+Choose A · Next beat and play the full mix. Listen for a dry click and a short rising phrase. Then play B · Next bar. If you can, look away from the screen for the second pass. Which event does the phrase seem to answer? With the sound off, follow the lamp and the two marked times instead.
 
-A quantized trigger changes when a clip begins. The score continues underneath it. Switching the rule neither slows the tempo nor stretches the reply. The same recorded notes start at a different point in the running score.
+The click tells you the lock worked. The little musical phrase, often called a stinger, celebrates it. We can let those two sounds follow different rules. The click answers immediately. The music waits for a suitable place to come in.
 
-## Count the distance to the next eligible line
+## Count along with the score
 
-A request at 2,125 ms has just missed the downbeat at 2,000 ms. The next beat is 2,500 ms, a wait of 375 ms. A bar rule must wait until 4,000 ms, or 1,875 ms. If the musical response must begin within 600 ms, only the beat rule works here. The bar rule places the reply on the strongest beat. Listen to both versions. Does the longer wait weaken the connection to the lock for you?
+Play the backing on its own and count one, two, three, four. Listen for the stronger first beat. Each group of four beats is a bar. We’re in 4/4 time at 120 beats per minute, so there’s half a second between beats and two seconds between the starts of bars.
 
-Move the request to 3,875 ms. Both rules now point to 4,000 ms. Any request after 3,500 ms and up to and including 4,000 ms gives the same answer under both rules. Hearing the reply there alone reveals neither the exact request time nor the rule. Try 3,500 ms exactly. The beat rule now answers immediately while the bar rule still waits.
+Look at the tall line at two seconds in the diagram. The request lands just after it, at 2,125 milliseconds. Before reading the waits, find the next beat and the next tall line. How far apart are they?
 
-## Try arriving one millisecond late
+The next beat comes at 2,500 ms. That’s a wait of 375 ms. The next bar begins at 4,000 ms, a wait of 1,875 ms. Suppose the designer wants the music to answer within 600 ms. Only the beat rule makes it this time. Does the stronger accent on the bar feel worth the wait to you?
 
-At 2,000 ms both rules allow the reply immediately in this pre-scheduled example. At 2,001 ms the next beat is 499 ms away and the next bar is 1,999 ms away. A tiny change in request time can produce an audible jump.
+## Can you make the two versions sound identical?
 
-The offline render uses 48 sample frames per millisecond. Its first reply frame is counted from zero. A silent lead-in or a phrase that begins before its main accent would separate the file start from the musical arrival. Here the first sample already contains sound. In a game, plan for any musical lead-in as well as the scheduling deadline.
+Set the request to 3,875 ms. Now the next beat is also the start of a bar. Both versions wait 125 ms and play the same phrase over the same backing.
+
+Try 3,500 ms exactly. A request on a beat qualifies immediately here. Move it one millisecond later and the beat rule misses that chance. In fact, any request after 3,500 ms through 4,000 ms inclusive produces the same 4,000 ms entry with either rule. Hearing that entry alone can’t tell you when the player pulled the lever.
+
+## Which sound would you trust in a hurry?
+
+If the player has to dodge as soon as the gate locks, give them the immediate click and a visible signal. You can then decide how long the celebration can wait by playing the encounter.
+
+The example knows the request time before playback. Its offline measurement locates the first sound in the reply track, counting from frame zero at 48,000 sample frames per second. A live game may already have sent the next block of audio to the device. The measured position in this mix can’t tell you when sound reaches your ears.
