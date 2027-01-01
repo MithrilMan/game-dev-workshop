@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Uses the violet wall to connect color and projected area with a tabletop reflector experiment for shaded faces.",
+      "reason": "A red rug explains the pink wall and a paper under a hat tests how to introduce useful fill. Baked lighting may require an update.",
       "version": 1,
-      "fingerprint": "9c942f1443ba79a7648eaffaa21222471724ca6421e82c6654c9e9a98cdddb07",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f6837b6f2fd278a9ee65b1e44946cf053c136d6a61cf890e31eb3fa94bc86d9b",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "A dark wall interrupts the violet return path while the direct patch remains amber. At high reflectance the same floor point receives the colored leg from the wall.",
+      "reason": "At zero the violet return vanishes but the amber floor patch on the direct path stays lit. Full reflectance restores the second leg.",
       "version": 2,
       "fingerprint": "57627b42c13b06cb8b43dd49c1864226dfafd0a823cd7d1c5417817e6d9a8aac",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The wall directly above the sunlit carpet picks up red which fades toward the top. The white window frame offers a useful comparison at phone size.",
+      "reason": "The sunlit rectangle on the red rug and soft pink at the wall show distinct paths.",
       "version": 1,
-      "fingerprint": "aeb7148118ea8f16c1d6d1e5eace1842c0aec2472194b2451f5b3a080c4d3adc",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4ee209815e1236e128dbde20401fd3d4bdc4ee3c7b61efce88d39f3e1df77091",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Lightmass Basics explicitly covers diffuse interreflection. LearnOpenGL’s reflectance discussion explains the material response underlying a colored bounce.",
+      "reason": "Lightmass explicitly covers diffuse interreflection. LearnOpenGL describes reflectance. The lighting tutorial supplies direct source context.",
       "version": 1,
-      "fingerprint": "b932ed2630f4c4ba87ad990f3a16015da022bf60a77a7b7842b1faa108ecec3a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c5363948e97f11626aff7e283b087f0ecc5dbe8830c1bc95f5b269dff2bad9a9",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Taking wall reflectance to zero removes the violet return and leaves the direct floor spot lit. The two routes isolate the contribution of one reflecting surface.",
+      "reason": "Sliding the lamp right moves its direct pool and removes most of the spill along the left wall.",
       "version": 1,
       "fingerprint": "777ab8de896cf467887c5f1e4bdf5e9e5904b72ca8eb55d989ff69a01afdfeb3",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Bringing the lamp near the coral wall increased red spill onto the floor. Zero wall reflectance removed that spill while the white patch under the lamp remained. An analytic falloff represents one indirect contribution.",
+      "reason": "The room combines a fixed direct term with a wall-dependent red contribution fading across the floor. It represents one return.",
       "version": 2,
       "fingerprint": "e224937033746f8817c7363ea7133e07dfd62f700a7912f5ec5e6e1e2a0e0f2a",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -60,17 +60,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "Lamp position −125 cm kept the direct pool in place. Raising wall reflectance added a red floor wash and raised the return gain from 0% to 70%. The example models a single bounce.",
+      "reason": "With the lamp at −125 cm the white pool stays put as reflectance rises to 92%. The coral spill grows from zero to 70% gain.",
       "version": 1,
-      "fingerprint": "2f8b3a4f63aba7ed3844af7620bcd923751294a6ea825ac33c2cd98c9b76c127",
-      "reviewed": "2026-12-29"
+      "fingerprint": "99d75e97b9ee57fcbe71f00cd27d4da9c498e00f46e4ba991d97e2a34043aa8a",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The coral wall and white pool are named independently and the reflected red gain reaches 70%. Keyboard at 320 and 1440 px · Wall reflectance 0% to 100%, Lamp position -190 cm to 190 cm.",
+      "reason": "Verified phone readout, keyed lamp motion, enlarged two routes, restored Studio offline and inspected fallback.",
       "version": 1,
-      "fingerprint": "a5e00abe9c4aebaced159b6e53f9aedb5b546ae7bf01c139bd9ccaacf6d092b4",
-      "reviewed": "2026-12-30"
+      "fingerprint": "ee1554b6c7a23e6ba92422664953953e753120aba0ce26deaa6141f268272be9",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -414,7 +414,7 @@ export const lighting: Plates = {
       lamp(120, 35) +
       loop(39, (i) => {
         const a = (i - 19) * 0.076,
-          angle = a - ((p - 0.5) * pi) / 3,
+          angle = a + ((p - 0.5) * pi) / 3,
           r = b ? 22 + 72 * Math.pow(cos(a * 3), 8) * cos(a) : 68
         return line(120, 35, 120 + r * sin(angle), 35 + r * cos(angle), O, 1.7)
       }),

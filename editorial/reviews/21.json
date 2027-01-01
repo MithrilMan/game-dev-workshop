@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The relief and silhouette tests distinguish polygon placement, bake fidelity and scale throughout the production pipeline.",
+      "reason": "The sculpted curl gives a practical choice between silhouette geometry and a baked shading detail. The fitting isolates where points are added.",
       "version": 1,
-      "fingerprint": "8c1d7c28ffc6429a56106e150c106dc127dc585f5848c78958d1dc35da265f90",
-      "reviewed": "2026-12-27"
+      "fingerprint": "91ac28008127d9d80175f0f7e98f846afe27d4453eed3462047f2d2c049a0dbb",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The common hub and outer radius make the silhouette comparison legible. The gold vertices show why twelve samples leave a polygon while forty-eight describe twelve teeth.",
+      "reason": "Twelve gold points trace a simple polygon. Forty eight allow two low and two high points per tooth around the same hub.",
       "version": 2,
       "fingerprint": "12eca35fbd9b60cef9db6c7b0644d62d7cf2e51ad10ec17b940d3cc440cfe451",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The curls cast deep shadows against the shoulder and individual studs remain discernible around the rim at 320 px. This illustrates surface relief without claiming a measured polygon count.",
+      "reason": "The raised lion curls and small rivets distinguish broad relief from fine engraved lines.",
       "version": 1,
-      "fingerprint": "c7f2e926fb6138b5a62779aaf924ccf790195113d7cc860f71343de0671a2dc1",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b6fa19d3cb233553dc346fde71596221b0c890885bbe50cdd97713047a1e8597",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Radial cuts change both copies together. Turning them exposes the back of the rim without altering the triangle count. Both ends of the angle range face the same direction.",
+      "reason": "Rotated the shaded and wire copies. Opposite half-turn endpoints coincide and the intervening views reveal the opening.",
       "version": 1,
       "fingerprint": "7d12c89bbec2240ef90ff5576c2a8ef80a1607e03af5cc77faf00da44a63e8ef",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender's Subdivision Surface and Render Baking sections connect the detailed source to a lighter target. Selected to Active explicitly describes projection between the low and high meshes.",
+      "reason": "Blender covers mesh faces, remeshing, subdivision and baking selected surfaces onto the active object. The model tests radial density.",
       "version": 1,
-      "fingerprint": "f9ba94e5f63f0dafd4f7eea0cce5d93c63b2a3d314a685b01dfd1ce096edb29c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "30aa5da4d7ebf9ce4552419de67b4050dfc2b9d5ab78251919dcb1f5af42f543",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At six cuts the collar is hexagonal. At 96 its wire copy is dense even where the brass rim looks smooth. The count rises from 156 to 2,496 triangles for one revolved piece, not an entire prop.",
+      "reason": "The lathe repeats 13 profile segments around the axis. Counts from 156 to 2,496 triangles apply to one coupling.",
       "version": 2,
       "fingerprint": "e1b6de7fbf4616c1699fd9a20ab60f1d45d7906074da25cb47e1a00a5f20fb25",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The lip rounds as six sides become 96. The wire view and count change from 156 to 2496 triangles per coupling without a taller profile.",
+      "reason": "At 25 degrees six sides give a hexagonal lip, 96 a smooth-looking rim. The number of bands down the barrel holds steady.",
       "version": 1,
-      "fingerprint": "87bc3a0861f62f8350e9519c891c8a12e31cda479a6ff7979dc4a667b5bf9f57",
-      "reviewed": "2026-12-29"
+      "fingerprint": "430832843703a192901ef07bbe80e28160460de6b221176d14963a1ca12bba57",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The coupling readout quantifies the denser top rim as 96 sides and 2,496 triangles. Keyboard at 320 and 1440 px · Radial cuts 6 to 96, View angle -180° to 180°.",
+      "reason": "Checked the static pair enlarged, the mobile counter and cut keys, saved offline settings and fallback sculpture.",
       "version": 1,
-      "fingerprint": "23c49014323201f064523c1bb0c1a390a51fad6ce0d2bd02933e1409318a0c50",
-      "reviewed": "2026-12-30"
+      "fingerprint": "ddbaeeedb8678f2108160a68e0fdeffdd1539c7fce32cf667af3121e96afe052",
+      "reviewed": "2027-01-01"
     }
   }
 }

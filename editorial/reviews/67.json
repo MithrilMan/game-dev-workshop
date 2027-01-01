@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Walker position separates instantaneous bending from a stored trail. A bridge and two returning players expose spatial and temporal limits of the field.",
+      "reason": "A scout in grass makes the reader decide if a tracker could recover the route. An overhead map explains how a bridge can leave false tracks.",
       "version": 1,
-      "fingerprint": "539dae3e30374c2e47380059a4706d0fb25f21c25ffde2de22314800d379410d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0835a8f14c55fa7c27d257ad862d5bf522c19d63901a1e9fcf6e754c4af3e81d",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The fan of blades points away from the character at either end of the walk. Upright grass on the distant side distinguishes contact from a field-wide gust.",
+      "reason": "As the walker crosses, nearby tips point away on opposite sides. The previous patch returns upright in both directions.",
       "version": 2,
       "fingerprint": "b4e91b438e965837c07dc524a49f8cb012a7f2551549307ab51fad19a63ba741",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The hiker's boot sits exactly above a narrow V of flattened blades, with higher grass on either side at 320 px.",
+      "reason": "The opening beside the hiker separates the disturbed patch from the distant meadow.",
       "version": 1,
-      "fingerprint": "b79e12bba822e497d991babdaad5dbf1f32bcf098a9d257f3f96f783848f914e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "35427d6e967bc9d6b422ace444e497d00a5543888835954b3fa17d3a5cf34b61",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving the walker from side to side releases the grass behind it and deflects the next clump. Distant blades isolate the local contact response.",
+      "reason": "Moved to both boundaries. The circle follows and the reeds left behind recover immediately. No route survives.",
       "version": 1,
       "fingerprint": "83624c6b42acfe8fe37293db2e8551a2610aaa345d26008873a46d63085a882e",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Checked the proximity example against Epic Pivot Painter 1.10 and 1.11 and the player position fed to foliage in Using Material Parameter Collections. The chapter distinguishes the extra memory needed for a persistent trail. Foliage Mode remains placement context.",
+      "reason": "Epic describes passing player position to materials and Pivot Painter examples. GPU Gems covers grass motion. Placement and distance fields are further context.",
       "version": 1,
-      "fingerprint": "230ef4789024fa9879fb64705f1fbd627d5e079b955a56b8e66a8553e1833573",
-      "reviewed": "2026-12-30"
+      "fingerprint": "8def86f23b2cbd4a8ae7c1a4b9f1618164fc5566649ba8e40f3754a3279e352d",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At the initial walker location, increasing reach moves the root count from 13 to 297. The depression follows the walker to either edge without bending the far reeds. The distance response stores no recovery state.",
+      "reason": "The renderer tests 580 roots against the circle. Smooth distance falloff controls deflection and the readout counts affected roots independently of bend amount.",
       "version": 2,
       "fingerprint": "f517bc040d2a5c0386b2ff33722f1f786fa30ba7f140cc343a9085943ca72230",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The centered walker enclosed 26 then 288 roots. The surrounding depression spread out with the ring while distant reeds stood up. Current distance alone cannot preserve a footprint.",
+      "reason": "With the walker centred, reach 5 to 95 changes the circle count from 26 to 288. The outer tips move less.",
       "version": 1,
-      "fingerprint": "bf6755e97700b1dab72d2e61bb4fcd0adad35f59fc04c4c15fc53f2eb1343dc7",
-      "reviewed": "2026-12-29"
+      "fingerprint": "047cba11164e31805bf68e4f8646dad752fce00297d31a48f5bc33d193f8f033",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "With the walker centered the larger reach reports 288 roots inside the circle, giving a count independent of color. Keyboard at 320 and 1440 px · Walker position -100% to 100%, Reach 0% to 100%.",
+      "reason": "Inspected the narrow circle and count, keyboard and reset, enlarged comparison, offline restored position and illustrated fallback.",
       "version": 1,
-      "fingerprint": "9080205c3acb42ac9dc4ac7f13c4b282c93129bb8b314118d2bfa91704185940",
-      "reviewed": "2026-12-30"
+      "fingerprint": "e56a2f2b6c1cc3448681a07691a00ec7d957d0316db84c7b928373dbf61017a0",
+      "reviewed": "2027-01-01"
     }
   }
 }

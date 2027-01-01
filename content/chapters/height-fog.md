@@ -1,17 +1,25 @@
-## A tower in a valley of mist
+## Two views from the same bridge
 
-A low layer of fog can hide the base of a tower while leaving its top crisp. Viewing distance alone cannot explain this difference. The line of sight to the lower stones spends more time inside dense air close to the valley floor.
+Suppose the ferry is close enough that you can hear the crew talking. You’re standing about level with the bell. Look straight across and most of the air between you and the bell is clear. Look down at the deck and the last part of your view takes you through a dense bank of mist.
 
-Raise the camera above the layer and look horizontally, then down into the valley. The amount of haze changes with the path through the layer. Many height models use world elevation, so a hilltop hollow may need its own local fog even though it sits near the ground.
+A game that fades everything according to its distance from the camera would give the bell and the deck almost the same treatment. How could we give the player a glimpse of one while keeping the other hidden?
 
-## Two ways to cross the same mist
+## Give the air a height
 
-Imagine standing on a bridge just above the mist. A hut sits on a slope level with the bridge, and a fishing boat sits below in the river. They are equally far from you. The sightline to the hut stays clear. The one to the boat enters dense air and can accumulate enough haze to hide the hull.
+Imagine a row of trees on the opposite bank. In the drawing, raise the fog slowly and pick out the moment when you lose the foot of a tree but can still see its crown. Its trunk makes a handy ruler. You can tell roughly how high the mist has climbed even though there’s no hard edge to measure.
 
-Use Fog height to lift the layer through the trees. Pick one tree and follow its base, middle and crown. That gradual disappearance gives a player a useful estimate of the layer’s height, especially if part of the tree remains silhouetted against the open sky.
+The drawing lays a soft band over the scene. The live courtyard takes the idea a step further. It assigns a density to the air at each height. The higher you go, the thinner the mist gets. The control called Falloff sets how quickly that happens.
 
-## Follow a staircase out of the valley
+## Follow the light back to the camera
 
-Walk down a long outdoor staircase in a test level. As the camera enters the layer, look back towards the bridge. Even the view upwards now begins in thick air. The bridge can look washed out although it sits entirely above the densest region.
+Try Ground mist in the courtyard. Look for the joints in the lowest steps, then switch to Rising bank. Do those joints fade before you lose the crown of the arch?
 
-Repeat the walk on a neighboring hill. A model tied to world elevation puts equivalent horizontal bands of air at the same altitude across both locations. Mist that hugs every dip in a winding hillside needs additional information about the land beneath it, or separate volumes placed in the hollows.
+The program works out how much fog lies along the whole line from the camera to each visible stone. A long stretch of thin mist can have as much effect as a short stretch of thick mist. Light from the stone gets scattered out of your view along the way. Light scattered towards you by the fog fills in some of the difference between a pale step and its dark joint. That’s why the pattern becomes hard to read.
+
+Choose Isolate to see how much of the original light makes it through. White means almost all of it reaches you. A dark patch means very little does, even if the fog itself looks bright in the finished picture. The example uses one sky colour for the light the mist adds. You won’t see a pillar cast a shadow through the air.
+
+## Can you make the height control stop working?
+
+Set Falloff to zero and move Layer height from one end to the other. The picture stays put. With no change in density as you climb, there’s nothing special about any one height. Distant objects can still look hazier because there’s more air in front of them.
+
+Now imagine walking down the stairs from the bridge to the landing. Even the view up towards the bell starts in thick mist. You could lose sight of it without the fog ever reaching the top of the mast. If that bell is the player’s only clue to where the ferry is, check the approach from water level too. You may want to let the player hear it before they can see it.

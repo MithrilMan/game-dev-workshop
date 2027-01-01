@@ -1,17 +1,27 @@
-## Where to spend a million faces
+## Follow the edge of a curl
 
-An engraved breastplate can have individually modeled rivets, dents along the rim and deep cuts in a crest. That geometry lets an artist judge how each detail catches light and gives a baker a surface to measure when creating maps for a simpler mesh.
+Imagine looking at the shoulder plate from the side. The tip of a curl sticks out against the sky. A little farther down, a groove runs through the metal. Light from a torch catches the lip of that groove.
 
-Think about the destination of each feature. Fine scratches may survive as changes in shading. A raised crest that breaks the outline needs enough geometry in the final asset to preserve its profile. The production sculpt and the object eventually seen by the player can have very different budgets.
+To sculpt those shapes, an artist needs points to push out and pull in. Lines between the points form edges, and the patches enclosed by those edges are the polygons in “high poly”. A flat patch of metal can cover a lot of space with just a few polygons. Fitting a tight curl into that same space may take hundreds.
 
-## Density belongs to a particular feature
+There’s no universal count at which a model becomes high poly. In an art team the name often tells you which of two versions to open when you want to inspect the original sculpt.
 
-Compare the fine cuts around the edge in the drawing. A narrow notch needs points on both lips and enough points inside to describe its depth. Adding hundreds of triangles to the flat region beside it cannot help if the edge still crosses the entire notch in one straight line.
+## Where would you put the extra points?
 
-Take one lion curl from the shoulder plate and imagine slicing it across its width. A simple semicircle might need only a few points in the source model. A curl folding back on itself needs an underside, a small gap and a second ridge. Even a very dense patch can fail if its points are all on the front.
+Look at the gold dots around the first wheel below. Pick two adjacent dots. Can you draw a notch between them if you have to connect them with one straight line?
 
-## Which information reaches the player?
+The second wheel has room for four points per tooth. Two can sit down in the gap and two out on the tip. Trace the outline once around the wheel. The important change is that the artist can now choose where the edge steps in and out.
 
-Light the source from the side and compare it with a baked version from the intended camera. Watch the highlight run over a rivet. A normal map can reproduce much of the changing highlight, while the actual rivet can also hide the engraving immediately behind it.
+## Make the rim rounder
 
-Repeat the inspection on the smallest texture size expected in the game. If several source ridges now occupy one texture sample, their individual forms may be lost in filtering. The artist can group them into broader ridges, enlarge the allocated texture area or retain the source for a closer asset. The useful density depends on how the result will be delivered.
+In the live model you have a metal fitting and a copy that shows the edges of its triangles. Select Six cuts. Look down at the top opening and count the corners. The artist made the fitting by taking a profile through its wall and repeating it around a central axis.
+
+Now choose Dense rim. The opening looks round, and the wire drawing is packed with edges. The count for one fitting has climbed from 156 triangles to 2,496. Move the slider back slowly. When does the shape first look too angular for a close-up?
+
+Notice what happens to the bands running around the body. There are exactly as many at six cuts as at 96. To add another groove you’d need to change the profile before spinning it around the axis. Increasing detail in one direction doesn’t buy you detail everywhere.
+
+## What survives on the armor?
+
+A common way to transfer detail is to place the simpler shoulder plate over the sculpt and record which way the sculpt faces at many points. Artists call that process baking. The resulting image, a normal map, can make a moving torch pick out the little grooves on the simpler plate.
+
+Now walk around to the side again. The map can change how a curl catches the light, but it can’t push the outline of the plate out against the sky. If you miss that hooked tip, give it some of the polygons in the game model. The engraving on the broad face of the plate is a much better candidate to leave in the map.

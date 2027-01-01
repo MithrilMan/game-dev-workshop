@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Connects a rotating window to diffuse and specular integration and tests two distinct limits of panorama lighting.",
+      "reason": "The dragon’s chin and brow lead to a window reflection and the problem of lighting the same statue indoors.",
       "version": 1,
-      "fingerprint": "8d3229ee3644e9d629c414bdee7a70f55d499fe2c788a5287ccd3427e09bf344",
-      "reviewed": "2026-12-27"
+      "fingerprint": "04d4c2638f4ef8b84fe86846ba4474d474738abfeeec1f2b97af6e36c6731ff7",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both parts of the gold window and the separate sky arc track their counterparts in the mirror ball through a 270 degree turn. The drawing explicitly omits mirror distortion.",
+      "reason": "The two panes travel with the gold patch from the top of the ring to its left at 270°. The sky arc moves separately with the room.",
       "version": 2,
       "fingerprint": "fec16c89a0a8a546c1495b08a2d6996355555897c342150345bb028e01c804b5",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Rotating by 270° carries the window from the top of the ring to its left side and shifts its reflection accordingly. The direction sketch explicitly leaves out mirror distortion.",
+      "reason": "Raising roughness erases the panel edges at fixed environment. Restoring direct light reveals the limitations of isolating the studio.",
       "version": 1,
       "fingerprint": "b57645cfd8a530f3b14ed5720c504a3565308abdd335651a173cbd215171a69f",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL’s two IBL chapters separately develop diffuse environment integration and roughness-dependent specular filtering. Their distinction explains why a rotated window affects materials differently.",
+      "reason": "LearnOpenGL distinguishes diffuse irradiance from a specular lookup filtered by roughness. The example uses a studio environment.",
       "version": 1,
-      "fingerprint": "6a7ad20ca8e5ce9cf30cc1e41f4e72f168979b53ad498df3cce5f9dd59f0039d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "18083e680b6fade620ff505b09b26d2c9763f870efe46c78204e9c1a0a7aec5e",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Broad orange and blue highlights and a smaller green fill have corresponding directions in the surrounding landscape.",
+      "reason": "The sunset rim, blue brow and green underside place the white dragon in the hill lighting.",
       "version": 1,
-      "fingerprint": "efb9101da2473f131f8789acd270e6a1b5fd7f74bfb221c46a1834fcb64afb31",
-      "reviewed": "2026-12-27"
+      "fingerprint": "79dfbed45082ff17b18733cf69e4fdcbda78fa48962e2b258e7d57540f190147",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "At Environment 2 the room lights remained recognizable as bright rectangles in Isolate. At zero they disappeared but the gem kept glowing. The reflected space is a prefiltered studio, so the surrounding arch cannot block those lights.",
+      "reason": "The renderer filters RoomEnvironment separately from the ruins. Turning the room down removes rectangles in Isolate while the emissive gem survives.",
       "version": 2,
       "fingerprint": "4197fb83b192776ab9d8b5c6852d8ee8b07a7207460861ebf93dbc4a68ffc4ad",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At fixed metalness and roughness, Isolate revealed bright rectangles on the sphere and a glint on the guard as the room returned. The turquoise gem remained visible with the environment off.",
+      "reason": "At metalness one and roughness 0.1, the isolated gem remains with the room off. At 1.6 the panels appear in the ball and light the guard.",
       "version": 1,
-      "fingerprint": "c13ab3d3588912eabd197f91b27596be2b5108b144987dbe743cf68cfa1d1d09",
-      "reviewed": "2026-12-29"
+      "fingerprint": "f3a4a7866db04ba62ba90d899f1ce4bd0800c76ddd09dc68721bfddfe8e3f973",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Room lighting increased from zero to 1.6 with metalness and roughness fixed. The text distinguishes environmental reflections from gem emission. Keyboard at 320 and 1440 px · Metalness 0 to 1, Roughness 0.03 to 1, Environment 0× to 2×.",
+      "reason": "Checked keys, camera, divider, mobile controls, offline restored article and Studio, and the disabled WebGL illustration.",
       "version": 1,
-      "fingerprint": "703088db73b713d64d366d43d76e1b0f95c99c368fb39421eb1ebf4e673cb851",
-      "reviewed": "2026-12-30"
+      "fingerprint": "bd3fbbef371f95fe3c01d83d12f93049e1bb41036b25245131bdfcb4d1da00f7",
+      "reviewed": "2027-01-01"
     }
   }
 }

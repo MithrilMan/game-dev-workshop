@@ -1,17 +1,25 @@
-## Let the stones emerge before the grout
+## What does half muddy look like?
 
-Pour a little sand over cobblestones. The sand first fills the low joints, then creeps over the sides and finally buries the crowns. A plain color interpolation would fade every stone uniformly. A height-aware blend compares local relief with the advancing layer to decide what remains exposed.
+Take a brush loaded with thin brown paint and run it over a photograph of cobbles. You’ll still see the stones through the brown. Now imagine pouring a bucket of mud over the actual road. You might see bare stone beside a patch of mud so thick you can’t see the road at all.
 
-Raise the fill level while watching one rock. If a depression appears dry while its crest disappears, inspect the height convention. The height range of each input also matters. An exaggerated sand grain can compete with the entire cobblestone if both maps use unrelated scales.
+Both pictures could contain about the same amount of brown. The difference is where it ends up. A game artist often wants to paint the general path of a trail without tracing the outline of every cobble along the way.
 
-## Read one cobble at three points
+## Which stone will disappear first?
 
-Imagine the bottom of a joint has height zero, the shoulder of a stone has height three and its crown reaches five. A mud surface at height two hides the joint but leaves the shoulder and crown visible. At four, just the crown remains. A uniform half-strength blend could leave every point visibly half muddy instead.
+The drawing shows a slice through the road. Find the short stone marked 1 and the taller one marked 2. Bring the mud level all the way down and then raise it to halfway.
 
-Move Mud level and follow the tops of the shortest and tallest stones. Their disappearance happens at different times. The drawing uses a literal side view to explain the ordering. In a shader, the comparison might produce only a mask used to choose the visible color, shading direction and roughness at each point.
+On the left, the same fraction of brown goes onto every bit of stone. On the right, imagine drawing a line across the road at the surface of the mud. Everything below the line gets covered. By halfway, one crown has gone under and the other is still clear. Keep going until you can just hide the taller one.
 
-## Why the edge can sparkle
+## Turn the side view into a picture from above
 
-A hard test switches directly from stone to mud where two heights meet. If the stone has tiny noisy ridges, small camera changes can make the winning material alternate from pixel to pixel. A narrow transition range lets the contributions trade places more gradually while retaining the larger exposed islands.
+The game needs a way to ask how high the stone is at each point. A small image called a heightmap can store that answer, with dark values for the deep cracks and light ones for the crowns. The live example generates those heights from a pattern instead of loading an image.
 
-At foot level, check the top of the paving against a bright doorway. A material mask alone leaves the original stone outline and collision unchanged. If a heavy boot should sink into deep mud or if the filled joints should hide part of that silhouette, the surface shape and motion need separate treatment.
+Choose Low silt. Find a narrow amber seam and follow it around one dark stone. Where would you expect that seam to widen first? Switch to Rising silt. The warm colour spreads onto the lower shoulders, leaving islands of dark rock. The percentage tells you the height the silt has reached on the model’s scale. It doesn’t tell you how much of the picture will be brown.
+
+Now leave the level alone and move Transition width. At the narrow end, points just above and below the chosen height look quite different. Widen it and a band of intermediate heights gets some of each material. The edge softens while the layout of the stones stays put.
+
+## How close will the player get?
+
+From a rider’s seat the colours and the way the light catches the stones might be enough to sell a muddy road. In the example, shading does all that work on a flat surface. A player lying down beside it would see a flat edge.
+
+Suppose the game lets you track someone by their footprints. The blend can tell you where there’s mud to step in. You still need a way to remember which boot pressed down there and what mark it left behind.

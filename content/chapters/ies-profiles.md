@@ -1,19 +1,27 @@
-## A downlight with a recognizable footprint
+## Look at the wall before you look at the lamp
 
-Two fixtures with similar total output can throw very different pools on a wall. A reflector may concentrate light in a narrow cone, split it into two lobes or leave a bright ring. A photometric profile records luminous intensity in different directions around the fixture. The Illuminating Engineering Society (IES) defines a file format that lighting manufacturers use to distribute these measurements.
+Imagine taking the same bulb out of a wide shade and putting it inside a deep metal tube. You’d expect a bright patch directly below the tube and much less light off to the sides. A reflector inside the fitting could send some of that light towards the sign.
 
-Place the light beside a plain wall and rotate it to check the orientation of an asymmetric pattern. Distance and surface angle still affect the final brightness. The profile describes the distribution leaving the fixture. The bulb geometry, housing and visible glow require their own representation.
+How would you tell a game which pattern to use? You could try adjusting a cone by eye. Or you could use measurements that describe what actually comes out of a particular fitting.
 
-## What the petals on a lighting diagram mean
+## Read the spokes
 
-Imagine standing at the lamp and turning an arrow towards different parts of the room. In a polar plot a long lobe in the arrow’s direction indicates a large luminous intensity in that direction. Its length on the chart does not specify how far through the room the light travels.
+Picture someone walking round a lamp with a meter, always staying the same distance away. At each angle they record how strong the light is in that direction. Draw a spoke from the lamp towards each reading. Give a stronger reading a longer spoke.
 
-Follow the two profiles in the illustration towards the ground. A narrow central lobe can light a small sign effectively. A distribution that sends light further to each side may light the faces of passing pedestrians more evenly even when both fixtures are mounted at the same height.
+The resulting shape is a way of plotting luminous intensity, measured in candelas. A long spoke means more intensity in that direction. The end of the line doesn’t mark the place where the light stops.
 
-The live comparison replaces measured data with two invented distributions. Keep Fixture tilt at zero and raise Beam exponent. The broad pool on the right splits into two narrow bands as light concentrates around two directions. A real imported profile can have a much less symmetric pattern.
+Try tilting the two patterns below. The spokes of the broad fan have equal lengths. On the other side, follow the long middle group and the smaller bulges on either side. Measurements around a real fixture can describe different patterns when you look along it and across it. This drawing shows a single slice.
 
-## Move the ceiling before changing the profile
+## One lamp, two pools of light
 
-Raise a downward-facing lamp from two meters above a floor to four. A fixed angle now reaches twice as far across the floor. Under a point-like photometric approximation the illuminated footprint grows while the direct illumination straight below the fixture falls to about a quarter. The profile can be identical in both setups.
+The live study uses two invented distributions so you can change their shapes. Start with Broad beams. The light on the right is strongest in two directions, each about 26 degrees from the centre. Can you see two distinct pools on the floor yet?
 
-A manufacturer’s file is particularly valuable for reproducing the characteristic scallops down a corridor. Check the fixture orientation, mounting height and whether the importer uses the file’s measured intensity or a separately chosen brightness. Those choices can change the result before the first wall material enters the picture.
+Switch to Tight beams. You’ve turned up Beam exponent, a control that makes intensity drop away more quickly as you move off a peak. The broad tails of the two beams no longer overlap as much. Look for a dark dip between the two bright patches. The lamp on the left has only one peak, so its pool simply gets narrower.
+
+Now change Fixture tilt. Follow the pool on the floor as the fitting turns. The light can be intense in a particular direction and still have a long trip to the floor. The study accounts for distance in a simplified side view. It doesn’t load a manufacturer’s file or keep total light output constant as you change the beam shape.
+
+## Go back to the hotel door
+
+If the doorstep is bright enough already, try a fitting that sends some light sideways before increasing its brightness. Check the orientation once it’s on the wall. A fitting designed to spread light along a corridor might be sending most of it straight across the hall.
+
+Finally, stand where a guest would stop to read the number. A beautiful pattern on the floor is a poor guide to how much light reaches a little brass plate halfway up the wall.

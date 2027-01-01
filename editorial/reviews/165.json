@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Connects the static burst to point and direction of impact and quantifies the rate dependence of one-frame accents.",
+      "reason": "A strike that could be blocked motivates contact timing. The five poses separate an accent from hit stop and leave the size decision open.",
       "version": 1,
-      "fingerprint": "3acc0a81dfe0b033471cfff25135c57586a9deb0ee450cbcd908def1e0f775e9",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0816483606940098f0776f0990a62cff5c81df87afadcbc1a58bdf6d27ec1c0d",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The sword tips leave a gap in the approach. At contact the black silhouettes meet on a white field. Scaling the burst keeps its center on the same collision point.",
+      "reason": "The two blade tips leave a gap in Approach and converge on a fixed burst in Contact. Changing size leaves the tips in place.",
       "version": 2,
       "fingerprint": "32daa10285afcc833091cebee445da48cc957829713d2f21981761e7164db3ae",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The black hammer, angular debris and white burst converge on a single point of contact. The silhouette stays crisp at 320 px.",
+      "reason": "The white wedges converge beneath the hammer head against the dark silhouette.",
       "version": 1,
-      "fingerprint": "13aa42def099887a22398110c13cbae992d2b16ccb899e113c8331e1bc9881e5",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8568581c0ef338e63264cfec171482a9503641b53d578946cc2aa1d1fe8a5482",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "De Andre Martin’s real-time breakdown addresses impact accents under a changing camera. VFX Apprentice covers timing. The Wick community post serves as a worked drawing example only.",
+      "reason": "VFX Apprentice covers timing. The artist breakdown addresses real-time accents. The Wick thread illustrates how to draw one.",
       "version": 1,
-      "fingerprint": "21f089b9bd0dbdd67b7baabcffb261ebe7c36159f8bc68e969ee9f248c6ec8ba",
-      "reviewed": "2026-12-27"
+      "fingerprint": "68310e6e825a6cf0dc3e4627b978581288d21d7193221a0cf1d291316aa17129",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Burst size changes the emphasis at the blade contact point without advancing time. The frozen contact frame and approach reference keep this a styling comparison.",
+      "reason": "Stepped from −2 to +2. At contact minimum emphasis shrinks the spikes but leaves the silhouette and point in place.",
       "version": 1,
       "fingerprint": "ab461fba723d5375bc1b2f009337e187aa9f1fd2dfb4ee349d32045fae3c7965",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The initial contact silhouette gives way to separated objects at −2 and a tilted crate at +2. At frame zero the burst grows from a small tip accent to a large radial mark. The single-step readouts identify one frame on either side.",
+      "reason": "The renderer branches on frame zero alone. Two steps of recoil rotate the crate progressively. These are inspection poses, without a playback cadence.",
       "version": 2,
       "fingerprint": "9ec921ed8e34b75a4bf08d6217026d0384bbc465cad97b4ef22d2ce65f3a18d9",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At the same emphasis the blade closes the gap to the crate from frame −1 to zero. The black burst and palette switch occur on contact. Emphasis controls length within that frame.",
+      "reason": "At emphasis 90 the last approach shows a gap. Frame zero changes palette at the crate, +1 restores colour and starts the tilt.",
       "version": 1,
-      "fingerprint": "b40555604c6a0033fcbb9e2bc4723259ac68c87cf61fe15a8b5d3564156e7faf",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a502f6e0f492f9f55ab246ef5b05b395aa4e870691d77c97f10272bb7779b20c",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The last approach and contact presets can be stepped without playback. The result labels contact as a single graphic frame. Keyboard at 320 and 1440 px · Strike frame -2 to 2, Graphic emphasis 0% to 100%.",
+      "reason": "Keyboard stepping and the enlarged still avoid automatic flashes. Inspected phone layout, offline recovery and fallback.",
       "version": 1,
-      "fingerprint": "30d05b2eb44f261cfea490e417d26a3174dc5a9301c7b9dd55f8a22d314a0102",
-      "reviewed": "2026-12-30"
+      "fingerprint": "ac5ee63edc8acf48f4d37f59610a798eb98db84035ba8095aaaa9635da8ee47d",
+      "reviewed": "2027-01-01"
     }
   }
 }

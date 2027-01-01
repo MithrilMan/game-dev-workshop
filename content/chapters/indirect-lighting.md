@@ -1,17 +1,27 @@
-## A red carpet paints the ceiling
+## Follow the sunlight past the rug
 
-Sunlight lands on a red carpet. The carpet absorbs much of the incoming light and sends a red-biased portion back into the room. A white ceiling facing it picks up a faint warm cast despite having a neutral material and no direct line to the sun.
+Look at the bright rectangles on the floor. You can trace their shape back to the window. Now look at the wall beside the rug. The pink patch has a much softer edge. If the light came straight through the same window, why would its colour and shape change?
 
-Swap the carpet for a dark gray one and keep exposure fixed. The ceiling may become both cooler and dimmer. This is a practical way to separate reflected color from a global color grade, which would generally shift the appearance of other neutral objects too.
+Some of the sunlight that lands on the rug gets absorbed by the fibres. The rest scatters away in many directions. A red rug sends back more of the red part of the light than the green or blue. From the bottom of the wall, a large part of the view is now filled by a brightly lit red surface.
 
-## Trace the violet route
+Light has taken two legs of a journey to reach that wall. The rug has become a source of illumination for its neighbours, even though it produces no light of its own.
 
-Follow the colored route in the illustration. The light arrives at a violet wall before reaching the floor. At that first encounter the paint returns some wavelengths more readily than others. Even a perfectly neutral floor can therefore carry color from an object several steps away.
+## Two ways to reach the same spot
 
-The amount depends on more than saturation. A large pale violet wall that fills most of the view from the floor can contribute more light than a tiny patch of very dark purple. A surface facing away from the floor may contribute almost nothing to that particular spot, however vividly colored it looks to the camera.
+Find the patch on the floor in the first drawing. The lamp has a clear path to it. In the second drawing the light visits a violet wall on the way to the same patch.
 
-## Borrow a photographer’s reflector
+Take Wall reflectance down to zero. You’ve given the wall a finish that absorbs all the light in this example. The violet return disappears. The direct route in the first drawing still works. In a real room both contributions can arrive at once, and the colour you see depends on how much each brings.
 
-A character under a hat can have dark eye sockets even on a bright day. Place a large pale board just below the face, aimed so it catches the key light. Its broad reflection can reveal the expression with a soft transition across the cheeks. A dark board in the same position removes much of that fill.
+## How much does the wall contribute?
 
-In a game, a pale wooden table or a sheet of snow can play the same role. Before adding another lamp to a conversation scene, try changing the size or brightness of that nearby surface. Check that the selected lighting method actually updates bounced light when the table moves.
+Choose Absorbing wall in the live room and locate the bright pool under the lamp. Now choose Reflective wall. Keep an eye on the floor along the left edge. A coral tint spreads in from the wall without the lamp moving.
+
+Leave the wall reflective and slide the lamp towards the other end of the room. The direct pool follows the lamp. What happens to the red along the skirting? The wall has less light to send back, even though its finish hasn’t changed.
+
+The readout called Red bounce gain follows those two influences. It rises when more of the lamp’s light reaches the wall or when the wall returns a larger fraction of it. The example uses a simple rule to fade that tint across the floor. It doesn’t trace the many paths light could take around a furnished room.
+
+## A practical way to light a conversation
+
+Picture a character in a broad hat leaning over a table. The brim puts their eyes in shade. Before placing a lamp under the hat, try imagining a sheet of white paper in the sunlight on the table. Which way would you turn it to send some of that light up into the face?
+
+In a game, compare the light paper with a dark one at the same camera exposure. If the character’s expression is easier to read with the white sheet, the table is doing useful work. If both versions look identical, check when the game calculates indirect light. You might need to rebuild the lighting before the room knows you changed the paper.

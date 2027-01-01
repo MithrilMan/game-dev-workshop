@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A numerical fill model distinguishes height from coverage. The side profile and a moving footprint clarify the difference between shader masks and real ground displacement.",
+      "reason": "The muddy trail distinguishes a fraction of brown paint from a level reaching across several stones. A footprint needs extra state.",
       "version": 1,
-      "fingerprint": "7a0a334cb17aca2ed73d629447a2e46ca6f0f125c398dc23277f64229978ab29",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a83bce2228920dd29a56b7cb0ea31e9ec8ca79e0c06096f31a039208da8e4a55",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At the default sediment level stone 1 is covered while 2 still protrudes. At maximum both are buried. Only the uniform blend tints both crowns regardless of their height.",
+      "reason": "Stone 1 goes under from 39 to 40%, stone 2 from 90 to 91%. Uniform color keeps tinting both.",
       "version": 2,
       "fingerprint": "13d2e3c4416c94a5d2e58810e6d577928a224636e3bb4449eeebad25097a892c",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Wet mud wraps around the lower edges of the cobbles while their rounded tops catch bright light, leaving the height distinction clear at phone width.",
+      "reason": "Mud surrounds the highlighted cobble tops, matching the order of coverage.",
       "version": 1,
-      "fingerprint": "1578fefdca78410a67b6995f56ebcfc900f0bf0f019ecf259e604be08bd8070b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4025f3ebf6e9a79ed99ea4c37697db656285f4c73c72cb17f1751cbafeaac5d7",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The mud control passes two different burial thresholds. Comparing both numbered stones against uniform tint shows why a single mix fraction cannot model their different heights.",
+      "reason": "At fixed level a wider band softens the transition on the same basalt edges. At the level limits stone and silt take turns covering the surface.",
       "version": 1,
       "fingerprint": "518adfecfa0576047d4fe4177bb6672364b7f3023c77aeda6a9b3c0cf1c254da",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's Landscape Layer Blend Types explicitly contrasts weight and height blends using dirt in gaps between rocks. The layered material functions explain the attributes selected by that mask.",
+      "reason": "Epic’s landscape example uses dirt in gaps for height blending. Layered materials explains selection of attributes by masks.",
       "version": 1,
-      "fingerprint": "81ec29fb1634953a77e304583ed4eb8c8b7876e106a7cf6ad6b60d4580691bfd",
-      "reviewed": "2026-12-27"
+      "fingerprint": "16901b4ac0e5b3ccbb57a8b05529b252a31b440c5b22b6cac8c7b34f3727abf5",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The amber layer filled the low seams before the raised basalt. At a fixed sediment level, widening the transition tinted neighboring stones without moving their outlines. The relief comes from a procedural height field on a plane.",
+      "reason": "The surface shader blends by a smooth step around a generated height. The plane itself stays flat, even where shading suggests an exposed shoulder.",
       "version": 2,
       "fingerprint": "ddf4397c69fa6a50ec5ca536d953a854569a353e1137e38ebf3b9e68efe32456",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 6.8% transition span, amber seams at 17% sediment became a broad fill with exposed stone tops at 57%. The answer isolates relief ordering on a shaded plane.",
+      "reason": "At width ten the narrow amber joints at level 17 widen and join by 57. High stone centres remain.",
       "version": 1,
-      "fingerprint": "c8b657a36a39516b9901d32f6b6f9e83e822bfa4ee5ad99bcc1452688b236480",
-      "reviewed": "2026-12-29"
+      "fingerprint": "8899ce8bbec0ab42855d11135f39760ecf7d1449a341b9b17297d1994d8a9217",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The seam description is backed by distinct readings for sediment midpoint and transition width, 57% and 6.8%. Keyboard at 320 and 1440 px · Sediment level 0% to 100%, Transition width 0% to 100%.",
+      "reason": "Checked narrow pair, keyboard through both thresholds, enlarged drawing, offline restored study and disabled WebGL view.",
       "version": 1,
-      "fingerprint": "e7e19ec8572f4a9eae473b721fca99bbb30e5b6eb2b6391cfdbaf6e3a68450fa",
-      "reviewed": "2026-12-30"
+      "fingerprint": "0ff6f31246d7b2c55336d43e67f593341d2c761f4fd4a994032ddea8ec743a81",
+      "reviewed": "2027-01-01"
     }
   }
 }

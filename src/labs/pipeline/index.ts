@@ -238,7 +238,7 @@ export const lessons: Record<number, Lesson> = {
   ),
   274: lab(
     distance,
-    count('Merge threshold', 2, 19, 8),
+    ['Merge threshold', 2, 19, 8, ' m'],
     'Follow the beacon towers as a single stepped skyline replaces the separate structures. Windows and roof details disappear together.',
     'The cluster proxy combines the entire block into one mesh instead of simplifying each tower separately.',
   ),

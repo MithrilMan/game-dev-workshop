@@ -1,17 +1,27 @@
-## The terrain a heightmap cannot hold
+## Read one row like a walking route
 
-Draw a vertical line through a hillside. If it hits the ground once, a grid can record the elevation of that hit at each horizontal location. Pass the same line through a natural stone arch and it may cross the roof, the underside and the ground beneath.
+Imagine walking straight across the picture from left to right. You start in black, cross a strip of grey, reach a nearly white patch and head back into grey. You’ve just described a climb and a descent. How steep is the climb?
 
-One stored height cannot keep all three intersections. Build the arch with separate geometry or use a volumetric representation. For ordinary hills, horizontal sample spacing controls the smallest ridge you can describe, while precision in the stored heights affects whether a gentle slope develops visible terraces.
+You need two pieces of information that the picture alone can’t give you. How far apart are the readings on the ground? And how much higher is white than black? A walk that gains ten metres over a kilometre feels quite different from one that gains ten metres in the length of a house.
 
-## Turn the strip into a hill
+## Lift the summit
 
-Follow a bright sample in the illustration down to its corresponding position on the profile. Change Vertical scale. The bright point keeps its place along the horizontal axis while the height it represents changes. A hill can become a cliff even when every stored sample stays exactly the same.
+Look at the three numbered spots in the strip below. Before you touch Vertical scale, which one do you think will move the most?
 
-Suppose black represents sea level and white represents a hundred meters. A linear sample of one half gives fifty meters. Set the lower boundary to minus twenty meters and the upper one to eighty, and that same sample now gives thirty. A landscape import needs both the size of the elevation range and a reference for its position.
+Bring the scale down to zero. You can still read three different shades in the strip, but you could walk across the profile without climbing a step. Raise the scale slowly. The pale second sample climbs much faster than the darker ones. Each spot keeps its place along the route.
 
-## Read the stair steps
+Suppose black stands for sea level and white for 100 metres. A value halfway between them means 50 metres. Now put black at 20 metres below sea level and keep the same range. The same reading puts you 30 metres above sea level. That difference matters when someone else is building a bridge to meet your hillside.
 
-A grid with one hundred and one samples evenly covering a hundred meters has one hundred intervals, each a meter wide. A narrow ditch falling entirely between samples may never reach the mesh. Refining the horizontal grid helps the ditch, but a gentle hillside can still appear to have terraces.
+## Where did the smaller hill go?
 
-With only 256 evenly spaced height values covering a hundred meters, consecutive elevations are about 39 centimeters apart. Increasing the available precision can make much subtler changes representable. Store heights as data throughout the editing process. A color adjustment that looks pleasant in a grayscale preview can alter the entire elevation profile.
+The 3D study takes readings across a whole island. It gets them from a mathematical description of the hills so you can sample the same land at different spacings. Turn the island until you can pick out a small rise beside the main summit.
+
+Start with four divisions. Along each edge there’s a point at the start, one at the end and three in between. That gives you five rows of five heights. Connect neighbouring points to make sixteen squares and split each in two. You’re looking at a landscape built from just 32 triangles.
+
+Switch to 36 divisions. The smaller hill gains a rounded shoulder as the grid finds heights it skipped before. The counter now reads 2,592 triangles. A ditch that fits entirely between readings can vanish in exactly the same way as a summit.
+
+## Can one more row fix it?
+
+A narrow ditch might reappear on a finer grid. A rock arch won’t. Look straight down through the top of the arch. At the same map location you’d need to record the top, the underside and the trail beneath it.
+
+For a mountain pass with a single arch, keep the trail in the heightmap and place a separate rock model over it. You can keep sculpting the hillside with a brush, and the player still gets to walk under the arch.

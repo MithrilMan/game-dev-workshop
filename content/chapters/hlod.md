@@ -1,19 +1,27 @@
-## When the whole street becomes one object
+## When every house is already cheap
 
-Reducing every house to a simpler mesh still leaves windows, chimneys and hundreds of separate objects to manage. A hierarchical level of detail can replace a distant group with a combined proxy representing the block. The proxy may also consolidate materials and omit surfaces hidden inside the group.
+Imagine a street with a hundred houses. You’ve given each house a much simpler model to use in the distance. The balconies have gone, the doors are painted on and the roofs have just enough shape to catch the light.
 
-Move towards the street and watch when individual houses take over. A proxy covering too large a region can remain visible because of one rooftop, reducing opportunities to cull the rest. Natural boundaries such as intersections help keep the replacement groups useful from several directions.
+You’ve reduced the number of triangles. The game may still have a hundred separate things to check for visibility and prepare for drawing. From the middle of the bay, how often would you need to show one of those houses without its neighbours?
 
-## Six roofs in one draw?
+That’s the opportunity behind HLOD. At that distance you can make the street itself the unit you work with. One model can stand in for the row of houses. Farther away, a model of the district could stand in for several streets. Those different scales are what make the arrangement a hierarchy.
 
-Count the individual buildings on the left side of the illustration. Each may already have a cheap distant mesh, yet the engine still needs to manage several objects. A proxy can combine their outer shapes, bake the appearance of walls into a shared texture and leave out surfaces completely hidden from the intended viewpoints.
+## What makes a street look like a street?
 
-The diagram keeps the windows even as neighboring roofs merge. In the live study, lower Merge threshold below the current distance. All eight towers become a stepped outline without windows. These proxies spend their detail differently. A player navigating by a lit window may need that cue even at a distance.
+In the drawing, start with six separate buildings. Group them in pairs, then in threes, then put all six together. Count the gaps between buildings each time. What tells you that the long wall at the end might still belong to a street?
 
-Combining vertices alone does not guarantee a single draw. A proxy retaining six incompatible material sections may still require several submissions. Inspect both the resulting mesh and its materials before estimating how much setup the block can save.
+Here the regular rows of windows survive every merge, even when individual roof heights disappear. If the windows light up at dusk in your game, you could carry that pattern in a single image across the front of the proxy.
 
-## A clock tower that cannot stand still
+## Keep the roofs instead
 
-A moving clock hand might disappear into a texture baked when the proxy was created. If players can read the time from the distant hill, the dial may need its own live treatment even when the neighboring houses become a single object. Decide which details are landmarks and which communicate changing game state.
+The 3D study makes the opposite choice. Select Separate towers and follow the steps along the top of the block. Switch to One skyline. The windows are gone and the space between neighbouring towers is solid, yet you can still match the high and low points across the roof.
 
-Now fly over the district. Roof surfaces hidden from the road become prominent, and an interior courtyard omitted from the proxy can come into view. A useful hierarchy can replace the whole neighborhood at long range, split it into smaller blocks nearby and eventually restore individual houses. Its boundaries have to fit the routes players can actually take.
+The view stayed at ten metres. You changed the distance at which the whole group gets replaced. Try setting Merge threshold to eleven metres and bring it down one step. At ten, the study switches to the proxy. The game doesn’t have to build that shape as you sail past. An artist or a tool can prepare it in advance.
+
+This study scales the block to suggest distance and shows one change in the hierarchy. It doesn’t time the renderer. Even a single mesh can take several drawing commands if different parts need different materials.
+
+## Take the ferry all the way in
+
+Suppose a lit window tells players which inn to visit. A perfect outline won’t help them find it. You might keep that light separate so it can turn on at night, even while the rest of the block is a proxy.
+
+Then watch the alley beside the inn as the boat docks. If the alley suddenly opens in a solid wall just as you line up with it, try splitting the group at the alley. You’ve found a useful boundary by looking at what the player needs to see.

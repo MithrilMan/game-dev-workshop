@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The chapter expands IES and connects angular intensity to the two synthetic lamp distributions. Doubling mounting height separates the recorded profile from its projected footprint.",
+      "reason": "Choosing a light for a hotel number separates directional intensity, beam spread, installation angle and output at the wall.",
       "version": 1,
-      "fingerprint": "eb2b678839763cfdd2296a9f78fecc528619478c0e74baf69902c6bf1b2deea2",
-      "reviewed": "2026-12-29"
+      "fingerprint": "87eaedbdd604e5cc140be5ab5bbb0ec7899c07b15f09f20e45255989f71ca8c9",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Across both tilt limits the broad fixture has equal spokes. The directional example rotates a longer central beam and its weaker side lobes together. The curves are marked illustrative.",
+      "reason": "Equal spokes rotate as a fan while the directional peak turns from left at −30° to right at +30°, matching the live tilt sign.",
       "version": 2,
-      "fingerprint": "eb0a14ccceb2ccf5ad56c2e1875b443c87e5ba0bafa096438dc0d48e91054175",
-      "reviewed": "2026-12-27"
+      "fingerprint": "bf9265c6d82d3593bec6e813f14af796c9c9ee6320f87ec5e7134bf1fe0de72b",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Three wall lights produce recognizably different patterns on one wall. The two fans on the right remain distinct.",
+      "reason": "Three fittings make distinct shapes on the same plain wall, including the up and down pattern.",
       "version": 1,
-      "fingerprint": "28f8e95e11ac33dd8c1e0fa1c7fbe307aea284cca7da24507fd7bb871664ff79",
-      "reviewed": "2026-12-27"
+      "fingerprint": "50867e7717c8c2118c4bbd1de892e39d9047fc189ea6c2a67bad3939c9cf892f",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s IES Light Profiles defines the Illuminating Engineering Society format for measured directional output. Light Properties explains fixture profiles and brightness controls. The illustrated lobes are synthetic.",
+      "reason": "Epic’s IES guide identifies real directional measurements. Its light properties page covers the associated fixture settings. Both visualizations use invented data.",
       "version": 1,
-      "fingerprint": "37eca0b1ed6f1d70bcc18078f628376564eff135535bead5c26829daffd3d844",
-      "reviewed": "2026-12-29"
+      "fingerprint": "5c09cdbee1e3ed5f5082b17e6218458094ca45deb9fa756071c9e6632cac73bb",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Sweeping from −30° to +30° tilts the long central lobe past the vertical. The equal-length fan provides a comparison for two illustrative angular distributions.",
+      "reason": "At both tilt limits a tight central beam misses much of the floor. Reset restores the pools under the lamps.",
       "version": 1,
-      "fingerprint": "c32b1e01783e03788604e721921aae3453dc2284deaf0c74123461869014d3a5",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4ccf5030ec66fe4d8171e216895c99e3972c220db0935cf97aabddd1036c341e",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Both fixtures and their pools followed tilt. A high exponent separated two narrow lobes on the right while the left retained one peak. The floor reads synthetic angular profiles with distance falloff, without a measured IES file.",
+      "reason": "The shader evaluates a cosine power and another pair centred at ±0.46 radians. Floor brightness includes a distance term. No measured file is loaded.",
       "version": 2,
       "fingerprint": "dc7cc773faf4d8620bba2370fa2a3853eeece0c76a8757b3a19cfc3611a62c6b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At zero tilt, exponent 31 separated two bright pools on the right while keeping one narrow peak on the left. The answer distinguishes synthetic angular distributions from a measured fixture file.",
+      "reason": "At zero tilt the right pool separates into two lobes at exponent 31. The left stays single as the broad tails shrink.",
       "version": 1,
-      "fingerprint": "23f31761d70dbc2e792458dc28e72479e869235c8104c257bcabd0690f9a6155",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a4652dfa127d7f12aa98b0d3b71fe31e0807bde7455a7bcd6424961d4f0dab9a",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The profile output distinguishes a single left peak from right lobes at ±26° with both fixtures upright. Keyboard at 320 and 1440 px · Fixture tilt -65° to 65°, Beam exponent 2 to 35.",
+      "reason": "Read the paired floors on phone, checked diagram enlargement and key direction, saved offline settings and illustration fallback.",
       "version": 1,
-      "fingerprint": "542dbedede40b51141f95110b1b7a85d9c84a6615ea08060574cd04db56023ae",
-      "reviewed": "2026-12-30"
+      "fingerprint": "fde43026d57d71777efec739d70eec9e02a3f1522f46e4f282b7403ce9afb8df",
+      "reviewed": "2027-01-01"
     }
   }
 }

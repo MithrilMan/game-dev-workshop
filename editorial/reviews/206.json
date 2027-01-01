@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Tracing paths from a bridge explains why two equally distant targets differ in fog. A staircase and a nearby hill distinguish world elevation from height above ground.",
+      "reason": "The ferry bell and deck give two paths through the same bank. A descent to water level tests the limit of the original viewpoint.",
       "version": 1,
-      "fingerprint": "dec13b4aeafd6b7b906f4390c935d21a03acf6e06c1785633a48b6e384fe40e0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7a5355e489472e3d677ab5657146171d93004a99abc74b0a99acc6dc8929cb74",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The low band first covers the feet of the trunks, then reaches toward the crowns while the upper sky remains clear. Height is visible against the fixed scenery.",
+      "reason": "Lifting the soft bank reduces contrast at both trunks while their tops stay distinct. The reference scene remains clear.",
       "version": 2,
       "fingerprint": "a4dcde58492f0034300c8b90dfa6903f8fd65664201ef6334309710a691443f8",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Pale fog covers the lower tree line between ridges. Individual pines on the nearest ridge and sunlit mountain tops remain clear. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "reason": "Pale bands in the wooded valleys leave the high slopes visible.",
       "version": 1,
-      "fingerprint": "6e2b4a707fdcad557acdfdeb6b4ec71e426110c628b17346ca83fadde887e743",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0a832722d89dc3e6c725bf2279f621f03bc7fc1590ecdec5f3c9357bb52d62b4",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving the soft band up a tree exposes the difference between mist at the trunk and clear air above. The caption identifies the simplified height profile.",
+      "reason": "With falloff at zero the two layer height extremes give the same gray transmission view. At zero density the paving is clear.",
       "version": 1,
       "fingerprint": "6eceee61daa599945098cb8239716795033d3af1c0582fcedbb790baca9f48a0",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Fog Height Falloff and actor-height settings distinguish the layer’s height and density gradient. Godot’s separate fog and volumetric fog sections help distinguish elevation-based haze from illuminated volumes.",
+      "reason": "Epic describes height and falloff separately. Godot illustrates another height setting. The integrated exponential profile is specific to this shader.",
       "version": 1,
-      "fingerprint": "db363af07cbb1c82826b5be9fb59300204fb439036645d7c45750f40e1ecdbc0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6e022e71359ecb9be28ffe416193b0fd927d5fb136e0c258607ff487afaa924d",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "Raising the layer buried the lower paving before the arch disappeared. At the lowest layer the stone steps regained contrast. Isolate showed darker paths near the floor. No volumetric shadows are computed.",
+      "reason": "The shader integrates exponential density along each ray. Isolate darkens near the floor as the layer rises while arch tops transmit more light. No shadowing inside the fog.",
       "version": 2,
       "fingerprint": "287c9c20b98f03c24ecce12830d476e891a90c138a6703800fea30959d34f6f1",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "Raising the layer obscures the steps and base while the crown remains legible. The reference level shifts without moving the observer.",
+      "reason": "At density 0.14 and falloff 1.25, moving the layer from −0.5 to 2 m hides the lowest steps before the arch crown.",
       "version": 1,
-      "fingerprint": "6b419e45e3dd4d02324d4ce255533aee8be911a7fbc8264eac57375924811869",
-      "reviewed": "2026-12-29"
+      "fingerprint": "9ec729f8891dfbff9540cd4addf3d40803955c0d7610b35d893949ac5ed2369a",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Layer height moves from −0.5 to two at fixed density. The text follows the denser region from steps toward the arch. Keyboard at 320 and 1440 px · Density 0 /m to 0.45 /m, Layer height -2 m to 5 m, Falloff 0 /m to 2 /m.",
+      "reason": "Tested keys, divider, camera, expanded drawing and the narrow offline links. The fallback keeps the mountain study.",
       "version": 1,
-      "fingerprint": "c2e285f5146b52d038dbbfdbfac0d6df2d2cf13d67c467f85eac2234f80230e3",
-      "reviewed": "2026-12-30"
+      "fingerprint": "dc6baffe5b26e02dbc53769ba09fd5f5f4df8bdd6fbf03efc1a14f7ce57f2162",
+      "reviewed": "2027-01-01"
     }
   }
 }

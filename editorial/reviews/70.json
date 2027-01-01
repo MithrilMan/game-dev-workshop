@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The vertical scale experiment distinguishes image values from elevation units. Worked examples separate horizontal sample spacing from finite height precision.",
+      "reason": "Turns an image row into a walk with both horizontal spacing and vertical scale. The arch tests whether one elevation suffices.",
       "version": 1,
-      "fingerprint": "56df3769054beee9a98b187209d4758f04e1fa05766c316f2604721b3c2f7b9c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "785ddf6828db28c2b41a836f57cbd3b0e2d8ea5b5b75bebc41cb5112dee28c91",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero scale the three markers share one elevation despite different source values. At maximum scale the pale second sample becomes the peak while both darker marks stay low.",
+      "reason": "Set scale to zero and the three samples line up. Restoring it lifts the pale second one above both flanks without shifting its location.",
       "version": 2,
       "fingerprint": "dd0276557079ec1f01edeff97cf09fcfdc8ff1e2233a3d90c2284531c5d5e895",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Grid divisions change both sample and triangle totals. Turning the mesh changes the visible ridge but preserves those counts.",
+      "reason": "Rotation exposes the second summit from behind while counts stay put. Extra subdivisions narrow the wire cells.",
       "version": 1,
       "fingerprint": "bf368910588431703be4bb88eb2eff37d012f020526a495b55e8d564f5cadcf8",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity's Working with Heightmaps lists pixel depth, resolution and terrain size. GPU Gems 3 chapter 1 contrasts a height field with a volume density function, explaining the limit on overhangs.",
+      "reason": "Unity explains height data and terrain resolution. GPU Gems contrasts volumetric densities with height fields. Epic covers landscape materials.",
       "version": 1,
-      "fingerprint": "fba481462651595c202dbaf0c3a96e2f6782e9ae5687fadca5813dbead4e7c35",
-      "reviewed": "2026-12-27"
+      "fingerprint": "aff12ca106b9373dcbe1c84727ee630ffeb88c70da66a826c59493a279ee8212",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The progression from dark base to pale summit and distinct elevation steps read together at 320 px as a relief interpretation.",
+      "reason": "Lighter tiers climb to a white summit, a visual key for relative elevation.",
       "version": 1,
-      "fingerprint": "00d9fa251ac6ba108f97cb560c765138cf293a2ec1186c0298254718c53cf09d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c7cc13cc180472d9613b9c0b6958b8053dfb86e1d6ea479d22e6c679f07354ad",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The minimum grid produces angular slopes and loses the fine summit. Dense sampling restores it and hides most individual facets. The wire overlay shows the cost of the same height function.",
+      "reason": "The landscape grid samples one hill function at different spacings. Its wire overlay and sample totals agree with two triangles per cell.",
       "version": 2,
       "fingerprint": "0eb1d6c6add5738ad5167935ad15eb4e7fa3b6ed44089925377d881596f9ed91",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The smaller peak emerged as the grid rose from 25 to 1,369 samples at fixed angle. More samples resolve ridges but still supply one height per horizontal position, the constraint behind the arch question.",
+      "reason": "Four divisions show 25 samples and 32 triangles. At 36 the smaller rise has distinct shoulders and the count reaches 2,592.",
       "version": 1,
-      "fingerprint": "6df136ad4631acd2e686389e26818dd31eca0b871cf53f2ae1a7fc19be7644ef",
-      "reviewed": "2026-12-29"
+      "fingerprint": "96b0285e4d79842da00184ad9e02a6e1ddf84fb13bb5dafa4727b8fdd1f37e57",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Increasing grid divisions to 36 reports 1,369 samples and 2,592 triangles for the hill profile. Keyboard at 320 and 1440 px · Grid divisions 4 to 110, View angle -180° to 180°.",
+      "reason": "Checked phone readouts, scale keys, enlarged strip, offline Studio angles and illustrated fallback.",
       "version": 1,
-      "fingerprint": "701c1e71ef59d0c95e4539bd983e7c089c271a09d1cbb20bddc8fbbea626f5ce",
-      "reviewed": "2026-12-30"
+      "fingerprint": "6530bd63dea8d19b6738ed83f4a72c5bf509246e4c854da4fc621c1b3c247a48",
+      "reviewed": "2027-01-01"
     }
   }
 }
