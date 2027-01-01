@@ -4,38 +4,38 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The isolated mask explains transmission before the reader compares one leaf with itself. Split-screen centers and a damage vignette expose framing and readability risks.",
+      "reason": "From the gold key to a guard near the corner, the example separates the width of the fade from its maximum strength.",
       "version": 1,
-      "fingerprint": "20901e85e8ed285d5751f3e9349c89b4c7c371b3bde1cc4d665b364bc5578b40",
-      "reviewed": "2026-12-29"
+      "fingerprint": "8d03b9d9f8e2f59db2981960ad0cdfc7e680706f9c9460ba31d94e6e756ab839",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The folds around the central key remain purple while the fabric at all four corners falls to near black. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "reason": "Velvet detail fades towards the corners while the teeth of the key stay visible.",
       "version": 1,
-      "fingerprint": "4433f07fa9eb4e3b0dd65f9bc66977afc610371388ea9434dd8e6c20b7d70ed3",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c6fc518420ab72fc6778780b69cb2d58ed35a92a0c10045afda4fd39dea636e3",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The strongest setting darkens the lower right corner much more than the sword. The midpoint remains comparable with the original.",
+      "reason": "At full strength the Effect lab shaded the corners around the canopy while the sword remained legible. Zero restored the view.",
       "version": 1,
-      "fingerprint": "546874a0e2b11eb7056a2b708d555d818f72f3a813644db4abff43017b29d943",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6afa47ebf7bcdc8543ab8032b0118f23af71438dec50cd91ce219c2221aa295a",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity’s Vignette documentation explains peripheral darkening and center emphasis. Epic’s post-process Vignette section describes gradual edge falloff.",
+      "reason": "Unity and Epic cover peripheral falloff. The diagram uses the same normalised radius and smooth transition as the temple.",
       "version": 1,
-      "fingerprint": "9453e0faf5867d3840417e759d12c707c49393435de5f74c0a866b63042d1647",
-      "reviewed": "2026-12-29"
+      "fingerprint": "fadcc26b028906ece4e1623a362e80fd5c0b3c8c3ad0312d9e411aa2e7d57dde",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "Zero darkening gave a fully white transmission mask. At full darkening and a fixed 0.2 clear radius, raising feather from 0.35 to 0.75 expanded the gray transition into the dark corners without dimming the clear center.",
+      "reason": "The isolated mask spread outwards from the fixed clear radius. Darkening zero removed the corner shading independent of aperture.",
       "version": 2,
       "fingerprint": "2ca6345a6e4f311cd9e8ce0c0f203f3795e3b3f48366ec973ea6998ef92d51ab",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -46,17 +46,24 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At clear radius 0.2 both masks pass the center. Increasing feather replaces the broad black margin with a gradual gray transition.",
+      "reason": "At clear radius 0.2 the wider feather expanded the grey region while preserving the white centre.",
       "version": 1,
-      "fingerprint": "1247128db7856da9f722480c67ebaf31692ed926027d140d55ad507494c13a2b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "f8d48f72356c0a8f7beced6a16590ed6530390b26f1f666f8f6b307f1e87c8f5",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At clear radius 0.2, feather rises to 0.75. The transmission description identifies the wider transition around the same center. Keyboard at 320 and 1440 px · Clear radius 0 to 0.8, Feather 0.05 to 1, Darkening 0 to 1.",
+      "reason": "Inspected phone rings, enlarged lamp percentages, divider by keyboard and drag, offline state and still alternative.",
       "version": 1,
-      "fingerprint": "a19d52e4e788b03a36ed8d0881194c8b0a1014ffeab17d6984cbc67c124d86c1",
-      "reviewed": "2026-12-30"
+      "fingerprint": "76cdf5f2a3d2bb0081a6c34e72b13cc8deb9be735fbefc05356583339ec03de9",
+      "reviewed": "2027-01-01"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The outer lamp rose from zero to 66 percent as feather widened. Both centre readings stayed at 100 percent.",
+      "version": 2,
+      "fingerprint": "9b8419d24b58e71332c6bee916521eb5ea09706a6efe91442cd077ecc8cbc891",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -1,17 +1,17 @@
-## Shade the sky less often than the cockpit
+## Four pixels of clear sky
 
-A cockpit contains small labels, crisp edges and moving needles. A clear sky beside it varies slowly. Variable rate shading lets supported hardware evaluate some pixel shaders less frequently across suitable regions while retaining finer geometric coverage. The cockpit can keep its normal shading rate.
+Imagine four neighbouring pixels arranged in a square. They're all inside the same triangle and the shader would give each one almost exactly the same blue. What if you worked out that colour once and used the answer four times?
 
-Use a rate visualization and look for the boundary near a rapidly moving antenna. Coarse shading can erase small highlights or introduce visible blocks even where the silhouette survives. It saves little when geometry, memory transfers or work outside the affected shading passes dominate the frame.
+In the drawing, each large grey square stands for one such calculation. Each little cyan square gets its own. Widen the central strip and watch the count below it. There are still 200 places to show a colour. What's changing is how many times you work one out.
 
-## Four pixels, one material evaluation
+## Make the driver check the verge
 
-Picture a two-by-two group of pixels inside a large triangle of sky. With a suitable coarse shading rate, one evaluation of the sky material can supply a result across the four pixels. If they would all have produced nearly the same blue, the visible difference may be tiny.
+Try Band over car and find the rear plate. The cyan lines mark the region that keeps fine detail. Move the band to the verge and watch the lettering break into blocks. Set Peripheral rate to one and look at the plate again.
 
-Move the group to the painted edge of an instrument needle. A narrow bright stripe within a triangle might be missed by that shared evaluation. A geometric boundary cutting across the group can still receive finer coverage tests. Different primitives may require separate work, so one group of four screen pixels does not automatically mean exactly one shader invocation.
+This example takes a picture and shares one colour sample across each block outside the band. It lets you see what detail might be at risk. Those block sizes are choices for the illustration, and you can't use it to measure a hardware speedup.
 
-## Where should the fine region go?
+## Does the silhouette have to go too?
 
-In the diagram, the center of the image keeps finer shading than the outer regions. That can suit a scene where attention stays near a central target. A racing driver checking a side mirror or a pilot reading a warning at the edge needs detail elsewhere. A shading-rate map can protect those regions too. Move the fine band from the plate to the roadside in the driving study. The plate breaks into blocks because the shader resamples a finished image. Hardware variable rate shading can instead reduce the number of shader evaluations while retaining separate geometry coverage tests.
+On hardware with VRS the renderer can still test which pixels a triangle covers more finely than it shades them. A painted stripe within a triangle can suffer even when the geometric edge stays clean. Where several triangles meet, one block may also need more than one calculation.
 
-Compare the ordinary view with a view that colors regions by rate while turning the cockpit camera. A moving highlight may change character at a boundary. Dynamic resolution changes the number of internal image samples more broadly. Variable rate shading can retain the image dimensions while varying selected shading work within them.
+For a racing game I'd check the mirrors before settling on a central band. They sit near the edges of the screen and the driver needs to spot a small car in them. Then I'd measure how much time the affected shading work actually takes.

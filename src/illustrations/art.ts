@@ -105,6 +105,49 @@ export const art: Plates = {
     'Lance separation',
     (p) => Math.round(35 * p) + ' px',
   ),
+  3: pic(
+    'Scattered tones',
+    'Group the same tiles',
+    'Both pictures have exactly the same number of light, middle and dark tiles. Bring the darks together and see when you can make out the arches against the mountains. Try looking from a distance.',
+    (grouped, p) => {
+      const tiles = [
+        '000000000000000000000000000000',
+        '000000000000000000000000022200',
+        '000000000000000000000000020000',
+        '000000100000000000002020202020',
+        '000001110000000001002222222220',
+        '000011111000000011102222220220',
+        '001111111110011111112202222220',
+        '111111111111111111112222222222',
+        '221111111111111111122222222222',
+        '222222222222222222222222222222',
+        '222222222222222222222222222222',
+        '222222211122221112222222222222',
+        '222221111112211111221122222222',
+        '222221111112211111221112222222',
+        '222211111112211111221112222222',
+        '222111111112211111221111222222',
+      ].join('').split('')
+      // Undo the same sequence of swaps as the reader moves towards the composed view.
+      const swaps = Math.round(tiles.length * (grouped ? 1 - p : 1))
+      for (let n = 0; n < swaps; n++) {
+        const i = (n * 127) % tiles.length
+        const j = (n * 197 + 31) % tiles.length
+        const held = tiles[i]
+        tiles[i] = tiles[j]
+        tiles[j] = held
+      }
+      const paths = ['', '', '']
+      tiles.forEach((value, i) => {
+        paths[Number(value)] += 'M' + (i % 30) * 8 + ' ' + (6 + Math.floor(i / 30) * 8) + 'h8v8h-8Z'
+      })
+      return '<g shape-rendering="crispEdges">' +
+        solid(paths[0], '#eeeeee') + solid(paths[1], '#999999') + solid(paths[2], '#262626') + '</g>'
+    },
+    'Tiles back in place',
+    (p) => Math.round(p * 100) + '% of swaps undone',
+    100,
+  ),
   4: pic(
     'Light by the pine',
     'Light at the switch',

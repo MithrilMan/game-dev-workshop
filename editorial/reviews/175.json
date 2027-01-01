@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Uses an opposing pair of vectors to explain interpolation and tests the spatial resolution of a two-sided doorway current.",
+      "reason": "A gust through a doorway motivates sampling a field. The article distinguishes acceleration in the sketch from velocity in the study.",
       "version": 1,
-      "fingerprint": "00f82a2069d47c6c1e890dfbf878a12921effbf70d030a67c17d69a812fcb549",
-      "reviewed": "2026-12-27"
+      "fingerprint": "2c87d7befbb1fd747514cba5699783ac0eb44eb43492ddf7c5329c088ab50169",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The isolated arrow matches the direction of the selected gold cell across the center row. The neighboring cyan directions stay fixed when the probe changes column.",
+      "reason": "The gold arrow matched the selected column in the centre row while cyan neighbours stayed put.",
       "version": 2,
       "fingerprint": "9dbcdad2f8c58064daa66e4260d0e9a16cd2e295d37bed5ed6161e2da99e9f7d",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s GPUSprites Vector Fields section defines a grid of vectors acting on particles. GPU Gems chapter 38 explains velocity fields and advection in a fluid solver.",
+      "reason": "Epic covers the vector grid and force interpretation. GPU Gems discusses advecting with a velocity field.",
       "version": 1,
-      "fingerprint": "c8f49534782e7ea6b142315bede53a56cdec222fb8ec553244829c5e06dd0271",
-      "reviewed": "2026-12-27"
+      "fingerprint": "bcb7a4e2303f400b68ea4f6c793d621c089172696755d7f1c4c752d0334ba06f",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Several distinct curved streams cross the coastline. Cyan arrows and gold leaves keep the field separate from its effect on mobile.",
+      "reason": "The vane and curved trails invite a comparison of local directions.",
       "version": 1,
-      "fingerprint": "83541ab5b31a3dfcfcb95f3bbd04d4dd9894fe4f912701547b2d04229156c4da",
-      "reviewed": "2026-12-27"
+      "fingerprint": "616f648a6b7a27b2c56972916a08bc7881f02342da4378c1838bb38ffd576c77",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing the sample column selects a new local direction without editing the field. The isolated acceleration arrow makes clear that the control samples a cell rather than moving a particle.",
+      "reason": "Four columns gave a four by three field. Nineteen gave nineteen by ten and a tighter turn at the same swirl.",
       "version": 1,
       "fingerprint": "eb31e4c74ff9cd413b874b146b73e5a8dbf52f298346f83dc6d3ab16388cc0b5",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Reversing swirl sends the paths over or under the middle. At the default swirl four columns make a shallower turn than nineteen, despite identical entry positions. The field assigns velocity directly without accumulating forces.",
+      "reason": "The live grid interpolates velocity and advances six tracers in a steady current plus circulation without inertia.",
       "version": 2,
       "fingerprint": "a0a244cfb27deee3c3d7905a01335d56e1161d3cc690a4a8dff289429b3de437",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "On the unchanged 16 by 9 grid, reversing swirl moves the six gold tracks from over the center to under it. A steady current remains when circulation is removed.",
+      "reason": "Reversing swirl at sixteen columns sent the same starting tracks above then below the centre.",
       "version": 1,
-      "fingerprint": "90d9e31f58d1971950b01cdd4e456c2b11cceeeb938335c847b1b80823e94ee7",
-      "reviewed": "2026-12-29"
+      "fingerprint": "de84d3881b59f4a6fe4986ff92f167e4a4c4edbf8df87d3ab2aa1426f0f5eb81",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The field reversal uses six paths from the same starts. The text identifies the 16 by nine velocity sample grid separately. Keyboard at 320 and 1440 px · Swirl -100% to 100%, Grid columns 4 to 19.",
+      "reason": "Checked keyboard direction, magnified probe, phone tracks, offline links and fallback.",
       "version": 1,
-      "fingerprint": "9c6e355a3d144170ff6a7521a0b307c9d152f8d2236aa7e386ff7cf1f96f4e8d",
-      "reviewed": "2026-12-30"
+      "fingerprint": "ef845871636ae5c85f70669c39cc327f45a9f81d1a92e5e35596670a726fac34",
+      "reviewed": "2027-01-01"
     }
   }
 }

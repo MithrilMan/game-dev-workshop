@@ -4,59 +4,59 @@
   "reviews": {
     "practice": {
       "status": "verified",
-      "reason": "Both setups returned the drum at 3 s. Following kept a light stroke against beat three, restarting moved the deep hit there. The strings stayed aligned with the grid and the feedback distinguished return time from accent time.",
+      "reason": "With the same strings and two silent beats both drum tracks returned at frame 144000. The strong beat moved from four seconds to three.",
       "version": 1,
-      "fingerprint": "3ba19bf6ab4adc26e558dd43f0162d79315aced12ddd9cb5a2d2231cee9c7952",
-      "reviewed": "2026-12-30"
+      "fingerprint": "9fec5e5398a7d3f92f2a6ae769b94c11da5b404dd391bb041b9a1ba31a73c837",
+      "reviewed": "2027-01-01"
     },
     "explanation": {
       "status": "verified",
-      "reason": "The lesson follows a player through the two-beat break, connects the one-second loop offset to the returning stroke, and separates trigger eligibility from arrangement. The full-bar case is bounded to a repeating one-bar pattern.",
+      "reason": "Counting the strings through the break separates entry time from the choice of which drum stroke belongs there.",
       "version": 1,
-      "fingerprint": "6a5f7587c9231ed0c4d172c2b201037e30557c2739e9e5b9cf5ec35e0b9d7d9c",
-      "reviewed": "2026-12-30"
+      "fingerprint": "804fe23fd128306b0532d591429e4c37e40eb7da3a63a9c319d45096eb27b2d0",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Read the paired grids at both widths and opened the enlarged view. Bar two begins with two gaps on each drum row. The first strong drum cell aligns with the next bar in A and sits under string beat 3 in B. All four beats of each bar are shown.",
+      "reason": "The two missing strokes line up in both panels. The first bold drum cell returns under beat one in A and beat three in B.",
       "version": 2,
       "fingerprint": "3188d9dd71b828759ff334eeb092295e94bf80bbfa30d893122ff237c0fe81ea",
-      "reviewed": "2026-12-30"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The ImageGen image shows the separate plucked strings and raised drum mallet in the tower. Both players and the two instruments stayed distinguishable at phone width. Public credits identify the art and edited percussion recording.",
+      "reason": "The string player and drummer give two parts to follow during the break.",
       "version": 1,
-      "fingerprint": "b9abcf6ae3c9f206f430b4f25656b51bcf88bbefe1b8eed35347265dc78d3022",
-      "reviewed": "2026-12-30"
+      "fingerprint": "1b346b9f40abd21cf480c25ffd607ab32156d3ad556c8e3947b94fc7e706df18",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The offline saved restart setup showed beat three at the return. Four silent beats aligned both rules. Keyboard opening and closing of the table changed the panel from pinned to ordinary page flow and back at 1920 × 1150. Reset restored the following pattern.",
+      "reason": "Compared both rules across all four gaps. A full bar gave matching mixes. Solo, silent links and replay worked in both readers.",
       "version": 1,
       "fingerprint": "6870a1c1faf5372d0825f1253b7d070227d73627f27760af20696e4ac64b93cd",
-      "reviewed": "2026-12-30"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "For a two-beat gap drum samples returned at frame 144000 under both rules. The strongest attack moved from 4 s to 3 s. Tested all four gaps with unchanged strings. At four beats the mixes matched. The amplitude detector is specific to this recording.",
+      "reason": "At 48 kHz the string samples matched and the return frames agreed in each pair. The peak detector identifies this recording’s strong stroke.",
       "version": 2,
       "fingerprint": "fd322fe1ac36acc09c06806a72f9b57de78759318a14f0a89a480cd9c7284e76",
-      "reviewed": "2026-12-30"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Winifred Phillips explains independently controlled complementary layers. MDN documents looping a buffer. The W3C AudioBufferSourceNode section describes loop endpoints and start offsets. The one-bar rhythm and peak threshold belong to this lesson.",
+      "reason": "Winifred Phillips explains complementary layers. MDN and the Web Audio specification document loop playback and offsets.",
       "version": 1,
-      "fingerprint": "e13b2991e3aff80db0350f5fd70b453e47587865198221211cf7fe23553511d1",
-      "reviewed": "2026-12-30"
+      "fingerprint": "1fbea36dd89f20532aefbf74b017e4882cc0eb3d4e0718d0f75301ddc301ef22",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "deferred",
-      "reason": "With reduced motion the numbered grid and table still indicated the return beat and deep hit. Keyboard navigation reached the method text through page scrolling even at 320 px. Listening judgments across headphones and a small speaker remain open.",
+      "reason": "Checked keyboard controls, offline phone and desktop playback, enlarged beat counts and silent fallback. Blind headphone and small speaker listening remains open.",
       "version": 1,
-      "fingerprint": "0a426de31e3c879e99bc300ecd3a166485b24ec314f3346358f257c4f3cc7301",
-      "reviewed": "2026-12-30"
+      "fingerprint": "d993e69c003f5c6636a2afe3b811f8df57185d208b5837eb2cec28026ef59c03",
+      "reviewed": "2027-01-01"
     }
   }
 }

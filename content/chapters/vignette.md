@@ -1,17 +1,19 @@
-## Darken the edge without hiding the threat
+## Which light went out?
 
-A vignette typically changes brightness gradually with distance from a chosen image center. A broad gentle falloff can pull attention towards a face. A tighter animated falloff can suggest narrowing awareness during injury or a transition into a memory.
+Imagine a wall of identical lamps. With a vignette over the picture, the ones near the edge look dimmer even though they're putting out just as much light. Pick out the two circled lamps in the drawing. Change Feather and watch how much of the outer lamp's light makes it through.
 
-Place a small enemy near the corner and compare the scene with the effect enabled and disabled. A subtle change on a bright monitor can erase shadow detail on another display. Check wide screens too. A circular mask measured in uncorrected texture coordinates can stretch unexpectedly with aspect ratio.
+This kind of vignette belongs to the picture. Pan the camera until a lamp is in the middle and it looks bright again. A real pool of light painted onto the wall would stay in the same part of the room.
 
-## Compare one spot with itself
+## Give the centre some breathing room
 
-In the live temple choose Isolate. White passes all the light. Raise Feather to broaden the gray transition without moving its inner boundary. In the separate image comparison, put the divider near an upper corner and raise Strength. Sweep the divider back and forth over the same leaf or patch of sky. Then repeat near the sword. The difference between the two treatments grows towards the edge even though the scene lighting is identical.
+In the temple, choose Isolate. Imagine laying this black and white image over the scene. White lets all the light through. Grey lets some through. Black stops it.
 
-Follow the velvet folds in the illustration. The center stays bright enough to see the key and its teeth. As the cloth approaches the corners, its folds grow harder to distinguish. If raising the effect starts to erase details beside the key, the fade may be intruding too far into the part of the frame where attention is needed.
+Compare Tight transition and Soft transition. The white centre starts with the same clear radius in both. The wider feather gives the grey more room to turn black. Now switch back to the scene and follow the leaves near a corner. Turn Darkening down to zero and check the mask again.
 
-## Where is the center of attention?
+In the Effect lab you can slide the divider over the same patch of sky at two strengths. Compare the change there with the change near the sword.
 
-In a split-screen game, consider two players standing at the centers of their own views. A single vignette over the combined image places its brightest region on the seam between them. Giving each camera its own center lets the effect follow each composition independently.
+## When is it safe to darken the corners?
 
-A damage vignette can deliberately narrow the visible area for a short time. Try reducing its maximum strength first, then shortening how long it remains after a hit. Those changes answer different questions. One protects detail during the impact. The other determines how soon a player can scan the corners again.
+For a close view of the key you know where the player ought to look. In a fight I'd try a different test. Let the guard approach from the side just as a hit brings up a damage vignette. Can you tell which way to dodge?
+
+If the guard disappears at the instant of impact, ease off the darkening. If you can see the guard but it takes too long to scan the room again, try shortening the effect.

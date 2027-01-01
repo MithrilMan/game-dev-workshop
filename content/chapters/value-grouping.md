@@ -1,17 +1,17 @@
-## The snowfield test
+## What can you see with three greys?
 
-Imagine a snow level with hundreds of dark rocks, dark boot prints and one dark enemy. Squint until the textures disappear. If everything breaks into equally strong flecks, the enemy competes with the ground for attention even if its armor is bright red.
+Artists use the word value for how light or dark something looks. Imagine making a picture with a bag of tiles in just three shades of grey. You could scatter the dark ones among the light ones. Or you could put them side by side to make a bridge.
 
-Group distant rocks and shadows into a narrower range of midtones and reserve the deepest dark for moving threats. A grayscale thumbnail helps reveal the result. Take a second thumbnail inside the cave entrance. The useful arrangement may reverse when a bright enemy steps in front of a dark wall.
+Try taking the second picture apart, then put it back together slowly. When can you see through the arches? You have exactly the same collection of tiles at every step. What matters here is which ones touch.
 
-## Read the boundaries in the lab
+## Make the path brighter without touching it
 
-Open the Effect lab and set Bands high, then lower Bands one step at a time. Follow the outline of the sword and the opening between the columns. When two neighboring patches land in the same brightness interval, their shared edge vanishes from the simplified view. The shape that swallowed them tells you which larger mass they belong to.
+Choose Merged planes. The sky, the ridge and the ground are all the same grey. You can still follow the pale path. Now switch to Separate planes and look again at the curve nearest you. Does it seem brighter?
 
-At the lowest setting a small adjustment to brightness could push an entire wall across the cutoff. The result is a diagnostic sketch. It exaggerates some separations and hides others. Return to the full image and decide which lost edges actually carry information about a route or an object.
+Check the last number under the picture. The path is still at 210 on a scale from 0 to 255. The land around it has dropped from 128 to 37. It's the difference across the edge that makes the path stand out. Turn Path brightness down until it nearly disappears into the land. Can you still find the tower?
 
-## Keep texture inside a group
+## How much detail can the hillside take?
 
-Suppose the goal is a bright arch on the far side of a dark courtyard. A mason wants visible chips and mortar in the foreground. Give the chips a modest spread around the wall’s dark value. They can provide enough local variation to read as stone while the biggest brightness jump still belongs to the arch.
+Imagine painting little rocks along the way. If every rock is as bright as the path, they can break up its outline. Keep the rocks in a family of darker greys and you can still give them cracks and texture.
 
-As a thought experiment, swap the light stones from the arch with scattered stones across the courtyard. The image could keep exactly the same number of light and dark pixels. Its route would be much harder to follow. A brightness histogram counts values, but composition depends on which values touch.
+In the Effect lab, lower Bands until the courtyard breaks into a few big shapes. Look at which steps merge with the pedestal. This is a quick way to inspect an existing picture. Go back to the full view before deciding which edges the player actually needs.

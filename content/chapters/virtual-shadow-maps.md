@@ -1,17 +1,19 @@
-## Which parts of a shadow need a page?
+## Start on the sunny side of the gate
 
-A sun can cast shadows across a valley while the player studies the shadow of a railing at close range. Treating the shadow map as a large virtual address space lets the renderer populate small regions at the detail demanded by visible receivers. Unneeded portions need no equivalent full-resolution storage.
+Pick a spot of paving under your boot. To find out whether sunlight gets there, imagine looking towards it from the sun. If the gate is the first thing you see along that line, the stone is in shadow.
 
-In an engine with a cache visualization, stand still and watch it. Stable regions can reuse previous work. A moving tree or a light changing direction can force relevant pages to be drawn again. A small visual movement can have a large cost if the object’s bounds cover a wide area of shadow space.
+A shadow map records the distance to the first surface from the light's view. The piece of paving receiving the shadow is called the receiver. Its position tells the renderer which part of that map it needs to consult.
 
-## Start from a pixel on the pavement
+## Ask for a piece at a time
 
-A patch of paving receives a shadow from the railing. To test that patch, the renderer needs a location in the light’s view. The recorded depth there can tell it whether the railing sits between the paving and the light. Nearby paving samples can refer to neighboring locations inside the same shadow page.
+Imagine an enormous sheet of squared paper divided into small pages. In the drawing the gold footprint marks the area we want to look up. Slide it slowly across a join. Even a sliver crossing the line can add a whole page to the request.
 
-In the live grid, move Receiver position. Slate tiles have no stored answer. The study spends a fixed budget on nearby pages and draws a prescribed edge. In the diagram, the highlighted footprint instead determines how many pages are requested. A small motion within one tile may leave the set untouched. Crossing the edge of a page can require storage for another whole tile even if only a few of its samples are needed immediately. The diagram illustrates this granularity. It leaves out the several scales a large directional light may use to cover different distances.
+Now compare Four pages and Sixteen pages. Here you're setting how many pages can be kept around the receiver. Follow the stepped shadow as it continues into the extra pages. Slate means we have no answer for that region yet. It would be a mistake to treat all of it as shade.
 
-## Two reasons to draw another page
+The study uses a fixed curve for the shadow so you can see which pieces are available. It doesn't compute the depths from a light or run Unreal Engine's page allocator.
 
-Walk around the corner of a building while the sun and railing remain fixed. Newly visible paving may require a page the previous view never requested. Other parts of the street can still use their stored depths.
+## What changes when the gate opens?
 
-Now stop walking and let a flag wave above the street. A page may still be requested for exactly the same part of the ground, yet the moving flag has changed the depths seen from the light. That old page is no longer reliable. Compare the cache views with the camera moving and the flag moving separately.
+Walk around the corner with the sun and gate still. You might need more pages for the newly visible lane, but the previous frame's answer for the paving can still be good.
+
+Now stop walking and swing the gate open. You need the same piece of paving, but the iron that blocked the sunlight has moved. The saved depths there need updating. That's why I'd test a moving camera and a moving gate separately when looking for expensive shadow updates.

@@ -1,17 +1,17 @@
-## A gust map in three dimensions
+## Leave instructions in the air
 
-Imagine a grid of arrows suspended around an open window. Arrows near the opening point inwards and turn upwards around a hot radiator. A drifting particle samples nearby arrows and interpolates a direction at its exact position. Many particles now describe the same coherent gust.
+Imagine hanging a grid of tiny arrows across the doorway. Near the floor they point into the room. Beside the pillar they turn upwards. Each speck looks up the arrow where it is, moves a short distance and asks again.
 
-Decide whether each arrow represents a desired velocity or an acceleration. Setting velocity directly makes dust follow a bend promptly. Applying a force lets a heavy ember carry momentum beyond it. Move the field away from the window and the entire motion pattern moves with it.
+Move the gold marker across the drawing. The left panel picks out one instruction from the whole field on the right. Notice how little a single arrow tells you about where a speck will end up. That depends on the arrows it meets next.
 
-## Read a single arrow in context
+## What does an arrow mean?
 
-The amber arrow in the drawing describes a local tendency. A particle traveling to the left can pass through that location and continue left for a while, even when the arrow points right. If the arrow represents acceleration, the existing velocity has to change before the particle turns around.
+If an arrow tells you which velocity to use, a speck can turn as soon as it reaches the corner. If it tells you how to change velocity, the speck may carry on past the corner while it turns. That second meaning is acceleration, the one labelled in the drawing.
 
-Now trace a route through neighboring arrows. A location between two samples can blend their components. Equal arrows pointing in opposite directions can cancel at the midpoint. That quiet patch is easy to miss if the editor displays every direction as a normalized arrow of identical length.
+The live example uses the first meaning. Follow the six tracks from the left in Clockwise bias, then try Reverse swirl. Halfway between those settings the swirl vanishes. Why do the specks still cross the room? A steady current runs through the whole field.
 
-## Fit a vortex into a doorway
+## What if a speck falls between arrows?
 
-Suppose dust should curl around the two sides of an opening and drift together down a hall. If a single grid cell spans the opening, it has little room to describe both turns. Adding more dust simply displays the same under-resolved motion more clearly.
+The example blends the four surrounding velocities, giving more influence to nearer samples. Two equally strong arrows pointing in opposite directions can cancel halfway between them.
 
-Inspect a handful of test particles first. Send them in from different sides at the same speed. Compare the radius of each turn and the part of the hallway where the particles merge. A smaller field concentrated around the doorway can describe the detail efficiently, while a broad wind elsewhere can carry the particles through the rest of the level.
+Change Grid columns while following a track near the middle. If you only have a few arrows across a doorway, there's little room to describe a tight turn. Before adding another thousand specks I'd check whether six can already make it around the pillar. The tracks here follow a prescribed flow. They don't calculate how air collides with a wall.

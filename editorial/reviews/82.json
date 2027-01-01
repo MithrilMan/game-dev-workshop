@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Column 5 now matches the gold marker in the height diagram. The flag uses eight preview columns from 903 vertices, with signed depth offsets and a single selected row. The chapter makes the lookup difference explicit.",
+      "reason": "A row of flags becomes a table of poses. A reordered mesh illustrates why a point needs a stable address.",
       "version": 1,
-      "fingerprint": "492400156f10c92558cdd62865816c595921c6257245b52ce125df4f9391926c",
-      "reviewed": "2026-12-29"
+      "fingerprint": "962de09727f822d80039e2ddc25a7934134daa6d8aa639d5f5556d8bbef6bfaf",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The row outline selects the first, seventh and last frames in the inspected views. A brighter fifth texel corresponds to a higher gold marker. The chart keeps all nine vertices in texture column order.",
+      "reason": "Column five remained gold through all rows. Its bright square aligned with the raised point in the plot.",
       "version": 2,
       "fingerprint": "73c51090497ae41111a3e8189c263accd1c0f6102bb8f094abd9a1072a42b636",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The eight frame stops select different rows of height samples. On frame 5 the dim highlighted texel and its low vertex are readable together at phone width.",
+      "reason": "Scrubbing frames moved the row band from the top to the bottom. Scale zero flattened the flag.",
       "version": 1,
       "fingerprint": "942d5be16bf165046c1bef2fb541c8bc636c818f499a303db46e81bdfa051042",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "SideFX’s VAT 3.0 node documentation separates stable-topology soft deformation from rigid and remeshed exports. Its Unity tutorial shows shader playback. The eight-column preview is specific to this flag.",
+      "reason": "SideFX distinguishes stable soft topology from rigid and remeshed exports and describes shader playback.",
       "version": 1,
-      "fingerprint": "f54a582687c3e01ef3e81b4b2bbc59dd5c76c89e331e087ceb9235abe1cc854b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "6f0303ad0f7a5252ec9aad1d239abfb739b332972ffba9e1dd5b0c7590831e62",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Three changing cloth silhouettes retain a visible triangle mesh over a texel grid. The strip is a schematic.",
+      "reason": "The same free corner appears in successive poses over the recorded texture.",
       "version": 1,
-      "fingerprint": "4d19b674c22d7e006dfcee1062524fce6898cb60013fa7f1c9cf97b36bd59cb0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8bdb1d91509202133b4f16a37e68cc20deadc9e0d8f1dbc3a75752b1e24d74f8",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Scrubbing rows 0 to 11 moved the selected white vertex on the flag and the marker in the table. At zero scale the table still advanced while the flag stayed flat. Both shaders fetch the same baked offsets, with no cloth simulation.",
+      "reason": "The flag fetches offsets for 903 points across twelve rows. Eight midline samples in the preview share that texture.",
       "version": 2,
       "fingerprint": "67f410e15d9352e30853d9f0b6e1c761e5dde9edc79264adc26033dcd13129be",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Rows 1 and 6 moved the white flag point and kept its table marker in the same column. The eight-column preview and vertex lookup question distinguish a recorded offset from simulated cloth.",
+      "reason": "Rows one and six moved the white point on the fold while keeping the marked seam column.",
       "version": 1,
-      "fingerprint": "89b30a432de59238a5c315832e8fd4570b768fae798165d6f6d6c47387217890",
-      "reviewed": "2026-12-29"
+      "fingerprint": "f41041b649e39af9348c05ec97e2c005a6285d85e6e67b40d19060e0559025fb",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The frame selector and readout identify row six and distinguish eight illustrated lookups from 903 total vertices. Keyboard at 320 and 1440 px · Frame 0 to 11, Motion scale 0% to 100%.",
+      "reason": "Checked the mobile seam preview, enlarged height table, keyboard, offline settings and still fallback.",
       "version": 1,
-      "fingerprint": "db65eb84fe576b031e6f04009f19e5ff7278ae37d74e27bb16c8919362b57df2",
-      "reviewed": "2026-12-30"
+      "fingerprint": "31677e2849cb2be034fe67672a37558b1cea644684e8608d12df550adf44c482",
+      "reviewed": "2027-01-01"
     }
   }
 }

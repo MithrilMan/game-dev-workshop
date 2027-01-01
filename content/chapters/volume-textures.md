@@ -1,17 +1,17 @@
-## A cloud you can slice from any direction
+## Cut another slice
 
-A two-dimensional texture answers a lookup across a sheet. A volume texture adds a third coordinate, so samples can describe density inside a cloud or temperature inside a simulation. Sweep a plane through the volume and each slice reveals a different cross section of the same structure.
+Imagine a loaf with a pocket of air inside. One slice shows a little hole. The next shows a larger one. Lay the slices back in order and you can start to picture the shape of the pocket.
 
-A ray through the cloud can sample many such points and accumulate their contributions. Doubling resolution on all three axes multiplies the number of stored voxels by eight. Sparse storage, smaller volumes and repeated detail patterns can reserve memory for regions worth looking inside.
+Move the coloured plane in the drawing. The enlarged section grows and shrinks as you pass through the same object. A small patch on one slice takes on a different meaning once you've seen its neighbours.
 
-## A single slice can be misleading
+## Put a number at every address
 
-Move Slice through the six layers in the drawing. The turquoise cross section grows and then shrinks. One small patch could represent the tip of a large rounded cloud or the whole of a small wisp. The adjacent layers reveal which interpretation fits. The third texture coordinate lets the renderer ask for any of those locations.
+An ordinary texture gives you a grid of samples. Stack grids in depth and each little volume element is called a voxel. The live example stores one density value at each of 32 positions across, 32 up and 32 deep. That's 32,768 values in the cube.
 
-Consider a point halfway between two slices. One has a dense patch at that horizontal location, while the other contains clear air there. Linear interpolation along depth can return an intermediate density. In a 3D texture the renderer can also blend across neighboring positions within each slice. The live study places its plane at the center of each of 32 layers. Stepping Slice index lets you compare those stored sections directly. It skips the spaces between layers where you would see the depth interpolation.
+Compare First layer with Last layer at the same threshold. Where has the bright patch gone? Scrub Slice index slowly through the middle and look for the two lobes. Now hold the plane still and raise Density threshold. The outline picks out places near the chosen density. It can disappear even though you haven't moved the plane.
 
-## A stack of pictures or a volume?
+## What lies between the slices?
 
-A texture array can hold a collection of separate images. Switching between character portraits in such an array should never mix one face into the next. In a volume the continuity between layers is often the whole point. A camera moving through fog should pass smoothly between stored cross sections.
+Imagine the same spot in two adjacent layers holds dense fog in one and clear air in the other. Halfway between them you could blend the two values. That's useful when the camera travels smoothly through the cloud. The slider here stops at the centre of each stored layer so you can examine it directly.
 
-Try sampling a sharply bounded sphere of density at a low resolution. Filtering can smooth the transition between voxels but it cannot restore a small cavity that was absent from every stored sample. A few finer samples at the boundary may matter more than extra detail deep inside the sphere.
+To see the whole cloud from outside you'd need another step. A renderer can follow a ray from the eye, asking for density at many points and combining their effects on the light. The texture gives it somewhere to look up the answers.

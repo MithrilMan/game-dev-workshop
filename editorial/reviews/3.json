@@ -4,52 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The snowfield example predicts which dark shapes join when seen small. The Bands test now points to the separate effect lab, so its brightness thresholds cannot be mistaken for a control in the trail scene.",
+      "reason": "The unchanged path and a bridge made from three greys turn grouping into a decision about which tones touch.",
       "version": 1,
-      "fingerprint": "1ea27e5d8669089445c3027cee2ad151bd932a1c5f9dc04e88d3a02b9bcdb4ef",
-      "reviewed": "2026-12-29"
+      "fingerprint": "79e1a6a35fe410ce4cc3e9ea44006a8c3e4912ab6033b77b31ea9c323306eefc",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "With two bands the pedestal merges into the brightest steps. Restoring nine recovers midtones without changing the source view.",
+      "reason": "At two bands the courtyard lost steps within the white pedestal mass. Nine separated intermediate tones. Reversed the tile control.",
       "version": 1,
-      "fingerprint": "8532509c26dadf122e2933bd6e942c03a34eae91f58a541841464e2afd11c919",
-      "reviewed": "2026-12-27"
+      "fingerprint": "90594feb72b819bf4557ae3c681703528b6b43071b699983420f09fc002e5b6b",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Riot explains how the relative importance of cues affects emphasis. The source set still pairs that point with the Valve value exercise. The snowfield is a local example.",
+      "reason": "Valve covers value structure and Riot explains prioritising visual cues. The bridge is a local composition.",
       "version": 1,
-      "fingerprint": "f11c12d32925c6ecefd8aa19709f6c7b4b72c2490939f976b838cfb480740b65",
-      "reviewed": "2026-12-30"
+      "fingerprint": "f629cd08e849555eb7b82fddb71ac647dc74b39787dad1d8def7fda2dfc21bef",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "At 320 px the scout, fortress and mountains read as distinct depth groups without any help from hue.",
+      "reason": "The traveller reads against a lighter patch between the tree and distant bridge.",
       "version": 1,
-      "fingerprint": "c6e015a939b3180bc220eadaebd9ea1c63c510db083ec9394af45f87dd75313f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f4d19afb568a4359c50635b305d53535cdba48832aae549203a2534be5e95f48",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Zero separation sets all three planes to gray 128. The path can still stand out or nearly disappear against the foreground. At full separation the ridge and tower return without moving. Values are assigned.",
+      "reason": "The unlit planes agree at 128 when merged. Separating them restored the roof, ridge and trees at fixed positions.",
       "version": 2,
       "fingerprint": "c65196dffd073cdbcdeb2db8374052855bd68477689a2ef9ef390be978068773",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At zero separation only the trail, disk and window are legible. The same trail becomes an organized route between trees and ridges when the planes separate.",
+      "reason": "The path stayed at 210. Land dropped from 128 to 37 and the winding edge gained contrast without widening.",
       "version": 1,
-      "fingerprint": "2854748055d37e32a62d6976edddbb724462d78d98fd83ad724a772d914682f4",
-      "reviewed": "2026-12-29"
+      "fingerprint": "811c655822d77ff7f0ce9766c75ea4898deafd838013dc80ef8ab8d7f6e3f9c7",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The four named gray values distinguish the changing horizon planes from the fixed winding path. Keyboard at 320 and 1440 px · Plane separation 0% to 100%, Path brightness 0% to 100%.",
+      "reason": "Checked phone silhouette, labelled numbers, enlarged tile art, keyboard, offline links and the WebGL fallback.",
       "version": 1,
-      "fingerprint": "2254c7b76134ad166f139546e64a8ca553c46ccf6129055201b209e0ff2c7db1",
-      "reviewed": "2026-12-30"
+      "fingerprint": "bae59975d5ed861dd2b657174a0a62d02e9dc98b9b0f595b9b80b93ba4ef20a6",
+      "reviewed": "2027-01-01"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "Reversing the swaps resolved noise into arches, mountains and a tower, with every light, mid and dark tile conserved.",
+      "version": 2,
+      "fingerprint": "83c8450c8cf918d732a8aba05542297613ffdb76c4fae93c79decb0917e85a0e",
+      "reviewed": "2027-01-01"
     }
   }
 }

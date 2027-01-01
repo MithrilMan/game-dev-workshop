@@ -1030,6 +1030,29 @@ export const camera: Plates = {
     (p) => Math.round(p * 4) + ' px',
     50,
   ),
+  229: pic(
+    'Equal lights',
+    'Through the vignette',
+    'The lamps start equally bright. Compare the two circled ones. The centre always passes all the light. Widen the fade and watch how much reaches you from the lamp near the edge. Numbers give the fraction passed at each lamp centre.',
+    (masked, p) => {
+      const gain = (x: number, y: number) => {
+        if (!masked) return 1
+        const distance = Math.hypot((x - 6) / 6, (y - 3) / 3) / Math.SQRT2
+        const t = Math.max(0, Math.min(1, (distance - 0.2) / (0.05 + p * 0.95)))
+        return 1 - t * t * (3 - 2 * t)
+      }
+      return (
+        rect(10, 4, 220, 104, '#050508', 6) +
+        grid(13, 7, (x, y) => dot(24 + x * 16, 14 + y * 14, 5, color(gain(x, y)))) +
+        dot(120, 56, 7.5, C, 1.6) + dot(200, 56, 7.5, O, 1.6) +
+        text(60, 128, 'Centre 100%', C, 13) +
+        text(177, 128, 'Outer ' + Math.round(gain(11, 3) * 100) + '%', O, 13)
+      )
+    },
+    'Feather',
+    (p) => (0.05 + p * 0.95).toFixed(2),
+    75,
+  ),
   230: pic(
     'Before the pan',
     'After the pan',

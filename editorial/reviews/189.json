@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The six-layer Slice illustration is distinguished from the 32-layer Slice index control. Layer-center sampling explains why the live plane cannot show intermediate filtering in depth.",
+      "reason": "A small cloud section and a pocket in bread lead to adjacent layers, density and sampling a full ray.",
       "version": 1,
-      "fingerprint": "2edacf6b29878c3b8c2852804f81d09e9385d70648592bc064c7ac9dba4cc579",
-      "reviewed": "2026-12-29"
+      "fingerprint": "cf61620a4d2b0348ddacd9695732e08f8e34572ed6221c1de4a2c5441400c36b",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The selected violet plane moves from bottom to top. Its cyan area expands at intermediate slices before returning to a smaller cap, matching the enlarged cross-section.",
+      "reason": "The violet slice moved through six depths. Middle slices had larger cyan sections than the end caps.",
       "version": 2,
       "fingerprint": "dab381b478b6c11b7d5fc166ef5d17b5d7f9656224af847f91b529d56adff1ef",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The six slice stops move a single plane through the stack. The large preview grows then contracts, showing discrete depth selection instead of a uniform change in object size.",
+      "reason": "Raising threshold at layer 31 removed the contour without moving the plane. Lowering it expanded the visible patch.",
       "version": 1,
       "fingerprint": "2b78ba59011ce2fada1c37e088b46a75e69f5a0bf6997bf5f5a99235ad69ff3c",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity’s 3D Textures manual describes the third dimension and density uses. Epic’s cloud documentation treats tracing separately. The live shader places its coordinate at a layer center.",
+      "reason": "Unity documents 3D texture density. Epic describes tracing separately from storing a field.",
       "version": 1,
-      "fingerprint": "b93ec5c7c7a510d625c2a1979c070b855e50a6f29e25cfc052024fd7e4b5b7ac",
-      "reviewed": "2026-12-29"
+      "fingerprint": "692897edd1e6dc045bde4b9ab1e7660f263565a023f033a2c2f48e7a2ca8d141",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The transparent cube, inner plane and separate density slice make the third coordinate legible. The inset is an illustrative section, not measured data.",
+      "reason": "A cloud inside a cube and the neighbouring slice illustrate the distinction between volume and section.",
       "version": 1,
-      "fingerprint": "19baea6eca8280009cddd291b5e7bb79a4a67d99c3159f8ed80bf64a40f8843d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "39749fcd237dfedb8421e0f9ede7ad7b056921036173a7c99f3a2b398ed1a4ac",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The default section outlines both lobes. Layer zero and 31 leave faint patches on opposite sides of the cube. Lowering threshold expands the contour and raising it removes the line. The view samples one layer at a time.",
+      "reason": "The 32 cubed texture stores 32768 scalar values. The shader samples centres of layers and colours a density threshold.",
       "version": 2,
       "fingerprint": "982d064849990b3d4ed6387b6d8ddb9fc098ed16bd7213188c1d9c900dc29a0e",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At fixed 30% threshold the outlined density patch moves down and right between layers 0 and 31. The in-box plane and enlarged view show the same section at each depth.",
+      "reason": "At constant threshold the bright region moved down and right from the first layer to the last. The outline followed in the enlarged view.",
       "version": 1,
-      "fingerprint": "f3ed6267e45ef13dd6fc0fb97b090d908bb11d80f77bf3afaa7097e67ef2eedd",
-      "reviewed": "2026-12-29"
+      "fingerprint": "6491c830b2eb55ec2a8f66c77b2498928131a66568ba3542e9eb48469165bba8",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The output identifies index 31 as the last of 32 slices and gives the full 32,768 voxel count. Keyboard at 320 and 1440 px · Slice index 0 / 31 to 31 / 31, Density threshold 5% to 95%.",
+      "reason": "Checked phone sections, expanded layers, keyboard, offline saved settings and illustrated fallback.",
       "version": 1,
-      "fingerprint": "50a191c19f6ac3afc0778b258c4a6c4e2200b7a2ef92a52c082f28b30f83073d",
-      "reviewed": "2026-12-30"
+      "fingerprint": "718ff92349093c11ac42ba208beffbca1f24f797f6297aa129b0fbbc664b164d",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -1,17 +1,19 @@
-## Count through the gap
+## Keep counting for the drummer
 
-Play the strings alone. Count “one, two, three, four” with the stronger pluck on one. Return to the full mix and keep counting when the drum disappears. At the default setting the drum sits out the first two beats of bar two. It comes back at 3 seconds, on beat three.
+Select Strings and play the passage. Count “one, two, three, four” with the stronger pluck on one. Each group of four beats is a bar. At 120 beats per minute a bar takes two seconds.
 
-In A you hear a lighter stroke there. The deep hit waits until 4 seconds and lands with the next strong pluck. The drum loop has been running at zero gain, so opening the fader reveals the part of the pattern that belongs under the strings at that moment.
+Now play the full mix. A separately controllable musical part like the drum track is often called a stem. Picture the stems stacked vertically above one another, all following the same moving point in the music. You can turn one down to silence and let the others carry on.
 
-## Same entrance, different place in the phrase
+## Same entrance, different stroke
 
-Try B. The drum returns at exactly the same instant, but its first sound is now the deep hit. Restarting the loop put the drum’s one on the strings’ three. Its next deep hit also lands two beats away from the strong pluck. Both parts still run at 120 beats per minute. The offset persists because they disagree about where the bar starts.
+In A the drum sits out the first two beats of the second bar. Keep counting with the strings. When the drum comes back at three seconds, which stroke of its pattern should you hear?
 
-That shift can work as a deliberate rhythmic surprise. To keep the original accents, keep the stem running silently or start it at the matching offset in its loop. For a two-second repeating drum pattern, a return at 3 seconds needs the material one second into the recording.
+Follow score lets the drum run silently through the gap. You're already on beat three, so you get the lighter third stroke. The deep hit arrives at four seconds with the next strong pluck.
 
-## Separate when from what
+Try B. Restart drum brings the drum back at exactly the same time but opens with its deep hit. The drummer's one now lands on the strings’ three. Neither player has changed speed. Listen to the next bar and decide which version you'd prefer for the chase.
 
-Music trigger quantization chooses an eligible moment to start. Vertical layering decides which parts of the arrangement contribute to the mix. Here both entrances are already on a beat. You can still hear a difference because the two versions expose different material on that beat.
+## Can you make the two versions sound the same?
 
-Set the gap to four beats. Both approaches now reveal the first hit at 4 seconds. The drum pattern repeats every bar, so an entire bar of silence hides the restart. A four-bar melody could still be on the wrong phrase. Try a one-beat gap to expose the difference again, then solo the strings to check that the underlying part never moved.
+Give the drum four silent beats. A whole bar has passed, so the first stroke happens to be the one you need anyway. Shorten the gap to one beat and compare again. A melody that takes four bars to repeat could still be in the wrong place after a one-bar break.
+
+If you also want to choose when the chase music may enter, look at Music Trigger Quantization. Here the entrance is already on a beat. The question is which part of the recording belongs there.

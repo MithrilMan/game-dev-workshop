@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The needle example distinguishes material evaluation from geometric coverage. The moving band explicitly simulates local rates by resampling an image.",
+      "reason": "A number plate and clear sky explain sharing one shading answer and why a driver might also need fine mirrors.",
       "version": 1,
-      "fingerprint": "3537ea299c527ce8d55f387e4e395293818e741b5a7ff114824c838274bc3ed1",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ed73e65448bdbceb21de2dc88b001b60f69a68e79b4234db4cde992f7d5c9142",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The same 200 pixels are served by 80 evaluations when the central full-rate strip is narrow and 200 when it spans the output. Larger peripheral blocks explain the saving.",
+      "reason": "Widening the cyan band raised the count from 80 to 200 evaluations over the same 200 places.",
       "version": 2,
       "fingerprint": "b46252c2d2a4c7ae990bf979cd1baf8729d993586ec0131a6534b3709a0681da",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Microsoft’s VRS overview and Direct3D 12 sample explain sharing a shading result over a group of pixels and varying work within an image.",
+      "reason": "Microsoft describes coarse shading, rate images and per-primitive coverage. The demo has no hardware rate control.",
       "version": 1,
-      "fingerprint": "3f0a0a576fdd7bb5cc15baee70348ba49c5b96f7c752fbb4ae443e746eafdd8d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d6765f6934796429f1e9e5c55bfd3a4dff1d48f14f145610927b77a7a3f6945f",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The central car remains fine against both coarse margins. The caption identifies the exaggerated shading footprint. Checked at 320 px on the ImageGen study.",
+      "reason": "The car stripe and nearby road offer detail at different scales.",
       "version": 1,
-      "fingerprint": "3a8d54a3dc454fd10c8475b032e6f630546d8aa4710489e7d185ae5c37564f8e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "490afa869148b9ff9488daa06a0eb65fd8d66c77659f6968055e4c3c2c91d20a",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Widening the center replaces each gray evaluation with four cyan evaluations. The display remains 200 pixels across all rate allocations.",
+      "reason": "Reversing focus moved the fine strip across the road. Spacing one removed the coarse contrast.",
       "version": 1,
       "fingerprint": "e0f1febd565b182ac45366ae7855948ce26ed087d699973a51795e46ab8891c5",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Outside the cyan bars, spacing one shows much finer road detail than spacing six. Moving the focus to either end leaves a sharp roadside strip while the car stays centered and coarse. The shader samples a finished image.",
+      "reason": "The shader shares a procedural colour at a block centre outside a fixed-width strip. It cannot establish hardware cost.",
       "version": 2,
       "fingerprint": "924c1d5d6752ab76c3dbf4c1644d5ea2c2265a2b8162fc9c6bcd9a45cde1e9d7",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Moving the detail band left makes the plate blocky but restores sharp roadside stripes inside the band. The output remains fixed and no hardware shading-rate mode is requested.",
+      "reason": "At spacing five moving the band to the verge broke the plate into blocks with the car in the same position.",
       "version": 1,
-      "fingerprint": "e1ec3e342cf793a442b58899d218ad8b197446ff6e297d99484d6e13deb62a10",
-      "reviewed": "2026-12-29"
+      "fingerprint": "2fb54d56f1dab32b5b4a5f885f864ba2243fe6ce50bf46069d87d6d0100dac7a",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The band moves away from the plate. The text distinguishes full detail inside from fivefold coarser spacing outside. Keyboard at 320 and 1440 px · Peripheral rate 1 to 6, Focus position 0% to 100%.",
+      "reason": "Checked narrow cyan lines, keyboard focus, enlarged cells, offline Studio and still illustration.",
       "version": 1,
-      "fingerprint": "69539d290c001b306f36c1e0c7e42b92c4705aa4621668cfa00de945d111a6d8",
-      "reviewed": "2026-12-30"
+      "fingerprint": "41158679d1c3eeed591fde2bff9e3f3651379ecba60fd880281553d6eacf0418",
+      "reviewed": "2027-01-01"
     }
   }
 }

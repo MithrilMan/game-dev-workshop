@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Top weight and the white midpoint predict a half-strength sample. Flipping a diagonal then shows why a painted track can change under simplification.",
+      "reason": "A moss brush that misses the rock leads to interpolation and the changed centre of a square after flipping a diagonal.",
       "version": 1,
-      "fingerprint": "675a54ba01d471ba9069904d8e5d0b2599f5feb04464fec1c6fae941cc538a30",
-      "reviewed": "2026-12-29"
+      "fingerprint": "88543c807ea7fa689345046d6e36a2263f99ec207a684ef8a8a6f98589cc11c6",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "With both lower vertices at zero, the ring halfway down reads 38% for a 76% top vertex and 50% for a fully painted top. The vertex view and interpolated face distinguish the stored and derived values.",
+      "reason": "With the lower weights zero, the midpoint rose from zero to half when the top went from zero to one.",
       "version": 2,
       "fingerprint": "3754c50c0a41efa21d1493f02affae4ddd09895be2cbdfe2c3c88944fd72d3f1",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At 50% top weight the phone view shows 25.0% at the ring. Home and End take that sample from zero to half strength, isolating interpolation on a single triangle.",
+      "reason": "Widening the brush increased the count from three to 166 on the dense grid.",
       "version": 1,
       "fingerprint": "f635d8dce9496e4bf411efaffa60bd4b6b4cb22e00596f6a3932147ff091298b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Mesh Paint Mode documents vertex colors and texture weights. Layered Materials and Landscape Layer Weights explain how the sampled values control a mix. The diagonal flip is a geometric example.",
+      "reason": "Epic covers vertex colour painting and material weights. The diagonal flip is an interpolation example.",
       "version": 1,
-      "fingerprint": "20d492ba99cb98e45a318d3792be43189344e32943658a9d9cd1105075ca9eee",
-      "reviewed": "2026-12-29"
+      "fingerprint": "f2441fb7fc9de31ea08fe6a4be0353139d3258b8d0e740ae12b466a72ab8d24d",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "A bright shared corner and its connecting edges remain distinct at phone width. The green falloff visualizes influence qualitatively.",
+      "reason": "The bright patch spreads from the point across adjoining rock triangles.",
       "version": 1,
-      "fingerprint": "a45a2ae90166049be85f73b1ee8e39a1a4752e55bc3ebe65d043679ce76cb724",
-      "reviewed": "2026-12-27"
+      "fingerprint": "38c7c5a0a7b26f560e85f19060c3fc890306d288427cf7b013fc86191d7dd107",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At minimum radius the gold circle misses all nine vertices of a 2 division grid and hits three on the dense grid. A larger brush paints more samples. The straight triangle edges expose vertex interpolation.",
+      "reason": "Only the vertices store green. The visible triangular transition extends beyond the sampled dots.",
       "version": 2,
       "fingerprint": "23e721580faf69ab37745dcd98aa3a2268824963c74d3b16da56d55ef30952e8",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At minimum brush size the off-center ring covered 0 of 9 then 3 of 375 dots. Green spread across adjacent triangles only in the dense grid, matching the question about where color is stored.",
+      "reason": "The minimum brush missed all nine coarse vertices and caught three of 375 on the dense grid without moving.",
       "version": 1,
-      "fingerprint": "744d26b47d1f576fc2990f21d9620d4729bf5d70b97353244cc1300575bb2851",
-      "reviewed": "2026-12-29"
+      "fingerprint": "bc44f69bfa0fda8f33f8aa568c049147dc4d29c34b3450fb644c04d7ab8d207c",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "With the same minimum brush the dense grid reports three painted vertices among 375. The note explains a miss on a coarse grid. Keyboard at 320 and 1440 px · Grid divisions 2 to 24, Brush radius 0% to 100%.",
+      "reason": "Checked magnified midpoint, phone circle, keyboard radius, offline state and illustrated fallback.",
       "version": 1,
-      "fingerprint": "30f74b1c2cea65c6197dda92833300aa4964bd4509f8817e7f1ce07c81580aa5",
-      "reviewed": "2026-12-30"
+      "fingerprint": "0b8c7a285e94baf6d51eb56efc21244c584896f030ab28a923f641dfa8a47624",
+      "reviewed": "2027-01-01"
     }
   }
 }

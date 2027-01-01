@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The diagram counts pages touched by a footprint while the live model allocates a fixed budget. The railing and flag distinguish a new request from invalidation.",
+      "reason": "Paving behind a gate separates requests for new ground from existing pages made stale by a swinging gate.",
       "version": 1,
-      "fingerprint": "d7c6cc38feb06a9c46a02f9eb912bb91afa6e6f73941bf22704483908ac07ba3",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1aa9a5373a4c50c163722fcde506c3762bf5dd477591748aacdb3106a4c0fbfc",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The footprint highlights intersected pages in a 50-page grid. It touches six at either end and nine at the default, making the illustrated allocation depend on page boundaries.",
+      "reason": "The footprint requested six of fifty pages at either end and nine at the initial position.",
       "version": 2,
       "fingerprint": "5e55007e5b1c4dbc87b22031927205cd62ea2f63d28f895725765c610e29015f",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Sliding the same footprint across page boundaries makes the page count rise and fall. The example explicitly excludes reuse and additional filter requests.",
+      "reason": "At a five-page limit the selected region followed the receiver between edges. Missing regions stayed slate.",
       "version": 1,
       "fingerprint": "18ba681c20c522352da15eec09ee500c86ee3d44107c140ed6286a2f93961486",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Virtual Shadow Maps page describes sparse page allocation, cache reuse and invalidation from moving lights or geometry. Checked Movable Light Mobility for the separate conventional shadow bias controls.",
+      "reason": "Epic describes virtual page demand, caching and moving geometry. Its movable light reference covers conventional controls.",
       "version": 1,
-      "fingerprint": "54cf3b4b0bf2f0811a8da2edd3b8ae19f9f6c8ae05278bdc776821917be811a9",
-      "reviewed": "2026-12-30"
+      "fingerprint": "f33cf56a8f75ec8d4629b74f7414c6512a3d21cb93658f02c84b80cd386c580b",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Readable repeated spike shadows cross outlined tiles. The caption identifies this as a receiver analogy, not a literal projection of shadow pages. Checked at 320 px on the ImageGen study.",
+      "reason": "The intricate railing casts fine curls onto the visible pavement.",
       "version": 1,
-      "fingerprint": "a59bcfb703d00dafc79954516b856a0995229f6373129a227fb299c7fd474109",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e4907a1fbfede4b465f16b1dcbbecb8beffcbc983da5045edfedd1db74af4231",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "One page exposes a small portion of the grid. Sixteen show the full stepped shadow. Moving the receiver shifts the resident region while the edge remains fixed where pages overlap. The boundary comes from a curve.",
+      "reason": "Nearest columns carry a prescribed lit and occluded curve. The test allocates no engine depth pages.",
       "version": 2,
       "fingerprint": "2f09ec3edf81af18999d144cf26ebbb8d945ef526070c79b47bfeb62f545bd27",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At the same gold receiver, four pages reveal a central fragment of the edge. Sixteen expose its continuation across the grid. Blank slate tiles represent missing pages.",
+      "reason": "With the receiver at 54 the four selected pages revealed one portion of the stepped edge. Sixteen exposed the entire wave.",
       "version": 1,
-      "fingerprint": "cfe9232bc8f11ae8c71ee10059489bcc3a8b68202717ae3ca4b0eaa22335154a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0c62612f91ad270aa9bb08b44db7739dc76a090a1df7c8cfaf90fe79794fe760",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The dense allocation reports all 16 shadow pages and names lit and occluded regions independently of the page count. Keyboard at 320 and 1440 px · Page budget 1 to 16, Receiver position 0% to 100%.",
+      "reason": "Checked phone pattern, magnified counts, keyboard position, offline state and non-WebGL view.",
       "version": 1,
-      "fingerprint": "c92a65fa363df785ffc2b1605388e2883be5c6c3fd2e4e2ca414d60dfece15d1",
-      "reviewed": "2026-12-30"
+      "fingerprint": "9fddaa9bf1335cce90b69d4f3257da99c3fe0d7f1b4f6579582d5780cd6b300f",
+      "reviewed": "2027-01-01"
     }
   }
 }

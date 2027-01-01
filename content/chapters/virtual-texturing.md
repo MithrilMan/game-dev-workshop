@@ -1,17 +1,17 @@
-## A huge map viewed through a small window
+## Give each piece an address
 
-From a rooftop you need a small, detailed patch of concrete near your feet and broad, blurry regions of the distant city. A virtual texture divides each resolution level into pages. A lookup translates the requested region to a slot in a smaller pool of resident data.
+Imagine a map so big you can unfold only four squares of it on your desk. You'd want a list telling you which square is in each spot on the desk. In a virtual texture that list is called the page table. The desk is a small store of available pages, often called a cache.
 
-Turn abruptly and some high-resolution pages may still be traveling from storage. A coarser resident page can cover the gap until detail arrives. If the pool cannot hold the working set, pages repeatedly evict one another and the same patches keep sharpening and softening.
+In the drawing, choose one of the highlighted squares. Find its number in the smaller group. Move the request and see which new numbers take over the same four places.
 
-## Follow one lookup into the cache
+## Follow page 10
 
-Pick one of the highlighted squares in the diagram. Its location on the large image gives the page address and the sample’s position inside that page. The page table supplies a slot in the smaller physical cache. Combining the slot with the position inside the page tells the renderer exactly where to read.
+Choose One page. The gold border covers four pieces of the large image. Look for number 10 at the top left of that window and find it again in the slots on the right. Try Four pages. Which numbers have appeared alongside it?
 
-The neighboring slot may contain a piece of a distant mountain. Ordinary texture filtering near the page edge could accidentally mix that mountain into the pavement. A border containing texels from the page’s actual virtual neighbors lets local filtering continue across the join. Those borders take up space in the cache too.
+Imagine sampling a point a quarter of the way across page 10. The table tells you which slot to use. You still need that quarter-page distance to find the point inside the slot. The piece beside it in memory could belong to the other side of the island.
 
-## A second trip down the street
+## What do you see while you wait?
 
-Follow the same route twice, then stop in front of one shop sign. If the letters become sharp and stay sharp on the return trip, the first blur may have come from waiting for the right pages. If the letters keep softening and recovering even while nearby signs alternate in sharpness, investigate the pool occupancy.
+The study leaves a flat colour wherever a requested piece is missing. In a game you can keep a coarser version of the map available and show that until finer detail arrives. Each resolution can have its own set of pages.
 
-The same address scheme can serve pages arriving from disk or pages rendered from scene materials on demand. In the first case, storage and transfer matter. In the second, producing a missing page can itself consume rendering time. Inspect the source of the pages before deciding which budget needs attention.
+Turn quickly towards the beach, wait for the sand to sharpen, then look back at the road. If the stones keep losing detail each time you turn, check whether both views fit in the pool together. This example lets you change the pool directly. It doesn't time a transfer or choose which pages to throw out as you walk.
