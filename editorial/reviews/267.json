@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Six input pixels become twelve output pixels at the stated scale. The car cells show a separate subpixel offset and explicitly distinguish their average from Intel reconstruction.",
+      "reason": "A thin fence leads from a missed sample to a change in position, motion units and the need to reset history on a cut.",
       "version": 1,
-      "fingerprint": "067ac7ad924abdd8f166cba27e07359cb93a4ccc9454b513b1c2483cee7c3ea6",
-      "reviewed": "2026-12-29"
+      "fingerprint": "de72161eb1bf766646ba85662b963765135e259707ffcf574ad7704267ce03e6",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Empty rings and offset samples sit over the same thin slats. The green marks reveal seven new hits at the default and five at the far offset before reconstruction.",
+      "reason": "The earlier gold rings stayed on the fence. Full jitter added five new hits and zero offset gave none.",
       "version": 2,
       "fingerprint": "c8f2a926fecaee35e7688669ca0ee5d59e9cfdc68ec657bff0321f81968ac686",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Intel’s XeSS-SR developer guide explains jitter, history warping and motion inputs. Epic’s upscaling overview supplies the distinction between internal and output resolution.",
+      "reason": "Intel specifies subpixel projection jitter and motion conventions. Epic describes internal and display resolution.",
       "version": 1,
-      "fingerprint": "c864e79bb1693e045607ace964eed00c256be6da3c1451bd9d9e4da2f8a45fe3",
-      "reviewed": "2026-12-29"
+      "fingerprint": "03959bb7e84c96c52b5562dafb0798299bcac8b42b65dbab4ca6df66389cd4bd",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The fence recedes from broad dark silhouettes to dense fine lines against bright sky. The caption proposes a test rather than a benchmark. Checked at 320 px on the ImageGen study.",
+      "reason": "The receding iron bars have increasingly narrow gaps against the sky.",
       "version": 1,
-      "fingerprint": "7054a276db78b3b52e41b00876bad598b77550cfd046229b72df6f1529cef1e1",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3469671483c30e183635683fd0b4a38e5dd149a8a8d0c9bd36f2b4bf202d4afc",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing jitter can both gain and lose slat hits. The count peaks above its endpoint value, demonstrating sample placement before reconstruction.",
+      "reason": "Larger source widths resolved separate lamps. Reversing the jitter aligned both samples again without resizing the cells.",
       "version": 1,
       "fingerprint": "86ae45d052af4a63afcea14a2df1265a50562087260c4446473e7ec0fd4b1b90",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The source crop goes from large blocks to recognizable lights as width rises. At zero jitter the dots overlap and the crops agree. At 0.65 px horizontal offset the second sample alters the right stripe. This illustrates sample placement before inference.",
+      "reason": "The shader averages two offset taps on a static car crop. The strip shows sample positions only and runs no XeSS inference.",
       "version": 2,
       "fingerprint": "45d411542bd7d06a030354045ad8c621e94de11e3a273e5e6b195eb71aa3484f",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At zero offset the bottom sample points coincide and the two crops agree. Separating the cyan points changes the light strip on the right at 56 columns. This is a two-tap average.",
+      "reason": "At width 56 the gold and cyan taps coincided before a 0.65 pixel horizontal shift softened the bright tail light on the right.",
       "version": 1,
-      "fingerprint": "817eef20e353035b0a6217762182b0418de80de97c3e718fee8736b521c8cedc",
-      "reviewed": "2026-12-29"
+      "fingerprint": "5b12970a404c69086154990396361743246fe5d6424c3e34049d39c08e0fe215",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The two-sample output specifies a 0.65 pixel horizontal offset. The strip below the lights is the reference for averaging. Keyboard at 320 and 1440 px · Source width 24 to 150, Jitter offset 0% to 100%.",
+      "reason": "Checked enlarged slat hits, phone strip, keyboard jitter, saved offline settings and still fallback.",
       "version": 1,
-      "fingerprint": "c2949f628f646c5a3c1b7c96a99cd285a5d2c37d4839303b15569390c360bc2b",
-      "reviewed": "2026-12-30"
+      "fingerprint": "0abea04e25385c7ba30bd46ec8cb7b2048e4accd1a27f18fa4a5f9728c020a1e",
+      "reviewed": "2027-01-01"
     }
   }
 }

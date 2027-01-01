@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A three-tile field separates spatial continuity from a shared seed. Coordinate slicing and origin shifts clarify the limits of world anchoring.",
+      "reason": "Measuring positions along successive slabs explains why the same seed alone can repeat a moss stain.",
       "version": 1,
-      "fingerprint": "2bc04fe3d9aec96b979ca7c54ee66b3a7b956b1627ba041ad209808903df518b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "16b54d2d0b8036ac16b57f0d8e51a9eb0bba6ad753455dc1b0ed89ca0ae38666",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "A step between the amber endpoint and white start ring appears twice in the repeated local graph. On the shared graph both markers coincide at both seams even at the highest frequency.",
+      "reason": "The shared graph kept gold endpoints at the white starts as the frequency rose. The local graph jumped twice.",
       "version": 2,
       "fingerprint": "3eb1a891b6b2e984d0ad05455756980f2932c3b2fbefe7e8381027dc03d4f211",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s WorldAlignedTexture documents world-unit scale and sliding on a moving mesh. Blender’s Wave and Noise references describe vector inputs, so the same procedural pattern can illustrate a change of coordinate frame.",
+      "reason": "Epic documents world position and texture swimming. Blender covers coordinate inputs to wave and noise patterns.",
       "version": 1,
-      "fingerprint": "4e1018c6ed34e11067452ecbf06b11c509a63bbf1a53ee53fa3fe028c36156cd",
-      "reviewed": "2026-12-29"
+      "fingerprint": "7ceab49ee920f969afe9aa7a6c222d8553854983130044313243fd240bd208aa",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The branching green strip spans both vertical joins at phone width, giving a concrete target for continuity across separate meshes.",
+      "reason": "Moss branches continue across several stone joints.",
       "version": 1,
-      "fingerprint": "e72c17241f79246855b66bdb6ad86a4cb59d11d564abbd5d1a0d35bd918175b4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4d48d5f04b7865cc647736bff43956a22a95badfb457256b2807b76b096aa34d",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Varying frequency changes the height gap at the locally reset seams. Shared coordinates keep each ring on its endpoint from 1× to 3× in this one-dimensional sample.",
+      "reason": "High frequency shrank the patches. Panning changed the selected slice with all seams stationary.",
       "version": 1,
       "fingerprint": "3e5dd328db9bded6e8d697f3970f7d7a81e18e82577b9cc7592859576f4bb02d",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At both offsets the upper shelves repeat identical local features. Sand and water continue through the lower seams. Higher frequency produces smaller patches in both rows. A single procedural field supplies the samples.",
+      "reason": "The two rows sample the same smooth noise. The bottom row uses shared coordinates and the top restarts on each block.",
       "version": 2,
       "fingerprint": "4cb0b23d7cd05119c58be1e6d263ba0bd3d6acfcdcddeb0eb78089afd82e4c67",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At frequency 2 the upper yellow patch repeated four times at both offsets. The lower row continued through joins as the field panned. The exercise distinguishes common coordinates from a repeated seed.",
+      "reason": "At frequency two a repeated upper island moved across all four blocks while the lower shoreline continued between blocks.",
       "version": 1,
-      "fingerprint": "8220d7661fc640d395b408da3deec2a11f8bd5b9695b6d21c6e1d558ddfa692d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "eeec59efcc4da09c76ceb3be421e607c71ff5dc8cd85a2a18483c381044fe0f3",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The upper row is labeled as local restarts and the lower as a continuous field across the gap. Keyboard at 320 and 1440 px · Noise frequency 1× to 6×, World offset 0% to 150%.",
+      "reason": "Checked phone rows, keyboard offset, enlarged joins, saved offline views and fallback.",
       "version": 1,
-      "fingerprint": "4b943938ef2130ea145659c72921fcf680f2e485702681ca902530e2a3208db3",
-      "reviewed": "2026-12-30"
+      "fingerprint": "a36d66eb52d710beaa8a16f87092b05d6d8da0ff37fcbd550736379c7e0847cf",
+      "reviewed": "2027-01-01"
     }
   }
 }

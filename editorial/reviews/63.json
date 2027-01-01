@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The sliding block anchors movement to world coordinates. A one-meter repeat example distinguishes UV continuity from scale, rotation and triplanar projection.",
+      "reason": "The harbour post contrasts the travelling brass number with a common tide level, then asks what to do when the post moves.",
       "version": 1,
-      "fingerprint": "a0635794243e07a9bb254f000310ec90ad308dcb533798e461b2c862165fc254",
-      "reviewed": "2026-12-27"
+      "fingerprint": "18230ae073f9197824703472781d9e563f306a0bd9275fabe9888407cc6590dc",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At the left and right limits the gold band trades ends of the world-mapped block under the fixed pointer. The object-mapped band stays halfway between its bolts.",
+      "reason": "At both ends the local gold stripe stayed between the bolts. The world stripe stayed under the pointer.",
       "version": 2,
       "fingerprint": "625f565f29a6a96dfb83f48b543e45266219b30178258360764825a6049f3462",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Scrubbing block position changes the distance from the stripe to the bolts only for the world projection. The pointer gives a fixed landmark as stripes leave the block.",
+      "reason": "Reversing the shift traded the world stripe between block ends. The stripe count changed frequency on both walls.",
       "version": 1,
       "fingerprint": "09d54dcf624de1eccd354871a6ae248bc7727dae4db8ee235dbb8cee9d7c42cb",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's WorldAlignedTexture documents world-unit tiling and explicitly describes swimming on animated objects. Catlike Coding shows how projection direction and normal blending address a separate stretch problem.",
+      "reason": "Epic describes world-sized tiling and swimming. Catlike Coding distinguishes projection direction from placement.",
       "version": 1,
-      "fingerprint": "21c0afea07b8237ed9f506548ebf0b5f850d516ddb76be45dbfb145f460321c0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "33d36798b3a1741fdebb459fb03ca758e5aa6bbb0a47f333b90e7db60606e133",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "At 320 px the dark turquoise bands align across the water gaps despite different pillar heights.",
+      "reason": "The same dark waterline crosses posts whose tops are at different heights.",
       "version": 1,
-      "fingerprint": "ebfcf52a2946786fd094d874c3d3816bc97818e373da311248de14ad8943da82",
-      "reviewed": "2026-12-27"
+      "fingerprint": "87ff4f7ae489cecf97df24e1dd0e233e333ea376130f79326a7f00ce4274a38a",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Sliding the upper blocks carries the local stripes across the seam on the left. On the right they remain continuous with the wall at both shifts. Stripe count changes both frequencies. The projection uses two world axes.",
+      "reason": "The right blocks share global positions and the left use local positions. The example uses a planar projection.",
       "version": 2,
       "fingerprint": "b568e2c4b4558d7b7db24c397b10da17ad76c7f1e3f55fb4ee1fdde0cce42b4e",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At six stripes, a 35% shift broke alignment across the left join while the right band still crossed it. The serial number question contrasts a moving local mark with the two-axis world projection.",
+      "reason": "After sliding the upper blocks at stripe count six the left seam broke alignment while the right diagonals continued.",
       "version": 1,
-      "fingerprint": "b16cf4054d53aad446558aff11e6638780405489535bdc3cbb1e5bb230369f07",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0764ac504dd8ecb220087258c399d3a5adb1518d1027ee4aae0f031d01951830",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The local and world coordinate labels distinguish a stripe carried by a sliding block from one fixed in space. Keyboard at 320 and 1440 px · Block shift -100% to 100%, Stripe count 2 to 12.",
+      "reason": "Checked narrow seam, magnified pointer, keyboard slide, saved offline settings and still alternative.",
       "version": 1,
-      "fingerprint": "929e9dfde037a441427b9459dc7133206180dd816e582040129c00809f14e2ab",
-      "reviewed": "2026-12-30"
+      "fingerprint": "695fbda377fb2cb71afb870ccb0a0f7df6cc56d9ab9c5237ad5ca0fc62a68180",
+      "reviewed": "2027-01-01"
     }
   }
 }

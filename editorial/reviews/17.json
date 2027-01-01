@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The same ally moving between open and covered ground explains per-pixel tinting, depth cues and information limits when targets overlap.",
+      "reason": "The hidden shoulder and visible head motivate a decision at each pixel. A gap behind the wall shows why two depths cannot give its thickness.",
       "version": 1,
-      "fingerprint": "4ad2b0a46989552e854d773f8a1221d2dc8357c92dece96eafce44429aafb232",
-      "reviewed": "2026-12-27"
+      "fingerprint": "baef9ac94a2666d358ecdfbb39b1cb69e5ea3bfb3633e67ee91d98e7283a91cd",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The unoccluded figures match at zero cover. With the raised wall the cyan fill aligns with the top row of bricks and still includes the forearms and feet. The visible head stays violet.",
+      "reason": "Raising the bricks revealed the occluded torso and forearms in cyan. The exposed head kept its violet shading.",
       "version": 2,
       "fingerprint": "641e6f015be0b8e84d94dbc5b89a0fd464d8dc6ba6dd3c3b3fae0c0ede8702db",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Brick seams remain visible across the cyan breastplate. The helmet and spear read as a single guard behind the wall at 320 px.",
+      "reason": "Brick joints are visible inside the lit figure, leaving the obstacle readable.",
       "version": 1,
-      "fingerprint": "19176c0b4f0932fe83eb0728799bf38e295086f9b85e896d6cc4d65a2fe872b4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c31bc61da7e1e3863cb3478a7205d42ce49090f2089b5afec82810994478fe53",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's CustomDepth Stencil example explicitly reveals occluded objects. LearnOpenGL separates stencil writes from the later test, and Xbox guideline 102 covers contrast of the resulting cue.",
+      "reason": "Epic covers the selected depth treatment. LearnOpenGL distinguishes stencil tests from shading and Xbox discusses contrast.",
       "version": 1,
-      "fingerprint": "b859983ec06eb10473ef010f865977670990b1b61965c744c6161b84e24bd297",
-      "reviewed": "2026-12-27"
+      "fingerprint": "733769773c3b77086600ac55ca9cb6244777c77d498a127c88f900610fe5ec0a",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing cover from 0 to 79 px raises the cyan cutoff exactly with the wall. The exposed head retains its original color in this single-layer occlusion example.",
+      "reason": "Cover height moved the cutoff from exposed feet to just below the head. Returning to zero removed the hidden section.",
       "version": 1,
       "fingerprint": "3ee270efe1d10643130768a768a5503b61a58fe2caf11d29500e32a687623db0",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "The planter hides most of the blade but leaves the pommel exposed. Only the hidden fragments turn white in Isolate. Orbiting right reduces that mask, an 8 m margin clears it, and changing stripe spacing affects the overlay alone.",
+      "reason": "The two depth passes gave a white mask over hidden sword and cloth and black elsewhere. The large margin cleared the mask.",
       "version": 2,
       "fingerprint": "9be005b680335fcad8cd66d3ebddb551c2a83081ef01f57b49aea85a83c1a718",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "The cyan stripes expose the part of the blade behind foreground geometry. Increasing the required separation removes the hatch while the visible red cloth stays put.",
+      "reason": "The sword behind the leaves showed cyan hatching at 0.02 m. At eight metres the same view lost it without moving the pommel.",
       "version": 1,
-      "fingerprint": "d3667f96c0bb79e3ab3d5eba4532402dac679437894538fe06c574ed495f2a5d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "6b0d506918c676ae6207446661ce53bbe42cc7735d754cb3ea9a9d1d73c898dd",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The margin control and occlusion description explain why a larger required gap suppresses hatching behind the leaves. Keyboard at 320 and 1440 px · Depth margin 0 m to 8 m, Stripe spacing 3 px to 35 px, Highlight 0 to 1.",
+      "reason": "Checked magnified wall, keyboard and drag comparison, phone settings, offline camera in both readers and fallback.",
       "version": 1,
-      "fingerprint": "64fb5b91b2e0a6cb0da08215f40772c6765e72cfca1e08f50ace955f2779a259",
-      "reviewed": "2026-12-30"
+      "fingerprint": "f38016d4a17d1f07139a15d63d6c5fa8ef0b46cb209a54450b3f03c41abe2b05",
+      "reviewed": "2027-01-01"
     }
   }
 }
