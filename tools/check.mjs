@@ -3,6 +3,7 @@ import { once } from 'node:events'
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync, existsSync, mkdirSync } from 'node:fs'
 import { serve } from './serve.mjs'
+import { checkReader, waitForExample } from './check-reader.mjs'
 
 const { entries, groups, base } = JSON.parse(readFileSync('src/generated.json', 'utf8'))
 const { paths } = JSON.parse(readFileSync('dist/api/paths.json', 'utf8'))
@@ -147,6 +148,8 @@ await once(server, 'listening')
 const origin = 'http://127.0.0.1:' + server.address().port
 const browser = await chromium.launch({
   channel: process.env.BROWSER_CHANNEL || 'chrome',
+  // Use Chromium's software WebGL backend on the GPU-less Linux runner.
+  args: process.env.GITHUB_ACTIONS === 'true' ? ['--use-angle=swiftshader'] : [],
 })
 try {
   const context = await browser.newContext({
@@ -338,6 +341,7 @@ try {
   await p.setViewportSize({ width: 320, height: 710 })
   for (const path of labs) {
     await go(path)
+    await waitForExample(p.getByRole('article'))
     await button('Effect lab').click()
     if ((await p.locator('#field-study').count()) && !(await p.locator('figure.lab').count())) {
       await p.locator('#field-study button:enabled').first().waitFor()
@@ -370,10 +374,7 @@ try {
   console.log(
     'Verified search, keyboard, saved entries, navigation and ' + labs.length + ' interactive pages',
   )
-  if (process.argv.includes('--all')) {
-    const { checkReader } = await import('./check-reader.mjs')
-    await checkReader(context, origin, entries)
-  }
+  if (process.argv.includes('--all')) await checkReader(context, origin, entries)
   await context.setOffline(true)
   await go('/evolution/')
   const cards = p.locator('.evCards a')
