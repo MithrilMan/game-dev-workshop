@@ -1341,6 +1341,29 @@ export const camera: Plates = {
     'Interior gain',
     (p) => (1 + 2 * p).toFixed(2) + '×',
   ),
+  241: pic(
+    'One card under two lights',
+    'One correction for both',
+    'The squares show the same grey card by a lamp and by a window. Read red, green and blue in that order. Match all three numbers under the lamp and check what happens beside the window. Values are linear and rounded for display.',
+    (adjusted, p) => {
+      const amount = adjusted ? p : 0
+      return loop(2, (i) => {
+        const red = (i ? 0.4 : 0.6) * (1 - amount / 6)
+        const blue = (i ? 0.6 : 0.4) * (1 + amount / 4)
+        const channels = [red, 0.5, blue]
+        const rgb = channels.map((c) => Math.round(255 * (1.055 * c ** (1 / 2.4) - 0.055)))
+        const y = 9 + i * 65
+        return (
+          rect(13, y, 53, 53, 'rgb(' + rgb.join(',') + ')', 4) +
+          text(149, y + 20, i ? 'Window' : 'Lamp', W, 14) +
+          text(149, y + 42, channels.map((v) => v.toFixed(2)).join(' / '), C, 13)
+        )
+      })
+    },
+    'Balance for the lamp',
+    (p) => Math.round(p * 100) + '%',
+    100,
+  ),
   242: bloomPixels,
   243: pic(
     'Clear view',

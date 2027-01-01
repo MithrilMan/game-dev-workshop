@@ -18,9 +18,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Trail width ranged from no soil to 44 percent mean. Turning the camera left that mean alone.",
+      "reason": "The orange track widened along its original centre without raising the crest.",
       "version": 1,
-      "fingerprint": "47e722399c359f131a84969e3d2b1b3e5fd85a796a1fdd060d889e9010b3e3ef",
+      "fingerprint": "148d3693db7d32280bfef4b706c18ea6e72c4f60bbfe69720641cca9289a130b",
       "reviewed": "2027-01-01"
     },
     "sources": {
@@ -39,23 +39,23 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The grid mixes soil into each vertex colour using distance to the path. Changing width leaves heights alone.",
+      "reason": "Rechecked the path-distance colour mix. Island terrain never reaches the water marker branch.",
       "version": 2,
-      "fingerprint": "56f0bbd1be5ce2de7a1f2a7994e75df77b043431a110d276616a2d435a6b512b",
+      "fingerprint": "262ae19aafe3f52c3f4ab59ea735b892f1f9f68edf7a88bb9efda8c8eb54488d",
       "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At the same angle the path widened and mean soil weight rose from 4 to 31 percent with the same summit outline.",
+      "reason": "Wider soil covered 31 percent on average against 4 percent on the same ridge.",
       "version": 1,
-      "fingerprint": "22d50f3dc25c63e0f44918e50cef140558c2d27cf294e3c7b335b420aa5fd090",
+      "fingerprint": "ee9e4ecefe6c5f754cee3f1f72af2a7d699df4b6447c017e0063f83b6a0d0559",
       "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Checked the channel labels at narrow width and enlarged, keyboard, offline restore and fallback.",
+      "reason": "Both keyboard presets showed the path and its mean in the desktop reader and narrow Studio.",
       "version": 1,
-      "fingerprint": "0a6b735b205d51b6123715e7ec8f609eee26d23f95711b3bfc4d35682e5f66ae",
+      "fingerprint": "7934fc6d81d7c609fa5658824e38ad3fce0401f7c7af4c81a01cfa9e2bdbcabf",
       "reviewed": "2027-01-01"
     }
   }

@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Rotating reveals bare high faces at 53°. The limit endpoints span zero to full coverage.",
+      "reason": "Patches on the lower slopes joined while high steep faces remained bare.",
       "version": 1,
-      "fingerprint": "8ebc60ba20d8736e0f79b3418e65aec2087beb4b36d48178cd21a72e044944fd",
+      "fingerprint": "f868566da60c3cb3ad66ee917c2a834981be5a47adddeb4d4996b9c185c3f1fb",
       "reviewed": "2027-01-01"
     },
     "sources": {
@@ -39,23 +39,23 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The island uses the local upward component. It does not infer actual exposure to weather.",
+      "reason": "The mask still compares the normal with the cosine of the limit. No ripple code runs on the snow grid.",
       "version": 2,
-      "fingerprint": "84c889fa20ac359360a2b02cd625a1c813e043486987f4b26d5b7605810fc88b",
+      "fingerprint": "b037f18ca83d4f4984f9b961f3f1bc871b45db7b67e28a1d34c6bf17a794fa5c",
       "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At a fixed view the move from 17° to 53° increases mean snow from 16% to 90%.",
+      "reason": "Raising the angle cutoff changed mean snow from 16 to 90 percent. The ridge stayed fixed.",
       "version": 1,
-      "fingerprint": "13230ebfa15b7c4cf2cec5f70538ee96c2eb2fb958705c9fb1c658b8fd412664",
+      "fingerprint": "595f14e841b78afcec03e0c7ce46bc0036bf87e1b6b12795a9c277f59a6c478f",
       "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The phone angle readout, keyboard turn, offline scene and independent slope sketch were checked.",
+      "reason": "Compared the remaining exposed faces and coverage readout after keyboard selection at 1500 and 320 px.",
       "version": 1,
-      "fingerprint": "39e7c3e89e3e88cc2293ab44a4cdfd3d5b50eb57f17fc5da0df13af05f6819df",
+      "fingerprint": "af134ae359e4172fb170d6cc3f2b33289e40e4fee1053683fcc1f98ef0a9dae5",
       "reviewed": "2027-01-01"
     }
   }

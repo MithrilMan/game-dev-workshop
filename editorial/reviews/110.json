@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Time after impact controls fading ring strokes in the diagram. The two simultaneous sources reinforce at the midpoint. The revised explanation directs readers off-center for possible cancellation.",
+      "reason": "The cork at the midpoint distinguishes a travelling disturbance from the up and down motion of one point.",
       "version": 1,
-      "fingerprint": "9a8cb954033e1c370b4d0b68976f936d7762a679a98d936fdb4d025d94317b1e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d9c062a0f86011ca956b99fa9a849fd2b53df56f5ead8279ea56cfe1fe95e237",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both views start at the same white impact point. The rings appear progressively, expand concentrically and fade. No inner ring appears before its radius becomes positive.",
+      "reason": "Rings expanded and faded around the stationary white impact point. At the start there was only the dot.",
       "version": 2,
       "fingerprint": "7c30c6aa31b7df56774cbc40e59520ac8ad9054cb2417e1df288b8a9be8f7b7d",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The suspended drop anchors the rings. Sharp ridges near the splash give way to faint outer bands at 320 px.",
+      "reason": "The isolated splash and outer ring locate the source and the travelling disturbance.",
       "version": 1,
-      "fingerprint": "0ee43d028705f155e2564369c5ab59bd90aab3f34eb271213669876fa6bf0b35",
-      "reviewed": "2026-12-27"
+      "fingerprint": "366cb9a9e6df41e0dc9ac59ecc83dd131e0c4d140467a511cf8ce5fdb260211c",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Scrubbing time carries the wave fronts across the grid. Moving the sources changes the overlap and the center reading from near zero to 0.26 at the tested time.",
+      "reason": "Changing spacing moved the two rings apart without moving the probe sideways. At the end the centre read 0.00.",
       "version": 1,
-      "fingerprint": "2f04e47bc2dfffa17c976b6a6782ff295b6811c14f4283883eb6ec5a2f071e44",
-      "reviewed": "2026-12-27"
+      "fingerprint": "27786759bfc1214944cf0fede39c5267978317cddb2462bd92e6e6c9bb6b52a4",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems chapter 1 distinguishes wave parameters. Epic’s Fluid Surface walkthrough describes the HeightSim material that propagates impacts. The midpoint prediction follows from the equal distances in the two-source model.",
+      "reason": "GPU Gems covers wave parameters. Epic describes propagating impacts. Here two prescribed radial wave packets add.",
       "version": 1,
-      "fingerprint": "ef536af59627fbb7b99223512fd6d989159a059b2560128c38f10bbee33cadf4",
-      "reviewed": "2026-12-29"
+      "fingerprint": "8d997b0ee921c1fd5c1ad8f415f6d81d3ee457ee6e3c1cb6a25331aa7a006fad",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Two compact rings spread and overlap before reaching the boundary. Changing source spacing changes center height even at fixed time. The surface adds two radial pulses without walls or reflection.",
+      "reason": "The float follows sample(0,0) on the same height field as the mesh. It marks the sum of vertical offsets without simulating buoyancy or shore reflections.",
       "version": 2,
-      "fingerprint": "3e16d5da7760df206e78ea27969c023accb0205463141d1431418eac13f9558f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "686c642c8994538375b1d74fbba81616c45f0a4733a8493ea41b9649bd9e3fb7",
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At spacing 56%, the center changed from −0.27 to +0.39 as the two rings overlapped. Matching downward and upward contributions distinguish interference from a ring that stops on contact.",
+      "reason": "At spacing 56 the gold float dipped between the simultaneous troughs at −0.27 and rose at the meeting crests at +0.39.",
       "version": 1,
-      "fingerprint": "f59e456cd65617c4292b7310f8fe1b164fb4b11ede17cae3e626a156cb087199",
-      "reviewed": "2026-12-29"
+      "fingerprint": "77019782c9dcfece854305f7b3ad892d712de13c201d361054c076d74dcc8353",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The named crest and trough comparisons give signed midpoint height, reaching 0.39 scene units between sources. Keyboard at 320 and 1440 px · Elapsed time 0% to 100%, Source spacing 0% to 100%.",
+      "reason": "Checked the float at phone and desktop sizes, keyboard changes, enlarged rings, offline saved links and fallback.",
       "version": 1,
-      "fingerprint": "9b6dd5afe814b004c75dd8d232f102c7e40b4f1b617dc3c4197b9726a5c09b13",
-      "reviewed": "2026-12-30"
+      "fingerprint": "7187a508dd363713e113418b62743be35a646ab26262a0280fafdc1c1fe586e8",
+      "reviewed": "2027-01-01"
     }
   }
 }

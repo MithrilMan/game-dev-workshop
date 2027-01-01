@@ -1,17 +1,17 @@
-## One gust, several scales of motion
+## Start with one reed
 
-A tree in a gust bends slowly through the trunk, sways more freely at the tips of its branches and flutters rapidly at the leaves. Driving every vertex with one sine wave makes the entire canopy move like a rigid sign.
+Hold the bottom of a flexible stem and push near the top. The part between your fingers barely moves. The tip travels quite a distance. In the drawing, turn up Wind strength and watch the little gold marks along the ground. What would it look like if those moved as far as the tips?
 
-Use a broad gust that travels across neighboring trees and a smaller motion with different phases for leaves. Reduce displacement towards the roots and branch attachments. Watch the tree against the horizon. A sliding trunk or detached leaf cluster is much easier to see there than inside a dense forest.
+The live example gives each point a weight based on how far up the reed it sits. It squares that fraction. Halfway up, the bend gets only a quarter of the tip's sideways movement. At the root it gets none.
 
-## A blade needs two different numbers
+## Send the gust across the field
 
-Raise Wind strength in the illustration and watch the tip of a single blade relative to its base. A weight along the blade controls how much of the motion reaches each point. A separate value describes how far the current gust has progressed at that plant. Two neighboring blades can therefore bend at the same time but through different distances.
+Pick the middle gold arrow above the reeds. Compare Phase 90° and Phase 270°. Phase tells you where you are in a repeating wave. These settings are half a cycle apart. The strength stays the same while the arrow reverses.
 
-Imagine painting a dark band at the bottom of every stalk and white at the tip. Using those values as motion weights anchors the roots. A gradual increase concentrates the bend towards the top if the mesh has enough intermediate points. A card with a single top edge can lean but has few ways to curve.
+Now move Gust phase slowly. Look for a group of neighbouring tips leaning together. The wave depends on position as well as time, so one patch can reach its deepest bend while the next is still moving. The arrows describe one row through the middle of the field. The reeds nearest you can be at a different point in the gust.
 
-## Watch a gust cross a field
+## How much variety would help?
 
-Choose three plants in a line and follow the moment each reaches its deepest bend. A wave should arrive at them in order along the wind direction. Giving each stalk an unrelated random time shift can destroy that traveling pattern. A small independent flutter over a shared wave preserves both coherence and variety.
+Try Bend strength at zero. Notice what the field looks like without the shared lean. Now imagine giving every plant a completely independent clock. You'd get plenty of movement but it might be hard to follow the wind across the hill.
 
-For a close reed, track the distance between root and tip. Pushing the tip sideways while leaving its height fixed stretches that distance. A small downward adjustment or a rotation about the attachment can preserve the impression of a blade bending along a curve.
+I'd keep the big travelling wave and add a little quicker flutter at the tips. Then I'd watch the nearest plant against the sky. A sliding root or a stem that grows longer in a gust is much easier to spot there.

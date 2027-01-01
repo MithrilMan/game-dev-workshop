@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Separate camera and lamp paths explain why a beam can illuminate air beside a shadowed wall. The shaft example distinguishes scattering from an image halo.",
+      "reason": "The library page and suspended dust distinguish redirected light from the loss of light along both paths.",
       "version": 1,
-      "fingerprint": "95afa4ed66a2e05cc739be618398ab555ec0303ec54e091f8c5b110d776c6679",
-      "reviewed": "2026-12-27"
+      "fingerprint": "afd514538ec468453fd4d2d8cd2993eb87f9351284a4afba1315a131ec1acb13",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The floor pool and light path establish the source. Inside the cone an outgoing path points toward the viewer, explaining why scattering makes the air itself visible.",
+      "reason": "A cyan path reached the eye from inside the beam while the bright floor pool stayed fixed.",
       "version": 2,
       "fingerprint": "2a107179d83cc4f72b7438fa5c9af4c4b550d90bf9ecdf666e7d0e3808de8db6",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing scattering brings out the cone along the outgoing path to the eye. Holding the illuminated floor steady isolates the visibility of the air.",
+      "reason": "Tilting the lamp moved the pool. Maximum density reduced the visible pool and the wall readout to four percent transmission.",
       "version": 1,
       "fingerprint": "f752b713e7612591f164f50c6e15fe98259f5b00d3d9d7dcbabb556af009c829",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Godot’s Volumetric Fog section describes illumination by lights crossing the fog. Epic’s scattering distribution and shadowed fog example connect incoming light to the observer’s direction and to blockers.",
+      "reason": "Godot and Epic cover scene lighting of fog, scattering direction and shadowing.",
       "version": 1,
-      "fingerprint": "59c6f0523a7b34c748ffc24badbd31f54d08e699941d28fa74abf5adced3de94",
-      "reviewed": "2026-12-27"
+      "fingerprint": "88b9e421cfe510b65f8de91cfe988a80b3c4de5fa24b7b427b7da992103cc12d",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "A bright diagonal through dark air connects a narrow window to a lit page. The visible shaft is distinct from the pool of light below.",
+      "reason": "The bright page and dusty shaft can be followed separately.",
       "version": 1,
-      "fingerprint": "ccd0b86d8c07efaebf2876840d75dba60abd21e8a440e1827f3f4d3472ec8699",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c7ba657f7b610102865c9a65eb9920cc2bd862e89871faca7f7006993cbe9e4c",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Clear air left only a bright floor spot. At maximum density the 28-step view showed a dim pool and 4% back wall transmission. Tilt swept the cone between sides.",
+      "reason": "The 28-sample integral accounts for attenuation along the view and illumination paths. The number measures wall transmission only.",
       "version": 2,
       "fingerprint": "c4248f3b47d863b0a3a358f82bc60eaae4dd7c81e48452c4ea2e9c612107aba2",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "learning": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "Adding density at the same lamp angle reveals a cone and dims its floor pool. Back wall transmission falls from 100 to 28 percent.",
+      "reason": "At 17 degrees clear air showed the pool. At 40 percent density the shaft appeared and back-wall transmission fell to 28 percent.",
       "version": 1,
-      "fingerprint": "116f6297215d2a1661750b15cefe988b9ff614200dfbc96965e1d9a8a1a0ea75",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0c3f2c0ae6eaa767bb08cd6a7c2c177f4f33ca72984b713e1de8fcaa15105d3c",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The visible cone reports 28 samples and 28% transmission from the back wall. The prompt separates the shaft from the pool of light. Keyboard at 320 and 1440 px · Air density 0% to 100%, Lamp angle -35° to 35°.",
+      "reason": "Checked narrow beam, keyboard angle, enlarged paths, offline links and still illustration.",
       "version": 1,
-      "fingerprint": "d8551075777bc4f37c48bd10983622d804fae056d7bdd02fa8d0c3a0ed3d148f",
-      "reviewed": "2026-12-30"
+      "fingerprint": "32a7605e8cdc45626e5296eec99057facfad2eadda1da1a1dccdbeafd7fcd5bb",
+      "reviewed": "2027-01-01"
     }
   }
 }

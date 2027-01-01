@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Turning the hill preserved the 0.266 readout. Zero rutting removed both grooves.",
+      "reason": "The same turns held the pair of ruts and returned to a smooth strip at zero.",
       "version": 1,
-      "fingerprint": "fea9681a14d72ed512115de1d52e3e0dad0bfb4a825890dcab006855b6d11e33",
+      "fingerprint": "899a9796d18c1f7e44f4c81ab98512895f3e355919c283e2854986d0f561ea08",
       "reviewed": "2027-01-01"
     },
     "sources": {
@@ -39,23 +39,23 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Two prescribed bands lower heights by up to 0.280 units and also darken them. No tyre or collision simulation.",
+      "reason": "The prescribed depression remains in the island height function and never uses the wave marker.",
       "version": 2,
-      "fingerprint": "fb1b7186f70e738f5e0e6bda807d5a0de716336afff54a0bcb5e1b4f488ebac3",
+      "fingerprint": "0d81b890291970d4f9040655fa543ac863d536ad3e7bb65e6bd3a398c393ed42",
       "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 95 percent two winding cuts replaced the smooth orange strip at the same angle and spacing.",
+      "reason": "The track developed two grooves as the depth control changed the readout from zero to 0.266.",
       "version": 1,
-      "fingerprint": "63f303916abba709baa83521121a9fe2082f7fe035ff0e2f2a03e54b51103679",
+      "fingerprint": "6049340bbb045957c94641dc746a719492be304a530d621008775a3cbf1b0d28",
       "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Inspected phone profile and enlarged contact wheel, keyboard rotation, offline restoration and fallback.",
+      "reason": "Keyboard comparison preserved distinct grooves and a numeric reading at desktop and phone widths.",
       "version": 1,
-      "fingerprint": "0e5f2659eb44336b433c01b27b46221e2b3526e1fd224b50180aef8cea2d86e2",
+      "fingerprint": "d0bc0ac608e93ea1e1ec22d5e295d26a2c51c9e020c249d06e0c563ecc57f996",
       "reviewed": "2027-01-01"
     }
   }

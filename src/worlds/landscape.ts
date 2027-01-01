@@ -166,5 +166,10 @@ export function waves({ id, root, a, b }: Study) {
     root.add(marker)
     return 'Marker offset · ' + x.toFixed(2) + ' across · ' + y.toFixed(2) + ' up'
   }
-  return 'Center height · ' + sample(0, 0)[1].toFixed(2) + ' scene units'
+  const height = sample(0, 0)[1]
+  const buoy = new Mesh(new SphereGeometry(0.074, 20, 12), paint(0xffad27))
+  buoy.position.y = height + 0.045
+  root.add(buoy)
+  const reading = Math.abs(height) < 0.005 ? '0.00' : height.toFixed(2)
+  return 'Center height · ' + reading + ' scene units'
 }

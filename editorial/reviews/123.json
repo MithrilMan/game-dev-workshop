@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Distinguishes stored surface lighting from position and orientation in the volume, with a stairway test and explicit three-dimensional cost.",
+      "reason": "Carrying a parcel up stairs explains why a baked tread cannot supply every answer above it.",
       "version": 1,
-      "fingerprint": "1f51c6cee4846db57c74b62d1d41d26652ed3a227fa60823b29f2204e21d3be7",
-      "reviewed": "2026-12-27"
+      "fingerprint": "183e392c9d68748f273665bb9fb7d25aea351e9e3984ecf79adc1fe5ed32c82d",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero added samples the two lattices coincide. The new gold rows then step upward with the geometry, leaving the sample spacing above the open part of the room unchanged.",
+      "reason": "Gold samples gathered along the steps. At zero refinement the coarse grids coincided.",
       "version": 2,
       "fingerprint": "5fde5be732f040dd1b36f6b42a24f679d48016ac365a4c877fe1919cc86d235e",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Volumetric Lightmaps describes denser cells near geometry and per-pixel interpolation of directional lighting. The Indirect Lighting Cache documents the older component-level approach.",
+      "reason": "Epic distinguishes directional samples in Volumetric Lightmaps from the older Indirect Lighting Cache.",
       "version": 1,
-      "fingerprint": "6c4dce38ea888ccb80d4d10017f836449982e1e7a8291041b620a0ca4ad500e8",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1b30cded8ebbd04e74848ce8e87bf0f8b9c0a7e91be26c2edd25a78a09cef65e",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The enclosing lattice and denser cells near the torch read at small size. This illustrates sample placement, independent of engine brick layout.",
+      "reason": "The points around a lit doorway prompt a choice of sample spacing.",
       "version": 1,
-      "fingerprint": "3294ce5dc86f369acb38d0e03ed25b4e2edb91ee690f80fc8f27e15716a52eb5",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3d3cc2c936bb9b65475f7c44d4e0dd8d0b92df7e56306e0fa8f375213fcb62d0",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The first 15 extra samples sit just above the treads. At 75 they reach farther above each step while the open-air grid stays coarse. The caption identifies the vertical slice.",
+      "reason": "Widening the six-per-axis lattice changed the spacing from 18 to 66 cm while keeping 216 inner samples.",
       "version": 1,
       "fingerprint": "d0053227256a83847cdff4e041c5044975cca47ad372799c1921bfe2ab47d928",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Increasing grid width from two to nine samples changed the local count from 8 to 729. Widening the five-sample grid changed spacing from 22.5 to 82.5 cm while retaining 125 positions. The lattice shows allocation only.",
+      "reason": "Counting positions in the inner 3D grid gave 8 through 729. The scene does not solve probe lighting.",
       "version": 2,
       "fingerprint": "b1f45d830976b2301df581b37ed2c633c7eafe5d02ea8dd5f77f2e64075e1398",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Three to six samples per axis gave 27 then 216 local dots around the stone and retained all 140 outer probes. The exercise concerns storage density without solving illumination.",
+      "reason": "At constant 102 cm half-width doubling the local axis count raised 27 to 216 positions with 140 outer probes in both.",
       "version": 1,
-      "fingerprint": "326ecb8218f9f221b7b6e18ecd8c72087a9ebee6e3585d4499685fcd57d2e027",
-      "reviewed": "2026-12-29"
+      "fingerprint": "9227b603909b7a28410fb238e0a858a30cfaf23e3b1892730f84b86f4bfc104c",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The dense lattice reports 216 probes, 40.8 cm spacing and a distinct outer count, with six samples per axis. Keyboard at 320 and 1440 px · Fine grid width 2 samples to 9 samples, Grid half-width 45 cm to 165 cm.",
+      "reason": "Inspected oblique lattice and narrow view, diagram zoom, keyboard, saved offline settings and still fallback.",
       "version": 1,
-      "fingerprint": "499da7008a8463bc4c34b410712e47c856da59347b42b7608eaed1d71117693a",
-      "reviewed": "2026-12-30"
+      "fingerprint": "af2bba6ff4a6317607f52481feb67956b0d7ef8971fe5c8040e507f18431f0c3",
+      "reviewed": "2027-01-01"
     }
   }
 }

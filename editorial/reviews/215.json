@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The airship exercise separates view thickness from solar self-shadowing and explains why smaller marching steps only address some missing cloud detail.",
+      "reason": "A gap for an airship asks whether a dark patch comes from absent droplets or less sun on droplets that remain.",
       "version": 1,
-      "fingerprint": "ba993ce996bc452ea7498ce932c3925e926178888f66c28fef025298b007db95",
-      "reviewed": "2026-12-27"
+      "fingerprint": "21c87f8b5c95f1ed42779e24251fa9623b6037fc96f49416f71846ea429f238d",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Light arrows above the cloud establish the direction of travel. Under the same silhouette, longer paths through the thick center darken the underside more than the thin edges.",
+      "reason": "The lower middle darkened more than the thin edges. Both silhouettes matched throughout.",
       "version": 2,
       "fingerprint": "00f5fc78c4d72df4d9ce53780cae5d395c9407104206b820fe98d255ebab8251",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Bright edges overlap recessed violet forms in the central cloud. The small airship remains recognizable against the open sky. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "reason": "The airship sits beside a dark hollow below bright billows.",
       "version": 1,
-      "fingerprint": "208a365741bc679787c68b2ffc9dca95dc2baf759d99b7737722c75d89ab0561",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e75da6af01dd7257f14b459f9fa1e94c0d06760e5927c1f52b76d632818d2c38",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Self-shadow can be turned off to recover the bright cloud section. Restoring it shows greater attenuation beneath the longest columns of droplets.",
+      "reason": "Full erosion broke the bank into wisps. Removing shadow left the denser bank bright and flat.",
       "version": 1,
       "fingerprint": "2478c34f74a167ef30ef6ec81edcb2b61dedee4c06367a57378162144b85b62e",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Ray Marching the Cloud Volume and shadow-map discussion cover sampling and lighting cost. The Nubis Cubed lighting presentation adds a production example of voxel cloud detail and ray-march cost.",
+      "reason": "Epic covers cloud ray marching and lighting cost. Checked the linked PDF destination and SIGGRAPH Nubis abstract for a production voxel example.",
       "version": 1,
-      "fingerprint": "93e4ce376728b8e568bc6b43bcb3630f6adc9bdfa25403841429cc174629b0ca",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8d63303c43eb68ba2a1ac84a03c66d45419eedd6e816255a78828e7c04bfb142",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Full erosion separates the silhouette into wisps. Removing self-shadow at the default erosion preserves the silhouette yet flattens the lit interior. Only three sun probes are taken per occupied step.",
+      "reason": "The shader takes up to 28 view steps, testing three sunward densities at occupied points. It omits multiple scattering.",
       "version": 2,
       "fingerprint": "2a4427ce0dcd983d3dcd3d377cd7fa1b5acab4a43d91d6dcb7d39a21496a6f4a",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The underside of the white strip breaks into shaded lobes at high self-shadow. The cloud boundary stays put, distinguishing light sampling from erosion.",
+      "reason": "With erosion 36 the lower bank gained shaded folds at 93 percent shadow without opening new gaps.",
       "version": 1,
-      "fingerprint": "04a201e5f38fb6c7f10e9481683b4960ce9f2b608733744bb10ea19b6db810a8",
-      "reviewed": "2026-12-29"
+      "fingerprint": "f5c938fe8546a2689181a0d5718b93f693f1471bac3842ac606f3437a09c72f1",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The contour reference separates internal shading from cloud shape. The output reports 28 view steps and three sun probes per occupied step. Keyboard at 320 and 1440 px · Edge erosion 0% to 100%, Self-shadow 0% to 100%.",
+      "reason": "Inspected narrow wisps and enlarged slice, keyboard, offline links and fallback.",
       "version": 1,
-      "fingerprint": "a7056c8ca161a1e3f8001240f4facb8dc41c7f9baf3f9ebaa2d3e2797c480953",
-      "reviewed": "2026-12-30"
+      "fingerprint": "402c19af0c44646404a9ffae8417e9fd9297bfa5c30031cf5c8c44c7ec6b6691",
+      "reviewed": "2027-01-01"
     }
   }
 }

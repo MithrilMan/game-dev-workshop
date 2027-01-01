@@ -18,9 +18,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "A full sweep goes from 100% to 0%. Turning the island reveals the high cap from behind.",
+      "reason": "Thaw revealed lower ground first and left the white summit at the same location.",
       "version": 1,
-      "fingerprint": "4f65d55531b8f99fe06eef189cad7b084ac77a9967d3562f9ce32e2e2a7f810b",
+      "fingerprint": "7daad0d1f53f752f49275c7179875acde5db96dec4abb669d2e50c8ee9efc213",
       "reviewed": "2027-01-01"
     },
     "sources": {
@@ -39,23 +39,23 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The scene thresholds height and slope against thaw without altering the mountain contours.",
+      "reason": "The thaw cutoff still uses height and the upward normal. The island function has no ripple marker.",
       "version": 2,
-      "fingerprint": "1f41861f851c056abac23dc965abfd280693ca4145f5750d0fe84d483766d037",
+      "fingerprint": "e8289820ca0c358e1215a0c57ecad696b551b758c77efc0254415653463cc6cf",
       "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 25° mean snow weight falls from 56% to 5%, leaving a high cap.",
+      "reason": "The high cap survived while mean snow fell from 56 to 5 percent. The ground profile matched.",
       "version": 1,
-      "fingerprint": "3dd6e41c56414b64c62608f98499718de651612715949988c40f490734db12f4",
+      "fingerprint": "72f4e0303acfe3278173dd2b6beb5d5e7cdb0d533ce48bff9b761f375331db57",
       "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The phone retained blend weight. Keyboard changes replayed offline with an independent tile mask in fallback.",
+      "reason": "Keyboard comparison showed the residual summit and both percentage values in desktop article and narrow Studio.",
       "version": 1,
-      "fingerprint": "6f5af9e5a21d065bf14f7148681552775ad8db178356aefa2342f6aa60ea5f36",
+      "fingerprint": "c293c32921a5c90800320dbda563538af231e92942c7a394a6ab04a83fbcd19e",
       "reviewed": "2027-01-01"
     }
   }

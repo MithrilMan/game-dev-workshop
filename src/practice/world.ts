@@ -445,7 +445,7 @@ export const world: Record<number, Exercise> = {
   110: [
     ['Troughs meet', [18, 56]],
     ['Crests meet', [28, 56]],
-    'Read the height midway between the two sources. As the rings expand at fixed spacing, two troughs lower the center and two crests then lift it. The model adds the two wave heights at each point, without reflections from the edges.',
+    'Follow the gold float and read the water level midway between the two sources. As the rings expand at fixed spacing, two troughs lower the center and two crests then lift it. The model adds the two wave heights at each point, without reflections from the edges.',
     'What would happen where a crest meets an equally deep trough?',
     'The surface would briefly return to its resting height',
     'Both waves would stop moving after contact',

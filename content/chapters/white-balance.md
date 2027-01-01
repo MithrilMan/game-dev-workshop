@@ -1,17 +1,17 @@
-## Which surface should look neutral?
+## Give the camera something you know
 
-Photograph a gray card under an incandescent bulb and again under an overcast sky. The recorded channels differ because the illumination differs. White balance changes the relative response of those channels so a chosen neutral reference can appear neutral under the intended viewing conditions.
+The teapot could be cream to begin with. Imagine putting a card beside it that you know is a neutral grey. Photograph the card under the lamp and again by the window. It's the same card. The light falling on it changes the amounts of red, green and blue you record.
 
-Now place a warm lamp beside a blue window. One global adjustment cannot neutralize both sources independently. Decide which light should feel natural to the character and which should retain a cast. Check skin and white fabric together before using a creative grade to push the mood further.
+In the drawing, look at the lamp reading. Red is 0.60, green 0.50 and blue 0.40. These numbers represent light on a linear scale. To make the patch grey you could reduce red to 0.50 and raise blue to 0.50. Move Balance for the lamp to the end. What happened to the window reading?
 
-## A neutral patch is a measurement
+## Apply the same adjustment everywhere
 
-Imagine recording a gray card as red, green and blue values of 0.6, 0.5 and 0.4 in a linear working space. Scaling the first channel down and the last one up until all three reach 0.5 would neutralize this particular patch. Apply the same gains to the rest of the picture and every colored surface responds too.
+A multiplier applied to a channel is called a gain. Here the lamp correction multiplies red by five sixths and blue by five quarters. The window side already had more blue than red. Those same gains push it even further towards blue.
 
-In the live temple, keep Saturation and Contrast at one and adjust Warmth. In the separate image comparison use Tint and sweep the divider across the marble. Then inspect the green leaves and the warm details on the sword. This simplified filter varies the balance of red and blue. Its numbers are a way to study relative color, with no calibrated relationship to a lamp’s temperature in kelvin.
+In the temple compare Cool cast with Warm cast. Follow a pale step in sunlight and another in shade. Leave Saturation and Contrast at one. Both steps respond to Warmth. Isolate shows where the picture changed, so go back to Scene to see which way the colours moved.
 
-## What can a gray card tell you at dawn?
+## What should the room feel like?
 
-A piece of weathered stone may carry a warm pigment even under neutral illumination. Assuming it should be gray could cool the whole sunrise unnecessarily. A known neutral card in the same light makes a better reference than an object whose surface color is uncertain.
+In the Effect lab, move the divider over the marble and try Tint. Check the leaves too. A decision made on a white surface affects every coloured object in the room. These sliders illustrate relative red and blue gains. They don't measure a lamp's temperature.
 
-Even a good reference has limits. If two subtly different reds have already clipped to the same stored value under a strong warm light, reducing red afterwards makes both equally darker. The missing distinction has to survive the original capture or render.
+For a conversation at the table I'd choose the light on the speaker's face as my reference. The cool side of the teapot can stay cool. It tells you there's a window just out of view.

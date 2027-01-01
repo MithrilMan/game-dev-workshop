@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The wave experiment separates offset magnitude from vertex spacing. A displaced walkway illustrates why render bounds and actual collision require separate checks.",
+      "reason": "A resting mesh and waving grass motivate the point of displacement and why bounds or collision can disagree.",
       "version": 1,
-      "fingerprint": "a6059a9327e497807984ab351382e6cdba6eadc8fb6e378d780246a4f4da3225",
-      "reviewed": "2026-12-27"
+      "fingerprint": "dede31a8ae111380718b89d5b26cf5679163bb6892deeb56e90a6161f6cb4a9c",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Dots identify individual vertices on the original straight strip. Vertical guides connect those same points to the displaced surface and leave the flat collision reference visible.",
+      "reason": "At zero the points stayed on the strip. Larger offsets left vertical guides to the same flat reference.",
       "version": 2,
       "fingerprint": "e49be22d45e8cc9cfbae5a40911d83ac379a9b437fbcd55aaaea7ba201dcf91b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Returning vertex offset to zero collapses the guide lines. Raising it separates only the rendered vertices from the flat surface used for comparison.",
+      "reason": "Phase moved the strongest bend along the row. Zero motion brought the tips back to the markers.",
       "version": 1,
       "fingerprint": "9ea68f8e67483fd3e75b21b2818366f0a67b751f5cbf00c92934a67f9684ac15",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s World Position Offset definition and Pivot Painter motion inheritance example connect material offsets to moving vertices. The Material Inputs warning explains why the original bounds can cause culling errors.",
+      "reason": "Epic defines the World Position Offset input and warns about bounds. Pivot Painter shows inherited movement.",
       "version": 1,
-      "fingerprint": "9dcebbbc3daea23fb233ae645bf85775b09091fac47fcd2baa4dbb8753510e88",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a1f68c9215b8ad4faa07a74c6209c240d35711e3028a036eecc7c7735186aa29",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The inset wireframe and bent blade share a fixed base. The increasing tip displacement is clear at phone width.",
+      "reason": "The cut through the soil separates buried roots from moving tips.",
       "version": 1,
-      "fingerprint": "43b5f02cc92faf951176f5ed928088a66efcc712f3239533c9921624f8738f0f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8a2071237e3ea0d9a9ed6283125d62dbdf46dbd713a2e5c408408df13028de5d",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "With motion off, tips meet their red rest marks. Full displacement pulls the upper vertices away and the two wind phases reverse the bend along the row. The ledge and roots stay put. CPU geometry is unchanged.",
+      "reason": "The shader offsets world positions by a squared vertex weight before projecting the 900 vertices. CPU geometry remains at rest.",
       "version": 2,
       "fingerprint": "e6409a75f810aea5d142d29de5a181f218830a18edd6ce19540123b0cbed861c",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At the same gust phase the reed tips pull away from the red rest dots while their roots stay on the ledge. Render-time displacement leaves stored positions unchanged.",
+      "reason": "With phase fixed at 102 the front tips left the red rest dots at full motion and the roots stayed on the ledge.",
       "version": 1,
-      "fingerprint": "673d94155c86cc86e73db0f164aab8af607774ab0e1fe714623dbffaa9bf347e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "85ac49926d167c7352490420bd401d6ff5bfe4260df5a3f352ec6d34d298d299",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The text locates the front tips at rest and gives 45 blades and 900 vertices for comparison with the bent state. Keyboard at 320 and 1440 px · Wind phase 0° to 230°, Tip motion 0% to 100%.",
+      "reason": "Checked narrow markers, enlarged guides, keyboard, offline state and illustrated fallback.",
       "version": 1,
-      "fingerprint": "b8ac327df677c7704c9c4ecdeeeb76a30d673508affb484347d36d570ea7c41c",
-      "reviewed": "2026-12-30"
+      "fingerprint": "a63b39134e77787db4a1c4812c043b39b9ba775b3e9b886891ecae16d4b1a067",
+      "reviewed": "2027-01-01"
     }
   }
 }

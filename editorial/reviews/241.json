@@ -4,52 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The gray reference calculation explains relative gains. Warmth in the temple and Tint in the image exercise are distinguished from calibrated temperature and mixed-light correction.",
+      "reason": "A teapot in mixed light leads to a known grey reference under each source and a choice of which to balance.",
       "version": 1,
-      "fingerprint": "93312bcc3231adb5ff7094685a209d082086f72a4f2fa81bcfc90b0078971765",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1ccd9b62b74e36ffc6c46b74e0c1727907adc1e872a6d25b2b8444742f7afd68",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "A cold blue cast on the marble changes to warm yellow as the slider crosses neutral. The note disclaims Kelvin calibration.",
+      "reason": "The separate Tint control took the marble and foliage through blue and amber together. The numeric cards reversed at zero.",
       "version": 1,
-      "fingerprint": "e2f8181c4a2cef2a854d45788f60eef3456c354276eb65162a21550528d46f11",
-      "reviewed": "2026-12-27"
+      "fingerprint": "89006adcbc9f1ac61df0e09bc9778b66a823c01c831d41eb6b95c63290baa3fe",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s White Balance settings and color grading overview describe camera color adjustments. The channel-gain example makes no claim to a calibrated temperature.",
+      "reason": "Epic describes white balance and grading. The diagram gives example linear gains without a Kelvin claim.",
       "version": 1,
-      "fingerprint": "46b59d0877fe5769bcf293f324e3fa7b2806262d8ec0d3163918080ae9b3d664",
-      "reviewed": "2026-12-29"
+      "fingerprint": "9448d49c683acbea87b2e84722eb4a03b11c228702c79113d9628c86b9803a22",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Opposing warm and cool illumination appears on one continuous porcelain surface, making a single global correction difficult. Checked at 320 px on the ImageGen study.",
+      "reason": "The porcelain spans both lamp and window colours in one view.",
       "version": 1,
-      "fingerprint": "3911fed9e5fece51f36599fb61ed871d674d6b1b3f21d33ee6a0664db498402f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "75c95abfa717d7871fda4ffa87606754f17c53a87f703fc7a91d215e9172fb84",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "With saturation and contrast fixed at one, the same pale steps swung from blue through near neutral to amber as warmth moved from −1 to +1. The red and blue gain adjustment also changed the shaded leaves. It is not a calibrated temperature control.",
+      "reason": "Red and blue receive opposing gains. The isolated difference shows affected areas regardless of cast direction. Both saved presets restored their actual values.",
       "version": 2,
       "fingerprint": "60c3c790c6e4361378716ef386e87648c9050d99e60e6cd0764be26b1f88dd68",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The pale steps and surrounding pillars shift together from cool blue to gold at unit saturation and contrast. The gains cannot separately neutralize two illuminants.",
+      "reason": "Warmth minus and plus 0.8 shifted steps in light and shade from cool to warm at unchanged saturation and contrast.",
       "version": 1,
-      "fingerprint": "37e1f67e5d39b321f9b0b979948f66087c062207346688deba4f2e1ec6b32b21",
-      "reviewed": "2026-12-29"
+      "fingerprint": "9c7b0369a15699da74fc1f78f517c9df8f727acf3ccc7666611ee338a4419ed8",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Warmth moves from −0.8 to 0.8 with saturation and contrast at one. The caption names the opposing red and blue gains. Keyboard at 320 and 1440 px · Warmth -1 to 1, Saturation 0× to 2×, Contrast 0.5× to 2×.",
+      "reason": "Checked the magnified RGB labels, phone controls, keyboard and pointer divider, offline saved grade in both readers and fallback.",
       "version": 1,
-      "fingerprint": "09ebb6a960b51b20e2ae214cb7049d3fb5f058b9baeadebacb3e3f0613fa2299",
-      "reviewed": "2026-12-30"
+      "fingerprint": "9631dfe50b96de38aedabaf81b75f43fcc7ca8726a07c44eddca5e0e24950192",
+      "reviewed": "2027-01-01"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The lamp reached 0.50 in all channels. Simultaneously the window changed from 0.40, 0.50, 0.60 to 0.33, 0.50, 0.75.",
+      "version": 2,
+      "fingerprint": "7d2a5e81e0d2be6ff0720911319a74561b46ccc0064cfdc95af65d5a4c823d24",
+      "reviewed": "2027-01-01"
     }
   }
 }

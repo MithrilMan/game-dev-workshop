@@ -1,17 +1,17 @@
-## The border between two seeds
+## Let each dot claim the ground
 
-Scatter a handful of seed points on a plane and color every location according to its closest seed. A boundary appears wherever two seeds are equally near. The result divides the plane into irregular cells that can suggest scales, paving or cracked mud.
+Suppose there are just two dots, called seeds. Walk from one towards the other and stop halfway. Both are equally far away. Turn through a right angle and keep walking in a straight line. The two distances grow, but they're still equal. You've traced a possible edge between the cells.
 
-The identity of the nearest seed gives flat regions. Its distance gives gradients towards the centers. Comparing the nearest and second-nearest distances highlights the boundaries, though the difference is only a proxy for geometric edge distance. Choose the quantity that describes the feature you need.
+Add a third seed near that line. At some point it will be closer than either of the first two. That's where their shared edge has to end. In the drawing, move the amber seed and watch which point owns the white ring. Can you predict when the ring will change colour?
 
-## Predict which patch changes hands
+## Keep the closest two answers
 
-Choose two seeds and imagine drawing a line between them. The point halfway along is equally far from both. With ordinary Euclidean distance, every point on a perpendicular line through that midpoint is also tied. Another seed may win before much of the line becomes visible. The surviving sections form the straight sides of the cells.
+For each spot on the ground the live example checks twelve seeds. The distance to the closest is often called F1 and the distance to the next closest F2. Deep inside a cell the winner might be well ahead. At a shared edge the two distances tie, so F2 minus F1 is zero.
 
-Move Seed position in the illustration. Follow a fixed patch of the ground as the amber region advances. Its assigned color can change abruptly when a different seed gets closer, even though its actual distance to the nearest seed changes continuously. These two signals give very different material patterns.
+Compare Seed left and Seed right. Follow the gold cell and look at which neighbours now touch it. Then leave the seeds alone and change Crack width. The bright seam grows around the same boundary.
 
-## Choose a pattern for a cracked tile
+## Which part would you paint?
 
-A constant value per seed can tint each tile independently. A distance gradient creates a soft depression or crown within each region. A narrow band near a nearest-distance tie can reveal the joints between tiles. Combining them lets the color change sharply across a seam while the center of each tile stays smooth.
+Use the identity of the winning seed to give each patch of mud a slightly different colour. Use distance from that seed for a smooth change across the patch. Use a narrow range near the tie for the cracks.
 
-Now widen the search for potential seeds. If a broken corner disappears as soon as the search extends into a neighboring region, the closest point had been excluded from consideration. Moving a seed should change nearby ownership according to distance, including across boundaries of the search grid.
+Look closely at their width. The two distances can pull apart quickly in one place and slowly in another. That unevenness may suit dried mud. If you're laying paving with precisely measured joints, you'll want the actual distance to the cell edge.

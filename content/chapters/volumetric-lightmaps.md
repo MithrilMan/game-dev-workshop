@@ -1,17 +1,17 @@
-## Lighting the head and boots separately
+## The parcel isn't part of the stairs
 
-A tall character stands half inside a low tunnel. The head catches reflected daylight from outside while the boots sit in warm shadow. A three-dimensional field of precomputed lighting can be sampled at different points across the character, preserving that gradient as it moves.
+A lightmap on a step can tell you how bright the tread should look. The parcel is a metre above it. The top may face the window while the bottom faces a dark patch of floor. Copying one number from the nearest step would give a poor answer for both sides.
 
-Some systems store denser groups of samples near static geometry, where lighting often changes rapidly. Visualize their spacing around entrances and stairs. A very thin divider may fall between samples and allow illumination to bleed through. The stored field also reflects the scene at bake time.
+Imagine leaving little lighting measurements hanging in the air along the route. Each can record something about the directions the light comes from. At a spot on the parcel the renderer can blend nearby measurements and use the direction that piece of cardboard faces to work out how to shade it.
 
-## Why put samples in empty air?
+## Where would you take more measurements?
 
-Climb a stairway with a glowing window at the landing. The baked lighting on each step can describe how bright its tread should be. A character holding a parcel needs a different answer halfway up the flight, in the space above those steps. The parcel may face the window, the floor or the adjoining dark corridor as it turns.
+In the drawing, add the gold points. They follow the staircase. The open air above still has the same widely spaced grid. Near a tread or under a landing, a small change in position can make a big difference to the light.
 
-The extra samples in the drawing form a field around the stairs. Each can encode the broad directions light comes from. At a point on the moving parcel the renderer blends nearby samples and uses the orientation of that patch of cardboard to evaluate the diffuse response.
+Rotate the live example and count the points along one edge of the inner grid. Switch from 3 per axis to 6 per axis. The region stays the same size, but 27 positions have become 216. You doubled the count in three directions.
 
-## Spend resolution near the change
+## Look under the landing
 
-Place a bright window in a large warehouse. The open rafters may have almost the same lighting across several meters. Beside the window frame the illumination can change over a fraction of a meter. An adaptive structure can reserve small cells for the latter region.
+Keep the count fixed and increase Grid half-width. The points now reach farther but leave bigger gaps. The study shows where measurements would go. It doesn't calculate the light inside them.
 
-A uniform grid would need eight times as many cells if the spacing were halved on all three axes. That cost explains the appeal of refinement near geometry. For a test, carry the parcel under a low overhang and watch its top edge. A bright strip sliding through solid material calls for checking sample positions on both sides.
+Take the parcel under a low landing in a game. If a bright patch from upstairs seems to slide straight through the ceiling onto the box, check the sample positions above and below it. A few extra measurements around that landing might be more useful than filling the whole stairwell with a finer grid.

@@ -1,19 +1,17 @@
-## What travels after a pebble lands?
+## Watch one drop first
 
-The impact disturbs a small patch of the surface. Neighboring patches respond to the difference in height, carrying a disturbance outward while damping gradually removes energy. The expanding ring travels much farther than any particular patch of water moves sideways.
+Imagine floating a tiny cork on a still pond. When a ripple reaches it, the cork bobs up and down. The ring can cross the pond without carrying the cork all the way to the other bank.
 
-Drop two pebbles near each other. Where their waves meet, displacements can reinforce or cancel. An animated ring texture is economical for an isolated splash, while an evolving height field can also respond to other ripples and boundaries. Grid spacing limits how finely those interactions appear.
+Advance Time after impact in the drawing. Watch the distance from the white dot to the first ring. The ring gets bigger as the stroke gets fainter. Those two changes tell you different things. One is how far the disturbance has travelled. The other stands for how high the water rises and falls.
 
-## The ring is a clock
+## Now watch the halfway point
 
-Increase Time after impact in the illustration. The center stays on the white dot while the expanding rings grow fainter. The fading strokes represent decreasing wave height. The radius can grow while the visible height shrinks. For a simple game effect, doubling elapsed time at constant propagation speed doubles that radius. A fade curve can be tuned separately.
+In the surface study choose Troughs meet. A trough is the low part of a wave. Find the little gold float halfway between the drops. Read its water level, then switch to Crests meet. The float simply marks the surface at that spot. Step back and forth between the two times to see it rise between the rings. The two sources are still the same distance apart. What changed was which part of each wave reached the centre.
 
-Take two raindrops landing at different moments. If their rings travel at the same speed, the older one stays larger at any given instant. Giving every new ring an independent start time lets the water tell a short history of the rain.
+The example works out a height for each ripple and adds the two numbers at every point. Halfway between these identical, simultaneous drops, the two waves have travelled exactly the same distance. When one pulls down, the other does too. A negative reading can be just as much a sign of reinforcement as a positive one.
 
-The live surface adds two sets of rings. The center sits equally far from both simultaneous impacts, so it always receives matching phases. A positive readout there shows two upward displacements reinforcing each other, and a negative one shows two downward displacements doing the same. Look off-center for cancellation, where a crest from one source can meet a trough from the other.
+## Where would you find a quiet patch?
 
-## What a wall changes
+Look a little to one side. The distances now differ. A crest arriving from one drop can meet a trough from the other. If they're equally big, the surface is level there for that instant. Move the sources apart and watch the pattern shift.
 
-Put the first drop beside the straight edge of a pool. A ring drawn in open space simply continues across the paving unless a mask stops it. A modeled wave can return from the boundary and meet the part that traveled directly towards the viewer. That reflected motion helps establish the shape of the pool.
-
-For a grid simulation, consider how far the disturbance travels during one update compared with the spacing of the grid. A method that exchanges information only with immediate neighbors can become unstable if asked to carry a wave across too many cells at once. Smaller simulation steps let nearby points respond in sequence.
+This simple addition works well for small disturbances on open water. For a stone dropped beside a pool wall I'd also look for a returning wave. The rings in this study leave the patch without bouncing back.

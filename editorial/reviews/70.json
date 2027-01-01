@@ -18,9 +18,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Rotation exposes the second summit from behind while counts stay put. Extra subdivisions narrow the wire cells.",
+      "reason": "The dense preset replaced broad triangles with narrow grid cells and a recognisable peak.",
       "version": 1,
-      "fingerprint": "bf368910588431703be4bb88eb2eff37d012f020526a495b55e8d564f5cadcf8",
+      "fingerprint": "b680cd81a26d7a8d2645502e0277881491c0f0a7f349e7f5d8d551e0cba9936b",
       "reviewed": "2027-01-01"
     },
     "sources": {
@@ -39,23 +39,23 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The landscape grid samples one hill function at different spacings. Its wire overlay and sample totals agree with two triangles per cell.",
+      "reason": "The island wireframe covers 32 then 2592 triangles. The centre marker is confined to the separate wave function.",
       "version": 2,
-      "fingerprint": "0eb1d6c6add5738ad5167935ad15eb4e7fa3b6ed44089925377d881596f9ed91",
+      "fingerprint": "2238446a4f89e7be86666e93d8f816a0788d25783c5abaf75005fc36f3be40b5",
       "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Four divisions show 25 samples and 32 triangles. At 36 the smaller rise has distinct shoulders and the count reaches 2,592.",
+      "reason": "The same hill went from 25 to 1369 samples and recovered the second summit.",
       "version": 1,
-      "fingerprint": "96b0285e4d79842da00184ad9e02a6e1ddf84fb13bb5dafa4727b8fdd1f37e57",
+      "fingerprint": "1aac8924f2a72aca52b481b94a4a5ede199bc433c9537912ad389df78482e902",
       "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Checked phone readouts, scale keys, enlarged strip, offline Studio angles and illustrated fallback.",
+      "reason": "Both mesh counts and peak profiles remained available by keyboard in the article and narrow Studio.",
       "version": 1,
-      "fingerprint": "6530bd63dea8d19b6738ed83f4a72c5bf509246e4c854da4fc621c1b3c247a48",
+      "fingerprint": "3136d201600675899db49fca072b41551b6d26bf3f8f609cea6f139db889292b",
       "reviewed": "2027-01-01"
     }
   }

@@ -1,17 +1,17 @@
-## Follow a lantern through a patch of fog
+## Put a second light in the shadow
 
-A lantern moving through a dark street should illuminate mist near itself, leave distant fog dim and cast a volume of shadow behind a post. Many real-time solutions divide the space in front of the camera into small cells, estimate lighting there and integrate those contributions along the view.
+If the wedge were a hole in the fog, a lamp inside it would have very little mist to light up. If the sign merely blocks the first lantern, the second lamp could make the same patch glow.
 
-A thin bright beam may occupy less than one cell and appear blocky. Reusing earlier frames can hide that pattern, yet a fast lantern can leave a luminous trail. Compare the stopped lantern with the same light in motion before choosing a sampling resolution.
+Change Shadow weight in the drawing. Follow the air just below the grey bar. The amount of mist stays the same on either side of the shadow. The light reaching it changes.
 
-## A view through three cells
+## Look through the alley one layer at a time
 
-Imagine three successive pockets of mist between the camera and a doorway. The nearest pocket sits in darkness. The second catches a lantern. A solid post blocks direct light from reaching the third. The middle pocket adds a glow, but some of that glow is lost on its way through the nearest pocket. All three can reduce the contrast of the doorway behind them.
+Imagine three pockets of fog between you and a doorway. The nearest one is dark, the next catches the lantern and the last is in shadow. All three can obscure the doorway. The bright one also sends light towards your eye, and some of that light is lost in the first pocket.
 
-In the diagram, vary Shadow weight. Look for the region where the blocker prevents light from reaching the fog. That region still contains fog. Move another lamp into the shadow and the air there could become bright again. A carved hole in the density would behave differently.
+The live example divides the view into little boxes called cells. Each holds an estimate of density and light. Looking into the picture, the shader combines the contributions of 24 layers, keeping track of how much you can still see through the layers in front.
 
-## Where to spend the samples
+## Why is the shadow shaped like stairs?
 
-Imagine stretching the same number of depth layers across a whole valley instead of one narrow street. On average each layer now covers more space. A nearby shop sign may light several layers in the short setup and barely register in the longer one. Some systems concentrate the finest cells near the camera to preserve close detail.
+Compare Coarse grid and Fine grid. Follow the diagonal below the block. The boxes get smaller across the image, so they can describe the sloping edge more closely. The grid is twice as wide as it is high. Double the rows and you double the columns too. That's four times as many cells even before you touch the depth.
 
-To investigate a chunky cone of light, leave the lantern still and bring the far limit of the effect closer. A cleaner cone suggests the spatial grid needs attention. A trail visible only while the lantern moves points towards the way lighting from previous frames is reused.
+Try removing the shadow at the fine setting. If the wedge disappears while the block and the glow remain, you have a useful clue for the alley. Check the way the fog receives shadows before changing its density.

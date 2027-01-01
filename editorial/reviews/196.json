@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Turning the hill exposes a raised edge around the dark area. Radius changes the span of that edge in both directions.",
+      "reason": "The larger preset spread the dark region and raised lip across the hill without moving their centre.",
       "version": 1,
-      "fingerprint": "b0905731adc4ddb1872a5017a1ca33fd44880fa811e15a50dd92c6c4428f816e",
+      "fingerprint": "c97d46bfa127f8ca7bdc2a757eab2b85c777fc3e2ae48cc64800cf17f2eedb50",
       "reviewed": "2027-01-01"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "The terrain function adds a ring and subtracts a bowl from a hill. The drawing applies that profile to a level surface. Neither drives collision.",
+      "reason": "The island adds the rim and subtracts the bowl before building its mesh. No wave marker reached the crater.",
       "version": 2,
-      "fingerprint": "1350e2a9287981bfb0ad883630de53b881dc7cf9ea6cfe419bc62c1cd8f96a7e",
+      "fingerprint": "2c700c35bddd9bc287c20e61d2e7c2fce299aa33d2b489daa4d5e37e07f84f5c",
       "reviewed": "2027-01-01"
     },
     "evolution": {
@@ -53,16 +53,16 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At 50 degrees the small pit becomes a broad bowl. Its lip shifts from 0.24 to 0.92 units out while the centre offset remains 0.49.",
+      "reason": "Widening the dark bowl changed the rim radius from 0.24 to 0.92 with a fixed 0.49 centre depression.",
       "version": 1,
-      "fingerprint": "d73e31f476b598e0dce63d04eacb9ce87f90d0965b93032f52a6e7a78609f96c",
+      "fingerprint": "e4983a7ee5534c5156751058edbfb170fda88ab2d372f53ba2268a8f72a8d50e",
       "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Used keyboard and reset, enlarged the matching road strips, inspected phone layout and recovered offline Studio and fallback.",
+      "reason": "Keyboard presets kept the rim and numeric radius legible in the desktop reader and narrow Studio.",
       "version": 1,
-      "fingerprint": "d0d09f9d3229171278bcb86c0a3b6f9ee51af0e2822ce47f7a766586449d1b6f",
+      "fingerprint": "0128b5ad7ba668462cbd453439d74997c4d72d5666b85aef725c3ea721dca203",
       "reviewed": "2027-01-01"
     }
   }

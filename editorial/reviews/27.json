@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The arrows distinguish vertex normals from bevel geometry. A panel test separates weighting errors from hard splits and actual silhouette defects.",
+      "reason": "A dent visible only in the reflection motivates changing the direction of a shared corner before changing geometry.",
       "version": 1,
-      "fingerprint": "20eaca90dbe50c47c5534e582032605a51c8ff5223bf3256f7ba54e03c61b44b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6f0bf7d18330150bc014789c88837601f46cda814d132884846e2b04b8f8a375",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At both ends of the bevel the gold arrows lean closer to the broad panels’ cyan normals in the weighted view. The bevel and the housing geometry are unchanged.",
+      "reason": "Both gold arrows turn closer to the large panels’ cyan normals while the bevel stays in place.",
       "version": 2,
       "fingerprint": "dceff7474f97d0629b10bb677ea8ee274f2589943954419d5976e9f02c249a84",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Face weighting moves the reflection away from the face center without moving a bolt. The paired angle control allows the same comparison from behind.",
+      "reason": "Turning the housings to the back revealed a flatter highlight on the weighted panel. Restoring equal weights matched the faces.",
       "version": 1,
       "fingerprint": "4ebe158d403497bca76916d2088d718e868224e4378f53b8ee2c01f0f42d5124",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "The Bevel modifier's Face Strength assignments connect directly to Weighted Normal's Face Influence option. Face Area and Angle explain the bias toward wider neighboring faces.",
+      "reason": "Blender documents Face Area weighting and bevel face strength. This implementation uses triangle area.",
       "version": 1,
-      "fingerprint": "59c8c57748da6e0a3cb762f443442492ac57d4008cf5c4f17a41fdb7dbd3b671",
-      "reviewed": "2026-12-27"
+      "fingerprint": "71723d2cceb7575b89e66620cb0a68abc65889dbe7218cf5f193f95340274564",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Broad reflections remain flat beside the bright chest bevels at 320 px. The caption describes the target appearance without inferring the underlying weights.",
+      "reason": "A bright strip runs from a broad flat lid to a narrow metallic edge.",
       "version": 1,
-      "fingerprint": "5b8e4ee7fe1ad04b5a47f4bcf4bc61c6ae6d2fceb06a259104b8aa2c64f2ad76",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d9bbd1d42b3334864161151b422830242952a6cfe563fa3bcc2c354e4d872cfe",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Equal weights produce matching blue panels. Increasing the area weight flattens the highlight over the broad right face, especially when turned to the back. The silhouette stays fixed.",
+      "reason": "The mesh sums unit normals or area-proportional cross products and blends directions while keeping positions fixed.",
       "version": 2,
       "fingerprint": "1a51a51c3e6b33d71a7d328d8f8e3d3fef1769a8c888ecda82664c7692a6d08f",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At full area weighting the highlight on the right box aligns more evenly with the top edge. The already rounded geometry keeps its outline throughout.",
+      "reason": "At 25 degrees the initially matching blue panels differed in highlight width on the right face at full weighting. The outline stayed put.",
       "version": 1,
-      "fingerprint": "783cc759f6fc262a2b1bea6a2848aa2f047036deeccb6f38366c99d890a0b1ca",
-      "reviewed": "2026-12-29"
+      "fingerprint": "36b4084a080c62a7c4564449c7c5fc49fc964a02a21bfe75be1fbac1ea4ae953",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At the same 25° angle the right face changed to area weighting. The description distinguishes flatter shading from a changed outline. Keyboard at 320 and 1440 px · Face weighting 0% to 100%, View angle -180° to 180°.",
+      "reason": "Checked magnified arrows, narrow housings, keyboard rotation, offline settings and still fallback.",
       "version": 1,
-      "fingerprint": "f04ebf5374d131f7797bff84f797822e8568d8badc097a3446640115bc4341e6",
-      "reviewed": "2026-12-30"
+      "fingerprint": "d3f90f0319352e372f65320525159c17f887cfca5042dc08aa68a4a00fbe768e",
+      "reviewed": "2027-01-01"
     }
   }
 }

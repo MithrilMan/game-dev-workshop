@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "Even the minimum admits 14 sites. The reverse side retains bare steep faces at maximum.",
+      "reason": "Both presets changed coverage up the hill while its steep front stayed largely bare.",
       "version": 1,
-      "fingerprint": "1b8e96bd18b9c043a23c4d90cb066227375c9c22deb6218d95c78065f377ec47",
+      "fingerprint": "e309298b4a7a608e5c35ddd24d1afdeb2fb125dec6f66ea013aba4e0100bcd90",
       "reviewed": "2027-01-01"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Elevation relaxes while the slope rejection persists. The observed range is 14 to 243 trees, with no competition test.",
+      "reason": "The island still rejects slopes above 1.3. The new water marker lives outside the island function.",
       "version": 2,
-      "fingerprint": "39b3364c7cf4491a25c16ee091609e3b1832cb0a22adce17a1642368bf078480",
+      "fingerprint": "54bb942e780b8618eef1de0f3424aaadf9b72dfc2f4760fbe0155c4914ea57f0",
       "reviewed": "2027-01-01"
     },
     "evolution": {
@@ -53,16 +53,16 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At 25° the higher line admits 243 trees up from 99 among the same 270 candidates.",
+      "reason": "Relaxing elevation grew the trees from 99 to 243 of the same 270 candidates.",
       "version": 1,
-      "fingerprint": "64c7f35eb7f269217fd64159a58a4b65061ab1aa389865ce214fda4845c92936",
+      "fingerprint": "85297c878883bde674edb67220ae9da8904392c9d27b6c26a57b58b090dd28c6",
       "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Counts and tree line remained usable on phone and in saved offline views. The path diagram still works without WebGL.",
+      "reason": "Keyboard presets left the exposed slope visible and tree totals readable in desktop article and 320 px Studio.",
       "version": 1,
-      "fingerprint": "b1758374c38f2906c6338c49295426d7c592e2bf6933920f3ba9eaee9c5c3a98",
+      "fingerprint": "67ea3925301ca080773303a883120b3e9a6463669583854795ffa9d356781d15",
       "reviewed": "2027-01-01"
     }
   }

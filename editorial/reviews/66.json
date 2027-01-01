@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The diagram uses Wind strength for the frozen gust while the reed example separates phase and amplitude. Fixed roots, neighboring tips and a stretched reed make each choice visible.",
+      "reason": "A field leaning as one board motivates root weights and a shared wave with different phases across the hill.",
       "version": 1,
-      "fingerprint": "4fed34717a907c9bc259f911d8d54347f8632af644d6091b4c3706ab977fb8af",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1e5bb58e815156f70afc8f3706fce5dd15885d1d6d865905c112c6157b02d7f2",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The fourteen gold roots stay on the ground through the gust. Tips near the middle bend less than the ends, showing the correlated bend across neighboring blades at one instant.",
+      "reason": "The gold roots stayed on the baseline as the fourteen tips bent by differing amounts.",
       "version": 2,
       "fingerprint": "119dd15e5cf152358a1e9a556e5342728e28811d18ee652b9130649b92455f9b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The foreground grain heads sweep right in successive rows while lower stems curve up from below. Direction reads at phone width as a still pose.",
+      "reason": "The nearest seed heads lean over the stems in the foreground.",
       "version": 1,
-      "fingerprint": "1e720fdb2f70ea1cadee9aae801d58544dbc817cb67d3ba0d82fd4e08894f799",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4b787636a33fea4250ba457208cfe71a668e15f8c94c149bccf6e327df9d0d92",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Wind strength moves blade tips progressively away from their roots. The controls compare amplitudes at a single gust instant, so uneven bends do not imply a playback sequence.",
+      "reason": "Setting bend to zero removed all gold arrows and stood the blades upright. Restoring strength recovered the travelling pattern.",
       "version": 1,
       "fingerprint": "31b213c7c0ffa9cf5612c04814ac02f7565b6fb1e946f43b21977516f4c40128",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems 7 varies motion with time and position. Epic defines the material offset of a vertex and Pivot Painter describes traversing the hierarchy. The SpeedTree chapter discusses moving leaves and their shadows. The same links remain after narrowing the tree comparison bibliography.",
+      "reason": "GPU Gems covers position and time. Epic documents vertex offsets and hierarchical Pivot Painter movement.",
       "version": 1,
-      "fingerprint": "22fa87bf12ca2624a16283f57ef544a6863fe2ea60f4936a0fe2a017b543cfbd",
-      "reviewed": "2026-12-30"
+      "fingerprint": "628c854668e7669d49cd43cd6f884811f71e28bd2943ab5fa17cc409b56fbdf6",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Zero strength removes the wind arrows and the collective lean. At full strength sweeping phase changes which patches bend left or right while the blade roots stay put. Arrows sample the middle row of a sine field.",
+      "reason": "The blade displacement grows with squared height. The arrows sample one middle row of the sine field, distinct from the front row.",
       "version": 2,
       "fingerprint": "f9bfc4349c61de73648d39730c09a96f4bc82aa03e9394c7ab9108d6066a69f4",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At 95% bend the middle arrow reversed between 90° and 270° and reed tips leaned in patches over stationary roots. The question separates height weighting from a uniform shift.",
+      "reason": "At strength 95 the central arrow and bend beneath reversed from phase 90 to 270. The soil stayed fixed.",
       "version": 1,
-      "fingerprint": "fc381f47ede1680c3022925b689363405d4705ccc7e51e686b72ff4310fadefe",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a3bdceea18547b14ffe1688a05a039afcca8549d6dce734859ba68151aa9c4d9",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The two named phases are half a cycle apart. The caption relates the central arrow reversal to the lean below it. Keyboard at 320 and 1440 px · Gust phase 0° to 300°, Bend strength 0% to 100%.",
+      "reason": "Checked mobile arrows, enlarged roots, keyboard phase, saved offline settings and the still fallback.",
       "version": 1,
-      "fingerprint": "5273700783da89f5552e9cb53ba8ab70acb51c151116b5288fe700017e48926f",
-      "reviewed": "2026-12-30"
+      "fingerprint": "21d2db9b9ec1c554e26453616d390abe4f0082f8e7b338261c8d6b63d300eb56",
+      "reviewed": "2027-01-01"
     }
   }
 }

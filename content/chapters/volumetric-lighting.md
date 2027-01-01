@@ -1,17 +1,17 @@
-## A flashlight beam seen from the side
+## How can you see a beam from the side?
 
-A flashlight aimed through clean air may show only a bright spot on the wall. Add suspended dust and some light traveling through the beam scatters towards an observer standing beside it. The cone becomes visible through the space between flashlight and wall.
+Light travelling straight from the lamp to the page never reaches an eye off to the side. You see the page because some of that light bounces off the paper towards you. A speck of dust halfway down can send some your way too. Fill the beam with enough specks and you can see its shape in the air.
 
-Imagine stepping along each viewing ray and asking how much illuminated material sits at each step. A crate blocking the flashlight changes which steps receive light, creating a dark wedge in the volume. The accumulated result depends on illumination, density and how readily light scatters towards the viewer.
+In the drawing, follow the cyan path. Change Scattering and watch the space above the pool of light. The drawing holds the floor steady so you can concentrate on that extra path.
 
-## Two paths meet in the air
+## Try it in a dusty room
 
-Choose a small pocket of dust halfway down the flashlight beam. First follow a path back to the lamp. The pocket can receive light if that path is clear. Then trace the path towards the camera. The viewer can see a contribution from the pocket if some of that light turns towards the lens and survives the trip.
+Choose Bare pool and move Lamp angle. Can you tell where the lamp points just from the bright patch on the tiles? Switch to Visible cone and follow the shaft upwards. Now raise Air density further. Keep an eye on the pool as well as the cone.
 
-Place an opaque board in each path in turn. Between lamp and dust it casts a shadow into the air. Between dust and camera it hides the illuminated pocket from this observer. A second observer standing to one side can still see the pocket in the latter case.
+For each line of sight the example takes 28 samples through the room. At each point it estimates how much light can get there from the lamp and how much can make the rest of the trip towards you. The readout describes light surviving from the back wall. It's a useful check on how much the haze is hiding.
 
-## Turn the scattering up slowly
+## Would more dust help?
 
-Use Scattering to compare the bright pool with the cone above it. At a low setting the illuminated ground tells you where the lamp points. At a higher setting the cone gives away the lamp’s position even if you crop the lamp itself out of the picture.
+A little dust gives light more opportunities to turn towards your eye. A lot of dust can prevent light from reaching the book in the first place. It can also hide the lit page on the way back.
 
-The diagram isolates the extra visible contribution. A real increase in dust can also remove light from the path towards the floor. In very dense smoke the bright patch may become harder to see. Brightening a halo around the bulb alone would miss both that loss and the shape of the intervening beam.
+The example follows light scattered once. In thick smoke it can change direction many times. For the library, I'd stop increasing the dust as soon as the beam leads the eye to the book and check that the writing is still visible.

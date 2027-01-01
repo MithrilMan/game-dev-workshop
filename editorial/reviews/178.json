@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Constructs a cell boundary with the perpendicular bisector, then separates seed identity, distance and edge signals with a tile example.",
+      "reason": "Two seeds construct a perpendicular boundary. A third explains where a seam can end and why the distance gap varies.",
       "version": 1,
-      "fingerprint": "ecd241ab86103a3b1e3d77943fd641c79aec19b15887d797bcf9acab39601fce",
-      "reviewed": "2026-12-27"
+      "fingerprint": "306f5578d4de15040dbeafc605b08510fc93cf88fc98f330ac5410661ac94065",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The white ring initially belongs to the cyan seed. When the moving gold seed becomes closer, the highlighted distance segment changes direction and the matching cell changes to gold.",
+      "reason": "The ring changed from cyan to gold as the moving seed overtook the fixed one. The shortest line changed with it.",
       "version": 2,
       "fingerprint": "970c0f942c6d068215d1b1bf0b80140c374ef50301425e45f6d52ae34ff046aa",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Dark branching cracks enclose distinct irregular clay cells at phone size. The caption frames the clay as a visual analogy.",
+      "reason": "The dried mud has junctions where three cells meet.",
       "version": 1,
-      "fingerprint": "7f9c1a731d47e47ec466331277eaa503b65750b33c4858d77cd95131d836109b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7c60240daeba14d5b5bcdf33717c969a731e6a7c3841b46976a69aa76791e5d7",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At half travel the white probe is still cyan on the phone view. Continuing toward it switches both the winning distance and cell color. The caption identifies discrete grid samples.",
+      "reason": "Crack width broadened cyan joins around stationary sites. Seed drift changed the partition itself.",
       "version": 1,
       "fingerprint": "7a1d010437212f2732fbf1a809de397d5155b2e8bd7836e15985e694b5f1485b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender’s Voronoi Texture defines cells through distances to seeds. The Book of Shaders develops the point search and cellular construction used by the colored diagram.",
+      "reason": "The Book of Shaders develops the nearest-point search. Blender describes Voronoi distance outputs.",
       "version": 1,
-      "fingerprint": "3307fc43b5e4b087d4cb7918aa777908be4c04926d3299ed5ddff967ef07a7ae",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c9f5c2dcd56c8a9141b29ae90f7676766b089fcd968d8f6a9674a2cf76709240",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Drifting one seed moves the gold cell and changes its neighbors. The crack slider instead broadens the bright boundary around stationary sites. A difference of distances makes the visible line width direction dependent.",
+      "reason": "The fragment shader compares twelve sites and thresholds the second minus first distance. The resulting seam has uneven thickness.",
       "version": 2,
       "fingerprint": "053343f4d7049edde0fb2b2b576a892915a1d53b550a85b210ee31d2377fd7b3",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Moving one site shifts the gold cell and its junctions while the crack setting and eleven other sites stay unchanged. A tie between nearest distances locates each seam.",
+      "reason": "At width six the amber cell travelled across the centre and gained different neighbours while the other dots stayed still.",
       "version": 1,
-      "fingerprint": "df97a14f4d82c9d55a79cf6c867c6915ca2ee71e751c5ca86bda39d663c93405",
-      "reviewed": "2026-12-29"
+      "fingerprint": "55445be8557288a1480eb9d391402d1a74af229343bde17ea7c0e83e871d1157",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The moving seed and its shared edges are described separately. The output gives 12 sites and near-equal distances at the boundaries. Keyboard at 320 and 1440 px · Seed drift -100% to 100%, Crack width 1% to 20%.",
+      "reason": "Checked narrow seeds and magnified distance, keyboard, offline restoration and fallback.",
       "version": 1,
-      "fingerprint": "56e5e71427fa2f269e0154618b2e16d51def8d259717c19a0cac883cabc10c61",
-      "reviewed": "2026-12-30"
+      "fingerprint": "b1160d87e278688175b7befd4741b89573b6c48ff19e89ad7273961a21cb246d",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -18,10 +18,10 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "The tree-count slider fills fixed slots and reverses down to one tree. The reference stays unchanged.",
+      "reason": "The dense setting filled the lower slopes while leaving the summit visible. The separate slot drawing is unchanged.",
       "version": 1,
-      "fingerprint": "2d995233621f1498c202c2dd9cde74f062ad0227c531e94e186c8c74baa4abf4",
-      "reviewed": "2026-12-31"
+      "fingerprint": "c1530530b133addc9141fc502ff615a03e413578d9c7045005d7e4c4f68ef41b",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
@@ -39,31 +39,31 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Confirmed separate trunk and cone InstancedMesh groups. Orbit exposes the hill behind the trees. The limits yielded 5 and 306 accepted positions, both with two groups.",
+      "reason": "The island instantiates separate trunks and crowns. It never enters the water function.",
       "version": 2,
-      "fingerprint": "914a8fc40950b878d9b21f0b5079597ab6fe2ebc8a2762d59757d126681ae3e1",
-      "reviewed": "2026-12-31"
+      "fingerprint": "6e520adc0507a738277941fca980c84c32e09a5b8e7fc33463a4ab4449630b37",
+      "reviewed": "2027-01-01"
     },
     "learning": {
       "status": "verified",
-      "reason": "The two forest densities showed 21 and 306 trees. Both used two batches and turning the denser view kept the count. The two batches separate trunks from crowns.",
+      "reason": "Retested all three course presets at 1500 and 320 px. From 21 to 306 trees the two batches persisted. Look across rotated the dense grove to 110 degrees with the same count.",
       "version": 1,
-      "fingerprint": "abd361f046d1d49c2c7afd0639fad469287e6a97cc0b3fb5e076baf2c1b7662f",
-      "reviewed": "2026-12-30"
+      "fingerprint": "e10aa927682fab7b8adb7a0606f8fb9c54f49e2968085f0e83560124cf6f8fea",
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The presets at 25 degrees gave 21 and 306 trees with two batches. Both answers separate repeated vertex work from storage.",
+      "reason": "Changing candidate count yielded 21 then 306 trees with two batches each time.",
       "version": 1,
-      "fingerprint": "201b832bf852bdbd4fcba9f3147031f557314314daeb6ebddfbd799541239d0b",
-      "reviewed": "2026-12-31"
+      "fingerprint": "1d13091868979e74540a203d7a6e95686a9c7489d18df4339921844438ad1929",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Verified narrow count labels, keyboard orbit, enlarged plate, scene restoration offline and unavailable controls over the forest still.",
+      "reason": "Preset changes by keyboard kept tree and batch counts readable at 320 px in Studio and 1500 px in the article.",
       "version": 1,
-      "fingerprint": "2460e5977b5d8b35e54142dff914aeded99dd046a8db3f79a018dd5cf8175675",
-      "reviewed": "2026-12-31"
+      "fingerprint": "c3c44c52f987bc765d2b90df8bdfe3021f5d71fdf6f8bbfc09cb36aeba07d935",
+      "reviewed": "2027-01-01"
     }
   }
 }

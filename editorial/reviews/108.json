@@ -25,9 +25,9 @@
     },
     "interaction": {
       "status": "verified",
-      "reason": "At quarter turns saw 0.31 down, 0.20 across in reverse, 0.31 up and the original offset again.",
+      "reason": "The fixed phase gave a narrower crest with horizontal motion. Only the original marker travelled along the wire grid.",
       "version": 1,
-      "fingerprint": "c72a6297b6401c3f875ba19250107c30c2c75f948e95d6a00a9ac8483c2aa022",
+      "fingerprint": "d4551ab2f9a979f6f264a2d105f201b3d3d52b8222502271e7df77f374cb9b5d",
       "reviewed": "2027-01-01"
     },
     "sources": {
@@ -39,9 +39,9 @@
     },
     "study": {
       "status": "verified",
-      "reason": "Landscape offsets mesh samples in both axes from a common phase. A full cycle returns the marker to its start. The marker is a surface sample.",
+      "reason": "The Gerstner branch returns its two-axis offset before the midpoint marker for ripples. Verified a single moving dot.",
       "version": 2,
-      "fingerprint": "d542f9194b8ddde10e352879a42e3980115be2bd4dbc03e432a6dd2156cddb36",
+      "fingerprint": "4558f210023d4a5f7e71fbe501e5f3026251924a6e05898f63c5cfef516e5c32",
       "reviewed": "2027-01-01"
     },
     "evolution": {
@@ -53,16 +53,16 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At phase zero the marked point changes from zero lateral motion to 0.20 across at 95%, with zero rise.",
+      "reason": "At phase zero the marker moved from zero to 0.20 across with zero vertical change.",
       "version": 1,
-      "fingerprint": "0500fba85a06fe8480914f70060139319e3e918eff00fafdeb9e9976ef3730cc",
+      "fingerprint": "e645f302036767391641cf5dd9d171eced8a7c868b15935078a24664b71183cb",
       "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Marker and readings remained available at phone width. Checked keys, reset, offline Studio restoration and fallback.",
+      "reason": "Both offsets were available after keyboard selection in article and 320 px Studio. The wire crest remained visible.",
       "version": 1,
-      "fingerprint": "88057f27d873be0b051e772798662bf82dd0497ad5d4cc7e4ccff468120af23e",
+      "fingerprint": "532d7061db56524f5e1d8d12c66a45ee2e15fe6f579f3bd7a6dcbbcb3f6af3bd",
       "reviewed": "2027-01-01"
     }
   }
