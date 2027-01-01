@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Shows why an occluded stripe can stay blue under a second lamp and uses a moving headlamp to test projection scale and coordinates.",
+      "reason": "The rose window and a moving guard distinguish filtering one lamp from painting the stones. A blue second light tests that difference.",
       "version": 1,
-      "fingerprint": "f4ab4e4d0085d8a9fb94b6dceead879cac3fcd6dea3019052ece04c58d37e1e8",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f88d451fcae0419420c8f5281f825f796cd5c4a22f4aad70827ee52391571932",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "One dark bar projects one wide gap onto the floor. Increasing to nine bars resolves nine corresponding gaps while the unobstructed beam spans the original floor width.",
+      "reason": "One bar interrupts the middle of the pool. At nine, each bar has a wider corresponding gap at twice the projection distance.",
       "version": 2,
       "fingerprint": "ababafc7cd6625c5537e5b20ed721b4612066dbf829f3d0eca4f68f639455cfe",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The bright radial pattern changes direction at the wall and stretches across the floor. Individual projected petals remain readable on a phone.",
+      "reason": "Petals continue across the wall and stretch onto the stone floor.",
       "version": 1,
-      "fingerprint": "44443d8117773cc8827e6a70d3cd46b501604e7d5660268840a2b298ea91ab69",
-      "reviewed": "2026-12-27"
+      "fingerprint": "574fa9fec8b593ada1b9a424a335af60d168bb6079340a4200809d9530f8aac3",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity’s spotlight cookie guide explains preparing a grayscale projection texture. Epic’s Light Functions describes the broader material-driven filtering of light intensity.",
+      "reason": "Unity explains grayscale cookies on spotlights and Epic documents programmable filtering of a light.",
       "version": 1,
-      "fingerprint": "02b9adcb140125fd89745ad5c76665a2a2a9a4f3ae8319a364a15efa4564772f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "df4522f88739c121c8c8f37fd8ae58029f6fb6bc2f343d6f2fbc03c364e2a4ce",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The bar count selects one to nine interruptions in the projected light. Each floor gap is broader than its source bar, matching the widening beam.",
+      "reason": "Two repeats leave broad strips. Fourteen pack much narrower bands into the same mask on the same projecting stones.",
       "version": 1,
       "fingerprint": "1e15698e8dec4904a2a9a401a241c811f9bbb949ff726f206d315e563ee32028",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Two repeats cast broad bars and fourteen narrow them on the same projecting stones. Opposite turns reverse the incline in the preview and on the wall. The spotlight uses a mask without real grate shadows.",
+      "reason": "Three.js projects the generated stripe texture from one spotlight. The preview uses that texture and no grate geometry blocks the beam.",
       "version": 2,
       "fingerprint": "bcd34dc4788b91cffcac9d366beae6638b54084efb301da2771d0511a14839bc",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The preview and projected stripes reverse their slant together between −45° and +45°. Buttresses stay fixed. A six-repeat spotlight texture supplies the pattern.",
+      "reason": "At six repeats the stripes on the two pillars tilt down then up towards the right in step with the mask preview.",
       "version": 1,
-      "fingerprint": "fb71325b42b14974b7c35725b78ba6f0e2ebffda75ce72b4083cbf8396e011b2",
-      "reviewed": "2026-12-29"
+      "fingerprint": "7c38811cfc74dc2f1d574f65d734666711bcb19c67fa96bb916c2344b6283303",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The upper-left cookie reference and a reported 45° rotation distinguish shifted bright strips from movement of the buttresses. Keyboard at 320 and 1440 px · Grate frequency 2 to 14, Mask turn -75° to 75°.",
+      "reason": "Compared mobile preview and wall, keyboard turn, enlarged cone, restored Studio offline and inspected fallback.",
       "version": 1,
-      "fingerprint": "d045361bf7fd5674cfe92ca02f770bb9dcbd717a398274de8cbc52304c3c1c0e",
-      "reviewed": "2026-12-30"
+      "fingerprint": "9ca750e95e6e65585529ebba8123ca66a942de814d22cfbac2515e8d699c72a1",
+      "reviewed": "2027-01-01"
     }
   }
 }

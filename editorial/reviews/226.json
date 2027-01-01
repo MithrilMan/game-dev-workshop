@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The road ghost supplies a controlled observation. Moving a grate across the sun requires a visibility estimate absent from the simple chain of disks.",
+      "reason": "The castle ghost crosses a river bank. The opposite lane prediction leads to a practical question about hiding flare behind pillars.",
       "version": 1,
-      "fingerprint": "bb2f02a4ef0b9e0138f8c68c1b50a6c10b6bf28fdd3a2a069d20393dccedd95c",
-      "reviewed": "2026-12-29"
+      "fingerprint": "fc7e95f134134ecfa743973d3e0eee7926ac44288a966978a594bc5bd213359a",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The source, image center and faint ghosts lie on a shared line. The farther ghosts shift opposite the source, making their optical relationship evident.",
+      "reason": "After centring the source range, 50% stacks the ghosts on a vertical through the dot. Either end sends the last ghost to the opposite side.",
       "version": 2,
-      "fingerprint": "cdb18da21016683f481400f413e3fa0c8ec4f6efe46ede6183f1e88f4821d525",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e76e2eaf0dbb27b340e2c2a28350a05f0d2e91a2bded0b7710b427dbc8e7845b",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Translucent colored shapes form a diagonal from the upper left sun across the towers and below the bridge, distinct from the stonework. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "reason": "The coloured chain crosses sky, stone and water along the line from the sun.",
       "version": 1,
-      "fingerprint": "b2e1d710d23f16053ef660063499ac6e480998828a290e29b8a54c556859143b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "52c15082928eb0d3f7a3d56e80d87d4d45aeb0745e45c49b093b8f0591a7476d",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Sweeping the source past the center reverses the far ghost’s side. The center guide makes the simplified alignment predictable.",
+      "reason": "Zero intensity removes the road ghosts while keeping the sun and its glow. Reversing the slider restores them.",
       "version": 1,
-      "fingerprint": "65de41c87954bdf169be03f10a9e61e2fc3df34b7aa33354ecf97d1b8717375c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5bc67370ebb2904084731ef7ad72717795655930d2534392a7c8ca15fc0bed37",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s lens flare discussion covers the image effect. Unity’s built-in flare asset and SRP occlusion settings ground the separate behavior of ghosts and source visibility.",
+      "reason": "Epic documents image flare. Unity covers flare assets and occlusion settings, which the example omits.",
       "version": 1,
-      "fingerprint": "673020ae12bf4dfd612bb5add8ad86a0d81f09a6fdb17f19274212e4b2f9cc13",
-      "reviewed": "2026-12-29"
+      "fingerprint": "fba356a6295f011f8b982d764807191e593aca8e9876d45e642e034d06753294",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At opposite sun positions the chain of disks crosses opposite lanes. Zero ghost strength leaves the source and near glow, while full strength reveals disks over the road. They are placed along an axis without tracing glass.",
+      "reason": "The shader places seven soft discs with signed offsets from the frame centre. It does not ray trace optics or test visibility.",
       "version": 2,
       "fingerprint": "96c0ffa1327dc584fba55591ed5a82074e6d4b53e9830ac5b63235800be3edca",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "With the car centered, the lowest translucent disk switches from the right lane to the left as the sun moves right. The model uses a line through frame center.",
+      "reason": "Moving the sun from 12 to 88 at full strength swaps the pale lower disc from the right lane to the left. The car stays centred.",
       "version": 1,
-      "fingerprint": "2fa108afcc932f4c2730081fa23874b89382329d0e7dfc4d899b20a0eba2ac4b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a93ea360a8667a67e255bda7adb713274cf88af2dfb97cce237f2802ea8a7202",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The text describes seven ghosts on the sun-center axis moving opposite the source, so their distribution is available without the image. Keyboard at 320 and 1440 px · Sun position 0% to 100%, Ghost intensity 0% to 100%.",
+      "reason": "Read the lane pair on phone, enlarged the alignment guide, exercised keys, offline restoration and fallback.",
       "version": 1,
-      "fingerprint": "81df99668a1b48ed0c709c3a03093537e4e92c09231adc64a6d68ae3d4a3e893",
-      "reviewed": "2026-12-30"
+      "fingerprint": "1f739208763b9a6330a203e07749e5018b6cbdbce15b0351658f197f4318d244",
+      "reviewed": "2027-01-01"
     }
   }
 }

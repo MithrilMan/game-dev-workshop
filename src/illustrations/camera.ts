@@ -926,7 +926,7 @@ export const camera: Plates = {
     'Lens ghosts',
     'Move the source across the sky. Internal reflections can produce faint ghost images along the guide through the center of the frame. Watch the far ghost move in the opposite direction.',
     (b, p) => {
-      const x = 38 + 143 * p
+      const x = 38 + 164 * p
       return (
         lamp(x, 28, 14) +
         (b

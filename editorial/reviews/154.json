@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Two intersecting circles explain both length preservation and branch choice, followed by a steering wheel orientation test.",
+      "reason": "Uses a fingertip on a desk to separate forward and inverse problems. Converts the two link lengths to a reachable scene coordinate.",
       "version": 1,
-      "fingerprint": "e385b86175d52ec038ada92d135af958cff0b8cbba9312f1757644d69c93e128",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6a220903511f101067cb2e2aee01d4eec3cc605e41d6485017f924d7d5f7b6a7",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The cyan elbow initially occupies the lower of two possible circle crossings. Pulling the wrist target to maximum reach leaves a single tangency and a straight arm.",
+      "reason": "Two elbow possibilities collapse to a single crossing at maximum extension. The cyan arm follows the lower crossing until straight.",
       "version": 2,
       "fingerprint": "efe13fd1fc875aac4c6ff0ac6f905aaa9e692055b7185b7fde48b9e8c0116426",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Extending the target reduces two possible elbow positions to one at full reach. The chosen lower crossing and final tangency explain the solver's branch and reach limit.",
+      "reason": "X 146 and 147 both reach, 148 reads one centimetre short. Vertical movement changes the grip direction.",
       "version": 1,
       "fingerprint": "98a36b415f789f8b12046a164f419acfd52414b56dfd6722a3d3a9d5835e374e",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender explains the end-effector formulation. Epic’s Limb IK section describes the single goal and bone chain. The two-circle construction illustrates the planar case.",
+      "reason": "Epic describes Limb IK goals and the game animation sample’s leg adjustment. Blender covers end effector constraints.",
       "version": 1,
-      "fingerprint": "0e9e7841b8a8476ca9ead219487a89739ffbb50b402fa40430481ba260e9d054",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b3ea2741f37f173475de2606c7dbd79598c65ce5f8d636f7d4850fa7a7721e05",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Target, end effector and two brass links remain easy to distinguish. The small gap illustrates a goal to reach.",
+      "reason": "The wall mount, two links and green target show the fixed start and intended destination.",
       "version": 1,
-      "fingerprint": "14df8eaf3492c5fc0e09bc23f52cfeed5c63ee1a29284a248127d991de5cb816",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b8a78c48f768cb77a4826b0eec7d6c65f37f13fa560a4b46121f759922ba18d7",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The vertical extremes move the handle below and above the shoulder while preserving contact at X = 95 cm. At the far right the arm straightens with 126 cm left at the default height. The solver follows one elbow branch.",
+      "reason": "The solver uses 175 and 166 cm links at X −194. Its upper limit at shoulder height agrees with the 147 cm tangency. One bend branch is shown.",
       "version": 2,
       "fingerprint": "c8582c13635cd43bde92cd824a5f9237864d2e64696780aac75c6f2fb9f3b340",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At a fixed 14 cm height the elbow bends to reach X = 100 cm. At 205 cm the links straighten with 58 cm left to the crosshair, exposing the sum-of-lengths limit.",
+      "reason": "With Y at 14 the grip at X 100 is secure. X 205 leaves 58 cm between the straight arm and its target.",
       "version": 1,
-      "fingerprint": "f66e0c0f08deb00c0c374df355d35aa708688048f6670e4c51f0ab5b340b923d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "c594932ba540d2122d82bc0772f7b0fe4862e23b9d1d91e382cbffe56159fc7d",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The distant grip is explicitly marked unreachable with a 58 cm shortfall along the target line. Keyboard at 320 and 1440 px · Handle X -50 cm to 270 cm, Handle Y -100 cm to 110 cm.",
+      "reason": "Checked crosshair and readout on phone, keyboard adjustment, enlarged circles, offline Studio settings and fallback.",
       "version": 1,
-      "fingerprint": "50bbad607bdae7568c16e95f9a736203afd3300af9d7fbcbe3f47aaa3aa05111",
-      "reviewed": "2026-12-30"
+      "fingerprint": "a66b5b284ce0ba481faac11f8cbf66c9dd6fb10ddc2c585498619f92bf2314a2",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The expanded shell leaves its back faces visible beyond the original mesh. Comparing scaling with normal offsets accounts for uneven width and split normals, including why a painted seam receives no new geometry.",
+      "reason": "The paper stack leads to skipping the near faces of the larger helmet and checking the gaps in a key.",
       "version": 1,
-      "fingerprint": "d8d20ba98b630e6146d456f1181e8cff383fb824456ea6f5bc12cad0c2188a1a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1d2f33eabd1cefc510dc58db1f2597023dd90e8dad6d0c72c66c7ebee35aced0",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero expansion the front hexagon hides the shell. Expanding it reveals a perimeter band while the interior diamond retains clean, unoutlined edges.",
+      "reason": "At zero the turquoise face hides the dark shape. At full size the extra area frames the hexagon without outlining the central gem.",
       "version": 2,
       "fingerprint": "4402e7ee6874d11860a77c4441b45873da5bb64957e151d07bb0867abff277e5",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "A zero expansion hides the entire shell. At 29% the rim is broad, yet the gem has no extra edge. This planar overlap isolates exterior coverage.",
+      "reason": "Turning the helmet reveals a different ear pod. Removing offset eliminates the thick line and restoring it brings it back.",
       "version": 1,
       "fingerprint": "32a6868042585fe0b08eaf004e843433ed4c67adae1e21cffa76c288d5f63775",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "ACM Studio at UCLA demonstrates an expanded outline pass with front-face culling in URP. Godot’s cull_front mode confirms which faces are removed.",
+      "reason": "The UCLA outline tutorial describes an expanded hull with front face culling. Godot defines the cull_front option.",
       "version": 1,
-      "fingerprint": "b9666c5390fb1566ad58a1dbb423112d6a25622b03dd30d2eb67da4c105184b6",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a0d4e65efbcf522175da532679fcfe45d6f2d580b8e2f08e2d92ed402ae8aaf1",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "At 320 px the dark surround extends beyond the gold silhouette and leaves the interior decoration unstroked, illustrating the intended shell coverage.",
+      "reason": "The thick contour around the key teeth leaves the ornament inside the bow clear.",
       "version": 1,
-      "fingerprint": "fdb330589eedeb0a97bccea547b265f823fa35bf10d03417af117bceac0f1755",
-      "reviewed": "2026-12-27"
+      "fingerprint": "fd2ced56ccbb82dcfde72ad099fec076e630e0591fa9813096ba80591520862f",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The dark shell disappears at zero offset and thickens around the head and side pods at 18 mm. Turning the model changes the visible outline while the eye lights get no ink border. Only expanded back faces draw the stroke.",
+      "reason": "The renderer offsets cloned vertices along their normals and shows back faces. It leaves the small eye meshes out of that pass.",
       "version": 2,
       "fingerprint": "3391b23dc3bda03caf371d6e5da46a052af139752d738f3fbc2e43af2117642f",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The expanded shell draws a heavy outer contour around the helmet and side pieces. The two inset eyes stay unchanged.",
+      "reason": "At 30° the 14 mm offset adds a dark border around the crown and outer pods. The eye lights stay free of ink.",
       "version": 1,
-      "fingerprint": "1ead1e404eaa1bd9f5273b90c874c4cb7cab111939a3952f1e4228de2400ea50",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d803d88e6dd5ed685a6931c69565924cdd461b50beb3638afe7d80b985b419cc",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The 14 mm hull readout and helmet outline description distinguish the expanded silhouette from internal paint edges. Keyboard at 320 and 1440 px · Shell offset 0 mm to 18 mm, Object turn -70° to 70°.",
+      "reason": "Inspected narrow eye lights, keyboard shell steps and enlarged hexagon, offline saved settings and illustrated fallback.",
       "version": 1,
-      "fingerprint": "f41723c9db5730ffe88c2ad3b6e3189c6db25c710729d2d4e359621d1348e231",
-      "reviewed": "2026-12-30"
+      "fingerprint": "84a8055e96e1a98e54c72d1e65e05da81b1e331add5277403ff4c3dc14ccd5cd",
+      "reviewed": "2027-01-01"
     }
   }
 }

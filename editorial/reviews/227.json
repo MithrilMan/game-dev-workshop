@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The square grid distinguishes radial curvature from perspective. A security camera example connects coordinate remapping to marker alignment and lost border pixels.",
+      "reason": "The library aisle separates converging lines from bent ones. Tracking a stolen book gives a reason to remap the marker too.",
       "version": 1,
-      "fingerprint": "89f79798f43bc02e9a384377b24c21baedaaf7b5afd550c4cdf2f067d5ca37a2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8d24b3acc0ae2f95cb06a97fb018776be38d1f7fcc738459d75b4a578229ca39",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The unchanged square grid provides a straight reference. Increasing barrel distortion bends the outer lines while both central axes remain straight and the corners stay ordered.",
+      "reason": "The central cross stays straight as the outer grid bows. At zero the two grids coincide.",
       "version": 2,
       "fingerprint": "2ee6be7adc151b3f33218eb1bd687843d62fc2cf5c20e28499e5e43afba457fd",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Curved outer shelf uprights contrast with the nearly vertical sides of the centered doorway. The symmetry keeps the distortion clear. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "reason": "Pillars bow at the outer edges while the library doorway remains centred.",
       "version": 1,
-      "fingerprint": "527ac0f808f5c6a48e3e28deb1cf77a13731697c64ba096d227c38330f55da66",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3637406e4a55a727e52b9db8726a9abefc3e9ee5eebb5f41e8ec1f475863d680",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing the distortion preserves the middle cross. Comparing an outer corner with its undistorted counterpart reveals stronger radial compression away from the center.",
+      "reason": "At positive curvature overscan one leaves black corners. At 1.65 they disappear with part of the view. Zero curvature still permits coloured fringes.",
       "version": 1,
       "fingerprint": "a445c484630d9127ebded86315ccebb3ec6a3ed7b2ffcabdd7e3625f55e9bae8",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Lens Calibration Distortion Pipeline maps calibrated parameters and intrinsics into a UV displacement. The post-process overview supplies camera context. The lesson’s grid illustrates one radial distortion model.",
+      "reason": "Epic’s distortion pipeline maps lens calibration into a displacement. The post processing overview supplies general context.",
       "version": 1,
-      "fingerprint": "89c487a5da30f6c525ef99fdbb9697658a83b0e8f151b45c9f4d22cf9ed54e42",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8928c3ace53eb3ae0fe87b9f6014e724b75f40d51510bf5c7a68f13ec6073795",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "With zero fringe the grid bowed in opposite directions at the two curvature limits, matching the side pillars. At positive curvature a black border exposed missing samples. Raising overscan to 1.65 cropped that border and part of the grid.",
+      "reason": "Opposite curvature limits bend the grid in opposite directions. The scene uses the same sampling map. Fringe moves red and blue apart on the grid and pillars.",
       "version": 2,
       "fingerprint": "23ef2eec45b0562fac117d97bd7b34622cb6020b12179b588388b2269eaa4918",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "White grid lines near the sides bow outward as curvature rises. The middle axis remains straight at zero fringe, isolating the shared radial warp.",
+      "reason": "At 1.3 overscan and zero fringe the grid goes from straight to bowed at 0.45 curvature. The centre remains aligned.",
       "version": 1,
-      "fingerprint": "428fea9f38e5fed67951c6a554e48840f01c5f7c4be55971c9528da6ab7ccedc",
-      "reviewed": "2026-12-29"
+      "fingerprint": "fc50ddaea02287fcb58836f372e3b790ee06f1668a709e49938d3a8ee64071ff",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Curvature reaches 0.45 at zero fringe. The test grid description contrasts bending at the side with the central axis. Keyboard at 320 and 1440 px · Curvature -0.55 to 0.55, Fringe 0 to 0.08, Overscan 1× to 1.65×.",
+      "reason": "Tested keys, divider, camera, enlarged chart, phone controls, offline article and Studio and the library fallback.",
       "version": 1,
-      "fingerprint": "8d5444488000449c7a0836b4f63a846542f061cafde41696e73a8e4bc5213ed6",
-      "reviewed": "2026-12-30"
+      "fingerprint": "2682aac3750bc36cfaebfe712c0bcaeef6ed0e6cc0fb4e8b84bbe6c8194aeecd",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -1,17 +1,25 @@
-## Wait for a light to reveal the lens
+## Is the spot on the road or on the camera?
 
-A dusty camera lens may be almost invisible in a dim room. Turn towards a bright lamp and faint smudges become visible around the glare. A common effect uses a stationary dirt texture to modulate a blurred image of bright light, increasing visibility where the lens would catch it.
+Imagine a camera fixed to the side of a racing car. A pale spot appears over a distant bend. As the car approaches, the bend slides towards the bottom of the picture. The spot stays exactly a thumb’s width from the corner of the screen.
 
-Turn away again. The dirt pattern should remain fixed in camera coordinates while its illumination changes. A permanently opaque overlay tends to resemble a dirty visor. Reserve strong marks for a deliberate viewpoint and check whether they obscure the center during bright encounters.
+That’s a good clue that the spot belongs to the camera. There’s another clue when the car turns away from the sun. The spot fades even though nobody has cleaned the lens.
 
-## Does a spot follow the lamp?
+## Slide the light across the glass
 
-Move Glare position slowly across the illustration. Pick a single spot near one end of the range and follow it as the light moves away. The spot loses contrast while its position on the picture remains the same. Bring the light back and the familiar pattern reappears.
+In the second drawing, pick a ring just beside the brightest patch. Slide the glare away from it and back again. Does the ring follow the light? Look at the same place in the clean picture to separate the motion of the glow from the position of the mark.
 
-A useful mental model is a sheet of marked glass laid over a soft image of the glare. A value in the glass pattern determines how much extra stray light appears at each point. A dark location in the glare image has little light available to reveal even a strong mark. A wider glow can reveal marks farther away from the source.
+You can think of the effect as two pictures laid on top of each other. One is a fixed pattern telling you where dust or dried droplets caught on the glass. The other is a soft image of the bright light spreading out from the sun. A mark shows up most where a strong part of the pattern meets a bright part of that glow.
 
-## Whose camera are we looking through?
+## Take a lap at sunset
 
-A racing game cuts from a clean spectator camera to a camera attached beside a wheel. A spray of fresh spots after driving through mud can help establish the switch. If the identical pattern survives a cut to the spectator stand, the viewer may begin to read the spots as a defect on the display.
+Choose Light to the left in the live example. Find a speck above a roof near the middle of the skyline. Switch to Light to the right. You can use the roof as a ruler because the camera stays still while the sun moves.
 
-Mud thick enough to conceal the track needs another layer of behavior. It can cover the view even in flat overcast light. A mask that only modulates glare naturally loses its effect when the bright source disappears.
+Now reduce Residue to zero. The sun and its broad glow remain. Bring the control back up slowly. How much dust do you need before you start looking at the lens instead of the road?
+
+In a game the soft image often comes from bloom, the glow already calculated around bright highlights. The study generates a halo around a single sun and uses a repeatable pattern of specks. You can take the light back across the frame and find the same marks every time.
+
+## Cut to a second camera
+
+Suppose the replay switches to a wide shot from the grandstand. If the very same spots sit in the very same corners, the player may start checking their monitor. Give the trackside camera its own glass, or leave it clean.
+
+For the driving view, try the turn where the sun sits directly over the braking marker. That’s where a setting you liked on the straight can cost the player a useful glimpse of the road.

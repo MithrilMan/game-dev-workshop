@@ -176,8 +176,8 @@
   },
   "light": {
     "status": "verified",
-    "reason": "Tested both settings of the burned charts and checked the neighboring paving fill, drying lantern and projected cross. Replacing the radial waves leaves sediment, wet joints and brick gaps visible in the other studies.",
-    "reviewed": "2026-12-30",
+    "reason": "The only changed code is the return label in the ID 122 branch of probes. Compared centred, endpoint and ±85 cm readings to the links and bar on desktop and phone. Tenths now sum to 100. No other light renderer or shader changed.",
+    "reviewed": "2027-01-01",
     "files": {
       "src/labs/light/bridgeMaps.ts": "b35ab0af17ef403128c9fc0929cc8147806d8dbdc4c611805419c6017b24fc65",
       "src/labs/light/burnedChart.ts": "86e5b98f379b8041e147670d0e44dee73370db8b9f34749bb3d93efebf74cc87",
@@ -196,7 +196,7 @@
       "src/labs/light/optics.ts": "513d8c6d5637194c29441509b7f4c2efdd17326fa23e2403be39df7c798c8395",
       "src/labs/light/pavement.ts": "d9705cfc6f7832cdd6d2f9f3b7bcf7d1820e8d8ac4e3abbc3c9fda59b4bc9608",
       "src/labs/light/pool.ts": "58f23dfc1927af5626656fa85a11cf5f7230151995bfcba3fc70951c3f3a2a73",
-      "src/labs/light/radiance.ts": "a1bd1416390a8ff94562086e053edca9aef0d9ec9e14b95e7e0df25c331ba9c8",
+      "src/labs/light/radiance.ts": "cf1e3d0e340ba08da23335480df90f9f6685d608bec8d6cb258c0677e783f4dc",
       "src/labs/light/render.ts": "09cde1b62ff68fee04848ada1e1a923f5d41272757d81b737255ec94bcb3c4e2",
       "src/labs/light/softbox.ts": "24efeb6577bb29ed4045c802a90992b1ab72a6dad2d3f8c0f83b8c36f0917a08",
       "src/labs/light/sunset.ts": "ea6c56132aead584e4464488a88c23121bd6d7525b4c3f410d65f26aca4220e6",

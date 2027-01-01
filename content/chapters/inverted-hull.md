@@ -1,17 +1,25 @@
-## Look for the shell behind the character
+## Make an outline with two pieces of paper
 
-Imagine a slightly inflated black copy of a white statue. Hide the shell faces pointing towards the camera. The original statue still covers most of the far side of the shell. Only a narrow strip of black projects past its silhouette, giving a stroke against the scenery.
+Cut the same shape twice, once from coloured paper and once from black paper. Stack them with the coloured one on top. From straight above you can’t see any black. Now imagine the black piece growing a little on every side.
 
-Watch the gap between a bent arm and the chest. An oversized shell can fill that gap or poke through the original in concave areas. Expanding in world units also means the stroke shrinks with distance. Some implementations compensate in projected space to keep a steadier screen width.
+Try that in the drawing below. Start with Shell expansion at zero and follow the edge of the turquoise shape as you increase it. A dark band appears all the way around. Why doesn’t the purple jewel in the middle get a matching band?
 
-## Why scaling a copy can go wrong
+The trick only puts ink where the larger shape peeks out from behind the smaller one. The jewel is well inside that boundary.
 
-Imagine a standing figure with its origin between its boots. Scaling a copy around that point moves the top of the head a long way and barely moves the heels. The copy may give the figure a generous line on the crown and almost none around the feet.
+## How do you keep the ink behind a 3D object?
 
-Moving each vertex outward along a surface normal gives a more local expansion. Raise Shell expansion in the illustration and watch the new area that appears outside the original. The drawing shows the coverage you are trying to create. An actual model has to produce that area around every bend in three dimensions.
+The paper trick has a problem in three dimensions. Put a larger black helmet around a smaller coloured helmet and you’ll cover the whole thing. You need a way to see through the front of the black helmet while still seeing its far side.
 
-## The box with a broken corner
+A triangle in a model has a front and a back. The renderer can skip triangles that face a particular way, an operation called culling. For the ink layer it skips the faces pointing towards you. This leaves you looking through the near side of the shell. The coloured helmet hides most of what remains, just as the coloured paper did.
 
-Two faces of a hard-edged box meet at one line. For lighting, each face may own a copy of the vertices along that line with its own normal. Expanding those copies in different directions can pull the seam apart. An outline pass can use a separate set of shared expansion directions while the main material keeps its crisp lighting.
+## Watch the side of the helmet
 
-Even a watertight shell has limits. A narrow painted seam across the center of a flat jacket gives it no geometry to reveal. Drawing that seam calls for an authored mark or a separate rule for identifying internal edges. Reserve the shell for boundaries where the mesh can do the work.
+Switch from Original shell to Expanded shell. Trace the dark line from the crown around the piece over the ear. Now turn the object. As different parts of the helmet come into view, different triangles supply the ink. Look at the gold eye lights. The demo gives them no shell, so they keep their original edges.
+
+For the helmet, the renderer moves each vertex a short distance in the direction that sticks out of the surface there. That direction is called the normal. It’s a useful distinction from simply enlarging the whole object. Imagine scaling a character around a point between their shoes. The top of the head would travel much farther than the heels.
+
+## How thick should the stroke be?
+
+Go back to the key. Picture the lines growing inwards from both sides of the gap between two teeth. By the time the outside edge looks satisfyingly bold, the gap might have filled with ink.
+
+There’s another place to check when you see a break in the line. At a sharp corner, two faces can have separate copies of the same point so they catch the light differently. Push those copies along different normals and the shell may split. An artist can give the outline its own shared directions along the seam. Inspect the teeth at the distance where the player first needs to recognise the key.

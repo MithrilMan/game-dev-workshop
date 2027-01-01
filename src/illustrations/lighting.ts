@@ -295,24 +295,24 @@ export const lighting: Plates = {
   122: pic(
     'Probe weights',
     'Mixed light',
-    'Move the white marker between the warm and cool probes. The lines show their weights. The right sphere and the two-color bar use that same mix. This one-dimensional blend ignores occluding walls.',
+    'Move the white marker between the cool and warm probes. The lines show their weights. The right sphere and the two-color bar use that same mix. This one-dimensional blend ignores occluding walls.',
     (b, p) => {
       const x = 41 + 158 * p
-      const mix = 'rgb(' + (255 - p * 169) + ',' + (190 + p * 32) + ',' + (102 + 114 * p) + ')'
+      const mix = 'rgb(' + (86 + p * 169) + ',' + (222 - p * 32) + ',' + (216 - 114 * p) + ')'
       return (
         inner +
-        rect(16, 14, 104, 113, '#42303a') +
-        rect(120, 14, 104, 113, '#193d54') +
-        probe(41, 32, O) +
-        probe(199, 32, C) +
-        alpha(p === 1 ? 0 : 1, line(41, 32, x, 80, O, 1 + 4 * (1 - p))) +
-        alpha(p === 0 ? 0 : 1, line(199, 32, x, 80, C, 1 + 4 * p)) +
+        rect(16, 14, 104, 113, '#193d54') +
+        rect(120, 14, 104, 113, '#42303a') +
+        probe(41, 32, C) +
+        probe(199, 32, O) +
+        alpha(p === 1 ? 0 : 1, line(41, 32, x, 80, C, 1 + 4 * (1 - p))) +
+        alpha(p === 0 ? 0 : 1, line(199, 32, x, 80, O, 1 + 4 * p)) +
         line(33, 81, 207, 81, S, 1) +
         (b ? sphere(x, 80, 19, mix) : dot(x, 80, 6, W) + dot(x, 80, 2, B)) +
-        rect(41, 108, 158, 6, C, 0) +
-        rect(41, 108, 158 * (1 - p), 6, O, 0) +
-        text(83, 32, Math.round(100 * (1 - p)) + '%', O, 10) +
-        text(157, 32, Math.round(p * 100) + '%', C, 10)
+        rect(41, 108, 158, 6, O, 0) +
+        rect(41, 108, 158 * (1 - p), 6, C, 0) +
+        text(83, 32, Math.round(100 * (1 - p)) + '%', C, 10) +
+        text(157, 32, Math.round(p * 100) + '%', O, 10)
       )
     },
     'Object position',

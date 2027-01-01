@@ -1,17 +1,29 @@
-## A hand on a moving handle
+## Start at the other end
 
-When a door opens, its handle follows an arc. Specify that moving point as the target of the wrist and an inverse kinematics solver can rotate the shoulder and elbow to keep the hand attached. Several arm configurations can reach the same place.
+Hold your upper arm still and bend your elbow. Your hand sweeps out an arc. Turn your shoulder and you carry the whole arc somewhere else. Starting with joint rotations and finding out where the hand ends up is called forward kinematics.
 
-A hint for the elbow tells the solver which side the arm should bend towards. Move the handle beyond reach and observe the response. A convincing solution may release the grip, allow the torso to lean or take a step. An arm solver alone cannot choose the right action for the scene.
+Now put a fingertip on the corner of your desk. Try moving your elbow while keeping your finger there. You’ve given yourself the opposite problem. You already know where the end of the chain needs to be. Which joint angles will let it stay there?
 
-## Locate the elbow using two circles
+That’s useful when a character opens a door. You can attach a target to the handle. As the handle swings around the hinge, the solver gets a new destination for the hand on every frame.
 
-Draw a circle around the shoulder with the upper arm’s length as its radius. Draw another around the target with the forearm’s length. A possible elbow must lie on both circles. Where they intersect there are usually two choices in this flat drawing, one above the line from shoulder to target and one below it.
+## Find the elbow with two circles
 
-Slide Target position and follow the cyan elbow. As the hand moves farther out, the elbow straightens because the two intersections approach each other. The drawing consistently chooses the lower branch. A sudden change to the other solution would look like the elbow snapping through the arm.
+Draw a circle around the shoulder with a radius equal to the length of the upper arm. Wherever the elbow goes, it has to stay on that circle. Now draw a second circle around the wrist target, this time using the length of the forearm.
 
-## Touching and gripping are different requests
+Where could you put the elbow so both bones keep their length? Look for the places where the circles cross in the drawing below. There are usually two possible answers here. The example uses the lower one.
 
-Suppose the character reaches a steering wheel. Getting the wrist to the rim solves the position problem. The palm also needs to face the rim, the thumb has to clear it and the elbow should stay on a comfortable side of the torso. In three dimensions the elbow can often swivel around the shoulder-to-hand line.
+Move the wrist outwards. Watch the two answers approach each other. When the circles just touch, you’ve used every last bit of the arm’s length.
 
-Test the reach while turning the wheel through a corner. A fixed world-space elbow hint may pull the arm awkwardly as the torso turns. Attaching the hint to the character or seat can keep the intended bend aligned with the body.
+## Miss the handle by one centimetre
+
+In the 3D example choose Reachable grip. The handle is level with the shoulder. The two links measure 175 and 166 centimetres, so the farthest the hand can travel from its mount is 341 centimetres.
+
+Why does the grip fail long before Handle X reaches 341? The slider gives you a position in the scene. The shoulder sits at −194 centimetres on that same scale. Add the full reach and you get 147.
+
+Leave Handle Y at 14 and try 147, then 148. Watch the elbow straighten and look for the gap reading. Choose Distant grip to make the separation obvious. The crosshair keeps moving and the claw stays behind. The bones keep their lengths.
+
+## Reaching the handle is only half the job
+
+Try the fingertip exercise again. You can often move your elbow a surprising distance while keeping the fingertip planted. In three dimensions the elbow has room to swing around the line from shoulder to wrist. A separate hint, often called a pole target, can tell the solver which way you’d like it to bend.
+
+The example picks one bend in a plane. It doesn’t know where a character’s ribs are or which way the palm should face. For the wider door, check the hand as the door swings open. If the elbow straightens too early, a small step towards the handle may do more for the performance than any adjustment to the wrist.

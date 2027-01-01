@@ -28,7 +28,8 @@ function probes({ root, a, b, id }: Study) {
       if (size > 0)
         shape(root, new T.BoxGeometry(size, 0.118, 0.058), (2.65 - size / 2) * sign, -1.23, 0.09, c, false)
     }
-    return 'Blue ' + pct(1 - t) + ' · gold ' + pct(t)
+    const goldTenths = Math.round(t * 1000)
+    return 'Blue ' + (1000 - goldTenths) / 10 + '% · gold ' + goldTenths / 10 + '%'
   }
   const detail = new T.Group()
   root.add(detail)

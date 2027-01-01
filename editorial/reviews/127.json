@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Follows a projected stripe across differently oriented receivers and compares a stored cookie with an animated function tied to water.",
+      "reason": "A passing train motivates moving light across several objects. A half-repeat prediction connects the two units used in the experiments.",
       "version": 1,
-      "fingerprint": "00b8e6ab5ec78eaf09948063864c8e7d9c6c13d32a0478ed097f4e4ff011c4ae",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4a80a8b40ed695be3c3605c26c7e6747eaadb8427a0bf2e3480434172cb315c2",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The white probe stays at the center of the same cone. Its indicated multiplier falls from 100% to 16% as a dim band arrives, while the unfiltered reference stays fully lit.",
+      "reason": "The centre reads 100% at zero, 12% near 180° and 100% again near a full turn. The oval stays fixed.",
       "version": 2,
       "fingerprint": "693dd56969682a546a1d61178eae699f67043c8c6c018980f1071cfabcf94159",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The flower in the window repeats on the floor and colored light reaches the bench on the left.",
+      "reason": "The window motif repeats on the floor and seat, showing why a shared projection helps.",
       "version": 1,
-      "fingerprint": "e6e19712dcdd57b89ba83547c019032bd584cc57cf8a1882502b4265913ebe8a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "41b05c2e2fd2d4c6886a257bb28988c8d1f3b1cf2da6c60bc8bd9e4816ec941b",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Advancing the stripe phase changes the central mark from full intensity to about 16%. The fixed footprint and clear light path isolate projected modulation.",
+      "reason": "Offsets zero and 46 restore the same stripes and 2.17 bars per metre. Wider spacing reduces the number of stripes.",
       "version": 1,
       "fingerprint": "d9eb3ca4e820b8d61a48d4232b394b980d34188e2a473c06e2c6d2439010d89e",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Light Functions describes animated material filtering of intensity on receiving meshes. Unity’s spotlight cookie guide provides a fixed-texture comparison.",
+      "reason": "Epic describes an animated material filtering intensity. Unity’s spotlight cookie guide explains the image alternative.",
       "version": 1,
-      "fingerprint": "5678a3cf6df0dd36cc85321b0aa9e5ee774fe1629d95bd5f2b661d016467a375",
-      "reviewed": "2026-12-27"
+      "fingerprint": "213040259d0399221a51312bafad95c2099a9453d5bb5fb91706c737849df04a",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Offset translated the slats across the same tiles while the spotlight boundary held still. Increasing spacing reduced the number of bright bars inside it. A periodic mask modulates the light without tracing physical blinds.",
+      "reason": "The shader multiplies a periodic slat mask into a soft spotlight footprint. A base contribution remains in the dark bands and the tiles stay put.",
       "version": 2,
       "fingerprint": "eb86b4126816a326e37ddbc11af7f48b7697ce96bae5adf22c1f39d7459a5a40",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "A 23 cm shift traded light and dark bars across the same central tiles while spacing stayed at 2.17 bars per meter. The fixed pool shows why a multiplying mask cannot light the area outside it.",
+      "reason": "Offset 23 shifts bright bars into the former gaps at 46 cm spacing without moving the pool.",
       "version": 1,
-      "fingerprint": "0c0924e323ee9dc61eca05b4d485b492d893c11b28d80e5dc9a982870b0eaf66",
-      "reviewed": "2026-12-29"
+      "fingerprint": "51f295095e7bafd136e3c71dfd24c6a0396d48f3af2441d89ebe4b8f466b4b97",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "A tile in the spotlight is the reference for sliding stripes. The output states pattern spacing as 2.17 bars per meter. Keyboard at 320 and 1440 px · Pattern offset -125 cm to 125 cm, Slat spacing 11 cm to 95 cm.",
+      "reason": "Tested offset by key, expanded centre readings and narrow tiles, offline Studio state and coloured window fallback.",
       "version": 1,
-      "fingerprint": "4d173e05312e19376f70d78c001d0529893eb944ac4a251284878f68e308113b",
-      "reviewed": "2026-12-30"
+      "fingerprint": "75e821d7463301fd6bc3ddb4b05320b662d71ab8a849904c90fecde519d842e8",
+      "reviewed": "2027-01-01"
     }
   }
 }

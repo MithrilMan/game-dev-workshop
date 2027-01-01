@@ -1,17 +1,25 @@
-## The color that moves when you do
+## Follow one spot
 
-An iridescent beetle can shift from blue to green while its shell, the light and the room remain fixed. Microscopic structure favors different wavelengths at different angles. A simple game shader may imitate the shift with a color ramp driven by the angle between the surface and the view.
+Look at the green band on the beetle’s back and imagine marking a tiny dot there. Tip the shell towards you. If the band is painted on, you’d expect the dot to stay in the middle of the green. On an iridescent shell the band can travel right past your dot.
 
-Inspect two neighboring plates on a curved shell. Their differing orientations should place the color bands at different locations. A rainbow texture painted across the whole beetle stays attached as the camera moves. Thin-film interference is one physical route to the moving color, among several structural mechanisms.
+How could the same patch of material send you a different colour a moment later? A good place to start is a soap bubble, where you can get the effect from just a thin film.
 
-## Read the colors as evidence of curvature
+## Two reflections take different routes
 
-Move Viewing angle and pick one band on the illustrated shell. Its color changes relative to the fixed tint beside it. On a curved surface many local orientations appear at once. This can produce a whole range of hues across a single patch of material with uniform properties.
+Some light reflects from the outside of the film. Some enters the film, reflects from the boundary underneath and comes back out. The two reflections have travelled slightly different distances by the time they meet.
 
-The diagram deliberately cycles colors to make that relationship visible. A real coating selects wavelengths from the light that reaches it. Under a nearly single-color lamp, it has little opportunity to produce a rainbow. It can still become brighter or darker as the angle changes. White studio lighting gives a broader range of colors to compare.
+Think of light as a wave. When the crests of two waves arrive together, they reinforce each other. When a crest meets a trough, they can cancel. The spacing between crests is the wavelength, and different colours of light have different wavelengths. A delay that helps one colour can weaken another.
 
-## Strength and color are different decisions
+Changing the angle changes how those paths line up. In the drawing below, move the eye from directly above the surface towards a grazing view. Compare the strip of pigment with the coating. The drawing uses a simple sequence of colours to show which strip changes. You wouldn’t use it to predict the exact colour of a real bubble.
 
-Open the studio and increase Iridescence on the right-hand piece. The control increases the contribution of the effect while the simulated film thickness stays fixed. Turn the light at several strengths and compare the rim with the round head. Notice where a strong highlight makes the change easiest to spot.
+## Take the coating off
 
-Now imagine designing an insect with a blue-green body and a small copper patch on one wing. A mask can restrict the iridescent response to the wing. Changing the film thickness there can select a different sequence of colors. Simply turning the strength up everywhere can overwhelm the body pattern without ever producing the intended patch.
+In the live comparison, choose Plain lacquer. Pick the bright patch on the round head of the left pawn and find its partner on the right. Then switch to Film response. Look just beside the brightest part of the reflection, where it’s easier to see a change in tint.
+
+The two pawns have the same shape. The right one now includes the response of a film 390 nanometres thick. That’s about four ten-thousandths of a millimetre. Move Iridescence halfway back. You’re blending less of that response into the finish. The film in the calculation is still the same thickness.
+
+Now turn the light. The round head presents a different angle at every point, so you can see several colours at once. The shader estimates them in red, green and blue. It models one way to produce iridescence. Insect shells can have much more complicated microscopic structures.
+
+## Keep the markings you want players to recognise
+
+Suppose a gold spot tells the player which beetles are rare. If you rely on the coating alone, that clue might disappear when the player walks around the insect. Paint the spot into the wing pattern and restrict the shifting colour to the surrounding shell. Then repeat the dot experiment. Which colour moves past the marker now?

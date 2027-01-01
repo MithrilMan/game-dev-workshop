@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Changing the pod spacing on a reused engine assembly exposes the cargo gap. A joint that looks plausible can still fail a collision check, which distinguishes free assembly from a kit with prescribed connections.",
+      "reason": "A shipyard brief separates borrowing a part from changing its use. A cargo ramp tests whether the resulting gap is useful.",
       "version": 1,
-      "fingerprint": "555f1d1b3e77cf10395b05b4415e1cc58a6ec1bec3de9703f6417444eec1cfe7",
-      "reviewed": "2026-12-29"
+      "fingerprint": "7e4fac7f2f48f535f9f75837b930b13855f92c5c88f54dd7bdc89735e64a000d",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both engine pods can be matched to the loose components. The second ship keeps the cockpit centered as the pods travel outward on their connecting rails.",
+      "reason": "Both loose pods match the assembled vents and caps. Their centres move from 62 to 158 px apart while the canopy stays centred.",
       "version": 2,
       "fingerprint": "68e86fadf9ed2dddc379a8cf4c502c42cf214208af4e798b1df76dbbd180b4ba",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The paired ships retain distinct outlines on a phone. Matching yellow engines and turquoise bands support the observation. ImageGen credit is present.",
+      "reason": "The courier and cargo ship share gold pods with blue green bands but have distinct noses.",
       "version": 1,
-      "fingerprint": "096edb7bf5fc94e438bf830fae061ba55792a632e071da0f3e6c12a4d085152b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a745252e8453ba55784c6b8ae4ffedfdd5066a350d4a4055bc20d3d35f2c1231",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing center spacing from 62 to 158 px uncovers space beside the hull. The loose pieces remain visible for checking that the pods retain their shape.",
+      "reason": "Two pairs give four pods. Opening the assembly lifts the canopy and separates the side pieces. Closing it restores the mounting positions.",
       "version": 1,
       "fingerprint": "615b7521c8e8fb291d0672b8a272249eb763d8721b27535ebf3067b3be705660",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Adobe’s mechanical spider demonstrates reuse through assembly, KitBash3D explains how compatible parts are built and Polycount gives a modular environment workflow for comparison.",
+      "reason": "Adobe demonstrates combining mechanical parts. KitBash3D describes preparing kits. Polycount supplies the related modular workflow.",
       "version": 1,
-      "fingerprint": "3962c99daecd278d37b34cd115283664f86a4bc6590bf8183af7b07be9a095a7",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d48e5038b5e8d8dff72848a5e943ce5abc2d60f4060832f19c522746b8960bbe",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "With reduced motion offline at 320 and 1440 px, keyboard adjustments covered one to three pairs and 0 to 100 separation. The preset reported six pods, two wings and one canopy. The link restored the setup after reload.",
+      "reason": "Inspected phone pod count, keyboard steps, enlarged parts, restored offline link and ship fallback.",
       "version": 1,
-      "fingerprint": "40d688ba646f6265547e009c3ce0e8b65c6b8d29e342fc9149426e8660275047",
-      "reviewed": "2026-12-30"
+      "fingerprint": "a794727adb9cc93ddbe4827311342fbb14838ce202dbb34c41c0d4937cbbef6b",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "One to three mirrored pairs give two to six pods around the same hull. The exploded view separates canopy, wings and pods and closing it returns them to their sockets. The kit tests assembly only.",
+      "reason": "The shuttle routine mirrors assemblies on each side and spaces their connectors. It demonstrates reuse without a cargo or thrust simulation.",
       "version": 2,
       "fingerprint": "07306cac3f1844efca67c011fd8adda06ae39235b9440c082105348078cc402f",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "One pair of yellow pods becomes three pairs. The counts for two wings and one canopy do not change, so the extra pods read as repeated modules.",
+      "reason": "At 6% spread the courier gains four yellow pods as the pair count goes from one to three. The central hull stays the same.",
       "version": 1,
-      "fingerprint": "1011f6fb39dfe4dd32606dcbd63a26944080290859a2ef1e0a1376693f2b58f0",
-      "reviewed": "2026-12-29"
+      "fingerprint": "da54c2844a99779555ac399f44aac7ed12436278c99e73dc9734141a6535c4ba",
+      "reviewed": "2027-01-01"
     }
   }
 }

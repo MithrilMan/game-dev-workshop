@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The glare sweep isolates a fixed texture from moving illumination. Timing across a camera cut shows how a lens effect contributes to the identity of a viewpoint.",
+      "reason": "A camera on a racing car leads to a test for a fixed mark and a decision about switching cameras at a cut.",
       "version": 1,
-      "fingerprint": "1edb16a6d40d582c54cda430a9d99e505c86ef4c6ef0fb3b681ba091d7e030bc",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8150d5a8af9f891afc0d5b94a0c15bb527a9ecf5e9604f83f72f57ebb72ab0c5",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Glare moves over matching views of a clean and dirty lens. Fixed rings light up near the glare, distinguishing a lens artifact from marks attached to scenery.",
+      "reason": "The clean glow travels between the same endpoints as the dirty one. The rings stay put and different groups become visible.",
       "version": 2,
       "fingerprint": "96792f134a3f1f95f0aad3475437d5af3800afcbd9b2a2afd8620a54c5cc2b9c",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Sweeping glare over one spot brightens and then hides the ring at a fixed lens coordinate. The clean view isolates the moving light.",
+      "reason": "At zero residue the sunset and car remain but the specks vanish. Reversing the sun reveals the first cluster again.",
       "version": 1,
       "fingerprint": "b585f730918267af91c86fb6ba959b3e35920a6c7cbc0de5371f54b47bd97626",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity’s Bloom Dirtiness settings identify the dirt texture and intensity. Epic’s Dirt Mask section explains how that texture modulates bloom locally, supporting the distinction from opaque dirt.",
+      "reason": "Unity describes the dirt texture and Epic its local modulation of bloom. The exercise uses a generated halo.",
       "version": 1,
-      "fingerprint": "0735ab11aceec2476df354001982050a2282c43b7bbf9847c0f9c6c231f5a53b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ff3f26008b09fb7597077cf87b50bc966ed5da5cb5731c5d271db9f5b2c6b0bc",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Three large rings and smaller bright flecks remain readable across surfaces at different depths. Checked at 320 px on the ImageGen study.",
+      "reason": "Pale specks overlap the canyon and road at the same time.",
       "version": 1,
-      "fingerprint": "62eea9e453ee6a73cede8ac5d4cf5cad383abf98ad576369c6c23918ca446044",
-      "reviewed": "2026-12-27"
+      "fingerprint": "671197b4d077c91db4dec21808e86c86802caafe706b574a5f3dac25ba65d78f",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Moving the source across the sky lights a different region of the fixed speck pattern. The sun remains at zero residue and the dust becomes conspicuous at full residue. The mask is independent of depth.",
+      "reason": "The shader generates three fixed grids of dust and scales their brightness by source distance. Scene depth never moves them.",
       "version": 2,
       "fingerprint": "255e6b4c53cc01e63eed4b96ae9182e0a73d98eb2be4253890d56bb5b37b305c",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The bright patch changes sides with the sun. Several spots by the center skyline stay at their original positions and fade as the halo moves.",
+      "reason": "At full residue the bright cluster changes from left to right with the sun. Specks over the skyline brighten in place.",
       "version": 1,
-      "fingerprint": "e11c6ee1cb77dade56c7363f0db92ee5ed4c3f5c21696c7ae64ef765db4a9fd7",
-      "reviewed": "2026-12-29"
+      "fingerprint": "7f4b0e67092f67fffc9fb57720f5da997e5103f6682df6cad4fb21605ca35add",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The output distinguishes stationary dust from the moving sun. A speck near the building anchors the brightness comparison. Keyboard at 320 and 1440 px · Sun position 0% to 100%, Residue 0% to 100%.",
+      "reason": "Compared narrow skyline, keyboard strength, enlarged rings and saved offline settings. Fallback retains the roadside study.",
       "version": 1,
-      "fingerprint": "af0f03eb594167264e5700871249353001719674aef4181ce86aa2418e440a9e",
-      "reviewed": "2026-12-30"
+      "fingerprint": "bf0d9d95ef122abc1538bfba1f76c0241f11ecc73282e5bc649bcb32f57a10fc",
+      "reviewed": "2027-01-01"
     }
   }
 }

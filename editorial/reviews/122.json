@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Explains directional diffuse information and shows why a smooth transition at a doorway can become a leak behind a wall.",
+      "reason": "The guard’s coat explains the need for samples in space. One doorway and one solid wall expose the limit of distance blending.",
       "version": 1,
-      "fingerprint": "89555bcea57c1d6e1fe292407e0e9b85b3bb3e2025b74d79452f03ec16a3ad4d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c926996e3188d7c1582f7f891476367183b23970eb21701633bafe7e1eb8e41a",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At either endpoint the zero-weight probe loses its connecting line. The warm and cool bar, probe percentages and moving sphere agree on the transition, with a stated one-dimensional simplification.",
+      "reason": "Aligned the blue and warm sides with the live model. Each endpoint loses the unused link. At the middle both bar halves are equal.",
       "version": 2,
-      "fingerprint": "7daaa3edd1619269e0690d9f964de99548c702863a6f4b9ae4b7c8a97df80aa2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "2093c027cc87c0953eff3deb31c8782744936bfeb38fc879a92b15f358a78b05",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving from one probe to the other reverses the two percentage weights. Reset restores a 24/76 mix on the bar and sphere. The blend explicitly ignores walls.",
+      "reason": "With 200 cm spacing, −85 and +85 exchange the 92.5 and 7.5 weights. At ±100 only the nearest link remains.",
       "version": 1,
-      "fingerprint": "fd4def442070958f92cc5da772ce061ec10af93dbbf54cc7d997bac9c69b1eab",
-      "reviewed": "2026-12-27"
+      "fingerprint": "400bc49a4f0116354c2f537adbf52d69edfa92248a83f3184ff2cffb6d360f8d",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity’s Light Probes distinguishes empty-space samples from surface maps. Epic’s Indirect Lighting Cache and volumetric sample comparison explain moving receivers and leakage.",
+      "reason": "Unity describes empty-space probes. Epic’s cache and volumetric lightmap documentation explain moving receivers and sample placement.",
       "version": 1,
-      "fingerprint": "bcd80e1ff2f8e21561865c7846fbeaf063da6e6fe5b37003654304019508a355",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a2199af0086eeea0ba6a7e02ab5c98252d4d4a94e03eeabd1cdf20be4f02b210",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "All five diffuse samples remain distinguishable in front of the runner and match the change in illumination.",
+      "reason": "Spheres along the cloister mark the changing light at character height.",
       "version": 1,
-      "fingerprint": "1e490ece9e1cc3d51be64fdd7835231b68d16d6365537616146c90abef0bdf44",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5b8ac6e1185f71206d67b7aec2e45a7f22d453b16f201cf094d8fd0439390750",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "With probes 60 cm apart, the centered figure mixed both colors equally. At ±30 cm the unused link disappeared. Wider spacing stretched that transition over a longer walk. Each probe stores a single tint.",
+      "reason": "Position divided by spacing offsets the midpoint weight. The bar and single character tint follow the clamped fraction. Tenths use complementary rounding.",
       "version": 2,
       "fingerprint": "45bf865b9bd90111329958332bf4b59a97973438abb31f4399145363af2ac676",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 200 cm probe spacing the bar moved from equal weights to 93% gold near the right probe. The links changed width while both probe colors stayed fixed. The receiver uses one tint.",
+      "reason": "Two metres apart, the centred figure receives 50% each. At +85 cm the gold link dominates and the new readout gives 92.5% gold.",
       "version": 1,
-      "fingerprint": "3680e716162f95b679552dcf6a086be7959e0ef85aad3aa68eb165f0ce62f2c0",
-      "reviewed": "2026-12-29"
+      "fingerprint": "8162aa64fd3cbb97b96af79c9a48b15f62863ef8463a117b7a3ededb137afa6d",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The two probe contributions were reported as 7% and 93%, giving the blend independently of link width. Keyboard at 320 and 1440 px · Receiver position -200 cm to 200 cm, Probe spacing 60 cm to 480 cm.",
+      "reason": "Checked fractional weights and links on phone, keyboard and reset, enlarged diagram, offline state and fallback.",
       "version": 1,
-      "fingerprint": "0dc90ca7d2780f73bed5f79db37df015f12894034b32b269f5d4bf9dd623ac6d",
-      "reviewed": "2026-12-30"
+      "fingerprint": "b5e13cfb36dab93f916f207eaeec0d02760a4a8d8e54517049995653c29b256d",
+      "reviewed": "2027-01-01"
     }
   }
 }

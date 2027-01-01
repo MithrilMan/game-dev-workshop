@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The illustrated hue shift is separated from the studio film response. The beetle exercise distinguishes light spectrum, shape and a painted color gradient.",
+      "reason": "A dot on the wing separates painted colour from a band that shifts. Two reflected waves explain why angle matters.",
       "version": 1,
-      "fingerprint": "9d3bcd1ff5d2b054e21771e9bd443e13de1586f308db3735e6bb6e017c8ea97f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "35a17278db326bf2dc95b2eb0a9b5da74f4339efa0dd9805a75b8d3dfcba91d4",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The eye travels from the surface normal toward grazing. Only the coated strip changes hue and the caption distinguishes this illustrative palette from a spectral prediction.",
+      "reason": "At 75° the lower strip turns green while the pigment stays violet. The eye and guide show the angle in both pictures.",
       "version": 2,
       "fingerprint": "f1fa66ab6dbd961c177925b9246ccc3799f445258d2c43b49c4b1f065939a9c0",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The large wing cover carries a continuous sweep from gold through green and blue to violet within one rim at 320 px.",
+      "reason": "One curved beetle plate carries a succession of coloured bands.",
       "version": 1,
-      "fingerprint": "526e70005681185346d82c1bc794fb1dae59042b4e8723e984cb2119230530e6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d2ed3541d0c3a3390b32192559881007faacafb85233f1088c4d95496819c76f",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Film strength now produces a visible color difference against bare lacquer. Rotating the shared room moves the glints over the colored band without changing thickness.",
+      "reason": "The two half-turn endpoints match. Mid-turn glints move and the 50% blend softens the pink with thickness fixed.",
       "version": 1,
       "fingerprint": "52dc8be45868d832d9cf5d0b020b039b2f4f01f312c21f407a8b8aa588f2edbc",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Khronos relates viewing and illumination angles to wavelength-dependent interference. Blender's Thin Film inputs illustrate one implementation. The moving hue bands are expressly artistic.",
+      "reason": "Khronos describes wavelength-dependent interference. Blender places a thin film above the material. The diagram uses an illustrative palette.",
       "version": 1,
-      "fingerprint": "3d7602142d8a76e4bf6af1b5253261d37e2ae5f794014bc24913290090f3c649",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d536f657c7fa66ce742f96284e60ee2c7d52072befe9fd20fef62685c78d7398",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The uncoated pair matches at zero. The right pawn develops a lavender rim and a pink body at full film response, visible even with the key behind it. The film stays at 390 nm.",
+      "reason": "The right material varies iridescence weight with the untextured upper thickness fixed at 390 nm. The live RGB result differs from the schematic strip.",
       "version": 2,
       "fingerprint": "693dbaf5cd65b19915103080f9d6d154cbcf32e473ff491be37c095ca0352bf1",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Increasing the film contribution at fixed 390 nm changes neutral lacquer to pink with a cooler edge. The left pawn and the light direction stay fixed.",
+      "reason": "The lacquer pair matches at zero. At full contribution the right head and collar turn pink and lavender under the same light.",
       "version": 1,
-      "fingerprint": "94257f30402aebcfb66783b2394d5bd62ac7d93d39d5f95c53aa54ecbe4ecfbc",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ff9937421a0e21c057510438b9e231fb7e3835215cd3260bec5d5c6a0195c5c2",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The readout separates film contribution from its fixed 390 nm thickness and identifies the bare lacquer reference. Keyboard at 320 and 1440 px · Iridescence 0% to 100%, Light angle -180° to 180°.",
+      "reason": "Tested light and strength by key, phone view, enlarged angle diagram, offline surface URL and fallback beetle.",
       "version": 1,
-      "fingerprint": "5c9d7ccaa8e2c4e87cd0dfc722d594046a80f378f49bbfab328e219aaa98bdfe",
-      "reviewed": "2026-12-30"
+      "fingerprint": "db7c835e390dc71c58a95b0c29ec032a254bb6c5d3a2d28dd0ff996bd76fa37a",
+      "reviewed": "2027-01-01"
     }
   }
 }

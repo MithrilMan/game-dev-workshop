@@ -1,17 +1,27 @@
-## Use a door frame as a ruler
+## Is that just perspective?
 
-A straight door frame near the edge of a wide image may bow outwards or inwards as the lens maps angles to image positions. A radial distortion pass changes the sampled distance from a chosen optical center, often affecting corners much more strongly than the middle.
+Stand in the aisle between two long shelves and look towards the far door. The shelves appear to get closer together in the distance. In an ordinary perspective rendering you could still lay a ruler along each shelf. The lines converge, but they’re straight.
 
-Slide the door from the center to the edge to distinguish this curvature from ordinary perspective convergence. Strong remapping can pull samples beyond the rendered image, requiring extra border area or a crop. Consider whether interface text should bypass the lens effect to remain easy to read.
+Now try the ruler against the outer pillars in the library picture. The middle of each pillar bows away from the centre. That’s a different clue. Somewhere between the room and the picture, the magnification changed across the view.
 
-## Barrel or pincushion?
+## Try a sheet of graph paper
 
-Photograph a square sheet of graph paper straight on. Imagine its outer edges bulging away from the center like the sides of a barrel. Now imagine the middle of each edge pulled inwards while the corners remain farther out, like a pinched cushion. These familiar shapes give two common distortion patterns their names.
+In the drawing below, find the vertical line through the exact centre. Pick another a few squares to the right. Turn up Lens distortion and compare them.
 
-Move Lens distortion in the diagram. Follow a line that crosses the optical center and then another running close to the border. A radial transformation can change the spacing between marks on the center line while keeping it straight. The outer line visits many different radii, so different parts of it shift by different amounts and the line bends.
+The middle line stays straight. Each point on it moves along the line towards the centre. On the other line the ends are farther from the centre than the middle is. They get pulled in more strongly, so the line looks as if it bulges outwards. The familiar rounded outline gives this pattern its name, barrel distortion.
 
-## Put a marker over a security camera feed
+## Bend the grid both ways
 
-A game renders a warehouse with a conventional perspective camera, then warps the picture to resemble a door camera. Imagine using the original projected position of a crate to place a tracking dot over the warped feed. The dot lines up near the center but drifts away as the crate moves outwards.
+Start with Straight lines in the live test. Switch to Radial bend, then drag Curvature through zero to the other end. When the edges bow inwards you’re looking at the opposite pattern, called pincushion distortion. Switch from Isolate to Scene and look for the bend in the pillars beside the sword. The same calculation places both the grid lines and the stones.
 
-Drawing the dot into the picture before the warp makes it follow the crate but bends its shape. Mapping the position through the same lens model and drawing a fresh dot afterwards lets it stay circular. Either choice still needs a rule for crates that slip outside the final crop.
+The game does this by working backwards. For each spot in the finished picture it asks where to fetch a colour from the original view. Try Radial bend again and lower Overscan to one. The black corners are places where that question has no answer. The program has reached outside the picture it rendered.
+
+Raise Overscan until the corners fill in. Check how many grid squares you can still see. This demo crops into the view. In a production camera you might render a wider image in the first place to leave room for the bend.
+
+## Keep the tracking dot on the book
+
+Imagine the security feed puts a little circle over a stolen book. The book moves from the centre of the desk to the edge of the frame. If you draw the circle where the book was before the picture bent, it will drift off the cover.
+
+You could draw the marker into the feed first and bend both together. The circle itself would then change shape. If you want it to stay round, work out where the centre of the book ends up after distortion and draw a fresh circle there.
+
+Try one final check with Straight lines selected. Increase Fringe. The white lines split into colours near the corners because the demo now fetches red and blue from slightly different places. You can have that coloured fringe even when the green grid is straight.

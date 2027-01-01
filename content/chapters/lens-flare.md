@@ -1,17 +1,27 @@
-## Why a second sun appears in the picture
+## Look for the second trip through the glass
 
-Bright light can reflect between surfaces inside a lens before reaching the sensor. These paths can create translucent shapes, streaks and a broad veil over darker areas. In a game a common approximation positions several faint ghosts along a line through the light and image center.
+A camera lens can contain several shaped pieces of glass. Most of the light from the sun travels through them towards the place where you expect to see the sun in the picture. A little can reflect off one surface, travel back to another and reflect forward again.
 
-Move Sun position across the road study and watch the lowest ghost cross the lane in the opposite direction. The study draws these disks regardless of obstructions. Now imagine a pillar passing in front of the source. A visibility estimate should reduce the flare as the light is covered. Abrupt switching at a thin obstruction can draw more attention than the original highlight.
+Those extra reflections can land somewhere else on the sensor. They may also be badly out of focus. That’s how a small bright source can give you a large, faint disc or a shape that resembles the opening inside the lens.
 
-## Follow a ghost across the castle
+Look at the castle. A reflection in the river would have to end at the bank. One of these discs can cross the bank and carry on up a wall. It belongs to the camera image.
 
-Find the bright source in the illustration and draw an imaginary line from it through the middle of the picture. Several of the colored shapes sit along that line. A bright reflection on the river would have to follow the projected surface of the water. A ghost can cross the river, a wall and open sky without changing its path to fit any of them.
+## Predict where the last ghost will go
 
-Move Source position towards the middle of the diagram. Watch how the distance between ghosts changes as the axis gets shorter. A ghost on the opposite side of the center can travel against the apparent motion of the source. This geometric relationship can make a very simple arrangement of images feel attached to a camera.
+Find the white centre dot in the drawing below. Imagine a ruler running from the lamp through that dot. The pale shapes sit at different places along the ruler. Keep one finger on the dot and swing the top of the ruler to the right. Which way does the bottom swing?
 
-## Sun through a passing grate
+Try it with Source position. At halfway the lamp is directly above the centre and the ghosts stack vertically. Keep moving right and follow the largest shape below the dot. It goes left. That simple relationship is enough to make this chain feel connected to the sun.
 
-During a fast turn, a series of metal bars passes in front of the sun. Testing visibility only at the center of the sun can switch an entire chain of ghosts on and off as each bar passes. Sampling a small region around the source can estimate how much remains exposed.
+## Watch the lanes behind the car
 
-A slight delay can smooth out the remaining changes. Let it last too long and the flare follows the player into a dark room. Scrub across the moment a solid doorway finally covers the whole source.
+Choose Sun on left in the live scene. Look below the horizon on the opposite side of the car. Switch to Sun on right and see which lane the pale discs cross. The car stays in the middle, so you have a fixed point to compare against.
+
+Now take Ghost intensity down to zero. The sun and the glow around it remain. Bring the control back up to find the extra images. The program draws seven soft discs along the line you just explored. Some overlap. Their sizes and colours are artistic choices that let us try the movement without building a particular camera lens.
+
+If you’ve tried Lens Dirt, compare the two movements. Dust stays at the same spot on the glass as the sun moves. A ghost can travel right across the picture.
+
+## Drive behind a row of pillars
+
+The road study always draws the ghosts. Imagine adding a colonnade that briefly blocks the sun between each pair of pillars. If you only check whether the very centre of the sun is visible, the whole chain can blink on and off as you drive past.
+
+A game can sample several points around the light and fade the flare as more of it disappears. Watch what happens when the car finally enters a tunnel. If the ghosts linger over the dark road, the fade may be hiding the last glimpse of daylight for too long.

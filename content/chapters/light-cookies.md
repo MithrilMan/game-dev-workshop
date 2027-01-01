@@ -1,17 +1,25 @@
-## A stencil in front of a spotlight
+## Start at the corner of the room
 
-Imagine sliding a patterned slide into a projector. White areas allow the light through and dark areas suppress it. The same image falls across the floor, furniture and any character walking through the cone because the coordinates belong to the light.
+Look at the patch of orange light where the wall meets the floor. Pick one petal and follow it across the joint. The petal stretches out as it crosses the tiles. You can almost point to the window without seeing it.
 
-A cookie is ideal for suggesting an overhead grate cheaply. Move the lamp and the pattern moves with it. A real stationary grate would cast a changing shadow as the lamp passed. Use a cookie when the projected pattern is the part the viewer needs to believe.
+Painting the pattern on the stones could work for a still. Now imagine a guard walking through that patch of light. For a moment you’d expect to see orange petals on the guard’s coat too. How can the pattern find its way onto an object that wasn’t there when you painted the floor?
 
-## A dark stripe removes one contribution
+## Give the image to the light
 
-Compare the floor beneath the two lamps in the drawing. The dark bars in the projected image suppress the direct light at selected positions. If a separate blue lamp also reaches the floor, the bars can look blue while the open regions receive both lights. Painting black stripes on the floor would have changed its response to both sources.
+In the drawing, compare the two pools on the floor. Both lamps send light into a cone of the same size. In the second one we’ve put a little image of a grate partway down the cone. Add a few bars and follow one dark stripe from that image to the floor.
 
-Try replacing part of the mask with a linear gray value of one half. In a simple multiplicative setup that region receives half of the filtered lamp’s original contribution. Its displayed brightness need not look exactly half as bright after other lighting and display processing.
+The stripe widens because the beam spreads as it travels. In this example the floor is twice as far from the light as the little image, so each gap on the floor is twice as wide as the bar that made it.
 
-## Put the projector on a moving platform
+The renderer can do this without putting a grate in the scene. When a point on the guard’s coat receives light from the lamp, the renderer finds the corresponding place in the lamp’s image. A bright part lets the coat receive the light. A dark part cuts that contribution down.
 
-A vehicle headlamp can carry a cookie describing a distinctive beam pattern. As the vehicle approaches a wall the illuminated region becomes smaller. With the projection angle fixed, a wall at twice the distance receives a pattern twice as wide when it faces the light directly.
+## Follow one stripe over the stonework
 
-This suggests a useful way to spot the wrong coordinate system. Drive slowly along a row of pillars. A beam pattern attached to the headlamp should move across each pillar. A texture attached to the pillar would keep the same marks on the same material points while the vehicle passed.
+The small square at the top left of the live view is the actual pattern used by the spotlight. Choose Down to the right and trace one stripe until it reaches a projecting pillar. It crosses the pillar at a different depth from the wall behind it.
+
+Switch to Up to the right. The stripes turn in the little square and across the stonework together. Now increase Grate frequency. You’re packing more repeats into the same image, so the bands get narrower. The demo draws a new texture for the light each time. There’s no hidden metal grate.
+
+## What colour is a gap in the beam?
+
+Imagine a second, blue lamp lighting the same room. Under one of the dark bars the guard’s coat could look blue. The cookie has taken away the orange lamp’s contribution and left the other light alone.
+
+If the player can pick up the orange lamp and carry it away, decide what should move with it. A pattern built into a lantern belongs on the light. A rose window belongs to the building. When the player can test that difference, the window may be worth building after all.
