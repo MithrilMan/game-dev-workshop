@@ -428,13 +428,13 @@ export const lighting: Plates = {
     (b, p) =>
       sun +
       loop(2, (i) => {
-        const linked = !b || (Math.round(p * 3) & (1 << (1 - i))) !== 0
+        const linked = !b || (Math.round(p * 3) & (1 << i)) !== 0
         return (
           actor(68 + i * 102, 118, 1.15, linked ? O : S) + (linked ? arrow(120, 27, 68 + i * 102, 46, O) : '')
         )
       }),
     'Receivers',
-    (p) => ['None', 'Right', 'Left', 'Both'][Math.round(3 * p)],
+    (p) => ['None', 'Left', 'Right', 'Both'][Math.round(3 * p)],
   ),
   130: pic(
     'Full scene',

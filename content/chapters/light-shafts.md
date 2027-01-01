@@ -1,17 +1,25 @@
-## Look for the gaps between branches
+## Start at the dark end of the beam
 
-Sunlight filtering through a canopy makes alternating bright and dark corridors in mist. A screen-space approximation can sample an image of visible light and obstructions repeatedly along lines pointing towards the sun. The repeated contributions stretch gaps in the canopy into radial streaks.
+A shaft seems to start at a high window and travel down to the floor. To make one from a picture, try asking the question the other way round. Pick a dark pixel down by the steps. Is there a bright opening between that pixel and the sun?
 
-Move the sun just outside the picture or pass a foreground object close to the camera. Streaks may fade or cross unrelated geometry because the filter knows only the visible image. A shadowed volumetric solution can place the illuminated shafts at specific depths in the forest.
+You could lay a ruler across a screenshot and check. If you did the same thing a little farther down the ruler, you’d find the same opening again. Brighten all the pixels that find it and a streak starts to appear.
 
-## Build one streak from a line of samples
+## Which pixel should light up?
 
-Mark the position of the sun on a screenshot. Choose a pixel below a branch and draw a straight line from that pixel towards the sun. Along the line, mark several evenly spaced points. Many might land on the branch, but a few could land on a bright patch of sky between leaves.
+Take Shaft gain down to zero. Find A in the drawing and follow the dotted line back up towards the lamp. The larger ring marks the place where your search crosses the row of slits. What’s inside the ring? Make the same trip from B.
 
-A radial filter gathers some brightness from those samples. Other pixels farther along the same spoke can gather light from the very same opening. Together they describe a streak. Giving less weight to distant samples can limit how far it extends. Sparse sampling of a very narrow gap can produce a chain of separated bright spots.
+Raise the gain and check your prediction in the second picture. A lies under a slit along the direction of the search. B lines up with a solid divider. Both points are well below the openings. The difference comes from what each search found on the way up.
 
-## Which bright pixels get a vote?
+Because the lines all point towards the same centre, this family of image filters is often called radial blur.
 
-In the diagram, vary Shaft intensity and follow one streak back to the gap that produced it. Now imagine a polished shield in front of the trees. A filter reading the final image might stretch a glint on that shield into another shaft pointing towards the sun.
+## Try it with an uneven skyline
 
-An image prepared specifically to identify open sky and blockers can exclude such glints. The quality of the effect then depends on what that image contains. A missing foreground character, for example, can let the sky shine through an area that should have interrupted the streak.
+Choose Tree mask in the live example. Find a treetop near the bright disc. Switch to Radial streaks and trace the dark wedge that continues away from that tree. Move Sun X slowly. The trees stay planted, but the direction of the search changes and the wedges swing across the picture.
+
+Here the program uses a separate image that marks sky and trees. For each pixel it checks 32 places along part of the line towards the sun. A sample over open sky contributes light. One over a tree contributes none. The result depends on how many openings the search encounters and where they fall along the line. That’s a little more involved than the single row of slits in the drawing.
+
+## Walk out in front of the trees
+
+Imagine a guard raising a shield close to the camera. If the filter looked for brightness in the finished picture, a glint on the shield could stretch into a shaft of its own. Using the separate sky image avoids that mistake.
+
+But where should a shaft end when the shield passes in front of it? Those 32 samples contain no distances. For a shot where someone actually walks through a beam, it can be worth calculating which parts of the air are lit at different depths. The God Rays study lets you try that second approach.

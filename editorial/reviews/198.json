@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The fixed-ground pedestal test raises both eyes, while the diagram raises a wall and the Effect lab checks range around a corner. A crouched guard exposes the limit of one ray.",
+      "reason": "The tabletop scout distinguishes range from a blocked segment. A helmet and a bridge test what one ray and one height per cell can miss.",
       "version": 1,
-      "fingerprint": "5c09c4ad7bdd57ee55b7459705cab2c5d1e2d3828fac18812ff6871d824ee93c",
-      "reviewed": "2026-12-29"
+      "fingerprint": "b2632a15578c30ed8cdc4ff799dd56b3d0c748ceceb138af9a546b6eb2ecafe7",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both eyes stay fixed. The line reaches the target at 66% wall height, then terminates at the near wall face with a blocked label at 67%. This tests one sightline.",
+      "reason": "At 66% the arrow reaches the target. At 67% the pink endpoint lands on the near wall face. Both figures stay level.",
       "version": 2,
       "fingerprint": "1bf286b267159736817b243e71cb6533f96dd93a3453195401d13407432ffc49",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Raising the wall changes the ray endpoint from the target to the near face. In the grid study the patrol status changes as sight range reaches an unobstructed target.",
+      "reason": "In the Effect lab at 19 cells with one observer, moving from just west to just east of the wall hides the patrol. Crossing back restores it.",
       "version": 1,
       "fingerprint": "99a3950088e48ce638a2e39b3ece3bbfb8ccdeab1ef66ddb41f2a2ab9b23b8d5",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Red Blob’s 2D Visibility explains walls blocking directions. Keesing discusses grid visibility and OpenRA provides sight traits. The temple’s equal-height test samples a single height field.",
+      "reason": "Red Blob explains visibility and range. Keesing describes line of sight in fog of war. OpenRA supplies a game rules example.",
       "version": 1,
-      "fingerprint": "0afbbc5a9617bfef9057219d3349c471a25cf65336c653ba1c22df0c54793b41",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1fef94911f7f44ece3a0ba27c4bd724fbb6b5d0a6a339e6f9987e3b28a4d10a7",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The overhead view gives two test segments from the same observer. Different endpoints and colours distinguish clearance from obstruction.",
+      "reason": "The archer’s upper line reaches a guard while the lower line hits stone.",
       "version": 1,
-      "fingerprint": "56ad9ee1d2e2a42ce63ce8e1da80360ff9d79bac2c1e6de559c6176f1215d724",
-      "reviewed": "2026-12-27"
+      "fingerprint": "dadafcc175e90444bf17fa472199fd337af8a7349d1b3fd735145ea1fd976609",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "At 0.6 m the segment meets the striped pedestal at a cross. Raising the eye to 3.2 m removes that obstruction and connects the diamond with a continuous line. Moving the scout to either side also clears the original path at low height.",
+      "reason": "The temple checks 96 samples of one height map. Isolate changes from a blocked segment at 0.6 m to a clear path at 3.2 m. The floor overlay is a guide.",
       "version": 2,
       "fingerprint": "d76bb408f0b1e33f84e25446821535b6578e7a38136f40c29a35838babc3b0ee",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -60,17 +60,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "The disk and diamond stay fixed as the first-hit cross on the central pedestal gives way to a continuous line at 3.2 m. The one-height representation explains the arch limitation.",
+      "reason": "Holding both horizontal positions at 0.45 m, the low line meets the striped pedestal. The high line joins the two markers without a cross.",
       "version": 1,
-      "fingerprint": "cf71bfde1c660d375a0bd9309a54965eac5d918c02aa6e56573cbd3bb9dd8c8b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "12be1d05d79887ace0d3a545c0aa98e097980ecb35d10cf739bdde418aee5124",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The caption explains how raising eye height from 0.6 to 3.2 clears the pedestal without changing either ground position. Keyboard at 320 and 1440 px · Scout position -2.4 m to 3.2 m, Target position -2.4 m to 3.2 m, Eye height 0.35 m to 3.2 m.",
+      "reason": "Repeated the grid crossing by keyboard, enlarged the map and wall, tested narrow controls, offline Studio and article links and fallback.",
       "version": 1,
-      "fingerprint": "f176adb81442adfc64689200d0d0cb8b29f69b3ef38d9f1323e057d425aa69ec",
-      "reviewed": "2026-12-30"
+      "fingerprint": "c69659a9359e6a610bfb650a12d36fbc2fbe213004c2897d1ad0dc3c2b1cdc2c",
+      "reviewed": "2027-01-01"
     }
   }
 }

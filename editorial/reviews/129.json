@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The handoff scenario and interposed actor distinguish receiving light from occluding it and show the limits of fixed membership.",
+      "reason": "Two owls motivate a choice of receivers. A crossing tests whether selecting a receiver says anything about blocking the lamp.",
       "version": 1,
-      "fingerprint": "933bb8557e4691545c32a31e5ee14e8d72c830c9b2adf8ba8a8ff9929abeba58",
-      "reviewed": "2026-12-27"
+      "fingerprint": "879b6edd16b111129e697030a75d6e85ab29445d851e689ec15a9f85e44551b0",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The intermediate selections illuminate just one actor with a corresponding arrow. None removes both paths and Both restores the reference, with the lamp and actors in fixed positions.",
+      "reason": "The new order none, left, right, both matches the study. Each selected figure gains its arrow and warm tint at a fixed distance.",
       "version": 2,
-      "fingerprint": "6a1d221906d25dbfa261b582782688bc16471406d79c8b638715f7bd4231dc54",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7adb553dd9603afd2885653d1c9f192b7e165a8b5680e61d1a55ef61f06bbeb9",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "SideFX’s Light Linker overview describes per-light receiver relationships. Blender’s Light Linking distinguishes illuminated objects from those allowed to block a light.",
+      "reason": "SideFX documents per-light selection. Blender distinguishes receiver and shadow linking.",
       "version": 1,
-      "fingerprint": "7046430d342c86b39d0fd1e870ba72f6c6cf9aaffcf2132ee60dc41fadbbdc25",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8e9a80dfd7a8d338750127ed4c630f30569cee2c8dbfd606b826b75231e116db",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The two ivory owls are equally visible at 320 px. The warm left receiver and cool right receiver are easy to compare.",
+      "reason": "The left owl is warm while its neighbour keeps the blue room light under a shared lantern.",
       "version": 1,
-      "fingerprint": "08f3dc64e8396bb0b2a10432a6cee768ab901d8f41fecc6f0c0d43c417b9abf1",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1f74a9ca2e2e85e20d2512c5ecb4fa62fc1bfd66aaa68d8f3a1bb01aeb73aa99",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The four receiver settings switch the arrows and lit figures together. The centered lamp never moves, so selecting one side demonstrates an inclusion rule independently of distance.",
+      "reason": "Tried all four warm selections with cool off, swapped split links and sent both to both. The readout followed the coloured lines.",
       "version": 1,
-      "fingerprint": "e57bb9bf64777333c4b86b175bb355291f9f7afcd8f16f2adac1799a4d624af0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8e150392de9241fa9a2d4df5f8d1140936579891f082c20fee72a57a89841593",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "With both selectors at zero neither actor received a link. Selecting the same actor mixed warm and cool contributions there alone. Swapping the two masks swapped the tints on fixed geometry. This tests receiver membership only.",
+      "reason": "The implementation uses bit masks to add colours to materials and draw links. It tests receiver selection only.",
       "version": 2,
       "fingerprint": "50b13a6b26a67e546060da0f5f16db389021668d037d4beb6087e59849ad99a9",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Changing only the cool link moved the blue line to the knot, leaving the left object warm. Both actors stayed still. The question separates receiving illumination from blocking a shadow ray.",
+      "reason": "Moving the cool link right leaves warm on the faceted object and lights the knot blue. Neither object moves.",
       "version": 1,
-      "fingerprint": "55c7667ac774c6eabc1f0f68ec63ec66da4ac97f4df74e00d2db8c20981d1b42",
-      "reviewed": "2026-12-29"
+      "fingerprint": "79df4e68bb30b46e0cbece83f3a5535839dc073dfa3c44f2379999f810304bfa",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The split setup explicitly routes warm light left and cool light right. The warm assignment stays fixed. Keyboard at 320 and 1440 px · Warm light links 0 to 3, Cool light links 0 to 3.",
+      "reason": "Checked phone selection labels, keyed the links, enlarged the arrows and restored the offline state. Fallback shows both owls.",
       "version": 1,
-      "fingerprint": "35ad69ca239a38f7e0461fd3fe1160fc162c80ba4669d7e96d82fede29a20757",
-      "reviewed": "2026-12-30"
+      "fingerprint": "5e0181e8ce9470e7957e18c684a133215324a89d0c953dbe0bfb28f8c4078f76",
+      "reviewed": "2027-01-01"
     }
   }
 }

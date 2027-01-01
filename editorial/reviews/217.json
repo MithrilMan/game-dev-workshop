@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Reading a directional lobe from the light’s viewpoint clarifies forward scattering. The headlight exercise separates path, density, absorption and directionality.",
+      "reason": "The theatre beam and harbour mist resolve the difference between looking towards the source and light travelling forward.",
       "version": 1,
-      "fingerprint": "29412a12eec1d691fafea6f46ed121eff466f82e54e05595842eadc12a82633d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "edd0cadae8dfeaced5a7d8e04bdd6933e1d6a983759a82a50a1763bf3ff2f78e",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The incident arrow supplies the forward direction. Equal outgoing spokes become longer ahead and weaker behind, a readable comparison of angular scattering patterns.",
+      "reason": "At zero the spoke fans match. At high directionality the longest spokes follow the incoming arrow while rear spokes shrink.",
       "version": 2,
       "fingerprint": "3383ad7be0079c3d1e8c1ae4042b628ea6071819762b871914fd95ae918dfb97",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Raising directionality shifts the strongest spoke toward the incoming beam’s heading. Resetting to zero restores equal spokes in this angular sketch.",
+      "reason": "Zero anisotropy gives one at both angle limits. Going from +60% to −60% moves the 10× peak to 180°.",
       "version": 1,
       "fingerprint": "8cf145401d82b40c5f7aa9d74ddeb0053d785e5c99a3f79d24f051a0e22f62be",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "PBRT section 11.1 distinguishes redirected radiance from other processes in the medium. Epic’s Scattering Distribution gives the equal-direction and forward limits used by the polar illustration.",
+      "reason": "PBRT explains redirection and absorption. Epic documents the isotropic and forward limits and atmosphere controls.",
       "version": 1,
-      "fingerprint": "1f7b4f093fa25c42205a0b1d5db1997a4838fbc2b35223dadae9d51cbe38b127",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d5f6a9f854e5c68b4d236615c12fdd3b317937fb4fdd552a0f79f7d8aabbcd51",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The silhouetted ship anchors the view into the light, while distant side walls remain cool. The caption presents a directional example, not a phase measurement.",
+      "reason": "Light around the sails contrasts with cooler haze over the quay.",
       "version": 1,
-      "fingerprint": "b44e1a3e89f9752a302588d1dd0218a9ab40cb78a1f53901e374aeeded1bd38c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "819826ab0bd7c4c5dfec30c0eb4d61237c4622de70d37e22b2394d763bab1614",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Negative anisotropy flips the main lobe against the incident direction. With positive 45% the observer reads 4.79 times isotropic at zero degrees and 0.26 at 180. Radius is normalized to the peak.",
+      "reason": "The Henyey–Greenstein ratio at g = 0.6 gives 10 forward and 0.15625 backward. Radius is scaled to peak while the readout retains the ratio.",
       "version": 2,
       "fingerprint": "a154a155cf13891e85bfb75a7f318836a9a0defaa6f8b91ca0b0d6b2b0ca943d",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Turning from 10 to 90 degrees at fixed positive anisotropy drops the sampled response from 8.51 to 0.40 times isotropic. The shape itself is unchanged.",
+      "reason": "At anisotropy 60%, turning from 10° to 90° leaves the lobe fixed and drops the reading from 8.51 to 0.40 times isotropic.",
       "version": 1,
-      "fingerprint": "416401049787439a8567e1c9d496c0fb92d74a988e672aec431864822d78d479",
-      "reviewed": "2026-12-29"
+      "fingerprint": "aaaa8518275e5888d4975d62be4f8331501613257c766a0a84f1534bb60a467a",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The observer angle reached 90° and the output states 0.40 times isotropic intensity, providing a numerical lobe comparison. Keyboard at 320 and 1440 px · Anisotropy -70% to 78%, Viewing angle 0° to 180°.",
+      "reason": "Read the ratio on a narrow phone, used both keys and reset, enlarged the polar pair, checked offline and fallback.",
       "version": 1,
-      "fingerprint": "684eec5254ca7bc430843829f1747b6605da3d95fdc60baffeec29abb4b71e37",
-      "reviewed": "2026-12-30"
+      "fingerprint": "b1c384990eb606405908f5ddf6d06543438f5975530ba1122ac21e6489cbf2c8",
+      "reviewed": "2027-01-01"
     }
   }
 }

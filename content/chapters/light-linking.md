@@ -1,17 +1,27 @@
-## Light the actor without washing out the set
+## When aiming the lamp isn’t enough
 
-A portrait light may reveal a character’s eyes beautifully while flattening the darkness of a nearby wall. Linking the light to selected receivers lets an artist keep that accent on the face. The rest of the set can continue to respond to the main lighting rig.
+Imagine trying to light one owl with a narrow spotlight. You could aim it at the owl’s face and shrink the cone until it just misses the second statue. Now put an outstretched wing on the first owl. Can you still catch the tip of the wing without lighting its neighbour?
 
-Move the actor towards a mirror or put a prop in their hand. A brightly lit face beside an unlit prop can reveal the selection. Check how the renderer handles shadows, reflections and indirect contributions because those paths may use different inclusion rules.
+In a renderer that supports light linking you can give that lamp a list of objects. When the renderer works out the lighting for a surface, it checks whether the object is on the list. An object allowed to receive that light is called a receiver.
 
-## Sketch the relationships first
+The selection is useful even if the two owls are the same distance from the lamp. One can receive the warm accent and the other can keep the cooler lighting it already had.
 
-Imagine a conversation between an actor and a hologram. A blue accent should catch the actor’s cheek and the metal frame of the projector. The second actor, standing behind the glass, should remain in the amber light of the room. Start by listing the intended receivers for that blue light.
+## Change the guest list
 
-The illustration uses amber to indicate which figures receive the lamp. The second figure can remain well within the lamp’s physical reach after losing that contribution. Moving the lamp closer would still leave that relationship unchanged. This makes linking especially useful when camera framing leaves little room for flags or carefully aimed narrow beams.
+In the drawing, compare the ordinary lamp with the linked one. Start at None and go through Left, Right and Both. The arrows show which figures the lamp can affect. Notice that you can get the result in the first picture simply by including both figures.
 
-## Can an excluded object still cast a shadow?
+In a game, being on the list gives the light permission to contribute. You may still need a clear path to the lamp, and a surface turned away from it might receive very little direct light.
 
-Put the second actor between the lamp and the first actor. Excluding a receiver says what direct lighting that object gets. Whether it obstructs a path to somebody else is another question. Some renderers provide independent shadow linking controls for exactly this distinction.
+## Give each lamp its own list
 
-For a close-up, check the handoff of a glass between the actors. A prop linked permanently to one lighting setup can appear to carry that setup across the room. Where a normal falloff or a small change of blocking gives an equally clear result, those choices tend to survive improvised movement more naturally.
+Choose Both on left in the live example. Follow the gold and blue lines from the two lamps. They meet at the faceted object on the left. The knot on the right gets neither contribution.
+
+Switch to Split receivers. Only the cool link moves. The left object loses its blue tint and the knot picks it up. Try sending the warm link to the right as well. Can you put both colours on the knot without moving either lamp?
+
+The model draws each link and adds the selected colours to the object’s material so you can see exactly which choices are active. It doesn’t calculate whether one object casts a shadow on the other.
+
+## What happens when the owl moves?
+
+Imagine the unlit owl sliding in front of the lantern as the door opens. Should its shadow sweep across the glowing owl? Some renderers let you choose which objects can block a light separately. That control is called shadow linking.
+
+For the secret door, try watching the whole opening animation. If the light is a magical clue, you might want the glow to survive the crossing. If it’s meant to look like ordinary lantern light, a passing shadow could be the detail that makes the movement convincing.

@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A measured wall gives lighting texels a physical scale and an island-boundary check diagnoses padding contamination.",
+      "reason": "Copying an arch explains separate lightmap addresses. Reconstructing the window connects density, coverage and edge padding.",
       "version": 1,
-      "fingerprint": "e0efd84ae4a81925a43645a29033437c68ebb2ed23c2efb29ee2dd322b56018a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1fd8163613cc80790751713557231817db300d37c5b15fa721952d1b91ec436d",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The cyan island maps to the diagonal shadow. At four texels per side there are gaps between hits, while the sixteen-wide grid resolves a continuous stripe over the same wall.",
+      "reason": "The cyan island grows from 16 to 256 cells. Broken diagonal samples form a continuous stripe while the other wall keeps its gradient.",
       "version": 2,
       "fingerprint": "60c2d29ef38e8840f17865f864e516de44de6e360fdc8ed591a6b55abf35980f",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Understanding Lightmapping contrasts ordinary texture coordinates with unique padded charts and explains light leaks. Blender’s bake setup identifies the required UV and image targets.",
+      "reason": "Epic covers UV uniqueness, padding and diffuse baking. Blender describes bake targets and UVs.",
       "version": 1,
-      "fingerprint": "e89a35e4a4148b15a58abfb3eb15f9b7726e469158926c26dc316bffa069af59",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8482d2f1f0d9bc09cd2a33dc33d2b33fdbf053fe28351f7abebc918d7f005457",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "At phone size the lit interior is distinct from the flat patches. The atlas is a packing illustration rather than a reconstruction of this room.",
+      "reason": "The orange window pattern and separate lighting patches connect a lit room to a flat layout.",
       "version": 1,
-      "fingerprint": "f0d8a2389b6d2c6d02874a9d7a9e2128b668080448718a95f5d796b28298b7eb",
-      "reviewed": "2026-12-27"
+      "fingerprint": "40b1d6e287d0bdfa6bb0b9ef0510147687fa56d888989d19c6a0ebfa3374bd1d",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The cyan wall starts with 16 texels and ends with 256. Comparing the matching diagonal at both settings connects finer shadow coverage to the square texture budget.",
+      "reason": "Turning the baked angle rotates the window across a fixed grid. The counter keeps its dimensions at both limits.",
       "version": 1,
       "fingerprint": "9ce433aec986b6cbc97cb16e37b841db530f5d9261bfe45da14d9c84d3ad762a",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At the default angle a four-texel map showed two large steps. At 64 texels the four slanted panes separated. Rotating the bake left the sampling grid fixed. Lighting is evaluated at texel centers with nearest filtering.",
+      "reason": "The shader evaluates a synthetic window at cell centres on a grid half as high as wide. The label now identifies a simulated bake.",
       "version": 2,
       "fingerprint": "d508b62d07a2246a74671c5d8f546a4653b0cf89a3df5b53b636529f9b44dbaf",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 28° the 4 × 2 map showed two lit blocks. Four panes emerged with 64 × 32 samples. Nearest filtering exposes the lighting grid independently of wall paint.",
+      "reason": "At 28° two coarse bright blocks become four distinct panes. The tally goes from eight to 2,048 samples.",
       "version": 1,
-      "fingerprint": "bd1ba863a68da3c1a470503d3056351c7b72c977f1bf209b6b3a914bd325bd0f",
-      "reviewed": "2026-12-29"
+      "fingerprint": "dce2c5fcf429a4d6c9f098e6394d466db829c4ab80c0cd5010e38f12e03675c8",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The map reached 64 by 32 with 2,048 stored samples. The shadow description connects resolution to visible stepping. Keyboard at 320 and 1440 px · Map width 4 texels to 64 texels, Baked angle -65° to 65°.",
+      "reason": "Read the simulated bake caption at phone width, keyed the controls, expanded the islands and restored the offline view. Fallback shows the room.",
       "version": 1,
-      "fingerprint": "5d810b24e8c8ea876430d38d9a6002fda09c103a3c7557f5464af46b40ccba96",
-      "reviewed": "2026-12-30"
+      "fingerprint": "cbb3ce7cbdb67f4335b0c3688c88765249e723df6c28a1ac66d9d2213626bb34",
+      "reviewed": "2027-01-01"
     }
   }
 }

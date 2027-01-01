@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Dark strips separate absent surface data from weak bounce. The screen-boundary diagram addresses a different step, how the renderer locates a hit.",
+      "reason": "Turning away from a sunlit wall and closing a shutter make different predictions for the marble bust. The tree explains when a screen trace needs other geometry. The wall then separates finding a surface from knowing its lighting.",
       "version": 1,
-      "fingerprint": "afb32ea0544a0ff3e9a8a8afdb02d2e6f8659bd11edea9e4fe9948f6e7acc1bb",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0ee88060a747d93728e8490f4d0f116cab8be960756da0810f914d8d7ee37fa3",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The white screen trace stops at a pink boundary once the tree leaves the visible area. A cyan fallback still reaches it. Both representations agree when the tree fits.",
+      "reason": "At 92% the white trace stops at the frame edge just before the tree. At 93% it reaches the tree. Shrinking the frame moves the cutoff back along the line while the cyan continuation in the second view still hits the same tree.",
       "version": 2,
       "fingerprint": "71745e156b2ff0283f2559ee6071e01af26ba9f645c406814827597e95fbcdd6",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Lumen Technical Details explains screen traces, fallback traversal and Cards used for Surface Cache lighting lookups. The Lumen overview supplies indirect light context.",
+      "reason": "Read Epic’s Lumen Technical Details on screen traces, software and hardware tracing, Cards and missing Surface Cache coverage alongside the global illumination and reflections overview. The worked example separates those mechanisms from update delay.",
       "version": 1,
-      "fingerprint": "5024cdce19af4db86652b0061af734ccbd088a96c0a441a57c295abdee66a6c0",
-      "reviewed": "2026-12-29"
+      "fingerprint": "c284e9f328ea083555ab90e557db628c08f27fb41bbc31ca6877f7f99d1fee94",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The bright wall patch and warm cast on the bust are separate and identifiable, showing the direction of color bleed. Checked at 320 px on the ImageGen study.",
+      "reason": "The white bust near the sunlit red wall shows warm colour on the side facing the paint. The shutter question asks what would change in that scene without claiming that the still measures Lumen.",
       "version": 1,
-      "fingerprint": "b1253bbf7134c0086aded86d298669435a9fd422235ace2b022a5604c2a0a678",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7134dbb38372966f94a2cb7bf7d82aefe8bef78d5c112cf46c88bad262c67382",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Narrowing the view interrupts the screen trace while the auxiliary representation still finds the tree. The control demonstrates the fallback decision alone.",
+      "reason": "Checked the 4 to 5% and 95 to 96% coverage steps. With four tabs, zero bounce removes the tint but keeps the tabs and full bounce restores only those four strips. Reset restores seven tabs at 60%.",
       "version": 1,
       "fingerprint": "e637589484b4b5918802b540182f4eda4685722415587c1ff239d8c155c2481d",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Without cards the back wall stays dark. Full coverage lights all twelve strips. At the default four valid strips, zero bounce removes the tint but preserves gold tabs. Only the cached color lookup is represented.",
+      "reason": "In the article and Studio, counted the gold tabs against the coloured strips. Rounding the requested fraction to one of twelve strips gives four at 35%, six at 50%, seven at 60% and twelve at 100%. The fixed strip colours illustrate missing data without running Unreal tracing or simulating propagation time.",
       "version": 2,
-      "fingerprint": "1a4731d322158ba7947ded2c9fa0b7f88724ad2b1c556cf52aad8ae27cd88cc6",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ba5e6e23c5e66687eaaaa59e85fb2cd2e3721a451e040388a7711060f7ef7f6f",
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "With bounce at 95%, the sparse cache lights three tabbed strips. Full coverage colors all twelve without moving the red surface. The study has no ray traversal.",
+      "reason": "Sparse cache lights four strips and Full coverage lights twelve at the same 95% bounce. Raising bounce alone leaves the missing strips blue. Checked both answer paths against the fixed red wall and the visible tabs.",
       "version": 1,
-      "fingerprint": "5f4416864d51854588b43482663300b4095c54dc59b72306100b9e1b7ab0613f",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ef81eec89322d868e56623c8e0a6add6ff474c6088e78cbba2b080a8aace0e42",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Twelve cached strips correspond to wall regions. The caption distinguishes added coverage from changing bounce strength. Keyboard at 320 and 1440 px · Card coverage 0% to 100%, Bounce strength 0% to 100%.",
+      "reason": "Tested keyboard coverage and bounce, narrow layouts, both themes, enlarged trace and saved Studio settings offline. The WebGL-disabled view keeps the illustration with the controls marked unavailable.",
       "version": 1,
-      "fingerprint": "b3c53cd9ddc29f3f30a45ccdcf3f52f33ea7095f2c25da3c187ea389646f40e5",
-      "reviewed": "2026-12-30"
+      "fingerprint": "64c74ca860c2508213a4fc14dc0ece39e26c05193ce37385d80f68945b9182ef",
+      "reviewed": "2027-01-01"
     }
   }
 }

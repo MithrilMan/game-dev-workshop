@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The spreading bank starts at the crate and approaches the tree trunks. The ruler through a circle explains why a grazing ray sees less mist, then the two fences show why only the segment before an opaque surface matters.",
+      "reason": "Near and far gates motivate measuring fog before the first solid surface. Transfers that test to an arcade and a cave boundary.",
       "version": 1,
-      "fingerprint": "88f5266fca621d84a45c8b299b1d4dda0a3b0a7acb2e7225d300bb1a115d3eea",
-      "reviewed": "2026-12-29"
+      "fingerprint": "b7e88aaad72c786aa131a0c9f254b00b7ca102658d4db492db85871faf4adb4e",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "A bounded bank grows around the central crate toward the adjacent trunks. The perimeter and clear sky allow the viewer to locate the local volume.",
+      "reason": "At 2.50 m wall distance the central path halves from 2.50 to 1.25 m and the grazing one from 1.50 to 0.75. B clears first on approach.",
       "version": 2,
-      "fingerprint": "48158e6a38e505e1dbdefd8e1d16df5910c17ad50227df54dbbd9156b127aad6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "2078138143767f811d51dfbd262eaf21a0ae1743753929d05dd75c65344f1102",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The strongest blue haze sits just inside the arch and dwindles at ground level. The trees to the left give a clear adjacent comparison. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "reason": "The blue patch is confined to the cave entrance and leaves the sunlit path clear.",
       "version": 1,
-      "fingerprint": "d6e61556b72c886dab5dba1cc28b8f6d3a8fd4403fe22ca8c7ef7992e96a2139",
-      "reviewed": "2026-12-27"
+      "fingerprint": "cd219568b9e204cc1da4b0235a7708dc3cb6a8cd60ed5a259027e8ca116ae7f7",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Expanding the radius extends fog sideways to nearby trunks. The treetops stay outside the illustrated volume even at the largest radius.",
+      "reason": "Radius changes diameter from 0.70 to 4.40 m. Crossing a column at constant radius distinguishes clipping from simple coverage.",
       "version": 1,
-      "fingerprint": "1ae91b20e133b9ed10d6728b202a21392505c6bbe79127185ac419ffac06451b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "11960728aaad9ddecc81baf858c1442b4e1794cd472f29bcb82153c6db6ffea2",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity’s local fog workflow describes sizing and masking a bounded region. Epic describes spherical local fog volumes and radial fading. Uniform density is the simplified case for the ruler exercise.",
+      "reason": "Epic describes spherical local regions. Unity illustrates a bounded box. The two paths use a sphere with uniform density.",
       "version": 1,
-      "fingerprint": "b47ad638ac5e24c8037f9bb4e9f45b9656398e65efd344325333365dcaf69d19",
-      "reviewed": "2026-12-29"
+      "fingerprint": "9dd654a9f99ee9fb24c68a599f019071ff19cd61292cb580dc35e9770cefa37e",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The projected bank moved across the arcade at ±230 cm. At fixed center the reported diameter grew from 0.70 to 4.40 m and grazing rays gained less fog than central rays.",
+      "reason": "The shader intersects a sphere and stops accumulation at the first modeled depth. Equal screen overlap can give different fog lengths.",
       "version": 2,
       "fingerprint": "eda7fa39617ae88f353dcf30d709294004f3a07f49bf2901ce8d46f1bdbcd0e5",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The 2.60 m bank moves between opposite arches. Its round edge fades and the lit air is clipped at the columns instead of tinting the entire arcade.",
+      "reason": "With radius at 130 cm, moving the bank from left to right softens a different opening. The column inside the outline can stay darker.",
       "version": 1,
-      "fingerprint": "addad065cde9b1070d7a9433d8ed40026ac01a3226a28bbbec76f0cf04b877a8",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ad397a507b7b79f852ae429c6c48db338c9a2e7829a1c8304671cb8c4d47b7a3",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The text identifies the crossing bank as a 2.60 m sphere and distinguishes grazing the volume from passing through it. Keyboard at 320 and 1440 px · Bank center -230 cm to 230 cm, Radius 35 cm to 220 cm.",
+      "reason": "Used keyboard and reset, enlarged the paths, checked mobile measurements and offline centre. The fallback shows the cave.",
       "version": 1,
-      "fingerprint": "38ef78e91b95bb1ec86c9be5fbdd235b22211ce3cbf56fc0360c5025776e50da",
-      "reviewed": "2026-12-30"
+      "fingerprint": "72a679c560f05a6a32ecee9563067615e4f82085933e731c7ba91d81ab5edfe5",
+      "reviewed": "2027-01-01"
     }
   }
 }

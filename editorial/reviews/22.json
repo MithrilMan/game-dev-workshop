@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A fixed-radius side-count experiment isolates shape error. The stag and barrel contrast structural simplification with a deliberately faceted look.",
+      "reason": "The stag at sunset gives two reasons to keep an edge. A fork identifies the silhouette, while a bend in the neck needs room to deform even on a broad patch of colour. The rim exercise separates outline from lighting.",
       "version": 1,
-      "fingerprint": "6bbc0c022b50aaabd50df214be63646718b825e50dde2896af7ebc9bd6ff446b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "84b2e0cc43ce770a0dea687951b34a3e6d116b132b0e955936b7c21274bda031",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The four-sided mesh leaves large gaps against the cyan circle. Increasing the side count to twenty closes most of each gap without changing the guide or the reference mesh.",
+      "reason": "At four sides the corners touch the cyan circle but the centre of each edge cuts well inside it. At twenty the slivers narrow while the 42-sided reference stays fixed. Checked the enlarged pair and reversed the slider.",
       "version": 2,
       "fingerprint": "6a9f5e5f93035c4cdd262c439238996c2b6f47fa7168e2694ab6099855a5ddc8",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The stag has clear flat facets from shoulder to throat and an angular antler silhouette that stays distinct against the sky at 320 px.",
+      "reason": "The branching antlers read against the bright background. The lit neck and flank break into broad planes, which makes the outline and bending questions possible from the same stag.",
       "version": 1,
-      "fingerprint": "cd1c32054ccda59b3d6d39a65ab2675ef0a5b8c02e26c286c841c7b7b5375b1a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ee9c48e8c8feba002dfa8892d6158a714f7638d737ee1cfaeeae5bef8b93a136",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Sides runs from 3 to 24 and changes the count from 78 to 624 per coupling. View angle changes the visible facets independently.",
+      "reason": "Changing the view at eight sides moves the highlight across flat faces without increasing the 208 triangles. The two end angles show the same orientation. Reset restores seven sides.",
       "version": 1,
       "fingerprint": "6d315530fffbccf6106afa56fc09f97ddea3472808ddaaba4fe94594449e21a3",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender's Mesh Structure covers faces and custom normals on low-poly assets. Remeshing discusses deformable topology and Render Baking explains which surface detail can move to a texture.",
+      "reason": "Checked Blender’s mesh structure and normals, remeshing guidance and Selected to Active baking. The distinction between face direction, geometry and transferred surface detail applies to different steps of the exercise.",
       "version": 1,
-      "fingerprint": "9b618e4892be50d407f89db7662e817bd648dd7b5b960e71f703b2a95b8d52d4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8d4574be0aba4ddd3da1f6590edd396dd97e14f46f38adc256c0c30d71e392f4",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The three-sided fitting has triangular lips and broad, flat highlights. At 24 sides the cage follows a much rounder outline. Turning it shows that the facets are part of the mesh.",
+      "reason": "The revolved profile uses flat shading. The solid fitting and its wire copy both change from three sides at 78 triangles to 24 at 624 per fitting. The matching profile at thirteen sides reports 338. Checked in the article and Studio.",
       "version": 2,
       "fingerprint": "e22b94367eff4788925984d3af12db259f5165b8c59e1234dc9d7d5a999ca15d",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "A triangular opening with 78 triangles becomes an octagonal one with 208. The changing rim silhouette is visible even without the wire view.",
+      "reason": "Triangle and Eight sides at 25° changed both the central opening and the outer rim. The stepped profile remained in place in the wire copy. Checked both explanations against the choice of where to spend a triangle.",
       "version": 1,
-      "fingerprint": "87b22774bf2703b83c3e75b4604f6acd44626bfff2a49157bbe47f2579d6ddd0",
-      "reviewed": "2026-12-29"
+      "fingerprint": "79f80170a6bf0a864e6e410bfb90d69c05c4b50c6f995005e10fba2c7d1d1752",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The triangle and eight-sided opening are named. The second count gives 208 triangles while the profile stays fixed. Keyboard at 320 and 1440 px · Sides 3 to 24, View angle -180° to 180°.",
+      "reason": "Checked the narrow stacked comparison, keyboard changes, enlarged diagram, saved Studio settings offline and both themes. With WebGL disabled the stag remains visible and the study identifies the unavailable controls.",
       "version": 1,
-      "fingerprint": "f19fa7d56ad85dc3c0c5e4e92266ad24bad32f08e7ef91afc46eed7d48b564d0",
-      "reviewed": "2026-12-30"
+      "fingerprint": "2f2dcbdf9cc4f9fafa955e6cfac67b90b0b727e2aac6b526a507a6a53fd89ad2",
+      "reviewed": "2027-01-01"
     }
   }
 }

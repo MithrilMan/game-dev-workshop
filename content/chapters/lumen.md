@@ -1,19 +1,31 @@
-## A glowing room beyond the doorway
+## What changed when you turned around?
 
-A bright room can send indirect light into a darker hallway even when the bright walls are behind the camera. Lumen can use screen traces for detail present in the current view and other scene representations when the image cannot answer a query. Cached surface information helps estimate the light returned at hits.
+Suppose the statue and the sun stay exactly where they are. Turn just far enough to lose sight of the wall while keeping the statue in view. Sunlight is still landing on the red paint. Some of it is still bouncing across the room. You’d expect that soft red tint to stay on the marble.
 
-Walk backwards until the room disappears from the image. If the hallway changes abruptly, compare what the camera saw with what the internal scene representation contains. A missing wall, a poorly represented interior or slow lighting updates can produce different symptoms. Inspect the relevant visualization before changing brightness.
+Now move a shutter across the shaft of sunlight. This time something really has changed in the room. You’d expect the tint to fade. How can a game tell the difference when the wall is outside the picture in both cases?
 
-## What did a ray find at the edge?
+## Look past the edge of the picture
 
-A patch of hallway floor receives light reflected from a red rug in the room. When the rug is visible in the picture, the renderer can use screen information to help establish that relationship. Follow the trace in the illustration until it reaches the edge. Beyond that point, the current picture has no samples of its own to offer.
+A renderer already knows a lot about the surfaces it just drew. Lumen can start by checking that information for a possible hit along a light path. This is called a screen trace. It’s especially useful for details that are right there in the picture.
 
-Lumen can continue queries against other representations. Its software tracing path uses distance fields to describe nearby surfaces. A hardware tracing path can intersect triangles. In either case, locating a surface and determining how much light comes back from it are separate pieces of work.
+In the drawing, make View width as wide as it goes. Follow the white line down to the ground and back up towards the tree. Now shrink the view. When the edge cuts across that line, the camera image runs out of information. The tree hasn’t gone anywhere.
 
-## See what the cache knows
+Follow the cyan part in the second picture. It shows the job of a fallback trace. Lumen can look for a surface using a separate description of the scene. Depending on the project and hardware, it can use distance fields that describe how close you are to a surface, or hardware ray tracing against triangles.
 
-Lumen’s Surface Cache records information about surfaces from a set of viewpoints called Cards. Looking up prepared information at a hit can avoid evaluating the full material and lighting there every time. A complicated interior may have recesses that the available views describe poorly.
+## Finding a wall is only the first question
 
-In the strip study lower Card coverage and raise Bounce strength. Only the strips with gold tabs pick up the red tint. The gaps illustrate a missing lookup. No rays are traced here, so use the diagram to examine the separate question of what happens at the screen boundary.
+Suppose a trace from the statue reaches the wall. What colour is the paint there? How brightly is it lit? Answering those questions from scratch over and over would be expensive.
 
-In an engine scene, try two changes in isolation. First turn the camera without moving any objects and inspect the cache coverage of the room that just left the picture. Then keep the camera fixed and swing the door shut. If the red tint gradually settles after the door stops, the time taken to update indirect lighting matters as much as the geometric visibility test.
+Lumen keeps information about nearby surfaces in a structure called the Surface Cache. It captures the surfaces from a set of viewpoints called Cards. Think of inspecting an ornate fireplace from several sides. A view from the front might describe most of the stonework very well and miss the underside of the mantel completely.
+
+## Can you brighten a missing sample?
+
+Choose Sparse cache in the live illustration. Look along the row of tabs on the floor. Four of the twelve tabs are gold. Match each one to a strip on the wall behind it. Try increasing Bounce strength. Do the gaps between the coloured strips fill in?
+
+Now choose Full coverage. The red source wall stays the same, but every strip can pick up a tint. Set Bounce strength to zero and watch the tabs. Having information available and getting a strong red contribution are two different things.
+
+The model rounds Coverage target to a whole number of strips. The tabs stand for available information. Real Cards can cover much more complicated areas. This illustration assigns colours directly to the strips so you can examine one limitation at a time. It runs no Lumen traces.
+
+## Try the two changes separately
+
+In an Unreal scene, turn the camera first. If the tint vanishes with the wall, inspect the Lumen Scene and Surface Cache views for the missing surface before you brighten the sunlight. Then hold the camera still and close the shutter. If the tint changes a little after the shutter stops, you have a different question to investigate. How quickly is the lighting updating?

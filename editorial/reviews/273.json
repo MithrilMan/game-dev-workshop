@@ -4,66 +4,66 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The changing silhouette is related to the loss of spoke gaps. Two screen-size thresholds demonstrate how a stable switch can retain a previous level.",
+      "reason": "The gaps between spokes motivate silhouette checks. A bobbing camera introduces hysteresis separately from the hard switch in the demo.",
       "version": 1,
-      "fingerprint": "f7c507dbae14c5a73686cc61a9cb832e1fb55f08d415cdd3f9879448d4b07c2d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "bbece6c5d5f3e591c58923ea4f85e396133df65dd1c9ef77f687ef9c73fe1f39",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both objects shrink with projected size. The reference keeps 24 sides while the alternative switches to 12 and then 6, revealing how distance can hide a coarser contour.",
+      "reason": "The right mesh changes from 24 to twelve triangles at 34% and to six at 72%. The left keeps 24 as both shrink.",
       "version": 2,
       "fingerprint": "224a4b90903de1745778f6c6d69171cb7a010255372aa5acb84a0a93961c7a16",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing distance continuously shrinks both objects. The count changes abruptly at LOD 1 and LOD 2 only on the simplified side.",
+      "reason": "At fixed nine metres both eight and nine select the reduced mesh. Ten restores full detail. Varying distance also changes size.",
       "version": 1,
       "fingerprint": "768709ad92b1810eba5eef9ab884ef062dc8272bfb08c1fcde6131e8ed9bedbd",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s LOD Best Practices explains proximity-based detail selection. The Nanite guide provides a contrasting view-dependent hierarchy. The two switching thresholds are a worked hysteresis example.",
+      "reason": "Epic’s LOD guidance describes screen size and simpler assets. Nanite provides a different view-dependent technique. The demo uses a single distance cutoff.",
       "version": 1,
-      "fingerprint": "76fe5592f689acfee4ad35ee9ed3dd3fb857b4a2a781109b20097cd91b78c069",
-      "reviewed": "2026-12-27"
+      "fingerprint": "905fe639237ae367f61f21a16941e487c1508575a5316101204c3559dad3bb36",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The rim and spokes simplify separately across three readable wheel silhouettes. Checked at 320 px on the ImageGen study.",
+      "reason": "The wheel progression loses gaps and a round rim as it simplifies.",
       "version": 1,
-      "fingerprint": "6e446c6e8b92e20b7b87e177857374457a8b56221e56df2477e6c76bfa343b0f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5c7cb43c3cbedc3e4ee294f9eb65004df7df7a1365bc7c0d03c1eb10a0231fde",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At one meter the dense sphere fills much of the view. At 20 m the small silhouette is angular. Moving the threshold alone swaps the cage at fixed distance, with equality selecting the reduced topology.",
+      "reason": "Both spheres use the same segments and radius. The coarse solid also uses flat shading. The cage shows missing edges independently of the light.",
       "version": 2,
-      "fingerprint": "38ad1be79013345916fc87223fb45a02a30f4013318abebd6796c7f6fdff1683",
-      "reviewed": "2026-12-29"
+      "fingerprint": "6096c6d9ced096899699cf2cffdaa309f500036defa0dafd021f9ab78e41d108",
+      "reviewed": "2027-01-01"
     },
     "learning": {
       "status": "verified",
-      "reason": "The solid and wireframe spheres changed together from 2208 to 24 triangles at the switch. Moving the coarse version closer exposed the angular outline.",
+      "reason": "In Render a world at 8 m, moving the cutoff from 9 to 8 m replaces both outlines and drops 2,208 triangles to 24 each. At 3 m the same coarse facets dominate. At 19 m their outline is smaller. Tested both telescope answers and the phone view. The scaled mesh illustrates the forest challenge’s geometry cost, without measuring draw calls or occlusion.",
       "version": 1,
-      "fingerprint": "725e227482ed90b703e32ddc3adc31046cd05cf2158bc80cd507a39f1ebc83be",
-      "reviewed": "2026-12-30"
+      "fingerprint": "e716e7cb13ea31f1b3e426b26ef9fd346b8188c1f86f86eca25ca1538f0a9236",
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 9 m, moving the threshold from ten to nine swaps a 2,208-triangle sphere for 24 triangles. Both the solid contour and wire topology change at the threshold.",
+      "reason": "At nine metres changing the threshold from ten to nine cuts 2,208 triangles to 24 per sphere. The wire copy confirms the geometry change.",
       "version": 1,
-      "fingerprint": "09ef0229863d7103a86626c2f4a428ccc7db8f6b3389bfc95b72ceffc0cefaa5",
-      "reviewed": "2026-12-29"
+      "fingerprint": "7d7b5d7234443813a0c1825404eaed33b2939410310d20e95ee4cc6339ecedd3",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The nine-meter probe stays fixed. The reduced mesh is explicitly labeled as 24 triangles per sphere. Keyboard at 320 and 1440 px · Distance 1 m to 20 m, Switch distance 2 to 19.",
+      "reason": "Read both distance units on phone, keyed the thresholds, enlarged the two silhouettes and tested offline and fallback views.",
       "version": 1,
-      "fingerprint": "bd227dfe8525191e3e8ab1a4affbbe288d224cf5a33a64f4305c801dba138bb1",
-      "reviewed": "2026-12-30"
+      "fingerprint": "8f6be9d874370dd734481eab82d3582eeb5102704b1cd0ce4073fe0631620397",
+      "reviewed": "2027-01-01"
     }
   }
 }

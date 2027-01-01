@@ -1,17 +1,27 @@
-## Which way does the light turn?
+## How can you see a beam from the side?
 
-Look into mist with a lamp behind you, then turn towards the lamp. The same amount of mist can look much brighter in one direction. A phase function describes how likely an interaction in the medium is to redirect incoming light towards each possible outgoing direction.
+Picture a dark theatre with a spotlight aimed at the stage. You can see the circle it makes on the floor. A little haze goes into the air and suddenly you can trace the cone all the way up to the lamp.
 
-Strong forward scattering keeps much of the light traveling near its original direction. An observer looking towards the source can therefore see a bright halo. An isotropic model distributes scattered light equally in all directions. Density controls how often interactions happen, a separate choice from their angular distribution.
+To see any part of that cone, you need light from there to reach your eyes. The lamp is pointing at the floor. Tiny particles in the haze deflect some of the passing light towards your seat. That change of direction is scattering.
 
-## Read the diagram from the lamp’s side
+## Which way is forward?
 
-Follow an incoming ray until it reaches a droplet. Extend the ray straight ahead in your imagination. That continuation defines forward. A viewer standing along it would face back towards the lamp to see the droplet. This reversal between where the viewer looks and where light travels can make the word forward confusing.
+In the drawing, follow the gold arrow towards the white point. Imagine one droplet there. If the light carried straight on, it would go to the right. That’s what “forward” means here.
 
-Change Directionality. The lengths of the spokes stand for relative contributions in different directions. A broad shape distributes scattered light widely. A narrow lobe favors observers near the forward direction. A spoke twice as long does not mean the photon physically travels twice as far before its next interaction.
+Now put yourself to the right of the droplet. Which way would you look to see the light coming towards you? Back to the left, towards the lamp. This explains a slightly confusing phrase you’ll hear in lighting discussions. Strong forward scattering can make the mist especially bright when you look back towards the light source.
 
-## A pair of headlights in a tunnel
+Turn up Directionality. The cyan spokes show how strongly the droplet favours different directions. In the first picture all directions get the same weight. That’s called isotropic scattering. In the second, the long spokes gather on the right.
 
-Imagine watching a parked car through a fixed bank of mist. Stand first near a side wall, then close to the axis of a headlight, looking back towards it. A strongly forward-scattering mist can reveal a brilliant halo in the second view and only a faint beam from the side.
+## Move the observer and leave the mist alone
 
-Increasing the number of droplets changes how much light can be redirected or removed along either path. Absorption also removes energy but supplies no light to another viewing direction. For a useful comparison of directional response, keep the mist, headlight power and camera exposure fixed while moving the observer.
+Choose Forward view in the 3D study. The translucent shape is a graph wrapped around the scattering point. Its bulge shows the directions that get the most light. At ten degrees from straight ahead, the reading is about 8.5 times the value you’d get with equal scattering in every direction.
+
+Switch to Side view. The shape stays put. You’re sampling the same distribution at 90 degrees, where the reading drops to about 0.4 times the equal share. The rule that assigns a weight to each direction is called a phase function. This example uses one called Henyey–Greenstein.
+
+Try setting Anisotropy to zero. The graph becomes a sphere. Move Viewing angle from end to end and watch the reading. Now make Anisotropy negative. Which side of the droplet would you choose for the brighter view?
+
+## What should change in the harbour?
+
+The graph rescales its longest radius to fit on screen. The length tells you which directions are favoured within a setting. Use the number to compare across settings. Neither one tells you how many metres a beam travels.
+
+If you like the amount of mist along the quay, try changing its directional response before adding more. Check the ship against the sunrise, then turn the camera to look down the harbour. You can change how much the sails glow in one view without filling the whole port with a thicker fog.

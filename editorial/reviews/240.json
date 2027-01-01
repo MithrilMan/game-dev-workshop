@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Identical patches with different neighbors motivate local gain. The tunnel echoes demonstrate a spatial artifact, distinct from a delayed global adjustment.",
+      "reason": "Two photographs explain the fixed indoor mask. A tunnel boundary then shows the cost of deciding which pixels belong together.",
       "version": 1,
-      "fingerprint": "1c6b782f1988c95a5ea55d3e8b15d96700b23af87a2cd93b41f7a57f11c802de",
-      "reviewed": "2026-12-29"
+      "fingerprint": "f41ae21f33e963a2162e0383c840f274236901b2f24e4e314c23851d01587c24",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The room lifts while the tree remains distinguishable outside. Matching window boundaries show where the simplified local mask protects bright detail.",
+      "reason": "As gain rises, the box emerges from the dark interior while the tree holds its contrast against the same window.",
       "version": 2,
       "fingerprint": "bea0160c96ae3b4771fc2b64a427304b6e0d0f302d695200a2aff69db448b3e3",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Raising interior gain leaves the outdoor tree readable at maximum. The fixed-region caption explains how the example separates the two brightness ranges.",
+      "reason": "Setting correction to zero suppresses the arcs. Widening the radius at full strength brings the echoes back without moving the tunnel.",
       "version": 1,
       "fingerprint": "a4e23d8305bca28ce504bbf7dfdd228de172c9da48daa814a5d345601e0579c1",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Local Exposure section in Auto Exposure describes local adjustments on top of global exposure for simultaneous highlight and shadow detail. The sparse filter is identified separately.",
+      "reason": "Epic describes local adjustments on top of global exposure and their purpose for highlights and shadows. The sparse grid is specific to this exercise.",
       "version": 1,
-      "fingerprint": "fd4b940ef3668d7d6115a677c3377298ef3ecb526c8513bc794d98ddf53ad4fb",
-      "reviewed": "2026-12-29"
+      "fingerprint": "5bce989c99f6670e5857331d08dc8f0d2b66dd703aec3c93d0e38080934251b4",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The dark shelves and bright landscape retain fine detail on either side of the window boundary. Checked at 320 px on the ImageGen study.",
+      "reason": "The room and distant village contain readable detail on opposite sides of a bright frame.",
       "version": 1,
-      "fingerprint": "6a3cc11c62ae15138a2b9f9ec4d579c7abdbe7c9d944685dd0dc0c3f3df07e05",
-      "reviewed": "2026-12-27"
+      "fingerprint": "63ca1834bd235897a419601cf7749966fc62d1c93a547f8d7dd04479c600a105",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At zero correction the exit has a plain edge. Full correction emphasizes the rim. Widening sample spacing from 0.5% to 20.5% of frame height creates repeated arcs around the fixed opening from the nine taps.",
+      "reason": "The shader averages a three by three neighbourhood and limits the per-pixel multiplier. It is a spatial example without adaptation history.",
       "version": 2,
       "fingerprint": "08628d663c9d682f4702178e787428279e9fcc540ac821e85a0ff2405cebc419",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At full correction, wider spacing produces distinct dark arcs above the exit while the center brightens. The repeated shape exposes the sparse nine-sample estimate.",
+      "reason": "At full correction increasing spacing from 1.1% to 19.5% of frame height creates repeated curves above the opening. The road stays fixed.",
       "version": 1,
-      "fingerprint": "e995b4655933b63261ec5723ba2a5201100747efdd0d5f261e3a6f4f8ef60b30",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ad71bf5fdff7b8c9b8fa647b8cfea070cec6a1d5a93485db8a729aae3fad7f05",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The broader neighborhood gives nine samples spaced by 19.5% of frame height. The description locates the affected rim at the opening. Keyboard at 320 and 1440 px · Local correction 0% to 100%, Meter radius 0% to 100%.",
+      "reason": "Checked meter controls by keyboard, enlarged interior pair, phone readout, offline restored link and fallback.",
       "version": 1,
-      "fingerprint": "b8331babc33bf598f866278ac4a7b22d7ea03f4eb08943be268557874b406b5a",
-      "reviewed": "2026-12-30"
+      "fingerprint": "0814890a4a4ae81d70c8783587432a5c91e7f5abd5aacb45002a1317ddfd9d72",
+      "reviewed": "2027-01-01"
     }
   }
 }

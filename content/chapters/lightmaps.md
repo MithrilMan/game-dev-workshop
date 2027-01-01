@@ -1,17 +1,27 @@
-## Two identical walls need different sunlight
+## Two addresses for one brick
 
-A row of identical arches can reuse the same stone texture. The first arch sits under a tree and the last catches direct sunlight. A lightmap gives their surfaces distinct addresses for storing the differing results of a lighting bake, even when their material coordinates repeat.
+Take a stone halfway up the first arch. The artist can tell the game where to find the image of that stone in a texture. These addresses are called UV coordinates. Copy the arch and the same addresses will give you the same chips and scratches on every copy.
 
-A small island in the lightmap gets few samples along its edges. A narrow shadow can then blur away or leak across an island boundary. Allocate more space where important lighting changes happen and leave padding for the filtering used during play.
+What would happen if the tree’s shadow used those addresses too? Every copy would have a suspiciously identical patch of shade. So we give the lighting its own addresses. The arch under the tree gets one piece of the lightmap. Its sunny neighbour gets another.
 
-## What one texel buys
+## Follow the cyan square
 
-Take a wall four meters wide with a lightmap region spanning sixty-four texels across it. Each texel covers roughly six centimeters along that direction. A shadow cast by a two-centimeter wire can fall entirely between samples or be diluted into a slightly darker strip once filtered. Changing the sharpness of the brick texture will leave that wire shadow unchanged.
+Imagine cutting a cardboard model of the cloister apart and laying the pieces flat. A connected patch in that flat layout is often called a UV island. In the drawing each wall gets its own square island.
 
-Give the wall twice the lightmap width and twice the height. The spacing halves on both axes, while the region now contains four times as many texels. This trade makes a long empty ceiling a useful place to economize and a carved doorway a candidate for more space.
+Find the cyan square and look at the lighting stored in its place in the second picture. At the coarsest setting you have just four little squares along each side. Each square in a texture is called a texel. Can you follow the narrow diagonal shadow all the way across the wall?
 
-## Read the layout like a floor plan
+Raise the resolution until the line comes together. At sixteen texels along each side, the wall has gone from 16 to 256 samples. You made the grid four times finer in each direction and needed sixteen times as much room.
 
-The illustration leaves a gap between the lit and shaded walls in texture space. A sample near the boundary can read several neighboring texels at once. If an unrelated dark island begins immediately beside a bright one, part of its shadow can appear on the wrong wall.
+## Find the window in eight samples
 
-Try following a suspicious line across the surface. If it coincides exactly with a split in the lighting UVs and keeps that shape under different camera angles, examine padding and how the edge texels were filled. A line aligned with the actual lamp and an occluder may instead be a legitimate shadow.
+The live study uses a wall twice as wide as it is high. Choose 4 texels wide. That leaves only two rows. Try to guess the shape of the window from those eight blocks of light.
+
+Switch to 64 texels wide. Now you have 32 rows and 2,048 samples. Can you make out the cross between the four panes? Look at the wall texture in the shade. Its grain was there at both settings. A sharper image of the wall wouldn’t have helped the missing window frame.
+
+Change Baked angle. Each time you move it the study calculates a fresh pattern at the centres of the grid cells. It imitates a bake and shows the nearest sample without smoothing so you can count the steps. A saved lightmap in a game wouldn’t recalculate itself this way.
+
+## What’s that dark seam?
+
+Games often smooth the lighting by mixing nearby texels. Imagine doing that at the edge of a sunny patch when the next island in the texture holds a dark ceiling. A little of the ceiling’s shadow could leak onto the wall.
+
+Leave space around each island for the lighting at its edges to extend into. If you see a dark line that follows a cut in the UV layout exactly, check that padding before you start moving the tree.

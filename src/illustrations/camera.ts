@@ -445,11 +445,37 @@ export const camera: Plates = {
     'Fog height',
   ),
   207: pic(
-    'Empty clearing',
-    'Local mist',
-    'Expand the mist from the crate toward the trunks. The treetops stay clear because this volume has a limited height as well as a radius.',
-    (b, p) => ruins() + (b ? alpha(0.67, soft(11, oval(120, 89, p * 88, 34, W))) : ''),
-    'Volume radius',
+    'Wall behind the bank',
+    'Move the wall',
+    'Look down from above. Both views start on the left. The blue circle is fog and the white strip is a wall. Only the gold part of each path adds mist to the view of the wall.',
+    (moving, p) => {
+      const wallX = moving ? 40 + 160 * p : 200
+      const length = (offset: number) => {
+        const half = Math.sqrt(50 ** 2 - offset ** 2)
+        const entry = 120 - half
+        const end = Math.min(wallX, 120 + half)
+        return { entry, end, metres: (Math.max(0, end - entry) / 40).toFixed(2) }
+      }
+      return (
+        alpha(0.25, dot(120, 59, 50, C)) +
+        dot(120, 59, 50, C, 1) +
+        loop(2, i => {
+          const y = 59 - 40 * i
+          const { entry, end } = length(40 * i)
+          return (
+            text(11, y + 4, i ? 'B' : 'A', W, 12) +
+            line(20, y, wallX, y, S, 2) +
+            (end > entry ? line(entry, y, end, y, O, 5) : '')
+          )
+        }) +
+        rect(wallX, 6, 8, 105, W, 1) +
+        text(63, 131, 'A  ' + length(0).metres + ' m', O, 12) +
+        text(177, 131, 'B  ' + length(40).metres + ' m', O, 12)
+      )
+    },
+    'Wall distance',
+    p => (0.5 + 4 * p).toFixed(2) + ' m',
+    50,
   ),
   208: pic(
     'Clear air',
@@ -476,24 +502,36 @@ export const camera: Plates = {
     'Scattering',
   ),
   209: pic(
-    'Bright openings',
-    'Screen-space shafts',
-    'Trace each gold streak back through a slit to the sun. A radial image filter spreads visible brightness along these lines. A blocked region between slits stays dark.',
-    (b, p) =>
-      lamp(120, 14) +
-      (b
-        ? alpha(
-            p,
-            loop(5, (i) => {
-              const x = 120 + (i - 2) * 47
-              return solid('M120 14L' + (x - 10) + ' 136h20Z', '#ffdb81aa')
-            }),
+    'Sample towards the sun',
+    'Where the streaks reach',
+    'The dots mark lookups along two lines. A crosses a bright slit. B crosses the divider. Raise the gain and watch the same two pixels in the result. This sketch uses just one row of bright openings.',
+    (result, gain) => {
+      const along = (at: number, y: number) => 120 + ((at - 120) * (y - 14)) / 40
+      const shafts = loop(5, i => {
+        const at = 64 + i * 28
+        return solid('M120 14L' + along(at - 4, 118) + ' 118H' + along(at + 4, 118) + 'Z', O)
+      })
+      return (
+        (result ? alpha(gain * 0.88, shafts) : '') +
+        rect(0, 49, 240, 10, S, 0) +
+        loop(5, i => rect(60 + i * 28, 49, 8, 10, O, 0)) +
+        lamp(120, 14) +
+        loop(2, i => {
+          const at = i ? 134 : 92
+          const x = along(at, 118)
+          const samples = loop(11, j => {
+            const y = 30 + j * 8
+            return dot(along(at, y), y, j === 3 ? 6 : 1.8, W, j === 3 ? 1.4 : 0)
+          })
+          return (
+            (result ? '' : samples) +
+            dot(x, 118, 4, W, 1.6) +
+            text(x, 136, i ? 'B' : 'A', W, 12)
           )
-        : '') +
-      rect(0, 50, 240, 9, S, 0) +
-      loop(5, (i) => rect(120 + (i - 2) * 16 - 4, 50, 8, 9, O, 0)) +
-      text(38, 33, 'Screen', W, 10),
-    'Shaft intensity',
+        })
+      )
+    },
+    'Shaft gain',
   ),
   210: pic(
     'Low field',

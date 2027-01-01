@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Sampling along a spoke explains directional streaks and sky masks. The canopy and foreground shield tests expose screen-space occlusion errors.",
+      "reason": "Starts the search at a dark pixel in a hall. A shield explains why sky visibility can help while depth remains missing.",
       "version": 1,
-      "fingerprint": "25460ee0c7c538d2fa3b7f905662b4ebfe41bcae632db6a814184ff8f3da4cc5",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c604acde54c12284caa97dc9a2fbda7dcf7a4feab95e49d69e4986ebb98bf5cf",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Five narrow openings line up with bright radial streaks. Dark separations remain between them as the streaks strengthen, showing the dependence on visible light in the image.",
+      "reason": "The ring on A crosses a bright slit and B crosses a divider. At full gain the left streak reaches A and leaves B dark.",
       "version": 2,
-      "fingerprint": "2c9ef95f7c2608cfa594b82afe05ab675a5e4433780cfa6b5c9e30bba3873fea",
-      "reviewed": "2026-12-27"
+      "fingerprint": "bd11e74c3ef7b53959b2e970ab5b4af1f1333fc5517935a2becfb3055b49e03e",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Discrete stripes descend from the upper right windows. Dark bands survive between shafts across the nave even at the small size. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "reason": "Five bright openings and long beams are visible over the steps in the dark hall.",
       "version": 1,
-      "fingerprint": "e6bcbacf98ff9a3647328bf91afb5bf2fa0c051bf26a791fc6a9108d45585500",
-      "reviewed": "2026-12-27"
+      "fingerprint": "00188c77160fb9b83c30459390f608ac999e67205d848c7ca25c8d33d66d469f",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Reducing intensity removes the radial trails without closing the slits. Increasing it brightens only their extensions, consistent with the stated image filter.",
+      "reason": "Moving the sun to either edge redirected the wedges. Gain zero removed the streaks without moving the trees.",
       "version": 1,
-      "fingerprint": "762336f9f0e5a59edfef9cf33b021b0d710d670be21f70728ffe193eb426e863",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9479a6aefcf35ec6ffaba0007bd548a09fb5ef5c277c1f1b5a70fadac4bd9290",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems 3 traces the screen-space method to radial blur and atmospheric shadows. Epic’s Light Shaft Occlusion settings explain how the sampled obstruction affects fog and atmosphere.",
+      "reason": "GPU Gems describes radial light sampling. Epic describes blurring screen occlusion for atmosphere. The diagram reduces the image to one row of slits.",
       "version": 1,
-      "fingerprint": "3dfe75bfdd6615d3f8c130fb7a6b4e004f477aa48a1241b2b6451ee930bbeb2e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "70dca2d4f9b682868e007d20190f8d7964c3292d721f6075b1b6dabf3d6e62d2",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "With zero gain the trees stayed crisp in front of the disk. At full gain a dark wedge tracked a treetop as the sun crossed the screen. The 32 samples have no depth input.",
+      "reason": "The shader sums 32 weighted reads from the tree mask along part of the screen segment. It has no surface distance input.",
       "version": 2,
       "fingerprint": "6b60701de03eeb0d352a65ec4078532c6f0a0456c3efb02f89ea11070c0a4a32",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "Without gain there is only a tree silhouette and a disk. With gain the treetop beside the disk projects a dark radial wedge through the surrounding bright streaks.",
+      "reason": "With sun at 32 the sharp cutouts become long wedges at gain 88. The treetop that seeds the central dark band stays fixed.",
       "version": 1,
-      "fingerprint": "cb4d06b571471dc61a3bb54eb7591369c8a250c85629a086671aac90a4d3646e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "70258cfbf2bb56c4c812839f02832f5aa23e13eaa6a64d231afb5e4a13940dc1",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The tree mask and radial streaks are linked by the wedge at a tree tip. The status reports 32 radial samples and 88% gain. Keyboard at 320 and 1440 px · Sun X -85% to 85%, Shaft gain 0% to 100%.",
+      "reason": "Inspected A and B on phone and enlarged, keyboard gain, offline Studio settings and hall fallback.",
       "version": 1,
-      "fingerprint": "4ec29e2df5d8146c2b0f906f5f4bc4549b3225cb31e82d1c84618c316ef85e5e",
-      "reviewed": "2026-12-30"
+      "fingerprint": "e23c980132f70efd42e3118f268f32da61e4368f8366102892a44d82a3188b13",
+      "reviewed": "2027-01-01"
     }
   }
 }

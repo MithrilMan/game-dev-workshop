@@ -232,9 +232,9 @@ export const lessons: Record<number, Lesson> = {
   ),
   273: lab(
     distance,
-    count('Switch distance', 2, 19, 8),
+    ['Switch distance', 2, 19, 8, ' m'],
     'Move the probe away until the silhouette becomes angular. Change the threshold without moving the probe.',
-    'Distance controls projected size and selects one of two meshes. The wire view shows the chosen topology.',
+    'The study scales both spheres to suggest distance. At the threshold it swaps to a coarser mesh with flat shading. The wire view shows the change in triangles.',
   ),
   274: lab(
     distance,
@@ -285,10 +285,10 @@ export const lessons: Record<number, Lesson> = {
     'Each resident page samples a fixed, curved shadow edge. Moving the receiver changes which pages fit in a finite pool. This models demand without rendering depth from a light or running the Unreal allocator.',
   ),
   283: lab(
-    pct('Card coverage', 60),
+    pct('Coverage target', 60),
     pct('Bounce strength', 74),
     'Look for dark gaps on the facing wall as the colored surface loses cached coverage.',
-    'A few surface cards relay a red bounce to the opposite wall. This Lumen illustration isolates surface-cache coverage, omitting ray traversal and temporal final gather.',
+    'The target is rounded to the nearest whole strip. Gold tabs mark available surface data. This model tints strips to illustrate a missing lookup. It does not run Lumen, trace rays or simulate lighting updates.',
   ),
   284: lab(
     count('Bursts', 1, 7, 4),

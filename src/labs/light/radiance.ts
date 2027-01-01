@@ -174,7 +174,7 @@ export function lights(s: Study) {
    rgb*=1.-.22*grid(st*vec2(a,floor(a*.5)),.035);
   `,
       )
-      return a + ' × ' + Math.floor(a / 2) + ' · ' + a * Math.floor(a / 2) + ' stored light samples'
+      return a + ' × ' + Math.floor(a / 2) + ' · ' + a * Math.floor(a / 2) + ' samples in simulated bake'
     case 122:
     case 123:
       return probes(s)

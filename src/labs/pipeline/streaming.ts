@@ -212,18 +212,19 @@ export function geometry({ root, id, a, b }: Study) {
     root.rotation.set(0.24, -0.31, 0)
     block(root, 4.4, 0.15, 1.96, 0, -1.16, 0, steel)
     block(root, 0.14, 2.25, 1.94, -2.12, -0.05, 0, 0xd53546)
-    let count = 0
-    for (let i = 0; i < 12; i++) {
-      const valid = random(i + 2) < a * 0.01,
+    const strips = 12
+    const count = Math.round((a * strips) / 100)
+    for (let i = 0; i < strips; i++) {
+      // A stride coprime to the strip count spreads each new sample across the wall.
+      const valid = (i * 5) % strips < count,
         x = -1.85 + i * 0.335
-      if (valid) count++
       const c = new T.Color(0x3c465c)
       if (valid) c.lerp(new T.Color(0xff4537), b * 0.01 * (1 - i * 0.049))
       block(root, 0.32, 2.15, 0.095, x, 0, -0.94, c.getHex())
       block(root, 0.29, 0.12, 0.19, x, -0.99, 0.79, valid ? gold : navy)
       if (valid) line(root, [v(-2, 0.35, 0), v(x, -0.62, -0.82)], 0xd25446, 0.006)
     }
-    return count + ' cached strips · Gold tabs show coverage'
+    return count + ' of ' + strips + ' strips covered · Look for gold tabs'
   }
   if (id === 284) {
     let total = 0

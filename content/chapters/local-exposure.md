@@ -1,19 +1,25 @@
-## Keep a face readable beside a bright window
+## What goes wrong with one exposure?
 
-A single exposure adjustment that brightens a shaded face also lifts the bright window behind it. Local exposure estimates brightness over nearby regions and can give the darker area a different adjustment from the window. The challenge is to retain local texture and a believable difference between inside and outside.
+Imagine taking two photographs from the same spot. In the first you can follow the road through the village, but the desk is almost black. In the second you can read the book and barely make out the mountains.
 
-Move the face across the window frame. A broad adjustment that crosses the boundary can create a halo around the head. Too much equalization makes the bright window and dim room feel equally lit, weakening the cue that one is outdoors.
+Changing the exposure of the entire picture is a little like turning up a lamp that shines on everything at once. Every time you brighten the book, you brighten the sky as well. If the renderer still has the original range of brightness available, you have another option. You can decide how much help each part of the picture needs before you send it to the screen.
 
-## Give two identical patches different neighbors
+## Try it with a pair of scissors
 
-Place a gray square on a dark wall and an identical square on a bright wall in an image editor. Make the two squares share exactly the same stored values. A global multiplier gives them matching output values even if your eyes perceive them differently against those backgrounds.
+Cut the well exposed window out of the first photo and put it over the window in the second. The drawing below gives you a similar shortcut. It already knows where the room ends and the window begins.
 
-A local operator can use the average brightness around each square to select different gains. The square in the dark region may receive a larger lift. In the diagram, vary Interior gain and watch the space on both sides of the window frame. A good transition makes the room easier to read without drawing a bright line down the edge of the opening.
+Move Interior gain. Watch the box inside the room, then check the tree beyond the frame. The tree keeps the same contrast while the box comes out of the shadows. You’ve given the two parts of the picture separate treatment. But who cuts out the window when the player starts walking?
 
-## What counts as a neighborhood?
+## Ask the neighbours
 
-In the tunnel study keep Local correction high and enlarge Meter radius. Look for faint circles above the opening. The meter uses just nine samples, so a bright boundary can leave several distinct echoes. Real filters can use a denser neighborhood and weight the samples differently.
+In the tunnel study, imagine a tiny square of nine dots around every pixel. The program measures brightness at the centre and at eight places nearby. If the average is low, it can brighten the centre. If the average is high, it can turn it down. Meter radius changes how far apart the dots sit.
 
-A very small neighborhood might treat each fold of a dark curtain as a separate lighting region. Lifting its deepest creases can flatten the texture. A very large one may group the curtain with the sky outside and leave the fabric too dark. Some methods also consider differences in brightness when deciding which neighboring samples belong together.
+Choose Small neighborhood. Find a patch of tunnel wall just beside the bright opening. Now choose Broad neighborhood. Some of the dots measuring that dark patch have reached across the edge into daylight. The average rises. That part of the wall can get less help than an equally dark patch farther inside.
 
-Pan past a row of narrow windows. If the indoor wall pulses as each opening enters the view, stop and inspect a single frame. A halo fixed to the frame suggests a spatial boundary problem. A brightness change that keeps settling after the pan suggests adaptation over time.
+Look for faint repeated arcs around the opening. The example uses very few readings on purpose. As different dots cross the same boundary they can leave several echoes of its shape. Take Local correction down to zero. Which edges belong to the tunnel and which ones disappear with the correction?
+
+## How bright should a tunnel feel?
+
+A game might take more readings and give less weight to a neighbour whose brightness is very different from the point being adjusted. That can keep the daylight from influencing the wall so strongly.
+
+But consider the moment you drive out. You want time to spot a car waiting in the shade and you still want the burst of sunlight as you emerge. Try judging the correction by those two events. If every patch looks equally easy to see, you may have lost the feeling of coming out into the open.

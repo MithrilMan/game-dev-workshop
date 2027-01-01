@@ -1,19 +1,31 @@
-## A longer view cannot see through a corner
+## Start at the scout’s eyes
 
-A scout stands close to a wall with an enemy just around its end. The target is well inside the scout’s sight radius, but a straight segment from observer to target intersects the wall. Step sideways and the obstruction clears without any change in range.
+Imagine looking down at a tabletop village. From your chair you can see a scout, a wall and a patrol on the other side. Now bring your eye down to the height of the scout. The wall fills your view.
 
-On a square grid the exact rule for touching a corner matters. Two diagonal blockers might admit a mathematical line of zero width while leaving no believable opening. Check whether the player can see, select and fire through the same gap under the intended rules.
+A game can make a similar distinction between what the player sees through the camera and what a character can see from the ground. It can ask two questions in succession. Is the patrol close enough to see? Is anything in the way?
 
-## Put an obstacle to the test
+## How high does the wall have to be?
 
-Start in the temple with both horizontal positions at 0.45 m. In Isolate, raise Eye height until the cross on the central pedestal disappears. The distance between the markers stays fixed. Both eyes rise together, taking the entire sight line over the obstacle. The Wall height drawing reverses the experiment by lifting the obstacle under a fixed ray.
+Look along the line between the two figures in the drawing. Raise the wall slowly. At 66% the line still clears it. One step later the top touches the line. Look for the pink dot on the near edge. The test stops at that first hit.
 
-Now open the Effect lab for a top-down range test. Set Observers to one and Sight range to its maximum. The marked patrol is on the west side of the tall wall. Place the scout immediately east of the wall, level with the patrol. Although the range spans the gap, the patrol vanishes. Move the scout across to the west side without changing the range. The target becomes visible again.
+Neither figure changed position. You’ve taken away the line of sight without changing the distance between them. The exact point at which the line touches the wall counts as blocked in this drawing.
 
-A little farther away, try moving along the open end of the wall. The border of the hidden region swings around the corner as the viewpoint changes. Even a small step can uncover a large patch of ground beyond a nearby obstacle. The grid rounds this change into steps because every cell gets a single answer.
+## Stand up behind cover
 
-## Who can see over a crate?
+Now try the opposite experiment in the temple. Choose Low eyes. The disc marks the scout and the diamond marks the target. Find the cross where the line meets the striped pedestal. Switch to High eyes. The ground positions are the same, but the path clears the pedestal.
 
-In a three-dimensional encounter a crouching guard might expose a helmet but keep the torso behind a crate. An eye-to-chest test misses the helmet. Testing several points can let the guard become partly detectable, or require a certain portion of the body to be exposed before a weapon locks on.
+The line on the paving is a guide so you can follow the route from above. The actual test happens at eye level. Both eyes rise together in this example. The program checks 96 places along the line against a map that records the top of the stonework at each location.
 
-A clear ray establishes that a path exists. Facing, darkness, camouflage and attention can determine whether a guard notices anything along that path. A projectile with a wide radius may still clip the crate.
+Think about walking underneath a bridge. From above, the map can record the height of the deck but has no second entry for the empty space underneath. It can report a blocked view through a perfectly open passage. A very thin post can cause the opposite problem if it fits between two checks.
+
+## Look around the corner
+
+Open the Effect lab. Use one observer and turn Sight range all the way up. Find the patrol marked with a gold ring to the left of the long upright wall. Place the scout close to it on the same side, then just across the wall at the same height on the map. Watch the patrol status. The distance is still well within range.
+
+Move towards the top end of the wall. A small step can uncover a large patch of ground when the line finally clears the corner. The grid shows that change a cell at a time.
+
+## Does the guard notice you?
+
+Suppose you crouch behind a crate and your helmet sticks out. A guard who checks only the centre of your chest will miss it. A game could check the helmet as well and let that glimpse make the guard suspicious.
+
+Even with a clear path, the guard might be looking the wrong way. And a shot aimed through a narrow gap might clip the edge of the crate. Seeing, noticing and hitting a target are three different decisions a game can make with the same bit of scenery.
