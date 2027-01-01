@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The aim diagram separates direction from stride, and the heel test explains why altering reach differs from retiming the clip.",
+      "reason": "An archer circling a car separates leg heading from bow aim and foot sliding from a pose error.",
       "version": 1,
-      "fingerprint": "d465702f70b1016274945f0d52549e13a2452bfbc51554fe9d398dba3ace7899",
-      "reviewed": "2026-12-27"
+      "fingerprint": "98d204515af01ca0d2dbf5d35f04668dc8deb73285eef8091278141aa8e20555",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The aim and travel arrows start parallel. At 85 degrees the cyan footprints turn with travel while the gold aim and shoulder bar keep their original orientation.",
+      "reason": "The gold aim stays straight as the cyan tracks turn from parallel to nearly sideways.",
       "version": 2,
       "fingerprint": "8356583f04330531299cc1cbc51ccb92d3dbeda4cee3190a4ecda36c90c59493",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At zero degrees travel and aim agree. Turning travel almost sideways changes the foot direction independently of the upper body, a visible split in this overhead pose.",
+      "reason": "At full correction reversing travel swaps the amber tracks to the opposite side without moving the aim off the guide.",
       "version": 1,
       "fingerprint": "d8a8d681f880f181e6aaffc0bcc79635778c47bbe265b450a77a24f738b0e6be",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Orientation Warping section links leg alignment to locomotion while compensating through the spine. The Game Animation Sample explains how leg IK follows warped targets.",
+      "reason": "Epic covers the counterturn through the spine and the separate leg IK step.",
       "version": 1,
-      "fingerprint": "5bd6048a5405864c2b6795d2d1973ff59dc0ff35b3c1e7f29435929668affc90",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e38a921afdd9d5cf74ccc0066c547a57f11d3cd3ff4a6df7a8349c728ff22176",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The overhead view separates transverse foot travel from the bow direction, with clear perpendicular paths on mobile.",
+      "reason": "Tracks cross the line to the doorway.",
       "version": 1,
-      "fingerprint": "627b29c4f16ab0e9c0e4d4c6bb89a12fde9752f3c67f991a78d3d5fc9c3100d6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "feded805e993987dcec39e789fecb5ed5c252014143a334064c595c27b042ed6",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The amber footprints turn to opposite sides at the two travel limits. At 37° travel, uncorrected aim follows the lower body and full counterturn restores the straight dotted heading. This pose has no foot constraints.",
+      "reason": "The top view rotates one pose. A half counterturn leaves half the hip angle and cannot test heel contact.",
       "version": 2,
       "fingerprint": "46f51eac6fc429c442f83fe2236f16c9dc37fca43937fd0b204594dcb5cc3dc9",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 60° of travel, full compensation aligns the cyan arrow with the straight guide while the footprints stay turned. Half compensation would leave 30° in this pose.",
+      "reason": "With travel at 60°, compensation brings aim drift from 60° to zero.",
       "version": 1,
-      "fingerprint": "c6caaf744b670f6d9ac16e28286a7629e1f25c35f1940974a7f761f24e718e2f",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a9051e8b326d862f6b230a626bc0ed87d0d5e48e07e868a76a8f64062f6905b5",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Full counterturn restores zero aim drift while travel stays at 60°. The observation distinguishes spine compensation from moving the tracks. Keyboard at 320 and 1440 px · Travel angle -60° to 60°, Counterturn 0% to 100%.",
+      "reason": "Keyboard presets and offline phone view retained both angles. WebGL fallback left the overhead guide.",
       "version": 1,
-      "fingerprint": "d370fc7a88b6d752d95f4c2868eb033eae9ccd54043c40df0fe63af5622c0d60",
-      "reviewed": "2026-12-30"
+      "fingerprint": "b15f0de5e85501ec5450f45e621600a1699d7295ba9799775263b26ae88d4351",
+      "reviewed": "2027-01-01"
     }
   }
 }

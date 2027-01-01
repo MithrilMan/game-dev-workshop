@@ -1,17 +1,17 @@
-## Growing cracks that belong to a prop
+## Start with a striped board
 
-Start with a ceramic pot. A procedural graph can divide its surface into cells, use the cell boundaries for fine cracks and widen them near a damaged rim. Changing one scale parameter produces a finer glaze pattern while keeping the damage tied to the same part of the pot.
+Imagine a sheet of lined paper. To decide how dark a point should be, measure how far down the page it lies. Every few millimetres draw a dark line, with paler wood in between. A shader can repeat that calculation wherever it needs a colour.
 
-Try the graph on a much larger pot. A pattern tied to normalized object coordinates grows with the model. A pattern measured in physical units keeps individual cracks the same size. Choose which behavior fits the material before generating an entire family of props.
+Set Knot strength to zero in the drawing. Pick a line that passes close to the middle. Raise the control and follow that same line in from the edge. Notice how the lines on either side go along for the ride.
 
-## Bend the grain before coloring it
+## Bend the measuring tape
 
-Turn down Knot strength in the illustration and follow a band from one side of the plank to the other. Imagine writing down which horizontal row each point belongs to. A repeating rule can turn that row number into alternating light and dark wood.
+Suppose we change the distance we give the stripe calculation. Near the knot we ask for the colour a few rows farther up the sheet. A little farther away we shift by just one row. Out at the ends we use the original distance. Neighbouring points now look up their colours along a curve.
 
-Now change the row number near a chosen center before looking up the color. Neighboring bands bend together around the knot. Increasing the control exaggerates that bend. Adding a speckled color over straight lines would leave the underlying direction unchanged. The stage at which a variation enters the graph determines which properties it can affect.
+Choose Parallel grain and then Bent grain. Both use eleven growth bands. Try changing Growth bands while keeping the knot strong. Can you pack the lines closer together without moving the knot? The shader calculates the spacing and the bend separately. It adds small ripples too, so even the straight board has some irregularity.
 
-## One recipe, a row of different planks
+## Build a floor from it
 
-Build a floor from ten copies of the board. A fixed recipe evaluated at identical local coordinates gives every plank the same knot. Give each board its own offset or seed for the knot position, while keeping grain spacing and the palette common. A stable choice per board keeps the pattern from changing between frames.
+Ten copies of your board will give you ten knots in a suspiciously tidy row. Give each board its own starting offset for the knot and keep that choice fixed as the camera moves. Keep the colour range and spacing similar so the boards still belong together.
 
-A procedural material can also be evaluated once and saved into ordinary images. That makes a complex recipe available to a simple shader, at the cost of fixing the resolution and the available variants. Keep the graph if a later art direction change might require thinner grain across the entire floor.
+You can run these calculations while drawing the floor, or save a few favourite boards as images beforehand. Either way, keep the recipe. A request for finer grain across the whole floor just got a lot easier.

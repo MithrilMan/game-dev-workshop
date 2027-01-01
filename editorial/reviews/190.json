@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Piece separation now follows four existing seams rather than an absent marked point. Designing smaller chunks near a puncture is a separate production decision with collision costs.",
+      "reason": "A repeated broken edge leads to the difference between authoring pieces and releasing connections.",
       "version": 1,
-      "fingerprint": "2c63474d572accde963944b7a2fdc3117c40dc351eedf855897eee79b338843c",
-      "reviewed": "2026-12-29"
+      "fingerprint": "db3d855c14160b2a3adb3051ffac7b31fe4ced493ee014ef7156b738f9bc2765",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The four cuts meet at one junction in the assembled block. Opening the gaps keeps each colored face and its matching edges intact, making the pre-existing pieces identifiable.",
+      "reason": "Four pieces recover one rectangle as matching slants meet again.",
       "version": 2,
       "fingerprint": "dd33870d0eceb1384c3699c8cc345913ae566b7031422e803f7adf2faefb5557",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Bright angular seams cross the pillar above distinct detached blocks. The difference between attached and flying pieces survives at 320 px.",
+      "reason": "The damaged column exposes thick interior faces.",
       "version": 1,
-      "fingerprint": "207c8fd1da9ab4cecc0cdaadd428f18a9c959f644a0f0c8feb6910f4b5b7e89e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c0eec8f42b13bdc6644c75a5e60a0c8a714dd62faf975ceb405b080292414308",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Separation opens existing seams and leaves the count at 24. Turning exposes the thickness of the pieces while retaining the same fracture pattern.",
+      "reason": "Rotating through the reverse side shows the same cuts. Separation closes their gaps.",
       "version": 1,
       "fingerprint": "480bc928087884ea2c544bd2b69698c863be6dd1b8e3786422474a19f94af6b2",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Destruction Overview separates authoring fractures from runtime connections. Clustering Fractured Geometry describes hierarchy editing and purely decorative embedded pieces. The diagram’s four sections are prepared cuts.",
+      "reason": "Epic separates the fracture hierarchy from runtime connectivity.",
       "version": 1,
-      "fingerprint": "5055cd78b0fa432d154d069bd68a8913f6c787fd293a50bd869505e353927445",
-      "reviewed": "2026-12-29"
+      "fingerprint": "412e5555a6b7f3a53ec3f816330162ff4fa186ec214876c63a70dc089dd177e8",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The wall closes into one fitted surface at zero separation. At full separation the same 24 irregular pieces expose their matching edges, also from behind. No crack is computed at runtime.",
+      "reason": "The exploded mesh moves prepared chunks. The back view confirms thickness without a simulated strike.",
       "version": 2,
       "fingerprint": "85c86ef3ccaccfd0d76d052bf5cb25e2f1c94d739342cd7553591fd7e591742d",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The angled wall opens along the same slanted edges while the count stays at 24 blocks. Exposed side faces belong to pre-cut pieces.",
+      "reason": "At a fixed 32° the seams open around the same 24 blocks.",
       "version": 1,
-      "fingerprint": "ea05b54a0011c3834a8baf7a028a5392402170d0e7059705dfe7cbc8da982e2c",
-      "reviewed": "2026-12-29"
+      "fingerprint": "6010a82687c5afbbcb4d185cd5fbc899bd3de7ecedeef245399c911c1da9a575",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The text identifies 24 blocks and the same fracture pattern. The opening seams expose more of the existing cuts. Keyboard at 320 and 1440 px · Separation 0% to 100%, View angle -180° to 180°.",
+      "reason": "Keyboard separation, phone view, offline restoration and fallback checked.",
       "version": 1,
-      "fingerprint": "d660ad375a7a6d35220d0e0b9744ce22da834d903edf80483952fdec86ed049d",
-      "reviewed": "2026-12-30"
+      "fingerprint": "cb64cac2dc580ff3ddf378b755ba6e15aed903a086c26187f33bf53e722b2ba9",
+      "reviewed": "2027-01-01"
     }
   }
 }

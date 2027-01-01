@@ -1,19 +1,19 @@
-## A ray needs a question and a stopping rule
+## Ask a question along a line
 
-A shadow query may only need to know whether anything lies between a point and a lamp. A mirror query usually needs the nearest hit, its material and the lighting there. Both start with an origin and direction, yet the work after an intersection differs considerably.
+A ray has a starting point and a direction. Send one from your eye through a pixel and several objects might lie along its path. Which would you see?
 
-Spatial acceleration structures let the renderer skip groups of surfaces that a ray cannot reach. Moving geometry can require updates to those structures. A game can trace selected reflections while using ordinary rasterization for the main image, so identifying ray tracing alone says little about the rest of the pipeline.
+Move Sphere position in the drawing. At first the ray reaches the box. Slide the sphere across its path. The box is still there and the line still points towards it. For an opaque surface the closest hit wins.
 
-## The wall behind a lamp
+## Let the surface decide what happens next
 
-Imagine a point on a desk, a lamp two meters away and a wall another meter beyond it. Extend a ray from the desk through the lamp. The wall is on that line, but it cannot block light arriving from the lamp. The interval of interest stops at the light. Move the wall between desk and lamp and the very same kind of intersection becomes a shadow.
+Choose First hit. Follow the line to the first mirror. Imagine a short stick sticking straight out of the surface at that point. A reflected ray leaves at the same angle to that stick as the incoming ray made on arrival.
 
-In the diagram, move Sphere position until the sphere intercepts the ray before the box. For an opaque camera view the nearest hit wins. If the first surface were clear glass, the renderer could continue from that hit along a refracted direction. The second intersection on the original straight line might then cease to matter.
+Predict which way the line should turn, then choose Continue the ray. The first stretch stays put. Each new segment starts just off the last surface so a tiny rounding error won't register an immediate hit on the same spot. Change Ray angle a little. How far along the chain can you get before the path changes dramatically?
 
-The mirror study uses reflection. Start at zero extra bounces, then allow one. The first hit stays put and the outgoing ray turns about the surface normal there. The line shows the sequence of queries. It leaves out how much light each surface returns.
+The experiment intersects spheres and room boundaries. It draws the path so you can inspect the geometry. To show the actual red ball in a mirror we'd still have to calculate the light coming back along that path.
 
-## Why test a box before a triangle?
+## When can we stop?
 
-Enclose each building of a street in a box. A ray that misses the whole box can skip the thousands of triangles inside it. A ray that enters the box might pass through an empty courtyard, so the renderer still has to test smaller groups and eventually actual surfaces.
+Imagine testing whether a lamp two metres away can light a desk. A single opaque blocker anywhere in those two metres answers the question. A wall three metres away is irrelevant.
 
-This hierarchy trades preparation and storage for fewer detailed tests. If a cart moves beyond the box that used to contain it, the hierarchy has to reflect its new position before a ray can find it reliably.
+A game can save more work by grouping nearby objects inside boxes. Miss a building's box and you can skip every chair inside it. Enter the box and you'll need a closer look. That's one reason a game can afford to trace selected shadows or reflections even when it draws the rest of the picture another way.

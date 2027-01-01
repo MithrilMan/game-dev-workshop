@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Explains finite shadow segments, when a hit ratio estimates illumination and how source size differs from sample count.",
+      "reason": "A hand over a desk gives the reader a viewpoint inside a penumbra.",
       "version": 1,
-      "fingerprint": "72c6c5e97eab92a1e77bfe7538ddc4aa3d5162dec1aed2ebe99218025e98931d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a31ed29a5136c0fae509df722ed7217f7ba4b419cb7dd7dd94d1dbfb4f929879",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "A center ray hits the blocker while two endpoint rays miss it. With 22 rays the diagram distinguishes eight square hits from fourteen clear dots and reports 64% visibility.",
+      "reason": "The centre connection stops while the end pair clear the obstacle. At 22, fourteen are clear.",
       "version": 2,
       "fingerprint": "1d8466b1d2664eb60217afd22a0f4964a49e5914d6cb31eb980c27c007b4a1ee",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Two rays miss the blocker entirely. At 22 rays only 14 reach the panel, giving 64% visibility. The fixed center ray explains why this sampling result is an estimate.",
+      "reason": "Either offset extreme reveals 28 of 36 positions, shifting the shadow in opposite directions.",
       "version": 1,
       "fingerprint": "e0845b956edd3f2b1dcc295c7600b7e0e2c32402dbbd7fe9bbb9169b81a2d191",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Hardware Ray Traced Shadows explains soft area visibility. NVIDIA describes separate ray queries in a hybrid renderer, while Epic’s Path Tracer provides the progressive comparison.",
+      "reason": "Epic describes area shadows and NVIDIA distinguishes visibility rays from shading queries.",
       "version": 1,
-      "fingerprint": "6a02261b4174ea07652d73f7ba8dd862e56cb90c459894584f97df64589aea20",
-      "reviewed": "2026-12-27"
+      "fingerprint": "88975cad682c5bd57446d43b9be6e34e9523f36b1533c2b68aa649597ee5fc72",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Two clear paths reach the wide source and several others terminate at the beam. The difference is legible even at 320 px.",
+      "reason": "The bar interrupts the middle connections and leaves both outer edges open.",
       "version": 1,
-      "fingerprint": "e9c2fbba270360b5745f40ea33905f4281965d3495b63d6fd7d42f7fcf5f6117",
-      "reviewed": "2026-12-27"
+      "fingerprint": "520bd2e28e7de696535eeddaa0644361d5c4c45620d7e2065e8d9ded70c20729",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "One centered source sample was blocked at the floor ring. Moving the source to either extreme cleared that ray. At 36 samples the steps softened and 28 rays reached either offset source. The floor displays visibility from a line emitter.",
+      "reason": "The top slice follows the central ring. Individual floor tests produce the moving visibility gradient below.",
       "version": 2,
       "fingerprint": "619a46d5927a617c82195578787c1fb33a34c16826a096eab27ba971b9d7ef4d",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "A single centered connection hits the sphere. With the line light still centered, ten of 36 paths clear its sides and the floor ring lightens. Visibility is an equal-weight fraction.",
+      "reason": "At zero offset the ring goes from 0/1 to 10/36 visible, with a soft transition on the floor.",
       "version": 1,
-      "fingerprint": "0ee5e97f85b536ac75da16d8a1c1a76890bffd7694872fa951837140685fe969",
-      "reviewed": "2026-12-29"
+      "fingerprint": "cfc554207c433d3adc8caf431db9f28abb15ffc90f599a84c150577ab1726db9",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The ring visibility reading identifies ten of 36 light connections as clear. The central blocked path is described separately. Keyboard at 320 and 1440 px · Source samples 1 to 36, Source offset -158 cm to 158 cm.",
+      "reason": "Keyboard sample changes, phone visibility counts, offline state and illustrated fallback checked.",
       "version": 1,
-      "fingerprint": "bae6829e63121748f7e36db7eb3dc26474e0ef0b1c26c59e1046b2bd38cc4d8d",
-      "reviewed": "2026-12-30"
+      "fingerprint": "256f36162777e40107f8c7818fcb20b673970249f27a2e5a67d9cde9d1d5711e",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Distinguishes intersection, hit shading and sampling variance with an occluding cart and the roughness experiment.",
+      "reason": "An offscreen torch motivates a secondary query before roughness explains the noisy reflection.",
       "version": 1,
-      "fingerprint": "8dac67c9bee4b002963dd015b3adda1b2459c4b0a5ae78bc873f8620323bc638",
-      "reviewed": "2026-12-27"
+      "fingerprint": "12129c6e485a0fe1f098f37512eae55300c63c4d885b08c6c8dd19ea68acb8ca",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The single mirror sample returns gold. Spreading the samples changes the tally from five of eleven gold at the default to three of eleven at maximum, shifting the floor swatch toward turquoise.",
+      "reason": "The mirror sees only gold while a wide fan finds three gold hits out of eleven.",
       "version": 2,
       "fingerprint": "1445500e9fd875ac5816df342d2f77ac332a4b183ebf548d9436520704488886",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At half roughness seven of eleven rays still land on gold. The swatch changes in discrete steps as samples cross panel boundaries, exposing the small sample count.",
+      "reason": "Lamp movement shifts the patch between sides. Zero roughness restores a clear disk.",
       "version": 1,
       "fingerprint": "c1ca6f2f83b5bbf7dce539576a5911a70bd6f6d1653bb5dc2fe87eddb5a03ae7",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Hit Lighting for Reflections distinguishes evaluating a hit from reusing cached lighting. Lumen’s roughness limits and the NVIDIA hybrid-rendering discussion give the real-time constraints.",
+      "reason": "Epic describes lighting at a reflection hit. NVIDIA explains hybrid tracing cost.",
       "version": 1,
-      "fingerprint": "e1952ab3d8dfe13aff3a75dd6d1911d4bef809f98b963d95ebd01a51da45c479",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6fc6d5ce0a63c6bf56ceb659e1717ac0e715383382963d4a41a7119922be8a96",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The foreground silhouette and reflected face clearly distinguish primary and reflected visibility. The image alone cannot identify the rendering algorithm.",
+      "reason": "The shield reveals a face otherwise turned away from the viewer.",
       "version": 1,
-      "fingerprint": "718f706d27b29a61c1e0c2619055875301f1bd28496c6a861015a25c0c18e484",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6c0bbbc406e02cb8d36668251df8c88a075a5063e0f95fb370742133bc958b57",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Turning the lamp moved its amber reflection across the orb. Raising roughness broadened the crisp emitter into a grainy patch. The shader tests 18 rays in a cone around the reflected direction against an analytic sphere.",
+      "reason": "Eighteen directions test a mathematical light against sky. Broadening the cone mixes hits and misses.",
       "version": 2,
       "fingerprint": "aa889569255c3520c478d46ee330945f2518cc4def7d5534d3d871eb511850b2",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At lamp angle 54°, 18 rays gave a compact yellow image then a grainy broad patch as spread reached 39°. The question separates sampling noise from the width of the reflection.",
+      "reason": "At lamp angle 54° the tight emitter broadens into a mottled amber patch with a 39° spread.",
       "version": 1,
-      "fingerprint": "1868a08fed789ac074572184810e8dade91496b885f2e022698d79db827b0ee4",
-      "reviewed": "2026-12-29"
+      "fingerprint": "4ca49c37a3f721bbc5c4b05b9c5ded690cb030ed2e1b174ddcc3d57acc5fc669",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The rough orb reports 18 secondary rays spread up to 39° while the emitter remains fixed. Keyboard at 320 and 1440 px · Roughness 0% to 100%, Lamp angle -90° to 90°.",
+      "reason": "The two keyboard controls and saved sphere restored on phone and offline. The fan remains available without WebGL.",
       "version": 1,
-      "fingerprint": "d89ebfbd319d78c29f2e0ac126f382c9b1d7219543e316a0dc5eaae0bcde6ddc",
-      "reviewed": "2026-12-30"
+      "fingerprint": "a828d2d7319807445404e1917bcb83449199527340382db53180cdc894ab862d",
+      "reviewed": "2027-01-01"
     }
   }
 }

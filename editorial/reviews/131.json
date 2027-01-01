@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Explains sample variance with a small bright square and differentiates hit lighting from intersection and temporal history.",
+      "reason": "A white sheet covering brick makes the difference between finding a wall and evaluating its light concrete.",
       "version": 1,
-      "fingerprint": "e0f4d1e16fcd459f5110593c2658116d48b27b45a4138d4d42ad98e397902de5",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8ea8c95b5021aa490860f4e94b4f1d174a1867953da61e7948a98c4567b7d2d8",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The single sample reaches a dark region. The larger fan finds one bright hit among two rays, then four among fourteen. The counts show how strongly this estimate depends on sample locations.",
+      "reason": "One ray misses. Two see one lit patch, fourteen see four. The receiver stays fixed.",
       "version": 2,
       "fingerprint": "e1abd73bd11f99443a213ead4a6a126ced8c8e9de5f3ea018a1cdd0221bbe2ad",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Two samples give one bright hit and fourteen give four. The changing ratio explains why finding more bright points need not increase the estimate for this one receiver.",
+      "reason": "The narrow slit contributes a faint small patch. At 330 cm the spill stretches sideways.",
       "version": 1,
       "fingerprint": "4732e600a5d7f6292fdcad0df184ccc5d439668b895be494071066b4084e87fa",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "PBRT chapter 13 supplies the surface integration model. Epic’s Ray Tracing Global Illumination settings and Path Tracer discussion of accumulation explain sample budgets and noise.",
+      "reason": "PBRT explains integrating reflected light. Epic describes sample counts and reuse for rendering.",
       "version": 1,
-      "fingerprint": "a71da1842310d8a8a7132814621e0f8236cf36bed071c5ac495be550668b5e24",
-      "reviewed": "2026-12-27"
+      "fingerprint": "367379b7f965199c23eb776e1f425d8d6fbc714013c5fd4a6bd82fda5d0cf210",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Five distinct endpoints remain visible against the blue tiles. The separate amber lantern makes it clear which surface is being sampled.",
+      "reason": "A common floor point connects to several wall locations.",
       "version": 1,
-      "fingerprint": "4bf4dfafb938ce269a9a3a153606ee36bf233c64605f94430c09079ca14c592e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b6945aedfe08ca4d9ea84766a6c2f812ea2f0b7713645cb862f4790537b94278",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Narrowing the sunlit strip left far fewer colored samples on the floor. Increasing rays from 1 to 32 smoothed the same brick-colored spill. The floor queries reflected radiance from the lit wall for one diffuse bounce, without denoising.",
+      "reason": "Cosine sampling returns one diffuse wall bounce and leaves the individual estimates unfiltered.",
       "version": 2,
       "fingerprint": "3e0b8fa0879a7a09eb30fccc61f6003781f897eb8be46a33175430ec445ea199",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "With a 145 cm sunlit patch, sparse bright specks resolved into a broad warm floor return at 32 rays. The question concerns sampling variance in a single diffuse bounce without denoising.",
+      "reason": "At 145 cm one ray scatters flecks on dark paving. 32 reveal a continuous warm pool.",
       "version": 1,
-      "fingerprint": "e115d27aaf4fa953e15830601ba6b033d49c6c5f393067a3eb6f199d30d3077a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "c4ca9d2846ae3e931a12415d8f57746d90b85686d670e1ef0739d6b24c8f741f",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The caption keeps the sunlit strip fixed and reports 32 rays per floor pixel for one bounce from brick. Keyboard at 320 and 1440 px · Rays per pixel 1 to 32, Sunlit width 20 cm to 330 cm.",
+      "reason": "Rays and width remained keyboard operable on phone and offline. Fallback retained the ray fan.",
       "version": 1,
-      "fingerprint": "ae774fc4e17050bdd715c435db354d40a35748ee1bfb33535c87f0e556780214",
-      "reviewed": "2026-12-30"
+      "fingerprint": "d201dae74f353be6337a0c7efbdfb71e767bdeb10f9b00d75f0409e0d905793f",
+      "reviewed": "2027-01-01"
     }
   }
 }

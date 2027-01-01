@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The knot control distinguishes a coordinate warp from noise added to color. A repeated prop exercise separates procedural generation from runtime evaluation.",
+      "reason": "A coffee stain and a knot distinguish changing a colour from changing where a stripe is sampled.",
       "version": 1,
-      "fingerprint": "2a628a8337033bfeb1576368e816961073d34fabe3bfde13bbbb22712b92da4c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "eb058f32984fecf6d6c37815a700504a75e72cc075224633e6c96bf1c3b6a5e4",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero the timber bands are straight. A stronger coordinate offset bows the inner lines around a knot while the outer ends remain close to the ordered pattern.",
+      "reason": "Lines bend together at full knot strength. Zero restores the parallel plank.",
       "version": 2,
       "fingerprint": "974260af126debdd9f2e71cdbca577ffd74f966726ad972e354662a53e501860",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At zero knot strength all grain lines run horizontally. Increasing the warp separates neighboring lines locally, leaving a stable reference along the outer edges.",
+      "reason": "Moving from three to 22 bands packs lines more tightly around the same centre.",
       "version": 1,
       "fingerprint": "23f37b4a39300c93c580cd430c3443d098524f7e8b2ce1d4d17b69928ebf0854",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender’s current Wave Texture manual describes bands, rings and distortion of the sample coordinates. The Noise Texture reference explains how scale and detail affect variation, supporting the wood grain exercise.",
+      "reason": "Blender documents coordinate distortion for waves and scale for noise.",
       "version": 1,
-      "fingerprint": "c368cdb30198ef0984107b0247543e4c18b284e6c23f4f984dff658762a7e93e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "8e6933dded4f6e376ee9cb974e7f4f1bd7955545c8a42989b1b94ef2286f35fb",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The dark elliptical knot and the change in direction of the surrounding grain remain clear at phone width.",
+      "reason": "The light grain follows the knot around its edge.",
       "version": 1,
-      "fingerprint": "71f4bcb14b7376dc3cf9c15b0405bac4ab0f86f4929f85eeaace8fa24f03e28f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "53709c8dce4fb6222856f12c94e5e698acd13d74647d8745dabd65d681f0247b",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "With distortion off, nearly straight grain crosses the board. Full distortion bends it around a fixed knot. Raising growth bands from 3 to 22 tightens the spacing across the plank. A coordinate warp supplies the grain.",
+      "reason": "A warped coordinate drives the colour ramp. Slight ripples remain on the nominally parallel board.",
       "version": 2,
       "fingerprint": "97e03090270175769b1904dff1727f350b391f490eeefe37802362054bd47f0c",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "Near-horizontal grain bends around a central knot as the coordinate warp increases. Farther from the knot the repeated bands stay recognizable.",
+      "reason": "Eleven bands remain at 0 and 97 percent distortion while the inner grain bows around a knot.",
       "version": 1,
-      "fingerprint": "5c69bbc00cea0f18b0d6e3775e8c6cfb691467cbba2679daeed9fec16d51370a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "3f6cba5a0ddc9fdb65f93e85d8f71cf50f36a03e8b6a564f206a836e1fadea8c",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Distortion reached 97% while the grain count stayed at eleven. The knot is the reference for the bend. Keyboard at 320 and 1440 px · Knot distortion 0% to 100%, Growth bands 3 to 22.",
+      "reason": "The phone kept the band count and bend readable. Keyboard settings restored offline, with a plank diagram in fallback.",
       "version": 1,
-      "fingerprint": "a512faa824350c8a204b00efe2e53012189b6aecf4ba5be4ab48aa8f4b64379c",
-      "reviewed": "2026-12-30"
+      "fingerprint": "8a77a5a93e6d83f76443d0fadd2d6760e29b3b573a457d4f224b509a42c02415",
+      "reviewed": "2027-01-01"
     }
   }
 }

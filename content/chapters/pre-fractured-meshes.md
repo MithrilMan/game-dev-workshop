@@ -1,19 +1,17 @@
-## Design the break before the hit
+## Think of a jigsaw puzzle
 
-An intact plaster wall can be built from fitted pieces cut in advance. The artist decides where cracks are likely to run, gives newly exposed faces a dusty interior and keeps the pieces together until an impact releases them. At runtime the game already knows the shape of each chunk.
+Slide the four pieces in the drawing apart. Follow a slanted edge on one piece and find the edge that fits it on the next. Close the gap again. The outline of the whole block looks solid even though every cut is still there.
 
-Hit the same wall in different places and see which fracture lines repeat. Smaller pieces around likely impact points improve variety, but every independently moving fragment can need collision and simulation work. Leave the smallest chips to a cheaper visual effect.
+A destruction artist can prepare a wall in much the same way. They cut the model into chunks, give the inside of each break a surface and fit everything back together. That inside matters. If a sheet of wallpaper continues neatly around a broken edge, the wall starts to look like a set of wrapped parcels.
 
-## Inspect the pieces before the impact
+## What did the impact decide?
 
-Raise Piece separation in the illustration and trace the matching slanted cuts of the four pieces. Close the gaps and the original rectangular outline returns. The cut positions stay fixed throughout.
+Choose Fitted wall and pick a spot near the middle. Predict how large a piece could fall out there. Switch to Open seams and turn View angle until you can see the thickness of the pieces. Which edges could become the outline of a hole?
 
-To design a puncture, imagine placing more cuts around a weak spot. Small cells there can come loose without taking half the wall with them. Larger cells away from it can preserve broad slabs of wall. If every piece were equally small, even a gentle failure could turn a recognizable structure into an expensive pile of fragments.
+Separation pulls all the pieces apart so you can inspect them. In a game you might keep neighbours joined until a blow breaks particular connections. The stone above the opening might stay attached to the lintel or fall as it loses support. The same set of cuts can give you quite different collapses.
 
-Imagine easing one piece out by hand. Its sides should reveal the thickness and material of the wall. A painted plaster surface can expose coarse concrete underneath. If the outer paint wraps continuously around the break, the fragment may look like an individual tile that was always separate.
+## Make a hole the player can use
 
-## Cutting and releasing are separate decisions
+For a weak plaster panel I'd put more cuts near the intended breach. A hit can then release a few small chunks without bringing the roof down. Every moving chunk may need collision checks, so I'd leave the finest dust to particles.
 
-Drop a heavy stone near the edge of the wall. The precomputed cuts limit which shapes can come loose. The impact location, connection strength and support can determine which of those shapes actually move. Two hits on the same prepared mesh can therefore leave different openings without creating any new cuts.
-
-Compare the hole with the size of the character’s collision shape. A visible gap can be blocked by a coarse collision proxy left behind after the pieces fall. For a breach players must cross, walk through it from both directions after the debris settles.
+Finally walk through the opening. The wall the player collides with can be a much simpler shape than the one you see. Leave that shape intact and you've built a convincing demolition with an invisible wall in the middle.

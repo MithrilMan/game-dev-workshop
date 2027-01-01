@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Moving the sphere ahead of the box explains nearest hits. The lamp bounds a shadow segment and the mirror path shows why the next query may point elsewhere.",
+      "reason": "A mirror and a two-metre desk lamp separate nearest intersection, continuation and bounded visibility.",
       "version": 1,
-      "fingerprint": "f875a13d493d654b43f385b24bc7a1a5930a64ad2d373e72c84345eeb09e4bef",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d8aae77ca594e653ebaa6eab8f983cc81c613f0ab4efb30dda025618e48ffb08",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The box is the sole hit at either end of the sweep. As the sphere crosses the ray the diagram counts two candidate objects and ends the visible ray on the nearer sphere.",
+      "reason": "Only the box is hit at either end. Inside the sweep the nearer sphere ends the visible segment.",
       "version": 2,
       "fingerprint": "e3e7baff36cc3478a1fb1e0462bbc5405cc238af8fca05647cc6421fdb725989",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "PBRT separates intersection and surface properties from lighting. NVIDIA’s integration article discusses acceleration structures and their updates for dynamic geometry.",
+      "reason": "PBRT separates intersection and lighting. NVIDIA discusses acceleration structures for moving geometry.",
       "version": 1,
-      "fingerprint": "8060735b1ea1cd122475806f518b3fc23198cbafb7601e6a2437fd918e555ccc",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a9241e074c05de120689cb070b0551fc70ec3f87b5478415143911df7a543487",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Both the red banner and distant tower are recognizable in the curved reflection as well as beyond the sphere. Checked at 320 px on the ImageGen study.",
+      "reason": "A reflected rose gives the curved surface a recognisable subject.",
       "version": 1,
-      "fingerprint": "bcca9735560ca6ec1203b6b6e4b2e0dea20f826d6aa14dae96a4d6f55d21fab1",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5ac205d1908a212308eb3dd3bad184e5cbb2b82644def05c745e09aabde6580a",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving the sphere through the middle of the sweep shortens the hit distance. At either extreme the ray reaches the same box, demonstrating nearest opaque selection.",
+      "reason": "The angle limits reach different mirrors first. Six additional bounces yield seven hits.",
       "version": 1,
       "fingerprint": "cc1a9e85db1c27fe3cb1efcff3783bff7f860ae98cf87d48c32cc13104219466",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The angular endpoints send the ray toward a low mirror and an upper mirror respectively. Zero extra bounces gives one intersection and six allow seven. The connected segments represent planar geometric queries only.",
+      "reason": "The path intersects actual spheres and room planes. Cyan normals locate the turns, with no radiance computation.",
       "version": 2,
       "fingerprint": "52ae1c1bddc66c7d40cfa82b22e54d3ba8986f7bb7b5be278c38171e40aa2eca",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The first segment reaches the same central sphere at 9°. Four extra bounces extend it to five intersections including the left wall, with no radiance calculation.",
+      "reason": "At 9° the same first segment remains as four allowed bounces extend the trace from one to five hits.",
       "version": 1,
-      "fingerprint": "1bb5ee47f6481690d2bd82c2ae7c502f19db7cbb5130b31a3807632613b3f93b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0b0ab44d77300593746191771533a37957234dc82034fc3d6f873dd49a18a7f1",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The continuing ray reports five intersections with path and normals labeled separately. The launch angle and first hit remain fixed. Keyboard at 320 and 1440 px · Ray angle -29° to 29°, Bounce limit 0 to 6.",
+      "reason": "Keyboard limits, narrow view, saved links offline and nearest-hit fallback checked.",
       "version": 1,
-      "fingerprint": "b5c722180430a9d9aca36b44c79e528c21af1cc26c1603b91d620c71c613930c",
-      "reviewed": "2026-12-30"
+      "fingerprint": "7111669f31be3afe8e6e8821cfb9ece078d5887b257bc8a044a2cdf326f80a4c",
+      "reviewed": "2027-01-01"
     }
   }
 }

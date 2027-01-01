@@ -4,38 +4,38 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The reader traces fixed coordinates across a changing ramp. A comparison of signed and clamped inputs explains how one strip can produce different shadow detail.",
+      "reason": "A moving stripe on armour motivates looking up colour from the direction of a surface.",
       "version": 1,
-      "fingerprint": "085207bfa1dafaf6c282856fe9f9862f1312d0d6e332cdd7e9d0e1477298333d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b227c93d29079552707cee85830e00adb8735528be3330d1c1c3ca7c953f8485",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The marker moves from the start to four fifths of the ramp. The darkest facets switch to violet while the brightest facets stay gold and their grayscale inputs stay fixed.",
+      "reason": "At 80% violet fills the lower inputs while the gold facets and grey reference keep their values.",
       "version": 2,
       "fingerprint": "f427f26917261b76762eec4718c17b6517f1a13c85ecacf128bd40c0898d354f",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The 0–80% threshold moves the first color boundary only. Comparing corresponding facets shows which inputs cross that boundary while the gold range stays anchored.",
+      "reason": "Moving the lamp through both limits reverses the bright side. At zero width the red interval vanishes.",
       "version": 1,
       "fingerprint": "257aff8ea8d368e8af023b1826185e38f69224762095018ca76440df2e6ac94c",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender's Color Ramp Factor examples map gray values to color stops. Shader to RGB supplies the missing connection from a diffuse lighting response to the ramp input.",
+      "reason": "Blender documents Color Ramp inputs and the conversion from shader lighting to colour.",
       "version": 1,
-      "fingerprint": "f695b19a74bfb5832446a79ec119b241072e2a20b1d96a46219ee8e98f6a4458",
-      "reviewed": "2026-12-27"
+      "fingerprint": "af68f3e9f8e522d8e92d636a31179da103c7f76f0344d84d75eff9734dcd9860",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Four flat zones correspond to the strip above and remain separable at 320 px through their lightness and hue.",
+      "reason": "The swatches and sphere order the same cool shadows and warm lights.",
       "version": 1,
-      "fingerprint": "9fd85ddc3f2d3282911b63edcde4e8e25b2db61f9670ccba71221d4651257ba9",
-      "reviewed": "2026-12-27"
+      "fingerprint": "edbf9d744b9e5fc1e448c84135e8b1f53efed06118b3412df636514b01b83e7b",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
@@ -46,17 +46,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "With the lamp at 40 degrees the 52% band made the right sphere red across a larger area than the 6% band. The smooth left sphere stayed fixed as the strip widened.",
+      "reason": "Widening red from 6 to 52 at 40° expands the band only on the lookup sphere.",
       "version": 1,
-      "fingerprint": "7544768eac9026f44e8f52d2864a7fd7ce954c28f3063516eef264113bffff93",
-      "reviewed": "2026-12-30"
+      "fingerprint": "44644cbaeca347d4a456df0d95aaca76e3f46e8b3de2f47ee5d9c5a9287db00a",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Both the lamp and ramp width are identified. The description sequences shadow to light and locates the wider red interval. Keyboard at 320 and 1440 px · Red band 0 to 80, Light angle -75 to 75.",
+      "reason": "Both keyboard presets, restored ramp and diagram worked without WebGL in article and Studio at 320 and 1440 px.",
       "version": 1,
-      "fingerprint": "546e8b133cca9c899b23076329a54f460d385c1e17cd2535faf845939b4dd77f",
-      "reviewed": "2026-12-30"
+      "fingerprint": "f12d64a5d78907eeed95197618ada881b070ac048f1abdfc3512fe1d93ccb28b",
+      "reviewed": "2027-01-01"
     }
   }
 }

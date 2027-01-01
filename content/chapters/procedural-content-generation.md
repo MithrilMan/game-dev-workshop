@@ -1,17 +1,17 @@
-## Generate a dungeon that can be finished
+## Give the game a job description
 
-A dungeon generator might make a connected graph of rooms first, assign an entrance, a key and a locked door, then fit corridors and decoration around that plan. A pretty arrangement of rooms alone cannot guarantee that the key is reachable before its own lock.
+A designer could mark the road, place the tower, then ask a program to propose hundreds of planting spots. Each proposal gets a simple question. Is this far enough from the road? Keep the ones that pass and put a tree at each of those positions.
 
-Run a traversal with the same movement and inventory constraints as the player. Preserve the seed and generation settings for layouts that fail. Designers can then change a rule and revisit the offending case, while hand-authored landmarks give different runs something recognizable to navigate by.
+Change Seed in the drawing. The seed is a starting number for a repeatable sequence of choices. Pick a tree by a bend and see if it's still there in the next layout. The trees move around from one version to the next. The route to the tower has its own protection.
 
-## What changes when the seed changes?
+## Try changing the rule instead
 
-Move Seed in the clearing illustration. Pick a tree beside the path and watch its position across several layouts. Then follow the route to the destination. The placements can vary because the generator draws a new sequence of choices. The road remains open because a rule excludes it from those choices.
+Select Close planting and look for the trees nearest the trail. Keep Layout seed at 31 so we get exactly the same proposals. If we insist on a wider gap, will those trees move uphill or disappear?
 
-Imagine a designer adds a bridge midway through the route. A rule protecting only the road center can still put a tree across the bridge entrance. Reserve the full approach including the space a player needs to turn. Each new requirement should have a place in the data the generator reads or in the checks applied to its output.
+Choose Clear the path. The crosses show where the program turned down a spot. At this seed the number of accepted trees falls from 103 to 21. The rejected ones never got a second choice of location. Dial Path clearance back until you like the view.
 
-## A connected map can still strand the player
+## What counts as a good forest?
 
-Represent a dungeon as rooms connected by doors. On paper a line from the entrance to the exit proves they belong to the same connected region. To check a lock, start with the doors the player can actually open. Collect the keys reachable from those rooms, then repeat the search with the new options.
+Now imagine the player has to deliver hay to the tower in a tall wagon. The program measures from the trail to the base of each trunk. A low branch can still sweep the driver off the seat. You might reserve the whole space the wagon needs, including room to swing out on bends.
 
-That check assumes keys remain available. A dungeon where opening a door consumes a key needs to distinguish routes that spend it differently. The generator can propose many layouts, but the definition of a usable one depends on the game’s actual choices and consequences.
+That's where much of the design work goes. Write down what has to be possible in every forest, then try the awkward cases. Save the seed and settings when a trip fails. You can run that same trip after changing the rule and see whether the driver gets home.

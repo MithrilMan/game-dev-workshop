@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The stone radius protects the path even before its center is covered. The island adds separate altitude and slope tests, explaining why raising a tree line can leave gaps.",
+      "reason": "A boulder on a path explains footprint clearance before the island combines height and slope.",
       "version": 1,
-      "fingerprint": "7ef1f34d05c8fadfd6ec3403454d49fec9b5d813daebbd5c436119c2129c200c",
-      "reviewed": "2026-12-29"
+      "fingerprint": "5737f0e9ae09e6be8f2ddfd0b409cf655fbfc69d11f35f0dd1c1f072a7b1a301",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The narrow path already rejects stones along its center. Widening the strip marks more candidate stones in amber. The turquoise stones left after exclusion stay registered to the source positions.",
+      "reason": "The wider strip rejects more edge stones in amber. Surviving turquoise sites stay fixed.",
       "version": 2,
       "fingerprint": "dfba077f479d7a9fac9bfc53d7189064d3bf6e2d6956e6c159f065f19c0891b5",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Flowers and larger rocks cluster along each side while the winding strip of dirt stays clear and readable into the distance at 320 px.",
+      "reason": "The border of flowers leaves a clear bend of exposed soil.",
       "version": 1,
-      "fingerprint": "1862a4ae4189e44ab0536e566968b1c947ea83e6cdc5ce7e2971d16cf4986e56",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ec597f2cd305ff4f5b95d005619abbbb82912d32f3ca09e6f46f7d2d3e82de06",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Tree line filters a fixed pool of 270 candidates. Rotating the island exposes sites behind the ridge without resampling the distribution.",
+      "reason": "Even the minimum admits 14 sites. The reverse side retains bare steep faces at maximum.",
       "version": 1,
       "fingerprint": "1b8e96bd18b9c043a23c4d90cb066227375c9c22deb6218d95c78065f377ec47",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Rechecked the unchanged article references after removing a different reader from Foliage Mode. Epic PCG points carry seed, bounds and density. Foliage filters select eligible surfaces. The path radius test is the article’s example.",
+      "reason": "Epic describes PCG points and eligible foliage surfaces. The stone radius is a separate worked example.",
       "version": 1,
-      "fingerprint": "c38edd936b9cacacd7f8a17f58e09f21dd2e598922b211356fc0e85fc0d3647d",
-      "reviewed": "2026-12-30"
+      "fingerprint": "01ac667e7a7b49c7b56501b2053bef5f15e20d7ba2a26b2df3df1e581d124d17",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At the lowest tree line the hills are empty. Raising it admits trees up the slopes but still leaves steep terrain bare. The reverse side confirms that the sites belong to the same island.",
+      "reason": "Elevation relaxes while the slope rejection persists. The observed range is 14 to 243 trees, with no competition test.",
       "version": 2,
       "fingerprint": "39b3364c7cf4491a25c16ee091609e3b1832cb0a22adce17a1642368bf078480",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "Raising the tree line expanded 99 trees to 243 of the same 270 sites. Low crowns stayed put and steep faces retained gaps. The remaining slope test explains the bare rock.",
+      "reason": "At 25° the higher line admits 243 trees up from 99 among the same 270 candidates.",
       "version": 1,
-      "fingerprint": "2ec2089d92228ab54c6dff69f62d5efbfc620a9849578d3c004841060c38d61a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "64c7f35eb7f269217fd64159a58a4b65061ab1aa389865ce214fda4845c92936",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At the higher tree line the text alternative gives 243 trees from 270 sites, separating accepted trees from candidates. Keyboard at 320 and 1440 px · Tree line 0% to 100%, View angle -180° to 180°.",
+      "reason": "Counts and tree line remained usable on phone and in saved offline views. The path diagram still works without WebGL.",
       "version": 1,
-      "fingerprint": "031723baf82b1181143cfdb802face91a870c57edc9cca432fa0305b19f14cbe",
-      "reviewed": "2026-12-30"
+      "fingerprint": "b1758374c38f2906c6338c49295426d7c592e2bf6933920f3ba9eaee9c5c3a98",
+      "reviewed": "2027-01-01"
     }
   }
 }

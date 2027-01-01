@@ -1,17 +1,17 @@
-## A painted answer to a lighting question
+## Paint the lighting scale
 
-Imagine a strip of paint with navy at one end, warm red in the middle and pale gold at the other. The shader measures how a surface faces the light and uses the result as a position along that strip. A lip of red can now appear exactly where light turns into shadow.
+Imagine a card that runs from black to white. Find the grey that matches one spot on a shaded sphere. Directly below it, on a second card, put the colour you'd like that spot to have. Do that all the way along and you've made a colour ramp.
 
-Make the red interval twice as wide. The transition covers more of a curved object even though the lamp has stayed put. Hard boundaries in the strip give bands, while filtering between colors softens them. Check which end represents shadow before painting a ramp for a new shader.
+In the drawing, pick a middle grey and follow it into the coloured example. Move the white marker past that value. Which faces change together? The brightest ones stay gold because we're editing only the first boundary.
 
-## Read straight down from the strip
+## Where does the red go?
 
-In the diagram, choose a point just beyond the first change of color. Follow it vertically to the sample below. Move First threshold past your chosen point. The sample switches color because the boundary in the lookup moved. Its place along the horizontal axis has stayed fixed.
+Look at the strips below the two spheres. In this example a surface facing straight at the light reads the right end. A surface facing away reads the left. A patch facing sideways sits halfway along. The shader works that out by comparing the surface's outward direction, called its normal, with the direction to the light.
 
-Now choose a point far from that boundary. It can keep its color through much of the adjustment. This is the appeal of editing a ramp. You can make a change that affects a narrow family of lighting conditions while leaving most of the picture alone.
+Choose Thin red strip. Where on the sphere does that middle sliver of red show up? Try Wide red strip. The light stays at 40 degrees and the smooth sphere stays exactly the same. A larger range of angles now gets red on the painted sphere.
 
-## How much room does the shadow get?
+## Turn the character
 
-An angle calculation can give a signed value. A surface facing directly at a lamp gives one, a sideways surface gives zero, and one facing straight away gives minus one. Mapping that entire interval onto the strip puts the sideways case in the middle. Half the paint now describes surfaces facing away.
+Move Light angle and watch the band travel. You can now turn your character without painting another frame of sunset. For a crisp graphic style, keep the abrupt changes used here. If you want a softer edge, blend neighbouring colours across a short stretch of the strip.
 
-Another shader might clamp every negative value to zero before the lookup. The entire back of the object then samples the first color. A beautiful series of blues painted for the shadow side can be lost. If the result surprises you, try a diagnostic strip with four strongly different colors and rotate the light around a sphere.
+Before painting a whole palette for another game, try three loud colours. Some shaders give every surface facing away from the light a value of zero. You might spend an afternoon choosing five beautiful shadow blues and see only the first one.

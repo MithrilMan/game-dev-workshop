@@ -1,21 +1,15 @@
-## Where would the seeds survive?
+## How close is too close?
 
-Start with many potential plant positions. Remove the ones underwater, thin the population on steep rock and leave gaps around paths. The remaining pattern can reveal drainage and foot traffic before the artist places a single landmark tree.
+Imagine dropping a handful of pins on a map. Each pin is somewhere we could put a stone. Reject the ones on the path and the rest can stay where they landed. Now replace one of those pebbles with a boulder. Its centre might still be safely on the verge while half the rock blocks the trail.
 
-Purely independent samples can still put two trunks inside each other. A spacing rule reserves room around accepted plants, while a larger density field creates patches and clearings. Keep a reproducible seed during review so a change to the slope rule can be judged against the same candidate positions.
+Widen Path width in the drawing and follow one large stone. It turns amber as soon as the path would touch its edge. We can make that decision by allowing room for the radius of the stone as well as half the width of the trail.
 
-## Which candidate should disappear first?
+## Why is that hillside bare?
 
-In the illustration, choose one stone near the trail and another near the outer edge. Increase Path width gradually. The near stone drops out first because the exclusion region reaches it first. Stones beyond that region retain their positions. The control demonstrates a change in which proposals are accepted.
+The island uses the same idea to plant trees. Each proposed trunk needs ground below a chosen height. It also needs a slope gentle enough to grow on. Pick a bare face in Low tree line. Would raising the tree line all the way to the summit guarantee a tree there?
 
-A rule based on distance to each stone’s center can still leave a boulder hanging over the path. That is why the diagram also tests the stone’s radius. Watch a large amber stone disappear even before the edge of the path reaches its center. A wide stone then needs more clearance than a small one. If the stone has a long axis, its rotation also matters.
+Switch to High tree line. More of the island qualifies, yet some faces stay empty. Turn the island to see how steep they are. Try lowering Tree line slowly. The trees that survive keep their places because we're testing the same proposals each time. Some bare patches may simply have had no proposals.
 
-## Why a higher tree line still leaves bare rock
+## Look along the path
 
-The island uses the same idea with two tests. Each proposed tree needs ground below a chosen height and gentle enough for planting. Imagine marking every site on tracing paper, then laying two masks over it. Lifting the height restriction uncovers more of the sheet, but the steepest slopes remain covered. A bare patch can also mean that no site landed there in the first place.
-
-## Read the scene at two heights
-
-From overhead, look for a continuous path through the accepted points. At player height, look towards the next bend. A perfectly clear strip of ground can still lead into an unreadable tunnel if the scattered trees hide the next landmark. Reserve a view through the vegetation as well as a space to walk.
-
-Keep the seed fixed and increase the minimum distance between trees. You may gain breathing room around every trunk but lose a cluster that framed the distant tower particularly well. Protecting a few deliberate arrangements lets the remaining field respond to new rules without rebuilding the composition from scratch.
+A scatter tool gives the artist a way to change a whole hillside with one decision. It also rewards a walk through the result. The track might be wide enough for a cart while the next three trees hide the only signpost. I'd keep a small clearing in front of that sign and let the scatter fill in the rest of the verge.

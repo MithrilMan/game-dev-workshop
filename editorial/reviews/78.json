@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Seed changes distinguish variable choices from guaranteed routes. A locked-door traversal and bridge constraint connect generation rules to playable outcomes.",
+      "reason": "A wagon trip gives the road rule a test and exposes the limits of checking trunk positions.",
       "version": 1,
-      "fingerprint": "0a2c94f5d23ba6e354a0c63f591eb2044d3a79a22cccec0c354577374640cc3a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "da33738a0a2df65f8925d59853ac692dac8152d6a7ca79fb0fe0bd21d3a088d2",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Each inspected seed changes accepted green sites and corresponding tree positions while preserving the road and gold goal. Roots lie outside the route even where a crown overhangs it.",
+      "reason": "Seed moves the sites and their trees without displacing the path or destination.",
       "version": 2,
       "fingerprint": "c8163e5a767ed9a9745d148abb9cd59363ecdaf0fa59eec4c550cac27b7be3a0",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Returning to the default seed restores the same layout after the endpoints generate different trees. Fixed landmarks expose the road clearance rule across seeds.",
+      "reason": "Seed changes at high clearance move the survivors. Increasing clearance replaces near trees with crosses.",
       "version": 1,
       "fingerprint": "6255e3ac6874479cdda9916a337ce64a3fe8772b9db150a7100d88621d31629a",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's PCG overview defines graph points, seeds and density. GPU Gems 3 describes the distinct step of turning generated terrain fields into geometry. Key-and-door validation is an illustrative gameplay constraint.",
+      "reason": "Epic documents repeatable graph inputs. GPU Gems discusses terrain generation separately.",
       "version": 1,
-      "fingerprint": "c6789ca52f8143ed838c5d6c78bcf6ea793b6489b518abcfe2aaed5203849e3a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a42d5dc456f7ea26c8afd06477c27c19dbec7f1a06c29b5187310aa99f381787",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The path shape and tower position register across the two islands at phone width while the largest rock and nearby tree clusters change.",
+      "reason": "Both slopes lead to the same tower through different tree layouts.",
       "version": 1,
-      "fingerprint": "e742395bab7390d0f663b98f460c8e259de79ba5b8f8aa73778f1d50329b1cc7",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6a22e60450aac1c76ce87ef5b723534faaa7c7b8c467cfc3083af64c512b94bb",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At seed 31 increasing clearance replaces trail-side pines with crosses and reduces the accepted count from 103 to 21. Changing seed redistributes candidates around the same path. The filter tests trunk positions only.",
+      "reason": "The trail filter measures planting points against a fixed centreline. Crowns can overhang.",
       "version": 2,
       "fingerprint": "9f22289b6c21430b1afe6c5b82ef310698d3ca297b84a6ef5571749097bb7a3c",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At seed 31, clearance changed 103 pines to 21, with rejection crosses along the same route. Surviving trunks illustrate why canopy clearance would need extra information.",
+      "reason": "At seed 31 tightening clearance cuts accepted pines from 103 to 21 out of 121 sites.",
       "version": 1,
-      "fingerprint": "d2a880bea923a882cd695d28fa4f2129c2f3fcec505543c652c8995e831f5fdf",
-      "reviewed": "2026-12-29"
+      "fingerprint": "102734cff1cc6d3686dab215784816b0a004a2aeab5d86e16f121bb1737acb0a",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The seed stays fixed and the clearance result accounts for all 121 sites as 21 pines and 100 rejections. Keyboard at 320 and 1440 px · Layout seed 1 to 90, Path clearance 0% to 100%.",
+      "reason": "The phone retained accepted and rejected counts and both keyboard controls offline. The drawing survives WebGL loss.",
       "version": 1,
-      "fingerprint": "c5039fb1c33eaafae20fe13f25dd94e36b9e11802949b839da974be04de7456d",
-      "reviewed": "2026-12-30"
+      "fingerprint": "2c65127b33e0669d92a2150be977f8b09741a98207d7c895ecb7e5086398c657",
+      "reviewed": "2027-01-01"
     }
   }
 }

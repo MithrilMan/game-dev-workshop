@@ -1,17 +1,17 @@
-## Follow a bounce around the corner
+## Look around from the floor
 
-From a visible patch of wall, trace directions into the surrounding scene. A ray might hit a sunlit orange floor outside the camera view. Evaluating light returning from that hit adds a warm contribution to the wall. Many such paths estimate the indirect lighting.
+Put yourself down at the level of one paving stone. The sun is hidden, but you can see those bright bricks. Light from the sun hits the wall, the brick absorbs some colours more than others and some reddish light reaches your stone. We call that indirect lighting.
 
-Try the scene with a tiny bright doorway. Most directions miss it and a few contribute strongly, so neighboring samples can disagree sharply. Denoising and reusing samples across frames help stabilize the estimate. Sudden changes then test how quickly old lighting is discarded.
+A renderer can work backwards from the stone. Send a ray out in one direction and see what it hits. In the drawing the first ray misses the bright strip completely. Increase Samples. Does every extra ray make the estimate brighter, or do some bring the average down?
 
-## Count useful hits as well as rays
+## The unlucky neighbour
 
-Increase Samples in the diagram. Follow the directions from a single patch of floor and imagine painting most of the wall charcoal except for a small sunlit square. Two neighboring patches on the floor can face almost the same view. One sample set may find the square several times while the other misses it completely.
+Choose One ray and look just below the wall. Two adjacent pixels have almost the same view of the bricks. Each gets one chance to find light. One might pick the brightest brick while the other looks away from the wall entirely. That's why a perfectly smooth floor can look speckled.
 
-Each sampled direction provides an estimate of incoming light. The renderer combines those estimates with the receiving material’s response and accounts for how directions were selected. Concentrating more work on likely bright directions can help a difficult scene, provided the weighting still represents the intended distribution.
+Switch to 32 rays. We keep the sunlit width at 145 cm. More choices per pixel make the reddish spill easier to see. Shrink Sunlit width and try one ray again. How often do you see a bright fleck now?
 
-## A path has more than one end
+## What happens at the other end of the ray?
 
-A ray can identify a point on the wall, yet that point’s brightness is itself a lighting question. One method evaluates lamps and shadows where the ray lands. Another looks up a cached result there. Longer paths can continue to further surfaces. These choices affect both cost and how quickly a change reaches the floor.
+An intersection gives us a location. We still need to know how bright that bit of wall is. This example supplies the sunlight pattern and estimates just one bounce from the bricks to the floor. A game might evaluate the lights at the hit or look up a result it saved earlier.
 
-Try moving a colored screen in front of the bright square. Watch for a noisy transition, a delayed one or a contribution that remains after the square is covered. Those symptoms suggest different places to inspect in the sampling, history and scene data.
+Try the white sheet test in a level. The floor should lose much of its red. If the old colour lingers for a moment, investigate how long the renderer keeps earlier lighting samples when it smooths away noise.
