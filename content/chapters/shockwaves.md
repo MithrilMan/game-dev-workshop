@@ -1,19 +1,17 @@
-## The ring is where the action happens
+## Follow one spot
 
-A blast sends a disturbance out from a center. At any instant the strongest distortion may occupy only a narrow band near the advancing front. Compare each point’s distance from the origin with the current radius. Points close to that radius receive the largest offset.
+Choose a dot a couple of rows above the centre in the drawing. Advance Wave time. At first the ring is still inside your dot, so the dot sits still. As the front reaches it, the dot moves outwards. Keep going and the dot returns home. Pick one farther out. When does its turn come?
 
-Increase the radius over time and let the strength decay. The center returns to normal while distant objects briefly bend as the band crosses them. A screen-space ring remains circular on the display. A wave traveling across a tilted floor needs coordinates that respect the floor’s perspective.
+The trick is to measure each point's distance from the blast and compare it with the current radius. Only points close to that radius need to change.
 
-## Follow one point as the front passes
+## Bend the picture
 
-Choose a dot two rows above the center of the illustrated grid. Advance Wave time until the orange circle approaches it. The dot shifts away from the blast, reaches its strongest displacement near the front and returns towards its original place after the circle passes. A second dot farther out follows later.
+Choose Inner pulse and find the kink in the sword. Try Outer pulse. Look at the same spot on the blade first, then at the stonework on either side. The radius grew from 15 to 45 percent of the picture height. The strength stayed the same.
 
-The diagram moves dots outward. The live temple bends the picture by changing where it reads each color. In Isolate, notice the two bands on either side of the front. One reads inward and the other outward, with a zero crossing exactly at the chosen radius. A straight edge can therefore bend in both directions as the pulse passes.
+The drawing moves dots. The renderer moves the place where it reads each pixel's colour. If a pixel borrows the colour of a detail farther out, that detail appears closer to the centre. Isolate shows two bands. One side samples inwards, the other outwards. At the exact radius the offset passes through zero. A straight line can seem to bend both ways as the pulse goes by.
 
-These dots describe a visual displacement field. If they represented actual bricks knocked away by the blast, their return would be a poor model of destruction. For a brief distortion in air, the return is essential because it lets the background settle as the pulse moves on.
+## Will the player notice?
 
-## Choose the width and speed together
+Try a smaller Band width and inch the radius outwards. The narrower the band, the less time it spends crossing the sword. A fast pulse might pass a small target entirely between frames.
 
-A band two meters wide traveling at ten meters per second occupies a fixed point for about a fifth of a second. Double its speed without changing width and the disturbance lasts only a tenth. At a low display rate a thin fast band can slip between frames or look like a series of unrelated rings.
-
-A gameplay blast may use its own arrival test against the expanding radius. Check a target near a wall to decide whether cover should block the force, the visible ring or both. A screen distortion on its own has no information about that rule.
+If the blast can knock someone down, I'd test arrival and cover in the game world. A circular ripple on the screen can sweep across a stone wall as easily as it crosses open air.

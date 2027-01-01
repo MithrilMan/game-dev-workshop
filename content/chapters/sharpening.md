@@ -1,19 +1,17 @@
-## Where a sharp edge gets its halo
+## Look at one edge up close
 
-A sharpening filter compares a pixel with a local neighborhood. Increasing the difference can make letters and texture edges easier to distinguish after reconstruction. Push the difference too far and a bright stripe appears on the light side of a boundary, often with a dark stripe opposite it.
+Imagine a grey image with a dark half at brightness 80 and a light half at 160. Pick the last dark pixel before the edge. Three of its four neighbours are also 80. The one across the edge is 160. Their average is 100, so our pixel is 20 darker than its neighbours.
 
-Check a bright skyline and a noisy patch of gravel together. A setting that helps the skyline may exaggerate noise or shimmer on the road. Sharpening changes local contrast. A fine wire completely absent from the source image requires more than a contrast boost to reappear.
+What happens if we add that difference back? At 100 percent gain the dark pixel drops to 60. The first light pixel goes the other way, from 160 to 180. Try it in the drawing. Watch how little the rest of the picture changes.
 
-## One pixel at the edge of the sword
+## Find the extra line
 
-Suppose one channel of a pixel has a value of 160 and its four immediate neighbors average 140. The local difference is 20. With a gain of one hundred percent the image comparison adds that difference back, producing 180. Across the edge, a darker pixel at 100 with neighbors averaging 120 would drop to 80. The two sides move farther apart.
+The narrow stripes at the boundary make the edge easier to see. Turn Gain all the way up. The dark stripe is now much darker than anything on the original dark side. Once you can pick out a stripe as a separate line, you're seeing the filter at work.
 
-A patch whose center matches the average of its neighbors remains unchanged. This is how a simple unsharp mask can alter an edge strongly while leaving a flat field almost untouched. The example uses convenient channel numbers. Very large changes eventually reach the limits of the stored image.
+The technique is called unsharp masking. The name comes from the slightly blurred copy we subtract from the original to find the difference. Here four neighbours provide that blur.
 
-## Find the first invented stripe
+## How much correction should get through?
 
-In the live temple, choose Isolate. At zero Clamp the image stays gray even with high Gain. Open the clamp gradually. Bright and dark stripes mark the signed correction that can now reach the image.
+Choose Blocked correction in the temple. Isolate shows the change we're about to make. Neutral grey means zero. Even with Gain at three, a Clamp of zero lets nothing through. Choose Allow correction. Find the paired light and dark strokes along the blade. Switch to Scene and look for the halo they produce.
 
-In the separate image comparison set Gain to zero, then move the divider across the blade against the foliage. Raise Gain in small steps and look immediately outside the blade. A new light or dark band running parallel to its contour is a clue that the correction has overshot the original edge.
-
-Compare that band with the extra texture revealed on the stone. Decide whether the increased definition justifies the halo. A game camera in motion adds another test. Small sample differences on the gravel can be magnified from one frame to the next, turning a sharp still image into a restless surface.
+The separate image comparison lets you slide a divider across the blade. Start at zero Gain and increase it until the stonework reads clearly. Now check the leaves against the sky. If every leaf has a bright fringe, ease off. In a moving game I'd also watch a patch of gravel. A setting that looks great on a frozen sword can make the road shimmer under your feet.

@@ -1,17 +1,17 @@
-## A key on a cluttered desk
+## Choose the object first
 
-Outlining every edge of a busy desk would emphasize papers, wood grain and the lamp along with the one key the player needs. Mark the eligible key first. A screen pass can then compare the mark with its neighbors to find a boundary belonging only to the selection.
+Move the selection across the three gems in the drawing. Compare your first glance at each panel. Which gem would you expect to pick up if you pressed the button now?
 
-Slide half the key under a book. Should the cue stop where the book begins or reveal the whole key? A comparison with scene depth can enforce the chosen rule. The choice changes what information the player receives before approaching the desk.
+Imagine tracing the chosen gem on a transparent sheet and filling it in. On another sheet draw a slightly larger version of the same shape. Lay the first over the second and look at the band sticking out. That's an outer outline. The operation that grows the filled shape is often called dilation.
 
-## Draw the border by hand
+## How wide can the line get?
 
-Trace the sword in the painting on transparent paper and fill the silhouette. On a second sheet, shade every location within a few millimeters of that filled region, including the region itself. Place the first sheet back over the second. The exposed band describes an outer outline. The expansion step is often called dilation.
+In the temple, choose Thin border and find the daylight between the pennants. Now choose Broad border. The cloth hasn't moved, but the line grows from one to fourteen image pixels. At what point do two neighbouring shapes start looking like one?
 
-Use a wider pen around the narrow spaces in the guard. Eventually the stroke bridges a gap and changes the apparent shape of the weapon. In a game the same thing can happen when an item recedes into the distance while the outline keeps a fixed width in screen pixels.
+Change Intensity to see the gaps again. Isolate shows the selected surfaces used to build the border. The renderer samples around each pixel looking for nearby selected points. Very wide searches can miss a fine tip between samples. A width that works close up can also overwhelm a small item across the room.
 
-## Two keys touching
+## What should happen behind a book?
 
-Consider two small keys that overlap on a table. A single mask recording whether a pixel belongs to any collectible sees one continuous patch. Expanding it produces an outline around the pair. Assigning a different identifier to each key allows a comparison between neighboring identifiers to reveal the boundary inside that patch as well.
+Slide the sword halfway under a heavy book. Should the player see the outline of the hidden blade? This renderer records selected objects in a separate image that leaves out the masonry. Its line can reveal them through obstacles.
 
-Whether that extra line helps depends on what a player can select. A pile collected in one action may deserve one border. If the two keys open different doors, a border that follows only the currently targeted key can prevent a wrong choice.
+For a treasure detector that might be exactly the reward. For a cue that promises “you can take this now”, I'd check visibility and reach first. If two swords overlap, outline just the one the player would actually get.

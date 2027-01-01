@@ -1,17 +1,15 @@
-## A shoreline has more than one edge
+## Two lines on the sand
 
-At the beach the visible waterline moves with each wave. A darker strip of recently wet sand can extend above it, and foam may break up just offshore. Tying all three boundaries to a single sharp cutoff gives a conspicuous stripe that slides in unison.
+Trace the white foam in the drawing. Pick a bend you can recognise. Increase Wet sand and check that bend again. The dark strip spreads inland even though the foam hasn't moved. You can choose how far the damp look extends independently of where the beach meets the sea.
 
-Use the present water level for the intersection and a broader zone or a short history for damp sand. A terrain-distance field can support a band measured along the ground. A camera-depth fade instead measures separation in the current view and can change width as the camera tilts.
+## How steep is the beach?
 
-## One tide, two very different beaches
+Imagine a beach that rises one metre for every ten metres you walk inland. If the water rises ten centimetres, you'd need to walk a whole metre to stay at the water's edge. On a bank that climbs one metre in one metre, you'd move just ten centimetres.
 
-Imagine the tide rising by ten centimeters along a flat beach that gains one meter in height over ten horizontal meters. The boundary travels a full meter inland. On a bank that climbs one meter for every meter across, the same tide advances just ten centimeters. Both results follow from the same water level.
+The same arithmetic applies to a damp band measured by height above the sea. Choose Thin damp edge, then Broad damp sand. Tide offset stays at twelve centimetres. The material uses the height of the ground to decide how much dry sand, wet sand, foam or water to show at each point. Look for places where the dark strip seems wider.
 
-In the diagram, vary Wet sand and observe which part of the coast changes. A band measured by elevation naturally widens over a gentle slope. A band measured by horizontal distance from the water’s edge can keep a constant width instead. Those are different artistic decisions, especially around almost vertical rocks.
+## Send one big wave up the shore
 
-## Leave evidence of the retreat
+Raise Tide offset and then take it back down. Watch the sand the wave just covered. Does any extra dampness stay behind? This example calculates the blend afresh at every setting. Return the water to the same height and you get the same beach.
 
-Send a single wave farther inland than the others. As it falls away, the exposed beach should retain a temporary record of the maximum reach. A local wetness value can rise quickly when submerged and decline more slowly after the water retreats. That delay gives the player a sense of the rhythm of the tide.
-
-Test the material with the reflected sky moving across it. A damp patch often gains a smoother reflection and a darker diffuse response. If both changes extend equally far up a cliff, inspect what the mask actually measures.
+For a wave that leaves a mark, give each patch of sand a wetness value. Let it rise quickly under water and fall slowly in the air. You could use that value to darken the sand and let it reflect the sky more clearly. Now the player can see where the last wave went as well as where the next one is.

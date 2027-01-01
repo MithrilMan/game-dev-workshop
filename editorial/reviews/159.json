@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Uses the scarf control to discuss turning-point speed, delayed motion along the fabric and interference with an attack silhouette.",
+      "reason": "A braking runner and swinging scarf distinguish movement at the attachment from the free end.",
       "version": 1,
-      "fingerprint": "b7ccfc25a6991607354d1ff382264bf90e6fe68789ac84e980a90633743ba018",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4ec35805b1db68ae53a490536984f7f2a6f9752a42fe1807cf32baf16195a88d",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "After braking the gold tip sweeps below the white clasp and then to its right while the runner stays put. The arc makes the delayed motion legible without playback.",
+      "reason": "The tip swings past the fixed clasp after the stride ends. The guide keeps the endpoint path visible.",
       "version": 2,
       "fingerprint": "f8582c68ca4f6a601edae6f49b5975a9ee2ef064f728a1266c29fa61f8567f7a",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The outstretched foot and backward lean oppose the direction of the trailing fabric, which passes ahead of the courier.",
+      "reason": "The running pose separates the clasp from a long free edge.",
       "version": 1,
-      "fingerprint": "0c5a60cfaa0c49338be28802445d6136e9effee7bbf8ceeeca99b6a15f14ce72",
-      "reviewed": "2026-12-27"
+      "fingerprint": "fcb4f64e2be83cca61285cb3bd15709a9f5781396e3e25ef4a3d47f4f653ad16",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Scrubbing the stop moves the scarf tip across the fixed clasp after the body has halted. The drawn arc identifies the sequence as a timing sketch.",
+      "reason": "Time zero puts the load under the moving carrier. The loose trace crosses the guide repeatedly after the stop.",
       "version": 1,
       "fingerprint": "8429f1be2d7ddba94c3b7f95c9c65f45d1e81c460615379455c14d5bd9d7eb11",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Animation Mentor’s follow-through tutorial demonstrates delayed appendage motion, settling and silhouette checks. Blender’s cloth examples offer a simulated counterpart to the keyed poses.",
+      "reason": "Animation Mentor discusses follow-through and Blender illustrates simulated cloth.",
       "version": 1,
-      "fingerprint": "749ae9412d8906dbadd7d2b656e1a2fe5ba4f0b8af90eb3d5be5c0cdedb9b554",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d691d9f537bfc00e0d89a1499cbbf46553b8f77222da319f82e3e117a287e436",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The load starts under the carrier and at default damping is centered again by 1600 ms. At 640 ms the two damping limits leave the load on opposite sides of the stationary guide. The spring permits a changing strap length.",
+      "reason": "A planar spring integrates motion at millisecond steps. A stretchable strap replaces cloth.",
       "version": 2,
       "fingerprint": "aecde82e5069525e58f094c6865f1a3a759c95dc5732dbb126789d06e7dcbcd1",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 1600 ms the carrier has stopped in both images. An oscillating trail and 101 cm offset at minimum damping give way to a centered load and zero offset at maximum.",
+      "reason": "At 1600 ms the loose load remains 101 cm off centre. Maximum damping centres it under the same carrier.",
       "version": 1,
-      "fingerprint": "61ad316a6fa6844ec595d49a8d408a151afea9e0fa168417a3e94ab6cebf6637",
-      "reviewed": "2026-12-29"
+      "fingerprint": "e9e789fc36c733557299db77fbeb9f036b3e555be94c10be2b672ffa32e9b98c",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The stopped carrier and load are identified separately. The damped state reports zero offset from the vertical. Keyboard at 320 and 1440 px · After start 0 ms to 1600 ms, Damping 0% to 100%.",
+      "reason": "Keyboard time and damping, offline phone presets and illustrated fallback checked.",
       "version": 1,
-      "fingerprint": "997efefa53a4c5bd40aeb1adfbfe4db29d9104cc2faf8a14c093867c0f5f474d",
-      "reviewed": "2026-12-30"
+      "fingerprint": "6779f57a6098407832ee8eeadaf4e4faf1b5541c61ed3fa837a58f8b547d1d3f",
+      "reviewed": "2027-01-01"
     }
   }
 }

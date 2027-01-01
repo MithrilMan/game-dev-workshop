@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The live board now removes only the amber contribution to a union. The Effect lab adds exploration history. The artillery example distinguishes relaying a location from a clear shot.",
+      "reason": "A bridge with four common squares motivates the union before separating memory and line of fire.",
       "version": 1,
-      "fingerprint": "51320a781076adf64299e2ff5eaad9cfcd89b74b86ada30bd02a3619371ae012",
-      "reviewed": "2026-12-29"
+      "fingerprint": "6a44ae0432a390f0c0680b5c242360e39bcfbd2726f2d53ca40ee59c9aa3362f",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Coincident scout disks reveal one disk of terrain, the thin overlapping lens gives just under two, and separated scouts give twice the area. The common fill counts the overlap once.",
+      "reason": "The shared area grows from one to two solo areas as the circles separate, counting the lens once.",
       "version": 2,
       "fingerprint": "d4c0bae0c6a7a5830aa667a8b97f0b1386d756363ad2c860aa9f3668f5ad870b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Separating the scouts grows the union until the circles stop overlapping. Removing an observer in the grid view reduces visible cells while the explored total remains.",
+      "reason": "The Effect lab falls from 729 to 364 visible cells at one observer while 955 remain explored.",
       "version": 1,
       "fingerprint": "55ba24cccba753a793d4dffc07e27584ddcf00cad1ff2179ae71fcf92b2e5aa9",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Keesing separates remembered coverage from current sight. OpenRA describes allied visibility contributions and Red Blob covers occlusion. The board explicitly counts cells seen by either scout once.",
+      "reason": "OpenRA describes allied vision. Red Blob covers obstacles and Keesing separates history.",
       "version": 1,
-      "fingerprint": "452c112562d632f2a8fe10a9622125978d3ed17cd1bcaea7a4bbb6b65e663dae",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1916e116b0160d45660033422bd86232928a2b91c3e37869d96fa0d3e514b69d",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Both scouts are identifiable in a pair of overlapping disks. Their combined footprint contrasts clearly with the surrounding fog.",
+      "reason": "Two lit circles expose a patch that has two witnesses.",
       "version": 1,
-      "fingerprint": "f6fbb6732fccc33a0c705b360e432c2cf29c6361c4a79d3614c9336dae7cece7",
-      "reviewed": "2026-12-27"
+      "fingerprint": "be954ed9140d8dc2178875089855c0b17a7979b6906c5d057d279aa4bab6fe96",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At 158 cm range, shifting the amber scout between extremes changes shared coverage from 90 cells to none. At zero range the cyan footprint remains on its own. The union tracks no past visits.",
+      "reason": "Zero amber range leaves 162 cells with no white overlap. This live union keeps no history.",
       "version": 2,
       "fingerprint": "bbf81272e945abf4dab2adefd1022e728b613421b7986b7a400bbef59b8962a7",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -60,17 +60,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At 158 cm range the amber scout crossing the wall cuts shared cells from 104 to three, while total visible cells rise from 193 to 294. The question distinguishes union and overlap.",
+      "reason": "At 158 cm range overlap falls from 104 to three cells across the barrier. Team visibility rises from 193 to 294.",
       "version": 1,
-      "fingerprint": "78fc12bf68b4ef8ac38b0b23172505c35525638a372c5139e7be361212169bd7",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ed5040136973a13dd576bdc23282d7bbbcc050fe2b42961966924b2f6163e8fc",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The across-wall state reports 294 visible cells and three shared cells, distinguishing combined coverage from overlap. Keyboard at 320 and 1440 px · Scout X -230 cm to 230 cm, Scout range 0 cm to 240 cm.",
+      "reason": "The phone retained totals. Keyboard range, secondary lab and offline article and Studio states worked.",
       "version": 1,
-      "fingerprint": "d38519246cdf4b36e63bc10acec188f517afd5e210f1e7d87c5adff90a10ea7e",
-      "reviewed": "2026-12-30"
+      "fingerprint": "39a09d6e0a81e2038c6be9ae1612ce69278a0e4953786708bd6c53e4e73ffeb1",
+      "reviewed": "2027-01-01"
     }
   }
 }

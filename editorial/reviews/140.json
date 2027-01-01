@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A two-meter shelf and three-meter book explain the depth comparison and a tighter cone illustrates how coverage controls effective resolution.",
+      "reason": "The view from the sun leads to a worked six-metre wall comparison and a practical bias tradeoff.",
       "version": 1,
-      "fingerprint": "a6577c65e7f88103b547df033f3b6a78ca12505e8490b664f18863751f60b755",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c6ee78aa188dbf5806c02daed52f4ebf495fd60a9ecc322a672611103b39bcbb",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The rising blocker changes the first hit for B from 6 m to 3 m. The second panel compares that value to the 6 m wall and marks B in shadow while A stays lit.",
+      "reason": "At 52% B still reaches six metres. At 53% the blocker wins at three while A stays lit.",
       "version": 2,
       "fingerprint": "e9d43ce3de12e53c9b990cc601b7b507d8fabb17c9ec42c2fad89b9950486fab",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The small map breaks the roof shadow into coarse steps. Increasing map level refines those steps on the same slab while sun angle moves the footprint.",
+      "reason": "Map level changes detail at fixed angle. The separate roof study shows the shadow moving over a slab.",
       "version": 1,
       "fingerprint": "f38521811456a3cc61cf88d059207a40229ffd8d70ae76bf7811d5628b8477b1",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Read the light-space depth comparison and bias example in LearnOpenGL alongside Epic’s 5.6 shadow resolution discussion. GPU Gems chapter 11 filters the results of several comparisons, which explains why a softened edge can retain depth errors.",
+      "reason": "LearnOpenGL explains light-space comparisons. Epic covers shadow resolution and GPU Gems covers filtering.",
       "version": 1,
-      "fingerprint": "0590e3633d45b4931cb0557b4e6f3a0e1db8ac5518007e815d6a0bf363b86f88",
-      "reviewed": "2026-12-30"
+      "fingerprint": "966f9ff78f187160b5c3fc107137fadb22267b4b1cb48c8ccfe9859fb9c058c0",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The oblique shadow has conspicuous square steps against the paving. The caption attributes it to the low sun, independently of the local lamp.",
+      "reason": "The paving behind the post is a concrete hidden region.",
       "version": 1,
-      "fingerprint": "bc4322dce7f160d58e1c7ab05afe3a4e5cc084955129ed05e3455859bd62603a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "cef93b6551829edd68389b72dc7bdd861ffe7e6a75436580239f8c8714d10bf5",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "The sun view showed large square texels at 64 by 64 and finer silhouettes at 2048 by 2048. Rotating the sun turned the map. The scene showed stair steps along the shadow across the plinth. Light map estimates depth through comparisons at texel centers.",
+      "reason": "The depth estimate from the sun uses bright for near. Isolate instead marks lost direct light on the plinth.",
       "version": 2,
       "fingerprint": "97b1cbef739b878097537bcd6787627ec8cca689a9cbdbc2aa568dec3e68a93b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At a fixed sun angle of 42°, the blocky merged shadow to the left of the base resolves into distinct leaf silhouettes. The map changes from 64 to 2048 across at zero filter radius.",
+      "reason": "With sun at 42° and radius zero the fine map resolves leaf shadows that merge into steps at level six.",
       "version": 1,
-      "fingerprint": "c68729cc2816277b885bc0b75ddb5d9d18558aa3cc4785a428f8120957a20a23",
-      "reviewed": "2026-12-29"
+      "fingerprint": "46923e40a37b257d23cc4a2c2cd51d3001f5d65e4d005b17fccd12602dca4840",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The map size control reports the actual resolution. The fixed sun and zero filter isolate the change in leaf shadow detail. Keyboard at 320 and 1440 px · Sun azimuth -125° to 125°, Map level 64 × 64 to 2048 × 2048, Filter radius 0 texels to 8 texels.",
+      "reason": "Light map, phone controls, keyboard split, offline settings and no-WebGL explanation checked.",
       "version": 1,
-      "fingerprint": "4a5671a660d6a96dd3300d80aebbad0a74bd6f1848b2827ed3dc726aac7b66c6",
-      "reviewed": "2026-12-30"
+      "fingerprint": "8357765b6735bdcaf4fd726b93b04b5c46c3b229b80fbc72d4e53b6670d1228a",
+      "reviewed": "2027-01-01"
     }
   }
 }

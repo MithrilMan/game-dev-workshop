@@ -1,17 +1,17 @@
-## Give the spell a halo and spare the subtitles
+## Decide who gets to glow
 
-A night scene may contain bright windows, a white interface and one magical rune. If only the rune should glow, render or identify its contribution separately. Blur that selected image at several scales and add the resulting halo back to the scene.
+A simple bloom effect takes the brightest parts of an image and spreads some of their light to neighbouring pixels. That works until a pale wall in sunshine is brighter than the magic you're trying to show.
 
-Selection controls which pixels produce the glow. It does not automatically control where the blurred result lands. A wall in front of the rune can acquire an unwanted bright fringe, and a late interface layer can cover part of the halo. Check occlusion and composition order together.
+Raise Halo strength in the drawing. Watch the white lamp first. Its edge stays sharp even as the coloured crystal lights up the space around it. We can make that happen by preparing a separate picture with the crystal against black. Blur that picture and add the result to the original.
 
-## Which pixels are allowed to contribute?
+## Two decisions before the blur
 
-Compare the crystal and the white lamp in the illustration. Raise Halo strength while watching the outer edge of the lamp. The crystal gains a broad glow while the lamp stays sharp. An ordinary brightness threshold might have admitted the lamp before the colored crystal, simply because the lamp’s pixels are brighter.
+Choose All selected. In Isolate you're looking at the picture that will feed the blur. Find the sword and cloth. Where did the bright stone and sky go?
 
-A selection mask can multiply the luminous image before the blur. Dark values remove potential contributors. Bright values let them feed the spread. Applying the same tight mask after the blur would trim the halo back to the crystal silhouette and lose the surrounding air that makes it look luminous.
+Choose Brightest only. The selection is the same. Threshold now asks which parts of those objects are bright enough to keep. A reflection on a metal edge can qualify even if the sword makes no light of its own.
 
-## A glow around a hidden object
+Return to Scene and vary Spread. The source stays in place while the halo reaches farther out. Gain changes how strongly we add it back. If we cut the result back to the exact shape of the sword after blurring, we'd lose the air around it that makes the glow so easy to see.
 
-Slide the crystal behind a stone pillar in a test room. With only a sliver exposed, that sliver can still contribute a halo that spills over the projected edge of the stone. Hide the crystal completely and its visible contribution should vanish if the aim is ordinary camera bloom.
+## Hide the jewel
 
-If the full glow remains, inspect how the selected objects were drawn. A separate layer may contain the whole crystal because it never saw the pillar’s depth. Compare that layer with the visible scene before changing the blur radius. The right radius applied to the wrong input still gives the secret away.
+Slide a pillar in front of the jewel in your level. An exposed sliver can still produce a glow that overlaps the stone. Hide the last sliver and the source should disappear. This example compares the selected objects' depths with the scene first. If your secret treasure glows through a solid wall, inspect that source picture before spending another hour adjusting the blur.

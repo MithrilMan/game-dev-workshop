@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Fabric folds and the studio pair distinguish a grazing response from a painted stripe or emissive rim. The chair example identifies missing fiber geometry.",
+      "reason": "The pile of a purple swatch explains why a pink fringe can move while the dye stays uniform.",
       "version": 1,
-      "fingerprint": "c5c8dadb184417a1f00b2c64379bc56315e3ad97c38dbdde6b328482e283a513",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8ff2aa5ee43824d1725c6f3c242cf5ee14d09c7c4753f247f4ede2e6b5d63c92",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The folds retain their alternating broad dark faces. Pink light strengthens in a narrow strip at each turn, so the response is localized to grazing regions.",
+      "reason": "The turns catch pink at full sheen while broad bands remain dark. Zero restores plain folds.",
       "version": 2,
       "fingerprint": "4e5845209da3bcd44d89ec9fc5f0431dfd3fd34944a46dd226981817a5643c85",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Bright fuzzy strips of lilac follow the rolling crests of the velvet and fade into the dark troughs at phone size.",
+      "reason": "Light follows the ridges of the purple cloth.",
       "version": 1,
-      "fingerprint": "ac5734f955329071f4474d3bb4b10518a490298c603d8e9d0670a9eeda50da03",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d5c4f0095092868648ccc10372e9c66a3ae3898c9a6145d472d116d4214eabe3",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The sheen slider restores the uncoated appearance at zero. Changing light angle makes the extra pink response easiest to spot along the neck.",
+      "reason": "Backlighting strengthens the pink shoulder. The light endpoints meet after a full turn.",
       "version": 1,
       "fingerprint": "baf3ee3c9fb1249e339b2550ba323956f9f588d9b0fdc744a739e31287ea9556",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender's Sheen section describes small surface fibers and grazing reflection. Filament separates sheen color and roughness, supporting the fabric comparison.",
+      "reason": "Blender relates sheen to fibres and Filament describes its material response.",
       "version": 1,
-      "fingerprint": "2b9e3fd3c583ad0b5ef2eb6fe4a8e6817e5ad022fcb857a790e01574d2fa6422",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d6e13eac0aa6e1ce5e7369dd123aa3d244e2458fc89abfe88f0df5ab39528b88",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The right shoulder and base pick up soft pink grazing light as sheen rises. The bare purple reference stays darker, especially under backlight. No fiber geometry is added.",
+      "reason": "The paired materials share the lamp. The smooth silhouette stays geometric even under strong sheen.",
       "version": 2,
       "fingerprint": "a10603ed84326d10144d5ab915fff069aa6ca256a4d3f6f3125d1cc02b087c08",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Soft pink light appears at the shoulder and lower flare of the right pawn. No fibers extend beyond the silhouette.",
+      "reason": "At −50° raising sheen brightens the right neck and rim without changing the purple reference.",
       "version": 1,
-      "fingerprint": "5a81a1115c7308cec1719141698483f42d4399584099a9b17d513f9cd9b08f8e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "9d46079f266a9319dcae1c4193d8b41ca6b1b0d1b7b91190e8d6ebb1d8c433e2",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The shoulder and flare gain a grazing response without strands changing the outline. The lamp remained at −50°. Keyboard at 320 and 1440 px · Sheen 0% to 100%, Light angle -180° to 180°.",
+      "reason": "Both samples and sliders fit on phone. Keyboard surface settings survived offline and WebGL loss left the fold drawing.",
       "version": 1,
-      "fingerprint": "44c09a7418ab644c4a8684c931ebb342faeb91fef6640499e2237f318167a7ab",
-      "reviewed": "2026-12-30"
+      "fingerprint": "4c678495cd79ab6bb04fac38dce7dff61ef691b64f979ed140279fe4db735db6",
+      "reviewed": "2027-01-01"
     }
   }
 }

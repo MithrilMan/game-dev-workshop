@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A fixed head scale isolates shoulder shape. The uniform exercise separates role from faction and tests the cue through motion.",
+      "reason": "A gate and two winter uniforms let the reader judge large masses and repeated smaller details separately.",
       "version": 1,
-      "fingerprint": "ff9a1b0f047f79e10cc28f751a6c7d58587f85c510e391db7774bd9143094cba",
-      "reviewed": "2026-12-27"
+      "fingerprint": "68694258dd26a6dd5109fca2b6482f24f64b97b30a8846fb6f4f5fcd9f5d6095",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "With matching violet uniforms and the same helmet height, the broadened block and the narrow triangular torso still suggest different roles. At zero their bodies look alike.",
+      "reason": "At matched height the shared block changes into a wider guard beside a tapered scout.",
       "version": 2,
       "fingerprint": "11fb46fbe15efe7242953ffa14e1ab44a696230bad7897754bc6fd8f9c0f836a",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The guardian's blocky torso, the merchant's low circular mass and the rogue's tall triangle read as separate shapes before any equipment detail at 320 px.",
+      "reason": "The three differently proportioned travellers give a lineup to compare.",
       "version": 1,
-      "fingerprint": "32156787be7286b4426fadac9798a90c8ca751201bad5b85b2cbd8ed92fd7aad",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4ddc5c65424443fcd4c982fe68a9dd2869cd9b4661c9e460cfbe0a446f0093af",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "The newly shared Riot reference still supports the distinction between bulk, equipment and expected play style in its silhouette section. Its addition to the ribbon lesson did not change the text or direction here.",
+      "reason": "Riot discusses readable roles and Valve addresses silhouette design. These are contextual judgements.",
       "version": 1,
-      "fingerprint": "40efb27711429451df8c8f064dd6ed16f675eaf158ef34d4ef4e588eb27e610c",
-      "reviewed": "2026-12-30"
+      "fingerprint": "a55d1a1bade6738b4f791e64286e1cb4f187da11ea513cdd630eb6fd5a261cd2",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The contrast slider lets the reader judge apparent speed as one torso tapers and the other broadens. Both characters remain still at the same height throughout the comparison.",
+      "reason": "Head size changes both helmets while the shoulder contrast survives. Zero contrast restores matching bodies.",
       "version": 1,
       "fingerprint": "85ef0f8f47243bddd8136c89ed25a33436c88dcb0067cd65ac779a32df1bc26e",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At zero contrast the explorers share the same shoulder span, crest and paint. Full contrast broadens the guard and narrows the scout while head size scales both helmets together. Their roles are a design interpretation.",
+      "reason": "A static pair changes proportions. No actual speed or gameplay role is inferred by the renderer.",
       "version": 2,
       "fingerprint": "a05f22b37a99a7b7c42d6a012aca2c63b47067de022f593092808ce8f26622d5",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At equal head scale the second pair separates into wide flat shoulder plates and tapered narrow shoulders. The unchanged chest badge provides a reference.",
+      "reason": "With head size 40 both explorers begin alike, then shoulder plates widen on one and narrow on the other.",
       "version": 1,
-      "fingerprint": "c941805c8d0cc3284997d69044d8321cf948241d3125ec6b46001fb81c51f1a7",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ddda9092520ccb0e1983dcc17f8110aa8807bdd40d79e93361ff17311e775826",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Matching builds gave way to a broad guard and tapered scout. The head reference makes their shoulder proportions comparable. Keyboard at 320 and 1440 px · Shape contrast 0% to 100%, Head size 0% to 100%.",
+      "reason": "Phone pair and keyboard settings survived offline Studio and article reload. The flat figures remain without WebGL.",
       "version": 1,
-      "fingerprint": "8d58acfa5978c6c5ab8f6a92c11a5b3dc746fc0f989d6ea0add6478302882030",
-      "reviewed": "2026-12-30"
+      "fingerprint": "9f01e5b22aac86319e5444dfb64684eb07d087fde9b814b06bde04fd1048b835",
+      "reviewed": "2027-01-01"
     }
   }
 }

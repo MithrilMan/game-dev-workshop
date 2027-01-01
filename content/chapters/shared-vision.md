@@ -1,17 +1,17 @@
-## Two scouts see one bridge
+## Two pairs of eyes
 
-Each scout contributes a region of current visibility. A team can see the union of those regions. If both scouts cover a bridge and one leaves, the bridge should stay visible until the second observer also loses sight of it.
+Imagine each scout can see ten squares of ground. They can both see the same four squares of a bridge. How much ground can the whole team see? The first scout contributes ten squares. The second adds only six new ones. The team sees sixteen.
 
-Clearing every cell formerly covered by the departing scout would incorrectly erase the overlap. Rebuilding the union or counting current observers per cell preserves the contribution. Explored terrain can live in a separate history, allowing a game to withdraw an ally’s live vision without erasing everything already learned.
+Move Ally distance in the drawing. Watch the overlap shrink. Two scouts standing shoulder to shoulder give you plenty of witnesses but very little extra ground. The combined area, counting each spot only once, is called the union.
 
-## Predict the size of the combined view
+## Put a wall between them
 
-Suppose two scouts can each see ten cells. Four of those cells are visible to both. The first scout contributes ten cells and the second adds six new ones, giving the team sixteen. Taking the second scout away should remove six. The four shared cells still have a witness.
+Choose Same side. Cyan and amber mark squares visible to just one scout. The white squares have two witnesses. Switch to Across the wall. The ranges haven't changed. Which parts of the map can now be seen by just one player?
 
-Move Ally distance in the diagram. Compare the extra area the second circle contributes at close range with what it contributes when the two observers spread out. The circles illustrate open ground. On the live board a single wall can separate two nearby scouts. Watch the white overlap as the amber scout crosses it. Set Scout range to zero. Formerly shared cells stay visible in cyan, while amber-only cells go dark. This board stores current vision only.
+Bring the scouts together again and take Scout range down to zero. That's the amber scout's contribution going away. The white overlap should become cyan. If we simply erased everything the amber scout used to see, we'd lose ground the first scout is still watching. A game can keep a count of the observers for each square or rebuild the combined view each time.
 
-## Spotting for an ally
+## What should the map remember?
 
-Open the Effect lab to add exploration memory. Set Observers to two and reduce Sight range until you can distinguish the patches around the two scouts. Move the first scout alongside the second. Before returning to one observer, predict which parts of the map will stay bright. Check the visible and explored totals separately. Then send the first scout back across the wall and repeat.
+This board only shows current sight. Open the Effect lab and reduce Observers from two to one. Compare the visible and explored totals. You can remember the bend in the road after your teammate leaves without knowing whether the enemy is still there.
 
-A team may use this information to aim artillery over an obstacle. A rifleman looking at the same shared marker might still have no clear shot. Relaying the target’s position changes what a teammate knows. The path a projectile must travel remains a separate question.
+For a strategy game I'd keep the bridge on the map, remove the live enemy marker when the last witness leaves, and test the path of any shot separately. A wall can stop a bullet even when both players know exactly where the target is.

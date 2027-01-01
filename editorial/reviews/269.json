@@ -4,52 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The worked four-neighbor example predicts an additive correction on one side and subtraction on the other. The live clamp suppresses that signal before the image comparison tests overshoot.",
+      "reason": "An engraved blade introduces a numerical four-neighbour correction and a visible overshoot.",
       "version": 1,
-      "fingerprint": "8bb038feef6cf20f6bd13e5bd184020ffc473bfd52ed6b02fb05a4640113d47b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "4b84d039e4ffc85bf316848077937dd3532794068479232bd54f061ca5689770",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The strongest setting emphasizes fine borders on the blocks and the base. The method describes an image operation on the rendered view.",
+      "reason": "The separate image lab restores the original with its divider. At 200% fine guard borders look harsher than at zero.",
       "version": 1,
-      "fingerprint": "645cfecc71e7797574b5263d3d6df1c720374c4476a014c295bb1b8e52cd4b18",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4997abc0902ca98450a303b03951137fd5c30f448f64938b8c511acee41ef87a",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "AMD’s CAS guide distinguishes sharpening alone from optional upsampling. Epic’s TSR guide supplies reconstruction context. The worked calculation describes the study’s separate unsharp mask.",
+      "reason": "AMD distinguishes sharpening from upsampling and Epic covers temporal reconstruction. The exercise uses its own four-tap mask.",
       "version": 1,
-      "fingerprint": "133d1d1a0d976ab116a046432d0fb12a17469d2e946ae2b938508b58ab61e0d2",
-      "reviewed": "2026-12-29"
+      "fingerprint": "914b814a00394806f762f0f7b4dd63c05f8798996946868cc20534ffcd070d78",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The gradual switch from soft to crisp engraving gives a specific detail to follow and the caption limits what sharpening can recover. Checked at 320 px on the ImageGen study.",
+      "reason": "Engraved curls give a bright boundary to inspect for added fringes.",
       "version": 1,
-      "fingerprint": "d0e116f6a55fb23d1be84c8ac687493b7b68c9121d72017efd7adf9c61d9ed6d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a1d8e61c58ac1dab1292e6b7b5ee22532f3c604fa6c66f91877c4eae64d66fb8",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "At six pixels and high gain the correction showed opposed stripes along the blade and colored fringes on the guard. The split view showed exaggerated edges. Zero clamp flattened the isolated correction to gray even at maximum gain.",
+      "reason": "The signed Isolate image distinguishes added and removed light, with colour fringes at large corrections.",
       "version": 2,
       "fingerprint": "d4c110153958db83fc781d637c6fa47c8b33a5b188cc935faaecee19a8d07ae1",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At gain three and fixed radius, zero clamp produces uniform gray. Opening the clamp reveals opposing light and dark bands along the blade and colored fringes on the guard.",
+      "reason": "At radius five and gain three zero clamp makes a uniform grey residual. Half clamp reveals opposite strokes by the blade.",
       "version": 1,
-      "fingerprint": "6842f9cbe29462aa0ec3d6e5eaf203947b5400f6cce3f7979b2b644506629b83",
-      "reviewed": "2026-12-29"
+      "fingerprint": "213dc2c11827767c835afc02f8bf27854ff8ead487edcd891e059295f7658f56",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The zero and 0.5 clamp settings share radius and gain. The residual description distinguishes edge strips from the flat gray field. Keyboard at 320 and 1440 px · Radius 1 px to 6 px, Gain 0× to 5×, Clamp 0 to 1.",
+      "reason": "I read all four numbers at phone width, used keyboard gain and enlargement, restored settings offline and checked the fallback.",
       "version": 1,
-      "fingerprint": "6ddee148f07817eef59093619eae34fe685f15e28c87d075b68ab928f7eede66",
-      "reviewed": "2026-12-30"
+      "fingerprint": "20b30a05356d8743fa0b4c033ba3f359733ee5623a841a7178eb1f2695fcd639",
+      "reviewed": "2027-01-01"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "At 100% the two edge columns read 60 and 180 while flat areas stay 80 and 160. Zero removes both stripes and 200% reaches 40 and 200.",
+      "version": 2,
+      "fingerprint": "7045389594b0558fef6237d343a04e60ae39546bc3edf87733b1a5f321daf74f",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The sword and coins exercise traces dilation and subtraction through the hilt. Adjacent keys demonstrate why a shared mask loses internal borders.",
+      "reason": "Selecting a sword on a cluttered table introduces mask expansion and the consequences of ignoring a book in front.",
       "version": 1,
-      "fingerprint": "6fc3542189247244f1999da827b36fc9e17bd69499ffff052512539497f1e5ef",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d2e22d05ce91df84a1b0965f867a5a54be3740cfd5ddfa224a02777d272c684b",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "A contour fits every gem in the reference. The filtered pass retains a single gold contour on the selected silhouette, leaving the other gem colors untouched.",
+      "reason": "At 24/25 and 74/75 the gold border switches gems. The all-gem reference never changes.",
       "version": 2,
       "fingerprint": "d482be0fb52fdf9e3f6c9f8601aaca302a86689ece2817e632f9f5cdeeac9086",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "An unbroken yellow line follows the sword tip, guard and pommel while the scroll, coins and bottles have no such edge. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "reason": "The sword alone has a gold boundary despite other reflective items nearby.",
       "version": 1,
-      "fingerprint": "7353bf089abb05d6e1f95829f98d9ab0f288e78016c66d060853aa3d7f516728",
-      "reviewed": "2026-12-27"
+      "fingerprint": "27cf17e364992e4254a9e6964471df6bd44fa092130e1cca16057872b3a76acb",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL’s Object Outlining example and Epic’s Custom Depth Stencil section address selected silhouettes and occluded objects. Xbox’s visual contrast guideline adds the readability criterion.",
+      "reason": "Epic and LearnOpenGL demonstrate chosen silhouettes. Xbox covers readable cues.",
       "version": 1,
-      "fingerprint": "3a4273bf840a20d2e586a23df28139a09e231473c179cca0b9561870b3c28aa4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c6afdf1600f2d3c1bae9ab663a44196d6b9d21eabaf1279e9e6a061dcbddde28",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving between gems switches the contour in discrete steps. The other panel continues outlining every object so a change of selection is easy to isolate.",
+      "reason": "Intensity removes the border independently of selection. The warm setting changes its colour on the same cloth.",
       "version": 1,
       "fingerprint": "250bfb15cc2e04cfc12e25a5139ce7172bfd27864660fe37eb3f4a89d70c3993",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "Expanding the ring from 1 to 14 pixels bridges the gaps between the pennants while the surrounding masonry stays unmarked. Zero intensity erases the line without erasing the selected depth. Orbit moves the contours on the cloth.",
+      "reason": "The same private depth shape survives both widths. The ring searches the selected image without testing the walls.",
       "version": 2,
       "fingerprint": "077f5b38f6320a1484226320d86ab1fce6fbb14562b60ffcccdf7b5dfbe36792",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -60,17 +60,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At 14 px the cyan line bridges gaps between cloth tails still separate at 1 px. The nearby walls receive no outline. Screen expansion explains the apparent join.",
+      "reason": "Increasing line width from one to fourteen pixels closes the pennant gaps while masonry stays unmarked.",
       "version": 1,
-      "fingerprint": "bd91d2b97a700394399b46b18eaf7d18803a544b533d2fed201d651e1cac2e99",
-      "reviewed": "2026-12-29"
+      "fingerprint": "36ad4699ccb409f5cf468ac5564216eff087799f6cb16e95a209e93e3bb42a4c",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "With intensity unchanged the 14-pixel ring bridges pennant gaps while masonry remains unselected, as explained beside the controls. Keyboard at 320 and 1440 px · Line width 1 px to 14 px, Intensity 0× to 3×, Cool to warm 0 to 1.",
+      "reason": "Phone, offline settings, camera, keyboard divider and no-WebGL gem selector checked.",
       "version": 1,
-      "fingerprint": "654de94f722778e7362a23baff8cb543fcc1eae74ea277c94cc83426d1c1e2a5",
-      "reviewed": "2026-12-30"
+      "fingerprint": "0b1fdcc140db7101789617ab6ef7c2cdbb1affba87fcf3d8b5cc1fa4757d8473",
+      "reviewed": "2027-01-01"
     }
   }
 }

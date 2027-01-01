@@ -738,6 +738,36 @@ export const rendering: Plates = {
     (p) => (0.75 * p).toFixed(2) + ' px',
   ),
   268: frameBudget,
+  269: pic(
+    'One edge before sharpening',
+    'The same edge after sharpening',
+    'The left half starts at 80 and the right at 160. Only the two columns touching the edge have a neighbour on the other side. Turn up the gain and compare each narrow stripe with the flat area beside it.',
+    (after, p) => {
+      // Three neighbours match the centre. The fourth differs by 80 grey levels.
+      const correction = after ? Math.round(40 * p) : 0
+      const levels = [80, 80 - correction, 160 + correction, 160]
+      const cuts = [10, 98, 120, 142, 230]
+      return (
+        text(120, 18, 'Brightness from 0 to 255', W, 12) +
+        levels.map((grey, i) => {
+          const x = (cuts[i] + cuts[i + 1]) / 2
+          const label = [54, 95, 145, 186][i]
+          const ink = i === 1 ? C : i === 2 ? O : W
+          return (
+            '<g shape-rendering="crispEdges">' +
+            rect(cuts[i], 26, cuts[i + 1] - cuts[i], 47, 'rgb(' + grey + ' ' + grey + ' ' + grey + ')', 0) +
+            '</g>' +
+            line(x, 76, label, 87, ink, 1.5) +
+            text(label, 101, String(grey), ink, 14)
+          )
+        }).join('') +
+        text(120, 125, correction ? 'Edge change  −' + correction + '  /  +' + correction : 'Flat on both sides', W, 12)
+      )
+    },
+    'Gain',
+    (p) => Math.round(p * 200) + '%',
+    50,
+  ),
   270: pic(
     'Base texture',
     'Mip chain',

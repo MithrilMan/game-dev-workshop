@@ -1,17 +1,17 @@
-## Reading a character before it moves
+## Use a head as a ruler
 
-Imagine a small healer in a heavy cloak. Round the hood, echo the curve in the sleeves and hang a circular flask from the belt. The repetition makes those three objects feel like parts of one design. Give the same healer a single sharp, oversized syringe and its point suddenly has a job. It asks for attention.
+Look at the guardian and scout in the drawing. Bring the two bodies as close to a match as you can. Now separate their shapes. How many heads wide is each character across the shoulders? Follow the sides of each coat down to the ground. Which one would you rather try to push over?
 
-Context gives the shape meaning. A triangle could suggest a dangerous spike or the direction of a friendly arrow. Put the healer beside two enemies at gameplay size. Look for an unmistakable difference in the largest masses before polishing the props.
+Your answer is an impression. The drawing hasn't told you how heavy either character is. The artist has arranged a few large shapes to invite a guess.
 
-## Separate a job from a faction
+## Repeat a shape where it helps
 
-Look at the guardian and scout in the diagram. Their heads give you a common ruler. Measure how many head widths fit across each pair of shoulders, then follow the lines from the shoulders down to the ground. Which figure looks harder to push over? The impression comes partly from where the design appears to carry its weight.
+Choose Matching builds, then Guard and scout. Leave Head size alone at first. Notice how the square plates carry the width out to the sides on one figure while the other narrows towards the waist. Change the size of both helmets. Which differences still come through?
 
-Now give both characters the same job. Draw a pair of rival guardians who each need to look capable of holding a gate. Keep their broad bases. Give one a curved shoulder plate and round shield bosses, the other a square collar and stepped trim. The common mass can communicate role while the smaller shapes communicate allegiance.
+Imagine two rival guards who both need to look capable of holding the gate. You could keep the broad build for both. Give one a round shield, a curved collar and circular buckles. Give the other a square shield, stepped shoulders and rectangular clasps. The build gives them something in common. Repeating smaller shapes gives each side a family resemblance.
 
-## A costume change is a useful stress test
+## Give everyone a winter coat
 
-Imagine a winter uniform that hides both collars and shoulder plates under fur. Which distinctions survive? A repeated motif can migrate onto a buckle or the hem of a cloak. A change to the dominant mass has greater consequences. If a heavy fur coat makes the scout look like the guardian, a split tapering hem can restore the sense of speed.
+A heavy fur coat could hide every buckle and turn your scout into another block. Try splitting the hem so the taper shows when the legs move. Look again from the distance at which a player makes the decision to run or fight.
 
-Try each design in a running pose. The silhouette changes between steps, but the angular or rounded rhythm should still feel intentional. That continuity helps players learn a visual language across costumes and actions.
+Then show someone the gate without the role names and ask who they think will get there first. Their reasons may tell you more than the answer. They might have been looking at the boots all along.

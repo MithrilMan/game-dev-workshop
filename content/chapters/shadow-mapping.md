@@ -1,17 +1,17 @@
-## See the scene from the lamp
+## Make a picture of distances
 
-Render the nearest distance seen from a light. When shading a point on the ground, locate its position in that image and compare distances. If a crate was nearer to the lamp along the same direction, the ground point lies behind it and should miss the direct light.
+Imagine a lamp facing a wall. Instead of recording colours, take a picture from the lamp where every pixel records how far away the first surface is. That's a shadow map.
 
-Finite resolution makes the same sloping surface sometimes appear to block itself. A small comparison offset can reduce the resulting stripes. Increase it too far and the crate’s shadow appears detached. Inspect both a shallow ramp and the base of a vertical post when tuning it.
+Follow the two lines to A and B in the drawing. The wall is six metres away on each one. Raise the blocker until the distance stored for B changes. Does anything about the wall itself need to move?
 
-## A shadow map stores a question for later
+## Compare two distances
 
-Imagine looking down a narrow beam from a spotlight. A shelf lies two meters away and a book on the floor lies three meters away along the same line. The light sees the shelf first. The stored distance for this direction is therefore two meters. Comparing the book’s distance with that record explains why it cannot receive direct light from this direction.
+When the game draws the wall from your seat, it can find where B would fall in the lamp's picture. B is six metres from the lamp, but the map says something got there first, at three metres. B misses the direct light. A still receives it. A distance measured from your seat wouldn't answer the question.
 
-Follow the two receivers in the drawing. Each needs its own position in the light’s view. Getting the comparison right requires matching depth conventions. A distance measured from the player’s eye has no useful ordering against the depth recorded from the spotlight.
+Choose Coarse map in the temple. Look at the shadows on the tiles just left of the dial. Switch to Fine map. The sun stays in place. The number of samples across its picture rises from 64 to 2,048. Try Light map and move Map level yourself. Bright areas in this view represent surfaces nearer the light.
 
-## Find out where to spend resolution
+## When the dial looks striped
 
-Aim the same map at an entire warehouse and then tighten the light cone around a single workbench. Each texel now covers a smaller area of the bench. A thin tool can gain a detailed shadow without changing how many texels the map stores.
+A single square in the map can cover several points on sloping stone. Their distances differ a little, so one part of the stone can appear to block another. A small allowance in the comparison, called a bias, can hide those false shadows. Too much and a real shadow can pull away from the foot of the sword.
 
-Try moving the tool slowly across the workbench. If the shadow advances in visible steps, look at the spacing of samples projected onto that surface. A softer filter can disguise some of the steps, while changing the light’s coverage changes how much detail was recorded in the first place.
+If you need to read the time from the tip, check how much of the map is actually spent on the dial. The same number of samples covers it in much finer detail when the light's view includes less empty courtyard.

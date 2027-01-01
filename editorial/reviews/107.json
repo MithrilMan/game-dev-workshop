@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The numerical beach slopes explain variable band width and a receding wave demonstrates why a separate wetness history matters.",
+      "reason": "The contrasting beach gradients explain why the same rise covers different distances inland.",
       "version": 1,
-      "fingerprint": "d6b8f7d640974038995b98d755cd8aff5f3376ae8beec85e10e0a621d67f1608",
-      "reviewed": "2026-12-27"
+      "fingerprint": "536a5531a696261e8649b447779ce0760c986004c020fce5ec47e603a6b53e00",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "White flecks trace the same curved shore in both panels. The dark sand band widens only inland and grades back into the original dry color without shifting the coastline.",
+      "reason": "The dark strip widens inland along a stationary white curve.",
       "version": 2,
       "fingerprint": "a0201e9478e22e1d942161ddbd2286ffb30c7498f44d2edad0060addbf423af8",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Dry sand, the darker curved strip, white foam and turquoise water read as separate zones on the narrow image.",
+      "reason": "The foam line and the dark sand can be traced separately.",
       "version": 1,
-      "fingerprint": "268dcce824945515f7e72a5b89d9c541a5e2951c9328f034698b48daa9e621a9",
-      "reviewed": "2026-12-27"
+      "fingerprint": "46d15000e3de590e593b9488e8a445011152d7322131881b6c87581d5120f04e",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing the wet band extends the dark gradient landward. The fixed waterline makes this a surface blend and provides a stable origin for comparing widths.",
+      "reason": "Tide shifts the entire bend. Wet band changes the dark margin at the same tide.",
       "version": 1,
       "fingerprint": "87ddd2d80b826ff3020e67df4f566f68396eee973d1ce29d2647de39d209e321",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Cyanilux compares depth-based shoreline effects and coastline-specific shading, including object intersections. Epic’s Landscape Materials covers layer weights used to blend adjacent surfaces.",
+      "reason": "Cyanilux compares shoreline approaches. Epic covers weighted material layers.",
       "version": 1,
-      "fingerprint": "5e0c9820a279ca2cad99a729895c9b62a8458ae4ade6da3c7e91d07733bdd67a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "20409993da987e38d538d83947883c4ac06e08fd7e5866a5b29ed9b740e17bd6",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Tide moved the irregular foam edge across the beach. At either tide extreme, widening the wet band darkened more sand without relocating that edge. The instantaneous height blend cannot leave a drying trail.",
+      "reason": "The beach shader reads instantaneous height and leaves no previous wave behind.",
       "version": 2,
       "fingerprint": "6840813a194843b22caf41c83fdf9a83d373c81fe63dbeda6b994f63266e5f63",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At the same tide offset, widening the band from 3 to 95 cm darkened more sand beside the unchanged irregular foam edge. The exercise separates current height from wetness history.",
+      "reason": "With tide at 12 cm the damp margin expands from 3 to 95 cm at a fixed bend of foam.",
       "version": 1,
-      "fingerprint": "0218a7dd3174d81e26b13eaee4b78741431816c36e61be557658ba9bc3997ca1",
-      "reviewed": "2026-12-29"
+      "fingerprint": "2d8dbf89d394ee381b35052dd425da18089b47b6c288517e1d23cc620e7371c3",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The damp strip widened to 95 cm without changing tide offset. The note distinguishes the fixed waterline from wet sand. Keyboard at 320 and 1440 px · Tide offset -110 cm to 110 cm, Wet band 3 cm to 95 cm.",
+      "reason": "Phone coastline, keyboard sweep, offline restoration and fallback diagram checked.",
       "version": 1,
-      "fingerprint": "73a2527a959474e658ed057ebc1ed98ab30ebc8250616fb92866ac9d1af14005",
-      "reviewed": "2026-12-30"
+      "fingerprint": "4feb15eec57ae2ebc7aedf16b1c3034947edc6ea438583adaaecb2be0e621730",
+      "reviewed": "2027-01-01"
     }
   }
 }

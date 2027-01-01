@@ -1,17 +1,17 @@
-## The cloak tells you when the hero stopped
+## Keep your eye on the clasp
 
-A character brakes suddenly. The torso stops first while the lower edge of the cloak continues forward, swings back and settles. That lag communicates inertia and gives a sense of the fabric’s weight without changing the timing of the primary action.
+The runner has stopped, so the clasp has stopped too. The loose end was moving a moment ago and nothing has brought it to rest yet. It carries on until the cloth pulls it back. Animators call this continuation of movement follow-through.
 
-Try the same stop with a heavy pendant and a loose ribbon. Their delay, range and settling time should differ. Excessive secondary motion can obscure an attack cue. Watch the whole silhouette at gameplay size before tuning a small oscillation in close-up.
+Move through the drawing slowly. Find the pose where the tip is about to change direction. How much does the runner need to move to make that turn happen?
 
-## Draw the scarf’s path through a stop
+## Try the same stop twice
 
-Move Follow-through while watching the neck and the scarf tip separately. The attachment point has already stopped. The loose end can still travel past the body. Pick the moment when that tip reaches its farthest point. Its direction is about to reverse even though the body has no reason to move again.
+The experiment strips the scarf down to a load hanging from a moving carrier. The carrier stops at 450 milliseconds. Scrub After start past that point and watch how the load crosses the dotted line below the attachment. The pull towards the line slows the load on its way out and speeds it up on the way back.
 
-The drawing shows selected shapes along that journey. Playing them at a constant speed would miss much of the effect. The tip should slow as it approaches the turn and gather speed as it returns. A spring-like model can provide this pattern, or an animator can choose the spacing by hand.
+Choose Loose swing and Damped swing. You're looking at the same instant, well after the stop. Read the small trail from bottom to top. How many times does it change sides? Damping takes energy out of the swing. With enough of it the load settles quickly.
 
-## Which part should settle first?
+## Give the runner a sword
 
-A long scarf has many possible bends. The fold close to the clasp can settle while the tip is still finding its way back. Giving neighboring portions slightly different timing can turn a rigid swinging bar into a traveling wave along the fabric.
+The model uses a spring that can stretch. A real scarf can also bend in many places. A fold near the clasp might already be still while the last few centimetres are turning round. You can draw those delays by hand or simulate the fabric.
 
-Try the stop before a fast attack. If the scarf crosses the silhouette of the sword just as the blade changes direction, the extra motion has made the important action less clear. Adjust the swing, the timing or the pose so the scarf reinforces the turn and leaves the contact readable.
+Now imagine the runner attacking immediately after braking. Watch the silhouette at game size. If the scarf sweeps across the sword just as it rises, try shortening the swing or having the cloth settle sooner. The player still needs to see that next move coming.

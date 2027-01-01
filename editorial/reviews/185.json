@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A dot two rows above center lies within the diagram’s sweep. The one-way illustrative shift is distinguished from the two-sided temple offset and its zero crossing.",
+      "reason": "A bent sword connects the passing front to a moving texture lookup and a separate gameplay arrival test.",
       "version": 1,
-      "fingerprint": "7b5af7bd5a7035285642f2de772091235fd469de62909fd882a9c9fba613a04c",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d59b9d5f834c5dde938bab8d8b7c5414df03ec729fd90f4683c272b8284f90fe",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The amber displaced points travel with the expanding ring. Interior rows recover their regular spacing before the front reaches the outer rows, which still fit inside the view.",
+      "reason": "The displaced dots follow the ring. Rows inside regain regular spacing.",
       "version": 2,
       "fingerprint": "d45bf08063ab549b36b05ec477e5348f94b2bf1465f93ecca36e829d1b161e33",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "A complete dust ring encloses a broad patch of bare ground around the small central crater. The gap stays visible at 320 px.",
+      "reason": "A circular front leaves a clearer centre in the dust.",
       "version": 1,
-      "fingerprint": "a90242a2292c55aa2d53c3b3fabd8beb82063cd5af167ca0ad5d49f6a4aa5368",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a4c89249ed0dcdc27c8e4e9177063c3d3d9d3168dac42e36d3d55eea6f6ef4cf",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Advancing wave time displaces each row as the ring passes, then restores it. The moving highlighted band distinguishes a traveling disturbance from a permanent scale change.",
+      "reason": "Zero displacement restores straight features while band width changes the affected area.",
       "version": 1,
       "fingerprint": "5637afc8abf876dde0191debde692c337a7eda32aaafebd2333cd5da11838a4b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Apple’s WWDC ripple displaces texture positions using a decaying wave. VFXDoc explains distorted lookups. The local temple uses an antisymmetric radial pulse with a zero at its radius.",
+      "reason": "Apple illustrates moving texture reads and VFXDoc explains distortion. The local profile has opposing signs.",
       "version": 1,
-      "fingerprint": "22aa0679e19a59536eb5009e7d991e83b1093736d3437dd0f361ebcdd195a315",
-      "reviewed": "2026-12-29"
+      "fingerprint": "887e367933f77a8fd7410a4320265b9a33cd3114e2d814fdab4d0ba2ec2e502e",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "At radius 0.15 the ring bent the blade. At 0.45 it crossed the flanking masonry while the blade straightened. By 0.85 the front had nearly left the phone viewport. The isolated band describes a screen pulse without collision or wall tests.",
+      "reason": "Isolate separates inner cyan and outer orange displacement bands. Radius follows frame height rather than level geometry.",
       "version": 2,
       "fingerprint": "435ec9c791c726a1f456de6eb5ff58827a18fba8a3f953e7570fe7f80f694065",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "The band at radius 0.15 bends the blade. At 0.45 the blade straightens while masonry warps, keeping displacement at 35 px. This is a moving region of screen distortion.",
+      "reason": "At 0.15 the blade bends. At 0.45 the centre straightens as the masonry shifts.",
       "version": 1,
-      "fingerprint": "bcd45ea164c21071acb6864c00611ffc1f454f54152933474b03236c2d2322d5",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a79e75aa1fad6d5f0fec7d12c61f293181c922bbe0428c0f1b03ddf911019661",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Increasing radius from 0.15 to 0.45 moves the strongest bend from blade to masonry with displacement held at 35. Keyboard at 320 and 1440 px · Wave radius 0 to 1, Band width 0.01 to 0.18, Displacement 0 px to 45 px.",
+      "reason": "Phone view, keyboard and pointer split, saved offline settings and the dot fallback checked.",
       "version": 1,
-      "fingerprint": "029258833c500be8839006854a79951eab6be6baa382c059a35d31e3b3ce10bf",
-      "reviewed": "2026-12-30"
+      "fingerprint": "c59989a87e59c97cc524fac5df901297f98e52e076881973e85f7a36ee018fc5",
+      "reviewed": "2027-01-01"
     }
   }
 }
