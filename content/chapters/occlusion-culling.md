@@ -1,17 +1,25 @@
-## The castle wall hides the market
+## Looking the right way is only the first test
 
-A thousand market stalls can lie inside the camera’s viewing volume while a stone wall covers them completely. Occlusion culling asks whether any part of their projected bounds could be closer than the existing occluders. A conservative answer lets hidden groups skip rendering work.
+Turn your back on the market. A renderer can leave out stalls that fall outside the region the camera sees. That’s called frustum culling. Turn around again. The stalls are now inside that region, but a wall might still hide the whole market.
 
-Open the gate or move the camera quickly around the wall. A result based on older depth information may still describe a closed view. Systems can keep uncertain objects visible, recheck them or allow margins. The cost of the visibility work must be smaller than the rendering it avoids.
+The wall is an occluder. If the game can establish that it blocks every part of a stall, it can skip work on that stall. Testing a simple box around the stall can be much cheaper than drawing every apple on the counter.
 
-## Which shape must stay small?
+## Would you keep the outside boxes?
 
-Imagine drawing a box around a market stall. If the entire box sits behind uninterrupted stone, then every piece inside it is hidden too. An oversized box can make the stall harder to reject because one corner may poke above the wall. The extra drawing costs time but leaves the view correct.
+In the drawing, look down on the scene from above. Start with a narrow gold wall. Imagine stretching a string from the eye on the left past each end of that wall. The two strings outline the area hidden behind it.
 
-Now consider the wall itself as a blocker. Replacing it with a solid box that covers its open windows could wrongly erase stalls visible through the gaps. A safe approximation for the blocker must respect openings, while a safe bound for a candidate must contain all the geometry it might show.
+Increase Wall width. The middle box disappears from the draw list first. By the end three boxes are hidden. Look at the two outside boxes. Most of each may be behind the wall, but a corner still sticks out. Keeping them costs a little extra work. Dropping them could leave a hole in the picture.
 
-## Walk past a narrow slit
+## Try the opposite experiment
 
-The two controls change opposite things. Raising Wall opening in the beacon study exposes more of the far side. Raising Wall width in the diagram covers more of it. Follow the two outer boxes in the diagram. A line from the camera can reach part of each without crossing the wall. A renderer trying to reject a large region together must keep it if even a small section might be visible.
+In the live model the control widens the opening, so raising it lets you see more. Choose Narrow gap and find the beacon immediately beside the central one. Follow its two lines back towards the eye. Slowly open the gap. Does the whole beacon have to clear the wall before it turns cyan?
 
-Place the camera in a long arcade and move from one pillar to the next. A precomputed visibility set can identify groups potentially visible from each location. A depth-based method can use a view of nearby surfaces to test the current arrangement. A moving door is a useful stress test for either approach because the visible region changes while the player stands still.
+Leave Observer position at 50% and step Wall opening from 8% to 9%. The count jumps from one to three. Only the inner edge of each new beacon has a clear path through the opening. That sliver is enough to keep it.
+
+This example checks the two ends of a short horizontal span at each beacon. Move Observer position and see which ends line up with the opening. It’s a top view with a single straight wall. A real scene might have several openings at different heights.
+
+## A window in the wall
+
+A loose box around the cart can keep it in the draw list longer than necessary. What happens if you put an equally loose solid box around the wall? You could fill in a window and accidentally hide the cart through it.
+
+Try running past the gate as someone opens it. Watch the first sliver of wheel. If the cart pops in late, check whether the visibility information still describes a closed gate. When the answer is uncertain, keeping the cart for another frame is often the safer choice.

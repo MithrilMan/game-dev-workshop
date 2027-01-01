@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The chapter distinguishes enlarging an opening from enlarging a wall. A stall bound and a windowed occluder show why conservative errors have opposite directions.",
+      "reason": "The market distinguishes looking away from being blocked. A cart bound and a window in a wall illustrate why filling a gap can wrongly reject visible geometry.",
       "version": 1,
-      "fingerprint": "6d3fc490ecba3c53cd8232507547e537a14ee83cef276d9f918634ae13a3ba2e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "b819e88857e38f3fd4bdbb4fe757174616567bac1a30508a4f1875c4486faa38",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The advancing occluder fully hides three objects. Two partially exposed objects remain in the kept set, showing the distinction between overlap and complete occlusion.",
+      "reason": "The blocked wedge hides one box between 5% and 6% wall width. From 55% to 56% it hides three. The two outer corners still protrude at maximum width.",
       "version": 2,
       "fingerprint": "a9b7c9507f392c351e65605a56948b0e4a65e45729ba5058bd21d1f3278c45c4",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity distinguishes frustum tests from excluding completely hidden renderers. LearnOpenGL explains the individual depth test and Epic describes costs of submitting geometry.",
+      "reason": "Unity’s occlusion culling documentation and Epic’s rendering guidelines cover early visibility rejection. The depth test reference describes a separate per-fragment test.",
       "version": 1,
-      "fingerprint": "a5b1d5f2ffb53cbcf6278dc5968b85b3e1de50e41dc89a4dc3e177d176b9ae8f",
-      "reviewed": "2026-12-29"
+      "fingerprint": "fec3a419bebc202d0aa6b4b6cdb50ba1c563e014ea1b27022777e4ab45887c2c",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The wall, x-ray outline and visible cart give concrete examples of hidden and exposed objects. The condition for skipping a draw is explicit. Checked at 320 px on the ImageGen study.",
+      "reason": "The outline of the hidden cart behind masonry and the open route beside it support the question about a sliver of wheel.",
       "version": 1,
-      "fingerprint": "88b36c93d9e08e4aa84dcd22f001af030cbd8f8000564c05184ac7eae6164b62",
-      "reviewed": "2026-12-27"
+      "fingerprint": "97a93736987c000ab1c9fcf09ac67bef4a5c3af925db9c60d0d8b68c1e81b18c",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Wall width opens the blocked wedge. A box remains eligible while one near corner is exposed, demonstrating the particular top-view test described in the caption.",
+      "reason": "At 95% opening, shifting the eye to opposite extremes kept eight beacons on different sides. Recentring recovered all eleven. Width and opening act in opposite directions in the two examples.",
       "version": 1,
       "fingerprint": "ae28a1433f9d83a9c24cbc8fe9d58b0c603bab8a1b1511df897cda49d26bf849",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At the initial eye, the smallest opening passes one beacon and the largest passes eleven. Moving the eye to opposite extremes exposes different sets of four through the fixed gap. The test assumes one opaque wall.",
+      "reason": "The model projects each horizontal span onto a single wall. With a centred eye, widening the gap to 9% admits only the inner rays of the neighbours. No hardware depth query is performed.",
       "version": 2,
       "fingerprint": "159fd8c5a0d34427854c180ac1bebd56ad562a3b42f60ed0e0dedc6dabd0a0e0",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "learning": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "With the eye centered, only the middle beacon clears a 5% opening. At 95% all eleven have a path through the same wall.",
+      "reason": "The centred narrow gap passes one beacon and the wide gap all eleven. At 8% to 9% two extra beacons qualify because their inner edges clear first. The quiz tests a hidden centre.",
       "version": 1,
-      "fingerprint": "83ad3e583c77483a78126103ac27eeb33e9885ff7f4c36e62d13d91a6ae63897",
-      "reviewed": "2026-12-29"
+      "fingerprint": "4fc8b18ca105fc26827b5f2cd891d1a0c50d81029c7250d58f4b6c07e1e929b8",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The wide gap yields eleven visible and zero fully occluded. The comparison keeps the eye centered while the beacon rays clear. Keyboard at 320 and 1440 px · Wall opening 0% to 100%, Observer position 0% to 100%.",
+      "reason": "Stepped the opening by keyboard and checked the two boundary rays, mobile count, enlarged wedge, offline Studio and courtyard fallback.",
       "version": 1,
-      "fingerprint": "cd98d31bf3609ede023f405e146c89c3c11a255841e05fa1b6c216ba6b68bc82",
-      "reviewed": "2026-12-30"
+      "fingerprint": "c688c578f323a72f31cfe87f8244fd152f8cb75206dcacf7a29c66424e5c17c2",
+      "reviewed": "2027-01-01"
     }
   }
 }

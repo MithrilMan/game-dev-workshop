@@ -1,17 +1,23 @@
-## Looking behind the lip of a brick
+## Look into the joint
 
-At an oblique angle the front edge of a raised brick should hide part of the mortar behind it. The shader follows the viewing direction through a virtual height layer, testing successive texture positions until it reaches the surface. It samples the brick material at that apparent hit.
+Hold a pencil upright on a table and look down at its tip. Now lean over without moving the pencil. The tip lines up with a different part of the table. That apparent shift between things at different depths is called parallax.
 
-Shallow views need a longer search across the texture. Too few steps can make the apparent hit jump between layers as you move. Despite the convincing overlap within the wall, the original mesh still defines its outside contour. Look along the end of the wall to find the illusion.
+The bricks give us a second clue. As you lean farther, a raised edge can hide a piece of the joint entirely. That’s the occlusion in the name. To find out which colour to show, the renderer needs to work out what your line of sight would hit first.
 
-## A thread through the relief
+## Start with the slice through the wall
 
-Imagine lowering a straight thread from your eye through a stack of thin transparent sheets. The top sheet marks the highest possible point of a brick. Each lower sheet contains more of the relief. The first place the thread meets solid material determines which part of the wall you see.
+A height map gives each point in a texture a height. Imagine white for the top of a brick and black for the deepest part of the mortar. Think of the horizontal lines in the drawing as a ruler for measuring how far down you’ve gone.
 
-Move Viewing angle and compare the entry point with the eventual sample. A ray aimed nearly straight into the wall changes little in the texture plane as it descends. Tilt the ray and it can travel sideways across several texels before finding mortar. That lateral shift is what makes nearby details seem to move against deeper ones.
+Start with Viewing angle at zero. The cyan dot marks where your line of sight enters the layer. The pink dot marks where it reaches the bottom of this wide joint. They line up vertically. Now tilt the ray. The cyan bracket shows how far sideways you have to move across the texture to find the point you actually see.
 
-## Keep the surface information together
+## What happens if you take a shortcut?
 
-Paint a wet stripe across the mortar. If the shader shifts only the brick color, the wet reflection can slide over the wrong brick as the camera moves. Look up the roughness and normal at the apparent hit as well. A slowly moving highlight is a good way to detect a missed texture lookup.
+Look at the small cross section below each live wall. The left lookup goes straight down. On the right, follow the white line to the gold dot. At each step the shader compares how deep it has travelled with the height stored at its new position. Once it crosses the surface, it estimates the hit between the last two samples.
 
-The view search answers which part of the height field faces the eye along that path. It leaves another question open. Can a lamp on the opposite side of the wall’s relief reach that patch of mortar? A separate search towards the lamp can approximate self-shadowing, with additional cost for the extra samples.
+Choose Two layers and then Many layers. Both look along the wall at 72 degrees. Where does the gold point end up relative to the sloping brick edge? With just two steps the estimate lands inside the brick. With forty, the dot sits on the slope. Look at the double edges that disappear in the wall above it. Try changing the sign of View tilt and watch which side of the joint gets in the way.
+
+## Walk to the end of the wall
+
+The shader uses that apparent hit to decide where to read the brick texture. If you also have a patch of wet mortar, read its roughness at the same place or the reflection may slip across the brick.
+
+Look at the last brick against the sky. You’ll still see a straight edge. If that broken outline is important from the player’s route, give the corner some real geometry.

@@ -371,13 +371,13 @@ export const action: Record<number, Exercise> = {
     'The left view already skips those sparks. Their positions still change. Retiring a spark at the crossing also frees the space it occupies in the simulation.',
   ],
   174: [
-    ['Free tangent', [90, 0]],
-    ['Lost tangent', [90, 100]],
+    ['No friction', [90, 0]],
+    ['Full friction', [90, 100]],
     'Compare the outgoing arc from the gold contact. With restitution fixed, friction shrinks the horizontal arrow while upward speed survives. Ground sliding after landing is omitted.',
     'What should be the same on both rebounds?',
     'Peak height',
     'Horizontal distance covered',
-    'Only tangential speed is reduced by this friction control. Gravity and the initial upward velocity determine the peak.',
+    'Friction here removes sideways speed. Both sparks leave the floor with the same upward speed and feel the same gravity, so they reach the same height.',
   ],
   175: [
     ['Clockwise bias', [-100, 16]],

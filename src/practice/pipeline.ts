@@ -588,7 +588,7 @@ export const pipeline: Record<number, Exercise> = {
   284: [
     ['Early burst', [2, 1]],
     ['Later arc', [2, 15]],
-    'Follow the violet trails and gold sparks from the same two emitters. Time separates their paths while the initial count stays at 66. Prescribed trajectories illustrate Niagara module roles without executing a graph.',
+    'Follow the violet trails and gold sparks from the same two bursts. As the paths spread out, check whether the initial count of 66 changes. The example calculates the paths without running Niagara.',
     'Which change would produce more initial particles here?',
     'Increase bursts',
     'Advance the frame',

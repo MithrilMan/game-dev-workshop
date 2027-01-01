@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The live presets separate spawn count from age. The diagram’s System age control shows smoke outlasting the sparks. Repeated fires expose CPU management costs.",
+      "reason": "Rain puts the log out while smoke rises. Following a spark separates its birth, updates and renderer. The lesson distinguishes two bursts from a count of emitters.",
       "version": 1,
-      "fingerprint": "4dd79877e62e64943286392dbd5ac9c215c065bbd815eaeb1734b51046705d9c",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0e56f62b4d25814b56d99ddcfeaf8d9a0244d45c88083890a343b53958a7fcc6",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The paired views separate short-lived sparks from a slower plume. At 90% system age the burst has ended while smoke remains, revealing two emitter lifetimes.",
+      "reason": "The same sparks fade in both panels. At 89% the last faint marks are visible. At 90% the left is empty and the right still contains a plume.",
       "version": 2,
       "fingerprint": "48e70080223fc47585494ed47064da8598ad0bf46bd85985a66f192ade5dfdd5",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Scrubbing beyond the burst lifetime leaves smoke visible in the second view. The synchronized gold particles isolate the longer lifetime of the added emitter.",
+      "reason": "One burst gives 33 particles, four 132 and seven 231. Scrubbing the same two bursts to frame 20 brings the fast streaks down without adding a source.",
       "version": 1,
       "fingerprint": "9ebb31ee1aa0cd5011a1009d614af5237a77e008214ddbc5a5442d8bb98cbae2",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Niagara overview distinguishes systems and emitters. Scalability and Best Practices specifies that system and emitter scripts still run on CPU for GPU particles.",
+      "reason": "Epic’s Niagara overview separates systems, emitters, module execution and drawing. Scalability guidance covers additional cost. No graph execution or timing measurements are claimed.",
       "version": 1,
-      "fingerprint": "1d116f045d4e97a21aa9137fcdae3afacdc8b09a581e55c04a547dc553649d8e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0793101a7e593b9d799270214dbe5e248034f6535cc34fcf16f687ff0188b3e0",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Distinct orange streaks and a translucent smoke trail make the two emitter lifetimes easy to discuss. Checked at 320 px on the ImageGen study.",
+      "reason": "The plume climbs above the bright sparks over the logs, giving the wet-log example two different durations to consider.",
       "version": 1,
-      "fingerprint": "21726368a16508c17e6997cf722f92ec1462e532e309e9a95d77e200526ff85c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "575dd535ca6718978b34eb0469f70c1c478421ddde6bea7fe7ce7738495580f9",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The opening four bursts contain 132 particles. One and seven give 33 and 231. Early compact groups spread into a shower, with violet streaks descending below gold sparks by the last frame. Positions are analytic.",
+      "reason": "The model computes positions from age for groups of 33. Every third particle uses the faster path and a short violet segment. The two schedules in the smoke drawing are a separate illustration.",
       "version": 2,
       "fingerprint": "efd051e26967dcc42a03b064c3446b64a71a1b81da43fb179764f8b7dff30870",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Two compact spawn groups spread into a broad shower by frame 15. Violet trails separate from gold dots while the initial count stays at 66.",
+      "reason": "Frames 1 and 15 retain 66 particles. Two compact groups spread into a shower with violet trails below some gold dots. The question tests which control adds births.",
       "version": 1,
-      "fingerprint": "ce309cc6f7316bacca71c68bc33007e2d819508c1c6d213f1c896ed480331133",
-      "reviewed": "2026-12-29"
+      "fingerprint": "37f5162caef8c8ecbbcb6fafd0339a2133ea899381945c59c67301ecca095358",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The phase comparison follows two named emitters and the output gives 66 initial particles across two bursts. Keyboard at 320 and 1440 px · Bursts 1 to 7, Frame 0 to 20.",
+      "reason": "Read the count on phone, changed system age with keys, tested both offline views and the campfire fallback without WebGL.",
       "version": 1,
-      "fingerprint": "c8342c3791e94b21afb41942c1473963254aa762696cd1b86aa34488b6c51295",
-      "reviewed": "2026-12-30"
+      "fingerprint": "958fa698b6be63703e3c7a7879df4195f73108cefe9d20d645ce0d3866ec43e2",
+      "reviewed": "2027-01-01"
     }
   }
 }

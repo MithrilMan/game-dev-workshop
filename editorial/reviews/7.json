@@ -4,38 +4,38 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The chapter separates spacing in the drawing from wider ink and added crossing strokes on the sphere. The hull example makes the cost of anchoring a pattern to the screen apparent under motion.",
+      "reason": "A walk up stone steps tests what should follow the surface and what can stay on paper. Changing spacing in the picture and stroke weight in the live test give two ways to darken the sphere.",
       "version": 1,
-      "fingerprint": "385f0ff7df496cfaf60da1fdd83f745457bfda0f16235e0e15f09840caf4e081",
-      "reviewed": "2026-12-29"
+      "fingerprint": "cc311a4eb13e531818068e0133717a86b89367db72af90acd07ed4f97653c15c",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Seven ink lines leave a mostly pale disc. At 37 lines the lower right reads as a dense shadow, matching the dark side of the smoothly shaded reference.",
+      "reason": "At seven lines much of the paper is open. At 22 and 37 the lower right progressively fills while the outline and smoothly lit reference stay unchanged.",
       "version": 2,
       "fingerprint": "be01ad1fc72301abb271a81c055d7780ce54c2e26a4ca4a192ccc299f612f3da",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Parallel purple strokes are still distinguishable on the mountain, while the dome's heavier contour holds against the sky at phone size.",
+      "reason": "Fine strokes remain visible on the mountains. The shrine contour holds against the sky. The question asks what to preserve at smaller scales.",
       "version": 1,
-      "fingerprint": "02122ef36f5c7742bbf42082422df2bd9c16f4b3ddcd06df215e88594b410778",
-      "reviewed": "2026-12-27"
+      "fingerprint": "48b2c2b129b03a505bae8dc798254ab27b72c635f79c0e7f06d818edb02933b9",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender Freestyle line sets distinguish silhouettes, contours and creases. Valve addresses readable detail at a distance. The hatched sphere illustrates a separate artistic decision about tone.",
+      "reason": "Blender Freestyle describes selecting edges for ink. Valve discusses silhouette and visual priority. The two stroke rules are original examples of representing tone.",
       "version": 1,
-      "fingerprint": "2baa297b0440eae632c34a47e73ac002d8e9ca8a167f6265988a2621690fc697",
-      "reviewed": "2026-12-29"
+      "fingerprint": "06ae97f60919547a632f2b4d6f2fc8e66e25cb32f9c64a72202a6c68da1aef96",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The count moves from seven to 37 strokes across a fixed disc. The lower right darkens by denser marks alone, a still example of tone through hatching.",
+      "reason": "With hatching held at 96 the dense side moves with the shadow as light changes from -75° to +75°. The canvas widens marks and adds crossing strokes at a fixed repeating interval.",
       "version": 1,
       "fingerprint": "bc34870a9f8cffbc45e598afa7f7d2dd6edff9250558b080be5dd2c182e1c479",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
@@ -46,17 +46,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At −36 degrees the smooth left sphere stayed unchanged. Raising hatching from 0 to 96 added crossing lines on the shadowed side of the ink sphere in article and Studio.",
+      "reason": "At -36° Paper only leaves the interior empty. Crosshatch adds intersecting strokes towards the dark side of the unchanged smooth sphere. The checkpoint concerns surface attachment.",
       "version": 1,
-      "fingerprint": "78b5a2a07be3396f2e09ac45a6996d5ee1f162a9e68be58e43e5c303b973de7b",
-      "reviewed": "2026-12-30"
+      "fingerprint": "53819ee9921db261a24956087e8fb4f21705f68baf9df0ef04861c65f491f4de",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The labeled ink and smooth views and the paper versus crosshatch controls separate the hatch treatment from light direction. Keyboard at 320 and 1440 px · Hatching 0 to 100, Light angle -75 to 75.",
+      "reason": "Tested both keyboard presets and endpoints, enlarged diagram, reset, light theme and saved settings offline at 1440 and 320 px. Canvas and Studio ran with WebGL disabled.",
       "version": 1,
-      "fingerprint": "8fbe8da0f69bd837f5495a86849ac05b1de26a23e0fbcee8b0f4fbbced47d55e",
-      "reviewed": "2026-12-30"
+      "fingerprint": "da6838f4c7717ac7a654b63b3a61c8dcfae560116289850f878c6f64566ce46c",
+      "reviewed": "2027-01-01"
     }
   }
 }

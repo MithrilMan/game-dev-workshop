@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A thread-through-relief model explains the viewing-angle slider and first hit. A mortar stripe demonstrates why all material maps need the same offset.",
+      "reason": "Looking along a brick joint connects parallax to the first surface along a ray. The wet stripe tests whether roughness follows the same lookup. The outside contour remains a geometry decision.",
       "version": 1,
-      "fingerprint": "b7093b5d596ad3ff42d62298e774de31272d721178b46578bc7ea19a9a829055",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ea01183240113bf169267d603cba9c8ff78cbe05eab0b545e9acdd4336a41e40",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The straight ray lands below the entry. At the oblique limit the cyan bracket spans the offset from entry to the pink intersection. The reference lookup remains on the original column.",
+      "reason": "With a vertical view the cyan entry and pink hit align. Raising the angle extends the bracket to the right while the reference keeps its original column. The six guide layers show lateral travel.",
       "version": 2,
       "fingerprint": "ecfe820d90eec1f6dd75dcda4ac5ff268ad378e00acf55cdeaf155c792ce56ab",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Home aligns the entry and hit horizontally. Increasing view angle lengthens the bracket continuously in the layered example while the reference lookup stays fixed.",
+      "reason": "Reversing tilt swaps the side of the recess reached by the dot. At near-zero tilt both slices return to the bottom. Two to 48 samples changes the approximation without moving the lower profile.",
       "version": 1,
       "fingerprint": "f4323e439e091717bb6aad51ca6223202f6ee5a100d5ad96f82d40d1d51b01ff",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL's Steep Parallax and Parallax Occlusion sections explain layer search and interpolation around a hit. GPU Gems presents a separate distance-guided stepping method.",
+      "reason": "LearnOpenGL covers layered parallax and interpolating the crossing. GPU Gems describes related per-pixel distance mapping, a separate search method.",
       "version": 1,
-      "fingerprint": "11c64393c33d05c22b2ac6cc568f5967cad6df8c21076e627c975b8f51082bd0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "497b552dd164fd2582ea9e4233cc51e16e36c880686f23cb85abff81a320b6b2",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "At 320 px the near edge visibly cuts into the recessed mortar. The caption separates the visual goal from the shader approximation.",
+      "reason": "The dark recess below the projecting lip makes the loss of visible mortar at a grazing angle plausible.",
       "version": 1,
-      "fingerprint": "a36e76c3eadc1decaf16ed3f0226c6d499e823185675a17bbed214dd8c7b2826",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b3130449c2fc6de8b1c8dbc5a70f4021cba9fddbdc4e2a7848df3c7ca62995cd",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At zero tilt both probes reach the mortar. Opposite tilts move the right hit to opposite brick faces while the straight lookup stays put. Two layers can miss the edge at steep angles. Interpolated hits change UVs only.",
+      "reason": "The shader steps in depth and interpolates the first sign change. At 72° the coarse estimate oversteps the bevel. With forty samples the dot meets it. The material lookup shifts within the unchanged quad.",
       "version": 2,
       "fingerprint": "390117617a5ddebbb0c604fb10afd7211f78b2954c70698749ae111aac4f1c38",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 62 degrees two depth layers produce conspicuous vertical seams beside the bricks. Forty refine the right-hand lookup while the front-facing sample on the left stays fixed.",
+      "reason": "Moved both presets to 72°. With two samples the gold dot lands inside the brick and extra vertical seams appear. With forty the dot finds the slope and the seams clear. The left lookup is fixed.",
       "version": 1,
-      "fingerprint": "89a68efdda459d0366181c59e43537deb74d7e88e55ab23c38d49cb35573734d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1a51fe37f032f58c1470066b1bdc72b795e45c9456a7f0ac6d6a096ec8d3147a",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The ray comparison reports 40 depth layers against the straight lookup and explains how additional steps refine the hit. Keyboard at 320 and 1440 px · View tilt -72° to 72°, Depth samples 2 to 48.",
+      "reason": "Inspected the enlarged bracket and the 72° presets on phone. Used keyboard tilt and reset, restored 72/40 in Studio offline and checked the wall image with WebGL disabled.",
       "version": 1,
-      "fingerprint": "5a822a3c68544d4835fcb4eff8e2b307daa832ea23d4eaf87d1db56c58614572",
-      "reviewed": "2026-12-30"
+      "fingerprint": "c329a8a4011f45d0b979f3ccbeabaf710829c4dc7f7b2ce58ab360c8a6e391c3",
+      "reviewed": "2027-01-01"
     }
   }
 }

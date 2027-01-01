@@ -1,17 +1,23 @@
-## A leaf cut from a rectangle
+## Paint the hole black
 
-A single rectangular card can carry the color of a leaf and a mask describing its outline. At each sample the renderer compares coverage with a cutoff. A surviving fragment can behave like opaque foliage and write depth, while a discarded fragment leaves the view behind it open.
+Suppose you paint a black dot in the middle of a green leaf. Hold it against the sky and you see a black dot. Hold it against a brick wall and you still see a black dot. A hole should show you blue one moment and brick the next.
 
-Raise the threshold and watch thin stems disappear before the middle of the leaf changes. At distance filtering averages the mask and may shrink an entire canopy. Coverage-preserving mipmaps or multisample coverage techniques can help stabilize the apparent density.
+Put the dot in a separate picture instead. Let white mean keep the leaf and black mean leave a hole. This picture is a mask. Its values are often stored in a texture channel called alpha. At each place the renderer is about to draw, it can read that number before deciding whether to put any leaf there at all.
 
-## Follow a ray through two cards
+## Why is the whole rectangle green?
 
-Look at the grid surrounding the leaf in the diagram. A pixel near the rectangular corner can show the grid as clearly as a pixel outside the card. The cutout has removed that part of the leaf surface from the visible result. A black mark painted into an otherwise opaque card would still cover the grid.
+Set Alpha cutoff to zero in the drawing. Look at a black corner of the mask and find the same spot on the green card. Why hasn’t it disappeared?
 
-Place a second leaf farther back. Through a hole in the first leaf the second can now win the depth test. This allows complicated overlapping foliage to use ordinary depth ordering. A surviving part of the leaf can still have a material that glows under backlighting. Coverage and the way light crosses the tissue are distinct decisions.
+The rule here is to discard a value if it’s below the cutoff. Zero is equal to zero. Move the control up just one step and the grid appears through the corners. The grey cells survive a little longer. Keep going and watch the narrow stalk. Can you find the point at which it disappears?
 
-## How a distant branch disappears
+## Give the mask a soft edge
 
-Imagine four neighboring mask samples. One belongs to a thin stem and has a value of one. Three belong to empty space and have a value of zero. A smaller texture level storing their average has a value of one quarter. A cutoff of one half rejects the whole region, including the original stem.
+Choose Leaf cutout in the live example. Raise Edge softness and inspect the greys around the shape on the left. Now look at the checkerboard on the right. Can you see it faintly through a translucent band of green?
 
-Apply that loss across thousands of leaves and a thick tree can turn sparse as the camera retreats. Compare the fraction of background visible through the canopy at successive distances. A mip generation method that adjusts mask values to preserve coverage can help retain the overall tree even as individual leaves disappear.
+The input can change gradually while each decision stays abrupt. A surviving part of the leaf can cover whatever lies behind it and write its distance into the depth buffer. In a discarded part, another leaf farther back can show through.
+
+## Where did the branches go?
+
+Imagine a smaller copy of the mask made by averaging four neighbouring values. One is white stem, worth one. Three are empty, worth zero. Their average is a quarter. A cutoff of one half throws the whole patch away.
+
+Repeat that across a tree and the canopy can thin out as you back away. Compare how much sky shows through at several distances. If it changes dramatically, try making the smaller texture levels preserve the fraction of samples that pass the test.

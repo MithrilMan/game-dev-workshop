@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A doorway and a layered canopy expose the limits of single-ray tests, explain hysteresis and connect camera fading to gameplay information.",
+      "reason": "The tower separates the player’s view from the camera’s. The one-centimetre change leads to shoulder tests and restoring the wall at a second threshold to avoid flicker.",
       "version": 1,
-      "fingerprint": "d41ea9149f6d4f73977069c2d74083dbbb64951e6c118f982d131b880bbd0aae",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b15f38b4db1179dbaf89c077cbdd668136cee18644cfc489867c54b1b96d3c37",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The character becomes readable through the same brick courses as opacity falls. The trees outside the wall stay unchanged, identifying the obstacle as the faded layer.",
+      "reason": "A solid wall hides the figure. As Fade rises the amber figure appears between the same two trees. At full fade their contrast is unchanged.",
       "version": 2,
       "fingerprint": "7b03f82c8ad67d8c7a7c26634a6ad47f21c9d2d6f18ffe4ecdeff5ec0df732f3",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The fade can be reversed to hide the player again. The untouched trees show the control acts on the foreground wall alone.",
+      "reason": "At the centre, changing fade from zero to full made the middle pier disappear. Both outer piers stayed opaque. At either horizontal extreme all three returned.",
       "version": 1,
       "fingerprint": "dba475115d60ac09fbbadc92aabf40a1f4b22bded9f0211319e419de4794314e",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Opsive’s Object Fader distinguishes material fading from the collider option. Epic’s Custom Depth example provides a contrasting method for showing occluded characters. The chapter’s threshold pair is a design example.",
+      "reason": "Opsive’s Object Fader illustrates keeping the subject visible. Depth testing and Epic’s custom depth material explain related masking options. The example uses its own centre test.",
       "version": 1,
-      "fingerprint": "88ca5773c9744b32dd2b3b2fbd37b2c4e095732bcce7db37276758d5d3def672",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f04ba3acdf30c15a1a6d11b50073fb3f6cafc03b4fc2a77c8a293f91d1c58cfd",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The nearest blocks become translucent while adjacent stones stay opaque. The red cloak remains easy to locate through the ghosted section.",
+      "reason": "A pale patch of wall reveals the lantern bearer while the surrounding masonry locates the tower. It supports the choice of which section to fade.",
       "version": 1,
-      "fingerprint": "4aa9292507fb047db90fe34bd2092fb8781bf6fb9d70556df6ed7cc4b28016c5",
-      "reviewed": "2026-12-27"
+      "fingerprint": "95aa145d1a373169dbbf6d3a2fa53207855a931a0fa997106271adb712b98c00",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Both position endpoints clear the center sight and restore all piers. At the default position opacity ranges from fully opaque to zero on the central pier only. A 49 to 50 cm crossing still leaves a shoulder hidden by the center-only test.",
+      "reason": "A fixed horizontal test compares the runner to each pier’s 49 cm half width. An oblique inspection leaves the selected pier unchanged. The ring marks the camera line even where the shoulder is still hidden.",
       "version": 2,
       "fingerprint": "03c8156d405e2967a91fb1bb9746eeefb3c0f45a4617e2bdaeefa02b85fed511",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "learning": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At 49 cm the central pier fades to 5% opacity per face. At 50 cm it becomes opaque and covers a shoulder. The center ray alone determines the trigger.",
+      "reason": "Runner X 49 gives 5% opacity per face at 95 fade. At 50 the middle pier is opaque and clips a shoulder. The question tests the centre line rather than a distance falloff.",
       "version": 1,
-      "fingerprint": "1cc2415ac0788fae4edd7067ad2e2a4ae7b643debef1b61a2724c6658e3ca720",
-      "reviewed": "2026-12-29"
+      "fingerprint": "188ff37052a1bf357142c2c865d55dd870d8e3fae8bcb4d06e21398d4f5e7289",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The one-centimeter change yields a clear center ray and all piers opaque. The text identifies the middle pier affected by the crossing. Keyboard at 320 and 1440 px · Runner X -245 cm to 245 cm, Wall fade 0% to 100%.",
+      "reason": "Tested a one-centimetre keyboard change, narrow pair, enlarged fade, camera reset and offline Studio state. The tower still illustrates the goal without WebGL.",
       "version": 1,
-      "fingerprint": "2b3e020ea7343729dbf7773e6c6739e21a3de149df99554e449e36eeef7d925a",
-      "reviewed": "2026-12-30"
+      "fingerprint": "1e4b2d19ac185831e11952ec13629f84fbef3e3d93bfa354da1eb93941daaf00",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -1,17 +1,25 @@
-## Build a campfire as a small system
+## Give the smoke time to leave
 
-A campfire has quick upward sparks, rolling flames and smoke that lingers after the flame dims. Separate Niagara emitters let these layers follow different schedules. A user parameter for fire strength can affect all three while each emitter translates it into appropriate spawn counts, sizes or colors.
+In Niagara you could build the campfire as one system. An artist can place that system beside a tent and give it a control for how fiercely the fire is burning. Inside it, several emitters can look after different parts of the effect. One might send up sparks in little bursts. Another might release smoke steadily.
 
-Trace one spark through the stack. A spawn module assigns its initial velocity. Update modules change that velocity and fade the color over its lifetime. A renderer displays the resulting attributes. If every spark starts correctly but never slows, inspect the update stage before changing its initial speed.
+Try System age in the drawing. Watch one of the gold sparks in both pictures. The second picture adds smoke without changing the flight of that spark. When the burst ends, what’s left for the eye to follow?
 
-## Put out the fire without erasing the smoke
+## Follow one spark through the editor
 
-Stop creating new sparks and the old sparks can finish their arcs. Stop updating those same particles and they may hang in midair. Hide their renderer and they can disappear even if the simulation keeps advancing. The three changes produce quite different pictures from an identical starting frame.
+Imagine a spark that shoots up, slows down and fades. First decide when to make it. When it appears, give it a starting position, a speed and a lifetime. Niagara calls that moment particle spawn.
 
-In the live study set Bursts to two. Advancing Frame changes the trajectories of the 66 particles while leaving that initial count alone. The visible violet trails belong to fast particles. In the separate campfire diagram use System age to follow a smoke plume relative to the sparks. Imagine a wet log landing on the fire at that instant. An emitter can produce a brief extra puff while the system reduces flame strength. Existing smoke can continue to rise and thin until its own lifetime ends. Independent schedules let the effect show the cause of the change as well as the new state.
+As time passes, gravity changes the velocity. The spark moves and its colour fades as it approaches the end of its life. Those are particle updates. Niagara lets you assemble small operations called modules to do those jobs. A renderer then uses the resulting data to draw something, perhaps a glowing speck or a short trail.
 
-## One fire becomes a street of fires
+If the spark leaves the log at the right speed but goes on climbing forever, which step would you inspect first?
 
-Copy the campfire down a long street. Even a modest number of particles per fire can introduce repeated work to manage all the systems and emitters. Moving particle simulation to the GPU still leaves system management work on the CPU.
+## Did we create more particles?
 
-Stand next to just one plume until it fills the screen. Many overlapping translucent sprites can now shade the same pixels repeatedly. The distant street and the close smoke shot stress different parts of the effect. Compare the cost of managing active systems with the cost of drawing their layers before choosing what to simplify.
+Choose Early burst. Two bursts have supplied 33 particles each. Switch to Later arc. The shower now fills much more of the picture. Check the count before changing anything else.
+
+Move Frame slowly and watch the violet streaks begin to fall while the gold sparks are still high. Now add one burst. Which control changed the initial count? The example calculates the paths from the selected frame so you can retrace them. It illustrates the jobs of the modules without running Niagara.
+
+## Back to the rain
+
+Imagine three ways to put out the fire. Stop spawning sparks and the ones already in the air can finish their arcs. Freeze their updates and they can hang over the log. Hide their renderer and they can vanish even if the simulation keeps moving.
+
+For that last hiss as rain hits the wood, you could stop the regular spray, ask for a single puff of smoke and let the existing plume drift away. One change in the weather can start one event and bring another to an end.

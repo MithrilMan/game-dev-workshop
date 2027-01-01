@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The normal-strength control is tied to a flat silhouette. A two-axis light sweep separates inverted green data from orientation and tangent-frame mismatches.",
+      "reason": "The horse relief motivates reading direction from colour. A tilted mirror introduces the normal, and the rim, head and mane suggest different decisions about real geometry.",
       "version": 1,
-      "fingerprint": "f07c0c7b7fcf45aae8d61ab16665c353f8962cb3a20c390d3291ad9fb7f6d872",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5714f3b94d597f809b1425ae74ee9c9b3274e611a14bfdfffc5cf38542576378",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The gold line stays straight. As the encoded normals diverge from the flat purple strip, arrows pointing into the incoming light line up with the lighter cyan segments above them.",
+      "reason": "With strength at zero both blue strips are even. Full strength tilts the cyan arrows. The light-facing ones line up with bright patches above the same straight gold surface.",
       "version": 2,
       "fingerprint": "9631de1732c2e06e877a004d29c5fc2f31cfa993ddc8ab03ff0f49af86abea10",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Normal scale controls the embossed appearance of the right tile alone. Tilt now reaches a grazing view while the RGB source remains face on.",
+      "reason": "With scale raised, tilting to 89° collapses the tile to a line. Zero scale removes the petals even when facing the tile. The RGB source remains upright.",
       "version": 1,
       "fingerprint": "b7a8ec4ea4e1158cb697eb83df847df1ca34f5000047e64eb558ff70ceb7d065",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL derives the tangent frame in Normal Mapping. Blender specifies texture convention and coordinate space, while Godot documents NORMAL_MAP and its depth control.",
+      "reason": "Checked Blender’s Normal Map node, Godot’s tangent-space NORMAL_MAP input and LearnOpenGL’s tangent basis. The violet flat value describes the common RGB convention.",
       "version": 1,
-      "fingerprint": "946b4aac71ae10ed8a4161c123953eb44f85b386d00849bd05c56add7f30e2a4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "2e43075c453089908be0defb9c61aa440f7911a1ce10fa98cfe23d3b325ff729",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The matching plaque border and continuous animal pose tie the two halves together at 320 px. The colored panel is presented as illustrative data.",
+      "reason": "The split horse plaque juxtaposes the mane and tail with differently coloured slopes. The image is an illustration, separate from the sampled petal map.",
       "version": 1,
-      "fingerprint": "254e0fcba4326386d998e09019d98e87803b3f8947a8e75fbcb15c86f8274695",
-      "reviewed": "2026-12-27"
+      "fingerprint": "71994ab62ed4c9bbf66eb559b53bacc4112faf832f7f49a8b2c7dd749715622b",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The purple direction map remains legible at 89 degrees while the lit star collapses to a straight line. Setting normal scale to zero removes its shading on the same two triangles.",
+      "reason": "The normal texture drives MeshStandardMaterial on a plane with two triangles. Only the lighting breaks into petal ridges. The readout and edge-on image agree at both scale extremes.",
       "version": 2,
       "fingerprint": "57c097424efa9e97a4397d71acd4c72f8fe27f02b1d59c186fa464ef424c3248",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -60,17 +60,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "The encoded blue direction image stays the same while the right brass plane acquires a flower and ring. The receiver still has two triangles.",
+      "reason": "At view tilt 36 the brass goes from evenly lit to a petal relief while the left map remains unchanged. The check assigns a real profile to geometry.",
       "version": 1,
-      "fingerprint": "909382deef5eb06e335ffca5e21076c017cc8f9acf3b385c4aec5f2a202bb1dc",
-      "reviewed": "2026-12-29"
+      "fingerprint": "c406215ae9b88f7d1cf277888a4556eac06b4ff3564656379dc1de1f2b6116e8",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The normal scale control changes lighting direction while the readout keeps a flat two-triangle silhouette. Keyboard at 320 and 1440 px · Normal scale 0% to 100%, View tilt 0° to 89°.",
+      "reason": "Checked both scale endpoints, keyboard tilt, diagram zoom and narrow fallback. Restored the saved 95/36 pair via the offline Studio route.",
       "version": 1,
-      "fingerprint": "e8369552f5161a22393297c58a669478f4d5892a911e11128b0c3d70128a05f0",
-      "reviewed": "2026-12-30"
+      "fingerprint": "d61fefc94aa17090d722008b0064ee98b6ccc791e21375b04004cc10c8ab03f0",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Uses isolated receiver tests to separate emission, light and image bloom, followed by a light-lifetime check for visible popping.",
+      "reason": "The stone under an ember separates a glow in the picture from illumination on a receiver. The last exercise asks how to let a patch of firelight disappear without a sudden switch.",
       "version": 1,
-      "fingerprint": "887fc09a71b5f9400c953f1b76daf28ab0238e0bc32c82cbbd2ae0a037bf19e4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3696b8a3951dbcdbd6c8e3ad24018fe8936d99783c2057cf46014d6460ea70a5",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero power the same white stars appear on dark bricks. Increasing power brightens individual bricks around the four large stars while distant bricks retain their original shade.",
+      "reason": "Four large white stars keep their brightness as nearby brick centres warm at half and full power. Remote bricks and isolated small specks remain unaffected.",
       "version": 2,
       "fingerprint": "515ce53ff8b888e9b983dff5031a10ce083d975b935e418d877183a73ac1a8aa",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Three floating points line up with three separate pools of cyan, gold and cyan light. The pools remain visible on the stone at 320 px.",
+      "reason": "Two cool pools and one warm pool correspond to the three floating lights. Covering the sources leaves cues on the stone.",
       "version": 1,
-      "fingerprint": "4bbc8fbd49e095ecc687b0dabb2289cb1200d6968de7e81e72cd729345f7b044",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d34ae8f4a7e79d1a70f328343f4464f2ad6d408d758694ba59d1381f7c4e6b26",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The half-power mobile view shows warm bricks beneath the four major embers. Home removes that light without dimming the sparks, exposing the stated per-brick lighting approximation.",
+      "reason": "Full power falls from 100% to 17% as age advances and the pools rise. At age 38 the readout changes from 0 to 68%. The glowing cores remain at zero.",
       "version": 1,
       "fingerprint": "56a4dc5e71ef96da18110f89a06092d90d4afdcbea65edccee5a56bf6abb0709",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Niagara particle-light tutorial adds a Light Renderer to a fountain. The scalability guide discusses renderer and emitter costs, explaining the value of selecting a subset.",
+      "reason": "Read Niagara’s Light Renderer setup, overview and scalability guidance. VFXDoc covers particle state. The three lamps and their decay belong to the demonstration.",
       "version": 1,
-      "fingerprint": "f4835482b43bbd7e5e3ba9f3e8b1cfdbe0d2d8d0a93870ab215412374221bebd",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0c5aef19b0a495903f338c9cd27e1d025860c019d860b0c5fdbfa426e153c364",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The three traveling lamps start low at 72% power and rise to 12% by the age limit. With power off the larger sparks remain visible against the dark bricks. The small sparks have no lights or shadows.",
+      "reason": "Three point lights follow the largest of 46 particles. The 43 small specks have no attached lights. The model updates light positions and power, without casting shadows.",
       "version": 2,
       "fingerprint": "51cb9501396dd6914200ef84817aaa91ca0c6d5d398d0b848f5b7d5bdc9fc0f2",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At age 38% three bright cores persist with zero power. Enabling the lamps warms adjacent bricks at 68% remaining power. The other sparks do not carry lights.",
+      "reason": "At 38% age the bright cores stay visible in both views. Raising power changes the adjacent mortar and bricks around three embers. The check asks for evidence on the wall.",
       "version": 1,
-      "fingerprint": "be94aa42cb4cb51b6557ca6c25d5bf4f5335f494d90d54b03ac5035524577d20",
-      "reviewed": "2026-12-29"
+      "fingerprint": "e520c19176967a66ea4c8f1e816eb1edae1d6b3e398d9aa905fe5960b5aa25ed",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The readout separates 46 glowing embers from three actual lamps. The description identifies the adjacent bricks as receivers. Keyboard at 320 and 1440 px · Ember age 0% to 100%, Light power 0% to 100%.",
+      "reason": "Tested power from the keyboard, enlarged star pair, mobile wall and both saved offline views. The pool illustration remains legible in the WebGL fallback.",
       "version": 1,
-      "fingerprint": "6fc136daa8869df0c64609bdaf57702ee9cc39144ca8fc53d9ccd53996d9f2f5",
-      "reviewed": "2026-12-30"
+      "fingerprint": "407c9ed568ba794294c703925c73963eaa350e81ec74d1cb2d80e42d533cbd2c",
+      "reviewed": "2027-01-01"
     }
   }
 }

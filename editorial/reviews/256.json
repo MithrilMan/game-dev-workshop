@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Two half-opacity panes show the numeric effect of layer order. The opaque cyan test distinguishes background transmission from approximate foreground color.",
+      "reason": "Crossing ribbons pose a sorting problem. Compositing two half-transparent sheets explains the advantage of going last. The opaque test separates surviving background from the foreground estimate.",
       "version": 1,
-      "fingerprint": "6a38ea3298c66e7f7d923d58b934b6079a68c9157b2ba3d251a7649475aae556",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d5b39a627b283fe3b205dbb92a2c16ebdd5bd7417b06c1aefa5dceaebde76c22",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At partial opacity, reversing the layer order changes the conventional overlap color. The equal-weight example produces matching centers for both orders with unchanged outlines.",
+      "reason": "When opacity increases, the ordered overlap follows cyan last or red last. Both accumulated centres match despite the reversed labels. Zero opacity clears the shapes.",
       "version": 2,
       "fingerprint": "afbdab23d83a6d9e20747e3516f5601bb0fac8b2614aed7ed2d7ca849276ea61",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "McGuire and Bavoil distinguish accurate background coverage from approximate color. LearnOpenGL’s weighted implementation separates accumulation and revealage.",
+      "reason": "Checked the original McGuire and Bavoil publication and the weighted blending walkthrough. The exercise deliberately uses opacity alone for colour weights and a separate transmission product.",
       "version": 1,
-      "fingerprint": "8cd5e52c8aff8074164aa91c7110a387b5984c0382dcb810460909977ab08d1b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "66fb888f95b9916f97a2b6ee422bf833532814f727d23ecd08217d93c913d498",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The distinct red and cyan fabric paths visibly cross more than once, exposing the limitation of a single object order. Checked at 320 px on the ImageGen study.",
+      "reason": "Two strongly coloured ribbons cross at multiple points. Their alternating positions motivate why one global draw order can fail.",
       "version": 1,
-      "fingerprint": "7788cae94f41e0aea7d954f8a8099528ef8ff3a3a38ccac41f9210decbcd15ad",
-      "reviewed": "2026-12-27"
+      "fingerprint": "48a7e0deb965f6f7233d2e00225fbefc3e90728db3a64528343f52fc7b530d1f",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Partial opacity exposes different back-to-front results. At high opacity the equal-weight version still mixes the colors, making its loss of front-layer priority apparent.",
+      "reason": "Removing either colour restores agreement on a single circle. At full cyan the checker disappears under it on both sides, even though the foreground colours disagree.",
       "version": 1,
       "fingerprint": "d94327b91907a437fdd4f4b3767c26877c5272861586080549a93c049d06ae37",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Removing either pane leaves matching single-color circles. Full amber still contributes to the weighted overlap, and full cyan completely hides amber only on the ordered side. Background revealage and foreground color are computed separately.",
+      "reason": "The left shader blends amber then cyan. The right divides the colour sum by total opacity and transmits the product of both remaining fractions. At full coverage the centres can still differ.",
       "version": 2,
       "fingerprint": "7f8f5ad884b0621d3c8afbac34ab398472c2053469005a515196fb60c26aceba",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At opaque cyan the overlap loses its checkerboard on both sides. The ordered side turns cyan while the weighted side retains an amber contribution.",
+      "reason": "With amber fixed at 80%, opaque cyan covers the overlap on the left. The right retains a green mix. The amber crescent outside the overlap is unchanged. The quiz tests that residual colour.",
       "version": 1,
-      "fingerprint": "4ccfafd44c87887050319bd868cdce146843ff02b884d125c41134cd3f59c79e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "59d63ce15710773a8aca23c7bc00ca8c863dcca8e94a232aed624a55b0f2d3c3",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At unchanged amber opacity the description explains why opaque cyan hides amber in ordered blending but the weighted result retains some amber. Keyboard at 320 and 1440 px · Amber opacity 0% to 100%, Cyan opacity 0% to 100%.",
+      "reason": "Verified both opacity axes, order captions enlarged, narrow crescents, saved Studio mix offline and the static ribbons with WebGL off.",
       "version": 1,
-      "fingerprint": "8f95e8bec9dada7c167f9c2d3d7208e5209cfc795d4af0f5cfffe0876aeee8a7",
-      "reviewed": "2026-12-30"
+      "fingerprint": "cd43fdeb6156f415151f5ddf047cd9424d99cfdfa071802e0f2f0b811dd9b7b2",
+      "reviewed": "2027-01-01"
     }
   }
 }

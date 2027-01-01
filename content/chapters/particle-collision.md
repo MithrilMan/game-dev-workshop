@@ -1,25 +1,27 @@
-## Follow a spark through the floor
+## Catch a spark between two pictures
 
-A fast spark can move from above a thin floor to below it between updates. Testing only the new position may find empty space on both sides. A swept test along the traveled segment can detect the crossing and estimate a contact point.
+Try the exercise called Follow a spark through the floor near the end of the page. A spark travels five millimetres every millisecond. The plate begins at 45 millimetres and ends at 55. The spark passes right through so you can examine the timing without a rebound getting in the way.
 
-At contact, the surface normal separates the component of velocity heading into the floor from motion along it. Reverse and reduce the incoming part for a bounce, then damp the sliding part for friction. Screen-depth collision is cheaper in some systems but cannot reliably catch a floor hidden by other geometry.
+Check its position every ten milliseconds. The first check after launch finds it at 50 millimetres, inside the plate. Checking more often should be safer, right? Try every eight milliseconds. Now the two checks fall at 40 and 80 millimetres. Neither finds a spark in the metal.
 
-## Read the arrows component by component
+A swept test looks along the whole path between those positions. It finds the entry at nine milliseconds. With eight-millisecond updates, the game learns about that entry when the second update finishes at sixteen milliseconds. The time of contact and the time you discover it can differ.
 
-Move Restitution in the diagram. The cyan arrow reaches the same horizontal position while its vertical extent changes. On a level floor the horizontal direction lies along the surface. The component perpendicular to the surface is the one that must reverse for a rebound. A tilted ramp would rotate both of those directions.
+## What should the spark do next?
 
-At a restitution of one half, an ideal collision returns half the incoming speed along the normal. For a vertical drop under constant gravity, the next rise is only a quarter of the original drop height. This squared relationship is why a modest reduction in speed can make a shower settle so quickly.
+Look at the incoming arrow in the drawing. Part of the spark’s speed carries it along the floor. The rest carries it down into the floor. For a bounce, that downward part has to change direction.
 
-## Compare the diagram with the sparks
+Restitution tells you how much of that speed comes back. Set it halfway. The outgoing arrow reaches just as far sideways but only half as far vertically. On this frictionless floor the sideways speed has no reason to change.
 
-In the live trajectory, raise Friction to 100% and leave Restitution high. The spark still rises, but now it lands on the contact point because the floor has taken away its sideways speed. At zero restitution the drawing stops at contact even if some horizontal motion remains.
+For a straight drop under constant gravity, half the upward speed buys you only a quarter of the original height. The spark climbs more slowly and runs out of upward speed sooner.
 
-Open the Effect lab and start with Bounce near zero. Watch where sparks stop rising after their first contact. Raise the control and follow the fastest ones. The lab keeps gravity fixed while changing how strongly each spark leaves the floor. Each impact in that shower keeps 78% of the sideways speed. The paired diagram assumes a frictionless floor.
+## Can you shorten a bounce without lowering it?
 
-A useful engine test fires one particle vertically and another at a shallow angle onto the same plane. Compare the height after contact with the distance traveled along the floor. A particle that rebounds correctly but slides too far points to tangential damping as a separate decision.
+Choose No friction in the live study. Notice the highest point of the cyan arc. Choose Full friction. The horizontal speed falls from two metres per second to zero. Check the upward speed. Did the peak move down or just sideways?
 
-## Follow a spark through the floor
+Here Friction removes a fraction of the sideways speed. At zero restitution the drawing ends at the gold contact point. A real spark might keep sliding. Try the shower in the Effect lab too. Its Bounce control changes the rebound while each impact keeps 78% of the sideways speed.
 
-A spark crosses the front of a plate at 9 ms. If you inspect its position every 10 ms you catch it inside. Try every 8 ms. One sample falls just short and the next is already past the plate. A swept test intersects the whole segment and reports that earlier entry when the update finishes. The replay deliberately lets the spark pass through so a bounce cannot disguise a missed detection.
+## Did the picture go backwards?
 
-Now hold the simulation fixed and reorder two snapshots. At arrival three the older snapshot can put the spark back inside the plate. Rejecting that snapshot removes the rewind. The newer state still records that contact happened even though the display never showed it inside. When debugging, compare the first disagreement in simulation time and display time before checking the final position.
+Return to the plate exercise. In its second experiment the simulation always advances in ten-millisecond steps. Swap arrivals two and three and stop at arrival three. The display that accepts every update goes back from 100 millimetres to 50. The display that keeps the newest state stays at 100.
+
+Both have a record of the same contact. This local replay changes the order in which the pictures arrive. Before adjusting a collision test, find out whether the spark first went wrong in the simulation or only on the screen.

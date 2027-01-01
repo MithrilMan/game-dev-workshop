@@ -1,17 +1,23 @@
-## A screw head that vanishes in profile
+## Tilt a mirror, then put it back
 
-A normal map can make a painted circle on a panel catch light like a raised screw. Each texel stores a direction the shader uses when evaluating lighting. In a tangent-space map that direction is relative to the local surface, so it turns with the panel.
+Imagine a row of tiny mirrors laid flat on a table. Tilt one and a bright patch moves across it. Tilt the next one the other way and it might go dark. A change in the direction a surface faces can make a very visible difference to the light that reaches you.
 
-Look along the panel at a shallow angle. The imaginary screw still has no side wall and casts no geometric shadow of its own. If its highlights look hollow even from the front, check the normal map’s channel convention and whether the baker and renderer use matching tangent frames.
+A normal is an arrow pointing straight out from a surface. A renderer uses that direction when it calculates lighting. A normal map lets the artist supply a different arrow at each point, even when the triangles underneath all face the same way.
 
-## Why so many normal maps look blue
+## Read the three strips
 
-Imagine a small coordinate frame attached to the panel. Two arrows run along its texture directions. A third points out of the surface. In a common tangent-space encoding, a normal pointing straight out has zero sideways components and a positive outward component. Mapping those signed values into color channels produces roughly half red, half green and full blue.
+Start with Normal strength at zero. Look at the gold line in the drawing. It’s the edge of our flat panel. The cyan arrows stand upright and the strip of light above them has an even brightness.
 
-A slope leaning to one side changes the red channel. A slope leaning along the other texture direction changes green. The colors are measurements. Treating them like a photograph and applying a display color conversion can tilt a supposedly flat area even before the artist adds a single dent.
+Raise the strength. Find a cyan arrow that leans towards the light coming from the upper left. Check the brightness right above that arrow. Then try one leaning the other way. Has the gold line bent at all?
 
-## A two-lamp diagnosis
+The coloured strip below the arrows stores the directions. In a common format, red and green describe tilt along the two directions of the texture. Blue carries the component pointing out of the surface. Straight out gives about half red, half green and full blue. That’s why a flat patch in the map looks violet.
 
-Increase Normal strength in the diagram. Follow the directions along one ridge and then look at the unchanged profile beneath them. For a test in a material editor, sweep a lamp from left to right across a raised letter. Then move it from top to bottom.
+## Try to see behind a petal
 
-If lighting responds correctly on one axis but appears to reverse on the other, compare the map’s green convention with the shader’s. If the error occurs only where two UV islands meet, inspect the tangent directions along that seam. The baker and shader need to agree on the local axes that give the stored colors meaning.
+Choose No tilt in normals in the study. The coloured map is still visible on the left. Look at the brass on the right, then choose Mapped normals. Follow the bright and dark sides of one petal.
+
+Raise View tilt to 89 degrees. If the petal were raised metal, you might see it stand above the plate. Instead the whole design narrows to a line. The brass still consists of just two triangles.
+
+## Where would you spend the triangles?
+
+For a plaque fixed to a wall, try modelling the rim and the highest part of the horse’s head. Keep the fine strands of the mane in the map. Now walk past the plaque at eye level. Any missing profile will be much easier to see than it was when you stood directly in front of it.

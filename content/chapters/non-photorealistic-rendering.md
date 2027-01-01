@@ -1,17 +1,23 @@
-## Decide which marks belong to the world
+## How do you draw grey with one pen?
 
-Picture a sailing game drawn like an ink print. A hand-painted grain in the paper should sit still on the page. A hatch mark showing the curve of the hull should travel with the ship. Both marks look plausible in a still image, but anchoring them to the same coordinates makes one slide during a turn.
+Think of the light side of a stone beside the steps. You could leave most of the paper bare. On the dark side you might draw a row of parallel lines. From across the room those separate marks start to read as a single tone. Artists call this hatching.
 
-The art direction therefore becomes a set of rendering decisions. Choose which edges deserve ink, how shadow changes stroke density and which details disappear at distance. A slow camera orbit exposes unstable line widths and flicker before a hectic battle does.
+A renderer can make a similar choice. It can calculate how strongly a surface faces the light, then use that number to decide where to put ink. The surface still has a shape and a light source. What changes is the way you show them.
 
-## How black lines produce a middle gray
+## Count the lines
 
-Compare the bright and dark sides of the drawn sphere. Imagine cutting a small square from each side and counting the amount of paper left uncovered. The same black ink can produce two very different apparent grays by changing the spacing of the strokes.
+Take Hatch density down to seven lines in the drawing. Find the darkest part of the smooth ball. Where would you put the next few strokes to give the paper disc the same sense of weight?
 
-Follow the strokes as they cross the form. Their direction can suggest a rounded volume or the grain of a material. A second family of lines crossing the first can deepen the shadow. Watch the live example thicken the strokes and add crossing lines while the spacing stays fixed. A designer now has three separate choices to make about a dark region, even if the palette contains only ink and paper.
+Raise the count to 37 and look towards the lower right. There’s less paper between the lines there. Squint for a moment. Does that side seem to turn away from the light?
 
-## Protect the drawing at a distance
+## Change the pen instead
 
-Let the sailing ship recede until its hatching is finer than the display can show. A row of alternating black and white lines may appear to swim as the camera moves by fractions of a pixel. A filtered version can preserve the average gray, although individual strokes disappear.
+Choose Paper only in the live drawing. The left sphere already has a light side and a dark side. The right has an outline, but very little to tell you where the light is coming from.
 
-Another option is to switch to a sparser pattern with thicker strokes. That changes the drawing while preserving the apparent weight of the ink. Compare the transition with a bold line around the hull. A contour held at a constant width on screen can eventually swallow the entire distant ship, so its own treatment needs a distance rule too.
+Choose Crosshatch. Look closely at the darkest patch. This time the spacing of the pattern stays fixed. The marks get thicker and a second set crosses the first. Change Light angle and follow the shadow across the two spheres. The same lighting calculation tells one side how bright to be and the other how much paper to cover.
+
+## Climb the stairs again
+
+The live pattern is drawn at fixed positions in the image. Imagine holding a sheet of striped glass in front of your eyes while the stones move behind it. That can look right for paper grain. It can look very odd for chisel marks that ought to stay with a particular stone.
+
+Try attaching those marks to the surface instead. Then walk down the hill until several lines fit inside one pixel. You might trade them for fewer, broader strokes or a patch of tone. Check the dome at the same distance. The contour that made it easy to recognise up close could now swallow the whole roof.

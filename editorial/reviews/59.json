@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The threshold and distant stem examples still teach binary coverage. The new link opens the complementary multisample technique for the leaf edge.",
+      "reason": "A black paint spot and a real hole behave differently against sky and brick. The stem calculation explains how a distant mask average of one quarter falls below a half cutoff.",
       "version": 1,
-      "fingerprint": "3bcfdde8aef8d722312bf2f410ea3f7f20c56b02f2485e22c7efdc6b4a7ba433",
-      "reviewed": "2026-12-27"
+      "fingerprint": "2fc3cd3899d7a78e1f89695cf19a69a3b29a377205a85a17bac6fd69f685a054",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "A zero threshold retains even black cells. At the highest threshold only fully white source samples yield opaque green, and the checker is visible everywhere else.",
+      "reason": "At zero the green rectangle includes black inputs. At 1% the corners open. The stalk still passes at 90% and vanishes at 91% without changing the source.",
       "version": 2,
       "fingerprint": "2b5903305c7efb1583f59ad6616df658ae5e8394da67f7aa55c7140dbcd03ea2",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The blue sky remains visible through the smaller scattered holes as well as the large irregular openings. All have crisp leaf edges at 320 px.",
+      "reason": "The irregular holes show the same sky as the outside edge of the ivy. Changing the background would expose the difference between black paint and a cutout.",
       "version": 1,
-      "fingerprint": "11eda6fc3f3d6994f50369939e00183f6b7c2c26142d60d3ad6ff99fe9a3349e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "2c34ea727d17a0f637add8bc171a9ba2c525477f2bf6a57e3733d0ea8b5b46a0",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Masked and Opacity Mask Clip Value sections and Godot’s ALPHA_SCISSOR_THRESHOLD describe the binary test. The new related lesson cites the separate coverage operation.",
+      "reason": "Checked Epic’s masked blend mode and texture mask guide plus Godot’s alpha controls. The strict comparison and treatment of equality are verified in the local shader.",
       "version": 1,
-      "fingerprint": "6b42e6f986fc3c31b2fdea038d84b10b8be937881bf7d634a7156a2abaa0c460",
-      "reviewed": "2026-12-27"
+      "fingerprint": "cfdf7270a0e927be4fd6d8b6f10309e0e39ac5078444b9a4b7639558ffb3a6cc",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Home admits every cell of the rectangular mask. Raising the cutoff progressively removes dim samples, including the gray stalk at the highest setting. No partially blended pixels remain.",
+      "reason": "A wider grey band on the left changes which samples survive on the right. Raising cutoff to one retains the white core. Reset restores the intermediate cutout.",
       "version": 1,
       "fingerprint": "eef5b76b0773d0a11f92fa2ab3cbd5ff6d26acaaf0c30695e7bce5ab0d84292d",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Zero cutoff keeps the entire square and one keeps only the opaque core. Softness spreads the grayscale transition while the checker remains either visible or covered at each tested sample. This is a strict alpha test.",
+      "reason": "The shader discards alpha below the chosen number. A separate checker plane is exposed where the sample is discarded. The green leaf remains opaque at the surviving samples.",
       "version": 2,
       "fingerprint": "3c71086d8aae1d64eb07c3aa323a1a1c9dac254e6c40dc31a9e18f5c56a55b4f",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At a zero cutoff even black mask regions pass. Raising the threshold exposes checkerboard around the leaf while the grayscale input remains identical.",
+      "reason": "At softness 64 a zero cutoff keeps the green square. At 57 the checker shows through around a serrated leaf. Both feedback paths distinguish soft input from a binary result.",
       "version": 1,
-      "fingerprint": "dcbf2e149af9c20353d8c2950baa3e5fb418fbfdebcda00b82b4a1efe73ec75d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "91a80e1b9c946499416327effed4abcb725e4203eb2414f8f549faffac81d1f1",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The cutoff readout reached 0.57 and the explanation explicitly states why even black survives at zero cutoff. Keyboard at 320 and 1440 px · Alpha cutoff 0% to 100%, Edge softness 0% to 100%.",
+      "reason": "Inspected the stalk in the enlarged diagram, changed cutoff by key and restored the leaf in Studio offline at mobile width. The sky and ivy remain without WebGL.",
       "version": 1,
-      "fingerprint": "970f5e7bb7ad7c292911c2acb2e19a13077a8a75d2c5ba6e6fd44f0704069252",
-      "reviewed": "2026-12-30"
+      "fingerprint": "d638dc94b8428b3742d8adbe17c62f00760bbd9f2a1a99212d26286ad43c3cda",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -61,7 +61,7 @@ export const design: Record<number, Exercise> = {
     'What would help the hatching travel with a moving prop?',
     'Anchor the strokes on its surface',
     'Fix their positions on the screen',
-    'The paper may belong to the screen. A stroke meant to describe the hull needs an anchor that follows the hull.',
+    'Paper grain can stay on screen. Chisel marks should stay on the same stone as you climb the steps.',
   ],
   8: [
     ['Two tones', [2, 0, 80], 'Scene'],
@@ -349,7 +349,7 @@ export const design: Record<number, Exercise> = {
     'Which feature could survive a side view as actual relief?',
     'A modeled ridge',
     'A stronger normal map alone',
-    'The map changes the illumination direction used at a point. It cannot move the silhouette.',
+    'The map tilts the direction the surface appears to face. The lamp stays put and the edge of the tile stays straight.',
   ],
   40: [
     ['Raised sun', [80, 15]],
@@ -370,9 +370,9 @@ export const design: Record<number, Exercise> = {
     'The two existing rows still read the height of uncut brass, however deep the scratch gets. A new row inside the groove can pick up the lower values and pull the triangles down.',
   ],
   42: [
-    ['Two layers', [62, 2]],
-    ['Many layers', [62, 40]],
-    'Follow the gold ray in the lower slice. More steps refine the hit along the slice. Compare the dark seams beside the bricks on the right. The flat lookup on the left stays put.',
+    ['Two layers', [72, 2]],
+    ['Many layers', [72, 40]],
+    'In the lower slice, follow the white line to the gold dot. Add depth samples and check where the dot meets the brick edge. Compare the mortar above it. The straight lookup on the left stays put.',
     'Why can the mortar appear recessed while the outer wall stays rectangular?',
     'The lookup moves inside the polygon',
     'The mesh is cut along every brick',

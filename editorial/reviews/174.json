@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The chapter separates the 9 ms geometric entry from the update reporting it, then holds simulation fixed to explain the rewind on the third arrival.",
+      "reason": "The plate separates the nine-millisecond entry from the update that discovers it. The bounce and the reordered display then test two other reasons a spark can look wrong.",
       "version": 1,
-      "fingerprint": "afc1a21e62386f4c23ca3587a3845cde517cc660d011451ff18a439cb3da7e56",
-      "reviewed": "2026-12-30"
+      "fingerprint": "c47a56e191d29b0a158c50c12a519c711917b7803d33ec237798e38399862740",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "With no restitution the cyan velocity lies along the floor. At full restitution the triangles span equal widths and equal vertical magnitudes, with the vertical direction reversed.",
+      "reason": "The cyan velocity reaches the same horizontal position at zero, half and full restitution. It lies along the floor at zero, then matches the incoming vertical magnitude in the opposite direction at full.",
       "version": 2,
       "fingerprint": "5c122d132dde3182b121508adad2051b4608058040c35404226b61743b422983",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Long rain streaks contrast with the splash crown and individual beads above the paving. Both scales of motion remain legible at 320 px.",
+      "reason": "A falling streak and crown of drops on wet paving illustrate a different response to contact from the bouncing spark.",
       "version": 1,
-      "fingerprint": "47d11d8b3915b290ded34b33c9c0614dbdb60371302201461c3867d5cf03e473",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0bc98f04a27fdfbb83de8ff56381609af8173ec8a0f6fe75b95c2665210189f0",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The 20 and 8 ms checks missed overlap. The 10 ms run caught it. All reported entry at 9 ms. At arrival three the reordered displays showed 50 mm inside and 100 mm outside. Ordered delivery removed the difference.",
+      "reason": "The 20 and 8 ms checks missed the plate, while 10 ms found it. Swept entry stayed at 9 ms. Swapped arrival three showed 50 versus 100 mm. In the Effect lab a paused shower lifted from the floor when Bounce rose.",
       "version": 1,
       "fingerprint": "9efa1b67ff813f989b53dc03618c44120f373381659e559d9ea3b8b7c9a3c374",
-      "reviewed": "2026-12-30"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Box2D describes swept contact for fast bodies. RFC 8085 section 3.3 supports accounting for datagram reordering. The replay separates a local acceptance rule from the collision response described by the engine references.",
+      "reason": "Checked Godot and Unity particle collision, Box2D swept contact and RFC 8085 on datagram reordering. The replay uses local snapshots. Neither collision response nor packet loss is simulated in that replay.",
       "version": 1,
-      "fingerprint": "7345c998a5d762ce90338917be569b1d23b1ca2686c9fd09701b1fe43f74907b",
-      "reviewed": "2026-12-30"
+      "fingerprint": "f7311100f5ce8603faf33163127b77a6170ef2d20886f7a39a4d26b6309aed87",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The contact point and incoming path stay fixed. Restitution changes upward speed from zero to 4.40 m/s. Friction removes only the horizontal component, leaving a vertical path at full friction. Sliding after impact is outside the display.",
+      "reason": "The study separates the 4.40 m/s incoming vertical magnitude from 2.00 m/s along the floor. At zero restitution and zero friction the readout keeps 2.00 horizontally even though the airborne arc ends. No sliding phase is drawn.",
       "version": 2,
       "fingerprint": "40087000f8da0337433f0c4f5d84f82a23ec4dcce282e70dfb0d0389c07e1972",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 90% restitution the original friction comparison still removed the horizontal 2 m/s arrow and preserved 3.96 m/s upward speed. The point replay deliberately omits this rebound.",
+      "reason": "At 90% restitution both paths reach the same height with 3.96 m/s upwards. Full friction removes the 2 m/s horizontal component and the cyan trajectory returns to the gold contact. Both answers explain the peak.",
       "version": 1,
-      "fingerprint": "196c9d19c79947cd072016b5bdc7d8c3d98753d2672816135fa40732112cf93a",
-      "reviewed": "2026-12-30"
+      "fingerprint": "cd4e1751160c87678e151caff916d1c0e8e995cacde9f03f004a90767460734f",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At 320 and 1440 px without WebGL the sampled positions and applied times remained in text. Home and End reached the first and final arrivals. The reordered state restored in offline Studio.",
+      "reason": "Verified both bounce presets, narrow readout, enlarged arrows, keyboard replay, ordered and swapped tables, offline Studio reset and illustrated fallback.",
       "version": 1,
-      "fingerprint": "db5aa3f761d892d2896cdd2e26890185f02879ed41bddad4677a2daade31b606",
-      "reviewed": "2026-12-30"
+      "fingerprint": "e4ac9b5c16f2d9ff149c8b02b2cc57e69ccf6087b74b5f08c98e13589ce0f78d",
+      "reviewed": "2027-01-01"
     }
   }
 }
