@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The flat triangle experiment distinguishes refinement from displacement, then tests adaptive subdivision with moving views and shared-edge constraints.",
+      "reason": "The missing flower shows why subdividing and evaluating a height are separate operations.",
       "version": 1,
-      "fingerprint": "286012dc96d5e40408d4421c7eec23777e30f8d7fef0dea431e96073b99b98ff",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f9c5e2239691c54b721e9ed7aeb1535503c104857bd33e5216a9f91f2451144e",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The cyan rows and violet diagonal cuts fit the original triangular outline. At eight edge segments the 64 small faces explain why the cost grows faster than the edge count.",
+      "reason": "The triangular boundary stayed straight from four to 121 faces.",
       "version": 2,
       "fingerprint": "39ebcf2e62d4129398c8bb79c14a31dc2771d39523219f58d3ad1ae2420b674b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The source remains fixed as grid divisions change the result from 18 to 9,800 triangles. View tilt reveals the ridges left between coarse samples.",
+      "reason": "Tilting the panel to 89 degrees revealed the raised profile and preserved the source image.",
       "version": 1,
       "fingerprint": "69c680a557103a58db8e256b9095c40038bd8b0ae084c74fc25a8eba5692e75b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's Nanite Tessellation section covers runtime adaptive displacement. Blender's Subdivision Surface illustrates the separate effect of smoothing a cage. The triangle drawing isolates subdivision without shape change.",
+      "reason": "Epic covers adaptive Nanite displacement. Blender distinguishes smoothing during subdivision.",
       "version": 1,
-      "fingerprint": "6e3bdac45a0991e55dac55c9d41d2d4fcef99245eea45505d20f767dfb85a6b8",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b1b05ec8559f17862452cc36b7e5e74350cf64e99ced52fb182d56dc0820fba0",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The coarse base and tightly subdivided peak remain distinct at phone width. The wireframe illustrates where added vertices can describe the profile.",
+      "reason": "Triangular edges trace the main peak and its smaller ridges.",
       "version": 1,
-      "fingerprint": "b8c3492080a7b0d8ba268d707cc288344ba12761521ec1a1e0b03c92244739ba",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8b1790b1c556b29fc70e52f61077945aa4b2c95647937bd77bcbb6984c5931c1",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Three divisions miss almost the entire stamped motif. At 70 divisions the wire grid follows the fine rays. The side view reveals actual vertex heights on a CPU-built grid.",
+      "reason": "The CPU evaluates the height field on a grid with two triangles per cell. Seventy divisions gave 9800 triangles.",
       "version": 2,
       "fingerprint": "8742d8e7513ba19d0e7921d8fedf79d4dcb857c60215ab00d2b73cec9036d1c5",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 18 triangles the coarse surface misses the flower. The same displacement field resolves petals and concentric rims with 4608 triangles. This is a grid illustration.",
+      "reason": "The same flower was nearly lost at 18 triangles and raised petals appeared at 4608.",
       "version": 1,
-      "fingerprint": "945ea6333ca80742239949d34ea7efd68a068ea30cd602d3f072590023ce5128",
-      "reviewed": "2026-12-29"
+      "fingerprint": "9c2c076ffcea136765744b54f9d632140ab3e2421e05324ece9d16331ef73f11",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The coarse and dense flower grids are distinguished by a triangle count reaching 4,608 and a ridge description. Keyboard at 320 and 1440 px · Grid divisions 3 to 70, View tilt 0° to 89°.",
+      "reason": "Inspected phone wire grid, enlarged triangle, keyboard tilt, offline view and fallback.",
       "version": 1,
-      "fingerprint": "9330532198ddafd904c417b28a97e74b26d930a36501565b34c6d783377255d9",
-      "reviewed": "2026-12-30"
+      "fingerprint": "a6a35f02204e5e6a99746aef2609a7122c1b6b93053586b4364a97a59ccfca83",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The sprite gap in the drawing and the gutter within a fixed cell in the live test serve different comparisons. The cell center calculation explains coordinate remapping before the chapter asks how filtering can reach a neighbor.",
+      "reason": "The star fringe leads from rectangle coordinates to padding and the colours in a mip level.",
       "version": 1,
-      "fingerprint": "6daede7d00027ffb1fe212eb96c27ee9a734dccb5dd142ffbff2c14ee6601ad6",
-      "reviewed": "2026-12-29"
+      "fingerprint": "c9459febec2943440f4bd401c06f12810885c5746ea399a392f73989d1d6b935",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "All four sprite shapes remain intact inside a single square texture. Increasing the gap widens the dark internal gutters and leaves less margin at the atlas perimeter.",
+      "reason": "Wider spacing separated the four sprites without clipping them or resizing the sheet.",
       "version": 2,
       "fingerprint": "df00025713dd08ccc569b55bf7764dfa7f349da9e55ffdaa4da9a78cc2d116a7",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The gutter grows from 2 to 18 px with sprite sizes fixed. The sheet shows where padding could go before edge extension or filtering.",
+      "reason": "The outline and crop moved together from the triangle to the six-point star.",
       "version": 1,
       "fingerprint": "d731e9db54e18500d857ed2f5e0cdf9b10f5ac32db2d69071929c3aaa3f60991",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity exposes padding between packed sprites and Blender describes UV margins. Epic’s rendering guidelines explain why sharing a texture alone cannot establish the number of draws.",
+      "reason": "Unity and Blender cover packing margins. Epic puts texture sharing in context of draw costs.",
       "version": 1,
-      "fingerprint": "536cd5614aa5bba540d3cee258ff14c855bead732ecbe15130fbedd61a503970",
-      "reviewed": "2026-12-29"
+      "fingerprint": "c0264238cd9cfb30aa0d14cc564114d03cbd0677ab29c8a3b1fe0536515bcf35",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "All six silhouettes retain independent margins at 320 px. Empty space is presented as layout, with filtering explained separately.",
+      "reason": "The key and spear on one sheet frame the packing question.",
       "version": 1,
-      "fingerprint": "97ba306baf7b2d872a3614d24980cffe995eb506b32e8eba27716a4142c690fb",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8eb16bf07d45e55aa8a1e60714cbd1e7387843f2b4694a58b60655f7236d302f",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Selecting a corner cell moves the outline and copies its icon into the large crop. Increasing gutter from zero to 20 px shrinks the usable width from 128 to 88 px. The gap illustrates spacing without mip extrusion.",
+      "reason": "A second mesh samples one full UV cell including the dark margin. The study does not extrude edge colours.",
       "version": 2,
       "fingerprint": "7df838fcb3620feba3b7a190f6eeeee93229bee98f75c034f5cd01e8c98d7d2f",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Cell 3 keeps its five-point star. Twenty pixels of margin on each side reduce the usable width from 128 to 88 pixels, with a dark frame in the enlarged crop.",
+      "reason": "Cell three kept the same star. A 20 pixel gutter on each side reduced usable width from 128 to 88.",
       "version": 1,
-      "fingerprint": "2068a0781e57f7156e2fd4560b5cc0744696ad0b178f015a157d78446499cf54",
-      "reviewed": "2026-12-29"
+      "fingerprint": "363a36053133faaf6d5e790d98fa917410e9d16fd97af01b2f88436f58f8cc22",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The star stayed in cell three. The readout exposes 88 usable pixels after reserving the gutter. Keyboard at 320 and 1440 px · Atlas cell 1 to 4, Gutter 0 px to 20 px.",
+      "reason": "Checked keyboard selection, narrow crop, enlarged sprite grid, offline settings and fallback.",
       "version": 1,
-      "fingerprint": "284a27f9c511842d8405a44180ba5640b947c9272a02925fdf698439be4c1c8e",
-      "reviewed": "2026-12-30"
+      "fingerprint": "72345a277303477f8f9bccc7ea39d781dcfdd02acef097b4587f86c09a30d87f",
+      "reviewed": "2027-01-01"
     }
   }
 }

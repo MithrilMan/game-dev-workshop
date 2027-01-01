@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Starting at 102 cm requires 47 complete steps and movement availability by 530 ms. The chapter separates input acknowledgment from actual travel.",
+      "reason": "The two rings set up the question of when damage lands. The recovery example works back from 47 centimetres of required movement.",
       "version": 1,
-      "fingerprint": "20889145c9ea77efbc896951e7459033c05752582cfc64f4e977c9fea301ec6e",
-      "reviewed": "2026-12-30"
+      "fingerprint": "813697f87cbcd5248901099ce3f7f63842c56174203d1b001dd40a0d8f50a0bf",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The filled warning starts empty and reaches the red perimeter at impact. The cyan actor remains beyond that fixed perimeter, separating danger area from elapsed warning time.",
+      "reason": "The outer line stayed fixed around an increasing fill and the cyan figure remained outside.",
       "version": 2,
       "fingerprint": "6f22168ec8cd81f4b72d46203356458bf78d1cc9dccb30d8f91d9fbd308b39a1",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The updated caption puts the knight outside the landing circle. His feet remain clearly separated from the red edge at phone size.",
+      "reason": "The suspended rock and figure beside the ring invite an escape direction.",
       "version": 1,
-      "fingerprint": "ca9fd48f1ebf19396dfd5d648bb773817e5e14bda08f5ecd96d05304b51ce720",
-      "reviewed": "2026-12-27"
+      "fingerprint": "33f5914fe44d8ecebbfbae2282418f38d86f729d87305c374a39b05ed725cbd8",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The pending prompt showed 40 ms remaining at 500. Cancel reached 149 cm and finish reached 148. At 540 both failed. Starting at 103 cm with the earlier request cleared both.",
+      "reason": "The offline Effect lab gave 148 cm after finishing and 149 after cancelling. Starting at 103 also cleared the rim.",
       "version": 1,
       "fingerprint": "01c17ecd6ae0775a5fd2aa5d587536fa80c936aa9f7ea54d4f32e056d3b330fa",
-      "reviewed": "2026-12-30"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Riot describes tactical counterplay and Xbox guideline 107 addresses timed inputs and alternatives. Recovery times and the inclusive radius are explicitly exercise rules.",
+      "reason": "Riot covers counterplay and Xbox covers timed input. The centimetre steps and recovery delays belong to this exercise.",
       "version": 1,
-      "fingerprint": "c6a7e40a15bf280f8f31c2f4a40a0885ce40e67485f3b0fcfd098d31f5c5c5cf",
-      "reviewed": "2026-12-30"
+      "fingerprint": "1500ecbaea57635efb24a3c430d08c6dad50dded14e46be5ca932c713fee2405",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At zero elapsed time only the outer danger boundary is present. The strike covers it at 1000 ms. At the default time the position endpoints switch from an inside to a clear status without changing the ring size. The test uses the center alone.",
+      "reason": "At impact 148 cm counted inside while 149 cleared. The radial test uses the centre only and ignores network delay.",
       "version": 2,
       "fingerprint": "5a0cb93906bbf03323876679d30e3550d8a4c392b451b3025fc548587e9df7e1",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -60,17 +60,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "The warning still compares 500 and 1,000 ms at a fixed 102 cm center. The action replay separately varies recovery and preserves the inclusive hit boundary.",
+      "reason": "At 700 ms the ring had reached the actor at 102 cm with 300 ms still left. At 1000 ms both rings met.",
       "version": 1,
-      "fingerprint": "01581f38626f00f4a567e470d36dfd33fd83ed206e86e05d81e88aba787d5a36",
-      "reviewed": "2026-12-30"
+      "fingerprint": "f75a13c4f412265db69700811beef0f5d57d4a844365b816de37b631649ccea7",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Keyboard steps, event labels and result text distinguished a pending request and actual movement in both themes offline. Emulated touch at 375 px without WebGL reached both actions and the impact step.",
+      "reason": "Exercised both examples with keyboard on phone and desktop and replayed the saved lab in article and Studio offline. Checked still fallback.",
       "version": 1,
-      "fingerprint": "14b664c3affe8bbe869cb8adb06e044f06da932dbf5ce8b801b50c12dbf07c8b",
-      "reviewed": "2026-12-30"
+      "fingerprint": "b0d6d4308c3f68ccb834c7fc761f8d08900a8db32b5dffe96b50d41a5d666a27",
+      "reviewed": "2027-01-01"
     }
   }
 }

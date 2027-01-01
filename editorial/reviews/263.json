@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A four-sample cable predicts fractional coverage. Zero history weight isolates whether the samples contribute, and a switched sign explains stale color at a valid position.",
+      "reason": "A rail narrower than one pixel explains changing the sample position. A lamp going out tests stale colour at a good position.",
       "version": 1,
-      "fingerprint": "35be598d7c5efa6d4691b07ff71df0c111f7b0ceec887f4474a4e81f94bb7c16",
-      "reviewed": "2026-12-29"
+      "fingerprint": "97248d7c1b17b22ad9fb4f11cb118bdec4d70826ea40ae0a77077a833f5734c2",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "One fixed diagonal receives successively jittered tests, with the newest circled in gold. Eight covered samples out of sixteen yield the displayed 50% blend.",
+      "reason": "The centre missed the diagonal. Eight of sixteen jittered tests landed inside and the swatch read 50 percent.",
       "version": 2,
       "fingerprint": "388533c3249fd74c9b97ebec5b744c2d049650bdf275e7ab4b3dc64fb4cfd3bb",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Advancing history adds a circled test point each frame. The fraction follows all accumulated hits on a fixed edge under the stated equal-weight assumption.",
+      "reason": "At zero weight one and twelve phases both left the staircase sharp. Increasing weight revealed the new samples.",
       "version": 1,
       "fingerprint": "5e54a1810987435b31af1011a96cec321873f07b0c4e8d8d251686edf5ff80ed",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Microsoft’s TAA example separates sample jitter, history and motion. Epic’s TSR documentation addresses disocclusion and Unity contrasts temporal and spatial processing.",
+      "reason": "Microsoft separates motion and jitter. Unity and Epic discuss reuse and rejection over time.",
       "version": 1,
-      "fingerprint": "5f9ae041e66791d1ec16bd45f3334d4d5a75157a08eade32aa352ee8c1bb56da",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d4629b03a0ee32659fcad0ba2b10f6a905786161b24ad3793411fbf11cdf8352",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Bright diagonal ropes and fine vertical supports stand apart against the dark gorge. The caption frames temporal behavior as a prediction. Checked at 320 px on the ImageGen study.",
+      "reason": "The narrow cables against blue water are easy to trace into the distance.",
       "version": 1,
-      "fingerprint": "8f14c10a40328a04f5f09a26b0c34e3bcf2835d37f1a22799ed26e9a7ae06d05",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7328da85ca0629907ef788b7dcb7d9eb5579b714c530fa8bf0fa624bd62f62e0",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At one phase the wings match. Twelve displaced phases introduce mixed edge cells only on the right. Zero history weight restores hard steps and full weight exposes the averaged pattern. The wing never moves.",
+      "reason": "The static 34 by 17 grid samples a deterministic sequence. The average changes edge cells without moving the wing.",
       "version": 2,
       "fingerprint": "56bae95e4f916a7046c8374d34b93d4e543232ade6b4d1e397b921c81cfd982a",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "learning": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "One jittered phase gives matching staircases. At twelve phases and full weight the right cells show intermediate coverage along the stripe. The shape stays still.",
+      "reason": "One phase matched both wings. Twelve added intermediate colours to the right steps at full weight.",
       "version": 1,
-      "fingerprint": "ac0a568f50f056a97979b1d6f391bb081e37aab556180f6f359e8fda7f079385",
-      "reviewed": "2026-12-29"
+      "fingerprint": "c8f8e37e80254205436b4cd3bd06e0993df2e3503658ed745e891ccdbe90a7e9",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The diagonal is labeled as a single-frame reference against twelve combined phases at full weight. Keyboard at 320 and 1440 px · Jittered frames 1 to 12, History weight 0% to 100%.",
+      "reason": "Checked narrow diagonal, keyboard weight, magnified points, offline links and still illustration.",
       "version": 1,
-      "fingerprint": "a9560315615d2bb8fabfc296a9797ca4b5ff2ee24332d988cab42a2f7fd17e06",
-      "reviewed": "2026-12-30"
+      "fingerprint": "33d0cca226a35457f09ae276ea9b6f505a60fc99a6175be627aa43eeb6eaf252",
+      "reviewed": "2027-01-01"
     }
   }
 }

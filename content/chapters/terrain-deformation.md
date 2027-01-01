@@ -1,17 +1,15 @@
-## What should a tire rut remember?
+## Ask the wheel
 
-A wheel passing over snow can write a strip of lowered height into a map. The surface samples the changed heights and derives new slopes, so light catches the rut even after the vehicle leaves. A dark stripe painted on a flat road can imitate the color of a rut. Move a light from one side to the other. On a real groove the bright inner face changes sides. A stripe that changes only the base color cannot produce that reversal.
+A dark stripe painted down the road might pass for a rut from a high camera. Lower your head until you're looking along the ground. Can you see the far bank above the bottom of the groove? Could a wheel actually roll down into it?
 
-Drive back across the rut. If the wheel should drop into it, the physics representation also needs the changed elevation. A visual-only deformation may be enough for powder underfoot. The lifetime of the tracks determines how much terrain history has to be retained.
+The drawing takes a slice through a bigger hollow so you can see the contact point. Increase Crater depth and follow the wheel. The dashed line marks where the road used to be. If the game keeps testing against that old level, the cart will appear to ride on air.
 
-## Build a crater from a profile
+## Put the grooves into the hill
 
-In the diagram, follow a line across undisturbed ground, down into the hollow and back over the raised rim. Increase Crater depth and compare the center with the edge. A single event can lower one region and raise another by giving each distance from the impact a different height change.
+Compare Smooth track with Deep ruts. Follow the road over the crest, then turn the view to see across it. Each point of the terrain grid has a height. The example lowers that height near two lines on either side of the road's centre. It also darkens the grooves, so look for a change in the profile as well as a change in colour.
 
-A convincing rim says that material was pushed aside. Its presence alone gives no guarantee that the amount displaced into the lip matches the volume removed from the hole. An artist-controlled profile can favor readability while a simulation of moving soil has to account for where the material went.
+The route is prescribed. There's no cart driving a physics simulation here. In a game you could keep an image of the changing ground heights and write a depression wherever a tyre touches down. The wheel's contact test needs access to those changes if the cart is to follow them.
 
-## Decide how repeated passes combine
+## Drive over it again
 
-Drive across the same strip of snow twice. Adding a fixed depression on every pass can eventually dig through the road. A rule that keeps the deepest impression so far produces a different result. Limiting the displacement to the local snow thickness gives the wheels a firm surface to reach.
-
-Now speed up. A series of separate wheel stamps can leave gaps when the vehicle travels farther than a stamp width between updates. Filling the path between the previous and current contact keeps the rut continuous. If the terrain streams out and returns, the track survives only if its state is retained or reconstructed with the rest of the ground.
+What should a tenth trip do? Subtracting the same amount every time could dig right through the road. For fresh snow over stone I'd give the snow a local thickness and stop lowering it when the wheel reaches stone. For shallow decorative tracks seen from a distance, updating contact for every footprint may buy very little.

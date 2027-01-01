@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The masonry example shows why projected UVs can cross modular joins. A sliding door exposes ownership and depth limits for a world-space projector.",
+      "reason": "A single safe house mark across multiple blocks leads to the choice of where it should stick as doors open.",
       "version": 1,
-      "fingerprint": "2ef62e5604b4d9ca2804f55e95af5bdb024f9b11db6fec9cd27b681c2045019b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9f7e785a84bd5a9e28d7926d3b72c2204deee34c03d21b0c43542ef8d1d50bde",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The symbol follows the square from the left to the right of the wall, crossing mortar lines. Its white center bar remains horizontal and brick boundaries never shift.",
+      "reason": "Moving the square shifted the sign over the courses while leaving its bar horizontal.",
       "version": 2,
       "fingerprint": "8e5bb696331b4f352788520b93d25183f2e5de20ad53a76af339dd97fd9f8a13",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The red cross spans several courses of stone. Mortar continues through both arms and rough stone grain remains visible at phone size.",
+      "reason": "The diagonal brushstrokes continue across differently textured stones.",
       "version": 1,
-      "fingerprint": "2325232ab251be68cd518f1b6a21b141c5663bbc8b1c8a02a8cd0d9d5fa2acbe",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0557b0a69b2b0779f4b8d16bdbe9418e702f191fd0f667fec0ff8d09ba549c6c",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's Decal Actors section explains projection direction, volume limits and receiving surfaces. Mesh Decals provides the comparison with material detail attached to wrapping geometry.",
+      "reason": "Epic covers the projection volume and receiver choice. Mesh decals provide the alternative for attached details.",
       "version": 1,
-      "fingerprint": "a60237d4492ed2f133d5961382f8b8ab1ad9cc1acbdc0f83ba1a2340062ed253",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d45112429293359aebd05b06cf3ec804fa945fcd82e66dba259c227bee8b129c",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving the projector relocates the white bar across fixed mortar joints. The outlined footprint shows exactly which part of this flat wall receives the image.",
+      "reason": "Projector travel swept the enlarged emblem across the staggered courses. Reducing the diameter restored a single small cross.",
       "version": 1,
       "fingerprint": "daf84528daf2830fe3ae1bfe45a626623d7b5b65a6461db9c163bb4eb307d86f",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Sliding the rescue emblem across the staggered wall left the joints bare. At the default center, increasing diameter changed the intersected brick count from 5 to 21. The shared planar projection omits occluder clipping.",
+      "reason": "Common planar coordinates on separate bricks kept gaps bare. The result does not test occlusion.",
       "version": 2,
       "fingerprint": "5044f3c86bfb7b31e91048e9eb0459c20cb4d5f155e92906d0e6b057382aa2ab",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At X 56 cm the enlarging cross intersected 5 then 21 bricks. The symbol stayed aligned across bare joints. The question addresses a common planar projector with no occluder clipping.",
+      "reason": "The rescue emblem centred at 56 cm reached 5 and then 21 bricks. The same joints crossed the mark.",
       "version": 1,
-      "fingerprint": "0ee04733ea41cf1b44962435b3822872d185fe4160440017bb4b4990270e966e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "392702bd1c4497e61e48faf9dfe2a7775e54a86b733500dd90740fe2c9abf0ea",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The enlarged emblem keeps its center and reports a footprint intersecting 21 bricks. Keyboard at 320 and 1440 px · Projector X -190 cm to 190 cm, Mark diameter 55 cm to 260 cm.",
+      "reason": "Inspected phone, enlarged sign, projector keyboard control, saved offline settings and fallback.",
       "version": 1,
-      "fingerprint": "82d28c3929714c1b51b6ffea1ccb20a76c94cfa69e8b85e66274f86158c7eaa7",
-      "reviewed": "2026-12-30"
+      "fingerprint": "1d9e5384fdce89d740182b8dc9ec92e95f71da98333ab12c4bcb054756195080",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -1,17 +1,17 @@
-## Why a neighboring tile leaks into a sprite
+## Tell the game where the star lives
 
-Picture a sheet containing a red apple next to a green leaf. The apple mesh points to its rectangle through texture coordinates. Near that rectangle’s edge, filtering can combine texels from both sprites. At smaller mip levels, one sample covers an even larger patch of the original sheet.
+Imagine a sheet divided into four equal cells. A square on screen would normally read a texture from one edge to the other. To show just one icon, it needs to read half the width and half the height, starting at the correct corner of the sheet.
 
-Extend each sprite’s border color into a gutter and inspect the smallest intended display size. Packing assets together can reduce texture changes when the rest of the rendering state is compatible. It also ties their loading and resolution together, which matters if the leaf appears everywhere and the apple rarely does.
+The pair of numbers that tells the renderer where to look is usually called a UV coordinate. Change Atlas cell and follow the outline on the sheet. Watch which icon appears on the square beside it.
 
-## Find the middle of one sprite
+## Leave some breathing room
 
-Imagine the four rectangles in the illustration filling an atlas with no gaps. The upper-left sprite takes half the width and half the height. Its center lies a quarter of the way across the sheet and a quarter of the way down. A mesh that samples the entire sheet by mistake puts the intersection of four sprites at its center.
+In the drawing, increase Sprite gap. You can move the pictures apart if there's room left at the outside edges. What if the size of each cell has to stay fixed?
 
-To select one sprite, shrink its usual coordinate range to the size of its rectangle and offset it to the correct corner. Increase Sprite gap in the diagram. In the live example, Gutter reserves space inside each cell. The available spacing changes, so an actual packer needs to report the new interior rectangle for every sprite. Empty space and a border filled with repeated edge pixels serve different filtering needs.
+Try Tight packing and Reserved space with the star selected. The sheet is 256 pixels across. Each cell gets 128. Reserve 20 pixels on each side and the picture has 88 pixels of width left. The preview shows the entire cell, so you can see exactly what that space costs.
 
-## What happens when the icon scrolls?
+## Why a gap can still leave a fringe
 
-Suppose a compass needle uses a scrolling pattern. On a standalone texture the sampler can wrap a coordinate beyond the right edge back to the left. Inside an atlas, the needle’s right edge may be only halfway across the image. Moving past it can immediately enter a neighboring symbol.
+To draw a small icon the renderer may average colours over a patch of the sheet. A patch near the border can include a neighbouring icon or the dark gap itself. Smaller stored versions of the sheet, called mip levels, can already have those colours mixed together.
 
-A shader can repeat the pattern in local coordinates before translating them into atlas coordinates, with care at the seam. For artwork that repeats constantly, keeping a separate tileable texture can be simpler. An atlas works especially well when a set of small images is drawn together at predictable sizes.
+One solution is to extend the edge colours of each picture into its margin. The study shows the space you'd reserve, leaving it dark so you can see it. Before shipping the inventory, inspect the smallest menu size. That's where a clean full-size sheet can give you a nasty surprise.

@@ -1,17 +1,17 @@
-## Projecting a latch onto a simpler door
+## What would you like to save?
 
-Imagine expanding a thin envelope around a simplified door until it surrounds the engraved original. During a bake, rays associate locations on the simpler surface with details on the sculpt. The result can store surface directions, occlusion or other measurements in the door’s UV layout.
+You could take a photograph of the carving and paste it onto a flat door. But walk past with a torch and the bright side of every curl in the photograph would stay bright, even when the light came from the other side.
 
-A nearby handle can intercept a ray intended for the panel and leave a mysterious mark. Inspect the projection cage and try baking the handle separately. Padding around UV islands matters too. At smaller texture sizes, neighboring colors can bleed into a seam that looked clean up close.
+Instead, record which way the stone faces at each spot. Imagine a tiny arrow sticking straight out of the surface. That's the surface normal. The three colour channels of an image can store the three components of that arrow.
 
-## Follow a single square of the output
+## From the carving to a flat image
 
-Choose a pixel in the target texture. Its location falls inside a triangle laid out in UV space. The baker can find the corresponding place on the simple model, then search along a projection direction for the detailed surface. At the hit, a normal bake asks which way that surface faces.
+A baker can start at a spot on a simple door, follow a ray to the detailed carving and record the direction it finds there. The simple model's texture coordinates tell it where to put that answer in the image. In the drawing, increase the number of samples and see whether the rays catch both slopes of each ridge.
 
-Trace the rays above the ridge in the diagram. The recorded directions lean differently on either side of the crest, although the destination remains flat. Later the renderer decodes those colors and applies the current lighting. The image contains information that can respond to a new lamp without another bake.
+Try Tiny bake and Detailed bake on the flower. Compare the tips of the petals in the coloured map with the gold tile. Now swing Light direction from side to side. Which picture changes?
 
-## What changes when the latch opens?
+The exercise works out the slopes from neighbouring heights instead of casting rays at a sculpt. The gold surface stays flat. The lighting calculation reads the stored directions afresh every time you move the lamp.
 
-A fixed curl of engraving on the latch can travel with it. An occlusion mark baked onto the wood beneath a closed latch has a problem. The dark patch stays behind after the player lifts the handle. Which parts should influence one another during baking depends on which relationships remain fixed during play.
+## Which curls deserve real stone?
 
-Try a neutral material on both objects and display each baked result separately. A sharply misplaced piece of the neighboring object suggests a projection problem. Correct detail that turns dark in the wrong direction under a moving lamp suggests a mismatch in how the normal data is interpreted. These failures call for different changes.
+Look across the door almost edge on. If the lion's muzzle should stick out far enough to hide part of the mane, a change in brightness won't do it. I'd keep the muzzle and the main outline on the model, then bake the small grooves that make torchlight ripple across the curls.

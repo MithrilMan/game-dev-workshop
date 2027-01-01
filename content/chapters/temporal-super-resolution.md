@@ -1,17 +1,17 @@
-## Build a larger picture over time
+## Four times as many places to fill
 
-A frame rendered at a smaller internal resolution has fewer samples than the target display. By slightly shifting the sampling pattern each frame and mapping previous observations onto the output grid, a temporal upscaler can recover detail that a single low-resolution frame missed.
+Suppose your game shades a scene at 1920 by 1080 and displays it at 3840 by 2160. The output is twice as wide and twice as tall. That gives you four places to fill for every colour you calculated.
 
-Stop in front of a distant wire fence and let the view settle. Then turn sharply to reveal another fence. The first has a useful history while the second must rely much more heavily on current information. Fine moving effects and newly visible regions expose the reconstruction’s toughest decisions.
+You could copy each colour into a square of four pixels. But if a slender bar passed between the original sample positions, all four copies might show the bright glass. Where could you get a second look?
 
-## Four output pixels for each input pixel
+## Move the grid a fraction
 
-Consider a game producing a 3840 by 2160 picture from a 1920 by 1080 scene. Halving each input dimension leaves one quarter as many input pixels. If a wire passes between two samples this frame, simply repeating each color in a two-by-two square gives the wire no new chance to appear.
+In the drawing, add a frame at a time. The edge stays put while the places you sample shift slightly. A new sample might land on stone where the previous one found glass. If you know where each came from, you can use both to describe the edge on a finer grid.
 
-Look at the two grids in the diagram. A slight change in sampling position on the next frame may catch the wire. Unreal Engine’s Temporal Super Resolution can use information from earlier frames aligned to the current view to inform a finer output. The drawing represents the sampling problem. It cannot predict how a particular reconstruction will treat a fence.
+Try One phase and Ten phases on the wing. Each phase is a different placement of the sampling grid. The source still has 28 columns. Compare the continuity of the right stripe with the large steps on the left. Then increase Source width. That's a different way to help the edge, by taking more samples in every frame.
 
-## Paying for the first glimpse
+## Turn back towards the window
 
-Round a corner slowly, then repeat with a sudden turn. A narrow strip of freshly exposed brick has little reliable history on either pass. A fast turn can expose much more of the frame at once. Observe how the brick pattern settles relative to the stationary wall beside it.
+The wing stays perfectly still. This example combines shifted views of it so you can examine the sampling idea. Unreal Engine’s Temporal Super Resolution (TSR) also has to find which old samples still belong to the surfaces visible now.
 
-Now add sparks in front of the bricks. Their brightness can change independently of the wall’s motion. Rejecting old information too slowly can leave a trail. Rejecting it everywhere can make the fine wall texture unstable. The two layers ask for different amounts of history in the same region.
+Try approaching the window slowly and then spinning round to face it. The stonework can fill exactly the same part of the screen at the end of both moves. On the quick turn, much of it may have been behind you a moment ago. That's the view I'd check before choosing how low to set the game's internal resolution.

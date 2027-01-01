@@ -1,19 +1,15 @@
-## Borrow the previous view of the same stone
+## Follow a point on the plate
 
-A noisy shadow estimate on a paving stone may be improved by combining it with earlier estimates. First locate the stone in the previous image using motion information or its reconstructed position. This realignment lets the renderer reuse history even while the camera moves.
+Suppose the car moved five pixels to the right. Pick the top screw on its number plate. At the same screen location in the older image you might find a letter, a piece of bumper or even the road. Where should you look for that screw?
 
-Now let a character uncover the stone. The old location may contain the character’s boot, which is unrelated evidence. Depth, surface orientation and color comparisons can help reject it. Accept too much history and the boot leaves a trail. Reject too much and the shadow becomes noisy again.
+Start at its current position and go five pixels left in the saved picture. A renderer can store a little arrow for each visible point to describe that trip. It's called a motion vector. In the drawing, watch the link between the two positions of the white dot as you increase Displacement.
 
-## Move the image back into alignment
+## Bring the cars together
 
-Suppose the camera pans and a crack in the stone travels five pixels to the right. Combining the previous color at the same screen coordinate with the current one would mix different points on the paving. Instead, start at the crack’s current location and look five pixels to the left in the saved picture. The result can now describe the same patch of stone.
+Choose Old position and look for the double plate. Increase Motion correction slowly. The example knows how far the car travelled. It moves the old car by a fraction of that distance before mixing the two views. At full correction the plates line up. Set Travel to zero and try again. How much work is left for the correction to do?
 
-In the car study raise Motion correction until the two plates coincide. The example can slide a complete car layer across an intact road. A saved frame usually contains just the combined image.
+## What was under the tyres?
 
-In the diagram, increase Displacement and follow the white point on the violet square. Its previous location can supply useful history. Look behind the trailing edge. The gold stripes mark background completely hidden by the square in the older view. That transition is called disocclusion.
+The drawing marks a strip of newly uncovered background in gold. Revealing something that used to be hidden is called disocclusion. Go looking for that piece of road in the old picture and you'll find the car instead.
 
-## When the stone stays still and the light changes
-
-Hold the camera steady and sweep a torch across the paving. Its shadow moves while each point on the floor retains its screen position, depth and surface orientation. All of those geometric checks can agree with the previous frame and still return the wrong brightness.
-
-A renderer might reduce the weight of older samples when they disagree strongly with current neighbors. This lets a new shadow appear sooner, but gives up some of the smoothing that made the dark floor stable. Reprojection supplies a candidate. The history test decides how much to trust it.
+Our example can move a whole car over an intact road. A game saving just the last combined picture has a tougher job. A big difference in depth can warn it to ignore a sample. But even a perfect depth match can go stale. Drive through a pool of light and the very same screw can go from dark to dazzling. That's why finding the old sample and deciding how much to trust it are separate decisions.

@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Swapping team masks while keeping wear intact demonstrates recoloring. A captured flag distinguishes faction identity from player-relative allegiance.",
+      "reason": "Starts with locating allies and returns to the problem of identification when shields turn away.",
       "version": 1,
-      "fingerprint": "860a210b1ff7e9820bf84ebdccccf3655e6a5a9643d54004edec3bc9508b5122",
-      "reviewed": "2026-12-27"
+      "fingerprint": "cef6dd210e6afce22435cf43893827c528bd8fccf5b9a8ce1027aa7d70791a3f",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero band width the triangle and diamond still distinguish squads against matching gray uniforms. The shoulder color expands without replacing either badge.",
+      "reason": "Setting band width to zero preserved the different badges and widening it added shoulder stripes.",
       "version": 2,
       "fingerprint": "ed34c9b5dfebddee2c6c5f4dc802952d5d6bf6dec964a20aa71a0092a4c00b16",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Both red soldiers carry circular shields and both blue soldiers have tapered shields. The two outlines remain distinct at 320 px.",
+      "reason": "The two pairs repeat the colours on shields and helmets.",
       "version": 1,
-      "fingerprint": "8856bee76b7f4a12f20ae89887ca52be0b28bd6787c286a32a06246c4a616868",
-      "reviewed": "2026-12-27"
+      "fingerprint": "830292725362569fcf81390ba921328102d51677d64ad07b3f78e01bf249507d",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Riot keeps primary identifiers legible across costume variants. Its unchanged link still supports checking outline alongside the team colors and symbols. The extra ribbon assignment does not change this article’s sources.",
+      "reason": "Riot discusses persistent identifiers. Valve and Xbox address readability and contrast. The colour assignment is local.",
       "version": 1,
-      "fingerprint": "d91006fccc109deac088934c05418060d998eae07099f00d7f591d7354acca36",
-      "reviewed": "2026-12-30"
+      "fingerprint": "15dae0c1a5795bb36992c5a0cdd6a0938041ff96033706f5afe4921116f0d2f6",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Reducing band width from 48 px to zero removes the shoulder cue while preserving the two insignia. The comparison tests how much identity survives on the same small figures.",
+      "reason": "With hue zero all three shoulders looked reddish, but the middle triangle remained clear.",
       "version": 1,
       "fingerprint": "d16858d07bbd75f0058a19ac3fcee4ec83813aaf7d917f065e8eb27b9efdd4e4",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "With paint removed, the center triangle still differs from the outer diamonds. At full paint only the outer shoulders track the hue slider. Near red they compete with the fixed rival color. This is a static identification exercise.",
+      "reason": "The two outer chassis share hue. The coral rival and the crest shapes remained independent of it.",
       "version": 2,
       "fingerprint": "2f61cfcc83d4a6d28182ea49d82b260aa5d4a8f6ffb89f658e6488b091e560ae",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "The diamond badges still identify the outer pair with paint disabled. Restoring shoulder color reinforces that distinction while the rival retains a triangular badge.",
+      "reason": "At 175 degrees only the marked pair shared teal shoulders. Without paint the central triangle still differed from the diamonds.",
       "version": 1,
-      "fingerprint": "f0648228998435d87dd454c80842e1c898296e72eb1414f9a549cc620d28bccf",
-      "reviewed": "2026-12-29"
+      "fingerprint": "06d9f255d89d49928e20446e0ca44050114b13a7d789d8625bf73e4856d782cc",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The squad, rival, squad order and crest description identify the center opponent even with paint disabled. Keyboard at 320 and 1440 px · Team paint 0% to 100%, Squad hue 0° to 290°.",
+      "reason": "Checked keyboard hue, narrow crests, zoom, saved offline state and non-WebGL illustration.",
       "version": 1,
-      "fingerprint": "32c84fd3c749e8191c48f219a0196c79aa0298426f4402425af53284bc5e4934",
-      "reviewed": "2026-12-30"
+      "fingerprint": "8af20156f15a667ed7d73b3feca8db5630288adb4f0d06673fa0063c43d93128",
+      "reviewed": "2027-01-01"
     }
   }
 }

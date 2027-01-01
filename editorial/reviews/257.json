@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The car can move over an intact background. The violet square and gold strip show why a single saved view can lack valid history despite a correct vector.",
+      "reason": "The number plate screw motivates a backwards lookup. The road and the pool of light expose different reasons to reject it.",
       "version": 1,
-      "fingerprint": "d1311c6f623f341eece14f7106dc205db147d94ce46b86ce3eeeff3b8a6fc908",
-      "reviewed": "2026-12-29"
+      "fingerprint": "eb74942d4e8e0a5ec0d44cc3ff312579da1743f3392c98433fdecef304d825e9",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "A cyan link follows a point on the moving surface. The newly exposed striped band widens to 62 px, separating reusable history from pixels with no previous view.",
+      "reason": "The dot kept its place on the square while the newly uncovered band grew to 62 pixels.",
       "version": 2,
       "fingerprint": "7b50d0e3d60e247d157d15126913ae0304502a4646a4868a7a00357245ab8592",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "With no displacement there is no newly uncovered strip. Moving farther widens the striped area where carrying history forward would reuse the wrong surface.",
+      "reason": "Zero travel aligned even without correction. At maximum travel the 28 percent offset disappeared at full correction.",
       "version": 1,
       "fingerprint": "67d92bedf86c417f8782059f63bf473431bc0248732b53a83dc700d32ea92cfe",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Microsoft’s temporal example explains background and object reprojection. Epic’s TSR documentation treats newly exposed regions separately from reusable history.",
+      "reason": "Microsoft describes reprojection of moving objects and Epic distinguishes newly revealed background.",
       "version": 1,
-      "fingerprint": "6df5293bacb747c1090329693edf1530344c46ba0efbe1a63d0dcbc7eadcf5df",
-      "reviewed": "2026-12-29"
+      "fingerprint": "db076ddd39516d46082453145229fdc3f04e23315050b174fd49de88cff9479d",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Matching hubs stay on the same baseline. The ghost cart is legible against the stone and reveals where new background data is needed. Checked at 320 px on the ImageGen study.",
+      "reason": "The arch and wheel provide reference points for the section of road about to appear.",
       "version": 1,
-      "fingerprint": "5174584f24e472800c0c427b4bb7b533123a2fb489ca0dc923fe63af4de1d31f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "bf854e4c0b8f004e43618699a73f94c34ef0a86731ffa757e387cb46b6fad2c5",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Travel zero produces one car without a shift, and maximum travel widens the residual duplicate at partial correction. The uncorrected history shows two plates and full alignment merges them. No rejection stage is present.",
+      "reason": "A known car displacement aligns two procedural layers. The intact road avoids having to reject hidden history.",
       "version": 2,
       "fingerprint": "7e654a119dc813d315a4d1bd4e8d74ffde5d2fffd6b97d01bb2e277336ec16c7",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 85% travel the two plates align when correction reaches 100%. The skyline is unchanged and no mask tests whether a road pixel has usable history.",
+      "reason": "At 85 percent travel two rear plates merged and residual error fell from 23.8 percent to zero at fixed skyline.",
       "version": 1,
-      "fingerprint": "c1335c9c61cf74353d9f4f37d00b010c910d169b000400cc5d6914ee932f180f",
-      "reviewed": "2026-12-29"
+      "fingerprint": "07ebcf4e5967c29648986f84b5f63db6ffa6af8ebb24a6048a2996095baa297d",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Reprojection aligns the old plate position and reports zero residual error as a fraction of frame width. Keyboard at 320 and 1440 px · Travel 0% to 100%, Motion correction 0% to 100%.",
+      "reason": "Checked magnified displacement, narrow controls, keyboard endpoints, saved offline views and fallback.",
       "version": 1,
-      "fingerprint": "54b12bbaa8d95951125da9309319a1ba0daaf9a45beb6ba0fdffadf1762d77c5",
-      "reviewed": "2026-12-30"
+      "fingerprint": "42ff3fb16f2c383c4792dae7bfbe165dab5ac8a51335338b36611aac54d4a796",
+      "reviewed": "2027-01-01"
     }
   }
 }

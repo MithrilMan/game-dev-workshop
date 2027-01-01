@@ -1,17 +1,17 @@
-## One bullet hole, many possible receivers
+## Give the paint its own coordinates
 
-At impact, orient a small projection volume along the surface normal. For each visible point inside it, the renderer can compute coordinates on a painted bullet mark. The wall mesh requires no new cut and several hits can use the same source image at different rotations.
+Imagine laying a square stencil across the wall. A point on a brick near the top left of the square gets whatever paint belongs in the top left of the design. Just across a joint, the next brick picks up almost where the first left off.
 
-Fire near a corner. A deep projection may also mark the adjacent wall or an approaching character. Limit its depth, filter receiving surfaces or reject unsuitable angles. A visible dark center still leaves the physical wall intact, so penetration and collision belong to separate gameplay logic.
+A projected decal does that calculation for the points on the surfaces it reaches. Each point gets a position relative to the projector. That tells the game where to read the image of the mark. The bricks can all use the same stone texture underneath.
 
-## A symbol spanning several bricks
+## What happens in the cracks?
 
-Look at the red mark and its square projection region in the drawing. A point on one brick and a point on the neighboring brick can both sample the same symbol. The projector supplies coordinates across the whole mark. It has no need to know how either mason chose to lay out the original stone texture.
+Slide the square in the drawing across a joint. Watch the white bar in the sign. Now compare Small mark with Large mark on the brick wall. Find one gap near the centre of the emblem and follow it as the circle grows.
 
-Imagine applying a painted warning to a wall with deep mortar. Let the paint change the color while keeping much of the original surface direction. A moving lamp can then pick out the underlying grain through the pigment. A thick sticker might cover that grain and introduce its own smoother reflection instead.
+The live example projects the design straight onto the front of separate bricks. There's nothing to paint in the gaps. A real wall might have recessed mortar there. A shallow projection could miss the mortar while a deeper one painted the whole joint. This study skips checks for objects in the way.
 
-## What should happen when the door opens?
+## What if the wall opens?
 
-Project a warning across two sliding doors. If the projection stays fixed in the doorway, both panels can slide through the mark. When they separate, the symbol may appear on a wall behind them if the projection extends that far. The scene looks like light from a projector rather than dry paint.
+Imagine the safe house has sliding doors and the cross spans the join. Keep the projector fixed as they open and the doors will slide through the cross. If the projection reaches far enough, the back wall may pick it up too.
 
-For a painted symbol, split the mark between the panels and attach each part to its own moving surface. A temporary pool of projected light might deliberately stay in the doorway. Whether a mark is attached to an object or to a place matters just as much as the shape of the texture.
+That might be just right for a searchlight. To make dry paint travel with the doors, give each panel its own part of the mark and attach it to the panel.

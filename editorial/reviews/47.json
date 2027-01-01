@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The ridge example follows a single baked texel from UV to ray hit. A movable latch distinguishes reusable shape detail from frozen occlusion.",
+      "reason": "A torch crossing a lion carving motivates saving directions and keeping protruding forms on the mesh.",
       "version": 1,
-      "fingerprint": "20ceacd8e44739649297812ed176c4df1de037ada1a65c1af7be1223533f4c24",
-      "reviewed": "2026-12-27"
+      "fingerprint": "24ef5c46a34870dd233eef93eb83462f8ba8a7de073ed239300e426653678e3c",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At four texels the rays hit four troughs and produce an even strip. At thirty the colored normals and corresponding bands of light recover variation across the same ridges.",
+      "reason": "Four rays landed in troughs with a uniform strip. Thirty recovered the alternating bands.",
       "version": 2,
       "fingerprint": "c96a3b6d823414e655c1a7db864a2697ecd938e71a08eb9a97d60296b7864272",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender's Selected to Active section describes projection direction and cage choices. The Normal Map node specifies the tangent frame needed to read the result, while Remeshing covers the receiving surface.",
+      "reason": "Blender documents Selected to Active projection and normal map decoding. The example uses sampled heights.",
       "version": 1,
-      "fingerprint": "d8a6f35eda942ee4876417e974eaf2a4cb8d19e38b31769430d644c987471dee",
-      "reviewed": "2026-12-27"
+      "fingerprint": "71e7ccf0b70d255a15707b4d6b462ea11223d57f6dd8ae47c1a36d1d0f888362",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The circular border, mane and mouth correspond across both medallions at 320 px. The artwork represents a bake without supplying an actual normal map.",
+      "reason": "The stone mane and encoded curls align on either side of the face.",
       "version": 1,
-      "fingerprint": "f57ce5ec8c22951886eda921cdcaafe297bbe113fc4254963893c33cdbb2b760",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e1fed526fb29c4554743f05058a31f0c8bf148e6d5ec8ce1788428f8944a5bab",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Reducing the bake to four texels makes a uniform light strip despite four ridges. Additional rays recover distinct slopes. The discrete sample count explains the missed detail.",
+      "reason": "Reversing the light flipped bright petal edges while the map stayed fixed.",
       "version": 1,
       "fingerprint": "72258ab24459dcd6242f874d6dc07f0033838f6cc03c3536379286b503f8c812",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "A 4 px bake loses the flower that reappears at 96 px. Opposite light directions flip the highlight on the gold receiver while the encoded tile stays fixed. The CPU estimates slopes from adjacent heights on a flat domain.",
+      "reason": "The CPU estimates directions from height differences. At 96 pixels the flat receiver used 9216 normals without projection rays.",
       "version": 2,
       "fingerprint": "681cedb31bb011543ae57ae7e4720ce67872a4e0f02ec9eb0216938fd195d8b9",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Sixteen encoded normals collapse the flower to blocks. The 6400-sample bake restores petal highlights without displacing the receiver.",
+      "reason": "The gold tile went from four by four blocks to individual petals with 6400 normals at the same angle.",
       "version": 1,
-      "fingerprint": "b07c9a8df7cef5341baaa0a3d875f8f95c4b95abdabdb816684921e1e9e0d665",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0bff1a5b99cdd5ec58a986237bc49d09c0327385b37e60c52f004cc0b3475383",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The detailed bake reports 6,400 stored normals on a flat receiver. The tip detail belongs to the stored response. Keyboard at 320 and 1440 px · Bake size 4 px to 96 px, Light direction -70° to 70°.",
+      "reason": "Checked mobile gold tile, magnified rays, keyboard light, offline settings and fallback.",
       "version": 1,
-      "fingerprint": "9eb255f203cd9d12b78ef04e2cc3fe198530e9729fdc9c845e6b944e26e603b0",
-      "reviewed": "2026-12-30"
+      "fingerprint": "3204d56ba2e8952e060aab550c450b1c7b47640941fbc16cf5ce7c64cf4173c3",
+      "reviewed": "2027-01-01"
     }
   }
 }

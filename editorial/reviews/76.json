@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A moving lamp separates an actual groove from a painted stripe by reversing which face catches light. Wheel contact and repeated passes identify separate collision and persistence decisions.",
+      "reason": "A returning cart exposes the difference between changed colour, visible height and collision height.",
       "version": 1,
-      "fingerprint": "3a862868d3f751b88d7dd4d066fd66c31d7f6476fe0466a5b32e7b2ac0c8464b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "4430a40b86cf176cdab947eb1c7de6b121267c5ad84366026aedd753a8abc900",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The old level is visible across the depression. The active wheel descends until its amber contact point reaches the new profile while the ghost wheel stays at the old height.",
+      "reason": "The amber contact followed the new hollow below the dashed line while the old wheel stayed outlined above it.",
       "version": 2,
       "fingerprint": "72bf640a29071e70604ce347fd5e404a49b14c380788c0d7da233fa537ef8427",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The first footprint shows an inset tread pattern below an uneven snow lip, with shadows along the near-vertical walls clearly visible at 320 px.",
+      "reason": "Lit edges reveal the indentations left by boots in snow.",
       "version": 1,
-      "fingerprint": "966d6b9b1db012ea9400c913f8e1cbb0a56b9573bde2ad617184aa462c159fea",
-      "reviewed": "2026-12-27"
+      "fingerprint": "fcdccaa2bf65fefc5da05b80b32d1592f4e31f30f2451f8dcfcf08efc0c69154",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Rutting now changes both the surface profile and the shading in the depressions. View rotation exposes the crossing at the crest without changing wheel spacing.",
+      "reason": "Turning the hill preserved the 0.266 readout. Zero rutting removed both grooves.",
       "version": 1,
       "fingerprint": "fea9681a14d72ed512115de1d52e3e0dad0bfb4a825890dcab006855b6d11e33",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity TerrainData.SetHeights documents region writes and terrain update costs. Epic describes material vertex offsets and drawing into render targets. Its virtual texture reference concerns cached shading, separate from collision.",
+      "reason": "Unity documents region height changes. Epic covers vertex offsets and drawing into render targets. Collision is separate.",
       "version": 1,
-      "fingerprint": "7481bcfa056786ef504cadfb6f905a1ab69022c904283ba64628548781e58f4e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "e43741988aeffabccd93acaa607f4003638b58d4351f096ee4c6ada78c3ea381",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The flat ochre road at zero develops two dark grooves at high rutting. Their spacing follows the winding route in both views. The troughs are prescribed displacements.",
+      "reason": "Two prescribed bands lower heights by up to 0.280 units and also darken them. No tyre or collision simulation.",
       "version": 2,
       "fingerprint": "fb1b7186f70e738f5e0e6bda807d5a0de716336afff54a0bcb5e1b4f488ebac3",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Two dark grooves followed the same crest at 0.266 depth and disappeared at zero. The visible displacement and accompanying tint cannot establish a change to wheel collision.",
+      "reason": "At 95 percent two winding cuts replaced the smooth orange strip at the same angle and spacing.",
       "version": 1,
-      "fingerprint": "b741736a9451b3dd07a390bb776a4663ac593e21ea9ee4be5b4de28cc3bad8df",
-      "reviewed": "2026-12-29"
+      "fingerprint": "63f303916abba709baa83521121a9fe2082f7fe035ff0e2f2a03e54b51103679",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The paired wheel tracks have fixed spacing and the deeper preset reports a rut depth of 0.266. Keyboard at 320 and 1440 px · Rutting 0% to 100%, View angle -180° to 180°.",
+      "reason": "Inspected phone profile and enlarged contact wheel, keyboard rotation, offline restoration and fallback.",
       "version": 1,
-      "fingerprint": "ede26906964c7db1ae8bbf13234da30740432a439c4012ec3d8ad708825c25f8",
-      "reviewed": "2026-12-30"
+      "fingerprint": "0e5f2659eb44336b433c01b27b46221e2b3526e1fd224b50180aef8cea2d86e2",
+      "reviewed": "2027-01-01"
     }
   }
 }

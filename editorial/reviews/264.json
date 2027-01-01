@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The 1080p-to-2160p count separates the number of input pixels from reconstruction quality. A corner reveal and moving sparks explain history rejection in TSR.",
+      "reason": "A window coming into view explains why four output pixels per input need fresh evidence and why a fast turn matters.",
       "version": 1,
-      "fingerprint": "21f90683eaea51c32a852813b51f068d7130b8fe66c3a7af0389f5e0ec76f9ed",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3d5e72db400d94ec6bc9211a1f49935a6b65f9047539c0f6a753b797435d789b",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The source remains a 16 by 8 staircase. Four distinct offsets progressively replace duplicated coarse values on the finer grid, illustrating the extra information available in a static scene.",
+      "reason": "One offset repeated blocks. Four offsets filled a finer diagonal while the upper 16 by 8 grid stayed still.",
       "version": 2,
       "fingerprint": "330059c26f130aba1c0579650aa076d3f81fd0135d1b40792db0c84e2f7229d6",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s TSR convergence example relates input resolution to the number of frames required to collect samples. AMD’s temporal integration guide adds motion and reactive-mask considerations for changing regions.",
+      "reason": "Epic describes TSR convergence and newly visible details. AMD discusses temporal inputs and changing regions.",
       "version": 1,
-      "fingerprint": "3a931cfcce100a8f66435cfe113a4df6d63bfd02e3ff1d2e7f7bda8de7ed10fe",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8831fa33ea19d4f313daf4e9386f138c85cc21d8a3c5c51c7895e090cafef4e7",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The window spans both sampling scales. The text identifies a reconstruction goal without claiming measured performance. Checked at 320 px on the ImageGen study.",
+      "reason": "Stone bars cross bright glass, giving a narrow detail to seek at low resolution.",
       "version": 1,
-      "fingerprint": "ea95373aff49b0e459edf80876500527c1d862c07a89a0aceddcb5b032f669e3",
-      "reviewed": "2026-12-27"
+      "fingerprint": "dd8bff5f75afdb66900664fc9872329e2fffc5d3e86df294043fb6752220f28b",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Adding the second and third offsets fills distinct positions before all four are present. The example explicitly limits this reconstruction to aligned static frames.",
+      "reason": "Changing width narrowed both staircases. Changing phases at fixed width smoothed only the right.",
       "version": 1,
       "fingerprint": "befca1f2ceb8013531c23dc4bda3711ed833310a8884eb3b9d829c457764acab",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At 24 columns the left edge has broad square steps. At 150 they narrow. One phase leaves both sides alike and twelve give a continuous right-hand stripe by sampling staggered grids in a static image.",
+      "reason": "The fixed wing gathers staggered grids without motion or rejection. This isolates sample placement from a full TSR implementation.",
       "version": 2,
       "fingerprint": "dd043ff68b8b3f40ac191e6f993e6fad4a0fee8eb6a886f5b35ce1236612145d",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 28 source columns the first phase leaves broken cyan steps in both panels. Ten phases give a more continuous stripe on the right without changing the source grid.",
+      "reason": "At 28 columns one phase matched the left staircase and ten joined the stripe on the right.",
       "version": 1,
-      "fingerprint": "7ddc01043748f56a038e99e77001ffcc06f5ee3dc3388d3e0db49614fd01ebdf",
-      "reviewed": "2026-12-29"
+      "fingerprint": "c9d9f45bce2df5cb3bee5d1f62ae031a2e413c702b688a3c4e4cf15931a66992",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The coarse source grid remains identified while the right stripe combines ten jitter phases, separating continuity from source resolution. Keyboard at 320 and 1440 px · Source width 24 to 150, Accumulated phases 1 to 12.",
+      "reason": "Checked narrow wings, enlarged grids, keyboard, offline links and fallback.",
       "version": 1,
-      "fingerprint": "b9fd709e86848e9eb4e130b0d60ea4106732751390eef8a6ea3d65aa9da6e644",
-      "reviewed": "2026-12-30"
+      "fingerprint": "bd3fcb53695c7b17d3747ea6620d737d409b212d2fad85c4477aa02f18bfb384",
+      "reviewed": "2027-01-01"
     }
   }
 }
