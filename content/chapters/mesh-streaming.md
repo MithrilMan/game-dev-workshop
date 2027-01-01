@@ -1,17 +1,23 @@
-## What geometry must be ready around the bend?
+## The view opens in ninety metres
 
-A mountain pass may hide an entire city until the camera rounds a corner. A streaming system can keep a coarse representation available and request finer mesh data as the city becomes important. The current frame can only draw detail that has actually reached usable memory.
+Imagine the last bend before the bridge hides the town. When you round it, you’ll see every roof at once. If you request the buildings ninety metres before the bend and walk at three metres per second, the game has thirty seconds to get them ready. Drive at thirty metres per second and it has three.
 
-Travel the road slowly and then repeat at vehicle speed. A sudden change in silhouette can reveal a late request. Choosing the desired geometric detail and transporting that detail are related decisions. A perfect selection rule still fails visually when the requested data arrives too late.
+A detailed model might sit on storage in a compressed form. Before you can see it, the game has to read the data, unpack it and make it available to the graphics processor. A request can be perfectly sensible and still arrive too late for the frame you’re looking at.
 
-## How early is early enough?
+## What do you draw while you wait?
 
-Suppose the first clear view of a district begins ninety meters down the road. At a walking speed of three meters per second, the streamer has thirty seconds before that view opens. At thirty meters per second, the same stretch provides only three. A request that completes comfortably for a pedestrian could miss the deadline for a vehicle.
+Set Resident detail to zero in the drawing. Resident just means the data is already available in memory. All five buildings still have a place on the street because the game has kept a simple shape for each one.
 
-The delay includes more than reading bytes. Geometry may need decompression, preparation and transfer into memory usable by the renderer. Predicting a route can hide this interval, but a sudden turn towards another neighborhood can leave the game holding detailed data for the wrong destination.
+Bring the detail in slowly. Look at the top edge of the first building. A sharper picture painted on the front could give you windows. Could it put that peak above the old roofline? Here the arriving data changes the geometry itself.
 
-## Choose the shape to keep ready
+## Separate the request from the delivery
 
-Move Resident detail and watch the district in the illustration. The largest forms establish the skyline before the nearby facades gain detail. A tower roof that players use as a landmark may deserve space in a coarse representation even if its windows can wait.
+Choose First two sections in the study. Imagine standing still while you wait for the other six. Increase Arrived sections one step at a time. Each wire cage marks the space for a section. Watch when the walls and windows actually appear. Turn the row using Inspection turn. Does that cause another delivery?
 
-Now approach the entrance of a tunnel at speed. A proxy that closes the opening can make the driver brake even when the collision model already permits passage. Check visual continuity and playable space separately. Displaying more geometric detail can solve a missing arch, while the actual path may depend on another representation entirely.
+The controls deliberately separate what you can see from what has arrived. The example builds all the pieces locally and lets you advance through a fixed sequence of arrivals. It measures no loading time.
+
+## Back to the bridge
+
+Try the drive again after waiting at the bend. If that fixes the skyline, check when the game requested the data and when it became usable. If the roofs still pop at exactly the same distance with everything loaded, check the rule that selects a level of detail instead.
+
+A tower that tells the driver where to turn might deserve its distinctive roof even in the simplest model. The windows can wait.

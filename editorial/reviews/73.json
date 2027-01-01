@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The variation control separates blade-scale repetition from large patches. Moving clouds and rotating sunlight distinguish a material variation from baked lighting.",
+      "reason": "The trip from the mill explains what happens to yellow tips at distance. A twenty-metre dry patch crosses ten two-metre tiles. Repeated flowers expose a separate placement problem.",
       "version": 1,
-      "fingerprint": "fbdd8f7650745cc1f3f3efed4b2d6dc1d27dcefedce17281db23dff972856b3c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e40b3743879017d35ce45e150a0184c1882fceab9fb7414a4edeb2317f407d89",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Repeated green tufts gain broad straw-colored bands that cross several cells. The repeated three-leaf silhouette remains intact, exposing what tint variation cannot fix.",
+      "reason": "Increasing Variation makes diagonal bands of gold across several groups of leaves. Each middle leaf stays on the same row and the repeated shape is still countable.",
       "version": 2,
       "fingerprint": "4094275180145ec05231286c6429efbc96b1df1167eb6d40faf36cfd853b8d12",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Green and gold fields remain distinct well beyond the windmill where blade detail is gone. Color grouping survives reduction to phone size.",
+      "reason": "Gold patches span the hill near the mill. Their scale is visible well beyond the individual blades in the foreground.",
       "version": 1,
-      "fingerprint": "5f52bdddb6544de0894497fb3efd979a1e69a0e8d49a00d970f7f623c794620b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d9be3d7e30a0798091d5d37b97e2257f4d9cfbc544492a9f7d7222e2b6756070",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Variation broadens the color contrast over several tufts. The same small shapes remain easy to count at full strength, exposing the limit of color variation.",
+      "reason": "At zero tint I changed Patch frequency from one to six and saw the same green plot. Full tint restored warm patches.",
       "version": 1,
       "fingerprint": "357dac5acb54861ea01ebb94dc9c9cbd37fec69593f09987b406e75c9a97725a",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "The Macro Variation section at Unrealcode illustrates sampling a large variation texture at multiple scales to break up repeats. Epic's Detail Textures shows the complementary close-range layer.",
+      "reason": "The landscape material guide describes blending, the landscape example covers macro colour and Epic’s detail texture example addresses a different scale. NVIDIA’s bombing chapter is a separate placement technique.",
       "version": 1,
-      "fingerprint": "7d561d659aeb14e8e58e66da82a2ddef83d50f287b1d7a71ee1be4e41551a1d2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9097c6d4e5e6512ef3a9862808facb0fcba017902f0d301ac5a70a15778f5dc2",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Zero tint leaves a green plot. Full tint reveals straw patches whose scale shrinks as frequency rises. The same 580 blades keep their positions and silhouettes. Only vertex color changes.",
+      "reason": "The 580 blades sample a fixed field at scaled coordinates. Patch size changed at the same density. The colour calculation leaves the generated vertices and light alone.",
       "version": 2,
       "fingerprint": "1c9b80a0edf53941bca7773884fdb3fd1cfa7fbbb03dca79da10e9daa3658897",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "Reducing frequency from 6 to 1 gathered straw-colored tips into a broad patch on the right. All 580 blades held their outlines. The flower question identifies repetition a tint field cannot remove.",
+      "reason": "At full tint a frequency of six gives scattered gold, while one gives a green left side and straw on the right. The same blade tips mark the front. The quiz tests a shape that tint cannot hide.",
       "version": 1,
-      "fingerprint": "86e91a3ebc716e533055e96374452328b9ac85f1a47e6c22ab91e19d4990d9bc",
-      "reviewed": "2026-12-29"
+      "fingerprint": "93ccb924690baf6a388c23128cd078076481b53c3214e04ef75bcbb53725425f",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The patch-frequency description explains neighboring tips sharing color while the count stays at 580 blades. Keyboard at 320 and 1440 px · Tint variation 0% to 100%, Patch frequency 1× to 6×.",
+      "reason": "Checked blade outlines on phone, reversed the illustrated field by keyboard and restored broad patches offline. Both disabled WebGL views keep the hill available.",
       "version": 1,
-      "fingerprint": "e841cb6bc9d93b9e522be726d1089e021cdad5ab18f60f5695d32474d90e8ae4",
-      "reviewed": "2026-12-30"
+      "fingerprint": "05463c4c01477f649d5c62ca55ff56ace413d5281a28fc45d1ab7f43a9a81591",
+      "reviewed": "2027-01-01"
     }
   }
 }

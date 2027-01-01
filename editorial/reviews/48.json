@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A worked dust and chipped paint calculation connects masks with layer order. The wet varnish comparison separates area coverage from optical layering.",
+      "reason": "Washing a loading ramp motivates keeping the steel, stripe and dust separate. Reversing the controls reveals what happened under the dust and leads into the clear coat case.",
       "version": 1,
-      "fingerprint": "2a86f1643c710dfe256d6a1df07b043cb17cc13f1544a6d7c327f81b1b0ac983",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8c33844ba0bba5b53b7988ccba27fa91b6dd9234adca3df3df8d1799c121df2b",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "New amber deposits cross the seam between the purple paint and exposed gray surface. The outline of the chip never moves as the top mask fills.",
+      "reason": "The gold grains cover purple and grey on opposite sides of the notch. Zero dust restores the original notch with the same edge and location.",
       "version": 2,
       "fingerprint": "44b9e39c073591bfa2259300473d4dc7e015b8ade535c2b5fa84c6f025f63a8b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Pale dust catches in the gold scrolls and a dark substrate appears under broken red paint on the lower right, both readable at phone size.",
+      "reason": "Red paint, exposed chips and grit around the raised gold leaf support the order of application question.",
       "version": 1,
-      "fingerprint": "7c707106fa951d9b0ebebb3e13339a35d9080ffcdd37acbb3358ec4b58e52ff5",
-      "reviewed": "2026-12-27"
+      "fingerprint": "35483f2f368479ac6e8c052e45abd12d7bf27809c23651ed0f9a91509fac99b6",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's Material Layer Blend Asset documentation separates surface attributes from the blend rule. Its Layered Materials overview adds function-based alternatives and the cost of evaluating layers.",
+      "reason": "Epic’s Layered Materials guide covers sub-materials and per-pixel masks. Its Material Layers workflow explains the blend stack. The study limits this to colour.",
       "version": 1,
-      "fingerprint": "4cf4f5c9ca78a588fbc84f2e7b5d59e41017a278a08acfa97739a920991b00bb",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0b7e1e9ed2a853bdf47a717c30a206eee4c318c8d248095ab400014913dc8f75",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Reducing coverage removes the dust and reveals the precise underlying chip again. Increasing it places gold grains across both exposed regions without repainting the original mask.",
+      "reason": "Checked full dust with both zero and full wear. Both looked sandy. Clearing dust revealed the intact stripe after the hidden change.",
       "version": 1,
       "fingerprint": "30eab5766960afaab368b43e60922bbacfd3338d784a1fcd2a86b12c8d6e6882",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Removing paint reveals steel beneath the teal finish and gold stripe. Full dust masks both layers, while zero dust leaves the chip boundary clear. These ordered masks blend colors only.",
+      "reason": "Two distinct masks combine the enamel over steel and dust over that result. At full wear the stripe disappears along with the teal. The shader does not calculate clear coat reflections.",
       "version": 2,
       "fingerprint": "e486ca93cefbac95a8a0c6ee0a2ad1074d3dbc0e6158058f88c46012e8b219be",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At 51 percent paint loss steel breaks through the teal enamel and interrupts the yellow stripe. Both layers remain visible together, with dust held at 12 percent.",
+      "reason": "At 12% dust the yellow stripe crosses all four panels at zero wear. At 51% wear holes reach the right side of the stripe. The question checks which layer can still cover those holes.",
       "version": 1,
-      "fingerprint": "795c02ac6b4da7dfb12ac617e6f68be4575900418c32c5ea74db96527d17e5d1",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ed49fbd535c74ef22f747665dabef1f081a6b746f08bb87bfc24d803f1efc89c",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The named steel, enamel and dust order explains which layer appears through the worn stripe. Keyboard at 320 and 1440 px · Paint loss 0% to 100%, Dust cover 0% to 100%.",
+      "reason": "Followed the notch enlarged and the stripe on the narrow page. Keyed wear, reset, tested offline Studio restoration and checked the illustrated fallback.",
       "version": 1,
-      "fingerprint": "62aa3f72d51f153c8cde2e1339fca0d5051892cd3c444d1d858c13cfcd4fdb1a",
-      "reviewed": "2026-12-30"
+      "fingerprint": "c63b68580ae27dc806597500cbc2e39f0855fb8e497ee829d5a15657872702b6",
+      "reviewed": "2027-01-01"
     }
   }
 }

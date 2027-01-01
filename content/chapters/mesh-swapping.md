@@ -1,17 +1,23 @@
-## The instant a window breaks
+## Two lanterns, one place in the world
 
-An intact window and a frame with jagged glass can be separate assets sharing a pivot and dimensions. At impact the game replaces one with the other, adding a short spray of shards to bridge the change. The new shape and damage state can persist without simulating every fragment.
+An artist can make an intact lantern, duplicate it and cut a hole in the glass of the copy. In the game, a single lantern keeps track of whether it has been hit. When it breaks, the game tells the part responsible for drawing it to use the second mesh.
 
-Step through the change one frame at a time. Misaligned hinges, a floating frame or an old shadow can reveal the swap. Collision and navigation need to change consistently too. A visibly open window that still blocks the player creates a much more consequential mismatch.
+A mesh is the collection of vertices and faces that gives the model its shape. Replacing it leaves you free to keep the same object holding the light, playing the sound and remembering what happened. A few flying fragments can sell the impact. By the time they settle, the replacement has been on screen for quite a while.
 
-## Why a pivot matters after the impact
+## Where should the new model sit?
 
-In the diagram, follow the hinge rather than the changing outline. Picture the door already open at forty degrees when the hit arrives. Its position and rotation are applied to the new model around that new model’s local origin. If the artist centered the broken version on its remaining wood, the hinge will jump sideways as soon as the swap happens.
+Try the door in the drawing. Stop at 49% damage. Watch the little cyan hinge as you cross the white mark. In a single step the handle disappears and the wood gives way. The hinge stays put.
 
-One way to check a pair of assets is to draw both in the same place with different wireframe colors. Rotate the pair through the full opening arc. The intended frame, lock plate and hinge pins should continue to agree wherever the design says they survived.
+Imagine the door was swinging open when the stone hit. The game places the new door using a reference point called its pivot. If you put that point in the middle of whatever wood remains, the broken door can jump sideways. Give both versions the same hinge pivot and try rotating them together. The surviving wood should line up throughout the swing.
 
-## A crack today, a hole tomorrow
+## Can you walk through the wall?
 
-A gate can have three authored states. The first heavy hit selects a cracked panel, the second leaves an opening. A saved game only needs enough information to choose the right state and restore its pose. The short impact effect has already done its job and need not play again when the area loads.
+Start at zero in the wall study and count the blocks. At First break one goes missing. Open breach removes enough to see through the bottom of the wall. Turn the view to check how far the opening goes.
 
-Now let a player cut a hole anywhere on that gate. Every possible cut would need a matching replacement. A small library works well for a limited set of recognizable outcomes. A freely placed opening points towards geometry that can be modified where the hit occurs.
+Those are three prepared arrangements. The example changes what you see. To let a character through, check the shape the game uses for collisions as well. If a companion refuses to follow, check whether its route through the opening is available.
+
+## What should survive a reload?
+
+For the lantern, saving one fact may be enough. Was the glass broken? Load the matching model and leave the shower of fragments in the past.
+
+Now give the player a tool that can cut the glass anywhere they like. How many replacements would you have to prepare? The more the exact position of the hole matters, the more attractive it becomes to change the geometry at the point of impact.

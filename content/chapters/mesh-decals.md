@@ -1,17 +1,23 @@
-## Wrap a painted stripe around a pipe
+## Give the marking a shape of its own
 
-A flat projection aimed at a cylindrical pipe stretches towards the grazing edges and may hit the wall behind it. A thin mesh following the pipe’s curvature gives the stripe its own UVs and limits exactly where it can appear.
+A projected decal works beautifully for a splat on a flat wall. On the pipe, a little extra geometry buys you something useful. You can decide exactly where the marking goes, including the part you can only see from the other side.
 
-Keep enough segments to follow the curve and inspect the gap from the side. Too close and depth precision can cause flicker. Too far and the stripe appears suspended above the metal. This control is particularly useful for seams, edge wear and labels placed repeatedly along a manufactured asset.
+Build a narrow ribbon out of connected triangles. Fit its edges to the pipe and give it its own texture coordinates, often called UVs. Think of one coordinate as a distance along the tape and the other as a distance across it. The artist can now move a line along the pipe without repainting the metal.
 
-## Build a weld from a short sample
+## What happens at a corner?
 
-Take a close look at the seam in the diagram. A repeated bead turns the corner with the panel. Imagine unrolling that line into a narrow ribbon. One texture direction runs along its length, carrying the repeated beads. The other crosses its width, fading from the raised center into the surrounding metal.
+In the drawing, extend the weld until the last bead reaches the vertical edge of the box. Before you go any further, guess where the next bead should land. Follow it onto the other face. Even though the direction changes, the beads keep roughly the same spacing.
 
-Measure the spacing along the fitted ribbon. If one long polygon takes the same texture length as a short one beside it, the beads stretch and compress. Giving each segment texture space in proportion to its length keeps the apparent scale of the weld consistent as it turns.
+To do that with a repeated picture of a weld, give a long stretch of ribbon room for more repeats than a short one. The live drum lets you see what happens if you forget that part.
 
-## When does the ribbon need thickness?
+## Try to keep the warning stripes the same width
 
-From a normal viewing angle, a narrow strip that changes the shading direction and roughness can look convincingly raised. Look across the panel almost edge-on. A flat strip has very little profile to show. A large weld meant to catch the sunset against the skyline may need actual rounded geometry.
+Choose Short strip. Find the diagonal stripes between the metal rims, then switch to Wrapped strip. There’s more tape around the drum. Did you get more stripes?
 
-A moving seam adds another decision. A decal that crosses a hatch from the lid onto the frame can stretch across empty air as the hatch opens. Split the marking at the mechanical joint and attach each piece to its own panel. A genuine weld across that joint would tell the viewer the hatch was sealed.
+The study stretches the same image over a longer arc. If you need a consistent stripe width, repeat the pattern as the arc grows. Move Sticker height to check that the strip has its own placement. The rivets make good fixed landmarks. Here the strip is opaque. An engine decal can instead modify properties of the metal beneath it, such as roughness or the direction used for lighting.
+
+## Inspect it from the side
+
+Look almost along the pipe. A ribbon with too few segments can take a shortcut through the metal. Lifting it outward may bring the missing paint back while leaving a visible gap at the edge.
+
+For the stripe, spend the extra segments where the bend is tight. For a heavy weld that should stand proud against the sky, check the silhouette too. You may want to model the bead itself.

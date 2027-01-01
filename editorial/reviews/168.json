@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Compares matched spawn points and separates a detailed rendered fragment from the collision representation it needs.",
+      "reason": "A flashing splinter separates a simulated centre from the shape drawn there. The shard at a boot introduces the independent choice of a collision shape.",
       "version": 1,
-      "fingerprint": "b199c9fa044dcea4bc9cfd04a7bad1cb3f9c82fedb43c9f3a07003c3730c6353",
-      "reviewed": "2026-12-27"
+      "fingerprint": "63d8d1fa7e5ab573284c4aa5bb43f516c0bfb2a0d30b8a77ee9a072615c83b3b",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero rotation every fragment exposes a gold facet. At the default angle only some remain and at 180 degrees none do. The sprite faces and the marked spawn layout stay fixed.",
+      "reason": "At zero rotation the twelve solids have a gold face each. At 180° all gold disappears while the purple cards still face the camera at the same sites.",
       "version": 2,
       "fingerprint": "8eb97d135657f0a3e9fad407afeaf3be2cd5a2e206f7bad8493bff68d496c82c",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Facets and silhouettes of the larger crystals read separately from the tiny chips on a phone.",
+      "reason": "The central crystal has a bright triangular face next to a dark edge. The scattered chips show several orientations.",
       "version": 1,
-      "fingerprint": "96f76c5e16de620dc06d3ae29fa27ea07b7d1bb2dae3b96747449d6a6089a04b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9f8ef182a144634cdaf49043082dcfd95d9c3a14c366f0a517b3eb27558c3194",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Flight time changes positions and orientations of the same 65 solid shards. Rotation shows the spread along the third axis without restarting the burst.",
+      "reason": "At launch the shards overlap, then separate as time advances. Turning the view at 72% changed overlaps without advancing the burst.",
       "version": 1,
       "fingerprint": "422f6932887b51db5c7981972a9b4e5d4679dc2e97b10879f1192e190f521027",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Niagara Renderers describes mesh and sprite renderers separately. The scalability guide explains renderer choice and reuse of the same simulated particle data.",
+      "reason": "VFXDoc describes per-particle state. The Niagara overview and renderer reference separate drawing a mesh from simulating a particle. Scalability is further reading.",
       "version": 1,
-      "fingerprint": "91c006e21be1ca12603d298c9fae74de00566dba27ebece1e4bc4a80376fe395",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1ac557adbe2b4e5637a1bbaa8feb8e69a6d07ad127ef4fc735334ea7dc48e366",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At launch the shards occupy a tight point. Scrubbing fans them out into visibly different tumbling facets. The back view reveals the depth of the burst. Trajectories are analytic.",
+      "reason": "65 instances share an elongated octahedron. Time changes position and rotation together on prescribed paths. View changes alone preserve their flight fraction. No floor contact is simulated.",
       "version": 2,
       "fingerprint": "8627aa8abed4d127db38798072cf907bdf471ed7a5e663a221ace7cfd9855659",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The same 65 shards spread from a tight launch cluster into a fan at 72% of flight. Differently oriented triangular faces remain legible at the fixed 25° view.",
+      "reason": "At 25° the cluster separates between 10% and 72% flight. The tips and lit facets differ. The quiz distinguishes drawing a rotating solid from moving its centre.",
       "version": 1,
-      "fingerprint": "d2069d1e83a3f67510eb593e9017735a076d89bcb5f5b06b782493716e796b60",
-      "reviewed": "2026-12-29"
+      "fingerprint": "11802f8cccce877459a4a85385313bfcf83c88b401e370ab51a002adc9edee0d",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Flight progress reaches 72% with 65 solid shards. The note links separation to elapsed flight at fixed view. Keyboard at 320 and 1440 px · Flight time 0% to 100%, View angle -180° to 180°.",
+      "reason": "Checked 180° and reset from the keyboard, the narrow burst, offline Studio replay and crystal artwork without WebGL.",
       "version": 1,
-      "fingerprint": "8e3d73a3ccac994572edf82e39ed10b3c1b1a925db58d186b8734cf3b1321680",
-      "reviewed": "2026-12-30"
+      "fingerprint": "26edc20b270ea4b715c1ccdf8df222214a462aa9801b9ebb27d8865fa0c661c3",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -1,17 +1,23 @@
-## Make the hillside read from the next hill
+## A field that disappears as you walk away
 
-A grass texture that looks varied around the player’s boots can turn into a single green carpet at a distance. Each distant pixel averages many blades. The color variation has disappeared at the scale where the shape of the whole hillside becomes important.
+Imagine painting a square of grass two metres wide. You put a few yellow tips among the green, throw in a dry tuft and repeat that texture across the hill. Up close, the mix of colours looks convincing.
 
-Blend in a much larger pattern representing dry ridges, wet hollows or grazing patches. Let those regions span many repeats of the fine grass. Preview the hill with fine detail disabled. The broad pattern should help explain the terrain without announcing another obvious tiled texture.
+Now walk back until the entire square fits inside a few pixels. Each little patch of screen shows something close to the average colour of the grass beneath it. The next square contains the very same mixture. So does the next. All that patient work on yellow tips has given you a remarkably even green hill.
 
-## Choose the size of a patch
+## How long does it take to ride out of a patch?
 
-Imagine a square of grass repeating every two meters. A dry patch twenty meters across spans ten repeats. A rider can gallop over several copies of the blades before crossing the edge of the dry region. The two scales give the eye different information about how far the rider has traveled.
+Keep the little square. Lay a second picture over the field, this time with a pale blotch twenty metres wide. Use the brightness of this picture to decide how far each blade should lean towards a dry, straw colour. A rider can now cross ten copies of the original square before leaving the dry patch.
 
-Move Variation in the drawing and follow a single blade. Its place in the pattern stays fixed while a wider group changes color together. This can hide a uniform field of identical greens. If every tile contains the same conspicuous white flower in the same position, the regular flower spacing can still reveal the grid.
+Try Variation in the drawing. Watch the middle leaf of one tuft as you turn it up. The neighbouring plants change colour with it. Now follow the tips along a row. You can still count the repeats.
 
-## Is the patch a material or a shadow?
+## Make the two controls disagree
 
-Place a moving cloud over the hillside. A dry area may be more golden, hold shorter plants and have a rougher soil surface. A cloud mainly changes the light reaching those same materials. If the broad variation consists entirely of dark blue patches, the hill may appear to have a second set of stationary clouds.
+In the live plot, choose Small patches and then Broad patches. Follow a blade at the front edge. Which of its neighbours now seem to belong to the same patch? The study uses a smoothly varying pattern of numbers sampled at each plant’s position. Patch frequency controls how quickly those numbers change as you travel across the plot.
 
-Try feeding one large dryness signal into a few related choices. Let grass color grow warmer as density falls and more earth shows through. Keep small variations within each region. The result can suggest the condition of a landscape from a distance and still reward looking closely at its edges.
+Try turning Tint variation all the way down. Changing frequency now has no visible effect. The pattern is still there, but it has no say in the final colour. The same 580 blades occupy the plot throughout.
+
+## What would you paint by the mill?
+
+If water collects in a hollow, you could use the shape of the ground to keep the grass green there. Save more of the gold for exposed slopes. Then walk down from the ridge and check the transition at your feet.
+
+Suppose you spot a bright white flower every two metres all the way down. A much stronger tint would change the colour of the flowers in groups. It would leave their suspiciously regular spacing intact. That’s your cue to vary where you plant them.

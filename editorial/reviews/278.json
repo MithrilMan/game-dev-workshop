@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A shared edge illustrates local indexing. The halfway cut quantifies the trade between reuse and rejection while keeping the mesh shader stage a separate design choice.",
+      "reason": "An antler and nose illustrate loose bounds. Counting the shared corners of one square leads to the half-strip calculation and the difference between layout and shader.",
       "version": 1,
-      "fingerprint": "6ba4fbb786e73d59f27e74b5aab3a543c0ee9b748ec0330d7bcdfbf5ccee554a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "7705283298db33c5a169b7a0850edca8f739a945d195311741bb325e8c0e86eb",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The same 64 triangles remain visible across the comparison. Increasing the group size joins adjacent triangles into larger colored patches while preserving their original edges.",
+      "reason": "The 8 by 4 grid retains 64 triangles. The colour patches cover four through 32 triangles. At 49 to 50% the patches double from eight to sixteen.",
       "version": 2,
       "fingerprint": "55730e6135a0e1ea2452fa62f6a2875308bbded8833264b9ef25e14cad4d8b33",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "NVIDIA describes meshlets bounded by vertex and primitive counts and their use in cluster culling. Epic’s Nanite overview shows hierarchical triangle groups in a separate system.",
+      "reason": "NVIDIA’s mesh shader discussion describes per-meshlet culling. Epic’s Nanite page provides a related hierarchical cluster example without implying the same dispatch path.",
       "version": 1,
-      "fingerprint": "79870746d1997bab77b9cbf008669999aa8e209eae4473e0e1e868e76fb3e9ac",
-      "reviewed": "2026-12-29"
+      "fingerprint": "045da5b22ac319d4be74cccdfb99286b82957dcd960d2f993e70c3efd80ddd8f",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Large color regions and smaller triangle edges are visible simultaneously. The grouping is schematic. Checked at 320 px on the ImageGen study.",
+      "reason": "The cheek is a distinct gold patch containing multiple visible triangles. The antlers provide a spatially separated region to imagine culling.",
       "version": 1,
-      "fingerprint": "3adb67b08a8c671196e085fc1c96dc96ce4a4438b2ace69087cc81500c389e0d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6ca27a8a60d61dda2809f205fa2de7edb7fccd99db455fbebcfc7a04ead5778b",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Larger meshlets join triangles into fewer colored units. Counting the unchanged triangles reveals why fewer groups also mean coarser rejection decisions.",
+      "reason": "Tried five panels per group at the same cut. Gold vanished and the readout returned to 30 kept. Moving the cut to the ends kept zero or sixty.",
       "version": 1,
       "fingerprint": "6d1237bdd6d264c64bca8c788db0cb77c40e3ae84623830878252df18a4c5f06",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At 63% cut the default group keeps two triangles beyond the boundary while single-panel groups keep none. Both ends of the cut give zero or 60 triangles. At the halfway cut ten-panel groups retain five extra panels.",
+      "reason": "The strip retains a group when its first panel precedes the cut. At reset two triangles extend past it. Gold marks excess panels. The model measures neither reuse nor GPU time.",
       "version": 2,
       "fingerprint": "4d3928fe3007ffe2a401e972170eaa7a851a8e700f89631c26cf2d8457f71467",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At a halfway cut, increasing group length from one to ten keeps 40 triangles instead of 30. The five gold panels account for ten triangles beyond the cut.",
+      "reason": "At the halfway cut a one-panel group keeps 30 triangles. A ten-panel group keeps 40, including five gold panels. Checked both explanations for the straddling group.",
       "version": 1,
-      "fingerprint": "20bd0248d8eb1e280faa323c3f2f4b2ac19d450e5d50dec98c5d3a71d74bd554",
-      "reviewed": "2026-12-29"
+      "fingerprint": "41e13c6685caa0ad53c8e8624105be1cc14593b03ca09aff1f338b53465f3d57",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "With the cut fixed halfway the result separates 40 retained triangles from ten extending beyond the cut. Keyboard at 320 and 1440 px · Cluster length 1 to 10, Clip position 0% to 100%.",
+      "reason": "Tested fine keyboard steps across changes in size, enlarged grid, narrow readout, offline Studio and stag fallback.",
       "version": 1,
-      "fingerprint": "a313718a815530e2477cde7c30bd35cbf4724cf84ba45ca9d257c963d3e60d79",
-      "reviewed": "2026-12-30"
+      "fingerprint": "b5f2d5c6be7c5bf8d7dbe903efabd7154bd2e2a3eeeff35b96164966dbb0cc2f",
+      "reviewed": "2027-01-01"
     }
   }
 }

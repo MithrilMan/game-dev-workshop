@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A ninety-meter bend turns transfer delay into a concrete prediction distance. The skyline and doorway comparison distinguishes residency from collision and selection.",
+      "reason": "The ninety-metre approach gives thirty seconds on foot and three by car. The second drive tests arrival time separately from the rule for selecting a representation.",
       "version": 1,
-      "fingerprint": "d48a00aa470c7ed3ae65cafbcc96e2bef637e6207699890dab66a495fe9c6f22",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0bf0d83165e36fd4250e7484afe56096411b421e57f8dad2b5a2e49a0dee660f",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The five plain building proxies acquire individual roofs as geometry arrives. Changes to the skyline distinguish this update from improved surface detail.",
+      "reason": "At 9% there are five flat roofs. At 10% the first peak appears, at 89% four and at 90% five. The five footprints persist.",
       "version": 2,
       "fingerprint": "8bab67612ea1dbf2bff34f9069a42e79dabc46cc07f7c1cb91c41cc090d6685a",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The resident-detail control replaces buildings in sequence. An unfilled slot still shows its proxy, making the transition easy to follow along the street.",
+      "reason": "Stepped from one arrival to eight and turned the row in both directions. The readout changes only with arrivals.",
       "version": 1,
       "fingerprint": "db3037cf720477d51957ce6c67bf797365f86f319efbb9da4de19ce91bcc8e60",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic describes demand loading as the viewpoint changes and Minimum Residency as geometry kept in memory. Those settings support the distinction between choosing a detail level and having it available when the camera clears the bend. The general guides cover rendering costs.",
+      "reason": "Epic’s Nanite details document root residency and streamed geometry. The overview gives the implementation context. The panel study makes no storage or timing claim.",
       "version": 1,
-      "fingerprint": "67fc482b375261a5891ba54bd54bc16f9a03d093e6a1bcdde679939da65dfa6c",
-      "reviewed": "2026-12-30"
+      "fingerprint": "0c1939af87d0e38ee172012dfef13106b311b13dadedd9a77967373ddb8d3733",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Detailed foreground architecture contrasts with provisional volumes at the far bank, illustrating partial mesh residency. Checked at 320 px on the ImageGen study.",
+      "reason": "The bridge approach and distant silhouettes give the player a reason to preserve a landmark in the coarse model.",
       "version": 1,
-      "fingerprint": "cf0a1d276617286ace9a3e680a3507acb6fdf341b84d5b514883ef6d26679065",
-      "reviewed": "2026-12-27"
+      "fingerprint": "454acdf5e31f189a9579312b20a503616a8818061a6f18a1b7d57555ace2c609",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The default five solid sections leave three wire cages. One and eight arrivals bracket that substitution. Turning the row exposes the depth of the solid panels while keeping the arrival count fixed. There is no storage read.",
+      "reason": "Each step replaces a wire box with a local tower and red base. Five of eight are present at reset. Neither a request nor an actual transfer is timed.",
       "version": 2,
       "fingerprint": "39afc721a0716a83339de904f2704865ce9fc3afcf475fc7f0d466fe426068d1",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The first two towers remain solid at the same inspection turn. Six wire cages to their right acquire walls and windows as the remaining local chunks become available.",
+      "reason": "At turn 58 the first two sections are solid and six cages remain. All eight gain solid panels at the same angle. The quiz asks what fills a missing footprint.",
       "version": 1,
-      "fingerprint": "5494ef94059763bb22c1caa339c567ccb5196d18378537ce0b038d20c0ac75b9",
-      "reviewed": "2026-12-29"
+      "fingerprint": "7599aed3ae0206e98ab7a32ded56932f3b6de7bcb5d4284999c0671d9225eec5",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "All eight chunks are reported resident and the text explains how solid walls and windows replace placeholder cages. Keyboard at 320 and 1440 px · Arrived sections 1 to 8, Inspection turn 0% to 100%.",
+      "reason": "Read the loaded count in the enlarged diagram and turned the row with keys. Checked phone, offline Studio and the disabled WebGL illustration.",
       "version": 1,
-      "fingerprint": "605e9264cba0f58e81fe280b73056dc65d8dcb857f0e75c3721a74f9d236dee4",
-      "reviewed": "2026-12-30"
+      "fingerprint": "6d21888bdc3c6f1664e42cb0feb5d836e0a1c4e692f9f59bf54173902abb5bfe",
+      "reviewed": "2027-01-01"
     }
   }
 }

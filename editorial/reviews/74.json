@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The wrapped weld distinguishes a fitted strip from a projector. UV direction, profile thickness and moving joints show when the strip needs different geometry.",
+      "reason": "The pipe example connects a fitted ribbon to coordinates along and across the tape. A weld tests spacing, and an edge-on inspection separates a painted mark from a raised bead.",
       "version": 1,
-      "fingerprint": "1b3933ad45db7cc4f20a02474c23705cefce91af02966b4f6c79a58b910cea39",
-      "reviewed": "2026-12-27"
+      "fingerprint": "bdabff5690b8bd8b10db9a15ed6c56e0b0f77ed817e9161bfef1fa1d432182a1",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The weld begins on one face, turns at the central vertical edge, and extends along the other face. Its spacing and the underlying box stay fixed.",
+      "reason": "At 49% the seam approaches the central edge. At 50% the tenth bead reaches it. At 56% the next bead turns onto the second face while the box stays fixed.",
       "version": 2,
       "fingerprint": "6abc7de424f6a778c0d950d6b0fc90b6f6392dd3e83a83746383eb33b89f31f0",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The red borders stay recognizable on the pipe bend even at thumbnail size. The caption presents a possible overlay technique.",
+      "reason": "The double red border follows the pipe bend. The ribbon exercise asks how to place both edges around the turn.",
       "version": 1,
-      "fingerprint": "fca3336d57a8822e46b44cbcf3c2017aa81c356f9c78df723a97950feec085f2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "aec342c22cfe60e846d52b76ece39a760ea3d3edc20f03fb578a08f81e1cb6ef",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's Mesh Decals comparison covers geometry wrapping a corner and updating surface buffers without writing normal opaque depth. Its Decal Actors section explains the contrasting projection bounds.",
+      "reason": "Read Epic’s Decal Materials overview for projection and Using Mesh Decals for wrapping, UVs and offset. The opaque drum strip illustrates the fitted geometry only.",
       "version": 1,
-      "fingerprint": "80eef34b228d4f8d3c8e0c2498be2fc0ffceeae5559883be42caaccff8f80746",
-      "reviewed": "2026-12-27"
+      "fingerprint": "38b9d9e63c42802b2858c117166721da4a41e53f0ba16067c968a0ab9b73d21d",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Scrubbing weld length through the corner carries the regularly spaced marks onto the next face. The strip stays attached to the two planes throughout.",
+      "reason": "Arc endpoints read 15° and 160°, about 4% and 44% of the circumference. Sticker height moves the tape towards either rim without shifting the rivets.",
       "version": 1,
       "fingerprint": "5480e6029c0d7635bd11c1495e9d4ee21a0dd6d1071a0f5349b8f431dedbf503",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The hazard strip moves independently between the metal rims. Increasing its arc from 15° to 160° stretches the stripes around the same drum while rivets stay fixed. A separate opaque mesh illustrates wrapping only.",
+      "reason": "The open cylinder carries its own UVs at a small offset. A rotated view showed the band following the wall of the drum while the spacing changed along the arc.",
       "version": 2,
       "fingerprint": "204d5f4ea21241c7aa558197ae63ed4f1ade459cc28ab7c706d5169a154c8223",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At fixed height, 48° to 155° widened stripe spacing and wrapped the tape toward both sides of the drum. The UV question concerns an opaque fitted strip, independent of deferred blending.",
+      "reason": "At zero height the 48° and 155° presets spread the same diagonal pattern over different arcs. The answer about texture repeats addresses the resulting stretch.",
       "version": 1,
-      "fingerprint": "65630c059a01def4aa2372ca2ea7f9e6c98198e01f6f97014f63b00a9aa0d210",
-      "reviewed": "2026-12-29"
+      "fingerprint": "dc36c5c3ada59d3467feb9b1971fbfc7033038806cc023ad4b876ddfe8439c75",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The wrapped strip reports both 155° and 43% of the drum circumference, locating the change in angular coverage. Keyboard at 320 and 1440 px · Arc length 15° to 160°, Sticker height -70% to 70%.",
+      "reason": "Checked keyboard placement, enlarged corner, narrow drum and saved 155° strip in offline Studio. With WebGL off, the pipe and explanation were available.",
       "version": 1,
-      "fingerprint": "ff9edc0166f0ab1920f473bbcfe4aa21922cbd8099e17a87455b2ccaf52bb697",
-      "reviewed": "2026-12-30"
+      "fingerprint": "0dc9c4715da73eed07f590ea305da276c363f2b6b052b36278efd4cc4b5f1fe9",
+      "reviewed": "2027-01-01"
     }
   }
 }

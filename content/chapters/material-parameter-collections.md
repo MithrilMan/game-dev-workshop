@@ -1,19 +1,23 @@
-## One storm, several responses
+## Give the weather system one job
 
-A weather system writes a shared rain intensity into a Material Parameter Collection. The road reads it to deepen puddles, the roof uses it to increase sheen and a window material increases the number of running drops. The same scalar drives several interpretations without a separate update for every object.
+Suppose the roof and road belong to different artists. The first knows how wet tiles reflect light. The second has a way to make water collect in the gaps between cobblestones. They agree on one thing. A number called Rain goes from zero on a clear day to one in a downpour.
 
-Place a road section under a bridge. It still receives the shared value, even though it should stay dry. Multiply the weather signal by local shelter data or an artist mask. The collection communicates the state of the storm, while each surface supplies its own exposure to it.
+In Unreal Engine they can put that number in a Material Parameter Collection. Each artist adds a reference to Rain in the instructions that draw their surface. The weather system changes the value for the current game world. Every material that reads it gets the update, including the roof of a house added next week.
 
-## A number with several meanings
+## Who decides how wet looks?
 
-Set Rain halfway in the diagram. A shared scalar can mean that the storm is at half its intended intensity. The roof material could respond almost immediately by sharpening reflections. The road could wait until the rain passes a threshold before revealing standing water. Two materials reading exactly the same value can therefore reach very different visual states.
+Set Rain halfway in the drawing. Watch the two white marks as you raise it. Both become brighter, but who decided the road should have a longer reflection?
 
-In the live study the five tower bodies read Global frost, while their bright tips respond to Glow strength. Reduce the glow to zero. A frosted tower can remain pale with an unlit tip because each part reads the parameter relevant to its own material.
+That choice belongs to the individual materials. The drawing gives the marks different lengths and uses the same number to fade them in. A game could go further. The roof could start shining at the first hint of rain while the road waits for a puddle to form.
 
-A vector parameter can carry several related components, such as a wind direction. A cloth material might use that direction to bend a banner while a puddle uses it to orient ripples. Giving both effects one source of direction helps them agree when the wind shifts.
+## Two values, five towers
 
-## What happens when the storm ends?
+Try Base paints in the live example. Pick one green tower and one brown one. Imagine a cold snap hitting the town. As you raise Global frost, each tower starts at its own paint colour and moves towards the same pale blue. Can you tell which was brown at full frost?
 
-Move Rain back towards zero. A formula based only on its current value has no way to distinguish a dry morning from the first minute after a downpour. The pavement would dry as fast as the rain stopped. A separate accumulated wetness signal that rises and falls more slowly can let reflections linger.
+Now lower Glow strength. The five lights go out together. The frost remains. A collection can hold many values, and a material can read just the ones it needs. This Three.js model passes two numbers to the tower surfaces and beacons to show the relationship.
 
-Now spill a bucket on one tile. Changing the shared wetness would affect every tile reading it. A local material parameter or a spatial mask can record the spill while the collection continues to describe conditions shared across the level. The distinction is about who needs to receive each change.
+## A dry spot under a bridge
+
+Look back at the street. To keep the sheltered stones dry, the road could multiply Rain by a map of exposure to the sky. A value of zero under the bridge would cancel even the heaviest downpour there.
+
+What happens when the storm ends? A street controlled entirely by the current rain would dry in an instant. If you want the puddles to linger, keep track of the water left on the ground. That’s a second piece of information worth sharing.

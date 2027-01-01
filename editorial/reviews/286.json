@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Separate tower bodies and tips demonstrate distinct consumers of shared parameters. A sheltered road and a spill show where a local mask or remembered wetness is needed.",
+      "reason": "A single weather update fans out to a street and its roofs. The bridge example separates a local exposure mask from a second shared value for water retained after rain.",
       "version": 1,
-      "fingerprint": "db124396953be7ec8a2a2adac99b2dbdaf9b99827c1a4b8d2f1e29a45603cc84",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a1af7adeb01f495a225725edc877db4be4557522f376ebdb37fd97897f48488c",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "One rain value branches to roof and road. Their highlights grow by different amounts from the same dry starting point, showing material-specific responses to a shared parameter.",
+      "reason": "Between zero, half and full Rain the two highlights fade in together. The short mark on the roof and longer streak on the road keep their lengths.",
       "version": 2,
       "fingerprint": "057698362100f350edeef7198daf5c34d91763b1807f22c0fe37ba0731c00953",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Increasing a single rain parameter drives unequal highlight widths on roof and road. Returning to dry removes both responses together.",
+      "reason": "With glow at zero all five beacons go dark. Switching frost from zero to full still changes the paint on all five towers.",
       "version": 1,
       "fingerprint": "ce1029355a29b9593198b8fc95801b9e82c31b27506fd568743d513da44b965c",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s collection guide describes shared scalar and vector references. The scalar default API names the asset default separately from changing runtime weather.",
+      "reason": "Epic’s collections guide establishes shared material references. Its default scalar setter concerns the asset default. The lesson distinguishes the weather update in a game world.",
       "version": 1,
-      "fingerprint": "06edae0830e2bfa10269d73eaa48e2b740c58f9c4f0c8e42a3c8330cc674c68e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "27eb8b7a6a4d1aeeb9a88b6c3ab23da77bae15f06272a7f469dd4fdb21b71205",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The near roof and distant paving show visibly different responses to the same weather. Checked at 320 px on the ImageGen study.",
+      "reason": "Visible short glints on roof tiles and longer reflections across cobbles illustrate separate surfaces responding to the same shower.",
       "version": 1,
-      "fingerprint": "81ec1d4e65df9ed5c59b0426953787460857f9691a6103a69c266f250801bf09",
-      "reviewed": "2026-12-27"
+      "fingerprint": "94c454f570bc6ad1ffe85babf90907e6785b36319421558d837ee07fe521abfe",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At zero frost the towers alternate green and brown. Full frost brings them to the same pale tint. Reducing glow darkens all five cores while leaving the body tint intact. Three.js supplies the shared inputs.",
+      "reason": "Five tower colours interpolate towards the same blue. The second input drives emissive tips and local lights separately. Three.js illustrates data sharing without instantiating an Unreal asset.",
       "version": 2,
       "fingerprint": "061cc740012ed1abc5cf94dd25892bec700b975babd865f4c511d50d076c9530",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "With glow fixed, the five green and brown towers converge to pale blue under full frost. The cyan tips stay bright, showing the independent shared glow parameter.",
+      "reason": "At 60% glow the alternating brown and green towers become equally pale under full frost. The cyan tips stay lit. Both answers address how a local exception can be made.",
       "version": 1,
-      "fingerprint": "f216874aa5936a607b22667df78ed5d35f9f1258a814a9333f013b4d7de65644",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a4b22c19d7553482fe680da091a2ef5b676a5ead9089a69e11575c97fed2cc6a",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The readout separates two shared parameters from five beacons. The description follows the frost change across different base paints. Keyboard at 320 and 1440 px · Global frost 0% to 100%, Glow strength 0% to 100%.",
+      "reason": "Reviewed the arrows at phone size and in the enlarged pair, used keyboard, restored the two values offline in Studio and verified the static roof illustration without WebGL.",
       "version": 1,
-      "fingerprint": "efaa40c034a385c8388a27d003495d33ae9eb370f72a0bc6b88d723a33da9dd8",
-      "reviewed": "2026-12-30"
+      "fingerprint": "12ebbd76cca1d40db09206f8ecda21cd1fa777ec1f6cbeb9fc28d7be11e23992",
+      "reviewed": "2027-01-01"
     }
   }
 }

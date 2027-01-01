@@ -1,17 +1,23 @@
-## A puddle of paint is more than a new color
+## Start with the clean object
 
-A rusted railing has exposed metal, surviving paint and patches of corrosion. Switching only the base color leaves all three reflecting the sky like the same substance. A layered material lets coverage change the color, roughness, normal detail and metal response together.
+Imagine a steel panel fresh from the factory. Someone paints it teal, adds a yellow safety stripe and bolts it to a loading ramp. Boots wear through the paint. A passing truck throws dust over the whole thing.
 
-Trace the history of one spot. Paint covered the steel, a scrape removed paint, then moisture attacked the exposed region. That order suggests which masks depend on which others. Layer order matters because a later coating can cover the visual evidence left by earlier stages.
+You could paint the final panel as one picture. But what if the player can wash the ramp? You need to know what survives under every dusty patch. One useful way to build the surface is to keep the steel, the painted finish and the dust separate until you draw them.
 
-## Work down through a dusty corner
+## Which surface does the dust land on?
 
-Look at the point where all three surfaces meet in the diagram. Suppose dust covers half the area represented by a pixel. Of the remaining half, paint survives over three quarters. The visible shares are one half dust, three eighths paint and one eighth bare metal. Applying the dust mask last naturally gives it priority over both older surfaces.
+A mask is a map of how much of a layer to use at each spot. Imagine cutting a jagged hole in a paper stencil. Paint the panel through it and you can see exactly where the paint ends. A digital mask can also have soft edges, with intermediate values where the two surfaces share a pixel.
 
-Move the dust below the paint in that stack. Intact paint now hides the dust, which may be appropriate for grit trapped under a new finish. The input masks could be identical in both arrangements. The order tells the story of when the material arrived.
+Follow the notch in the drawing as you add dust. Some grains land on paint and some on exposed metal. Sweep the control back. The notch is exactly where you left it. The dust went over the result of the first decision.
 
-## A patch and a clear film behave differently
+## Give the panel a history
 
-A flake of opaque paint replaces the visible metal beneath it. A clear varnish can produce a crisp reflection while the paint underneath remains visible at the same spot. Simply averaging their roughness values produces a single intermediate response and can lose the distinction between those two reflections.
+Choose Fresh paint in the live study. Find a point on the stripe and switch to Worn paint. If the stripe survives there, keep raising Paint loss until it gives way. The teal finish goes too because both colours belong to the same coat.
 
-Look for the thin bright highlight of a window over a broad patch of color. A coat model can preserve both responses. For a chipped railing, combine the ideas. Use coverage to decide where intact varnish remains and a coated material to describe the light returned from those surviving areas.
+Now raise Dust cover. While the panel is completely buried, move Paint loss back and forth. Can you tell what you did? Lower the dust to find out. If you had put the dust underneath the enamel, every surviving bit of paint would have hidden it. That would make sense for grit trapped during a repaint.
+
+## What should happen to a reflection?
+
+The study mixes colours. Take the clean panel outdoors in a game and you have another decision to make. A patch of exposed steel might reflect the sky quite differently from the powdery dust on top. The same masks can select the roughness and metallic properties that go with each surface.
+
+A transparent varnish poses a different problem. You might see a sharp reflection of a window and the colour of the paint directly beneath it at the same time. To keep both, look into how a clear coat reflects and transmits light.

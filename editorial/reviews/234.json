@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Counting eight versus 2,744 table entries explains why a continuous sunset can still be inaccurate. Matching input colors in two objects expose the need for a mask.",
+      "reason": "Two matching yellow pixels explain why a grade aimed at the sky also affects a car. The sunset test separates interpolation error from the need for a mask.",
       "version": 1,
-      "fingerprint": "50397bba2b04d78c899cb83e5ea82a85ca7aed059f036e2675ab1925e8e1975d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "4d97c76ed5633854e6410f588025f37ae9199378931d5cc13d8006f16a0d9022",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "A white outline identifies corresponding palette entries. Its sample changes from yellow-green to green alongside the other graded swatches, illustrating a lookup by input color.",
+      "reason": "Both grids agree at zero. At full grade the outlined yellow-green cell is green below and unchanged above. Its position never moves.",
       "version": 2,
       "fingerprint": "ecf2e32e91283b9a09a6f602f297250269d681b6229811b873b45a3c4ce88429",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Grade amount blends from the original palette toward replacement colors. The outlined sample can be followed throughout this small subset of a lookup table.",
+      "reason": "Keyed both dimensions. With Grade mix at zero, two and fourteen samples per axis gave the same pink sky. Restoring the mix revealed the difference.",
       "version": 1,
       "fingerprint": "e0338a6b65c85c2ad338c9da8b24499ae943d023cf4c044b5e72cf93a62c8574",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Lookup Tables guide contrasts individual one-dimensional tables with a three-dimensional transform. Post Process Effects places the grade in the camera pipeline.",
+      "reason": "Epic’s post processing overview places grading in the camera pipeline. Its LUT guide covers the three-dimensional lookup and colour space. The sampled transform here is generated locally.",
       "version": 1,
-      "fingerprint": "3f6d57d7e1252887768029ee9417de5b86277484706c089769654859e593f130",
-      "reviewed": "2026-12-29"
+      "fingerprint": "cd6ee148d3ed7fd150795a03da56d9fa59b7406d1c3f7b5dfc2c295b7fdfc1c8",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The separated blocks and hue changes along three axes give a readable spatial analogy for a color table. Checked at 320 px on the ImageGen study.",
+      "reason": "The three differently coloured edges of the cube make the RGB address easier to picture. The swatches below give a separate example of a lookup.",
       "version": 1,
-      "fingerprint": "258a88a1013b29d0409bd9ae370a4f6d2655c0d953c53e08a6684926c1ff96e8",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ad23712b83a39de3fa726157f0451148f955c792f7dea9ef1aa3c393c1935494",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "An eight-entry cube gives a muted sunset where 2,744 entries produce strong green and yellow. The default 216-entry table disappears visually at zero mix. Trilinear sampling approximates a generated grade.",
+      "reason": "A generated Data3DTexture samples texel centres with linear filtering. Changing steps from 2 through 6 to 14 changes the table from 8 through 216 to 2,744 entries without moving the horizon.",
       "version": 2,
       "fingerprint": "eb8ba37837217cdd53ce53a0201b8c7d3071e1c13b3426559e240e19a5595a72",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At full mix the two-step cube produces a pinkish sky. Fourteen steps produce a green sky with a yellow sunset band, while the car stays aligned.",
+      "reason": "At full mix the eight-entry sunset remains smooth and muted. With 2,744 entries it turns yellow-green over the same car. Both feedback paths address why eight values can give a gradient.",
       "version": 1,
-      "fingerprint": "3ad2545d0b74afa8bf2acde4fad0b7bfec8de3af2ee270b9e69dfd62db0095f8",
-      "reviewed": "2026-12-29"
+      "fingerprint": "20df9ed5161814fbd8d8a4371d1ab7049ae4688807d95b261c963cf5bb866952",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The denser cube reports 2,744 table entries and the text links interpolation density to the sunset band. Keyboard at 320 and 1440 px · Steps per axis 2 to 14, Grade mix 0% to 100%.",
+      "reason": "The outline remains visible in the enlarged grid. Verified narrow full-mix presets, offline Studio reuse and the cube in the WebGL fallback.",
       "version": 1,
-      "fingerprint": "bba42f831c3730c18c0634950a886b4e79fe662674cacb8e4d588323f22ed286",
-      "reviewed": "2026-12-30"
+      "fingerprint": "d06e747fb1b45ee2378f65f994a2ef52bd735274aa86f7196ebac6ac5f01d0e6",
+      "reviewed": "2027-01-01"
     }
   }
 }

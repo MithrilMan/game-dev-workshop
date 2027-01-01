@@ -1,19 +1,25 @@
-## Cut the statue into small neighborhoods
+## A box around the antler
 
-A meshlet groups a bounded number of nearby triangles and the vertices they use. A renderer can store a compact local index list and bounds for each group. Before expanding its triangles, the GPU may reject a whole group lying outside the view or facing away under suitable conditions.
+Imagine packing the triangles of one antler tip into a little box. If the entire box falls outside the camera’s view, everything inside it must be outside too. That’s a useful shortcut. You can decide to skip a group with one test against its bounds, a simple shape enclosing the group.
 
-Tightly clustered triangles often share vertices and fit inside useful bounds. A group spanning distant fingers on a statue may have empty space in its bounds and resist rejection. Group size is a balance between local reuse, culling precision and the cost of processing many groups.
+What if your box also had to reach down to the stag’s nose? Even with the whole antler out of sight, the nose could keep the box in view. This is one reason to group triangles that live close together.
 
-## Make one neighborhood’s address book
+## Why keep a local list?
 
-Take a square made of two triangles sharing an edge. Six triangle corners refer to only four different positions in the simplest case. A meshlet can list the four vertices once and use small local numbers for the six corners. The same idea applies to a larger patch that fits the renderer’s limits for vertices and triangles.
+Look at one square in the drawing. A diagonal divides it into two triangles. Count their corners separately and you get six. Count distinct positions and you get four. If the triangles share the vertices along that diagonal, you can list those four vertices once and refer to them by number.
 
-Look at two neighboring colors in the diagram. A vertex on their shared boundary can appear in both local lists. Splitting the surface into very small patches may increase the proportion of boundary vertices. Grouping triangles that rarely share an edge can also waste the opportunity to reuse work within a patch.
+A meshlet does that for a small patch of a model. Move Meshlet size up. Count the triangles inside a single coloured patch. As the patches grow, neighbouring triangles get more opportunities to share entries in the same list. All 64 triangles are still there.
 
-At 50% Clip position in the strip study, fifteen panels lie on the visible side. Groups of ten force the middle batch to survive. Its five extra panels account for the ten triangles marked beyond the cut. The strip shows the cost of coarse rejection without measuring vertex reuse.
+## Make the cut in a bad place
 
-## Can the entire palm face away?
+In the live strip, leave the red line halfway across. Each of the 30 panels contains two triangles. We want only the 15 panels on the left. With Small groups you can keep exactly those 15.
 
-On the broad palm of a statue, many triangles can point in similar directions. A renderer can bound that range of directions and, for suitable one-sided surfaces, reject the whole group when every triangle faces away. A curved group wrapping around the thumb may contain triangles pointing in opposite directions, making that decision much harder.
+Choose Large groups. The first ten panels belong together. So do the next ten. Can you throw that second group away? Five of its panels are still needed. The five gold panels on the other side of the line account for the ten extra triangles in the readout.
 
-A meshlet describes how geometry is grouped. A mesh shader is one programmable way to process such groups. The data layout and the shader stage are related design choices, and seeing a colored cluster view alone does not establish which path a renderer uses.
+Now try a Cluster length of five. Where does the red line fall relative to a group boundary? Moving it a little makes the cost of that lucky fit apparent.
+
+## Back to the stag
+
+This strip counts triangles that survive one group test. It can’t tell you how fast the GPU will draw them. Tiny groups give you precise cuts and more groups to test. Try the antlers and the broad cheek separately before choosing a size.
+
+A mesh shader is one way to process meshlets on the GPU. The coloured patches describe how you organised the data. They tell you little about which shader actually drew it.

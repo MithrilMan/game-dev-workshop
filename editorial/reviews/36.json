@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Bare area changes the exposed fraction in the drawing. Comparing the material response at fixed roughness distinguishes a change in reflected color from a change in highlight width and explains intermediate values at mixed edges.",
+      "reason": "The gap between bright panels explains the body colour of paint. The same tint plays a different role on bare metal. Roughness, exposure of the substrate and filtered mask values are treated separately.",
       "version": 1,
-      "fingerprint": "8421c153e2c2cd43ae145e00e672f737496f27b5bcd58946964f5251924cc6e4",
-      "reviewed": "2026-12-29"
+      "fingerprint": "3bb028326c1c5cdc25eb0cea6f1bedcf3674bbd72069106abf1d2478aacb0b6a",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The moving cyan line registers the white mask with a gold reflection at the same coordinate. At either extreme the entire sheet is one material. The common base color removes the previous blue paint confound.",
+      "reason": "Moving the cyan edge grows the white part of the mask from zero to the full sheet. The bright arc becomes gold on precisely that side, with a much darker area below.",
       "version": 2,
       "fingerprint": "ac144a5620a5ac5622da00c6f8e3b6182740db1230522fd406e09e10173e1a13",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "A bright steel patch above the eye slot has a ragged edge against teal paint. The exposed regions are easy to pick out for a mask at phone size.",
+      "reason": "Chipped teal paint reveals bright edges of the helmet beneath it. The caption asks what material the viewer would actually touch there.",
       "version": 1,
-      "fingerprint": "06b17d035ddac0945693aa46e7ff99dda06a5a7cadd202a115a7ff3ebbd65486",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b2152683e4699659431f23bdccb9971a9ab1bdb20577d4b49a9779b7c9741654",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "On the secondary pair, metalness changes only the right piece from pale diffuse paint to gold reflection. Turning the lamp moves the glints over both pieces.",
+      "reason": "The secondary pawn pair keeps the left painted while the right changes from matching paint to gold. The light control moves the highlights on both.",
       "version": 1,
       "fingerprint": "4852d15ef5ec32dab7a325bf2eb4eef5274ca334ce761b8f3e34e2bdc5e665f9",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Filament and Epic describe the base color roles for metals and dielectrics. LearnOpenGL relates that choice to the balance of diffuse and specular reflection.",
+      "reason": "Checked the metallic convention and diffuse versus reflected colour against Filament, LearnOpenGL and Epic’s physically based material inputs.",
       "version": 1,
-      "fingerprint": "a945e2e22d3e4120973df6b73f9c940352b85f8f6a117245e2ad266b4c7f5201",
-      "reviewed": "2026-12-29"
+      "fingerprint": "5d5e55fd35dc2089a05b3e48d7a309d75fccc53b793d3ca67739f67a1b2c18bc",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "Setting Metalness to zero left a pale orange body under bright white squares. At one the dark room shapes returned around those squares and the guard darkened. The reference material and light stayed fixed during the change.",
+      "reason": "In Isolate at fixed lighting, the guard darkens and room reflections become distinct on the metallic sphere. Full roughness spreads them into a broad colour. Turning environment to zero leaves the cyan gem lit. The studio map is independent of the ruins.",
       "version": 2,
       "fingerprint": "17dd5e298c8c24f7d558cc80066ea4b5f48b403572ea7f7194b12b119882ea3d",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "The pale sphere darkens between bright tinted reflections at full metalness. It keeps its size and highlight placement, making the diffuse contribution easier to distinguish.",
+      "reason": "With roughness 0.19 and environment 0.8 the painted sphere stays pale between reflections. Dark shapes appear in the metal. The answer applies this to the exposed layer on a helmet.",
       "version": 1,
-      "fingerprint": "4520c0a515da4c74236ac240d47fd39a200a3a59ca7acdb3e7f341d2a75a69b8",
-      "reviewed": "2026-12-29"
+      "fingerprint": "8ac3c59fdc3f03673d859d3ab1ff739c94feb8c25f064ea21591738204f6c851",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At roughness 0.19 the explanation ties full metalness to losing the broad diffuse return in gaps between reflections. Keyboard at 320 and 1440 px · Metalness 0 to 1, Roughness 0.03 to 1, Environment 0× to 2×.",
+      "reason": "Keyboard and pointer divider, camera, enlarged mask and phone layout checked. Reloaded the saved angle offline in both Studio routes and read the helmet fallback without WebGL.",
       "version": 1,
-      "fingerprint": "ef90cdbce3f8e7fb8b1a09dfb923e278d28eafd72b3f14a9cee7cefe7eaf62b0",
-      "reviewed": "2026-12-30"
+      "fingerprint": "349104d85ba89b4bf4476b21c432576d10a6eb5f29dacd647a70bb6f22fe194e",
+      "reviewed": "2027-01-01"
     }
   }
 }
