@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The phase control distinguishes tilted normals from height displacement. A lamp reflection test explains large visible changes and distance shimmer.",
+      "reason": "Tilting pocket mirrors connects reflected glints to normals while the post tests displacement.",
       "version": 1,
-      "fingerprint": "08183e3f9e7d732dbc950ca34ed8825537b7ebd3031841e06220ffc5c538de14",
-      "reviewed": "2026-12-27"
+      "fingerprint": "12d979771628064cae817c91d6410f4b60920311129f6fb100659a56876977bb",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The flat reference yields one continuous light level. The brightest cells in the second strip travel with normals tilted toward the upper left light even though every normal starts on a level surface.",
+      "reason": "Changing phase shifts bright cells and tilts arrow tips without moving the bases.",
       "version": 2,
       "fingerprint": "a09f5bd54db0df8e5e7b891db7f086b636a21d9521210360957f2e89546ebc82",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Three vertical columns break up into horizontal fragments at phone width, as described in the observation.",
+      "reason": "Alternating dark gaps and amber glints split a single column of light.",
       "version": 1,
-      "fingerprint": "35c6d0831ba8bb51e1ddd68ad80cfffd9a9b1d43517798ae7704c8f1c28c7170",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ad811b03859f3c6ffe98677d8c19ab52aa7a91025e328742435601065062a0dd",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At 135 degrees the brightest patches sit below arrows facing the light. Phase moves that pattern while the baseline stays level, separating shading from actual wave height.",
+      "reason": "At zero amplitude the pool looked identical at 0° and 300°. With slope, phase moved the glints.",
       "version": 1,
       "fingerprint": "c26f66edfffd9d3c6c1837c9d8d211dd36dc05d6c979b6e6b6763e8bfd584359",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems chapter 1 explicitly separates mesh undulations from dynamic normal maps. LearnOpenGL explains converting stored directions into a lighting frame, supporting the stationary waterline exercise.",
+      "reason": "GPU Gems separates geometry from water normals. LearnOpenGL describes normals for shading.",
       "version": 1,
-      "fingerprint": "0fb0580d70e54b0d38af25249dde388bd5f14f35fe608ff1908b980e4bb361d6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d54c7698d8b8d24342de14c9b81dfcd4a512dbed8933e18532d7d402bd66bd94",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Phase moved the rings of glints without disturbing the brass border. With slope amplitude at zero, opposite phase settings showed the same flat pool. The shader changes lighting normals only.",
+      "reason": "Derivatives change normal tilt to 36° in the second preset. The mesh remains flat.",
       "version": 2,
       "fingerprint": "f2b44e906c70713f60bb4df4738f4c209c8a5f18e017cbdbf52507a29ce02417",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At phase 88° the flat teal pool acquired concentric glints as normal tilt rose to 36°. The brass frame stayed straight. A cork needs displacement beyond this shading change.",
+      "reason": "At phase 88° flat teal becomes rings of highlights at 90% amplitude, still inside a straight brass frame.",
       "version": 1,
-      "fingerprint": "04afb23c7238c55fbdeee0578c8f630c8f66b72bee6a5bd2fbe718e3a7ace495",
-      "reviewed": "2026-12-29"
+      "fingerprint": "7658cfe30d013c8852f288f79907db237ac4af03e55939115a0a11e5fcdec964",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The normal tilt changed from zero to 36° on a flat mesh. The straight rim distinguishes moving glints from geometry movement. Keyboard at 320 and 1440 px · Wave phase 0° to 300°, Slope amplitude 0% to 100%.",
+      "reason": "Slope and phase worked from the keyboard and offline on phone. The direction diagram survives WebGL loss.",
       "version": 1,
-      "fingerprint": "53732b45924e5da32a7828df878ed55820a4aedf1f4be4cf825ccedce6499d02",
-      "reviewed": "2026-12-30"
+      "fingerprint": "9d999caad421541c210ddc68739ac00776e1a90d8353bd8d57ec2465c2f4dfbc",
+      "reviewed": "2027-01-01"
     }
   }
 }

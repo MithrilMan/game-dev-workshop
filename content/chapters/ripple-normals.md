@@ -1,17 +1,17 @@
-## Why a flat lake can look restless
+## Tilt a pocket mirror
 
-A calm lake reflects a straight line of windows. Tilt tiny patches of its shading normals in alternating directions and each patch samples a different part of the reflected scene. The straight line breaks into short, shifting streaks even though every water vertex stays at the same elevation.
+Catch the reflection of a window in a small mirror. A tiny turn of your wrist can replace the bright window with a dark wall. Now imagine a whole row of little mirrors, each tilted a different way. Only a few show the window at once.
 
-Layer two ripple patterns traveling at different angles and look for the point where they visibly repeat. Watch the shore as well. If the waterline must rise around a post or lift a boat, changing the reflected direction alone cannot supply that motion.
+A shader uses an arrow called a normal to describe which way a small patch of surface faces. Move Wave phase in the drawing. Pick one arrow and keep your eye on its base. The tip swings and the brightness below changes, but the base stays on the straight line.
 
-## Read the arrows along the waterline
+## Make a ripple travel
 
-Move Wave phase while watching one arrow. Its base stays at the same point on the line while its tip swings through different directions. At a neighboring position another arrow can lean the other way. These are directions used to evaluate light. The drawing exaggerates their tilt so you can follow a pattern moving over a stationary surface.
+Choose Flat normals and look along the brass rim. Switch to Tilt normals. The phase stays at 88 degrees, so we're looking at the same instant. The new rings come from changing how strongly those arrows lean.
 
-Imagine replacing a tiny patch with a mirror. Tilt that mirror by a small angle while keeping the incoming ray fixed in the same plane. The reflected direction turns through twice the mirror’s angle. Even a modest disturbance can therefore move the reflection from a dark tree to a bright opening in the sky.
+Now move Wave phase. Can you follow a glint across the pool? Watch where the surface meets the frame while you do it. Bring Slope amplitude back to zero and try moving phase again. With no tilt there's no moving pattern for the light to pick out.
 
-## Separate a ripple from a swell
+## How big a wave can you fake?
 
-A passing boat leaves a broad wake with smaller ripples on top. A displaced surface can carry the large rise and fall, while a moving normal map supplies the fine glints. Compare the outline of the wake against a post and then the reflected highlights across its center. Those observations test different layers of the water.
+For the canal seen from a bridge, those shifting glints might be all you need. Lower the camera to the waterline and watch a passing boat. If the wake should climb a mooring post or lift the bow, move the surface itself for the larger waves. Keep the fine ripples for the lighting.
 
-Far from the camera, many small ripples may occupy one pixel. A single changing direction can make that pixel flash between sky and shore. Filter out detail the image can no longer resolve and consider a broader reflection response to suggest the remaining spread of slopes.
+Far down the canal several ripples might share a single pixel. If that pixel flashes between bright sky and black wall, soften the smallest ripples with distance.

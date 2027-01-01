@@ -1,17 +1,15 @@
-## Why the elbow needs new edges
+## Where does the skin have to bend?
 
-A scanner or sculpting tool can leave thousands of tiny faces scattered across a straight arm. None of those edges necessarily follow the crease formed when the elbow bends. A new surface laid over the same arm can place several deliberate rings around that hinge.
+Draw a straight line from an eyelash to the eyebrow. Now imagine the lash moving down while the brow stays put. If those are the only two points you can move, the line between them stays straight. Try wrapping it over a round eyeball.
 
-Bend the replacement mesh past ninety degrees. The rings on the inside need room to compress and the outside needs enough segments to round over. A beautiful wireframe in the rest pose proves little until the skin weights and actual poses have had a turn.
+A modeller can put another row of points halfway up the lid. Now there's somewhere to shape the bend. Follow the rings in the drawing as you bring the lids together. Which row travels farthest? Which one hardly moves?
 
-## Follow the eyelid through a blink
+## Trace the opening
 
-In the diagram, follow a row of edges around the opening of the eye. A neighboring row can define the thickness of the lid, and another can form the crease above it. During a blink the row at the rim travels over the eyeball while the skin near the brow moves much less.
+The way points, edges and faces connect is the topology of a mesh. In retopology you often keep the detailed sculpt as a guide and lay a new network over it. Around a moving opening it's useful to have an edge loop, a continuous chain you can follow all the way round the rim.
 
-Imagine a long triangle running directly from eyelash to eyebrow. Its middle has no point that can follow the curve of the eye independently. Even careful animation of its endpoints can leave the surface cutting through the eyeball. Another row puts control where the bend needs to happen.
+Choose Open eye and trace a gold triangle across the iris. Where would you need to cut it to make an opening? Choose Blink and watch the turquoise loops on the other side. Their inner edges follow the lid while the iris stays put. Open the eye again and reduce Radial edges to six. Notice the corners. Bring it up to 32. More points help round the rim once they're placed where the rim belongs.
 
-## A close fit can still be wrong
+## Ask the dragon to blink slowly
 
-Retopology tools often let the artist slide new points over the reference surface. Around a slightly open mouth, the nearest surface to an upper lip vertex can suddenly be the lower lip. Look inside the mouth as well as straight at the face. The two rims need to separate cleanly when the jaw opens.
-
-An automatic reduction can be excellent for a stationary rock where the main concern is visible error against the original. A speaking face also has a catalog of future shapes to preserve. Keep a blink, smile and wide vowel available as working checks while deciding which edges the new surface needs.
+This drawing moves the loops directly. On a character the way each point follows the bones matters too. Stop halfway through a blink and check the lid from the side. If the rim floats above the eye, inspect how the points move. If there's one long straight edge where you need a curve, give the animator another point to work with.

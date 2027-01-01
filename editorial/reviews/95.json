@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Lower medium index matches the diagram. A 45° ray entering index 1.50 predicts about 28° from the normal and gives the equivalent live control value. The oar example covers screen-edge failure.",
+      "reason": "A straw, a reversible ray and a deep pool connect apparent displacement to index and angle.",
       "version": 1,
-      "fingerprint": "39ea249ba362bc637670e00ec9eddff97073a5b5efdfe03576ed6f8786043140",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0b47af00529a43c0877811ddc03a87e216e7495a8b27f2fe55f8840d81b96acf",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The turquoise ray coincides with the dotted extension for equal indices. At index 2.20 it travels closer to the vertical and reaches the floor left of the original mark.",
+      "reason": "At 45° equal indices align both marks. The 2.20 lower index pulls the turquoise tip towards the normal.",
       "version": 2,
       "fingerprint": "4f50ef228d0ec68fa148491c7302127278aa5551c27da55cdb47df83d58e7ff1",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The wand meets the bright waterline near the center of the glass, then continues on a slightly steeper diagonal below. Both segments remain traceable at 320 px.",
+      "reason": "The submerged straw shifts. The caption separates glass walls from the single interface.",
       "version": 1,
-      "fingerprint": "e3f0418e241f3ae23bd647305c942d3ae32bb4e15e3861b83ecf544e2dfa0ee6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "31a8df310bcc1c5db85d8bb30190a14bea9f9b53869305eccd4b2b564db6c0d4",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Starting at equal indices provides an undeviated path. Raising only the lower index separates the floor hits and reduces the angle to the normal across the flat interface.",
+      "reason": "The incidence minimum gives 3.3° at index 1.50. Index 2.35 gives 20.1° at 54°.",
       "version": 1,
       "fingerprint": "4bb0a7904e632206ab5c2080c742320b1916d10ed9138cb463fc4811fcbca2cf",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL’s Refraction section introduces Snell’s law and index ratios. Epic gives the index convention and Catlike Coding’s Fake Refraction shows a displaced background sample.",
+      "reason": "LearnOpenGL describes index ratios, Epic supplies material values and Catlike Coding illustrates the screen approximation.",
       "version": 1,
-      "fingerprint": "b112f8ae14832b9037c1acaf65c6ccfb4b34238334dbe8cc5f2e78973723a07b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "9deddac5dd67f4dbeaf321b65b8e08a256baecea3150301f2a5c99c9eafa4786",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "With equal indices the transmitted ray followed the dashed continuation even at 75°. At 54° incidence, increasing the lower index from 1 to 2.35 reduced the lower arc to 20.1°. Snell’s law supplies direction only.",
+      "reason": "The computed asin of sine divided by index agrees with the angle arc. No reflected fraction is shown.",
       "version": 2,
       "fingerprint": "83ccbb2330c85304063252b198ffa60e3d447cf4637988d6da0e9dcd060525da",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At 54° incidence the outgoing ray followed the dashed line at index 1.00 and bent to 32.6° at 1.50. The vertical normal anchors both angles. No reflected power is inferred.",
+      "reason": "At 54° the lower ray shifts to 32.6° when the lower index reaches 1.50.",
       "version": 1,
-      "fingerprint": "faf655c776b982d559e2f2eb69c5b1f585998de2c48c307a85bf2474edd26da8",
-      "reviewed": "2026-12-29"
+      "fingerprint": "8a12702d1045ac8d175c86fffaeb3064c61b9a6e174fe03d824b6af2500a6ae7",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At fixed 54° incidence the second medium reached index 1.50 and the transmitted ray reported 32.6° from the normal. Keyboard at 320 and 1440 px · Incident angle 5° to 75°, Lower index × 100 100 to 235.",
+      "reason": "Keyboard angles, phone readout, offline reload and no-WebGL illustration checked.",
       "version": 1,
-      "fingerprint": "419515eb08ded304d8041ff69429aa07f92b6d27a6179cc8e9db852d0195b6e7",
-      "reviewed": "2026-12-30"
+      "fingerprint": "1bbc7d4d4648d38c5a2bc2a8037f58f58c1559724ad2b50abb079ada4e6ee224",
+      "reviewed": "2027-01-01"
     }
   }
 }

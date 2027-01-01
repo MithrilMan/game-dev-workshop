@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Tracks the corner marker separately from the center and uses the line of action and two wheels to explain angular response.",
+      "reason": "A crate hit above the centre introduces leverage and the distinction between spin and flight.",
       "version": 1,
-      "fingerprint": "59319848ac9d2f246b08e0b767c459b1e2e35902861c4be95f47309a1b3bbba7",
-      "reviewed": "2026-12-27"
+      "fingerprint": "27089120a0e48ce1f9c44deae6ae60dda3ea5120334fd9cff04d3cbb3976bd2f",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The push lands above the body's center. A marker on the solid square turns along the flight arc while its side lengths stay fixed, separating rotation from translation.",
+      "reason": "The square turns its corner marker around the centre as both travel. Side lengths hold.",
       "version": 2,
       "fingerprint": "78eea2058c7605d6b9119a72b6e76c1fa3c9ccf102571361410b3911a77e6593",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Time lets the reader stop the illustrative flight midair and compare the corner marker with its starting pose. The turn persists even as the block descends.",
+      "reason": "Opposite offsets give ±12.27 rad/s. Time zero returns the moving body to its ghost.",
       "version": 1,
       "fingerprint": "5bced115fc4ef6cdf297088fde8a42eb789e5d60e906bb67cd58ab8bea94b7e1",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity’s AddForceAtPosition documents force and torque from a positioned load. Epic’s Physics Asset Editor covers collision bodies and constraints. The displayed trajectory is prescribed.",
+      "reason": "Unity connects force position with torque. Epic describes physics bodies. The study integrates a free flight analytically.",
       "version": 1,
-      "fingerprint": "b13b0f607808bc8621ed4ec50dfc86e1412a8f9ef9cd99d1b2af73738d92b730",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d52a105036b93f11219c3fa02bd3c1a6176d18331a4b2020323e39800d86be2d",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "A visible impact near the corner, central pivot, curved arrow and straight arrow distinguish spin from translation without implying deformation.",
+      "reason": "The high incoming blow sits above the balance point.",
       "version": 1,
-      "fingerprint": "f932ffcbb3880995f6e9ed0e6abd42a510a8226020af9afd1866c9f83cb8e0a0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0ab4bbeccdac9c50bf9a3819ff7e2220198d68d045d84f24b1d6e6bb848629ab",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Opposite strike offsets reverse the corner loop and the sign of 12.27 rad/s spin. Time zero leaves overlapping crates and the last sample shows the same center trajectory with a rotated corner. Free flight omits the floor.",
+      "reason": "The rectangular inertia determines spin while horizontal speed stays at 4.5 m/s. No landing is simulated.",
       "version": 2,
       "fingerprint": "5f0fb61b93bac2d79783893814a6cea8d10ead258e299baf2a0b6da4fd9cd0a1",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 535 ms the cyan corner trace forms a loop for the high strike while horizontal speed remains 4.5 m/s. The central blow has zero spin in the same free flight.",
+      "reason": "At 535 ms the centre follows the same arc but high contact adds a loop to the cyan corner trace.",
       "version": 1,
-      "fingerprint": "c58e92db6637314ea48f69eebad2f87acc014697f5dda8a4f5c606da57405b61",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a368ad19cba9266a36e13b0f6097db9c074fe7d0c74de5761606322003e73a22",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The high blow reports center velocity separately from negative angular speed, matching the distinction between center and corner paths. Keyboard at 320 and 1440 px · Strike offset -54 cm to 54 cm, After impact 0 ms to 740 ms.",
+      "reason": "Phone readout, keyboard time sweep, saved state offline and WebGL-disabled diagram checked.",
       "version": 1,
-      "fingerprint": "ab76f06bbedbdc669f7b3502d760777edbae15238800252917ade6433fec2435",
-      "reviewed": "2026-12-30"
+      "fingerprint": "3ae3be4cfa8c76d50d1e442d0f976d24c761afd181c2e94a86b21bc2d5af591e",
+      "reviewed": "2027-01-01"
     }
   }
 }

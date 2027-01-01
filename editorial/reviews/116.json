@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Explains the visible overlap of light and view across a curved shoulder and tests a rim against competing backgrounds and team cues.",
+      "reason": "A torch behind a helmet motivates the lit edge before introducing the camera-based shortcut.",
       "version": 1,
-      "fingerprint": "070fc12b72abc0c2d04bda6626ac323347f34b832b9182697fa4c81270ba460e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5b562648bbc4c253d8c94ef0c30802f7bd81ac9734f903103729bb5f6a6303bc",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At zero strength the silhouettes match. The arrow from the upper-right light identifies the side that gains the cyan rim while the face remains dark.",
+      "reason": "One cyan shoulder picks up the indicated lamp. The face remains dark even at full strength.",
       "version": 2,
       "fingerprint": "23fc1e974686d15f30d770d96b35ad16e34c85a3eb8df51134abca0c71fcf0f4",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "A thin line of gold on the helmet and collar separates the dark armor from the violet background even at 320 px.",
+      "reason": "The lit visor edge gives away the direction of the dark helmet.",
       "version": 1,
-      "fingerprint": "3c3ec8d527072b06536b4c9af64d274cdc842909939128598e652b776d255d75",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4d601ef555f85b5fd0c3e62b501be61630656948ace41b820ef3b634b233060c",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At minimum the cyan edge disappears entirely. Raising the light traces one side of the head and shoulder while the unlit front stays dark, a one-sided silhouette cue.",
+      "reason": "Rim strength changed Scene brightness. I rechecked Isolate at zero and four and saw the same white contour.",
       "version": 1,
       "fingerprint": "a9fd2382f6d2e2a719df89af2eb69b52d1135a47423d0c8255df2f85bd017689",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Ohio State’s key, fill and kicker demonstration isolates a backlight to show edge highlights and subject separation. Epic’s lighting tutorial supplies placement context.",
+      "reason": "Ohio State isolates the rim source while Epic covers scene lighting. The shader is a separate artistic cue.",
       "version": 1,
-      "fingerprint": "f27b8b5cf0104a514f290f12bb49ecab90c7722a025e9e0d42beb27dd7e3ad99",
-      "reviewed": "2026-12-27"
+      "fingerprint": "dda8e137826e02755d1dc37314151d64b978723210a551a81f3fbc0e40ba37fd",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "Raising Cutoff left a narrow cyan contour on the dark sample. Strength changed the visible brightness without altering the mask. Under orbit the stone patches moved independently of the circular rim. This is a graphic cue without a backlight.",
+      "reason": "The grazing mask is computed before strength. Orbit keeps a rim at the outline without a physical backlight.",
       "version": 2,
       "fingerprint": "db711664578067506b6b1aca62609d7c84359e201e8c3fd4750ba5fc1264cf17",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At unchanged cutoff and strength, exponent 0.75 gave a wide cyan band while 5 left a thin contour. The dark head-on center matches the view-dependent mask without a physical backlight.",
+      "reason": "At cutoff 0.21 raising exponent to five contracts the cyan band to a thin ring.",
       "version": 1,
-      "fingerprint": "2bb33705dcfa66849f8fea9ccc20d578a676ab42a811ac4d30cf3aa59123ce9c",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d6e4ab8611da314871f7835401903fc570c718eea1b7ba613e9b7a583d0d7076",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The exponent rose from 0.75 to five. The caption narrows the grazing rim without changing cutoff or strength. Keyboard at 320 and 1440 px · Exponent 0.25 to 8, Cutoff 0 to 0.95, Rim strength 0× to 4×.",
+      "reason": "Phone and offline keyboard states, split, camera and the backlit figure without WebGL were tested.",
       "version": 1,
-      "fingerprint": "2c1b024fdc5b5b126f15465258b4be5f8aa6da9544287af612049bc2fa4c7eb2",
-      "reviewed": "2026-12-30"
+      "fingerprint": "59b2938878ede21047176afb5f2fcaf029726f8e1c8a02f75788336fbb8511f3",
+      "reviewed": "2027-01-01"
     }
   }
 }

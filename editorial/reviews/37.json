@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A dark divider in the reflected studio window gives the reader a detail to lose as roughness rises at fixed metalness. Changing the source size separately explains why the width of a lone highlight is ambiguous.",
+      "reason": "A crossbar tests resolved detail even when a large lamp also makes a wide patch.",
       "version": 1,
-      "fingerprint": "c2a219e1a809013dbfdd17ce2a3986b560592293393118336b8b5fd97cbdbb34",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0b19362bc87d6320893b4c1d0844a499afc59d2e32e488e2cc7e520a5ecaafd8",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The fixed white point and soft patch start alike. The right patch gets wider and dimmer against the same ball, distinguishing spread from a change of object size.",
+      "reason": "The right highlight spreads and fades while the left retains a pinpoint on the same size sphere.",
       "version": 2,
       "fingerprint": "1fde8e86e7200f1f8b8e774afd8357b60a7a1abd328703913f7d07dce17b4e88",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Window bars are sharp on the first sphere, merge into soft strips on the second and disappear into broad light on the third at 320 px.",
+      "reason": "Window bars disappear across the three brass finishes.",
       "version": 1,
-      "fingerprint": "6fd8a8b7d36cc5e60da8a5292be117430d9dd955c47d30d962ff9a35ee8ecc35",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b2b117603bc70b090b085f996f19fe13d0a39acfde85590c00107ffc07a915ef",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At the smooth end both heads mirror the room. Raising roughness softens the right neck and base even when rotating the light. The left stays polished.",
+      "reason": "The optional curved pawn base shows room detail on the smooth side as the other softens.",
       "version": 1,
       "fingerprint": "78976de77ccf3bf1372fe840eabe4c7eeb1ad72db8542513aa23c13b1102fd8e",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Filament describes roughness as controlling surface smoothness and LearnOpenGL relates it to the distribution of microfacet normals. Epic shows the corresponding change in reflected detail.",
+      "reason": "Filament, LearnOpenGL and Epic link microscopic slopes to roughness and reflection detail.",
       "version": 1,
-      "fingerprint": "8ca1917a2824ba6499e0b87bd1b80b03f0148c4f0c5170ddb313e0684b007784",
-      "reviewed": "2026-12-29"
+      "fingerprint": "a15ae771537474809bc86018c46f36bc50923c974394d2bffeffc285950f9a05",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "At low Roughness the copper sphere resolves rectangular studio lights. Increasing it to one spreads them into a soft orange gradient in the room-only lighting view. The sphere makes the change easier to read than the narrow bevels.",
+      "reason": "Room-only lighting shows panel definition on the polished sphere and a soft orange gradient at maximum roughness.",
       "version": 2,
       "fingerprint": "2c38b05d98d961332f5318ca78a42a6d47ca90acc47fe18bc87f4fd422351abe",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -60,17 +60,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "The reflected panel boundaries disappear on the metal ball as roughness rises from 0.07 to 0.62. Its outline remains crisp.",
+      "reason": "At fixed metalness and environment the satin setting fills the dark gaps resolved at 0.07.",
       "version": 1,
-      "fingerprint": "5f9acfdcf12b31d6b5f8b55ef30f7a9b9ec8380609b914dfc02f344a5970c457",
-      "reviewed": "2026-12-29"
+      "fingerprint": "74a234867c43955eb739fd34de6823a5fca7d63d3a1567cffb835da149be6fa1",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The 0.07 and 0.62 settings share full metalness. The description explains the softened border and filled gap between panels. Keyboard at 320 and 1440 px · Metalness 0 to 1, Roughness 0.03 to 1, Environment 0× to 2×.",
+      "reason": "Phone controls, camera, keyboard split, restored offline settings and no-WebGL explanation checked.",
       "version": 1,
-      "fingerprint": "57ee88dd5c8b7b7f63582390c97737e6dd0f9e1a658d6348e4d81426d08f73f4",
-      "reviewed": "2026-12-30"
+      "fingerprint": "98c1dfc60a190bdafdeebf7c3f406bfb17c11d89a7b4ae3e980efb6ff5da7511",
+      "reviewed": "2027-01-01"
     }
   }
 }

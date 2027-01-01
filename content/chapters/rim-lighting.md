@@ -1,17 +1,17 @@
-## Separate a dark coat from a dark wall
+## Put a lamp behind the knight
 
-A lamp behind a character can catch the outer fold of a coat and the edge of one shoulder while leaving the front in shadow. That slim region of contrast gives the viewer enough information to follow the pose without lighting the entire costume.
+Stand a little to one side of the lamp. Most of the lit part of the helmet faces away from you. Around the curve there's a narrow strip that you and the lamp can both see. That's where the rim appears.
 
-Move the lamp to the other side. A physical rim follows the light and can disappear behind an obstacle. A stylized view-dependent term may follow the outline regardless of lamp placement. Decide whether the scene needs a believable source, reliable character separation or a deliberate mixture.
+Raise Rim strength in the drawing. Which shoulder catches the light? Look at the arrow from the lamp, then at the dark side of the figure. That difference between the two sides can suggest where the torch is even if it stays outside the frame.
 
-## Read the turn of a shoulder
+## What if the knight has to stand out everywhere?
 
-A rounded shoulder presents a range of surface directions. Near the outer edge some patches point towards a backlight while remaining barely visible to the camera. The overlap between these two sets produces a lit strip. How far the lamp reaches around the shoulder contributes to the width of that strip.
+A game can choose the bright strip by looking at the surface from the camera. On the front of a sphere you look squarely at the surface. Near its outline you're looking almost along it. A shader can give those grazing views a stronger response.
 
-Increase Rim strength in the drawing and follow the strip down the silhouette. Consider which contours remain dark. A useful rim can leave one side almost entirely unlit, letting the viewer infer which way the figure is turning. A uniform line around the body gives less information about that turn.
+Choose Wide rim and follow the cyan strip inwards. Switch to Thin rim. The Exponent control makes the response fall away faster as you move in from the edge. Cutoff lets you discard more of the weaker response.
 
-## Preserve a readable team cue
+## Separate the shape from the brightness
 
-Imagine two similarly dressed players competing against a dark background. A broad rim on a helmet helps locate both heads. If that accent turns every brightly colored shoulder pad white, however, it removes information about who belongs to which side.
+In Isolate, white marks where the shader wants the rim. Try changing Rim strength. The mask stays put because strength comes in afterwards. Return to Scene and make the same change to see the light fade.
 
-Test the cue against a bright opening as well as a dark wall. The same highlight that separates the coat from shadow may disappear against the sky. A darker interior shape, a break in the bright edge or an adjustment to the background may keep the head readable across the transition better than raising the light again.
+This sphere has no torch behind it. The effect follows the viewer and can outline both sides. I'd try the knight against a bright doorway too. If the rim swallows the team colours on the shoulder pads, a narrower strip may help more than a brighter one.

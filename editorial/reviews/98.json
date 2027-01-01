@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A new object can sample the old windows yet be absent from that capture. The text qualifies window placement away from the original capture point and explains when a live mirror is warranted.",
+      "reason": "A warning light removed from a garage explains why a saved environment needs an update.",
       "version": 1,
-      "fingerprint": "ede53667c327dc12a03fa61cc5436dc336638b4bf2b5ae4d15cf73f25893401e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "eb894e209568d2c8d69e92fb22b29cb7a09bff66734dd49cbb81c00afd666fc7",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At capture the cube sits over its dim counterpart. Moving the live object to the right leaves an empty space above the cached image and no updated image below the cube.",
+      "reason": "At full travel the cube leaves its dim image behind on the left.",
       "version": 2,
       "fingerprint": "7c030215a2183c39b07dc61dde15a276bca3a8c2d5a898d484b28f01fac94f28",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Reflection Capture Lightmap Mixing section identifies the single capture location and resulting leaks. LearnOpenGL describes directional lookup into a cubemap. The beacon separates saved and current scene states.",
+      "reason": "LearnOpenGL documents directional cube lookups. Epic describes capture location and updates.",
       "version": 1,
-      "fingerprint": "6837f9448e8d78dfa335c6176279ffdcdae241bc0cd83b568f488fa35507822c",
-      "reviewed": "2026-12-29"
+      "fingerprint": "088cccfec845cf1ed492f9af5a23291099f94bccb1b8c1fa9ffaab242cdb05c4",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Distinct stained glass in the sphere and an empty dark surround make the mismatch in reflected content conspicuous.",
+      "reason": "Curved reflections of a hall show several directions at once.",
       "version": 1,
-      "fingerprint": "c37de58ca7d0644a9268e3b01d3af1f4acc264d8a55fba49af9776a10bbcf00a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "452d121084107b9b6567a2eeac592b4a6cf938681337a2d37657a7fa6795bbf5",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At zero travel the cube and its cached counterpart line up. Moving away and back changes the mismatch without refreshing the stored capture.",
+      "reason": "Moving the outlined position instead moves the sphere highlight, including at the right extreme.",
       "version": 1,
       "fingerprint": "58ebff100d054ab7b4b62b08a944cbdc1d1499e2ba380b52eea12cd8b245e655",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Moving the solid beacon left its amber reflection locked to the outlined capture. Moving the outline brought the reflected spot across the sphere, including when both positions matched. These are independent synthetic environment states.",
+      "reason": "The sphere samples a separate synthetic direction. No live cubemap or parallax correction is computed.",
       "version": 2,
       "fingerprint": "430533b1f0fd52ef78ef409129aa6233935acc8d04a7c5d44c7ca6612477033b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The solid beacon traveled 260 cm from its outline while the bright spot stayed on the left of the orb. The answer identifies the frozen source state and the need for a refresh.",
+      "reason": "The live beacon moves 260 cm. The reflected spot stays beneath the recorded outline.",
       "version": 1,
-      "fingerprint": "9ed6be9d17857c3b7fdc081c42b6ba73b61cd5b22f7696f6bd62b5827becb13e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "9883f549140dce012d4868c0d0bd743a1b3f9dc9c48fa1dbf12ec765899e0eb1",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The capture stayed at −130 while the beacon moved to 130. The readout exposed a 260 cm mismatch and the text explains the stationary reflection. Keyboard at 320 and 1440 px · Beacon position -200 cm to 200 cm, Captured position -200 cm to 200 cm.",
+      "reason": "Phone view kept both position labels. Keyboard changes survived offline Studio and article reload.",
       "version": 1,
-      "fingerprint": "eafe35578e8745d7c52b4851b2c3a11b10b8eca4d2e14ed7a5ed0314dfc51287",
-      "reviewed": "2026-12-30"
+      "fingerprint": "f94816a6e51727e1c66a8e84eaac0d44a366ad6402977c7afcd607ce1f1b4c0d",
+      "reviewed": "2027-01-01"
     }
   }
 }

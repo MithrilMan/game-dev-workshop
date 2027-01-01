@@ -1,17 +1,17 @@
-## A room stored in a snapshot
+## Photograph the room once
 
-Place a capture near the center of a workshop. It records the surrounding windows, lights and benches in multiple directions. A curved helmet can sample that stored view at many reflection angles, bringing the room into its metal even when the windows are behind the camera.
+Imagine standing in the parking bay with a camera. Photograph the four walls, the ceiling and the floor so that together the pictures cover every direction. Arrange those pictures on the inside faces of a cube. Graphics programmers call that arrangement a cubemap.
 
-Now open a large door or move a bright forklift. A static capture continues showing the old room. Recapturing restores the change at a cost. Decide which parts of the scene should appear in a long-lived environment and which moving elements need a live reflection method.
+For each shiny patch on a car the game can work out which direction you'd see in a mirror at that spot. Look in that direction inside the cube and you get a colour. Even the window behind the player can appear in the bumper.
 
-## What the snapshot remembers
+## What's in the photograph?
 
-A capture usually records the light leaving surfaces as seen from one point. If a red toolbox occupied a shelf at capture time, the stored image contains red pixels in the relevant directions. There is no separate toolbox to move inside that image. A material sampling the old colors has no way to discover the empty shelf.
+Slide the cube in the drawing. Watch the dim image underneath. The stored picture contains a patch of colour where the cube used to be. There's no separate object in the picture that knows it's supposed to move.
 
-The illustration separates the position of an object from the position of its recorded reflection. Picture the reverse case too. An object carried into the room after the snapshot can reflect the captured windows while being absent from that same snapshot. The window positions may only be approximate because the new object need not sit where the room was photographed.
+Choose Saved beacon. The solid lamp and the outline agree. Choose Move beacon. The real lamp is now 260 cm from its old position. Where's the bright spot on the ball? Move Captured position until it catches up with the lamp. This second control lets you decide what was in the saved picture. In a game you would have to take another capture to change it.
 
-## Choose the instant deliberately
+## Preparing the garage
 
-For a racing garage, start with the doors in their usual state, the ceiling strips lit and the moving cars out of frame. Reflect the result in a smooth sphere near the parking bay. A repeated car or an unexpected dark rectangle in the sphere can expose a mistake in the source image before anyone paints a new material.
+I'd take the picture with the ceiling lights on, the big door in its usual position and the cars and mechanic outside. Then I'd look for stray shapes in a smooth metal ball. It's easier to spot yesterday's warning light there than in brushed steel.
 
-A rough car panel blurs the evidence. A polished side mirror makes it prominent. If an approaching mechanic needs to be recognizable in that mirror, dedicate a live view to the mirror and let the broader paint response keep using the capture.
+The camera stood in one place, so nearby objects can appear slightly misplaced even in a fresh capture. For a reversing mirror where the player needs to see the mechanic approaching, I'd use a live view.

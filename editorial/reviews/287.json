@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The temple distinguishes writing a target from sampling it. The grass mask and snow example separate persistent state from its appearance and explain alternating targets.",
+      "reason": "Snow prints introduce persistent storage and a two-centimetre texel motivates testing reconstruction.",
       "version": 1,
-      "fingerprint": "d97cad57fd101b4337fbdfb649e4419d0a5d4d95a430975d9f906c4246b96a1e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "cbc125eb7fd30b1cbc8c2a727339a933da5d27c937fe983b0ce764131842d320",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Heel and toe marks align between the stored mask and the grass. Earlier prints remain as the ninth stamp arrives, making persistence across updates visible.",
+      "reason": "Nine white steps remain in the map and all nine correspond to dark marks on grass.",
       "version": 2,
       "fingerprint": "440a0051e0fff46c117245234b7341f3b20980bd011b2a1205dab1a0dc2b8a8c",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Stepping forward appends heel and toe stamps to the existing pattern. Earlier marks remain visible in both mask and grass, demonstrating retained texture writes.",
+      "reason": "At fixed filter the magnifier moves from large cells towards finer detail as the target grows.",
       "version": 1,
       "fingerprint": "9d375ea46f9ab0d12d56625b03723355bb0671597c649ee0fb9ae3214848313d",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Blueprint reference separates drawing and clearing a target. Its fluid surface tutorial uses multiple render targets for an evolving surface. Footprints are a different application.",
+      "reason": "Epic distinguishes drawing from clearing and uses multiple targets in the fluid surface tutorial.",
       "version": 1,
-      "fingerprint": "831f19b1d16b5c3f673a82bcfbbf80ce532b5e79bdfb6ac292629469536a533b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "6c2e96c03aba14c03462e92f5176f91ba96534c6b6d333381a3359a50d4d2db8",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Retained tread impressions lead away from the viewer, illustrating a persistent mask across multiple steps. Checked at 320 px on the ImageGen study.",
+      "reason": "The nearest tread separates boot outline from sole detail.",
       "version": 1,
-      "fingerprint": "f167f03c89fb1b3b647dd935f8085753ba1992107fb948e1135690fcb231f200",
-      "reviewed": "2026-12-27"
+      "fingerprint": "db381a6a2bb3abaee6c2661a69ac71eb4bce152d3cdbb6f994ecc1bd7056d736",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "At 0.2 scale the phone view rendered into a 65 by 46 target. The central magnifier exposed individual blade texels. Bilinear filtering softened the displayed steps without changing the source texels in Isolate.",
+      "reason": "The two reads used the same 96 by 51 target here. The sixfold source view bypasses display interpolation.",
       "version": 2,
       "fingerprint": "4f8131ec4b7fb1baad06ecf04de9bc35d79ff7bb8b1da9bc736c92f0b2f94e54",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Both views report a 124 × 62 render target. Bilinear display softens the sword and stair steps with no additional source texels.",
+      "reason": "At scale 0.16 the blade changes from blocks to softer edges while both Isolate grids retain the same cells.",
       "version": 1,
-      "fingerprint": "2e70f916ff3a346a50c15900ab9ec89e348c55663bd54854a326de75ba12824e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "7991d82a982979ee7ecf06c1b388db94082949e7c7a3346170af256545d39e2c",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Switching from nearest to bilinear kept the target at 45 by 37 on the phone layout and 91 by 48 on desktop. The text attributes smoothing to sampling rather than extra source pixels. Keyboard at 320 and 1440 px · Linear scale 0.05× to 1×, Bilinear filter Off to On, Field of view 24° to 72°.",
+      "reason": "Phone layout, keyboard filter and divider, saved offline settings and WebGL-disabled fallback checked.",
       "version": 1,
-      "fingerprint": "0b70dba8e87e3c3a154bd830bc4923c41c3f00e0a3ae64636e5b65708afc0c4a",
-      "reviewed": "2026-12-30"
+      "fingerprint": "eaa6e0bddac49282b6b2ce21b934f8a60cae9b46b32289edb24e0b1e8bd1bc09",
+      "reviewed": "2027-01-01"
     }
   }
 }

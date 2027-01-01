@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Breaking the strip at an authored interruption preserves the fading tail. The continuous replay with identical spacing shows why a gap threshold alone fails.",
+      "reason": "The courtyard doorway makes a false path through a teleport consequential and separates it from sparse sampling.",
       "version": 1,
-      "fingerprint": "34d5462195d4bd81ea7e52daaaff87cad1042dc8f10f455885c1ca957c98fb66",
-      "reviewed": "2026-12-30"
+      "fingerprint": "087d9bc0b4cfa0ef1c5e9821cbb5a3b1b454f9ee2fa2353fc00bb2b187894b22",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The three-sample arc has angular joins between cyan blade positions. At 21 samples the same first and last positions bound a smoother trail on both edges.",
+      "reason": "Three crossbars form two long straight spans. More samples round both edges within fixed endpoints.",
       "version": 2,
       "fingerprint": "971e4f72d0633f65fa4ae2cb1efb14afaed472b5cbdff1c707f66a3798c975dc",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The cyan arc meets the weapon and curves across the foreground. Its path remains distinct from the pose and surrounding scenery at 320 px.",
+      "reason": "The sword stroke has two edges at different distances from the hand.",
       "version": 1,
-      "fingerprint": "77c79d104c25874ff32e1c02980dd82fe5c888232e1f506d7dca2054a96eb5a8",
-      "reviewed": "2026-12-27"
+      "fingerprint": "efc86b1696b4ac26b6c6d2826c489e9a864a3d97a5ee7cbeb1f14f645f5a1022",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At 750 ms crossbars 9 and 10 add two triangles under Join and none under Split on teleport. The left tail survives. At 712 ms continuous travel crosses the path and both policies retain the join at 750.",
+      "reason": "Offline courtyard at 750 ms shows two triangles joining 9 and 10 or zero after splitting. At 712 ms continuous travel crosses the path.",
       "version": 1,
       "fingerprint": "92d4ef73d9dd27bdac96cffb08e08c0494cf07c3f041a21d84cbb80fe3fdfd80",
-      "reviewed": "2026-12-30"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Niagara separates Ribbon ID and Link Order. Unity Clear removes every point. The rebuilt reading list includes Riot on visual hierarchy. The two triangles are a property of the teaching strip.",
+      "reason": "Epic describes ribbon ordering and IDs. Unity Clear removes all points. Riot discusses readable threats.",
       "version": 1,
-      "fingerprint": "f67d480980517c6624475d41d2c0ba613736be9952304b6a31851e83da3fb9b0",
-      "reviewed": "2026-12-30"
+      "fingerprint": "c01b152081b3921ee1bd4ba21770fcc637536a7a6af8d5d0d18228c140253353",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At 122° sweep the triangular chord pattern with three samples becomes a close fit with 29. Holding eight samples and widening the swing increases the angular step from 4.3° to 22.3°. These samples belong to one continuous swing.",
+      "reason": "The unbroken study uses four triangles at three positions and 56 at 29. The separate replay handles interruptions.",
       "version": 2,
       "fingerprint": "c98863ddc2089d29fe64525f70ffe94598d1ccfd35899ba8283d5d6ab72b36f6",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -60,17 +60,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At 156 degrees the original 3 and 29 samples still yielded 4 and 56 triangles. The additional replay holds samples fixed to isolate stroke identity.",
+      "reason": "At 156° the coarse outer rail cuts inside the arc. 29 samples reduce the gap to the dotted guide.",
       "version": 1,
-      "fingerprint": "1b0dd37d342f535149156880e64e178699b6e736aa9583f48a2fbaa2ae340bb6",
-      "reviewed": "2026-12-30"
+      "fingerprint": "85aee1b7755945abd8a73078f403cc8d060c7cc7a07472c9c5b3cecd0e04269e",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Keyboard play, pause, back, step, blind answers and the stroke log worked offline on narrow light and wide dark layouts. Touch emulation without WebGL supported stepping and motion selection.",
+      "reason": "Keyboard presets and both courtyard policies worked offline in Studio and article at 320 and 1440. The drawing remains with WebGL disabled.",
       "version": 1,
-      "fingerprint": "33d42a6b490aa665030c4fbccc5c992c84fbb0cd886c8c3b3bbf748d44d43f6b",
-      "reviewed": "2026-12-30"
+      "fingerprint": "3aa73726b8057c0d6b601d022a39e4a9bbf29d294e67211ca51290ffcc636da7",
+      "reviewed": "2027-01-01"
     }
   }
 }

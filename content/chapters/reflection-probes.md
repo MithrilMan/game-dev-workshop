@@ -1,17 +1,17 @@
-## Crossing the threshold between rooms
+## Which room is the helmet in?
 
-A polished helmet moves from a warm kitchen into a cold courtyard. Each area has a local reflection environment. Probe influence volumes tell the renderer which environment to consult at the helmet’s position, and overlapping volumes can soften the transition at the door.
+You can record the view from the middle of each room and let the helmet reflect one of those pictures. These local samples are called reflection probes. Each has a region where it applies, often drawn as a box or a sphere in a level editor.
 
-Watch the reflected windows while walking near a wall. A capture recorded at the center of the kitchen sees them from a different position. Box projection can approximate that parallax for a box-shaped room. It still cannot recover the hidden side of a nearby chair from a single capture.
+Move the marker across the boxes in the drawing. Stop where the second room first contributes. How far can you travel before the first disappears altogether? That stretch of floor is where the two views overlap.
 
-## Which room does the sphere belong to?
+## Widen the doorway experiment
 
-Move Object position slowly across the diagram. Watch for both the first hint of the second color and the point where the first disappears. The distance between those events is the transition region. A narrow transition can look like a light switch. A broad one can put blue outdoor reflections on a helmet that is still deep in the kitchen.
+Select Narrow overlap. The ball is 40 cm inside the blue room, well outside the ten-centimetre transition. Find the bright window on the ball. Before moving a thing, choose Wide overlap. The transition now covers 260 cm. At the same spot the copper room supplies about 35 percent of the reflection.
 
-In a game, put the material on a long metal handrail that crosses the doorway. If the entire rail changes as one piece, investigate how the renderer selects and blends probes for an object. Some paths assign them per object, while others can vary the contribution across its surface.
+Move Object position through zero. Right in the middle each room gets half a vote. Look closely at the windows. You may see two of them. The example mixes colours from two artificial rooms. It knows nothing about the distance to either window.
 
-## A box stands in for the walls
+## A window that slides along the wall
 
-Imagine following a reflection direction from the helmet until it meets a simple box around the room. From the probe’s capture point, look towards that intersection. Using this adjusted direction gives an approximate location for a painted window as the helmet moves sideways.
+A real window looks different from the door than it does from the centre of the room. A game can approximate that change by fitting a box around the room. Follow the reflection from the helmet until it meets the box, then look towards that point from the probe. For a window on a flat wall this works quite well.
 
-It helps when the room resembles the box. A dangling lamp sits well in front of the box and may still slide. Making the transition wider can hide a switch between two wrong lamp positions, but the lamp still needs a better spatial representation for an accurate reflection.
+A lantern hanging out in front of the wall can still slide. Widening the overlap might make the change gradual, but it can also leave you looking at two lanterns for longer.

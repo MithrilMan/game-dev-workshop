@@ -1,19 +1,17 @@
-## A mirror, a minimap and a trail of footprints
+## Give the ground a memory
 
-A rendering pass can make an image that another pass consumes. A minimap displays a second camera’s view. A mirror uses a reflected viewpoint. A footprint system can instead draw small stamps into a persistent texture and let snow sample the accumulated result.
+Imagine a black map of the field viewed from above. Each time a boot lands, draw a white footprint at that location. We can keep this map out of sight. When the game draws the ground it reads the map and decides where the snow should look compressed.
 
-In the temple study the first pass draws the scene into a smaller image. Look at a stair edge with Bilinear filter off and on. The screen pass can soften the stair without changing the dimensions of its source.
+The map is a render target when we draw into it and a texture when we read it back. Try adding Steps in the drawing. Here the ground is grass. Follow an early heel mark as you add the next one. What would happen if we cleared the map before each step?
 
-Decide what should happen to the previous contents before drawing. A camera view normally replaces them. Footprints depend on preserving them. If each update must read the last update’s marks and write a new result, alternating between two targets avoids reading and overwriting the same image in one operation.
+## How much detail fits?
 
-## Give each step an address
+Suppose the field is twenty metres across and the image is a thousand squares wide. Each square, called a texel, represents two centimetres. A thirty-centimetre boot gets about fifteen texels along its length. A fine groove in the sole might fall between them.
 
-Imagine a square snowfield twenty meters wide represented by a texture a thousand texels across. One texel covers about two centimeters on the ground. A boot thirty centimeters long can span roughly fifteen texels along its length. A thin groove on its sole might be too small to record even though the overall print looks convincing.
+You can see the same limit on the sword in the temple. The first drawing pass puts a whole camera view into a small target. A second pass reads that image and fills the screen with it. Choose Nearest read and inspect the steps along the blade. Can you smooth them without storing a single extra texel?
 
-Advance Steps in the illustration. Each contact adds a mark in the offscreen image. The grass darkens at matching locations on the right. A snow material reading the same mask could instead change its roughness or apparent indentation. The target holds the evidence of the contact. What the mark looks like on the surface depends on how the material interprets it.
+## Inspect the original
 
-## Let snow cover the tracks
+Choose Bilinear read. Now the display blends neighbouring texels. Switch to Isolate and toggle Bilinear filter while watching the grid. The magnifier reads the original target before filtering, so the individual blocks remain. Increase Linear scale to give the first pass more room for detail.
 
-Call the current texture A and the next one B. Sample A, reduce each mark slightly to account for fresh snow, add any new prints and write the result into B. On the next update read B and write A. Each update starts with the complete result of the last one.
-
-A larger field covered by the same texture gives every footprint fewer texels. Moving a small detailed region with the player can preserve local resolution, but then the system must decide what happens to old tracks when they leave that region and the player later turns back.
+Back in the field I'd keep a detailed map near the player. To let fresh snow cover the tracks gradually, read the old map, fade the marks a little and write the result and new prints into a second target. Swap their jobs for the next update. Each step starts with a complete record of the previous one.

@@ -1,17 +1,17 @@
-## Watch a window reflected in a table
+## Put a dark bar across the window
 
-A polished table shows a crisp rectangle of sky. Sand the finish and tiny surface slopes redirect rays from different parts of the window towards the same observer. Its reflected edges blur, the bright peak spreads out and a larger patch of the table catches light.
+Even a perfect mirror shows a large patch of light if the window is large. Give the window a dark crossbar and you've got a more useful test. Can you still see a crisp dark line inside the white patch?
 
-Slide a broad highlight across the table to reveal fingerprints and wear. Those marks may be almost invisible under uniform light. Glossiness maps often use the opposite bright-to-smooth convention, and different shaders remap roughness differently. A reference sphere under the same environment helps catch an inverted map.
+Imagine zooming so far into the satin finish that you can see tiny patches of metal tilted in different directions. Some catch the frame and others catch the bright glass beside it. From across the room those contributions mix. Light from the panes fills in the dark line.
 
-## Trace one reflected rectangle
+## Watch the edge first
 
-Set Metalness to one and Roughness near its minimum. Locate the bright rectangular reflections on the sphere beside the sword. Keep the camera and Environment fixed as you raise Roughness. Watch the edge of the strip before looking at its center. The hard boundary softens, and neighboring dark regions begin to pick up some of the brightness.
+Raise Roughness in the drawing. The spot spreads out and its brightest part gets dimmer. Now try Polished in the temple. Pick a dark gap beside a bright studio panel on the orange sphere. Predict what will happen to that gap when you switch to Satin.
 
-Compare the curved sphere and the flat parts of the sword guard. A reflected shape can occupy different amounts of the image on those surfaces because their curvature differs. For a fair test, compare the same point on the sphere across both settings. The diagram gives a simplified view of the same spreading response.
+Only Roughness changes, from 0.07 to 0.62. Metalness stays at one. Drag Roughness back slowly until you can recognise the panels again. Compare the guard with the sphere. The same finish is harder to judge on a narrow bevel because you see so little of the room in it.
 
-## A large light can fool the eye
+## When the test gives the wrong answer
 
-Picture a polished steel ball in front of a huge white window. It shows a broad white patch with a recognizable edge. A brushed ball under a small bright lamp can also show a broad patch, this time with an indistinct boundary. The size of the bright area alone gives an ambiguous reading.
+If every sample looks soft, put a polished reference sphere under the same lighting. Can it resolve the window bars? If it can't, check the image used for reflections before editing the brass.
 
-Put a dark bar across the window. How well can you distinguish that bar in each reflection? Losing fine structure in the reflected scene is a useful clue about roughness. If the bar disappears on every object, check the sharpness of the environment image itself before changing the surface.
+If only the worn areas on your prop look like mirrors, check the texture convention. A bright value in a roughness map usually means a rough finish. An image labelled glossiness often gives bright values to the smooth areas instead.

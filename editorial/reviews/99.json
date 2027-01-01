@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Uses the object control to distinguish transition width from projection error and explains how box parallax correction changes the lookup.",
+      "reason": "Crossing a doorway introduces influence regions and why a doubled window needs spatial correction.",
       "version": 1,
-      "fingerprint": "681085cab29583c16e78234620e4c526f1ee79ecf45f02a580f11570122dac29",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d7005bbacf63bb6965096baa9e046321ad4a0a3c96c4f7be6e4fdbe1c307ff8f",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Beyond either box overlap the sphere uses a single probe. Inside the overlap at the default position, the displayed shares read 7% warm and 93% cool, consistent with the marker near the cool end.",
+      "reason": "The volume marker moves between single-room endpoints. Halfway the overlapping colours share the sphere.",
       "version": 2,
       "fingerprint": "6b6b187e9dd4badb51be87eda51d2eeb5fe5887a54af712870fa3bd00569ca96",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The halfway position reads 50% warm and 50% cool on mobile. Moving beyond either side of the overlap gives a single room color in this two-probe blend.",
+      "reason": "At fixed overlap, moving from left to right sweeps the weight from zero to 100%.",
       "version": 1,
       "fingerprint": "2d4400cdc704d61663c6eeefd2b75d65c4e7c4a3675bf1df81dd6ef59cb5b711",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s probe blending and reflection parallax sections cover overlapping captures and local reprojection. LearnOpenGL covers environment filtering separately from probe selection.",
+      "reason": "Epic covers local captures and blending. LearnOpenGL separates lookup and filtering.",
       "version": 1,
-      "fingerprint": "cb033115bb8e51a4773bb4c0af669b0eb46bc771953ea7487f149332c66234ed",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7b7bcbdcb33d192cc6e97a73f382b265acc4af6026b496df0ebeccacf11b3d43",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Three side-by-side spheres show a legible progression between the two surroundings at small size.",
+      "reason": "The middle sphere shows both warm and cool surroundings.",
       "version": 1,
-      "fingerprint": "fede9dff98fafc4f14b1bc76d1fa3ba768971a869635db7711ce37c78de5863f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e410c97e7907ee67c2f6f6ced5b865a4e114997da3a3bcb1c24cdde012e33518",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Moving across a 10 cm overlap gave the blue room at −6 cm, both windows at the center and the copper room at +6 cm. Widening the blend let both appear farther from the doorway. Two environment samples are interpolated.",
+      "reason": "Two room colours mix linearly and leave separate bright windows in the transition.",
       "version": 2,
       "fingerprint": "3b6544cc562661f620fa6732740b52058f4051d7acc0effe9e715143499f0d16",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "With the ball at −40 cm, widening overlap added a second window and raised copper weight from 0% to 35%. Blending two environments softens a switch without reconstructing depth.",
+      "reason": "At −40 cm the copper contribution rises from zero to 35% with the wider blend.",
       "version": 1,
-      "fingerprint": "d7dbab37c4fbc87488f12244b4c10d8c176f49c1992e4fb6e4a29ba85b6fa45c",
-      "reviewed": "2026-12-29"
+      "fingerprint": "5127cc810fefc6a3b0b04dbb710a11e2111f8b6588cc52b5a705d9cb71bff058",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The overlap control reports 35% copper-room influence at the same ball position inside the blue hall. Keyboard at 320 and 1440 px · Object position -200 cm to 200 cm, Blend distance 10 cm to 360 cm.",
+      "reason": "Phone weights and saved keyboard state were available offline. The boxes survive WebGL loss.",
       "version": 1,
-      "fingerprint": "ee42012d581d45ce1b5660c84920fa4222db8e182a9152e34dc273a701d6bc3e",
-      "reviewed": "2026-12-30"
+      "fingerprint": "41c63772be3563d02a202ea951df70457244744a2c6354a1541f839a7c2bcb63",
+      "reviewed": "2027-01-01"
     }
   }
 }
