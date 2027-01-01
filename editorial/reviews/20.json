@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Following the target across the frame motivates the inset boundary and the effect of aspect ratio. The chapter covers the sign of depth behind the camera and explains why a marker can point through an impassable wall.",
+      "reason": "A tower introduces the change from identification to bearing. A key upstairs tests the limits of guidance.",
       "version": 1,
-      "fingerprint": "8367fbc0928645aebf8f8381fca6300d51be0f98aa1b3e1b49dfc9126e054fb6",
-      "reviewed": "2026-12-29"
+      "fingerprint": "e94abc07e0de7a23753866be7e89d856306acabc626f57ea2817b0a09bacc37d",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The gold diamond initially lies inside both cyan viewports. An arrow takes over at the inset guide and keeps pointing toward the diamond as it passes outside the frame.",
+      "reason": "A diamond travels beyond the frame while an arrow stops on the inset border.",
       "version": 2,
       "fingerprint": "13c536c715e8894b275103f4a4c80d1209a59102c684e103e5af28526162fb81",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The diamond floats directly above one central spire, brighter than the distant castles on both sides even at phone width.",
+      "reason": "The marker over the distant objective gives the reader a direction to predict.",
       "version": 1,
-      "fingerprint": "4a45abc50ae7b6e84ff8def1aea3b0b1ccd2120d8b4bfc50eb21e61613779c88",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d86c664f3ccefef9e63ec856f6e712ca0aa669729b50d84a6ceb30ac5449573d",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "With the objective 42 px to the right, both panels show a gem. At 119 px the unclamped gem leaves the frame while its marker still indicates a projected bearing.",
+      "reason": "At zero elevation 50° shows a diamond and 51° an edge arrow. At ±135° the side is preserved.",
       "version": 1,
       "fingerprint": "cd054366a2cb954b102693f474c4a52675150020aebf5ff1cf71b741d4ef2424",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Unity documents pixel coordinates, camera depth and off-screen results for WorldToScreenPoint. Xbox addresses marker visibility. Clamping a bearing to an inset rectangle is the worked application.",
+      "reason": "Unity documents projected coordinates and depth. Xbox covers readable cues.",
       "version": 1,
-      "fingerprint": "bf860fce555fc8a3cc53210cd1d34d56150c7982ce465e3c4ca4ea2dc5e61fb7",
-      "reviewed": "2026-12-29"
+      "fingerprint": "effa7bde7df6030e273529b3f5d62f534e9eb568878b2d7ba874cda2a6a7af3e",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At level elevation the projected diamond switches to an edge arrow between 50° and 51°. At ±135° the arrow keeps the correct side behind the viewer. Elevation clamps it to the upper or lower margin of a fixed safe rectangle.",
+      "reason": "The behind-camera path retains lateral sign and uses a rectangle intersection without route data.",
       "version": 2,
       "fingerprint": "58169bb4fb8f82ef28614e5b929fdbf6b7e5a0f441bdc05b14b1f228a88857f6",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "A diamond inside the view becomes a right-edge pointer for the rear-right target. The target does not flip to the opposite border.",
+      "reason": "Bearing 123° keeps the right arrow even with the target behind the player.",
       "version": 1,
-      "fingerprint": "ebeba61f798fc8c67a7cfec17a50451a84868a81bf6b704c7b67efdef30cb9d8",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ee396d094c2227d1ad32dd63505e68852d38ed92f9b3d03519cf61d61c8949aa",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The behind-viewer readout retains the bearing. The comparison places the arrow on the inset border when the target leaves view. Keyboard at 320 and 1440 px · Target bearing -135° to 135°, Elevation -65° to 65°.",
+      "reason": "Arrow, keyboard elevation, offline phone view and independent safe-area diagram checked.",
       "version": 1,
-      "fingerprint": "7fc81a67e52c4d2ad07021c689a1c7e8ee946e7701ee4a0d68b888e257ba0a56",
-      "reviewed": "2026-12-30"
+      "fingerprint": "b793c2c9ccdfe029c9378f40389a3fd2ac45b00388ab957c08d66e172432b353",
+      "reviewed": "2027-01-01"
     }
   }
 }

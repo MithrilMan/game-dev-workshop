@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The panning tree distinguishes a missing sample from a hidden intersection. The sign experiment separates trace precision, thickness and fallback continuity.",
+      "reason": "The sail tip separates missing colour outside the frame from a mast skipped during tracing.",
       "version": 1,
-      "fingerprint": "e07bfa96ce201da9524db0684767cc040249521f7b2b71ad938e1e44b5c43db2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6987c77b3d4c635cb5583c41fd78a22fa9f3b2f02afdc2c5555524fa01b52431",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "As the white viewport moves down, the reflected crown disappears before the trunk. At the final position water is still inside the frame but none of the tree is available to reflect.",
+      "reason": "As the viewport descends the reflected crown vanishes before the trunk and water remains visible.",
       "version": 2,
       "fingerprint": "1f09d70e55ae84fdf55069a84d7d62ace55827b425e2a8e413f5874e60e3694e",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Both the crescent and its reflection remain visible at once, so the proposed camera tilt has a clear subject.",
+      "reason": "Both crescents identify the source and the wet patch separately.",
       "version": 1,
-      "fingerprint": "dec30800556b64dac044563627e85078864acbccf666feda3a3e33ec3b3c0f43",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8b191ee1ebb700654732832db258c9cc2057f33a21326cea39c0c6b455585392",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Panning changes which tree pixels remain inside the frame. The final loss of the reflection with the water still visible demonstrates the screen data limit directly.",
+      "reason": "Chop breaks up surviving colour. Full crop leaves water alone.",
       "version": 1,
       "fingerprint": "931fb21aa8f89250072fd2fe1334bf4b64b54226081f33a3c5983ba2ad0ae168",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "McGuire and Mara cover projected stepping, depth crossings and finite thickness in Efficient GPU Screen-Space Ray Tracing. Epic's Lumen technical details describe tracing beyond an unreliable screen hit.",
+      "reason": "McGuire and Mara explain depth crossings. Epic describes how other queries can follow failed traces.",
       "version": 1,
-      "fingerprint": "2cd04ea303d0316c7be4b9ceaa54fd2879eb426237d264c191e1753d162d46db",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5126ca8ae78fa0914207effdc8dafa6edf5e0819371bc0be7e62b5abb687b41b",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "The sail tips disappeared from the reflection as the crop crossed them. Full crop left water with no boat. Increasing chop distorted the remaining samples without restoring the missing sail. This isolates screen bounds without a depth march.",
+      "reason": "An inverted source lookup clips at the same upper boundary. It models screen availability without a depth search.",
       "version": 2,
       "fingerprint": "896d649dd50548422aec1129f7116cdbde8a84fb9673eb7451d2356f6a048549",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "With smooth water and 44% of the source remaining, the lower sail stayed reflected but both tips disappeared. The prompt distinguishes absent screen data from insufficient search steps.",
+      "reason": "At 56% crop the top of each sail and the far tip of each reflection disappear in calm water.",
       "version": 1,
-      "fingerprint": "073cc77e6bd134b77a2a0e0fd47b464b4a8ab27793a59439d829cf19d3932c64",
-      "reviewed": "2026-12-29"
+      "fingerprint": "e9cf5bc0a396bd7481f549f35e20a8e20892de8e40eefea8359e2244a62b400e",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The crop leaves 44% of the source above the waterline. The description connects the missing sail tip to its missing reflection. Keyboard at 320 and 1440 px · Frame crop 0% to 100%, Water chop 0% to 100%.",
+      "reason": "The boat and its partner remained legible on phone. Keyboard crop, saved offline settings and tree fallback checked.",
       "version": 1,
-      "fingerprint": "2065a2a19e0daa2abafb72c6cc1e26b0bb7b93c4538aa14eda740cd3ef8ac682",
-      "reviewed": "2026-12-30"
+      "fingerprint": "b4269ffc64e5870e1ce38886d6cedaf80a773c614ab1a50bee04c3e61c4e0870",
+      "reviewed": "2027-01-01"
     }
   }
 }

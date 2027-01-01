@@ -1,17 +1,17 @@
-## A cloud of silt in clear water
+## Sit beside a tank
 
-Stir up the bottom of a stream. The stones lose contrast, yet a shaft of sunlight through the disturbed water becomes easier to see. Suspended particles send some light away from the original view and redirect other light towards the camera.
+Shine a narrow beam through clear water onto a white card. You're sitting to one side. Light that goes straight to the card doesn't pass through your eye on the way. To see the beam in the water, some of that light needs a change of direction.
 
-Changing the lighting direction can make the cloud brighten without changing its density. The preferred scattering directions determine that dependence. Absorption alone would remove energy along the path without supplying the visible glow. Check a backlit patch and a shaded patch before tuning a single water color.
+Increase Density in the drawing. Follow a branch leaving the main beam and watch the reading at the card. The same encounter that sends light towards your seat leaves less travelling straight ahead.
 
-## A beam seen from two seats
+## Would a dark dye do the same thing?
 
-Place a lamp at one end of a tank and a white measuring card at the other. From the lamp’s side, look for the bright spot on the card. From a seat perpendicular to the beam, look for a streak in the water. As the Density control suggests, more encounters with particles can send light away from the card and towards that second seat.
+A dye that only absorbs light could also dim the card. The missing light would be taken up by the material. From your seat at the side the water could stay almost black. Seeing the shaft brighten gives you a clue that some light has been redirected instead.
 
-An ideal clear absorbing dye would reduce the direct spot too, yet it could leave the side view nearly black. That difference makes a side view a useful test of whether a water effect is actually depicting redirected light.
+Choose Little silt and trace the beam from the torch to its far end. Keep the direction fixed and try Dense silt. Where does the extra brightness appear? Turn the torch, then bring Silt density to zero. Can you still follow its aim?
 
-## When the bottom disappears
+## How far can the diver see?
 
-Imagine a diver looking at a black and white checkerboard on the bottom. The bright checks lose some of their light on the way up. The dark checks receive a veil of scattered light along the viewing path. Eventually both approach a similar color and the pattern becomes hard to distinguish.
+Imagine a black and white sign on the far wall. Some light from the white letters gets scattered away. Light scattered towards your eye along the way adds a veil across the black background too. The two become harder to tell apart.
 
-A single-scattering approximation considers light redirected once before reaching the viewer. In dense water a photon may take several turns, carrying light into a shadow that the simpler model leaves too dark. Increasing density in a one-bounce model cannot describe all those routes.
+The experiment estimates light turned once towards the viewer. In thick silt light can take several turns and even find its way into shade. When tuning the dive, check the distance at which you can read the sign as well as how dramatic the beam looks.

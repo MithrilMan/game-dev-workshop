@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The coverage control distinguishes an advancing mask from global interpolation. A persistent ash trail explains world coordinates and the boundary with gameplay state.",
+      "reason": "A delayed tile change explains how one thaw value can leave snow on selected peaks.",
       "version": 1,
-      "fingerprint": "3020e72060f43745ceedd5c3464bc05dc0fcc3690c2932472889f6d7b306ebcc",
-      "reviewed": "2026-12-27"
+      "fingerprint": "44b68bf2fbe4761fcdcdfc91dc19d45fefc572103062af81138a4e1a7a99ad97",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Wetness spreads from the center across fixed joints. The outlined tile is dry before the front reaches it and visibly blue at full wetness, matching its numerical readout.",
+      "reason": "The marked tile stays dry until the expanding boundary reaches it. Full coverage leaves the joints fixed.",
       "version": 2,
       "fingerprint": "fd9c543877ac6445529358e3d00c636dde0f99970c0dff23e120ec12a91a52a9",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Thaw shrinks the summit cap and lowers the mean snow weight. Rotating the hill keeps the boundary anchored to the terrain.",
+      "reason": "A full sweep goes from 100% to 0%. Turning the island reveals the high cap from behind.",
       "version": 1,
       "fingerprint": "4f65d55531b8f99fe06eef189cad7b084ac77a9967d3562f9ce32e2e2a7f810b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's Layer Blend asset and mask workflow explain combining material properties. The parameter collection example shows sharing live scalar or vector inputs across materials, distinct from local painted weights.",
+      "reason": "Epic distinguishes local layer masks from parameters shared across materials.",
       "version": 1,
-      "fingerprint": "2bd56fdc4be4e5d4c641d8140134172b396aa2dec6471fc07783c0df545b264b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4c92e00fdfc9f79960f90687b158eccc208a08442d1e2e177549481f3ee33e97",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The armour retains its structure across a bright, irregular material transition. Ice spikes also suggest extra geometry.",
+      "reason": "The armour holds two distinct surface finishes with a local boundary.",
       "version": 1,
-      "fingerprint": "19c9b782749f1564a61574926213c40ff1c390998e34ee26a02463d2decd0afa",
-      "reviewed": "2026-12-27"
+      "fingerprint": "548a44f66e8edf7a91938f9e491165300743b0905e8b416633539c45070f5552",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At the cold end almost the whole island is white. Thaw removes snow from low ground first and eventually clears the summit. The blend depends on height and slope, without simulating meltwater.",
+      "reason": "The scene thresholds height and slope against thaw without altering the mountain contours.",
       "version": 2,
       "fingerprint": "1f41861f851c056abac23dc965abfd280693ca4145f5750d0fe84d483766d037",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Thaw reduced mean snow weight from 56% to 5%, exposing the saddle while leaving the highest cap. The fixed profile supports the local threshold explanation without modeling runoff.",
+      "reason": "At 25° mean snow weight falls from 56% to 5%, leaving a high cap.",
       "version": 1,
-      "fingerprint": "1d86e584f5a84642de0ee6b75c051edabae4ad4b30c0567ea3862ecb9240b8ad",
-      "reviewed": "2026-12-29"
+      "fingerprint": "3dd6e41c56414b64c62608f98499718de651612715949988c40f490734db12f4",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The late thaw exposes lower ground and leaves a reported 5% mean snow blend. Keyboard at 320 and 1440 px · Thaw 0% to 100%, View angle -180° to 180°.",
+      "reason": "The phone retained blend weight. Keyboard changes replayed offline with an independent tile mask in fallback.",
       "version": 1,
-      "fingerprint": "f51e7a2982a9091a4ea0d17a270d3ba77da52593f173251f06a343ba62f2541a",
-      "reviewed": "2026-12-30"
+      "fingerprint": "6f5af9e5a21d065bf14f7148681552775ad8db178356aefa2342f6aa60ea5f36",
+      "reviewed": "2027-01-01"
     }
   }
 }

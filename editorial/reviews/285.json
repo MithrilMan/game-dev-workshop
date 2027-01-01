@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The tire track separates the stamp path from page availability. The rock and bridge examples explain projection limits and why writer selection matters.",
+      "reason": "The boulder introduces reuse by location before a broken tyre track reveals page availability.",
       "version": 1,
-      "fingerprint": "c647d1e87d7959b62e2257026f0d57266cbd8a7efd41e48d1cbba6c0d5d85940",
-      "reviewed": "2026-12-29"
+      "fingerprint": "8dfb975134815b835e1d5aaedd6cc0571811e5f6e581c48226aeb760671af380",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The terrain swatch and transfer arrow identify the cached color source. Its green band spreads up the foot of the same rock while the silhouette remains fixed.",
+      "reason": "Raising blend height spreads the stored green up the rock while the silhouette stays put.",
       "version": 2,
       "fingerprint": "a3b4930ca67adf67ffad0d451cbf3b6151b65b40b076a20cc7f62d836ef6ea59",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Runtime Virtual Texturing guide describes on-demand GPU texels and cached landscape shading. Its virtual texturing overview separates generation from streaming.",
+      "reason": "Epic describes generating RVT pages from scene data and distinguishes streamed textures.",
       "version": 1,
-      "fingerprint": "0ed969ab23baddf5f34661afa2d8751bc3a38677e73a80932ff27707fdc054e5",
-      "reviewed": "2026-12-29"
+      "fingerprint": "67bcc5e8a824eb9c6b84fd18e04b4bb10968256c1073582599c4c4276f48901e",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "A continuous green band climbs both rocks. The caption limits the example to blending material color. Checked at 320 px on the ImageGen study.",
+      "reason": "Grass against the stone gives the reader a boundary to blend.",
       "version": 1,
-      "fingerprint": "c083ed232a615e46a3a3bf9482e464d79d36d4179621251ae530730ce9e9b8d6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ae9aa1be0450f5c126f698875c50993bffd5437607a3194464d6841e5681ff4d",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The height control changes how far the cached terrain color reaches up the rock. The stable profile isolates surface blending from changes to the mesh.",
+      "reason": "Zero pages remove both rows. Position moves the marked track across the grid.",
       "version": 1,
       "fingerprint": "a5b558c252a2b31f9e07b952228a785c7140a7890b64229bbb22f046fe1ce4c7",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Zero resident pages hides the entire track and sixteen reveal both rows of marks. Moving the gold marker shifts the track and loaded region together. The display gates a procedural stamp on page availability.",
+      "reason": "A procedural page mask hides the detailed stamp but keeps a coarse ground colour. No queue is simulated.",
       "version": 2,
       "fingerprint": "9644b76b906e9d6a9e4d826de497acccc0a7b884e70cb8d2dae1613fdbf5ad04",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Two pages display only part of the track below the marker. At sixteen pages both curved rows continue across the grid at the same position. The mask omits update delay.",
+      "reason": "At position 50 two pages crop the marks. Sixteen reveal both rows continuing across boundaries.",
       "version": 1,
-      "fingerprint": "a22948c0969688428f387e5767c38f4e517deca69ca39be5e8aafa69de0f076d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "748982fcde0f68fdb26a8bc5071566303b2809f706f0dc4f27584faec9ae0ae1",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The status identifies 16 resident terrain pages and explains why tracks depend on resident tiles at page crossings. Keyboard at 320 and 1440 px · Resident pages 0 to 16, Track position 0% to 100%.",
+      "reason": "The phone page count, keyboard controls, offline restoration and fallback diagram worked.",
       "version": 1,
-      "fingerprint": "aa2890f66e43718e81c885eeda7425950518121917d497a2b72368ae74913104",
-      "reviewed": "2026-12-30"
+      "fingerprint": "fab769c31d9d74752ac7250525694aa90881842eacdedd3cdff4ae17f1cd20aa",
+      "reviewed": "2027-01-01"
     }
   }
 }

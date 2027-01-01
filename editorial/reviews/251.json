@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The live ridge separates missing a sample from missing the scene itself. A foreground bollard demonstrates a false crossing at a depth discontinuity.",
+      "reason": "A shop sign and a foreground post explain skipped hits and false crossings.",
       "version": 1,
-      "fingerprint": "010d0bb24bd6e0848d1871c093a805e762aee7a9f27cb44d5ce5269db789e4f2",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1fb9ee3d3b7a219ac72bbddc76f0da55c3a907ca260da884457c345430d01fcb",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The positive depth direction and sample steps put the projected ray and scene profile in one coordinate system. A shallow miss contrasts with the marked first depth crossing.",
+      "reason": "The shallow path exits. Steeper paths stop at the first gold point below the labelled depth profile.",
       "version": 2,
       "fingerprint": "a3c5a10a8b6ac59dcc600f59049dd7cc009e2694d93f176d8983d766e4a023c0",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "McGuire and Mara discuss finite surface thickness for robust crossings. Epic’s Lumen technical details explicitly follow screen traces with another scene query.",
+      "reason": "McGuire and Mara discuss finite thickness. Epic describes following up an unreliable screen search.",
       "version": 1,
-      "fingerprint": "3f93ba5ad5f6e1911337e2c9df3ab581cb918ca4d8a3c6e2ca4cfd2c4c818221",
-      "reviewed": "2026-12-29"
+      "fingerprint": "4025d98d2684c2fa2f5cc0c5adda76b350bc41f66cd199c9d394670c47cb5fd2",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The visible source and bright reflection are near opposite edges. The crop experiment illustrates missing screen data without attributing the painting to a tracing algorithm. Checked at 320 px on the ImageGen study.",
+      "reason": "The wet street gives the reader a starting point for the reflected lamp search.",
       "version": 1,
-      "fingerprint": "182140e18b95924bedc5b4514716244812203aa70fd609ec5b24e9653ce93a1b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "add8798f69f81cd7ee2ac0b061acaef0732a1ae2a1bfe9f2dd5ad20a6dc56cb8",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Tilting the ray changes which discrete step first passes behind the stored depth. The shallow setting can leave the screen without producing a hit.",
+      "reason": "At 35 steps the shallow limit misses and the steep limit hits later at step 31.",
       "version": 1,
       "fingerprint": "d8a2230a864b3793b280e7cf359e1d0c7df968faf50f8631df212dba2cd06445",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At the initial slope the hit is step seven. A shallow path passes above the ridge, while the steep end misses the accepted thickness. Three samples skip the ridge and 35 recover it on the fixed depth strip.",
+      "reason": "The sample must enter the thin accepted region. The late hit near the right edge differs from the central ridge hit.",
       "version": 2,
       "fingerprint": "d595b69c326fff677bfaf79b0dbef4927c1fdf0870549a4d62696c15bbd096a0",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At slope 60%, three steps skip the tall ridge. Thirty-five steps produce the first accepted hit at step 14 without extending the depth strip.",
+      "reason": "At 60% slope three steps miss. Thirty-five yield the first coral hit at step 14.",
       "version": 1,
-      "fingerprint": "453fa8c4077c20cf88d946c404e6fb5154ba2a29dda48c9a0b0529b0c3e4002b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "4d9c6e1ac072309ef8dfcaa78bdca049178d0b91841fddb744cbab57f75257ba",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The denser trace reports its first accepted hit at step 14. The caption identifies the same narrow ridge along the path. Keyboard at 320 and 1440 px · Ray slope 0% to 100%, Step count 3 to 35.",
+      "reason": "Narrow hit readout, keyboard steps, offline restoration and fallback profile checked.",
       "version": 1,
-      "fingerprint": "87c7c54607b5836343c2f53a6bbab5d070e4b07d4e91a2a37891fdb562c2f38e",
-      "reviewed": "2026-12-30"
+      "fingerprint": "eb09573ba86427c38ac70326c2993b7db32402acd9f21a4a4e6b44d2f77d3e57",
+      "reviewed": "2027-01-01"
     }
   }
 }

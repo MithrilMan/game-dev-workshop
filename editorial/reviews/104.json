@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The lamp and two observers distinguish scattering from absorption, while the checkerboard introduces the limit of single scattering.",
+      "reason": "The diver and card distinguish light turned towards a viewer from absorbed light.",
       "version": 1,
-      "fingerprint": "15693b2da3b42ed05fb3f38974d3786d02b4f0983395ad1053236425f08c4e8b",
-      "reviewed": "2026-12-27"
+      "fingerprint": "2b1ea41008bdd7dfb5c72bc2b82842a89356dc6b73c8aeaf8995ec1c109d6996",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "A beam without scatterers reaches the card at full strength. With eleven particles the beam loses brightness at successive side branches and the direct-light readout falls to 13%.",
+      "reason": "Side branches grow from none to eleven particles as direct transmission falls to 13%.",
       "version": 2,
       "fingerprint": "a7370a9ef91786d0653d65174e41a153b938168af4505e7957807412999573be",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The bright cone remains visible between the submarine lamp and the statue. Flecks in the water are distinguishable from the lit cheek at 320 px.",
+      "reason": "The visible shaft directs attention from the source to the distant rock.",
       "version": 1,
-      "fingerprint": "788f07354b9d18cd8e3e58d6e5693ae344042f23ebb73d6ef150c6ca5ff351c0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d534b316cd17561815f18569a01fef7adfbbac49874520dd7e9628d6db74d62b",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Adding particles creates more side branches and lowers the direct readout. The zero-particle endpoint restores the beam. The caption explicitly excludes light scattered back in.",
+      "reason": "Opposite angles move the shaft across the water. Zero silt returns 100% direct light.",
       "version": 1,
       "fingerprint": "2376666d79bc3855436bbbe5aad9713388f7db2600b913639da9726e2edd2812",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "PBRT 11.1 distinguishes absorption, out-scattering and incoming redirected light. Epic’s Volumetric Fog applies density and directional lighting to a view volume.",
+      "reason": "PBRT separates absorption and redirection. Epic documents volumetric fog lighting.",
       "version": 1,
-      "fingerprint": "5856a91178f32e6c8ed793f3717f823e199b4e5e296450e7391165d907d37c57",
-      "reviewed": "2026-12-27"
+      "fingerprint": "58753c89a1ba20c09a9733f3b37bda1565e42c0ce7d2e4422198bbde67599f0b",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "With zero silt the torch rotated without a visible shaft. Higher density brightened the near shaft and weakened the distant end, with the same background in place. The beam uses a single scattering estimate.",
+      "reason": "The conical shader multiplies density by attenuation. It shows a single change of direction.",
       "version": 2,
       "fingerprint": "07f5cf5a40c117aa59618f61d076c3fde2771cb9d96182354bce46070f32de0b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At −12° the near shaft brightened with higher silt while direct transmission after four meters fell from 68% to 8%. The question addresses redirecting light in a one-event model.",
+      "reason": "At −12° the shaft near the torch brightens as direct light at four metres falls from 68% to 8%.",
       "version": 1,
-      "fingerprint": "bc32bf0a757672d8a17f4095558d567e5e678194f179c4fed86a22465131d714",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ce50dbc67e4a4ad875284d6f455e7d4cfbd3a687ee71f23f91cc7d711819be72",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "At the same torch aim the dense silt output reports 8% direct light remaining after four meters. Keyboard at 320 and 1440 px · Silt density 0% to 100%, Beam direction -65° to 65°.",
+      "reason": "Transmission stays legible at phone width. Keyboard direction, saved offline settings and card fallback worked.",
       "version": 1,
-      "fingerprint": "422da70a8337428c985f6839fdf4e08bb2ed83ae6ad6b62af97326f94d3fdd1c",
-      "reviewed": "2026-12-30"
+      "fingerprint": "acaf567b9337751226fa8b2e8d1b70a62ed06513d7f798c5fa9a774f40ea2cbe",
+      "reviewed": "2027-01-01"
     }
   }
 }

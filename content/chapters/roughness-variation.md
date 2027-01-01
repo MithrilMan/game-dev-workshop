@@ -1,17 +1,17 @@
-## Where a thousand hands touched the door
+## Two kinds of wear
 
-The paint on a public door can be almost the same color everywhere while the area around the handle has been polished smooth. A roughness map changes how sharply each patch reflects its surroundings. The oily region can suddenly appear when a bright window moves into the reflection.
+Repeated contact can polish satin paint until it shows a sharp reflection. Drag a buckle across an already polished panel and the scratches can do the opposite. Both marks tell you the object has been used. Which way you change the finish depends on what happened to it.
 
-Turn the light until the whole panel faces a uniform dark room. Much of the variation disappears. This is a useful diagnostic when wear looks painted on. Long scratches, broad rubbed areas and fine fingerprints should also occupy noticeably different scales.
+Follow the white stripe in the drawing. Watch its centre as you roughen the scuffed part. It gets dimmer. Now look just outside its original edge. Why does that part get brighter?
 
-## Use one stripe as a measuring tool
+## Follow the lamp
 
-Follow the bright stripe across the diagram. On a uniformly polished panel its edges stay sharp. Inside the scuffed region the same stripe broadens. Near its center the rough patch may look darker than the polished surroundings, yet slightly farther out it can be brighter because light has spread there.
+The tiny slopes in a scuff send the light in a wider range of directions. You lose some of the intense reflection in the middle and pick up a softer glow to either side. Both changes can come from the same scratch.
 
-Imagine moving the stripe completely away. A light-colored scratch painted into the base color can remain obvious. A scratch represented only by extra roughness may almost vanish. A deep groove also changes the local surface direction and can bend the stripe as it passes. A worn prop often needs a combination of all three signals.
+Choose Clean finish, then Rough scuffs. The light stays at the same angle. Look for a stretch where the strip still has a crisp edge beside one where it breaks up. Move Strip light across the panel. Which marks disappear when the bright reflection moves away?
 
-## Tell the history of the finish
+The example calculates the shape of one highlight. An artist can store the local differences in a roughness map, a greyscale image that tells the material how much to spread reflections at each spot.
 
-Compare a satin handrail with a polished helmet. Repeated contact can smooth part of the rail and make it more reflective in a narrow direction. Abrasion on the helmet can damage the polish and spread the reflection. The same word, wear, can call for opposite edits in a roughness map.
+## What should remain when the light moves on?
 
-Begin with one broad region where the finish has changed. Inspect it under a moving light before adding fingerprints. From farther away, closely spaced smooth and rough patches can merge into one filtered value. If only a few fine glints survive and flicker in motion, let the broader region carry the story at that distance.
+If the buckle removed paint, you'll want some of the underlying colour to stay visible. A deep gouge might bend a reflected line. For the smooth patch around the door handle I'd start by lowering roughness alone. Walk past it again. A mark that comes and goes as the window crosses it is exactly what we were after.

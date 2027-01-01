@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Brush radius and falloff are explained through the cross section, with a jaw turntable and remeshing example showing when resolution becomes useful.",
+      "reason": "The ogre jaw and brow motivate broad strokes and falloff before adding fine creases.",
       "version": 1,
-      "fingerprint": "ddd31e488f00f1b3e1b524b55d6af73c4c3a5304717285537334ad082d79b711",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0bc387ed7878d5035cf171c6885338cf9512f022e4a3ae4d7565bcc97b1957ac",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The gold row peaks at the same height under narrow and broad brushes. At the wide setting a much longer stretch of each neighboring row rises with the crest.",
+      "reason": "Wider strokes lift longer stretches of each row around the same peak.",
       "version": 2,
       "fingerprint": "90616c4ee7324f17f5752986f5e4cbc27c3ce33d45c0850504af7fee483806bb",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The broad brow and jaw persist through the three heads. Tusks appear in the middle study and fine eye folds resolve on the right at phone width.",
+      "reason": "Three stages keep the strong lower jaw readable through finer folds.",
       "version": 1,
-      "fingerprint": "e6d235ea4e97673ce68833763501f22c6b7663d6692eba5b2114bd6b785dfd93",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9d21c19aa462ff19f6e78053d46ae8dbf63e2538f39b3a61acabf80459cc42ac",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The brush radius is defined at half height. Going from 8 to 27 px widens the gold profile while leaving its crest level, separating reach from stroke strength.",
+      "reason": "The radius endpoints give 23 and 170 mm. Reversing the stroke makes a hollow inside the ring.",
       "version": 1,
       "fingerprint": "84eeb48aa9e2da2ac888ee29cc329c7d663584a7924118cedd7efd822f2447c3",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender's brush reference distinguishes Draw Sharp falloff, Crease and Snake Hook. Remeshing explains why redistributed geometry for sculpting can differ from final deformation topology.",
+      "reason": "Blender distinguishes brush falloff and rebuilding a stretched mesh.",
       "version": 1,
-      "fingerprint": "5eeedf0a7c5a3c8ff8d1359fe0601528e32e831f48bb047286639bba39ad9ae4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8011d3932fe7eaafd0400b2aa0bf10563b8769044848dfd4b751478630889eea",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Widening the turquoise ring from 23 to 170 mm bends more parallel lines. Reversing the stroke replaces the peak with a hollow and leaves distant lines straight. The tablet has fixed tessellation.",
+      "reason": "A radial weight moves existing tablet vertices, with no change in topology or conservation of clay.",
       "version": 2,
       "fingerprint": "c5143b12302971d1fbad45113434dbf3f7e300baa29635e428140edcca07541f",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The turquoise footprint expands from 38 to 155 mm. With push held at 80 the same central lift becomes a much shallower slope over the larger patch.",
+      "reason": "At 80% push the footprint grows from 38 to 155 mm, replacing a spike with a broad rise.",
       "version": 1,
-      "fingerprint": "5c61cc2d552949ec46e94e505889da8af8ea52c8c9b1448f5c96ac3fe78c4958",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d770accab51869f68aa6eb7413e1652007d6b3d3c9b17cc17e21082274fbfade",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The 155 mm brush radius is available in text and the comparison links a larger footprint to the slope of raised clay. Keyboard at 320 and 1440 px · Brush radius 0% to 100%, Push or pull -100% to 100%.",
+      "reason": "The footprint remained visible on phone. Keyboard push and orbit restored offline with a separate ridge sketch in fallback.",
       "version": 1,
-      "fingerprint": "43456871dbb665ed640a6c0e11a0b327408a1250423af2ddfac698cf9b734254",
-      "reviewed": "2026-12-30"
+      "fingerprint": "1beb4651c8eed61e174dbfb8967694e5b32e5a3a21747d98a3453ec016a96787",
+      "reviewed": "2027-01-01"
     }
   }
 }

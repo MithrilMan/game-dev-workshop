@@ -1,17 +1,17 @@
-## Make snow melt while the player watches
+## Give each spot a turn
 
-A roof starts with dry tiles under a snow layer. As temperature rises, a runtime parameter reduces coverage. A mask can make thin deposits retreat first while sheltered pockets last longer. The snow’s roughness and normal detail should retreat with its color.
+Look at the paving in the drawing. Pick the outlined tile and increase Coverage slowly. The blue region grows for a while before anything happens to that tile. Then the boundary crosses it.
 
-Decide which changes are shared. A weather parameter can affect every roof at once, but footprints need a record of where individual events happened. Keep a spatial mask for those events. Otherwise stepping on one tile may leave an identical print on every copy of the roof.
+The material needs a value for each spot telling it how much wet stone to show. We call that pattern of values a mask. Here distance from the middle tells us when each tile gets wet. A spot near the centre starts early. One near the edge has to wait.
 
-## Change the surface at a location
+## Trade distance for altitude
 
-Increase Coverage and pick one patch of dry ground ahead of the blue region. For a while, most of the picture changes without affecting that patch. When the edge reaches it, the material changes there too. A single number that averaged dry and wet materials uniformly across the entire ground would produce a different animation.
+Choose Cold island and find a low stretch of ground between two peaks. Where do you expect to see the underlying ground first? Try Late thaw. The outline of the island stays the same as the white areas retreat.
 
-A global control can still drive a moving edge. Give every location a stored value representing its turn in the sequence. Compare the shared control with that value and allow a narrow transition around the crossing. Low spots on a roof can then stay covered long after the exposed ridges have dried.
+Move Thaw back and forth while turning the island. The example uses height and steepness to decide which areas hold their snow. A single changing value moves each spot through a short transition at its own time. We're choosing how to show spring without calculating temperatures or following a drop of meltwater.
 
-## An ash trail through a courtyard
+## Leave a trail behind
 
-A fireball moving over the floor can deposit ash into a texture that records events in the courtyard. The floor material samples that texture each frame. A second fireball can extend the mark, and rain can gradually reduce its weight. The original clean material remains available underneath.
+In a full game I'd have the same mask bring back the roughness and fine bumps of the rock as its colour reappears. Otherwise a bare patch might still catch light like snow.
 
-Decide what happens when a painted stone slab moves. A trail recorded in courtyard coordinates stays put and can transfer to the next slab occupying that location. A local mark travels with the original slab. If ash also affects traction, the movement system needs a compatible description of the affected area. The shader alone changes the appearance.
+Now let a player walk across the summit. The mountain's height and slope haven't changed, so how would the material know about the footprints? You could draw each step into a separate image of the ground, then combine those marks with the seasonal mask. The weather affects the whole island. The boots have only been to one peak.

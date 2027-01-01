@@ -1,17 +1,17 @@
-## Ask the scene a short question
+## Look up from a paving stone
 
-At a point beneath a bench, send short rays in directions above the floor. Some meet a leg or the seat before their allowed distance runs out. Others escape. Combining those outcomes estimates how enclosed the point is, including contributions from geometry behind the camera.
+Imagine laying a camera on the ground with a lens wide enough to see the entire sky above it. Under the bench the seat would fill a large patch of the photograph. Next to a leg you'd also lose a chunk of the view close to the ground.
 
-Changing the radius changes the question. A short query sees the feet of the bench, while a longer one may also reach the seat. A handful of rays can leave speckle. Compare a static view with a moving bench to see how temporal smoothing handles the changing result.
+Ambient occlusion estimates this enclosure. A renderer can send short rays out from the stone and count which ones hit something. Increase Ray length in the drawing. The wall hasn't moved. Why do the square hit marks only start appearing partway through the adjustment?
 
-## A column just outside the picture
+## Two controls that sound similar
 
-Change Ray length in the diagram and watch where orange hits first appear. A ray that stops in open space at a small radius can hit the wall when extended. This is a question about geometry near the receiver. The wall can contribute even when the main camera faces away, as long as it remains available to the ray queries.
+Choose Stop short. The example sends out 96 rays but stops each after 65 cm. Switch to Reach the stone. The same directions now extend up to two metres. Look for endpoints on the sphere. Some lines seem to pass through it because we're looking at a three-dimensional fan from one side. Turn the view to check.
 
-For a test, place a freestanding panel beside a white mat. Keep the mat visible as you turn away from the panel. If the darkening suddenly disappears at the picture edge, investigate whether the implementation uses screen information or excludes the panel from the structure being traced.
+Leave the radius long and reduce Ray count. The stone is still within reach. We're just asking fewer questions about it. With eight equally counted samples, one extra hit changes the fraction by an eighth. With 96 it changes by barely one percentage point.
 
-## How much faith to put in four rays
+## Back under the bench
 
-In a simple equal-weight experiment, let one of four rays strike the panel. The estimated blocked fraction is one quarter. A single extra hit doubles that estimate. Four hundred rays with one hundred hits give the same initial fraction, but one more hit moves it only slightly.
+A short radius can pick out the feet while missing the seat altogether. Throwing more short rays at the problem won't help. Decide which scale of shade you want before spending more on samples.
 
-A real-time renderer can spread samples over successive frames to reduce fluctuations. Watch the mat immediately after pulling the panel away. The old shadow may linger while its stored samples lose influence. A static image gives little warning about this delay.
+These rays test objects in the scene, so a leg can still count after it leaves the picture. They don't calculate all the light bouncing around under the seat. A bench painted bright white might send quite a bit back towards the paving.

@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Distinguishes view-dependent source color from missing depth layers and contrasts two ways of losing a bounce.",
+      "reason": "A monitor tint on a keyboard introduces loss by cropping and by foreground occlusion.",
       "version": 1,
-      "fingerprint": "2ed19c284e22810aa79941d209156985e2bd5d9b462b606c525f5e3951d54231",
-      "reviewed": "2026-12-27"
+      "fingerprint": "5682b8eb1742bb51e578354a8709aafdc83d7be38dea60070c1afa060a19961f",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "As the frame crosses the violet strip, the intermediate crop weakens the floor tint. At zero visible strip the tint disappears from the screen-only result while the reference keeps it.",
+      "reason": "The upper reference keeps the violet patch after cropping removes the lower tint.",
       "version": 2,
       "fingerprint": "7b9a308a5d22c2a6ed1c7dc6c94aa54b0176bf43ef8f70ab2ade17518e03a94c",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Screen Space Global Illumination restricts the source information to the screen view and discusses emissive lighting. The Lumen overview provides a scene-based comparison.",
+      "reason": "Epic describes screen-space emissive lighting and the scene-based Lumen alternative.",
       "version": 1,
-      "fingerprint": "45c2b79626849db41cb0250b8698bceb50139d082450cf767df80663856304b5",
-      "reviewed": "2026-12-27"
+      "fingerprint": "73bd0dcc550639e56c4125a298c4a69b68baa7e8eb67d6caf9f224f0cd33c778",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The border cuts between the desk and the red banner while its spill reaches inside the view. This makes the lost source identifiable on a phone.",
+      "reason": "A marked rectangle cuts the red source away from a still visible patch on the floor.",
       "version": 1,
-      "fingerprint": "0afb1862cfbe01db3657daa111bb90eade91dee50e39b6b30e518d8d3f677a7c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "baf600f606e32176404f53c780d01f2fe398c735b85a0209a5a79a26269306cc",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The control reports the crop in pixels separately from the visible fraction of the violet wall. A 53.2 px crop excludes the source and removes the floor tint only in the screen estimate.",
+      "reason": "With the monitor visible, 10 cm reach yields zero and 420 cm yields 32. Full crop defeats even 420 cm.",
       "version": 1,
       "fingerprint": "ae4a1fa550686f8cf6561fbf9666d4eaaa81e77bec9224124a9b69ac93463982",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At the default crop, 25 of 32 monitor samples remained visible. Changing reach moved the count at the desk ring from zero to 25. Cropping away the monitor removed the spill with the ring still in view. No depth or frame history is reconstructed.",
+      "reason": "The projected taps test bounds and reach independently. No depth or history is reconstructed.",
       "version": 2,
       "fingerprint": "5adeeb20554275bdaadbac6b67ec53b6ed02bebb8a88df926caa6bdf56f9155c",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At reach 310 cm, cropping the monitor changed the ring from 32 contributing samples to zero. The desk remained visible as its cyan spill vanished. The exercise excludes history and depth recovery.",
+      "reason": "At 310 cm the desk ring loses all 32 contributors and its cyan spill when the monitor leaves.",
       "version": 1,
-      "fingerprint": "b4e813ef26e2287c3cbef8e11d1c63f5f76c191c0b83fba2a85018178f947376",
-      "reviewed": "2026-12-29"
+      "fingerprint": "3a46bf2fdd4c0b8f52357dc9d17ee9ba1a7c17c96671ae2dab474f6a8f09265f",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "After cropping, zero of 32 monitor samples were in view and none reached the ring. Both counts were available in text. Keyboard at 320 and 1440 px · Crop progress 0% to 100%, Sample reach 10 cm to 420 cm.",
+      "reason": "Phone view kept the ring and counts. Keyboard settings restored offline, and the crop diagram survived WebGL loss.",
       "version": 1,
-      "fingerprint": "551cc2562edada812afb90fa8121e117a628a0daece13c019b082af04f635357",
-      "reviewed": "2026-12-30"
+      "fingerprint": "b58286c37801e708dc9cbbb208364cc9b89e3846e74f093c8748d5e2a449a1a2",
+      "reviewed": "2027-01-01"
     }
   }
 }

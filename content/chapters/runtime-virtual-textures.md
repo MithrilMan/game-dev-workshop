@@ -1,19 +1,17 @@
-## Borrow the ground beneath a rock
+## Let the landscape write a map
 
-A landscape material writes color and other selected surface data into a runtime virtual texture covering a region of the world. A rock material can look up the landscape color using its world position, then blend it into the lower edge. The rock picks up a different tint when placed on sand or grass.
+Imagine looking straight down on the meadow. Divide the view into squares and give each square a little image of the ground. The landscape supplies the colour. A point on the boulder can use its position in the world to find the corresponding patch of the map.
 
-Check a steep cliff where several surfaces share similar projected coordinates. The stored projection may describe the wrong layer. Also distinguish changing a material input from regenerating a cached page. A quickly animated footprint system may need a more frequently updated texture.
+Follow the arrow to the green swatch in the drawing. Raise the blend height. The colour climbs the rock while the outline stays put. The rock has its own say in how far up the sampled green should reach.
 
-## The rock reads a small piece of landscape
+## Why divide it into squares?
 
-Start with the patch beneath the rock in the drawing. A Runtime Virtual Texture volume defines a region in the scene. The landscape is set up to contribute to the corresponding texture. When a page is needed, the GPU can evaluate the contributing material data for that region and store the result for later lookups.
+Detailed shading for every square of a mountain range would take a lot of memory. A virtual texture gives the material one large map to look up while the renderer keeps smaller pieces, called pages, available where they're needed. A runtime virtual texture can generate those pages from the scene as the game runs and save them for reuse.
 
-The rock’s material finds a location in that region from its world position. It can use the stored color near the ground while preserving its own veins and roughness higher up. A height value, where available, can help restrict the mixture to points just above the landscape. The apparent seam softens without moving either mesh.
+Try Two resident pages. Follow both rows of tyre marks until they stop. If the vehicle really stopped there, could making more pages available extend the tracks? Choose Whole field resident without touching Track position.
 
-## A bridge over a stream
+## What's missing at a page boundary?
 
-Imagine looking down at a bridge deck directly above a muddy stream bed. Both surfaces can project into the same patch of the virtual texture. A single stored ground color at that location cannot simultaneously describe both layers. Choosing which objects write to the texture is therefore part of the material design.
+The demo has the same track all along. It uses a mask to show where detailed pages are available and leaves plain ground elsewhere. A real system can show coarser data while it prepares a page. Updating the ground and refreshing a stored page can happen at different times.
 
-In the tire-track study keep Track position fixed and lower Resident pages. A track can disappear at a tile boundary even though its path continues. The page mask demonstrates availability without modeling update delay.
-
-For a stable road crossing several landscape sections, reusing cached shading can save repeated work. If the road pattern changes every frame, the cost of keeping its pages current can undermine that benefit. Inspect what is written into the cache independently of how the rock blends the result.
+Back in the meadow I'd include the terrain as a writer and let the boulder read from it. I'd be careful with a bridge. From above, its deck and the mud underneath share coordinates. A single saved colour can't describe both.

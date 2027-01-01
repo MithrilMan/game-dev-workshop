@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Contrasts off-screen coverage with the selected ray length and quantifies the uncertainty of a sparse equal-weight estimate.",
+      "reason": "A bench separates how far a direction is tested from how many directions are tried.",
       "version": 1,
-      "fingerprint": "01c91ebd9b45d0a4232565ab0346915e99e6c75a19642fe718beffbac67bd39c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "104fe63b6c2cb70a6eaae7e22afe2d020f98c104efc867bab6753db339077ce8",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "All eighteen short traces end clear. The longest setting puts seven square endpoints on the wall while the other traces retain their cyan open endpoints.",
+      "reason": "Increasing length changes zero wall strikes into seven out of eighteen without moving the origin.",
       "version": 2,
       "fingerprint": "5fae580a8094be2932cbda9424b7465d6111d13489f9278ea0a1fd0f5de79d3f",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At 17 px all eighteen rays end in open space. At 96 px seven terminate at the wall. Fixed ray directions isolate the significance of the range limit.",
+      "reason": "Reducing count to eight leaves one blocked ray. Orbit helps distinguish projected overlaps.",
       "version": 1,
       "fingerprint": "f303358c4e5d6f098daae35882a4afa11fba791c4362a6a8a7d0dfc817558bba",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Ray Tracing Ambient Occlusion settings explain scene-based occlusion, sample count and radius. NVIDIA places these queries alongside other hybrid ray-traced effects.",
+      "reason": "Epic documents ambient radius and sampling. NVIDIA covers hybrid scene ray queries.",
       "version": 1,
-      "fingerprint": "ac33a1a15e1859f65a712347be40029e5c4c57806e2343759b5b57567ca6384e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "38181178ae763cbf065740d4893e29c72c126f72aa0e02e633238934b88b5111",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The ray origins and amber hits remain visible at 320 px. The surrounding arches establish the three-dimensional scene being tested.",
+      "reason": "The paving and block locate the origin and the obstructed directions.",
       "version": 1,
-      "fingerprint": "a3d634491459084684afd73f55df707479aa5c639ff833082e6920d6a778e540",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0b3b6a496e3520594a555d8cf407bfb6d911eef5bec16b0c7dc9426e83520c44",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At 96 rays the first hit appeared between 87 and 88 cm of reach. Longer traces reached more of the sphere. Changing the ray count altered the finite estimate without moving the blocker. The CPU tests analytic 3D sphere intersections.",
+      "reason": "The sphere is tested in three dimensions. Rose endpoints stop at hits and mint endpoints continue to the radius limit.",
       "version": 2,
       "fingerprint": "1a974f07c1d857216a173cd1b2704c9800f6fff18742fd9e23339e0c546dd19b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Extending the same 96 rays from 65 to 200 cm produces 11 sphere hits from none. The nearest point is beyond the short radius regardless of sampling density.",
+      "reason": "The same 96 directions give zero hits at 65 cm and eleven at 200 cm.",
       "version": 1,
-      "fingerprint": "43069f9da49ad576e4651f4c6b1220c8eeeca7c0283f93b0c652990ae98c8853",
-      "reviewed": "2026-12-29"
+      "fingerprint": "f128aaf02d0ad9c2883e5bf786ca8ed12e7c703e920efee26d4ba61d10564491",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The extended rays report 11 blocked out of 96. This count distinguishes increased reach from adding directions. Keyboard at 320 and 1440 px · Ray radius 24 cm to 270 cm, Ray count 8 to 96.",
+      "reason": "Narrow readouts, keyboard radius, offline orbit and the wall fallback were inspected.",
       "version": 1,
-      "fingerprint": "6a3f70d5f73ba81db6f47454012498be29c26e32017c16aa23baf1340d4fa518",
-      "reviewed": "2026-12-30"
+      "fingerprint": "6923723da6d09b776c8500d8a486491e359e972e869f5ed504593d7fbf8b4f95",
+      "reviewed": "2027-01-01"
     }
   }
 }

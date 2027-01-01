@@ -1,17 +1,17 @@
-## Search a picture as if it were a scene
+## Turn the picture on its side
 
-Start at a visible surface and project a candidate path into the camera image. Compare the path’s depth at successive locations with the visible depths stored there. A crossing can suggest an intersection useful for a reflection, a shadow or an indirect lighting estimate.
+Imagine taking a single row of pixels and writing under each one how far it is from the camera. A nearby post gives small distances. The shop wall behind it gives much larger ones. Plot those distances and you've got a side view of the visible surfaces.
 
-A depth image normally gives the front surface at each pixel. It says little about the thickness of that object or the room behind it. A generous thickness tolerance catches more potential hits but can stretch thin railings into solid barriers. Test a foreground fence against a distant background.
+In the drawing, farther away means lower down. Tilt the ray and watch its sample points. At first the ray passes in front of the surface. Where does a sample first fall behind it? That crossing is a clue to where the ray might have hit.
 
-## A puddle searches for a shop sign
+## Can you step right over the sign?
 
-Imagine a reflection ray leaving a puddle and heading towards a bright sign across the street. Projected onto the screen, its path runs up several rows of pixels. At one sample the ray lies in front of a visible shop wall. A few steps later the ray lies behind it. Somewhere between those samples it may have met the wall.
+Choose Three steps. Follow the gold line across the narrow raised ridge. The line can pass through that ridge even though none of the tested points lands close enough to its surface. Keep Ray slope at 60 percent and choose Thirty-five steps. Find the coral point that the wider spacing missed.
 
-In the live depth strip set Ray slope to 60% and compare three steps with 35. The coarse samples straddle the narrow ridge without landing inside it. The closer spacing finds a point just behind its front surface, within the accepted thickness. A renderer can revisit the interval with smaller steps to locate the crossing more closely. At a likely hit it can use scene color already available there. This is especially attractive when the visible surface carries detailed material shading that would be expensive to reproduce.
+At a likely hit the game could take the colour from that pixel and use it in the wet street. The example stops at identifying the hit so you can see exactly which sample made the difference.
 
-## The sudden step at a bollard
+## Why insist on being close?
 
-Place a narrow bollard between the viewer and the shop. The recorded depth jumps from a far wall to the near post at its outline. The ray can go from in front of the wall to behind the post without ever hitting either one. A thickness rule helps reject some false crossings.
+Picture the boundary between the distant wall and the post. A ray might go from in front of the wall to well behind the post without touching either. Accept every such jump and the post seems to block a huge part of the reflection.
 
-Pan until the sign leaves the frame while the puddle stays visible. Taking finer steps inside the picture cannot recover the missing letters. A renderer can fade an uncertain reflection towards a probe or trace against another scene representation when the screen search runs out of evidence.
+The exercise gives the recorded surface a small thickness and accepts a point only within that band. Smaller steps can find a narrow band more reliably. If someone parks a van in front of the sign, the stored depths describe the van. No number of steps can see through it.

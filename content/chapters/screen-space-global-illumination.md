@@ -1,17 +1,17 @@
-## A bright screen lights the desk
+## Borrow light from a picture
 
-A glowing monitor occupies a large region of the image. A screen-space bounce estimate can use nearby visible color and depth to add a tint to the desktop, responding quickly when the picture changes. The method reuses information the main camera has already collected.
+Imagine estimating the light on a floor from a photograph of the room. You can see a brightly coloured wall nearby. It seems reasonable that some light from that wall would tint the floor. Crop out the wall and someone working from the smaller photograph has lost an important clue.
 
-Tilt the camera until only the desk remains visible. The monitor may stop contributing or its old color may linger briefly in the history. A stable baked or world-space lighting solution can supply a base layer, while screen-space detail adds local changes visible in the current view.
+Move the frame across the coloured strip in the drawing. Watch the floor in the reference as the strip disappears. The real room hasn't changed. The estimate based on the cropped picture has.
 
-## A bright pixel has to mean something
+## How much of the monitor do we need?
 
-Consider a glossy red notebook on the desk. A patch of it may look almost white from the camera because the surface happens to reflect a bright window. From the direction of the nearby wall that same patch may look red. Borrowing its photographed color as evidence of what it sends to the wall is an approximation.
+Choose Monitor visible. The example uses 32 places on the screen of the monitor as possible sources of light for the desk. Find the ring on the desk. As you increase Crop progress, watch the little white marks disappear and the cyan spill fade.
 
-That approximation is often better for diffuse surfaces. Set a saturated matte folder beneath a white shelf. A faint patch of color on the underside should be easier to predict than the exact response of a chrome pen lying next to it.
+Choose Crop monitor, then increase Sample reach as far as it goes. Will the light come back? Try the reverse experiment too. Uncover the monitor and set reach to its minimum. This time the samples exist but they're too far away.
 
-## Keep the receiver still
+## Two ways to lose the blue
 
-In the diagram, follow the colored wall past the camera rectangle. In a game, keep a small part of the shelf visible while rotating the view until the folder leaves the frame. Lock exposure and hold the lights still. If the patch loses its color near the edge of the frame, the method may have lost its sample source.
+In a game the renderer can use the depth recorded at each pixel to work out where the nearby surfaces are. Hold a book between the camera and the monitor without blocking the light falling on the desk. Now those pixels describe the book. Even a source inside the frame can be lost.
 
-There is a second way to lose it. Move a book between the camera and the folder while preserving the path from the folder to the shelf. The nearest depth now belongs to the book. This can change the estimate even when everything involved still lies inside the screen rectangle.
+The experiment isolates the crop and distance tests. It skips depth and previous frames. For a puzzle that depends on seeing the glow while looking down, I'd give the monitor a source of light in the level itself and use the screen estimate for extra colour.

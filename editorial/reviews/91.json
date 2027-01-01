@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A moving stripe distinguishes material roughness, paint and local normal changes. The fingerprint example connects scale to filtering and wear history.",
+      "reason": "Polishing a handle and scuffing a panel call for opposite roughness edits.",
       "version": 1,
-      "fingerprint": "fe40646cc80489a69df74cd25a4b82c450eb540a4a1ea9650cb6754a160c5c92",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c7979a6943dc1186b06e2ad8451beb09089ffd01c4d1bd55dac59dc979d5a0f9",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Scuffing widens and softens only the middle portion of the white strip. Sharp segments remain on both sides, so the shape of the source cannot explain the local blur.",
+      "reason": "The middle of the stripe widens while both unmarked ends stay crisp.",
       "version": 2,
       "fingerprint": "0df7ea8d40d607ee5126afdeac2ec7528207c8a1e3e87dfa82879f6f591aa1fd",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Individual window bars in the left reflection contrast with a broad patch of light among fine scuffs on the right at phone width.",
+      "reason": "Crisp bars beside brushed armour invite a local comparison.",
       "version": 1,
-      "fingerprint": "2c213b39b78b3b8e2b476c71eb46ef2588a765458522b91692f59c65d5161406",
-      "reviewed": "2026-12-27"
+      "fingerprint": "2cf0c438510330e810788affc753034181bb24192d164795e75595bb70229048",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic's Roughness section uses grayscale maps for scuffs and smudges. LearnOpenGL links the wider reflection to the microfacet distribution, grounding the contrast within one material.",
+      "reason": "Epic describes roughness maps for smudges. LearnOpenGL links roughness to spread.",
       "version": 1,
-      "fingerprint": "268f4dc048f6e11c114a9f105c361ffe7c7b51e83558ec3edc16d11db4563765",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3469e0d9a63f47a4706d67370d92c78ed89d8a6f4ae5bab3b9810b15617b4010",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Raising scuff roughness spreads and dims the white reflection only inside one band. Its untouched ends preserve the reference width at every setting.",
+      "reason": "Sweeping the strip reveals different portions of the same scratched panel.",
       "version": 1,
       "fingerprint": "fcc878a60e6f022dc579d118b137b46698cc6adccd85d8be8b9d1038838a4fac",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "A clean strip crossed the panel at zero scuff roughness. At higher roughness the same strip spread along individual scratches. Sweeping the strip left and right left those masks fixed. The highlight is analytic.",
+      "reason": "A local mask widens an analytic highlight up to 7.4× without moving the finish.",
       "version": 2,
       "fingerprint": "0099b1ec2ee938013f1c15ef1e40eecd89cc0568e239cc4852baed22c5bf665e",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "The light at −12° changed from a thin unbroken stripe to a ragged reflection spread along the scuffs. The question places roughness on the surface, separate from the analytic light.",
+      "reason": "At −12° the reflected strip breaks into streaks only at the scratches. Peak spread rises from 1× to 7×.",
       "version": 1,
-      "fingerprint": "0fbe3dfc81adb3c03f72446ecaba80b39183b92544eee1560bb151a01859ee63",
-      "reviewed": "2026-12-29"
+      "fingerprint": "96fc51c5d0215e139978471e1a187ee9fe599b1f5a1c7138ad047f10fafa9940",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Rough scuffs are distinguished from the clean strip by a reported highlight spread up to seven times wider. Keyboard at 320 and 1440 px · Scuff roughness 0% to 100%, Strip light -65° to 65°.",
+      "reason": "Keyboard lamp and scuff settings restored offline on phone. The reference strip remains without WebGL.",
       "version": 1,
-      "fingerprint": "b6384c3f3217b4e7e22911e9e99ea1d1563648b6025f9b8a05897d320f08801f",
-      "reviewed": "2026-12-30"
+      "fingerprint": "09aa5adbdc574561bff1866fa6cca665def2b12fb1815bb6c70c3c0737810897",
+      "reviewed": "2027-01-01"
     }
   }
 }
