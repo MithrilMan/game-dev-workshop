@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A linear-value example demonstrates why display whites can differ as light sources, followed by a two-sphere inspection.",
+      "reason": "A harbour photo for a boat separates the directions in a panorama from the range of its values. Four halvings predict the lamp result.",
       "version": 1,
-      "fingerprint": "d8b21009feccda8077c7f43f1315644f4993006c12799e18337dc517dce62712",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6dbe39a975cde0fd65040a56a74a39d261349f2d19515177ba12fb458181beea",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Both white subjects look alike at full exposure. Four stops down the clipped lamp darkens with the paper, while the 16.0 HDR source retains a bright core. Stored values remain labeled.",
+      "reason": "At zero the lamp cores are white. At −4 EV both papers dim and only the lamp stored at sixteen keeps its white centre.",
       "version": 2,
       "fingerprint": "ce0bd211b2c598fb808d0dd0de693fe793843153f961f6a4352bece3f68a7fbc",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL’s PBR and HDR section covers the Radiance format and preservation of bright environment values. Its specular chapter shows how that environment becomes a reflection source.",
+      "reason": "LearnOpenGL covers radiance values and HDR environments in diffuse IBL, then sample directions for glossy reflections in specular IBL.",
       "version": 1,
-      "fingerprint": "ee440716d14ac49f962f2011623a3ef34e694d50c41fe7b2bec70ea34c596dc9",
-      "reviewed": "2026-12-27"
+      "fingerprint": "976ddf29eaa7e98cd3baebdfd04170ae67d187538dcfc282418aa79ef9d89682",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The panoramic layout places a small bright sun and dark detailed foreground in a single view. The caption separates the display preview from HDR lighting data.",
+      "reason": "The sun takes up little of the mountain panorama compared with the dark water and rocks.",
       "version": 1,
-      "fingerprint": "0c1129e65bab844a6b3c54a73b5de246c78af0db90ca060d00285b63306b1836",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e5294f4240ec587fcfbca3cc6c91ac8231290d023b7a94a2169a9ab779bddff8",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At 0 EV both lamps can show a white core. Lowering exposure to −4 EV separates the stored 16 from the clipped 1 while the two paper patches still agree.",
+      "reason": "At −4 EV increasing radiance brightens the right lamp and reflection. Left red holds at 0.06 while the reference panes stay dim.",
       "version": 1,
       "fingerprint": "773337309746f4f683f87d3317d4a00c119601ea37903228cc9f0a564baf9313",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At −2 EV the clipped lamp and reference window dimmed together on the left. Raising lamp radiance kept the right lamp bright at lower exposures. Both skylines share geometry and a standard display, with different clipping order.",
+      "reason": "The skyline shader caps channels on the left before applying the same power-of-two exposure to both. The readout is the red channel before display clipping.",
       "version": 2,
       "fingerprint": "dded4b4d66e7281c6ff9452d400e485acd4376b62153cc99a1df78d51ebc34f8",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At lamp radiance 16 and −4 stops both left windows dimmed together. On the right the lamp retained a red value of 1.00 beside a dark reference. The question tests clipping order.",
+      "reason": "At fixed lamp 16 the four-stop reduction leaves red at 0.06 versus 1.00. Only the right copy retains a bright amber pane.",
       "version": 1,
-      "fingerprint": "cf582b679ef2c36be5723db9f3713f5650596977d6911a2a779e2d3ce1d678d3",
-      "reviewed": "2026-12-29"
+      "fingerprint": "f1a8d78b72e67d19fe5f1b80bfd864945d45fe0ec05eac1060a24e59fac8449b",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Four stops down the two red readings were 0.06 and 1.00. The description identifies the lamp that stays brighter than its reference. Keyboard at 320 and 1440 px · Exposure -5 EV to 1 EV, Lamp radiance 2× to 40×.",
+      "reason": "Inspected phone windows, enlarged paper pair, keyboard exposure range, offline Studio recovery and panorama fallback.",
       "version": 1,
-      "fingerprint": "e40250e7ff3e062aa1cfaa81847a5abfa16fb972e03fa8663e76597d0ed427d5",
-      "reviewed": "2026-12-30"
+      "fingerprint": "51cf1ccd6d12a4b554fa134e3339a50c5bbaf06e40bc41a8492104bde8ef7651",
+      "reviewed": "2027-01-01"
     }
   }
 }

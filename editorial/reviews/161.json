@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Relates the Frizz control to guide interpolation, a sharp parting and the directional highlight of a lock.",
+      "reason": "A lock obscuring an eye motivates guide interpolation. The parting shows why the nearest two guides may be poor neighbours.",
       "version": 1,
-      "fingerprint": "d02f63b3a475c67663253fd1ebe9c3dbc64c3f43a2a2da470490987701ec0bb4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "fd5d70d86bd92b12f2b8443a6f3a3d7ef697cdd1cdd3a327bb46119c7dc2b1f3",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Three gold guide curves remain visible among the generated strands. Frizz spreads the lower tips while maintaining the roots and all three guide shapes.",
+      "reason": "Frizz separates the lower ends and leaves the three gold curves and roots stationary. The middle of the lock still sweeps right.",
       "version": 2,
       "fingerprint": "9531acc61d2419f346bd467a77b456a71b7cc95693d1ad9d17159aa5ebc61fa8",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The large copper locks form separate waves, with finer strands visible against the clear sky along the left edge at phone size.",
+      "reason": "Copper waves define the broad shape and loose hairs catch the light beyond the outline.",
       "version": 1,
-      "fingerprint": "d803f483879c36f60c84deb3689dd677113242c7a86cae1b205ff283013e4d22",
-      "reviewed": "2026-12-27"
+      "fingerprint": "177af718f8851b5a0aa69a76fd6dc3e741652a66af10274ca2f294ce584bff88",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Frizz opens gaps between the lower strands while the gold guides retain their shape. The fixed roots isolate the variation applied to interpolated hairs.",
+      "reason": "Comb sends all three lower guide points left and right. Frizz changes only the surrounding fibres.",
       "version": 1,
       "fingerprint": "1d9a30e36f9132118f2d406f8634a219c21d70da6d8087bde2baa41fd3704b20",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "SideFX’s Generate Hair explains interpolation between groom guides over the skin. Epic’s hair overview places strand rendering and simulation alongside representation choices.",
+      "reason": "SideFX describes generating hairs between guides. Epic separates strand, card and mesh representations from grooming.",
       "version": 1,
-      "fingerprint": "0e983be280979d814d9e07c12421fc7523cd82795262d6a2442a6930e576e15d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b924a07db9689402f1fecea17f90205e15ac29e4cfb7a1ebb1ef246c7d9e0080",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Comb steers the three guides and their fine strands to either side. At the default comb the smooth edge becomes a tangle at maximum frizz while the gold guide points stay fixed. This is a geometric groom.",
+      "reason": "The renderer generates 130 curves between three guides. Variation grows towards the tips. No hair light scattering is evaluated.",
       "version": 2,
       "fingerprint": "df5e462a11942f9adfa90d597921e1fac079cbfa7decb042cdd0c3b24520f257",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At neutral comb the three gold curves stay in place while the fine strand tips spread into a ragged silhouette. This isolates geometric variation from guide motion.",
+      "reason": "At zero comb the blue tips spread across one another as frizz increases, with the same white guide points.",
       "version": 1,
-      "fingerprint": "fe00d44833b0bf4f9bd0c08b591f3698f9573a7c3c2abf2c0c1a5a56a4a9041e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1b69408d6ae8e02f1715de321016fcc35cc4e95c3c6e656c0f3d5123e8c1969e",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The description separates guide curves from fibers that stray at the tips. Counts remain three guides and 130 generated strands. Keyboard at 320 and 1440 px · Comb -100% to 100%, Frizz 0% to 100%.",
+      "reason": "Verified phone controls, keyboard comb, reset, enlarged guide pair, offline Studio link and fallback portrait.",
       "version": 1,
-      "fingerprint": "33ce1b99f05896b971cdfaac218bad2bba7fbacc38850de8065d21339a4c13e7",
-      "reviewed": "2026-12-30"
+      "fingerprint": "0cb490a34aa03fbdb2315e7a40ca71b05773e718aff6d5790311cc38c5fc944a",
+      "reviewed": "2027-01-01"
     }
   }
 }

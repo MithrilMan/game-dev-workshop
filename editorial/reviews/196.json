@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The straight profile under the illustrative stain contrasts with the changing rim of the displaced terrain. The wheel example explains why visible deformation alone does not determine traversal.",
+      "reason": "Follows a jeep towards a scorch mark. Separates surface appearance, wheel contact and the choice of what survives another hit.",
       "version": 1,
-      "fingerprint": "f43bb13e8e9375ad28551aff354d0374061ff6b0501b3d14c062968828b47b31",
-      "reviewed": "2026-12-29"
+      "fingerprint": "3c1e2b76b6c94ff12ef7741951c1711e6278e16be5f00d601bbe4393da963a47",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The flare and dark elliptical mark follow the same impact location on the slab. Its level edge makes it clear that the remaining mark adds no crater geometry.",
+      "reason": "At radii 0.16 and 0.96 the soot matches in plan. Only the right profile widens below the dashed road level and the low point stays put.",
       "version": 2,
-      "fingerprint": "5dffa2043d33d5c43bb56f46e3d4e2aae7737109f9c22be9a7b6211c07869d98",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1fe4cb91d7a51db03637b36a1abd4e22802a9ff823c8d427e8b877ab0629ca2d",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Paving joints remain traceable through the black radial stain. The dark perimeter gives a clear impact footprint without a crater. Checked at 320 px with ImageGen attribution in credits.txt.",
+      "reason": "The paving joints remain visible through the dark soot, a clue to the absence of a hole.",
       "version": 1,
-      "fingerprint": "869bb5c0bac5ba9254e27c58b787748ee66dd7e0be5ee5af3fa4864abd065d66",
-      "reviewed": "2026-12-27"
+      "fingerprint": "87de65f136dea23a774f1f86cfed10178bd2884fd631be086893a59d3580d73f",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Blast radius moves the rim outwards while the annotated central offset stays 0.49 units. The far side shows the same deformation on the hillside.",
+      "reason": "Turning the hill exposes a raised edge around the dark area. Radius changes the span of that edge in both directions.",
       "version": 1,
-      "fingerprint": "f40ef30ddc4abdc2c8553390f0ee4e3f27cbe0e6e8a6d08e4adcffb99578a14f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b0905731adc4ddb1872a5017a1ca33fd44880fa811e15a50dd92c6c4428f816e",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Decal Materials explains projected damage marks and the render target reference covers drawing to shared textures. Actual vertex displacement and fixed central depth were checked in the terrain implementation.",
+      "reason": "Epic describes projected material changes and drawing to render targets. The profile comes from the local terrain function. Chaos covers destruction more generally.",
       "version": 1,
-      "fingerprint": "6818ed91ce7a3b8fd3e40dd0f7947a15d480da8658ee77c3afa582c75cbb9db2",
-      "reviewed": "2026-12-29"
+      "fingerprint": "62c3d63984451984d0beb4198795a580e4f956c5ea3994cb7418a396563f0054",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "A small dark pit broadens into a bowl with a raised lip as radius grows. Turning the terrain separates the rim from the shaded center. The depth profile is fixed, without debris simulation.",
+      "reason": "The terrain function adds a ring and subtracts a bowl from a hill. The drawing applies that profile to a level surface. Neither drives collision.",
       "version": 2,
       "fingerprint": "1350e2a9287981bfb0ad883630de53b881dc7cf9ea6cfe419bc62c1cd8f96a7e",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At 50° the small dark pit broadens into the neighboring slopes. Rim radius changes from 0.24 to 0.92 and the center still drops by 0.49 units. The grid changes height as well as color.",
+      "reason": "At 50 degrees the small pit becomes a broad bowl. Its lip shifts from 0.24 to 0.92 units out while the centre offset remains 0.49.",
       "version": 1,
-      "fingerprint": "c3ab7b42ab2158985a8092fac87a370d2f3b46d85dd13adeb1424b62f4d71a6a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d73e31f476b598e0dce63d04eacb9ce87f90d0965b93032f52a6e7a78609f96c",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The broad crater has a reported 0.92 rim radius and 0.49 units of center drop, making both dimensions available. Keyboard at 320 and 1440 px · Blast radius 0% to 100%, View angle -180° to 180°.",
+      "reason": "Used keyboard and reset, enlarged the matching road strips, inspected phone layout and recovered offline Studio and fallback.",
       "version": 1,
-      "fingerprint": "ebf5256e349f202aae47f85a97968462b0d80b2a84abe28c74606209a5ba898d",
-      "reviewed": "2026-12-30"
+      "fingerprint": "d0d09f9d3229171278bcb86c0a3b6f9ee51af0e2822ce47f7a766586449d1b6f",
+      "reviewed": "2027-01-01"
     }
   }
 }

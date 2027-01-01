@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Numerical wall angles establish the horizon rule and the wall-versus-post example distinguishes angular and radial sampling gaps.",
+      "reason": "Uses a book on a table to connect the mountain skyline to local shade. Predicts the near ridge crossing from both distances.",
       "version": 1,
-      "fingerprint": "9ac423805a1f7a96848ccaa8c7f872d478eed3070eef1a5248cab946491da066",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ad341d920a5744abdadde4f840b90cc9f1f8261d40973125019cfd6c937e677e",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The distant crest initially wins at 30 degrees. At maximum the lower but closer peak subtends 54 degrees and the gold horizon ray touches it instead.",
+      "reason": "The near angle changes from 29.7° to 30.2° between 24% and 25%. The far angle stays at 29.8° and the gold ray switches peaks.",
       "version": 2,
-      "fingerprint": "3f0665a6fbf34b5f40263a52b4afcf29911223367c2014110bd309a094b58ad6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "fc104e7e831aa2533eec668677b0e93854a095805c44d3de16b89e60ea9a200f",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Raising the near ridge changes the winning horizon from the far 30° slope to the nearer 54° slope. The comparison is confined to the indicated depth slice.",
+      "reason": "One centimetre from 81 to 82 switches the marker from far 22.8° to near 22.9°. Lowering the near ridge restores the far horizon.",
       "version": 1,
-      "fingerprint": "454b5d9d5f8a143c89d9506422d387b425b0e230a0711cc7044b2efa9706a600",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e5f7f952a26d2b329323fe54250cc974d2d10f9a55dc9e7a0e3b4f7733a68efc",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Bavoil and Sainz’s SIGGRAPH presentation explains the horizon and tangent angles in a depth profile. NVIDIA’s cache-aware sample supplies implementation context beyond the HBAO+ overview.",
+      "reason": "The SIGGRAPH presentation shows horizon search relative to the tangent. The NVIDIA sample covers implementations and the Plus page supplies context.",
       "version": 1,
-      "fingerprint": "f9a80e11d28b2b38d48448d82b3c9ca12b8a1992f6afc4798c34fb823a8b934c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "dda488e4cff40f0985f08f7ccd659f18fc3f77218cb3e70dd3bc1f9b9da28b3b",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Both peaks and the brass sighting device remain legible on a phone. The line touches the nearby summit and clears the distant peak.",
+      "reason": "The nearer rocky crest meets the telescope line just above the snowy peak. The ray can be followed across both.",
       "version": 1,
-      "fingerprint": "5c826c649a75e1f63a85174d45d84af14ab34cac7c7d6484b5481a650290aaf6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "000beb0f45722375405afd135f04f1c868dd9cf221fd0f7c55bd67dc08aa1358",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "With the far ridge at 174 cm, lifting the near ridge from 81 to 82 cm switched the gold horizon from far to near. Raising the distant peak could reverse the choice. This compares elevations along a single direction.",
+      "reason": "The live profile compares arctangents with runs of 194 and 413 cm. Only the highest angle sets the gold ray. No full occlusion image is computed.",
       "version": 2,
       "fingerprint": "850f8d61ba46b2cb9953da2af9bc97784dd08af8e749f344db7e62424a2f3bda",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At a fixed 174 cm far ridge, raising the nearer one from 40 to 135 cm moves the gold horizon from the far top at 22.8° to the near top at 34.8°. The question asks why the shorter ridge can win this direction.",
+      "reason": "With the far ridge fixed at 174 cm, lifting the near ridge from 40 to 135 cm changes the horizon from far 22.8° to near 34.8°.",
       "version": 1,
-      "fingerprint": "5d4859abb9cd4c38c47afcd4e908d7caecb12fcaea0df8ee4236f18f83357a8e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "06aff056545ac84152884972ca5a724f6934b25d8c548c29e70c223b3e62490d",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The nearer ridge sets a reported 34.8° horizon. The reference line explains how to compare the two ridge tops. Keyboard at 320 and 1440 px · Near ridge 5 cm to 175 cm, Far ridge 10 cm to 230 cm.",
+      "reason": "Inspected fractional angle labels on phone and enlarged, keyboard and reset, restored Studio offline and checked the telescope fallback.",
       "version": 1,
-      "fingerprint": "bc85a1a86bc4b451ccafe9bd47840ece3128a3c2295de258fe33edce1bcea420",
-      "reviewed": "2026-12-30"
+      "fingerprint": "23ebe85a7cdceaa46334babe47ca36d08552ddb69d057f5e14db440b2eb7b293",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -1,17 +1,27 @@
-## A haircut begins with a few decisions
+## Start with the shape you’d draw
 
-The direction hair grows around the crown, where it parts and how large locks fall over the face determine the silhouette long before individual strands appear. Grooming tools let artists shape guide curves and generate many neighboring strands that follow those guides with controlled differences.
+If you were sketching the portrait above, where would you put the first few lines? You might follow the sweep from the crown past the temple, then trace the lower edge of a curl. Those lines would tell someone a surprising amount about the hairstyle before you drew a single loose hair.
 
-Look at the character from behind and under a strong rim light. A perfect front view can hide a bare patch, intersecting clumps or a hairline floating above the scalp. Decide which large locks must keep their identity when the groom becomes simpler at distance.
+A groom artist can work much the same way. Each guide starts at a root on the skin and curves through space towards a tip. The artist might bend the first part away from the eyebrow, let the middle bow out over the temple and tuck the end behind the ear.
 
-## Make two locks meet at a parting
+## What grows between two guides?
 
-In the diagram, follow a guide curve from its root towards the tip, then find its neighbors among the finer strands. Increase Frizz. The individual tips move farther apart while the broad sweep of the groom stays recognizable. This illustrates how variation can live at a smaller scale than the haircut.
+Imagine a new hair taking root halfway between two guides. At the roots, halfway is easy to find. Now slide a finger a quarter of the way along each guide. Put the next point of your new hair halfway between your fingertips. Keep going until you reach the tips. You’ve just constructed a third curve by interpolation.
 
-At a sharp parting, roots on opposite sides may be very close in space but point in opposite directions. A child strand influenced equally by both sides can stand upright in the middle of the part. Grouping guides by lock or region gives the artist a way to preserve that deliberate separation.
+A hair growing closer to the left guide can borrow more of its shape from that side. Repeat this for enough roots and a pair of lines becomes a lock. In the drawing, try to pick out a single strand halfway between the first two gold curves. Turn up Frizz. Where does it become hardest to keep track of that strand?
 
-## Comb the light as well as the hair
+## Two ways to move a thousand tips
 
-A strand’s direction affects how it reflects light. A broad highlight traveling across a lock makes the common flow of its fibers visible even when the camera cannot resolve every strand. Broken directions can split the highlight and make a tidy shape look rough.
+In the live example, three gold guides control 130 blue strands. Choose Smooth lock. Find the white dot at the bottom of the middle guide and keep your eye on it while you switch to Frizzy lock. The fine strands wander across each other towards the ends. That dot hasn’t budged.
 
-Inspect a smooth turntable under a long, bright source. First judge the outer contour against a plain background. Then watch the highlight travel from crown to tips. A sudden break inside a continuous lock may reveal a change in direction or clumping that a front-lit portrait completely concealed.
+Now move Comb slowly from left to right. The dot travels with the lock, while the roots stay put. The example makes that possible by giving the comb more influence the farther it gets from the roots. Frizz adds a separate sideways and vertical wiggle to each strand. You can turn it down again to see what the comb did underneath.
+
+For the close-up, which would you reach for first? If the whole wave hangs across the eye, start by bending its guides. Once the eye is clear, decide whether a few escaped hairs would soften the edge. That’s much easier to judge when you can already read the expression.
+
+## Where a comb needs a boundary
+
+There’s a trap in the halfway exercise. Put your fingertips on opposite sides of a centre parting and follow the hair outwards. A strand trying to stay halfway between them could run straight up the middle. It would fill the very gap that makes the parting visible.
+
+An artist can keep those families of guides separate so a new hair borrows its shape from the right lock. Check the result from over the shoulder as well as from the front. That angle tells you whether clearing the eye left a hole behind the temple.
+
+This study draws the curves themselves. In a game you might render strands, or capture their appearance on strips called hair cards. Either way, the sweep you established with the first few guides is what the player needs to recognise from across the room.

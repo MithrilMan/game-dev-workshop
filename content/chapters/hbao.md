@@ -1,17 +1,29 @@
-## Find the skyline from the floor
+## Bring the mountains down to street level
 
-Imagine a tiny observer standing on a paving stone and looking along one direction. A nearby step blocks the lower part of the sky. A taller wall behind it matters only where it raises the visible horizon farther. Horizon-based occlusion tracks these limiting angles through samples in the depth image.
+Stand a book on a table and put a pencil right up against its cover. Imagine looking out from the tip of the pencil at table level. You’d have to look almost straight up to see over the book. Move the pencil a hand’s width away and much more of the room comes into view.
 
-Repeat the search along several screen directions and combine their contributions relative to the surface orientation. Widely spaced samples can jump over a thin rail. Even a very dense search has no direct evidence for a wall hidden behind the first visible depth layer.
+On a softly lit table you can often see a dark band where the book meets the wood. Each point along that band has a view much like the pencil’s first one. The book cuts off a large part of the overhead light. Farther away it takes up less of the view.
 
-## Height alone cannot pick the blocker
+That gradual change is one of the things a game tries to capture with ambient occlusion. HBAO approaches it by asking where the skyline starts, even when the skyline is only a few centimetres high.
 
-Look along a level terrace at two walls. One rises a meter above the observation point and stands a meter away. The other rises two meters but stands six meters away. The first top is seen at forty-five degrees above level. The taller one rises by less than twenty degrees in the view. From this point the nearer wall sets the skyline.
+## Which summit counts?
 
-Change Ridge height in the illustration. Follow the line that just clears the nearer obstruction. A farther peak affects that horizon only once it rises beyond the line. This helps explain why adding another object behind a solid bench can have almost no effect on a patch of ground next to it.
+Find the white point at the bottom of the drawing. Pretend that’s your eye. The two lines run from there to the tops of the ridges. Starting at the ground, how far would you have to look up before you could see clear sky?
 
-## A skyline in many directions
+With the near ridge low, the distant peak sets the answer. Raise the near ridge slowly. At first the gold line in the second picture stays still. You’ve hidden a little more of the far mountain, but you haven’t hidden any more sky. Watch what happens as the nearer tip crosses the line.
 
-Imagine turning around while crouched at that point. A long wall blocks a broad range of directions. A single post of equal height at the same distance occupies a much narrower range. Searching several directions lets the method tell those situations apart.
+## Make the horizon change hands
 
-A narrow post can fall between directions, or between two steps along one direction. Rotating the sample pattern across nearby pixels can spread the error into a fine texture. Smoothing that texture reduces noise but can also erase a genuine thin contact.
+The live study replaces the mountains with two blocks so you can put a number to that crossing. Choose Far skyline. The nearer block is 40 cm tall, the farther one 174 cm. Try to guess how tall the near block will have to grow before it sets the horizon.
+
+Leave Far ridge alone and use the arrow keys to take Near ridge from 81 to 82 cm. The gold marker changes sides. How can something less than half as tall win?
+
+The near face is 194 cm away. The far face is 413 cm away. Compare how much each line climbs for every metre it travels along the floor. The far line climbs about 42.1 cm. The near one climbs about 41.8 cm at the first setting and 42.3 cm at the second. The marker switches as soon as the near line becomes steeper. The angle itself barely changes.
+
+## From one line to a shadow under a bench
+
+Replace the book with a pencil standing upright. Looking straight towards it you could still get a very high horizon. Turn your gaze just a little to the side and you’ll see past it. The book would still be blocking the view.
+
+To tell those situations apart, HBAO searches in several directions from a pixel. It samples a depth image, a record of the nearest surface the camera sees at each pixel. It compares the horizons it finds with the local slope of the surface and combines their contributions, taking distance into account. The live example shows just the search along one line.
+
+On a bench, a broad seat can be easy to find while a thin leg slips between samples. If a little patch of shade under a leg flickers as you walk past, look at that contact up close. Making all the shade darker won’t help on frames where the search missed the leg entirely.

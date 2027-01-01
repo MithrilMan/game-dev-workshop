@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The worn chest distinguishes lifted edges, scaled UV detail and directional painted light. The four-chest scene tests repeated wear.",
+      "reason": "The treasure latch distinguishes a worn surface from a lamp reflection and asks which marks survive at game distance.",
       "version": 1,
-      "fingerprint": "584d1f842801643cb41810f7c5ca20322304542abc94b04bd5088c267ededb1f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "be06f8cda8eb97f5adc01d30e11f38cc6669fb920967f4f555ac619af14696d7",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The second crate has grain even with wear at zero. Pale chips spread from the corners along both edges while the outer profile and diagonal braces hold their shape.",
+      "reason": "At zero corner wear the grain is still present. Extra strokes gather along the perimeter without reshaping the braces.",
       "version": 2,
       "fingerprint": "83d7c5900c215ec7f283bd1f7782880d8e286956a0f1cf61dce729e97047807b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The long curls of ochre in the chest lid and the short gold chips at the strap corners survive the reduction to 320 px.",
+      "reason": "Curving wood strokes and short, pale metal edge marks suggest two materials on the chest.",
       "version": 1,
-      "fingerprint": "0d7306a9b80eecee03c5b0ef87b25fd1c80a2648f96ef9df1834fdb3e8017f97",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a20a76136aeeb86a965aa421dc37563d89ac7a3cedb38899aa8d081d24d0348a",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender's Texture Paint introduction explains brush projection onto UVs and image editing. Valve's Areas of Rest and Detail supports concentrating painted accents where they remain legible.",
+      "reason": "Blender explains painting an unwrapped mesh. Valve’s character art guide discusses directing attention with contrast and areas of rest.",
       "version": 1,
-      "fingerprint": "4126ad151d6dd890d5b91d629d2157d25a1069d5fded48e49ddadf368a628a3c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "44a582dddb229aadcd4a892d2f8189a478f56a66bbfadb6502933471d287fc33",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Removing every corner mark leaves the grain in place. Adding up to 18 marks per corner tests how much wear can be implied with paint alone.",
+      "reason": "Reversing the key light shifts brightness to the side. The chip beside the top strap stays attached to the plank.",
       "version": 1,
       "fingerprint": "7b6cd0be64ca5fc9b4cfefb775b7eea6aa6a97759aec5a2df39ae9aa0216bd9f",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Zero wear leaves wood grain. Full wear adds paired pale and dark strokes. Reversing the key light darkens the front and brightens the side without moving the marks on the UVs. The brushwork is generated.",
+      "reason": "Five plank maps receive procedural strokes. Surface lighting changes separately, so the marks keep their texture addresses.",
       "version": 2,
       "fingerprint": "fe3a685eea69805b108a4f17981ba707f858545f9648cdf2188633296bc21263",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Thin pale chips appear along the planks next to the vertical strap. The chest shape and overall lighting gradient remain unchanged.",
+      "reason": "At −40° the planks go from zero to 36 marks each. Both straps and the latch stay fixed.",
       "version": 1,
-      "fingerprint": "a4b14866bac9255dff104fe96ad4892bafd12bd094632e695949b00a28b454bb",
-      "reviewed": "2026-12-29"
+      "fingerprint": "2538a7a6304ef9e4a570b6cf42e36bd8a98e34ba8615338badd86f6aa6930a86",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The readout separates brush marks per plank from lamp angle. The top board beside the strap is the reference for wear. Keyboard at 320 and 1440 px · Worn edges 0% to 100%, Key light -70° to 70°.",
+      "reason": "Inspected phone view, keyed wear and light, enlarged crate, offline settings and illustrated fallback.",
       "version": 1,
-      "fingerprint": "e919071c6a191012e8d879c4beee4dfd49361d6d847ef4fdd4665dc29e011738",
-      "reviewed": "2026-12-30"
+      "fingerprint": "408aeb966f220b1193942f0ff1a2f0ee0d5150e5dc4edc7b9ba0801b87ab921e",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The casing separates functional gaps from cosmetic grooves, then compares a recessed vent, an opening and a bake at grazing angles.",
+      "reason": "The empty space at a mechanical elbow leads to a hinged case. Travel behind the case matters when placing it against a wall.",
       "version": 1,
-      "fingerprint": "32997bf5267a73362a321590fd618e92f8c3874bbb332a9d68527759915dea72",
-      "reviewed": "2026-12-27"
+      "fingerprint": "71855a91e3addba233091d1fdc5685316d1ce51a4d17eb030e81e2a4e008c00d",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The same casing gains a continuous panel seam, four screw heads, two hinges and separate vents. Their placement makes the opening and fastening points readable.",
+      "reason": "The second casing introduces four screws on a continuous seam. Two hinges explain the fixed edge and the seven slots sit inside the panel.",
       "version": 2,
       "fingerprint": "4adde1b73e5338acd1f520b2e5201668e7437e8acf895efc95fbac75b1a7ce19",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The pale plates curve around the exposed gold pivot with a visible gap at the inner elbow, making the clearance legible at 320 px.",
+      "reason": "The interior gap between the white plates beside the gold pivot makes clearance visible.",
       "version": 1,
-      "fingerprint": "c2c35cb896bd6d8dd1f484757cf2e6492ae86206a5c0f9d1a5f7123400924f8a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d873712bc5759b7c325180435ce4b9bd0e646155f5f94f55567ecf229212af8f",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Closing removes the gap. Reopening past vertical exposes the underside and turning the assembly reveals the stationary rear pivot.",
+      "reason": "At −90° view inspected the lid at 0°, 45°, 90° and 115°. It projects behind the case only after passing vertical.",
       "version": 1,
       "fingerprint": "07bc421863a89a292fd903f51a919e4216b7e2f83ea4dda4a8348e34a46e9134",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender's Boolean operations distinguish a recessed cut from a union. The Bevel modifier explains width and profile on the resulting edges. The moving elbow is a clearance example.",
+      "reason": "Blender defines Boolean difference as a cut and describes how width determines a bevel. Pivot travel was checked on the actual case.",
       "version": 1,
-      "fingerprint": "9ccbf64ff757a248b82ba735f5e8eb3fc0a759a9bbb54c128667fea73f6bdf99",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ae3b2697c6636529f5c215ea5eacc2ec363fa9a31d994686da7cb9b7f9d3bbb9",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Opening to 115 degrees reveals the inside of the lid. From behind, both gold hinges stay seated while the lid rotates. This is a fixed pivot with no collision test.",
+      "reason": "The workbench rotates one lid group about the rear cylinder axis. The latch moves with that group. No constraint prevents scenery intersections.",
       "version": 2,
       "fingerprint": "6dcea26d3c723e5e29ade5854c6f7135be0e5b3f78761ec61edfb7d9dbe175fc",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The rigid cover sweeps from closed to 109 degrees about the rear hinge. The box and hinge mounts stay in place as the inside becomes visible.",
+      "reason": "From closed to 109 degrees at the same angle, the latch sweeps over the box and exposes a darker inner panel. The base stays still.",
       "version": 1,
-      "fingerprint": "d2e5f5eeec3be8e29e2a3c2c4ef6167e5a6e9f8c1c72119e3df4487ff8751d7a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "0e099303ee25e8e1856fd5996f41b3cb0603e8a01798e2e14b43cda88b5b067e",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The text identifies a stationary box and reports a 109° hinge rotation on the rigid cover. Keyboard at 320 and 1440 px · Lid opening 0° to 115°, View angle -180° to 180°.",
+      "reason": "Checked phone view, keyed angle controls, enlarged still, offline Studio restoration and fallback.",
       "version": 1,
-      "fingerprint": "c0b36de54fb78b7498215ea76a73d267c6589b14859fa9861f5ac31c12ea81b2",
-      "reviewed": "2026-12-30"
+      "fingerprint": "015547bcedcae3e8cb48006f274396131f2ebe24becb1ba5daddfb194bbed467",
+      "reviewed": "2027-01-01"
     }
   }
 }

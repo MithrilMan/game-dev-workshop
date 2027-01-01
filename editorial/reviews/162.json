@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Separates strip curvature from painted flow and tests how the layer arrangement survives filtering at distance.",
+      "reason": "The disappearing fringe connects an alpha cutout on clear film to choosing the orientation of a supporting card.",
       "version": 1,
-      "fingerprint": "b19524e63121f940fe5e155152954cb41146c9e96888d6ed015166b10824be1f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "23780f863e0392472864ed4c7423b19120a6cc0366612bb14be267a18deaca3d",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "At two strands the paired curves expose the five card positions. At twelve strands per card the gaps fill in without adding strips to the control geometry.",
+      "reason": "Five strips keep their bends as two strokes per card become twelve. Only the painted gaps and tips change.",
       "version": 2,
       "fingerprint": "e569f6cfa4e1c1584bd8d348e79b0169be05ad4f02b68eff99c94596fea74f3c",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s cards and meshes guide explains card geometry, generated and groom-based deformation guides and LOD assignment. The hair overview describes the strand alternative.",
+      "reason": "Epic documents assigning cards at different levels of detail and shows strand and card alternatives.",
       "version": 1,
-      "fingerprint": "ac7a15d7e3cc604531c5807f06c96a725f92a7f6704875330ae66100a95a15f2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "9790b9b658974d9c3aeb1fd5dffc2be4fd896754cc0d2e56b24bf4cb462346e4",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Three enlarged curved grids isolate the textured strips from the finished ponytail. Individual lock shapes read at 320 px.",
+      "reason": "Gold boundaries separate the geometry of each curved strip from the teal strands.",
       "version": 1,
-      "fingerprint": "c00b9ff70a05e36b60665b160bb61553bfa039a18b0e13ee0e7c9d6ac8a43b4e",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c11fe423eb8708a8e3403d118578b279e0312cf6edf62e3d0f56c0a40888ea8b",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Taking the strand count from two to twelve fills the gaps on each strip. The constant five-card geometry makes the extra detail attributable to painted strands.",
+      "reason": "Restoring 28 strokes from three fills the angled group. The edge-on single card remains a sliver until turned back.",
       "version": 1,
       "fingerprint": "93cc1ff62fb574bb7be90b113336c63209af371f23d34f7ab914cc891b0eeb96",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Increasing from three to 28 strokes fills the gaps in the isolated strip. At 88° the strip nearly vanishes while the multi-card lock still has a broad outline. The hair strokes belong to a texture.",
+      "reason": "The renderer cuts a procedural texture at alpha 0.39 on bent planes. One strip and seven rotated strips use the same texture.",
       "version": 2,
       "fingerprint": "aaf07ad53e4e437687632279af12499c79a03a57a4851514bfd12146e5c95427",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 28 strokes the single strip becomes a thin line at 88°, while the seven-card lock retains broad coverage. The question separates texture density from projected area.",
+      "reason": "At 28 strokes a front-facing lock collapses almost to an outline at 88°. The seven-card lock still spans much of its ring.",
       "version": 1,
-      "fingerprint": "94ef7948bf5486b6975886b9fed768c83e5c1928e6ae91ec97f47ec01785443a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "f37cdb121a22694095078bfe22f4e68e6a8003d296236dcfd2e89a6135f47a01",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The edge-on description explains the single strip nearly disappearing. The output distinguishes seven cards from 28 texture strokes. Keyboard at 320 and 1440 px · Strands per card 3 to 28, Turn 0° to 88°.",
+      "reason": "Checked keyboard turn, narrow rings, diagram enlargement and offline reload. The disabled renderer retains the strip illustration.",
       "version": 1,
-      "fingerprint": "1502b2671c4dca4168904560316702257ef7f16488920db62f316870a4a45eca",
-      "reviewed": "2026-12-30"
+      "fingerprint": "3c9460a044e0264e0c36aeeb8d321e55f9453d5b3bda6457b34471b0924c4de4",
+      "reviewed": "2027-01-01"
     }
   }
 }

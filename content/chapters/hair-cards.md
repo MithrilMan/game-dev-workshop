@@ -1,17 +1,25 @@
-## Make a lock from a curved strip
+## Take one lock apart
 
-A hair card carries the image of many fine strands on a narrow piece of geometry. Its opaque center can establish the mass of a lock while a softer cutout edge suggests stray hairs. Curving the card along the hairstyle gives it a convincing sweep.
+Cut a strip of clear film and paint a dozen fine lines along it. Hold it over your hand. You see the lines and, through the little gaps between them, the skin underneath. Now bend the film around a finger. All twelve lines follow the bend without your having to shape a single one.
 
-Orbit the head. A card facing the camera can nearly disappear when viewed edge-on. Overlapping strips at complementary angles preserve volume, but dense layers can shade the same pixels many times. Inspect the scalp, outer silhouette and cost of overlap before adding more flyaways.
+That’s a good way to picture a hair card. The game draws a strip made of a few connected polygons. A texture supplies the picture of the hairs. Part of that texture, called the alpha channel, tells the renderer how much of the strip each hair covers. In the live example, pixels below a coverage threshold get cut away entirely so you can see through the gaps.
 
-## Find the geometry beneath the fibers
+## Which details belong to the strip?
 
-Compare the strips in the drawing with their textured counterparts. Trace the center of one strip through the apparent strands. The strip establishes how far the lock projects above the scalp and how it curves around the head. The image supplies many small gaps and tapered ends that would otherwise require very fine geometry.
+Find the five bare strips in the drawing. Follow the bend of the middle one from the roots to the tips, then find the same bend in the finished lock. Try adding strands. The ends get finer and the gaps begin to close. Count the strips again.
 
-Imagine painting a perfectly straight row of hairs on a sharply twisted strip. The finished lock inherits that twist. Texture direction and shape therefore have to agree with the way an artist expects the lock to flow. A beautiful strand image can still look pasted on when it runs across the bend.
+That division of work is useful to an artist. You can revise the taper of the tips in a texture and see the change on every card that uses it. If the fringe sticks out too far over the nose, you can pull a few points of the mesh back towards the forehead and leave the hairs in the picture alone.
 
-## Build from the inside out
+## Reproduce the bald patch
 
-For a layered haircut, start with broad, mostly opaque locks near the scalp. These can keep skin from showing through in the wrong places. Add separate strips to define the parting, then reserve a few thinner silhouettes for loose hairs against the background.
+Look inside the two rings in the live example. The lock on the left has one card. The one on the right has seven, set at different angles. The gold bars mark the tops of the strips. Choose Face on and look at the width of the left lock against its ring.
 
-Back the camera away until individual strands disappear. Small gaps in a mask can average together, making the hair look sparse or changing its apparent outline. Compare a distant version with fewer, fuller locks against the original. Preserving the larger masses often keeps the haircut recognizable with far less overlapping coverage.
+Before you turn it, imagine squeezing all 28 strokes into the space occupied by just one. That’s roughly what happens as you approach the Edge on view. The hairs are still in the texture. There’s barely any surface facing you on which to see them.
+
+Keep that angle and reduce Strands per card to three. Bring it back up to 28. Compare how much of each ring you can see through. The right lock has neighbours turned far enough to take over as the first card slips out of view. The single card on the left has no such help.
+
+## Fix the fringe from the side
+
+In the character editor, turn slowly until the first sliver of scalp appears. If you can see straight between two locks, try tucking a broader card underneath at an angle that covers the gap. Turn back to the front. Does the new strip still follow the sweep of the hair, or have you put a conspicuous stripe across the fringe?
+
+It’s tempting to cover the whole head with extra layers. Each strip can make the graphics hardware visit the same patch of screen again, including places where it has to check whether there’s any hair to draw. Spend those layers where the camera will reveal them. For the archer, check the profile while she draws the bow as well as the pose in the editor. That might be the angle the player sees for most of the game.

@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The revised drawing instructions locate the single gold horizon and compare long vertical cyan spokes with grazing ones. The tilted paving stone and obscured railing distinguish cosine weighting from missing depth.",
+      "reason": "The tilted paper experiment explains why turning towards the same wall loses light. Separates the flat fan estimate from a sky dome.",
       "version": 1,
-      "fingerprint": "d540d8e20b2f8f0e2b45c6b423f1cd89691535cd42c20425903028d4fcba8f8d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "89d388be1072413c7dd9dc13eec851538f9cca4ab621d268b6fec9cc794fb06f",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Moving the wall away drops its horizon from 76 to 29 degrees and increases the weighted sky estimate from 53% to 88%. Shorter cyan spokes show the cosine term in the overhead slice.",
+      "reason": "Moving the wall out drops the horizon from 76° to 29° and exposes more short spokes. Weighted visibility climbs from 53% to 88%.",
       "version": 2,
       "fingerprint": "ee854cd9d2a48c9ecc29b9b8f2fa15256f247474c75f5f56148dbe73cd608682",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Intel’s XeGTAO implementation describes hemisphere slices, horizon handling and the assumptions of single-layer depth. LearnOpenGL’s SSAO tutorial gives the depth-sampling background. The weighted spokes teach one slice only.",
+      "reason": "Intel describes horizon slices and a reference renderer. LearnOpenGL covers screen depth sampling. Neither supplies the numbers for this flat model.",
       "version": 1,
-      "fingerprint": "6c68b7758ead5eeabb59a258024b3c4b75f0ce951619aac627fec7e0faa318a2",
-      "reviewed": "2026-12-29"
+      "fingerprint": "684dcbc665006afe576beea1a03e9f4965088db93a83c0d1230c9fd88c202c55",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The upward spoke, low grazing spokes and amber wall hits are distinguishable at phone size. The caption describes weighting without treating ray length as a numeric scale.",
+      "reason": "The wall intercepts the low right side of the fan. Upright spokes remain open above the stone.",
       "version": 1,
-      "fingerprint": "cc95ae11e3a366a0d0740517bb1e0cd4d565b4858d43d3c525ca141d0273ecad",
-      "reviewed": "2026-12-27"
+      "fingerprint": "37ee5ef168efe934bb62d8718d71b0a791817562ae1e457fe97535df33fd90b0",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving the wall from 12 to 88 px away increases weighted sky visibility from 53% to 88%. Shorter grazing spokes explain the weighting within the overhead slice.",
+      "reason": "Advancing the tilt from the second preset to 65° lowers the value further to 39%. Moving the wall farther opens more of the fan.",
       "version": 1,
       "fingerprint": "d5e4d620e9a38f4fffe71fa15871910a3a81f83433679c741ae3fcf9a80e17a8",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Moving the blocker away narrowed the dotted sector. At fixed offset, tilting the normal away and toward the blocker changed visible weight from 100% to 39%. Spoke lengths encode cosine weighting in one slice.",
+      "reason": "The model samples 63 angles with nonnegative cosine weights. Dots identify weighted blocked spokes. This omits other slices.",
       "version": 2,
       "fingerprint": "8fd0f3cdd1fac7a95bc790155b0bbf1e9b5395a14c7005443cacea9ab1411191",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The white normal turns toward the unchanged wall at 102 cm. Long dotted spokes replace open spokes and the weighted fraction falls from 100% to 46% for this slice.",
+      "reason": "At 102 cm, tilt from −55° to +55° turns the longest spokes onto the blocker. Visible weight falls from 100% to 46%.",
       "version": 1,
-      "fingerprint": "02c2dba067eeb4ae1eea0b752a3b2d1e59f8819ee06e5fcd7360b43c0e72c0cb",
-      "reviewed": "2026-12-29"
+      "fingerprint": "bada79890278db1ca98d1bcb1ec03e3f68287cd1d3f70c38f42e65c8cc1422ad",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Changing normal direction toward the wall leaves a stated visible slice weight of 46% and the note identifies the weighted spokes. Keyboard at 320 and 1440 px · Blocker offset 20 cm to 250 cm, Normal tilt -65° to 65°.",
+      "reason": "Inspected the narrow fan and enlarged drawing, keyboard range ends and restored Studio state offline. Fallback shows the stone.",
       "version": 1,
-      "fingerprint": "a35bfcd37dae2fcf2b3d64b9bef828d30aad400befb3fd170d93d6e2211f2e36",
-      "reviewed": "2026-12-30"
+      "fingerprint": "a58d5abf43b16b35faf4aae448d0d3647a9e69e3cb14ae2adc6f869272107dcd",
+      "reviewed": "2027-01-01"
     }
   }
 }

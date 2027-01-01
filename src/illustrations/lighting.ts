@@ -581,21 +581,21 @@ export const lighting: Plates = {
         text(
           56,
           15,
-          b ? (near > far ? 'Near' : 'Far') + ' wins' : 'Near ' + Math.round((near * 180) / pi) + '°',
+          b ? (near > far ? 'Near' : 'Far') + ' wins' : 'Near ' + ((near * 180) / pi).toFixed(1) + '°',
           b ? O : V,
           10,
         ) +
         text(
           167,
           135,
-          b ? Math.round((t * 180) / pi) + '° horizon' : 'Far ' + Math.round((far * 180) / pi) + '°',
+          b ? ((t * 180) / pi).toFixed(1) + '° horizon' : 'Far ' + ((far * 180) / pi).toFixed(1) + '°',
           b ? O : C,
           10,
         )
       )
     },
     'Ridge height',
-    (p) => Math.round(19 + 66 * p) + ' px',
+    (p) => (19 + 66 * p).toFixed(2) + ' px',
   ),
   135: pic(
     '1 · Find the horizon',

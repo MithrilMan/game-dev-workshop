@@ -216,27 +216,34 @@ export const camera: Plates = {
     'Vertex offset',
   ),
   196: pic(
-    'Blast point',
-    'Persistent ground mark',
-    'Move the impact along the paving. A decal leaves a dark scar in the same spot after the flash fades. The straight ground profile stays level.',
-    (b, p) =>
-      oval(120, 72, 103, 43, S) +
-      group(
-        (p - 0.5) * 95,
-        0,
-        b
-          ? oval(120, 71, 41, 20, D) +
-              group(
-                120,
-                71,
-                '<g transform="scale(1 .52)">' +
-                  loop(16, (i) => group(0, 0, line(6, 0, 28 + noise(i) * 20, 0, B, 2), 1, i * 22.5)) +
-                  '</g>',
-              )
-          : glow(120, 70, 43, O),
-      ) +
-      floor,
-    'Impact position',
+    'Soot on a flat road',
+    'Soot over a crater',
+    'From above, the same scorch mark covers both roads. Look at the cut through the middle below it. The white ticks across the hole mark the old road level. Widen the mark and compare the orange profiles.',
+    (crater, p) => {
+      const radius = 0.16 + 0.8 * p
+      const profile = loop(221, i => {
+        const r = Math.abs(i - 110) / (radius * 78)
+        const lift = 0.16 * Math.exp(-(((r - 1) / 0.18) ** 2)) - 0.49 * Math.max(0, 1 - r * r)
+        return (i ? 'L' : 'M') + (10 + i) + ' ' + (crater ? 84 - lift * 65 : 84)
+      })
+      return (
+        rect(10, 7, 220, 48, S) +
+        loop(10, i => rect(14 + i * 22, 30, 13, 2, W, 0)) +
+        oval(120, 31, radius * 78, 20 * radius, D) +
+        loop(25, i => {
+          const t = i * 2 * pi / 25
+          const length = radius * (1 + 0.28 * noise(i))
+          return line(120, 31, 120 + 78 * length * cos(t), 31 + 19 * length * sin(t), B, 2)
+        }) +
+        solid(profile + 'L230 122H10Z', S) +
+        loop(22, i => line(10 + i * 10, 84, 15 + i * 10, 84, W, 1)) +
+        path(profile, O, 2.5) +
+        text(120, 136, crater ? 'Centre drops 0.49 units' : 'No change in height', W)
+      )
+    },
+    'Radius',
+    p => (0.16 + 0.8 * p).toFixed(2) + ' units',
+    60,
   ),
   197: pic(
     'Current sight only',

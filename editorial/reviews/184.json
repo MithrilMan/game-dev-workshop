@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Uses background contrast, heat strength and the frame border to explain the visibility and failure modes of a localized heat distortion.",
+      "reason": "A distant bumper explains why haze needs contrast. The forge leads to a foreground sword test and the limits of a copied backdrop.",
       "version": 1,
-      "fingerprint": "55dcb42009410311d644d2fc66eb9573039f19bd39d220db4001a6d925929cc7",
-      "reviewed": "2026-12-27"
+      "fingerprint": "467084966820641034332664295b5d9d3b842db482489f8dee964be4726dc45e",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "A cool grille leaves straight rails. Raising heat bends the middle rails most over the source, preserving the ends at their supports and the straight outline of the outer rails.",
+      "reason": "Heat bends the middle vertical rails between fixed supports. At zero strength their paths match the cool grille.",
       "version": 2,
       "fingerprint": "42d16db744c49149b1152f616d3bfd46572c9735ed321655ecaf370ce4be4b58",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Turning up heat increases the sideways displacement above the grille. Unchanged supports bound the affected area and expose a local background sampling effect.",
+      "reason": "Both phase limits kept the bars straight at zero. At full shimmer the strongest bends moved between crossings as phase advanced.",
       "version": 1,
       "fingerprint": "71758cb5cd82008dac7b72b0496885cc3db9c95a619060b1135b1a6540126aff",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems 2 chapter 19 explicitly identifies heat haze as an application of background coordinate perturbation. VFXDoc explains the distortion map and Epic introduces refraction.",
+      "reason": "GPU Gems describes perturbing a scene image for refraction and heat haze. VFXDoc covers coordinate offsets, Epic refraction and Niagara provide context.",
       "version": 1,
-      "fingerprint": "aac8b61e7002619a933eda8f994d4bd41cdad504730daa2c0969d920f354962c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "de4d995d191c553e4528ab9f3e21959e22d2ea7cdbcc4c880ce06f718d71102a",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Straight upper bars and wavy lower sections share one frame, and the glowing forge locates the source of the distortion.",
+      "reason": "Window bars appear straight by the arch and bend above the furnace while tools in front stay sharp.",
       "version": 1,
-      "fingerprint": "1df9ceff13fdcf4bb30dfcc6794a4a00e704d0658833e31de889374cb2f30eca",
-      "reviewed": "2026-12-27"
+      "fingerprint": "8a1ff5bcfa7f12dd2cef1c54c08002a5c35e13f1d6d6b948c53fc9d974be0082",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At zero shimmer the vertical rails are straight. Full shimmer warps only the middle, and the phase limits put bends at different heights over the same burner. Only the generated background is sampled.",
+      "reason": "The shader offsets a generated backdrop under a tapered mask. Warm tint remains at zero distortion. Separate burner geometry stays sharp without a general depth test.",
       "version": 2,
       "fingerprint": "a70f531bc242ca8546003069d43fe73d29a8388c201a9ab985307c2a61a99d7c",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At the same phase full shimmer bends rails over the lit burner. The outer rails and burner stay sharp because only a masked background lookup changes.",
+      "reason": "At phase 65 the central rail crossings and building lights warp at full strength. The burner and outside bars keep their edges.",
       "version": 1,
-      "fingerprint": "3b7f4b8d7d6e537b756c956b322a37bdd348aaec24303465d0f73c14b163de6e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "93fd60354d4f99cb5d1fde49b171ab443dfd3b9abc55cd65dafbfb5e918c3066",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The hot plume reaches full UV disturbance. The rail ends outside the plume provide a stationary reference. Keyboard at 320 and 1440 px · Shimmer 0% to 100%, Rising phase 0% to 160%.",
+      "reason": "Checked narrow grille, enlarged rails, keys, reset, offline saved view and the furnace illustration with WebGL disabled.",
       "version": 1,
-      "fingerprint": "2d7f66419ecfd24bd40524753713ab45a40b3d0822931b7f05d0b98029fc2061",
-      "reviewed": "2026-12-30"
+      "fingerprint": "424fec36b885913e677d21fa7b7637a2be58955c4b9a55673dc834e8a297fec0",
+      "reviewed": "2027-01-01"
     }
   }
 }

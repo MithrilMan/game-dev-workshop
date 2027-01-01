@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A lamp reflected at quarter strength explains why intermediate values above one matter. The live paving test and subtitle example separate render range from panel luminance.",
+      "reason": "The reflection in a shield gives retained brightness a visible consequence. Separates working range from HDR output and the brightness of subtitles.",
       "version": 1,
-      "fingerprint": "6c411277967e4d2cbb0067d9b4f95b75be7ef2b4f17b8d13f59974a27a6c63e2",
-      "reviewed": "2026-12-29"
+      "fingerprint": "29217e80c59bce18192c3f779d570c6d2ae824efa69927edfb4ed178c2111d22",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The white reference separates unchanged dim bars from the 1.5× to 4× highlights. More headroom separates the gold bar heights without relying on an HDR display.",
+      "reason": "At one all four gold bars meet the ceiling. At four their values separate while paper white and the two dimmer bars keep their heights.",
       "version": 2,
       "fingerprint": "95aa3f2eeb8b1d4adccdc5d675e5e572eb86cebbddd294ae9d7736430594147e",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s HDR Display Output explains display limits and simulated illustrations. The ACES documentation describes preserving source fidelity across multiple outputs.",
+      "reason": "ACES describes output transforms. Epic distinguishes HDR display output and its limitations from range stored earlier in the pipeline.",
       "version": 1,
-      "fingerprint": "ee7352a3e4a038e9a8d8f52ef4218b3cc79c0a4a28b901d9746ad3d5fcc02b7d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "c506f3b32d5975e18af58a4fd8d7403f020219e37a6395fa0811824cdac6a604",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The white-hot stream, lower-intensity sparks and dark tools remain legible. The caption distinguishes the depiction from measured HDR output. Checked at 320 px on the ImageGen study.",
+      "reason": "The pour and the tools in shade suggest different light levels on an ordinary screen. The illustration makes no luminance claim.",
       "version": 1,
-      "fingerprint": "797c897ac34281dff987cd49d20053b065a087ebd66e378b0c4a40d4736da2d8",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7c868b3afeeada0b400cab72446aeaa2e0be30d5c886618e1e7a2b7c260897de",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Raising headroom releases successively brighter bars from the ceiling while lower values remain fixed. Relative heights communicate the effect on an ordinary display.",
+      "reason": "The isolated clip mask matched across white points, then grew from black to mostly white with exposure. At zero compression both white points gave identical frames.",
       "version": 1,
       "fingerprint": "c2a32b0256748889971177054921d9a6d0f7ee1fc241cbc294b0ee53e227f27d",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "The renderer reported an HDR target. At zero exposure the gem already exceeded the channel limit. At +1 the mapped side retained gradations in paving that turned white on the clamped side. This tests internal range, not HDR display output.",
+      "reason": "Renderer reported HDR. The half-float target feeds exposure, then the per-channel Reinhard curve. Only the mapped side recovers paving detail. No HDR monitor output was measured.",
       "version": 2,
       "fingerprint": "f19afa6cd4b94964df6deb51d52876d0b933c7459e0213260d5374739f686d37",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Increasing white point to six restores tonal differences on the mapped side of the steps. The left reference stays clipped, demonstrating internal highlight range rather than display capability.",
+      "reason": "At +1.5 EV and full compression, changing white from one to six brings joints back into the bright paving on the mapped side.",
       "version": 1,
-      "fingerprint": "51de3ba9d23badf0d36533d5b6d2077f3f46617f219938160f611ccb62935054",
-      "reviewed": "2026-12-29"
+      "fingerprint": "eb14c8b17fa64bc237134d5d3a51b26aecb2cde483ec82a0ba96ffe346115e6e",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The white point increases from one to six at unchanged exposure. The comparison distinguishes stored highlight detail from monitor output. Keyboard at 320 and 1440 px · Exposure -4 EV to 4 EV, White point 1 to 10, Compression 0 to 1.",
+      "reason": "Rechecked both selected button states against values and shared links, keyboard divider, narrow and desktop offline views, enlarged bars and fallback.",
       "version": 1,
-      "fingerprint": "c1084032608e954be18ad304c1d228d4b0bb528bc0bfb405ffc74693bc280430",
-      "reviewed": "2026-12-30"
+      "fingerprint": "86f972b888020b8a5f3a26c303d46798f43c898474daf1527bade70a3ab6b897",
+      "reviewed": "2027-01-01"
     }
   }
 }
