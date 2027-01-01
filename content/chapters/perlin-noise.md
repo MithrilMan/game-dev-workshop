@@ -1,17 +1,21 @@
-## Why neighboring samples look related
+## Imagine laying a ruler along the road
 
-At the corners of a regular lattice, Perlin noise assigns gradient directions. Each corner contributes according to the offset from that corner, and a smooth interpolation combines those contributions. Nearby locations therefore tend to produce related values, unlike independent random numbers assigned to every pixel.
+Put a stake every hundred metres, all at the same height. At each stake balance a ruler and tilt it by a random amount. Near a stake, draw the road along its ruler. As you walk towards the next stake, gradually give its ruler more say in where the road goes.
 
-Sample a line through the field to get a gently changing signal for camera drift. Sample a plane for a cloud pattern. Adding smaller, weaker layers introduces fine structure while keeping the broad shapes recognizable. Too many fine layers can shimmer when projected onto distant surfaces.
+The two rulers might point uphill towards each other. You'll get a crest somewhere in between. Turn them both the other way and you'll get a dip. The important part is how gently one ruler hands over to the next.
 
-## Listen for a repeating grid with your eyes
+## From a line to a landscape
 
-Imagine assigning a random slope to each post along a fence. Between posts the curve has to respond to the slope at both ends. Perlin’s construction gives influence to each endpoint according to a smooth transition. A neighboring interval uses the same slope at the shared post, helping the profile cross the join without a sharp kink.
+That's the idea behind Perlin noise in one dimension. The tilt is a gradient. On a field, each corner of a grid square gets a direction of steepest climb. A point inside the square gets a height suggestion from each corner. A smooth blend lets you cross into the next square without hitting a crease. Ask again at the same spot with the same grid and you get the same answer.
 
-A one-dimensional gradient noise profile also passes through zero at its lattice points. Sampling only at those exact positions can produce a remarkably flat result. Moving the sample positions by a fraction of a cell exposes the variation in between. The chosen frequency and the sampling grid have to work together.
+In the drawing, follow the dotted outline as you raise Fine detail. Two shorter sets of hills are being added to that first shape. Can you still find the main valley?
 
-## A hill can carry several scales of detail
+## Decide how bumpy the drive should be
 
-Raise Fine detail while following the large depression in the illustration. The extra layers add shorter changes with smaller amplitudes. Imagine using the first layer to decide the path of a ridge, then using a finer one for shallow cuts along the rock.
+Choose Base ridge and change Persistence. Nothing should happen yet. Each layer of noise is called an octave, and persistence tells the next layer how strong to be. So far there's only one.
 
-Walk away from the ridge until a single pixel covers several cuts. The renderer can no longer resolve each one. Fading the highest frequencies as their spacing shrinks on screen can preserve the large shape without making its edge crawl during a slow pan.
+Choose Layered ridge. Here each octave packs twice as many hills into the same distance. With persistence at 65 percent, the second has 65 percent of the strength of the first, the third about 42 percent. Turn persistence down and watch which ridges survive.
+
+## Take a look at the road surface
+
+The experiment moves points on a mesh with a fixed spacing. Eventually a whole bump could fit between two points. For a drivable road I'd use the broad shape for the ground and put the finest grit in the material. The tyres can follow the hillside without bouncing over every speck.

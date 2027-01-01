@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A single-facet thought experiment explains distribution, Fresnel and masking. A turning buckle shows why a rough highlight can grow wider without gaining energy.",
+      "reason": "A sanded buckle explains why the distribution of tiny mirror tilts affects reflection width.",
       "version": 1,
-      "fingerprint": "3465f07f3e4ba366e4948889c7903aebf877f839cd976ccfe022a98b0483ad17",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7b61be31a6a63baf28dcecfda7931b63c8579aa8e1d3ff229fa335ab79296072",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Five parallel incident rays hit facets that start level. Opposite tilts send the gold reflections in different directions, illustrating a rough surface through individual mirror reflections.",
+      "reason": "The five gold rays diverge with facet tilt while their incoming directions remain parallel.",
       "version": 2,
       "fingerprint": "bc3a29f8c21e7384adab508eb4a52a526b1ff88696572028dfb27dfbf9ba428a",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The supplementary sample changes how the orange body reflects its environment. A full metallic response shows distinct room highlights, which move with light rotation. This view isolates material response from the larger scene.",
+      "reason": "The optional pawn switches from a broad orange body to a sharp room reflection. The sword uses its own controls.",
       "version": 1,
       "fingerprint": "6e20da0828f2ff547056895e3f83737b172d55bacc4ff29fddf3d68b1bed82d7",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "LearnOpenGL’s Microfacet Model section introduces the distribution of tiny reflectors and energy conservation. Epic’s Roughness controls tie those ideas to reflection width on metal and nonmetal surfaces.",
+      "reason": "LearnOpenGL explains the microfacet model and Epic relates surface roughness to spread.",
       "version": 1,
-      "fingerprint": "3b2f88ae8871dabe87afb9318216fbaf78225d2742793d5929ad6ff451c9e2b6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0f32cd924558916a3891d4867e45d02e6ffe889d5b20e9db43f43efcfb94bd9f",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Two bronze spheres under the same windows isolate roughness through reflection width. The difference survives the small view. Checked at 320 px on the ImageGen study.",
+      "reason": "The window frame dissolves on the rougher bronze sphere.",
       "version": 1,
-      "fingerprint": "bf1616a9b95c7a5a0b210dec8bd146366c8906f4e03c656662f0ceaf5da7f9d1",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0c3ffad37b337d174aa7c59281105424dc474a717b65d81fcb443abd7db0c44f",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "With Metalness at one and Roughness at 0.03 the sphere reflected bright panels against dark room shapes. Orbiting shifted the panels. The guard responded to the same controls on its flatter faces. Both samples use the same local shading model.",
+      "reason": "The Isolate sphere shows panel spread with the same environment. Removing the room removes the reflection.",
       "version": 2,
       "fingerprint": "a7489b08d3dce4f310352d0bb1abea571bff3f789a13ec79a0fa7e764ff242f8",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The studio panels visible in the smooth sphere merge into a broad soft highlight at roughness 0.72. The guard changes with them while the room light stays fixed.",
+      "reason": "At metalness one, changing roughness from 0.05 to 0.72 erased the dark gaps between reflected panels.",
       "version": 1,
-      "fingerprint": "87a5b3f10969b0f968be9e39a7c4bf0ebf0cdcaf9cb496d60861e96bbcbbebea",
-      "reviewed": "2026-12-29"
+      "fingerprint": "913d76c3a791fdf395c1f41b7df15a84b190d193263960b039d26be3df7701f0",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The isolated description explains spreading panel reflections at constant full metalness and environment as roughness rises from 0.05 to 0.72. Keyboard at 320 and 1440 px · Metalness 0 to 1, Roughness 0.03 to 1, Environment 0× to 2×.",
+      "reason": "The phone kept the two finishes selectable. Keyboard split, camera restoration offline and fallback checked.",
       "version": 1,
-      "fingerprint": "7d78660bb52413fa66f1da6bfa13f58ab71d23b87211db91f5514eda7e630476",
-      "reviewed": "2026-12-30"
+      "fingerprint": "a74e049fdfced509d9bdf28dc3621372eb4df437363acd5260dd83fc60092a36",
+      "reviewed": "2027-01-01"
     }
   }
 }

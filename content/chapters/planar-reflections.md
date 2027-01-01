@@ -1,17 +1,17 @@
-## A second camera below the floor
+## Where the other wingtip lives
 
-Imagine folding the camera position and viewing direction across a polished floor. Rendering the room from that mirrored viewpoint supplies the image a flat mirror should show, including objects outside the main camera’s view. A clipping plane keeps geometry from the wrong side of the floor out of the reflection.
+Imagine a second glider just beneath a perfectly clear sheet of ice. For each point on the real glider, put its twin the same distance below the ice. When the left wingtip drops ten centimetres, its twin rises ten centimetres. The gap closes by twenty.
 
-This is attractive for a still lake or a dance studio where alignment is obvious. A second mirror at another angle needs a different view. Lowering the reflection resolution or omitting distant detail saves work, but nearby straight lines quickly expose a mismatch.
+Try Bank left and Bank right. Pick a wingtip and follow its dashed guide through the water. Which end of the guide moves towards the surface? Now raise Altitude. The water still cuts each guide in half. The example makes a second glider and flips its vertical axis so you can inspect this geometry directly.
 
-## A reflection is a second viewpoint
+## Why flipping a screenshot fails
 
-Look at the tree and its reflected tip in the diagram. In world space the two tips are equally far from the plane on opposite sides. In the actual image, perspective and the position of the shore determine how much of that virtual tree you can see. A vertical flip of the screen would also flip the sky, distant hills and foreground reeds as one flat picture.
+The drawing shows the same idea from the side. Lift the figure and compare the growing gap beneath its feet with the base of the tree. Now picture yourself looking down on the glider from above. Your screenshot shows the cockpit. Where in that screenshot could you find the landing gear to put in the lake?
 
-Try crouching beside a long mirror under a table. You may see the underside of the tabletop in the mirror while the main camera sees only the rim. Rendering from the mirrored viewpoint supplies that missing view. The extra camera must also account for the reversed orientation of its view when deciding which triangles face it.
+## Put the camera under the water
 
-## Give the extra view a budget
+A game can mirror the camera across the surface and draw the scene again from there. From this new viewpoint the underside of the glider is in plain sight. The renderer cuts away geometry on the wrong side of the waterline so a submerged rock won't appear to float in the sky. The lake displays the result where the player sees a reflection.
 
-On a rainy street, several puddles at exactly the same height can share a reflected view if their surfaces are coplanar. A shop window across the street needs another plane. Decide which reflections carry information, such as a vehicle approaching from behind.
+## Which surfaces can share a view?
 
-A little normal distortion can break up a puddle’s image after rendering. At a steep wave crest the correct viewpoint varies too much across the water for that single view to stay convincing.
+Several patches of open water between reeds on the same flat lake can all use that image. A vertical glass wall on the boathouse needs a different mirrored camera, and another view can cost much of another frame's work. I'd spend it on the lake if judging that wingtip gap mattered to the landing. For choppy seas even a perfect view across one plane would soon look wrong.

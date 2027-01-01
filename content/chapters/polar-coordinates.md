@@ -1,17 +1,19 @@
-## Turn a straight texture into a ring
+## Give a position like a clock
 
-Subtract the desired center from a point on a square. The length of that offset gives a radius and its direction gives an angle. Use these as the two texture coordinates and a horizontal strip can wrap around a portal while its rows run from the center to the rim.
+If a teammate asks where the crack in the portal is, you might say “at two o'clock, halfway out”. You've just given them polar coordinates. The clock tells them which direction to look. The distance from the centre is the radius.
 
-Slide the angular coordinate to rotate the marks or animate the radius to make energy travel outwards. Inspect where the angle wraps back to its starting value. The ends of the strip must meet cleanly. The center also squeezes many directions into very little space.
+Move Column through the drawing. The squares stacked above one another share a clock direction, so they line up along one spoke. Where do you think all the squares in a horizontal row end up? They share a radius, which puts them on one ring.
 
-## Find the labels on a dial
+## Looking up the artwork
 
-Change Column in the diagram and follow the highlighted strip of squares. Every point on it shares an angular coordinate. On the circular grid those points lie on one spoke, from the hub to the edge. A horizontal row shares a radius and becomes a ring. This correspondence lets an artist draw the marks of a dial in a straight row before wrapping them around a clock.
+For every pixel of the portal the shader measures how far it lies from the centre and which way it's pointing. It uses the direction to pick a spot along the strip and the distance to pick a row. That also explains why the last column in the drawing ends up right next to the first. If your pattern ends halfway through a mark, you'll see the join.
 
-An equal angular width covers more physical space towards the rim. A spoke that looks fine at the hub can become a broad wedge outside. To keep lettering legible, reserve a narrow band near the rim where that change of scale is small.
+## Make the portal swirl
 
-## What reaches the center?
+Start with Radial bands. Compare the straight pattern on the left with the nine spokes on the right. Imagine turning the whole picture a quarter turn. Would that bend the spokes?
 
-Imagine a portal texture containing a recognizable arrow at the start of the strip. Animate it towards smaller radii. Its available circumference shrinks on the way in, forcing all the angular detail into fewer pixels. At the exact center there is no preferred direction for a lookup.
+Try Spiral bands. Twist adds a little more turn at each successive radius. The outer part of a spoke gets farther ahead of the inner part, so the spoke curves. Follow one ring all the way around. You still cross nine repetitions. Move Twist through zero to wind them the other way.
 
-A soft central disk can cover that singular point and keep fine marks from sparkling around it. Inspect the result on a wide rectangular display too. Equal steps along the two normalized screen axes correspond to different pixel distances unless the mapping accounts for aspect ratio.
+## Leave room for the marks
+
+Near the centre the same nine repetitions have very little room. At the exact centre there's no direction to measure. This shader hides that spot with a dark core. For lettering or symbols I'd use a narrow strip near the outer rim, where there's enough space to read them.

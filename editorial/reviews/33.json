@@ -4,52 +4,52 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The sword introduces a visible material error. The lesson distinguishes what controls body color, reflection and roughness, then tests that distinction on the guard and an independently emissive gem.",
+      "reason": "A card beside a brass handle explains why a highlight should move with the lighting.",
       "version": 1,
-      "fingerprint": "0aa7e655f37d2b5e0eea228999887a11e0f933e5992ac2e7e753647c49fd83d6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c128b08ea6903286b100a7bc3ededd4606f822972f9856adcebec1c4b4841b43",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The paint row separates an orange body from a neutral highlight. In the metal row the diffuse disk stays black and the tinted specular disk matches the result. The ray inset locates the two paths under a common light.",
+      "reason": "Key angle moves the reflection. The diffuse metal disk stayed black at both roughness limits while paint retained body colour.",
       "version": 2,
       "fingerprint": "69f20c9705d775e9c8bed55e50e6b94f3512cfecc082ee78b35b554a42ffa94e",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The window reflection on copper, diffuse chalk and distorted glass remain distinguishable on the small screen. The illustration has an explicit generation credit.",
+      "reason": "The same window appears sharply on copper and softly on chalk.",
       "version": 1,
-      "fingerprint": "0541f184dfe3c11b06e9acacf360f11f717d3e5a86902f58534170520f1f5b9f",
-      "reviewed": "2026-12-27"
+      "fingerprint": "daabda8c6b1cf023f25386f11041dbbd0d99162cc2d140969dbbdd206f5110a9",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "With the temple material comparison still available, the separate pawn control spreads reflected room lights across the curved gold base. Rotating the lamp leaves the polished reference sharp.",
+      "reason": "The separate pawn changes from gold reflection to orange paint. The diagram resets its two controls independently of the scene.",
       "version": 1,
       "fingerprint": "17920ef2f50972a57f088138eb11f7addf769e008a81f451065f2fdcc3e2986b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Filament distinguishes the two base-color roles, LearnOpenGL links roughness to the microfacet distribution, Unreal describes paint over metal masks and Blender documents the conductor and dielectric endpoints.",
+      "reason": "Filament, LearnOpenGL, Epic and Blender distinguish diffuse colour, tinted metal reflection and energy limits.",
       "version": 1,
-      "fingerprint": "8cfeeb405a1fb996d68d7cea0a460ec8d91eeccf668b615a6aba01ec9eb8fbe6",
-      "reviewed": "2026-12-27"
+      "fingerprint": "cbc7770ee7c70ddcc9052a32fbf3191a02d5b611e7f7594cb3764e2cf9cd6c53",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "With the environment at zero the isolated result described the dark guard and self-lit gem. Restoring panels changed the canvas description to a reflecting guard while the gem still emits. Keyboard at 320 and 1440 px · Metalness 0 to 1, Roughness 0.03 to 1, Environment 0× to 2×.",
+      "reason": "The phone stacks both material rows. Keyboard comparison, split, saved offline settings and WebGL notice worked.",
       "version": 1,
-      "fingerprint": "f23b9feab346400cf1aa01d2991a7af7c0adc5b084a24796a5026dc06c242253",
-      "reviewed": "2026-12-30"
+      "fingerprint": "54ed90a9af5aea224f81eae674fc52b2bae0aaf26a4cdc17af103544447eec7d",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "With Metalness at one and Environment at zero, Isolate left the cyan gem visible while the guard and sphere became black. Returning to Scene restored a direct highlight. Compare now keeps the room intensity identical on both sides.",
+      "reason": "In Scene a highlight survives without room light. Isolate removes the direct lights and retains gem emission.",
       "version": 2,
       "fingerprint": "a164fdfc340735f7110313df2625ab246de24ef7851a3fc555e3d52ed66cdf42",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -67,10 +67,10 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "The lightless isolated view retains a cyan gem and blade mark. Restoring panels reveals the reflective guard and ball at the same metal weight and roughness.",
+      "reason": "The gold guard goes black without the room but the cyan gem stays visible. Studio panels restore the guard at unchanged metalness.",
       "version": 1,
-      "fingerprint": "f7c3c56d75d410b4dc102bad7b562f37ad42130184a61c7e92d19fe8452a86f3",
-      "reviewed": "2026-12-29"
+      "fingerprint": "699f9601bdd8344a2b4ddf169e23add2f7e3bd7e23e755cf1065b601b59a6a4d",
+      "reviewed": "2027-01-01"
     }
   }
 }

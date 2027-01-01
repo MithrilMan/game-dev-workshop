@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The shared-slope and zero-at-lattice observations explain gradient noise sampling, then the control links added detail to distance filtering.",
+      "reason": "A tilted ruler at each stake introduces gradients before the road example separates shape from grit.",
       "version": 1,
-      "fingerprint": "6adb2dfb9f585998334b3ccac9d9c57e2ca0ae47894c25a00e8ea10777d2f0bb",
-      "reviewed": "2026-12-27"
+      "fingerprint": "e122f558cd37452d49cccff816d1db3300dff1e835ff7c12c6389530a849dff1",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "With added octaves muted, the green ridge follows the white sampled profile. Increasing the fine component adds shorter ridges while the underlying broad valley remains visible.",
+      "reason": "The fine profile develops several crests across the same broad dotted valley.",
       "version": 2,
       "fingerprint": "e034688b6fc4df03c2609e9cc3f858b003c79a88f15a18f01a7b4372be4e7ef9",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At zero detail the trace returns to the broad profile. Scaling two shorter waves adds ridges against the dotted reference, demonstrating frequency layering in one dimension.",
+      "reason": "At one octave the shapes matched at both 12% and 72% persistence. At six the higher value produced steep spikes.",
       "version": 1,
       "fingerprint": "cb7cef827188f62f4c8c0a97765e94f6bd27acdc29e122ce8dea6fc7ed26f5c5",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Perlin’s Improving Noise identifies gradient and interpolation defects. GPU Gems 2 chapter 26 examines implementation and filtering quality for improved gradient noise.",
+      "reason": "Perlin and GPU Gems 2 describe gradient directions and smooth interpolation.",
       "version": 1,
-      "fingerprint": "d0cf6774b0840a7e7afb7f288cce4afcf745bba438d2aaf22c0c03b2847836a4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "188a7e4447b59a110134a5a0f7fe9d8698b22f5d5575b97950f92a335b603410",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The terrain reads at two scales, from rolling uplands to local grass patches. Presented as a visual analogy, without claiming a noise algorithm from appearance.",
+      "reason": "The rolling road supplies a large shape against shorter grass ripples.",
       "version": 1,
-      "fingerprint": "24afc242b5cb018b047d6796fbd1813828619e4aaee876c86d5ce503c1b36129",
-      "reviewed": "2026-12-27"
+      "fingerprint": "b00d987e74af4eca69172bf4a50605d58952bc01d88c1ca302ee47a200e1704b",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "With one octave both surfaces match. At six the right mesh contains much finer relief. At four octaves higher persistence sharpens the small ridges while the left stays fixed. The finite grid limits fine detail.",
+      "reason": "The finite mesh samples quintic gradient noise. Six layers reduce the displayed lattice interval from 0.787 to 0.025.",
       "version": 2,
       "fingerprint": "6a35b5e7c97f54b9dee06511cf44156bbb525fa738f449950952947a009f7ae0",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The right terrain initially matches the left base. At six octaves and 65% persistence it gains sharp relief at a reported finest spacing of 0.025 units. Mesh resolution stays fixed.",
+      "reason": "Six octaves add narrow ridges to the right mesh at unchanged 65% persistence.",
       "version": 1,
-      "fingerprint": "7c48db95724b7383cd2be9f664cdfd764f2b9932783dd95587010e5e7bed3388",
-      "reviewed": "2026-12-29"
+      "fingerprint": "066992538cad5e59d479be1ad3a77093c1e89a21cde761e60f6f5be66fee0730",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The one-octave reference remains identified beside six layers and a finest lattice spacing of 0.025 units. Keyboard at 320 and 1440 px · Octaves 1 to 6, Persistence 12% to 72%.",
+      "reason": "Keyboard presets and offline links retained both parameters. The phone pair and fallback stayed in view.",
       "version": 1,
-      "fingerprint": "e0daae82462b0ca25bcc7175fb160910987a754bced9e3eda5cf7184e716b420",
-      "reviewed": "2026-12-30"
+      "fingerprint": "6e07677cf7dd37378be79926d92ad969bbb64cdff02e601dff3ba6ab7fe657a4",
+      "reviewed": "2027-01-01"
     }
   }
 }

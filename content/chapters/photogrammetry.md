@@ -1,17 +1,17 @@
-## Why a marble statue scans better than a mirror
+## Take one step to the side
 
-Walk around a weathered statue taking overlapping photographs. The same chip appears at different positions in several views. Matching many such features lets software estimate camera positions and recover a surface. A reflected tree in a mirror moves with the observer and offers misleading evidence about where the glass is.
+Hold a finger in front of you and close one eye, then the other. Your finger seems to jump against the background. Move it farther away and try again. The jump gets smaller. That apparent shift gives you a clue to depth.
 
-Choose stable, even illumination and capture the top and underside when possible. A missing view leaves a hole for reconstruction to guess at. A known measurement establishes scale, and removing baked-in shadows makes the scanned color more useful under moving game lights.
+Find the marked corner in the drawing. In one photograph it could be anywhere along the line from that camera. A second photograph gives us another line. Once we know where the cameras were pointing, the place where those lines meet tells us where the corner was. That's triangulation.
 
-## Move the camera, keep the corner
+## How far should you step?
 
-Adjust Camera spacing and follow the two rays aimed at the marked feature. Each photograph places that corner somewhere along a line extending from its camera. A second viewpoint constrains how far along the line it can be. When the lines are nearly parallel, a tiny error in either direction can move their apparent meeting point a long way.
+In Matched feature the ring marks where the software thinks the detail is. Change Camera spacing. The lines swing around but they keep crossing at the right spot.
 
-Stepping sideways increases the separation between viewpoints. Turning in place can produce a splendid panorama but gives almost no new perspective on the depth of the corner. At the opposite extreme, a very large step can hide the feature behind a projection or make it hard to match. A sequence of smaller overlapping moves bridges the change.
+Try Wrong bearing. We've picked a slightly different spot in the second picture, as if we mistook one scale on the dragon for its neighbour. Bring the cameras close together. Watch the reported distance as well as the ring, because the view can zoom out to keep the crossing visible. When the lines run almost parallel, a small aiming error can move their meeting point a long way.
 
-## The scan can contain two copies of a shadow
+## Getting the underside of the wing
 
-Inspect a reconstructed rock under flat illumination. A dark patch beneath an overhang may come from the sky being blocked during capture. Light that rock in the game and the new environment can darken the same patch again. A mineral stain, on the other hand, should probably remain in the color texture.
+Real software has a bigger puzzle. It can use thousands of matches to work out where the cameras were too. It then looks for more correspondences to fill in the surface. If you take a huge step, that helpful notch may disappear behind the wing. If you turn the camera in place, you barely change the viewpoint at all.
 
-Compare the photographs from several sides and look for changes in the patch relative to the rock. If the capture contains no evidence of what lies in deep shadow, recovering the underlying color may require another photograph under gentler lighting or a deliberate artist reconstruction.
+Walk around the dragon in small steps and take another pass low enough to see underneath. Give it soft, steady light. A moving glint is a poor landmark. Include something of known length, too. The same pictures could describe a tiny dragon up close or an enormous one seen from farther away.

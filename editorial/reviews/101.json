@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Uses the tree symmetry and a tabletop underside to explain mirrored visibility, then distinguishes shared puddle views from tilted reflectors.",
+      "reason": "Closing the wingtip gap explains the mirror construction before the missing underside motivates a second view.",
       "version": 1,
-      "fingerprint": "e12dd6128edb19cea0abc47e95d247458ca956a60cec3cc646a9f15661824fba",
-      "reviewed": "2026-12-27"
+      "fingerprint": "aa137619f1c5a70a9047c87d50e5242af3fecbbf4ef5ae1ec5fd643adc2eddc7",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The reflected actor moves down as the visible actor rises. The two trees keep touching the fixed blue plane, isolating the equal and opposite displacement of the jumper.",
+      "reason": "Raising the figure increases the mirrored gap but leaves the tree bases together.",
       "version": 2,
       "fingerprint": "050117fc6f58bbb24842a996cd47b98b0469f10938b505f46ba3d5cdb9f67609",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The turquoise spire and its inversion line up across the shoreline, even at 320 px. The warm gate supplies a second reference point.",
+      "reason": "Spire and reflected tip identify corresponding points across the lake.",
       "version": 1,
-      "fingerprint": "d0d8853f0d5baef1738c493dda729edd2908dc2f520384a797879b67b9738e01",
-      "reviewed": "2026-12-27"
+      "fingerprint": "af539d4e017a956b402bc9cd67c4fe6e20cb6271e2d469335654eaf15022cfd5",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s comparison with screen-space reflections explains the extra scene render and cost. Unity HDRP’s Mirror Position and smooth-surface options cover setup limits.",
+      "reason": "Epic describes the second render. Unity documents the flat mirror plane.",
       "version": 1,
-      "fingerprint": "9658e386a86dea09553fc0f6636068089daceb4a2d2561c606318b7b734f4605",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0ab0621280b6e7f5105e88af2057d40625a0aa33386af34d740f6002d3d20aea",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Jump height controls the gap on both sides of the plane. The reflected feet move away below by the same amount, consistent with the ideal flat mirror in the caption.",
+      "reason": "The two dashed guides remain bisected from 48 to 82 cm altitude.",
       "version": 1,
       "fingerprint": "406e299aa051a7a9dff7e5291b1c6b695940a09a417629f7acf43e64b5ffd02f",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Banking from −25° to +25° exchanged the wingtip nearest the mirror. Both dashed guides stayed bisected as altitude changed. The glider uses a mirrored transform, without a second camera render.",
+      "reason": "A mirrored model doubles altitude into a 96 to 164 cm gap without a camera pass.",
       "version": 2,
       "fingerprint": "09d49f879cfbee9fa322622eb11edbd2bf7a68d37380d9ea8ff5dc192563a64b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "Reversing the bank exchanged the shorter wingtip guide while both stayed bisected at the mirror. Center separation held at 122 cm. The exercise tests mirrored geometry alone.",
+      "reason": "Bank reversal exchanges the near tip. Centre separation remains 122 cm.",
       "version": 1,
-      "fingerprint": "7f62bab43b939199499e9997b156779f1bb62621cd16971481a28fcb0fafc432",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1e5717cfb71cdde1614545bb41c1c4e99abdc1ebee5dcca160f3e0642d7ae6e9",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "With altitude fixed at 61 the two bank angles swap the shorter wingtip guide. Center separation remains 122 cm. Keyboard at 320 and 1440 px · Altitude 48 cm to 82 cm, Bank angle -25° to 25°.",
+      "reason": "Narrow keyboard controls and offline Studio state worked. No-WebGL mode kept the jumper drawing.",
       "version": 1,
-      "fingerprint": "c0a01168ee2ac8d964bedd56aed78d5fb92d8bae605db3360eaed608d436efd5",
-      "reviewed": "2026-12-30"
+      "fingerprint": "585cbb2541c4f99015639699cd8f210fa713b82d11b237a056776179b6bd0e18",
+      "reviewed": "2027-01-01"
     }
   }
 }

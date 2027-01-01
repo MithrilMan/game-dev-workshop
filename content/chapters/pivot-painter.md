@@ -1,19 +1,19 @@
-## A branch needs to know where it bends
+## Try swinging a pencil
 
-Rotating all the leaves of a tree around the trunk makes distant branches sweep huge arcs. Each leaf needs a local attachment, and that attachment moves with its parent branch. Pivot Painter prepares information such as these pivots and orientations for use in a material.
+Pin one end of a pencil to the table with your finger and swing the other end sideways. Move your finger halfway along the pencil and repeat. You've kept the same turn but changed which point stays still. That point is the pivot.
 
-At runtime a shader can rotate a leaf around its stem, then carry it with the moving branch. Freeze the larger motion to inspect the small one. If leaves orbit empty space, check how the exported pivot data and the mesh interpret scale and coordinates.
+In the drawing, increase Branch rotation. Watch where each branch meets the trunk, then follow a white tip. Why does the tip travel so much farther than a leaf near the trunk even though both turn through the same angle?
 
-## Turn around the branch socket
+## What gets painted?
 
-In the diagram, follow a white branch tip and its gold attachment as Branch rotation changes. The tip travels through an arc while the attachment stays on the trunk. Every point on a rigid branch should keep its distance from the pivot throughout that turn.
+Once you combine a whole tree into one mesh, the graphics card sees a collection of points and triangles. How will it know which end of each branch you held down with your finger?
 
-Imagine subtracting the pivot position from the tip position. The result is a short vector from the attachment to the tip. Rotate that vector, then add the pivot position back. The same operation works for each vertex belonging to the branch. All those vertices need to agree on which pivot and axis describe their shared motion.
+An artist can set up the parts and their pivots while modelling the tree. Epic's Pivot Painter tool can write information about those parts into textures. A shader reads the data for each point, measures its offset from the appropriate pivot, rotates that offset and adds it back to the pivot. A point right on the hinge has an offset of zero. It stays put.
 
-In the live example the six sockets supply pivot coordinates directly to the leaf vertices. The branches swing independently. Epic’s Pivot Painter 2.0 tool can instead export the pivot data in textures and preserve a hierarchy of attachments. That distinction matters when the trunk moves too.
+## Follow one fan of leaves
 
-## What happens when the trunk moves?
+Choose Rest pose and pick one of the six gold sockets. Switch to Full sway. Change Branch phase to catch adjacent branches at different points in their swing. Check the nearest leaf as well as the tip. At zero Sway, what difference should phase make?
 
-Pin an imaginary flag to the end of one branch. The flag can flutter on its own while the branch bends beneath it. If the branch is then carried by the trunk, both the flag and its hinge must travel with that larger motion. A hierarchy records which movements belong together.
+Here we supply the hinges directly with the mesh. The shader turns the leaves and their lighting directions, and the wood follows the same turns. The trunk stays still. A bigger tree might need a whole family of pivots. A branch carries the twig, and the twig carries the leaf.
 
-Test a tree at twice its exported size with local wind turned down. A correct hinge still lines up with its branch. If the branch rotates around a point halfway back to the origin, the shader may have transformed the visible tree without applying the same scale to its pivot data. Correcting wind strength cannot repair that mismatch.
+If your branches slide off only when you enlarge the tree, try doubling its size with the wind nearly off. Check whether the distance between the hinges doubled too.

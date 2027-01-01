@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The fixed branch socket anchors a subtract, rotate and restore example. The local six-pivot demonstration is distinguished from exported hierarchies where a moving parent carries the hinge.",
+      "reason": "Pinning a pencil connects a fixed attachment to the offset rotated by a shader.",
       "version": 1,
-      "fingerprint": "e50ae71f8cadfd90d73a5cffa8667783b0d1af53ae7d24b94e833dbcfd91ea84",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d9b13f3c5773bcec6a4a103e3400fbffb6882884575845098cd2493cb6cae683",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "All four amber pivots remain attached to the trunk as the tips move away from the dashed rest lines. Separate tip arcs distinguish local branch rotations from a rotation of the entire tree.",
+      "reason": "Four tips leave dashed rest positions while the amber hinge centres stay on the trunk.",
       "version": 2,
       "fingerprint": "0aa060ee24115a789f9e38414c9c402ecd96d1c3c8836f1fd739509474636f7b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At zero rotation the branches lie on their rest lines. Going to 38 degrees separates each tip from its guide along a distinct arc, using a fixed socket per branch.",
+      "reason": "Phase changes the relative inclinations of the leaf fans at full sway. Zero sway restores level branches.",
       "version": 1,
       "fingerprint": "cf9553d2a59386032aa0604d634dd52dca6f00befb71b0df435c50f39265bb79",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s Pivot Painter 2.0 guide describes pivot textures, rotation and parent relationships. The Content Examples include an advanced tree with branch and leaf motion. The example here supplies vertex attributes.",
+      "reason": "Epic describes stored pivots and parent motion. The example uses direct attributes.",
       "version": 1,
-      "fingerprint": "9c690e6ebca1494a65f750f2072cb1d3282acc9cfbdce494efed5105c3dae1f6",
-      "reviewed": "2026-12-29"
+      "fingerprint": "96f52fcddc0ad6711bd179133acbfe5c33d6e0c57ebb7e32e7f6138bd6355f86",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The branch joints and curved arrows survive reduction and locate the pivots individually.",
+      "reason": "Branch arcs meet different hinges along the trunk.",
       "version": 1,
-      "fingerprint": "887f4481b03c5ccf151c1768492ef7b47963e4f090123ddb8b2c73d39eff8bcd",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ccbb5a75cd1b68920b221841eb8df3e55d920179f1ff2f62752bde3eaedcece1",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At zero sway the six branches extend nearly horizontally. Full sway and a phase sweep rotate leaf fans around stationary gold sockets, with the normals turning too. Pivots come from vertex attributes without a parent hierarchy.",
+      "reason": "Vertex rotation keeps all 72 leaves attached at six pivots without a moving parent.",
       "version": 2,
       "fingerprint": "9e4de876c73f7ecd7cb1c7ca2dd45fbd9f27d0208eda84adc8be8a4336db64ac",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At phase zero, increasing sway bent the lowest pair of branches upward while all six gold sockets stayed fixed. The leaf tips rotated with the branches. This isolates a single pivot level.",
+      "reason": "The six sockets hold at phase zero while the fans swing away from horizontal at full sway.",
       "version": 1,
-      "fingerprint": "2a4f606e2aca4dd4f492fecdc93a18a5408f310f9a183d3963ec061a2639c665",
-      "reviewed": "2026-12-29"
+      "fingerprint": "4858174e7c0fe466891b3508fcf06ed3641fea0d1e6a9013b2a5ff40cae56992",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The description anchors sway to the socket of a low branch. The output names six fixed pivots and 72 leaves. Keyboard at 320 and 1440 px · Branch phase 0° to 300°, Sway 0% to 100%.",
+      "reason": "Phone controls, keyboard reset and offline links retained phase and sway. Fallback kept the branch illustration.",
       "version": 1,
-      "fingerprint": "b2d99b147790d7208b71dfa5ea2ed5688d5454c08b0df1fb8e764103f3f4a17d",
-      "reviewed": "2026-12-30"
+      "fingerprint": "3e2355eeb342bf84b85ee63adf583f9ff8f59e2e9c39707d5029ea82ff49f660",
+      "reviewed": "2027-01-01"
     }
   }
 }

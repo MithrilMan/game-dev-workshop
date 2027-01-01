@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A car against fixed lamps and a ball passing bark expose a velocity boundary. The rolling wheel shows why a single vector for the entire object loses rotation.",
+      "reason": "The two stationary and moving red lights motivate exposure time and why a hidden road is hard to reconstruct.",
       "version": 1,
-      "fingerprint": "4e366666bb99f5dead97c951b63ada704b90f937f63202d5c64952069dcd5d9a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "cdd6d133741f14a11bb29db36c03a9420a3eb740011d1fea2ce3bed46b69eff3",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Only the moving ball spreads into a directional streak against fixed trees. At maximum speed its contribution extends over 102 px and dims over that distance.",
+      "reason": "At 102 px the gold streak spreads and dims above sharp trees. Zero matches the instantaneous disk.",
       "version": 2,
       "fingerprint": "9ad960bde0935f4aafb892a26553df41977b26e02a20fa8b0869bbb12fe22e66",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing speed varies travel per exposure. The ball grows fainter along a longer path while stationary features stay aligned in the 18-sample blend.",
+      "reason": "Either zero travel or zero shutter collapses the car streak against the same lane markers.",
       "version": 1,
       "fingerprint": "384f72f4310a4954ac94522fdf65ff58a989446cb278504766b8da55825d1b62",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s velocity GBuffer discussion in Setting Up Motion Blur describes the one-velocity limitation. The post-process overview provides the object motion context.",
+      "reason": "Epic describes object motion and the one-velocity limitation of the velocity buffer.",
       "version": 1,
-      "fingerprint": "16adacabea4fdfcc320a6d6afc4605d8cb174ba62e50c960814b7812229a3e9d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1e54ad9dae0d5edca09baabefe1aaca01e3e4ec608ee88db5a9caadb857bc054",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Distinct radial spokes, a crisp stationary stand and detailed masonry provide three useful reference points for local motion.",
+      "reason": "Spoke tips trace arcs around the steady wheel support.",
       "version": 1,
-      "fingerprint": "b477be597e8c4597ab4008f2c3466cee1276a67bb801bddbe51651b1b6de0195",
-      "reviewed": "2026-12-27"
+      "fingerprint": "a8c630da8d168f4c7d2198b9b18926ef70a254797d3c353132204eb03dbc6a60",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At the longest interval the taillights span much of the road but lamp posts remain crisp. Either zero travel or zero shutter freezes the car. A separate car layer supplies the moving foreground.",
+      "reason": "Sixteen car placements reveal intact road through the tails because the highway is rendered separately.",
       "version": 2,
       "fingerprint": "d4a3b2052366513e29e77b7d630e36bacea1c6f7c1a567301770cc2c364b8a8a",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The long shutter spreads the rear lights across both lanes while the tall roadside lamps remain crisp. The car is integrated as a separate layer.",
+      "reason": "The red tail expands from a sharp row to a band across 26.9% of the frame with travel fixed at 85.",
       "version": 1,
-      "fingerprint": "a901662e308134cb059ce701fdaf6da70ac4bd5981efb3f57e4b66c3ecd66690",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d41864ecf4f825eb445aaabe795c7e1088c7d78650a891b36d349fc06e54f845",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The 26.9% travel readout explicitly limits exposure to the car and names the overhead lamp as the stationary reference. Keyboard at 320 and 1440 px · Car travel 0% to 100%, Shutter interval 0% to 100%.",
+      "reason": "Reduced-motion keyboard comparison, phone controls, saved Studio state and WebGL notice worked.",
       "version": 1,
-      "fingerprint": "8f514015b16bfbcc6f420e192562a6f63124d34c881b93182ea882507bfeed15",
-      "reviewed": "2026-12-30"
+      "fingerprint": "9c5693c41a5f4cbaa36a3491219231bae011a92fbba72e0f28ab906a3be4a51d",
+      "reviewed": "2027-01-01"
     }
   }
 }

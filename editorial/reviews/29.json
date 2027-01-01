@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The marked corner gives two photographs a common feature to locate. Moving the camera supplies a baseline, while rotation in place, lost overlap and baked shadows explain distinct ways a capture can fail.",
+      "reason": "A finger jump leads from one photograph to matching a wing notch, including overlap and scale.",
       "version": 1,
-      "fingerprint": "b7c8ec58846fe203bb02cdadfb6c072fd2743beacd2c8884e450160696614874",
-      "reviewed": "2026-12-29"
+      "fingerprint": "4c1adfcfd7790fa5a0e406e57426ad8cb5eb89c945ee3f8f7ce9b241a8a40464",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Wider camera spacing increases the angle between the two gold rays. Their intersection remains the same cube corner inside both blue fields of view.",
+      "reason": "The rays spread from 44 to 194 px camera spacing yet meet at the same cube corner.",
       "version": 2,
       "fingerprint": "afa6ed56a11a2a282b8b50363f27b02c1e1f2b2cd21d2e5603badbf517b29a08",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Moving the cameras 44 to 194 px apart changes the crossing angle at the same marked corner. This construction assumes that both views can still match that feature.",
+      "reason": "Moving the right bearing in opposite directions displaces the intersection on opposite sides.",
       "version": 1,
       "fingerprint": "8e17d4e30704e175972730629df02274d0c7674f49e77d09718633a4c9db3837",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "RealityScan’s camera movement guidance calls for overlapping views around the subject. The Young Archaeologists’ Club capture guide also addresses coverage and consistent lighting.",
+      "reason": "RealityScan and the archaeology guide support walking overlapping viewpoints around a still subject.",
       "version": 1,
-      "fingerprint": "3f4582df93eae74e56bd935c2db4d196257d3d02c761108afa29d1ab0d9e4f09",
-      "reviewed": "2026-12-29"
+      "fingerprint": "21202d7892db616c880c894e4c9ac45c4dfa1a782e8293fe10c85a8ac726158c",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The ring of five inward-facing cameras and the central statue remain separate at phone width. The chip is a hypothetical matching feature.",
+      "reason": "The wing gives five viewpoints a specific detail to find.",
       "version": 1,
-      "fingerprint": "133fae112eb0ecae3b4e16cb41b965e40914c54e07a14a7e68e95fc7cf7a983a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "1428b02b3d1462cd8a02bc414769618b672bc7a5f8a1c88a298216d0a1a97eea",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At zero bearing error the ring encloses the same gold point across baselines. At 3° the narrow pair misses by 25 cm versus 14 cm at default spacing. Large errors trigger a visible zoom change. This triangulates one match with known cameras.",
+      "reason": "The two known bearings meet in a plane. Zoom adjusts to accommodate a distant crossing.",
       "version": 2,
       "fingerprint": "5993beb9927156d046bb5c80753bd9a94ac576cd61b87d3b5cb4ca200ab2b2e9",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "An eight-degree bearing error separates the coral intersection from the yellow feature by 36 cm. The left ray and camera separation remain fixed.",
+      "reason": "At spacing 55 the wrong bearing moves the ring off the gold point by 36 cm versus zero for the match.",
       "version": 1,
-      "fingerprint": "5963f46cb3f0160126c7d6304f1b52fe59f0b301bd01b5c3d621fe1996385784",
-      "reviewed": "2026-12-29"
+      "fingerprint": "b9365aaf46df7645fa661bc16a36ac41e639f5082688b0f85233ad7006db0e09",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The wrong right-hand bearing produced a named 36 cm intersection error without a camera spacing change. Keyboard at 320 and 1440 px · Camera spacing 0% to 100%, Feature error -10° to 10°.",
+      "reason": "Phone view retained the error in cm. Keyboard changes survived offline Studio and article reloads.",
       "version": 1,
-      "fingerprint": "8b4382ef2fa53da280ecc80b30b932cae74a5c89273f468856413584dcc60a2a",
-      "reviewed": "2026-12-30"
+      "fingerprint": "d898ff005c9ff1fab62031ab3aa83277fa88de3103188784812628bcb61deb9c",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -1,17 +1,21 @@
-## Average the answers to the shadow test
+## The view from the sun
 
-At the edge of a crate shadow, one sample from the light’s depth map might say the ground is visible while the next says it is blocked. Perform several comparisons across a region and average their visible fraction. The result can express a partially shadowed pixel.
+Look straight down a sunbeam. If you see the sword first, the stone behind it is in shadow. A shadow map records the distance to the first surface in each little square of the light's view. When drawing the stone we compare its distance with the stored one.
 
-Averaging the depths first would invent a surface somewhere between the crate and the ground. Comparing before averaging keeps those two possibilities separate. Filter width and sample count are separate choices. The temple keeps five filtered lookups and moves them farther apart as you raise Filter radius. This covers more ground, but it can leave speckles where the taps miss a thin shadow. Even a perfectly smooth edge at a fixed width gives no evidence of how high the crate is above the floor.
+Several points on the stone can fall in the same square. Give all of them the same yes or no answer and a fine diagonal edge starts to look like a staircase.
 
-## Make a four-sample shadow by hand
+## Give the neighbours a vote
 
-Suppose a receiver lies five meters from the lamp. The four neighboring map entries record surfaces at two, two, eight and eight meters in the same comparable units. Two samples find a blocker before the receiver. Two leave the path clear. With equal weights the filtered result gives half the direct contribution.
+Instead of trusting one square, compare the stone's distance with several nearby entries in the map. Imagine the stone is five metres away and four entries read two, two, eight and eight metres. Two neighbours have something closer than the stone. The other two let sunlight through. We'd give this point half the direct sunlight.
 
-Now average the four depths first. The result is five meters. A single comparison with that average can only return one decision, and even a tiny bias may flip it. This numerical difference explains why a shadow filter treats its inputs differently from a filter on an ordinary color image.
+What if we averaged the distances first? We'd get five metres. Comparing five with five can still only give us one yes or no answer. That's why the order matters. In the diagram, make five of the sixteen cells white. What fraction of the light gets through?
 
-## Interpret a gray edge carefully
+## Find the point where the tip disappears
 
-Move Passing tests in the illustration. With eight white cells, the center strip shows 50% visibility. A transition from dark to light can be made from many binary answers. The fraction describes the sampled region around this shadow lookup. It need not represent the exact fraction of a physical lamp visible from that point.
+Choose Tight taps. Each tap is a lookup in the map. In Isolate the display shows the amount blocked, so the white shape here is the shadow. Follow it out towards its narrow end. Switch to Wide taps without moving the sun or changing Map level.
 
-Compare the shadow of a thick railing with a thin wire beside it. Enlarge the filter until it spans the width of the wire’s shadow. Lit samples on both sides can now dilute every lookup on the wire. The railing may look smoother while the wire’s shadow almost vanishes.
+The renderer combines five lookups, each already filtered by the graphics hardware. As you spread them out, neighbours on either side of the tip can see sunlight. Even a point right in the middle of the tip gets lighter. A broad part of the shadow still has neighbours entirely in shade.
+
+## What should the player see?
+
+If that shadow tells the time, keep the radius small enough to read the tip against the marks. A larger map might be worth its cost here. Widening the filter everywhere can't reproduce the way a real shadow stays crisp at contact and spreads out farther away.

@@ -1,17 +1,21 @@
-## What the shader does with the artist’s numbers
+## A mirror small enough to fit inside a pixel
 
-An artist supplies base color, metallic and roughness for a brass buckle. At a visible point the shader combines these parameters with the normal, the direction towards the light and the view direction. Its reflection model determines how much radiance is sent towards the camera from that direction.
+Picture a patch of brass covered in tiny flat mirrors. Each one, called a microfacet, sends the strip light in one particular direction. To see the strip in a mirror, you need its tilt to be just right. Tip it a little and the reflection misses your eye.
 
-A surface model can handle energy and angles consistently yet still produce an unconvincing image if the lighting or exposure is implausible. Test the same buckle in several environments. Physically based shading is one part of a rendering workflow that also includes material acquisition, illumination and display.
+Start with the flat row in the drawing. All five rays arrive together and leave in the same direction. Raise Roughness and follow just the two outside rays. Would someone standing off to the side have a better chance of catching one now?
 
-## Find the tiny mirrors that matter
+## Counting the mirrors you can't see
 
-Imagine the buckle covered in microscopic reflective facets, each tilted slightly differently. Pick a lamp and a viewpoint. The facets that send the lamp’s reflection directly to the eye face approximately halfway between the directions towards the lamp and towards the eye. The angled facets in the drawing illustrate that selection.
+The shader, the program that works out the colour at this spot, can use a statistical description of those tilts. It knows the directions to the viewer and the lamp. The tilt it needs faces halfway between them. How common is that tilt on this finish?
 
-A microfacet model estimates how many suitable orientations are present. It also accounts for the fraction reflected at the interface, known as the Fresnel response. A facet can be correctly angled yet sit in the shadow of a neighbor or be hidden from the eye. Masking and shadowing terms estimate how much of that contribution survives.
+On polished brass most mirrors face almost the same way. Get the angle right and a great many send light to your eye. On scuffed brass fewer line up perfectly there, but now you can catch the light from more places across the buckle. The model also estimates how much light reflects at that angle and how many mirrors their neighbours hide from the light or from you.
 
-## Rotate a polished buckle under a strip light
+## Watch a reflection lose its shape
 
-On a smooth finish, many facets face nearly the same way. The reflection of the strip looks crisp as it sweeps across the buckle. Increase roughness and a wider range of orientations participates. A larger area can now show a trace of the strip while the brightest part becomes less intense.
+Select Smooth conductor. A conductor here is bare metal. Find a bright panel in the sphere and pick out the dark gap next to it. Before switching to Rough conductor, predict what will happen to that gap.
 
-The wider highlight need not imply that the buckle has gained energy. The light is distributed differently across directions. A broad, nearly uniform sky can make this distinction hard to see, which is why a dark studio with one bright strip makes a useful material test.
+Only Roughness changes. The reflection spreads into the gap as its brightest part loses definition. Try lowering Environment. How easy is it to judge the finish once the panels disappear?
+
+## Choosing a finish
+
+For a well worn buckle I'd try a rough body and polish the raised edges where hands rub against them. Both parts can stay metallic. If I wanted the player to recognise a particular gouge, I'd draw that detail into the surface as well. A distribution of tilts can't tell you where a single scratch runs.

@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The four-depth example separates averaging comparisons from averaging depths. The thin wire then demonstrates why tap spacing and count need separate controls.",
+      "reason": "The four stored distances show why comparing before averaging matters for a thin shadow.",
       "version": 1,
-      "fingerprint": "d9c397b19f82c2b6ed9b91afff19abf6a4ed412df97e857c447dcfaefece5a99",
-      "reviewed": "2026-12-29"
+      "fingerprint": "45801ce0f24273c6fe244e9cc94d5392b97d135bcef68acba7245802d8adaba4",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The filtered patch runs from black to white with the count of passing tests. At five white cells the exact quotient reads 0.3125 and the rounded percentage reads 31%, separating arithmetic from display rounding.",
+      "reason": "Five white cells give 31% light. All cells dark or white match the respective reference strips.",
       "version": 2,
       "fingerprint": "d1b7fbf5addab433f848ce9fd9470c471a780a8a4809fed2720ee1c39fbb8739",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The wide filter softens the projected roof edge at fixed map size. The sun moves the shadow to the opposite side without resetting the chosen radius.",
+      "reason": "Changing sun angle shifts the shadow. The additional roof study casts a separate moving shadow on its plane.",
       "version": 1,
       "fingerprint": "df0c839ac85d672118b969050600da82bd691b717939d7594186bc09788accfd",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems chapter 11 averages shadow comparisons, and LearnOpenGL’s PCF section offsets neighboring lookups. The count of five is specific to the temple filter.",
+      "reason": "GPU Gems 11 and LearnOpenGL describe filtered comparison results. Five taps belong to this particular renderer.",
       "version": 1,
-      "fingerprint": "411c3505bf479fe6015c23e646deaf65b8126868c3120a57695c282fc9d35289",
-      "reviewed": "2026-12-29"
+      "fingerprint": "07100e49f1d7ba2a2c16043c15213a93c4e8d84a2b1b0dc636169fa616d05bad",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Four rows of four dots span the lit and shaded tiles. The caption identifies positions rather than implying that individual depth tests return gray values.",
+      "reason": "Stone markers pick out the neighbourhood crossing a shadow boundary.",
       "version": 1,
-      "fingerprint": "a9f4df370736792f557f5064a39f7f16dbee4e9683efa8e3efa53113323563b2",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4ebfc4a16c5f69661ccb01274818a70a7919791386345499f19dee26bb2bbc1e",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "With a fixed 256 by 256 map the narrow sword shadow crossed the bronze dial at radius zero. At eight texels the tip faded and the isolated boundary became a speckled gradient. Five hardware-filtered comparisons cannot produce a clean wide penumbra.",
+      "reason": "Light map shows depth from the sun. Isolate shows white for blockage, the inverse of the lit cells in the sketch.",
       "version": 2,
       "fingerprint": "30a1320d54f049946bb6c6a50420d9eca045fd2b7b1b8f8686cb9023a192170c",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "With the same 256-square depth map, the white blade shadow across the dial in Isolate dissolves into a broad speckled transition at eight texels. The exercise distinguishes tap spacing from map detail.",
+      "reason": "At 256 squared, widening the taps softened the tip and spread partial occlusion around the guard without moving the light.",
       "version": 1,
-      "fingerprint": "e77ce5516b3ddc06144279e9cf882f53c45ea02b41a45754a56feb589031848d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "72eb4550dd6818c52510ff88fb23526476659ea8b9bdad8aecc85971836e85d6",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "Filter radius rose from zero to eight on the same shadow map. The explanation identifies dilution of the thin sword tip. Keyboard at 320 and 1440 px · Sun azimuth -125° to 125°, Map level 64 × 64 to 2048 × 2048, Filter radius 0 texels to 8 texels.",
+      "reason": "Phone comparison, pointer and keyboard split, offline settings and no-WebGL substitute were exercised.",
       "version": 1,
-      "fingerprint": "0eee8625cbde233d605a8cd2ba04c8b22412b84dfef6b320a34a8e54709c28db",
-      "reviewed": "2026-12-30"
+      "fingerprint": "78665dc6940b1981b5ec94f7e6d979b437191ebb51f18c06fdf538f0973041e5",
+      "reviewed": "2027-01-01"
     }
   }
 }

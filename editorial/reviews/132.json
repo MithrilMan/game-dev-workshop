@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The ceiling, floor and underside of the sphere give specific one-, two- and three-hit routes. The text clarifies that the live example is a fresh estimate, distinct from accumulating more paths over time.",
+      "reason": "Following floor light back to the ball explains the hit budget and why additional samples help only with noise.",
       "version": 1,
-      "fingerprint": "cb8d3e457e99ede5455ac30681c55323d037e388707df32307de1269a6e7d466",
-      "reviewed": "2026-12-29"
+      "fingerprint": "308a007d19786ae4b9341652af742b9d2dfd18f22f57eb36e5c0ec7b23a509ee",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Camera, floor, wall and lamp labels match the highlighted path in order. Additional routes share the floor pixel and vary the wall hit. The caption limits the example to geometry.",
+      "reason": "Two and fourteen paths leave the camera and floor point fixed while spreading hits over the wall.",
       "version": 2,
       "fingerprint": "f610d125418be2d6c1616163d18ad469189408b57f68963bb8f4ff73cd682fd7",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Adding paths fills in alternative wall contacts between the same floor point and lamp. The colored path remains traceable and the caption limits the example to successful paths without radiance integration.",
+      "reason": "One path left conspicuous bright specks at five hits. One hit left only the white ceiling.",
       "version": 1,
       "fingerprint": "e923fe0ede9e3f9150c41284156effd3df44823b95bafb48a998e86b8f469b27",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Physically Based Rendering’s surface transport chapter connects Monte Carlo integration with path tracing. Epic’s Path Tracer documents the separate bounce limit and samples per pixel controls. The box counts surface hits.",
+      "reason": "PBRT explains path averaging. Epic separates sample accumulation from bounce limits.",
       "version": 1,
-      "fingerprint": "060663cc80fb2f517ff7cd887dc471a3a1da8db8672eb094ee89829e21d0feee",
-      "reviewed": "2026-12-29"
+      "fingerprint": "453eaa7121d14bd597d0319b18534e3cc6d15ec82a5e0e41765ff955a8db12a5",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "A continuous path connects four distinct objects in order, even at 320 px. The two bounces are easy to trace.",
+      "reason": "The lens, bowl and coloured wall make a route that can be read in both directions.",
       "version": 1,
-      "fingerprint": "bb12167fa089e20b12ee084f9a1630886366760297eb603fdd2c0e9adce6d483",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6c20e208a1a58bee5d2b9ffe9424576f7592ab78f77070229f144a34398c4d44",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "One allowed hit showed only the ceiling. At two hits the walls and floor appeared, and later hits filled the underside of the sphere. Increasing paths reduced grain at fixed depth. The GPU tracer follows diffuse paths in an open box.",
+      "reason": "The diffuse box shader counts the ceiling itself. A floor bounce lights the underside only with sufficient depth.",
       "version": 2,
       "fingerprint": "fbfd5808538a0928367ddfd1020de36b2e8d0eb973b786378730383815abda7b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 24 paths, allowing five hits instead of two brightened the underside of the sphere and exposed colored returns on the walls. The question separates permitted routes from noise reduction in the diffuse box.",
+      "reason": "At 24 paths the lower hemisphere goes from black at two hits to shaded gold at five.",
       "version": 1,
-      "fingerprint": "b2a90838e29c39774b2f078c9f0f4666cd3029458184421d4739334e6316119f",
-      "reviewed": "2026-12-29"
+      "fingerprint": "3e49a8ab9f8ab8878f508961e961c1773eebbebfe28e9c286a04798d1e6b57b4",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The output distinguishes a five-hit limit from the fixed budget of 24 paths per pixel at the floor and ball. Keyboard at 320 and 1440 px · Paths per pixel 1 to 24, Surface hits 1 to 5.",
+      "reason": "Phone view kept both count controls readable. Keyboard settings restored offline and the fallback retained the path drawing.",
       "version": 1,
-      "fingerprint": "c2d519d2031fb8c799142e07536959452e2127fa2957a9fd64f6326cc58990f2",
-      "reviewed": "2026-12-30"
+      "fingerprint": "c9c9b5db70837466b5b5931a8885e4e9b33bc3095f5f50f4ff0d101e9e7679b7",
+      "reviewed": "2027-01-01"
     }
   }
 }
