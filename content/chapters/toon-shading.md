@@ -1,17 +1,17 @@
-## Separate the ingredients of a cartoon face
+## Think like the person drawing the next frame
 
-Start with an unlit colored head. Add a broad shadow shape for volume, a white graphic glint on the hair and selected lines around the jaw. Each layer carries different information. Losing the glint changes the material. Losing the jaw line may merge the head with a similarly colored background.
+If you drew this face by hand you might move the nose shadow to show that the fire is on the other side. Would you also let the little glints in the eyes go dark? Those tiny white marks can make the difference between an alert gaze and a vacant stare.
 
-Teams often use toon and cel interchangeably. When discussing a specific look, describe the ingredients. A character can have a smooth painted gradient, a deliberately misplaced eye highlight and an outline, with no stepped shadow bands at all.
+Turn the light in the drawing. Compare the shading on the round head with the broad patch on the cartoon face. Watch the eyes as the big shape turns. The artist can make a separate rule for something as small as a glint.
 
-## Give each rule a frame of reference
+## Give the eyes their own layer
 
-Study the eyes in the comparison. If a white fleck stayed in the upper corner of each iris while the head turned, where would the apparent light come from? A viewer might accept a pair of consistent marks as part of the character design. Letting one disappear can look like a sudden change in expression.
+Try Flat eyes, then Drawn glints. Look at the right face. Two little marks appear in each eye without changing the boundary of the shadow. Now move Light angle all the way across. The example calculates the shadow from the light control and draws the glints at fixed places in the eyes.
 
-The hair may need different behavior. A band following the curvature of a lock tells the viewer which way it turns. Artists can paint a region where that band is allowed, then use a lighting signal to move it inside the region. The outline of the lock survives even when the light travels far to one side.
+You may also hear the term cel shading. People often use the two names interchangeably. If you're describing a look to another artist, it helps to say which decisions you mean. You might want a sharp division between lit and shaded skin, a soft wash of colour on the cheeks and a hand-drawn highlight on the hair.
 
-## Try a reverse shot
+## Cut back to the campfire
 
-Stage a conversation with a lamp between two actors. Hold the lamp still and cut between their faces. Check whether a brow still looks raised and whether the gaze still meets the other actor’s eyes. A patch of shadow crossing one eyebrow can suggest a frown that the animator never posed.
+Imagine the camera cuts from one speaker to the other. The second character has a raised eyebrow. If a heavy shadow hides it, the audience can miss the joke.
 
-Repeat the cut with the same expression under a bright sky. A useful style rule might keep the eyes clear in both scenes while allowing the nose shadow to change sides. Writing down which features get that privilege helps different artists make compatible characters.
+I'd play the conversation through twice, once in daylight and once by the fire. If the expression gets lost, give the brow the same kind of special treatment as the eyes. Then check a profile view. Our drawing faces straight ahead, so it can't tell you where a glint belongs when an eye turns out of sight.

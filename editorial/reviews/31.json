@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Fitting a one-meter motif into ninety centimeters changes its spacing. The corner and mirrored arrows make orientation errors visible even when the border aligns, giving the reader two independent UV checks.",
+      "reason": "The palace frame connects a reusable band to what happens when the same carving must fit a shorter length.",
       "version": 1,
-      "fingerprint": "fe93a961363800b827bda61a7a0690b35a5e23949b9675564f925ae21eb27664",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1588964a4aeec04503e5162ed632aa6ffa7f079ad40243ac3072d73d369a8778",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The violet strip changes from three diamonds to ten. The same count appears on each edge after the strip is rotated around the frame.",
+      "reason": "Three then ten diamonds appeared along the strip and turned down each side of the border.",
       "version": 2,
       "fingerprint": "8a4818b031621bec2baea815e05241629137cecdfdac0618600ab0eb461e6145",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The gold braid remains legible along the curve and the straight run at 320 pixels. The two paths explain reuse without labels.",
+      "reason": "A repeated gold and blue band follows the arch and balcony.",
       "version": 1,
-      "fingerprint": "84a25d7ac67c22fdf4e77c216415ad980ebf573a792cf9c6ae0aea2aac1dd0cb",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d8061922cbb3094688f5681e22f2c03fe5bffadfc26b1d837b974139d480754e",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Tim Simpson’s trim sheet tutorial gives the strip workflow. Blender describes UV layout and bake margins, while Polycount supplies the context for repeating that detail across modular parts.",
+      "reason": "Tim Simpson demonstrates a trim workflow. Blender covers coordinates and Polycount discusses modular pieces.",
       "version": 1,
-      "fingerprint": "db31c9fb22232df5d4c88b40a9ae0032a9679a45c792b52f47a93d673558ba2d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "534d07ffd52b7198c04d2b967feb0f51fb1e3ed12e38c3276fb4e460cd266828",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The control sets a count on one source strip. Going from three to ten diamonds updates every frame edge together, demonstrating shared decoration without an unwrap operation.",
+      "reason": "Cell one gave circles. Changing the repeat count from one to eight compressed the post motifs more than the lintel.",
       "version": 1,
       "fingerprint": "d0ccd0d77e1b725555da234e939dd001c29f46a3a1f928d504736c76a2ad293a",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Changing the selected strip replaces circles with diamonds or crosses on the lintel and both posts. One to eight motifs fit each span while the sheet stays fixed. Shorter posts compress each copy.",
+      "reason": "Each piece shares the V interval and repeats U over its own span. The shorter posts fit the same count.",
       "version": 2,
       "fingerprint": "9ac733118f62fd037b054eacd7e976a13c6ea9ef24de0788bf7ebd5cae480387",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "Diamonds become crosses on both upright posts and the lintel. The highlight on the source changes rows while the number of copies stays fixed.",
+      "reason": "Changing band two to three replaced four diamonds on the lintel with four crosses. The source sheet stayed fixed.",
       "version": 1,
-      "fingerprint": "40dfcc823b50e50128e36921d87c8835a103b70eccc924bf282735ab0bd5b904",
-      "reviewed": "2026-12-29"
+      "fingerprint": "86cb3078d00f8458f34a1fd86ef6f0c0269da3ea0b8e0b830f443b1003dbb280",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The selected motif changed from diamonds to crosses. Band three and four repeats per span were reported separately. Keyboard at 320 and 1440 px · Trim band 1 to 3, Repeat count 1× to 8×.",
+      "reason": "Checked narrow posts, enlarged border, keyboard band choice, offline links and still view.",
       "version": 1,
-      "fingerprint": "1b2cc6744aa3be2cb1666f631edf105151de4975da409858d3dca3cbf2b59653",
-      "reviewed": "2026-12-30"
+      "fingerprint": "f987ac05f1198ceb60c780edb869502fa256f95f9dd2ef14b5ab07e93af40f01",
+      "reviewed": "2027-01-01"
     }
   }
 }

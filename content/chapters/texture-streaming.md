@@ -1,19 +1,17 @@
-## A sharp sign arrives a second late
+## The sign has several versions
 
-The player enters a street and the shop sign is initially blurry. A coarse mip was already in memory, so the sign could be drawn immediately. Higher-resolution mip data needed for reading the letters is still arriving. The streaming system balances projected need, storage bandwidth and available memory.
+A texture often comes with a stack of smaller copies. Each is a mip level, usually half the width and height of the last. A tiny version can be quite enough when the inn is a speck down the street. It also gives the game something to draw while it fetches a bigger one.
 
-Turn away and back. If the sign repeatedly loses detail, its higher mips may be evicted as nearby assets compete for space. If it stays blurry even with free memory, inspect the requested resolution, source texture and distance estimates before increasing the pool.
+Move closer in the illustration. Watch the outline of the board as the letters become legible. The shape was there all along. What changed was the finest version of the paint available to draw on it.
 
-## A texture can be wanted before it is ready
+## Get closer without loading anything
 
-Use Proximity in the sign diagram to compare the painted surface before and after the finer level appears. Focus on the outline of the object. The letters gain detail within that outline while the mesh keeps its shape. The tiled study separates zoom from availability. Increase Inspection zoom with one level resident. The blurry tiles grow without gaining any fine trim. Keep the zoom fixed and admit the missing levels. The texture is already local, so this tests the consequence of residency without timing a transfer.
+On the tiled floor choose One level ready and increase Inspection zoom. Can you make out the trim inside a tile? Now keep the zoom still and increase Resident mips. A level is resident when it's in memory ready for use. With seven levels the example can reach level zero, the finest one.
 
-In a running game three different resolutions might be relevant at the same instant.
+All the images in this exercise are already local. The control limits which version you can see, so you can separate the effect of getting closer from the effect of receiving more data. It doesn't measure how quickly a drive can deliver it.
 
-The projected size of the sign suggests a level of detail worth displaying. The memory budget and the competing needs of nearby objects determine which level the streamer can afford to request. The renderer has to work with the finest useful level already present until the new data arrives. Those decisions can be separated by several frames.
+## Run down the street again
 
-## Why a billboard can displace an entire shelf
+Suppose a sign already has a version 1,024 pixels across. The next one at 2,048 contains four times as many pixels as that whole level. Several nearby shop fronts can make large requests together.
 
-Imagine a square texture with a 1024-wide level in memory. Loading the next finer level at 2048 adds four times as many texels as that 1024 level alone. A close view of one billboard can therefore represent a large request compared with many distant labels.
-
-Repeat the street entrance with the billboard facing away. If the nearby signs now retain their lettering, compare the resident resources in the two runs. First-time storage delays and repeated competition for a full pool can look identical in a single screenshot. The return journey helps reveal which is happening.
+Try turning away and back. If the sign stays sharp the second time, you may have seen the first load. If it keeps going blurry, compare what detail the game wants with what actually stays in memory. A billboard behind you may be competing for the same space.

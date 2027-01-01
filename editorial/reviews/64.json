@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The jittered stamps reveal which lattice cues persist. Overlapping leaf images explain stable priority and the difference between texture patterns and scene placement.",
+      "reason": "Leaves viewed from a bridge introduce placement, joins and how to settle overlaps.",
       "version": 1,
-      "fingerprint": "c7b05437520995d77afbebc8bbef3e9ab5f1e0fa4b5ace93d4e142a6faf7de3a",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c88cff2123e4c1c3d5d71595a6bedf21b39b367da29d22b558c7536209ce87c0",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Cyan spots initially sit at the same end of each oval. The varied orientation of those spots at high jitter identifies rotation separately from the shifts and size changes.",
+      "reason": "The cyan tip turned with each oval as the centres moved off their regular rows.",
       "version": 2,
       "fingerprint": "1e5a5b45b78c349c2eecd8049e207aeb433862e85fb8dae4091423a3b09d4ad1",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Zero jitter restores regular rows. Increasing it varies the spot direction as well as stamp placement. The caption explicitly groups size, offset and rotation under this one control.",
+      "reason": "Density changed the grid from four by two to eighteen by nine while zero jitter recovered regular rows.",
       "version": 1,
       "fingerprint": "29f450ee791706c6f3bcf8df3a4691f6e9fba5bbe8223163b48c5c173b2736e9",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "GPU Gems chapter 20 follows cell coordinates through adjacent-image sampling and Image Priority. GPU Gems 2 chapter 12 covers the related boundary constraints for tile-based methods.",
+      "reason": "GPU Gems covers neighbouring stamps and image priority. GPU Gems 2 describes related tile constraints.",
       "version": 1,
-      "fingerprint": "a41bce0c5e1ff1383afac52040ebe8a2529cd9b1991ace1a91c5d14d3ac12f7d",
-      "reviewed": "2026-12-27"
+      "fingerprint": "34e08936138a69155531b5afa9b266fa8d12c76be261e4cd2abe32e686035a36",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Individual leaf outlines, stems and rotations remain obvious against the dark pavement at phone size.",
+      "reason": "Individual leaves cross the paving joints in several orientations.",
       "version": 1,
-      "fingerprint": "d7e6b17b9675eb952f09ff58aec5550b6a23d354aee3961ebab2cfd369e1e4f3",
-      "reviewed": "2026-12-27"
+      "fingerprint": "63c32ee16b990c47c452c2e6c7779732699b33ba0e670a5c1305835265531c3f",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "Zero jitter centers repeated clusters on the dotted grid. At full jitter complete spots span cell boundaries. Raising density changes the grid from 4 × 2 to 18 × 9. Stamps are composited onto one canvas.",
+      "reason": "Seeded canvas placement draws each whole stamp in sequence without per-cell clipping.",
       "version": 2,
       "fingerprint": "3663f06f06e6c8d822ed8babaf6b8b675786451a7a40008ecf42de80099923f9",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The same 8 × 4 lattice went from centered rows to displaced clusters that crossed dotted edges intact. Whole stamps on a canvas illustrate why a shader would need neighboring cells.",
+      "reason": "With eight by four cells the lichen went from aligned repeats to complete clusters crossing cell lines.",
       "version": 1,
-      "fingerprint": "2ed4dd5850cac11acc5338ce7a029dea14f83f13b25c19c1647b41c649676af9",
-      "reviewed": "2026-12-29"
+      "fingerprint": "80f822cdf27dbb67506095559e381da04c7699b308e0d36590aa088e0209759d",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The readout fixes an eight by four grid and identifies unclipped stamps. The jitter comparison moves clusters relative to those cells. Keyboard at 320 and 1440 px · Stamp jitter 0% to 100%, Stamp density 2 to 9.",
+      "reason": "Checked narrow spacing, zoomed ovals, keyboard jitter, offline presets and fallback.",
       "version": 1,
-      "fingerprint": "a295e08d82d63c98bbab84107969b9cbc7aa0b5a463f6629c5018d604562b2f0",
-      "reviewed": "2026-12-30"
+      "fingerprint": "85d6027e2c1b77aa368309130ad9cd9b2c377e69b179df08bf1d0c5d60b06e7d",
+      "reviewed": "2027-01-01"
     }
   }
 }

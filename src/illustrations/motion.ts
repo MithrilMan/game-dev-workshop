@@ -640,6 +640,28 @@ export const motion: Plates = {
     'Seed position',
   ),
   179: grainSpectrum,
+  180: pic(
+    'Where the stripe is stored',
+    'Where the stripe appears',
+    'Read the middle row. The white dot marks a stripe on the texture or screen. Each screen pixel in that row reads farther right by the same amount. The arrow points to the source. Rows at the very top and bottom have no offset.',
+    (screen, p) => {
+      const shift = screen ? Math.round(p * 80) : 0
+      const x = 160 - shift
+      const stripe = (u: number, colour: string, width: number) =>
+        plot(41, (i) => [u - shift * sin((i * pi) / 40) ** 2, 20 + i * 2], colour, width)
+      return (
+        loop(5, (i) => line(10, 20 + i * 20, 230, 20 + i * 20, S, 1)) +
+        (screen ? line(160, 20, 160, 100, S, 1.5) : '') +
+        stripe(100, C, 4) + stripe(160, O, 8) + stripe(220, C, 4) +
+        (shift >= 14 ? arrow(x, 60, 160, 60, W, 2) : '') +
+        dot(x, 60, 5, B) + dot(x, 60, 3, W) +
+        text(120, 128, (screen ? 'Screen column ' : 'Source column ') + x, W, 14)
+      )
+    },
+    'Read to the right',
+    (p) => Math.round(p * 80) + ' columns',
+    50,
+  ),
   181: pic(
     'Cartesian grid',
     'Radius and angle',

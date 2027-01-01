@@ -1,17 +1,17 @@
-## Look through a glass handle
+## Start at the surface
 
-A clear glass handle shows the room beyond it and a bright reflection of a nearby window. The surface sends part of the incident light back and lets part travel through. Bending along the transmitted path shifts the background, especially where the handle curves.
+When light reaches glass, some can reflect back into the room and some can enter the glass. Of the light that gets inside, only part may survive the journey to the far side.
 
-Compare a thin pane with a thick bottle using the same tint. A longer path through an absorbing medium gives stronger color. A simple layer blended over a background can suggest clarity, yet it needs extra information about thickness and direction to reproduce that change.
+Move Transmission in the drawing. Compare the incoming gold arrows with the ones leaving the slab. The meter summarises how much gets through in this simple picture. To understand the bottle we need to look at what can happen along the way.
 
-## Count the crossings
+## What if every layer takes a share?
 
-Follow the orange path in the diagram. Light must enter the material, travel inside it and leave through another surface. A fraction can reflect at each boundary. Inside the material, absorption can remove different amounts of the remaining light at different wavelengths. The visible result combines all of these contributions.
+Imagine a glass that absorbs half the red light passing through each centimetre. After the first centimetre half remains. The next centimetre removes half of what's left, so a quarter of the original red survives. If green travels more easily, the light that comes out gets greener as the path grows longer.
 
-Move Transmission while watching the far side. The illustration summarizes the fraction that gets through. It leaves out the many paths that can bounce back and forth inside a polished plate. That distinction matters when comparing its simple beam with a real glass render, where several faint images of a bright object may overlap.
+Try Thin glass and Thick glass. Both keep Transmission at 100%. Follow the white hub and compare the red and green percentages as the glass changes from 1 to 32 millimetres. In this example the control sets how much light starts the journey. The three numbers tell you how much makes it through.
 
-## Stack two pieces of the same tint
+## Read the label through the bottle
 
-Imagine a material that lets half the red light survive each centimeter of travel when boundary reflections are ignored. After two centimeters, one quarter of the original red survives. If green travels more easily, the difference between the channels becomes more pronounced as thickness increases.
+In this exercise a longer path changes the colours without moving the picture. A curved bottle can also bend the light. Try looking at a printed label through the far side of a real bottle.
 
-Place a black grid behind the pane and inspect the intersections through a thick curved edge. Their position tells you how strongly the paths bend. Their brightness and color tell you how much light survives. Their sharpness says something else again about how widely those paths spread. A golden pane can preserve extremely fine detail while removing a great deal of light.
+If the print is in the right place but the base looks colourless, check the distance the light travels and the absorption. If the letters should bulge around the edge, that's a question about the direction of travel. For that you'll want to look at refraction.

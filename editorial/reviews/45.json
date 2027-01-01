@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The chapter identifies the gold top and the teal and violet side projections in the live block. Mixing normal components with weights that sum to one explains why a constant gray should retain its brightness even on a slope.",
+      "reason": "The cliff receives a single row from above. The rounded block then shows how normals hand off between projection axes.",
       "version": 1,
-      "fingerprint": "ea548a0677fc64b6348c6fd6dcd5e7ca580d84838638674f1c256d36c77ca920",
-      "reviewed": "2026-12-29"
+      "fingerprint": "80aad44d7d896ed9fc9a8ff82cba96dcef9fce7fd73be7995e1a24c31411b422",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The top projection leaves a solid wall beside long streaks. The turquoise and amber side-axis stripes maintain spacing on both walls. The caption distinguishes the axis-aligned case from blended slopes.",
+      "reason": "One projection left one side blank. Three supplied bands across both visible walls at both densities.",
       "version": 2,
       "fingerprint": "b44442f2f6a80a8d4b71d895f478fc2f2def1eec12a47b48e1fb7b88a0d54a36",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Catlike Coding derives three projection weights from absolute normal components and adjusts blend sharpness with an exponent. Godot specifies the normal’s coordinate frame and Epic documents world-aligned texture projection.",
+      "reason": "Catlike Coding explains normal weights and exponents. Godot and Epic cover coordinate frames and projection.",
       "version": 1,
-      "fingerprint": "274ec2c6e55af62d9467b032252241b57e382220e56cecc43c7d63c2f238b7f5",
-      "reviewed": "2026-12-29"
+      "fingerprint": "8e6675e46bdc0b39ea687ef62f854f43ea26fea594f37138a86e77f97f822bb1",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Three clearly oriented stone faces retain small rosette details at 320 px. The caption uses color to identify planes qualitatively.",
+      "reason": "The lichen block presents recognisable marks on three perpendicular surfaces.",
       "version": 1,
-      "fingerprint": "49475a16351cdb1d118ed2f2907463a5b83a6b3b6bf34828501213e31f22fe29",
-      "reviewed": "2026-12-27"
+      "fingerprint": "c329e6e61b029185f94a7de45249dc6af265b9220dd3d9b03d95db39e9d2c931",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Changing density from three to ten stripes leaves one wall solid in the top-down projection. The separately projected walls both gain stripes under the same change.",
+      "reason": "Increasing scale tightened the lines on all three faces while the same axes dominated.",
       "version": 1,
       "fingerprint": "860ba186838659cd61118b12010880f50700af51d5295cac92a12a7ce36aceeb",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "With the stone fixed, exponent 1 spreads mixed colors across rounded corners and 16 makes each axis dominate sooner. Scale tightens the three grids together. Diagnostic tints expose the projection weights.",
+      "reason": "The three planes are weighted by normal magnitudes raised to a common power and normalised. The tints expose the overlap.",
       "version": 2,
       "fingerprint": "6ebd10cc5752f44ac20b649d413530e9bafee228607a50b34b03315b4f652154",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "A higher exponent gives gold and violet separate boundaries across the rounded shoulder. The grid frequency and the three projection directions are unchanged.",
+      "reason": "With scale six the broad gold and violet overlap narrowed around the same rounded edge at exponent fourteen.",
       "version": 1,
-      "fingerprint": "7aa27e2d0b1ca9ab9de95b9857309109c57e670dff8330286c61de08a3776fc0",
-      "reviewed": "2026-12-29"
+      "fingerprint": "5ceae77e66c2575c4790b821b5960dfd4e47f4600ca308434010e8c34b6a1d8f",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The projection axes have text labels. At unchanged scale the higher blend exponent favors one direction and narrows the transition. Keyboard at 320 and 1440 px · Blend exponent 1 to 16, Texture scale 2× to 12×.",
+      "reason": "Checked keyboard exponent, enlarged stripe directions, narrow corner, offline settings and still view.",
       "version": 1,
-      "fingerprint": "6ddcd4871716c9fdebbf88b06fd43a978bb476bc10726b327dda198f162e790d",
-      "reviewed": "2026-12-30"
+      "fingerprint": "9eb6e3fecb5a77eb3eede3e1b426ecbb88b6cd9536a40e64a90ad632a50c516f",
+      "reviewed": "2027-01-01"
     }
   }
 }

@@ -1,17 +1,17 @@
-## Fit a cave and its entrance on one display
+## Why did the clouds disappear?
 
-The radiance outside a cave can exceed the radiance inside by a huge factor. A display has a finite range for showing both. A tone curve allocates screen brightness to scene values, often keeping useful contrast in middle tones and gradually compressing bright highlights.
+Imagine three patches of cloud. After you set the exposure, their brightness values are 1, 2 and 4. Suppose the brightest value the screen can show is 1. Cut everything off at that limit and all three patches become the same white. That's clipping. Darkening the picture afterwards would just give you three identical greys.
 
-Hold exposure fixed and compare two curves. Look for detail in the clouds, separation in the stone shadows and changes in skin color. A smooth highlight transition can preserve differences that a simple cutoff would erase. Once values have been clipped upstream, a later curve cannot recover them.
+Look at the bright end of the drawing. A tone curve can start squeezing the values closer together before they hit the limit. Try Compression and count how many of the last three patches you can still tell apart. What did that choice do to the darker patches?
 
-## Three patches above white
+## Try the same light with two different curves
 
-Imagine three bright patches with scene values of two, four and eight after exposure. Suppose the output range ends at one. A simple cutoff sends all three to one, so a cloud with those internal values becomes a flat white shape. No amount of contrast adjustment applied afterwards can distinguish the three original patches.
+In the temple, compare Clamp highlights with Compress highlights. Both give the scene two extra stops of exposure. Each stop doubles the input. Look for the edges of the sunlit steps as the curve makes room for differences above one.
 
-A simple teaching curve divides each input by one plus itself. Two becomes about 0.67, four becomes 0.80 and eight becomes about 0.89. The values still fit inside the output range and the patches remain ordered. The shrinking gaps illustrate the compromise. The brighter the region, the less output contrast is left for another doubling of light.
+Switch to Isolate and compare the same settings. The mask shows which inputs exceed the display limit before the curve gets to work. Those inputs are the same in both cases. It's the way they reach the screen that changed.
 
-## What to inspect at the cave mouth
+## Where should white begin?
 
-Change Compression in the illustration. Count how many of the brightest steps you can distinguish, then look at the middle steps. Keeping detail in the brightest section may change the apparent separation elsewhere. The live temple adds a White point control to that teaching curve. At full Compression, setting White point to six maps a channel value of six to one. Lower it to one and values above one lose their separation again.
+At full Compression this version of the Reinhard curve sends a White point of six to display white. Lower it to one. How much detail do the steps lose? The calculation runs separately on red, green and blue, so watch for a change in hue too.
 
-Now imagine carrying a torch into the cave. Raising exposure to reveal a carving also pushes the entrance farther into the compressed region. A curve determines how values are distributed once they reach it. Exposure controls where the scene values enter that curve.
+Back in the cave, I'd set exposure with the chest in view and check the entrance before accepting the result. If the image handed to the curve has already turned the clouds into one flat patch, the place to look is earlier in the rendering process.

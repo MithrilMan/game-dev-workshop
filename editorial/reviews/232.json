@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Worked values of two, four and eight separate clipping from compression. The live white point adds a finite white level to the simple teaching curve.",
+      "reason": "The cave entrance makes clipping irreversible in a concrete example and separates changing exposure from changing the curve.",
       "version": 1,
-      "fingerprint": "c4d644dac2c23e5dc0953e40aab5b295d62c86c65f11c4637cbe91265fcb9d22",
-      "reviewed": "2026-12-29"
+      "fingerprint": "d39c563ef5294c1be249bea7d8e842bb1326dc72938e676b025c2750fd3a5943",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The 1×, 2× and 4× input patches all clip to white in the reference. Compression gives each a distinct labeled output, revealing highlight detail the clamp discards.",
+      "reason": "One, two and four times all reached white in the upper strip. The lower strip separated them as compression varied.",
       "version": 2,
       "fingerprint": "f2df13cb89b026c6f1804f71dcaa392b45a2e4347d865d6054fc2a98be6d24f3",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The compression control varies the output of a simple curve on identical input columns. A formerly clipped highlight becomes distinguishable at the expense of overall brightness.",
+      "reason": "White point one lost the bright steps again. Moving the exposure changed the input instead.",
       "version": 1,
       "fingerprint": "b09fdf95b3a00f783aef5e1233af39187aef4fd0d9d194b383c1b822ffe7f5d3",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s filmic guide explains shoulder control in the highlights. HDR Display Output distinguishes the scene and output ranges. The worked curve is specific to the study.",
+      "reason": "Epic describes highlight roll-off and the display range. The modified Reinhard controls are specific to this pass.",
       "version": 1,
-      "fingerprint": "1fd00281c5a1ca8efaf60a85cb70aaf01cda880cc2e7cbb837c8cae21d8a7d89",
-      "reviewed": "2026-12-29"
+      "fingerprint": "ce70aa3e71a421ac293566e77ce309eb2bd2f6ffeb2762e7d9433bb159290af1",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The cave retains carved metalwork in shadow while cliff strata and clouds stay distinct outside. Checked at 320 px on the ImageGen study.",
+      "reason": "Chest hardware and the cloud edges give two highlights at different brightness levels.",
       "version": 1,
-      "fingerprint": "14c2cd85cfceb57b821288b7c82e0f49eb0960379eed4310e84663323fb1d071",
-      "reviewed": "2026-12-27"
+      "fingerprint": "ce86b0642618e4a86b818f59831c4cd896c7179a351a0059e453a8315d56f65b",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "At +2 EV the left steps lost detail to white while the right retained edges at white point six. With compression at zero both sides clipped. Isolate still showed the same over-range input because it precedes the curve.",
+      "reason": "The pre-curve mask stayed fixed with compression. Per-channel mapping at white point six kept detail that the clamp lost.",
       "version": 2,
       "fingerprint": "87b4b1e4e1205e152f5f2738b2aa9d8ef3225e04af255a6f960145ccfa90537f",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "learning": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "With +2 EV fixed, white areas on the pedestal and steps recover visible edges at full compression. The source must retain values above one.",
+      "reason": "At +2 EV the curve recovered edges around the plinth while both isolated over-range masks remained alike.",
       "version": 1,
-      "fingerprint": "c86d5150b0e69960600b1958cc94a286acdde759bf65c5b233d818a184f543ec",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1abbaf4c3229342b7280c8f93ed0e28fa94c8019de14483601721836c60ea5d3",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The step-edge note compares clipping and compression at the same two-stop gain and explains why previously lost detail cannot return. Keyboard at 320 and 1440 px · Exposure -4 EV to 4 EV, White point 1 to 10, Compression 0 to 1.",
+      "reason": "Checked keyboard and pointer split, narrow comparison, enlarged swatches, offline camera and still fallback.",
       "version": 1,
-      "fingerprint": "173db3618db38d145f5147a3f8a44ca8f0145833bf4c0b5456f28124e42dcb81",
-      "reviewed": "2026-12-30"
+      "fingerprint": "c516eb3a3fb4b36d5e36aa72be497c6c2af2ae4971f144704ae84e94f1882a90",
+      "reviewed": "2027-01-01"
     }
   }
 }

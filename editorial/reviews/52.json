@@ -4,45 +4,45 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "With more frost the fine tree detail disappears before the broad bright disk. The hand and checkerboard comparisons give a reason to consider the separation behind the pane and distinguish scattering from a render queue or blend choice.",
+      "reason": "A hidden badge behind a paper screen leads from a spreading shadow to the decision of which layer to soften.",
       "version": 1,
-      "fingerprint": "7aa7855d5281d6828ba6638253b2583524dc5c335e9de01d0448354d7df22c06",
-      "reviewed": "2026-12-29"
+      "fingerprint": "78a85939f1efb82456d3fbb6f6623aacbab9bd3a0a12eecb9cc94c92e1a1b0cd",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "The tree edges and sun are clear at first. Frost obscures the trunks yet leaves a bright patch at the sun. The caption identifies blur as the proxy for angular mixing.",
+      "reason": "Frost erased trunk detail and softened the trees while the disc left a patch of light.",
       "version": 2,
       "fingerprint": "147c5266e32213fa4f23f531898245834057653d18b5c7624696c92b42ae6ead",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The soft edge of the fan beside the head contrasts with the thin straight lattice in front of it. Both depths remain readable at 320 px.",
+      "reason": "The crisp wooden frame encloses a soft silhouette on illuminated paper.",
       "version": 1,
-      "fingerprint": "09a1be7812e27eca2c541f71f1e2f695e6dbda62a53b12f48c72bb639b4ae1a4",
-      "reviewed": "2026-12-27"
+      "fingerprint": "2028fbeac49c9d63bfb7c7ade05ae0610054bc22f1f5211c3b56dd0fe40782d4",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Frost softens the pair of trees and the lamp without turning the pane dark. At minimum the two images align, exposing the blur approximation directly.",
+      "reason": "Sliding the light moved the glow through the right pane even with bars almost invisible. Zero scattering matched both panes.",
       "version": 1,
       "fingerprint": "27b4bb484ce96f630befc12825862a3bd49c5e3a65174d9391f57bd6a83fd85c",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic describes translucent blending, Blender explains transmission and PBRT treats smooth and rough dielectric interfaces. Together they separate compositing from the physical change in transmitted directions.",
+      "reason": "PBRT treats transmitted directions. Blender and Epic give context for the distinction between transmission and blending.",
       "version": 1,
-      "fingerprint": "43a4d15984cdc996568781127f12b91581e020508e6bfab7f3ef1d4210007e67",
-      "reviewed": "2026-12-29"
+      "fingerprint": "bd5dc12edb8df95922fd85f9c19ad2cc6eea8dcdf229d52496f6f2e5c38583d2",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At zero scatter the bars match. Raising it smears their edges on the right, but the broad glow follows the disc from side to side. The disk average approximates scattering in screen space.",
+      "reason": "A disc of nearby image samples averages the background. The shader does not know the distance to the bars.",
       "version": 2,
       "fingerprint": "0897f281893f887171eb0bfd3cd3a86c626f8a347b9957ec790ae410eda487cc",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "evolution": {
       "status": "verified",
@@ -53,17 +53,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "The right window loses its sharp crossbars before losing the broad yellow disk. The clear comparison remains unchanged.",
+      "reason": "At the same offset the right bars dissolved into a broad glow. Left bars stayed sharp.",
       "version": 1,
-      "fingerprint": "37d956392744026f98485411a8d817e2719f9482ac7793b030eee3f595a20e06",
-      "reviewed": "2026-12-29"
+      "fingerprint": "9254241cf7fbc2bc53cd52434c562c29444dfaf9154feeac3c602aeb03053c42",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The clear pane is identified as the sharp reference while the privacy pane scatters the window bars. Keyboard at 320 and 1440 px · Scattering 0% to 100%, Light offset -100% to 100%.",
+      "reason": "Checked narrow windows, keyboard light movement, enlarged trees, offline links and fallback.",
       "version": 1,
-      "fingerprint": "d3c4029c35debaa50430f476ef467a85ca4c5c76397704c79337b72e489de8ca",
-      "reviewed": "2026-12-30"
+      "fingerprint": "47316826417440ca09e9e9b086a08cc6b230aa9bd7e6b8f4970f0531d7e60521",
+      "reviewed": "2027-01-01"
     }
   }
 }

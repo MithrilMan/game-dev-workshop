@@ -1,17 +1,17 @@
-## Follow one strip around a building
+## Think of a roll of decorative tape
 
-Paint a long strip of carved stone once. Lay the UVs of a window ledge along it, then use the same strip for a doorway and a balcony. Each mesh supplies the overall shape while the repeated profile supplies a consistent family of fine grooves and highlights.
+Imagine cutting a long strip of ornament for the top of a doorway and two shorter pieces for the posts. Turn the short pieces through a right angle and you have a matching frame. A trim sheet gives you several designs to choose from on the same roll.
 
-The width of the strip determines how much texture detail spans the molding. Stretch the UVs across its width and the carving looks swollen. Along its length a seamless repeat can continue for meters. Give conspicuous damage a separate decal so every doorway avoids the same chipped corner.
+Follow the violet band in the drawing. Increase the number of repeats and count the diamonds down a side. Look around the corner. The next piece can run in a different direction while still reading the same band.
 
-## Turn the strip through a corner
+## Which part of the sheet do you read?
 
-Follow the decorative band around the frame in the illustration. At each corner the inside edge takes a shorter path than the outside edge. Bending one rectangular texture region straight through the turn can squeeze the pattern along one side. A diagonal joint, like a miter in a wooden picture frame, lets two straight pieces meet cleanly.
+A model uses two texture coordinates, U and V. Here V selects a narrow strip from top to bottom. Running U along the strip reads one copy of the pattern. Let it wrap back to the beginning and you can keep going for the length of a wall.
 
-Try the frame with a row of tiny arrows along the trim. An accidentally mirrored piece makes the arrows run backwards. A vine with a distinct direction of growth will show the same problem less obviously. Temporary direction marks can save a surprising amount of guesswork before the final artwork arrives.
+Switch from Diamonds to Crosses. Find the new pattern across the top of the doorway and down both posts. Keep the same band and change Repeat count. The shorter posts have to fit in just as many copies as the long top piece. Compare the proportions of the crosses.
 
-## Plan a length as well as a width
+## What do you do with half a leaf?
 
-Imagine a strip depicting one meter of carved leaves. A three-meter balcony can carry three complete repeats. A window ninety centimeters wide leaves a decision. Crop the last leaf, compress the pattern slightly, or hide the ends beneath a pair of square corner blocks. The right choice depends on what the carving depicts.
+Suppose a strip shows one metre of carved leaves. A three-metre balcony can fit three complete repeats. A window ninety centimetres wide is awkward. Would you squeeze the leaves, cut the last one short or hide the ends under corner blocks?
 
-Repeating a plain groove tolerates almost any length. Repeating a readable inscription does not. When planning the sheet, pair a richly patterned band with a plain companion of the same width. The plain section can bridge awkward gaps while the decorated sections retain their intended proportions.
+I'd keep a plain strip of matching stone on the sheet for short gaps. And if one balcony has a great chunk missing from a carving, I'd add that damage separately. Otherwise someone has to explain why every window in the palace has exactly the same scar.

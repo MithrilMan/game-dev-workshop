@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The beam and stacked tinted panes separate interface reflection from material absorption. A background grid distinguishes displacement from loss of sharpness.",
+      "reason": "Successive layers of bottle glass remove a share of the remaining light and separate tint from bending.",
       "version": 1,
-      "fingerprint": "6e176c7e93792228272b3a0320c2980f140e345df52fd1cacc9fdf3592b0baca",
-      "reviewed": "2026-12-27"
+      "fingerprint": "3f28c4402824aa626fd16af37dd3e90fa190f868bc3d55c57e6e71638e2c87d1",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "All beams end at the first face in the reference. On the right the entering rays retain their brightness while the outgoing segments and transmission meter rise together.",
+      "reason": "The incoming rays stayed bright at both ends while the outgoing rays rose with the meter from zero to full.",
       "version": 2,
       "fingerprint": "88129ff507d525fe1cf87ad7427425a985d520f8ace5977a69e70f1931c0ed6b",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Crisp tower edges and orange sky inside the pane contrast with the bright blue landscape outside at phone width.",
+      "reason": "The amber pane changes the sky colour while the castle remains recognisable.",
       "version": 1,
-      "fingerprint": "fbbc38414aed125acd17a77d7dff5623bc699ee7d962bfc0d81291f6e1bae24c",
-      "reviewed": "2026-12-27"
+      "fingerprint": "7ba13d2f27702e8945c5ac14c67c5226e84bf3c2803c92cd709426b15706bc02",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The percentage meter and emerging rays reach zero together and recover together. The source and opaque comparison never change, isolating the transmitted fraction.",
+      "reason": "At zero the channels read zero. At 35 mm and full weight red fell to one percent.",
       "version": 1,
       "fingerprint": "2efca312e0c66c90b95e4e3b86388865dc9d2c73e0f3a12e428906ae673d04e0",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Blender’s Transmission input describes light crossing the interface. Khronos’ KHR_materials_volume Attenuation section relates travel distance and transmitted color, supporting the successive glass layers example.",
+      "reason": "Khronos relates attenuation to travel distance. Blender describes transmission at the interface.",
       "version": 1,
-      "fingerprint": "2edabe4e6f114e1286f76c9c3f1400304bce8ba9d2002d5ee40b89244f792a73",
-      "reviewed": "2026-12-27"
+      "fingerprint": "05c128bd70ca301fb4cef9c80ba19ac763f9e1488d33a503005f5aeb3096e5ae",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At the default transmission, increasing thickness from 1 to 35 mm drops red throughput from 67% to 1% and green from 75% to 57%. At zero transmission only the filtered panel goes black. The slab omits refraction.",
+      "reason": "The channel values agree with exponential absorption through the slab. The hub never moves because refraction is omitted.",
       "version": 2,
       "fingerprint": "c37bb4f88aa0ac6e7b2f624851ebbf9a11e915cdb485490cc5b411a00d206744",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The white hub becomes green through thick glass. Red transmission falls from 89 to 2 percent, while green still transmits 77 percent.",
+      "reason": "At full weight the white hub turned green. From 1 to 32 mm red fell from 89 to 2 percent, green from 99 to 77.",
       "version": 1,
-      "fingerprint": "44db5b725066c1113e41482c9ffa3049bf99d40aae3cd349abce3ef9f1c5cee7",
-      "reviewed": "2026-12-29"
+      "fingerprint": "f2a9d615235b8bc15154efb21e5871c760721a63c056e56b7d3e644a2e51f6fd",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The white hub provides the reference and the thick pane reports red, green and blue transmission separately as 2%, 77% and 22%. Keyboard at 320 and 1440 px · Transmission 0% to 100%, Glass thickness 1 mm to 35 mm.",
+      "reason": "Checked keyboard thickness and RGB readout, enlarged beams, mobile, offline and still view.",
       "version": 1,
-      "fingerprint": "80312b04539698295996049b5826aea6c6a6a164157ffc03ea5358eece09e40d",
-      "reviewed": "2026-12-30"
+      "fingerprint": "9159c9bceeb46cf5bc48137e0489f2d16624c3b6e59d877622bb506d8ae45840",
+      "reviewed": "2027-01-01"
     }
   }
 }

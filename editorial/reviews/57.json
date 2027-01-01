@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The drawing follows the relative phase of one wavelength as thickness changes. The pawn gives a color comparison across film thicknesses in nanometers, and the text identifies reflection phase shifts omitted from the path sketch.",
+      "reason": "A draining bubble motivates two paths, wavelength-dependent interference and variation in thickness at a fixed angle.",
       "version": 1,
-      "fingerprint": "58851a1acc603ea02384211598ca4eee73d403a1405382fd6b8a1e2bb3df4248",
-      "reviewed": "2026-12-29"
+      "fingerprint": "7b2c5eb6eb6088fe0a6407638c9c3d0c2ffbb99c9397b8381207b0bcc29b7f21",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Increasing film thickness lengthens the cyan detour while the gold path remains fixed. A larger relative phase shift appears in the wave pair. The text flags the omitted interface shifts.",
+      "reason": "Lengthening the cyan detour shifted the wave crests against the unchanged gold path.",
       "version": 2,
       "fingerprint": "bcb492eab4a7d6dffad3f7e040a8e0ef575e628dbc71580db74943b994bcee62",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "Multiple undulating rainbow bands cross one transparent bubble at 320 px. They illustrate thickness variation qualitatively without suggesting a calibrated thickness scale.",
+      "reason": "Adjacent coloured bands at similar angles on the bubble prompt the thickness question.",
       "version": 1,
-      "fingerprint": "384fb1c1fb83dbd3dffc4bbb408752e2829c229a2917999c8c023af255566bba",
-      "reviewed": "2026-12-27"
+      "fingerprint": "f3353bcc8fb3b3aece4f106639e1c8caa292f2c5d078f59d443195ea41a1f6c2",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "The displayed thickness spans 100 to 900 nm, with the left piece fixed at the actual minimum. Lamp rotation changes the lit area independently.",
+      "reason": "The sweep to 900 nm gave a cooler crown. Turning the light shifted highlights on both pawns.",
       "version": 1,
       "fingerprint": "0190969d245b32668867b54bd24b9c4503b16b9aa036e91e7b1df0d8f5f6a1ff",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Khronos’s glTF iridescence extension includes optical path difference and phase shifts at both interfaces. Blender specifies film thickness in nanometers and a separate refractive index.",
+      "reason": "Khronos covers path difference and phase at the interfaces. Blender specifies nanometres for thickness.",
       "version": 1,
-      "fingerprint": "cc829f3cbb10a6f4e411ea6f8fa4ba91cc2280595b9a67e7cba62dfc555dac17",
-      "reviewed": "2026-12-29"
+      "fingerprint": "4b09067e5b627f5960a714092b89dacd69835df2ba4bbae9c6943699f412637b",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "At 100 nm both crowns appear warm. The 740 nm sample is cyan beside the fixed 100 nm reference. Backlighting shifts the glints on both. This tests an RGB approximation of interference.",
+      "reason": "The iridescent material held the left film at 100 nm while the right varied over 800 nm. This is an RGB approximation.",
       "version": 2,
       "fingerprint": "bfec8196cbf8b21397a2c55fb70f2b6fc865c8ff26db6e122069749adc9d7247",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "The left head keeps the 100 nm response. At 500 nm the right head has a pink center and green edge under the same lighting.",
+      "reason": "At minus 45 degrees the warm crowns matched at 100 nm. At 500 nm only the right showed pink and turquoise.",
       "version": 1,
-      "fingerprint": "5a15549538d10299a40b2b10ee51a0858bd59d95fb7bc6942e296c6e0c2a7c50",
-      "reviewed": "2026-12-29"
+      "fingerprint": "65f0e127b9e4e664cee0859e90fb489bcfb15d791428b775a5d553977d1bba34",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The readout presents both thicknesses in nanometers, keeping the left at 100 when the right reaches 500. Keyboard at 320 and 1440 px · Film thickness 100 nm to 900 nm, Light angle -180° to 180°.",
+      "reason": "Checked keyboard thickness in nm, enlarged waves, narrow pawns, saved offline settings and still fallback.",
       "version": 1,
-      "fingerprint": "703f6095e2f8b89c699976c0858276e0f443a2aafdf17fde3867509ccbdf4758",
-      "reviewed": "2026-12-30"
+      "fingerprint": "aa8e6f0e525933b3801a851d0794c179785b4ff5b2887a0e8cf578bfdc6544e8",
+      "reviewed": "2027-01-01"
     }
   }
 }

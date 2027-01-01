@@ -4,52 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "The temple’s opposing radial lookups and the Effect lab’s sine offsets are separately identified. A ten-pixel shift explains reverse apparent motion and the border test exposes clamping.",
+      "reason": "A copy made forty columns to the right explains why the stripe appears left, then follows that reversal around a shock wave.",
       "version": 1,
-      "fingerprint": "12d648124a20f42282a32a3b3571c726d72c34a1d365a65032d2d329a513c79e",
-      "reviewed": "2026-12-29"
+      "fingerprint": "32a2ee5cd17b1c9a6b230d0b4b24f54b0c58caaac1e12b40c0873d9e001fa064",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "At zero amplitude the straight steps match. At maximum the same edges curve repeatedly on the right, with a two-wave approximation identified.",
+      "reason": "In the Effect lab amplitude 40 warped pillars and the floor in two directions. At zero the straight steps returned.",
       "version": 1,
-      "fingerprint": "f8a26162a9b7fd7ef87d01428a907db11c3355abd8cc498884fbe0ec8c7ecb36",
-      "reviewed": "2026-12-27"
+      "fingerprint": "d6946d9538b873940c5860671dd8e23b197f4a1d1889c40ed05c918e99a008fd",
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "VFXDoc’s texture coordinate distortion example offsets the lookup. GPU Gems 2 chapter 19 covers perturbing projected coordinates and the risk of unwanted samples. Blender’s Wave Texture covers pattern distortion.",
+      "reason": "GPU Gems covers displaced projected coordinates. VFXDoc and Blender describe varying coordinates for distortion.",
       "version": 1,
-      "fingerprint": "46a5188cf967105f8d2489ab34b5a60c428de4557eb499d6f65138817fab781f",
-      "reviewed": "2026-12-29"
+      "fingerprint": "feb8e107c134359ff9330c339afcdaae5deec933f01c09f8b0f7a9caeb662ed2",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The hoop isolates a warped view, with straight columns and flooring outside as references. The contrast survives a 320 px crop.",
+      "reason": "The glass ring bends floor joints visible outside its edge.",
       "version": 1,
-      "fingerprint": "6a072a317485b6ab7968c392ce329c46c9a324cfce1fc35fc7ddc9bee8137bbe",
-      "reviewed": "2026-12-27"
+      "fingerprint": "32222b72d9da5315197662d2d3f0420dc2fbd3dea029d38a65d97592be6d57d2",
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
-      "reason": "At a radius of 0.28 the two bands marked opposite lookup directions across the steps and pillared opening. Setting displacement from 30 px to zero restored straight edges. The shader offsets scene samples while leaving the mesh unchanged.",
+      "reason": "The isolated annulus showed cyan inner and orange outer offsets. Zero displacement gave black and straight edges. The shader changes lookups only.",
       "version": 2,
       "fingerprint": "c938b9dbf5bf9c43115e2b495170dc75817148a6ec8ecf1657ffbe3c028ef4eb",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "With radius fixed at 0.28 the plinth edge bends across the bottom of the ring at 35 px displacement. The outer wall stays aligned. The question tracks lookup direction back to the destination.",
+      "reason": "At radius 0.28 a 35 pixel displacement bent the plinth trim under the ring while the outer masonry stayed aligned.",
       "version": 1,
-      "fingerprint": "b95d7244d384d2683609d6851a5133a443197e41f7d7b3ba46deee25d0d5615d",
-      "reviewed": "2026-12-29"
+      "fingerprint": "06578cb6421d0f34edb118ee3cb3bbaeed32206b84a0c51634871988c3c9dc38",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The ring and band width stay fixed while displacement rises to 35. The text locates the bend in sampled color and keeps the masonry rigid. Keyboard at 320 and 1440 px · Wave radius 0 to 1, Band width 0.01 to 0.18, Displacement 0 px to 45 px.",
+      "reason": "Checked magnified arrow, phone columns, split by keyboard and drag, saved offline settings in both readers and the still fallback.",
       "version": 1,
-      "fingerprint": "d15f97b260fe145f4cc1f86746693655695f57338afee66c824094692ba250f5",
-      "reviewed": "2026-12-30"
+      "fingerprint": "9d8869b4417fa3ea20f5edc052ac4e2c82f2dd3929b1fb7a7ad347703c40204a",
+      "reviewed": "2027-01-01"
+    },
+    "diagram": {
+      "status": "verified",
+      "reason": "The middle dot moved from column 160 through 120 to 80 as the read offset increased. The arrow pointed back to 160 and both ends stayed fixed.",
+      "version": 2,
+      "fingerprint": "ddb4a88911f255c96d969a46b0115e3b687e7283c2931297e7b8bf2271952267",
+      "reviewed": "2027-01-01"
     }
   }
 }

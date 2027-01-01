@@ -4,59 +4,59 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "Zoom and availability can be varied separately on the tiles. The sign and competing billboard distinguish desired resolution, requests and usable resident detail.",
+      "reason": "The trip back to the inn separates a missing first load from repeated loss of detail under a memory budget.",
       "version": 1,
-      "fingerprint": "401b67ac5f46ca34c8dde8a8d7252e554eea40f4c771b29aa92fa9312edf312a",
-      "reviewed": "2026-12-29"
+      "fingerprint": "1a85f1810df2d6e4ed8fcbffdfffc45546e90575e45daa8683dde1eb1f62cd4d",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Five residency steps turn a gray texel into a readable INN sign. The sign outline stays fixed, isolating the effect of making higher texture levels available.",
+      "reason": "The same board went from a grey square to readable INN lettering as the mip indicators filled.",
       "version": 2,
       "fingerprint": "5edc3afc316d4322d36b82adf57c7628856eb5668c3cb4a4b1f0919e6822bf2f",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Advancing proximity adds residency bars and eventually resolves the lettering. The sign stays the same size for a controlled comparison of loaded texture detail.",
+      "reason": "Zoom enlarged the selected motif without changing the resident level readout.",
       "version": 1,
       "fingerprint": "a29093c127fb010c9c3734efc4a7c53242792a23b2a3c1eed70d4779a1b30a76",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Epic’s texture streaming overview distinguishes desired resolution, the memory budget and the work of loading mips. The sign can still be blurry while a requested mip is in transit. The broader rendering references give context for the resource budget.",
+      "reason": "Epic describes wanted resolution, budgeting and loading as separate steps. The test only selects a local level.",
       "version": 1,
-      "fingerprint": "ca8ce24fa26291617a329e5c37c8abd74e7914cd5ed3787fe64f6bfd9febe98e",
-      "reviewed": "2026-12-30"
+      "fingerprint": "13db9d064cbead43b164096d577c5d9a363d8174bcef94f38d115c01f4d56b0d",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "The isolated blurry emblem on a sharp board distinguishes texture residency from missing geometry. Checked at 320 px on the ImageGen study.",
+      "reason": "The hanging mug sign gives a shape visible before any small lettering.",
       "version": 1,
-      "fingerprint": "120e76ec9df9455717d08555050c9fc06febae91b992da969e80ce39165f54a3",
-      "reviewed": "2026-12-27"
+      "fingerprint": "6caf7c3364035bc660d766df667b64f29b6b1feb91136be943e6ebf1afcbac72",
+      "reviewed": "2027-01-01"
     },
     "study": {
       "status": "verified",
-      "reason": "One resident level limits the display to mip six. Seven allow level zero and reveal the colored inset trim. Zoom enlarges the available motifs without improving their source. This gate acts on local levels.",
+      "reason": "Explicit textureLod reads level seven minus the number resident. The whole texture is local.",
       "version": 2,
       "fingerprint": "f74d9861beca00f3bbf95813a8626ece2d2d08ac78e2f9940f2c16893adbc134",
-      "reviewed": "2026-12-29"
+      "reviewed": "2027-01-01"
     },
     "practice": {
       "status": "verified",
-      "reason": "At 85% zoom, one resident level leaves large blurry patches. With seven levels the nearest dark triangles acquire crisp colored trim. No transfer is timed.",
+      "reason": "At 85 percent zoom the triangles and inset tile trim emerged as the finest available level went from six to zero.",
       "version": 1,
-      "fingerprint": "7606b6075b7521abfa97f493170dbefebb9c1dac86d5b00bab5ea02c40df997b",
-      "reviewed": "2026-12-29"
+      "fingerprint": "288c74f05e858300463775cedc3452a688e05a6e5300b40c51a656b0c0c2a3ab",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "With seven levels available, the finest resident level is reported as zero. The note keeps inspection zoom fixed on near trim. Keyboard at 320 and 1440 px · Resident mips 1 to 7, Inspection zoom 0% to 100%.",
+      "reason": "Checked mobile tiles, enlarged sign, keyboard mip selection, offline Studio and fallback.",
       "version": 1,
-      "fingerprint": "703dd89a06c4a5de184305f14e26379a09f752f73b60d6bd316a48da705233e0",
-      "reviewed": "2026-12-30"
+      "fingerprint": "8847b0ec3fff62b73e4d8afd6f012f61b55fd89883f3dd5ff1608b97f96eef06",
+      "reviewed": "2027-01-01"
     }
   }
 }

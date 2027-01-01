@@ -4,38 +4,38 @@
   "reviews": {
     "explanation": {
       "status": "verified",
-      "reason": "A facial lighting exercise separates head orientation, the position of a painted mark and view response, then tests continuity across camera cuts.",
+      "reason": "The campfire scene asks whether a moving shadow should change a character’s expression and tests a separate eye layer.",
       "version": 1,
-      "fingerprint": "d89db0dcfbf3f2919b07c121d1007c16f6771b71a8d78c14efc2651cf98e7917",
-      "reviewed": "2026-12-27"
+      "fingerprint": "4226d662f86d92d74dcc4af164160b34054241c619fd3209dc1628507050c0b7",
+      "reviewed": "2027-01-01"
     },
     "diagram": {
       "status": "verified",
-      "reason": "Turning the light moves the large patch and shadow across the face. The two white dots remain attached to the cartoon eyes across the rotation.",
+      "reason": "The face shadow moved across the smile. The glints stayed on the cartoon eyes through the full turn.",
       "version": 2,
       "fingerprint": "ec840c884fea75435b8aefe776eabf0ae823dbd82e9f98eda073321780df4ed6",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "sources": {
       "status": "verified",
-      "reason": "Godot's spatial shader render modes allow stylized diffuse and specular responses. Blender combines Shader to RGB with Freestyle in its toon example, connecting lighting and drawn contours.",
+      "reason": "Godot covers selectable diffuse and specular responses. Blender shows a drawn treatment with Shader to RGB.",
       "version": 1,
-      "fingerprint": "b06aff9be7dfec1905fee747f1a919503445da3e089853c5f36d01938f62de14",
-      "reviewed": "2026-12-27"
+      "fingerprint": "0034fd266b461159ed2f0058b6cb764c136f023248cddab604d9715262b47941",
+      "reviewed": "2027-01-01"
     },
     "artwork": {
       "status": "verified",
-      "reason": "At 320 px both star glints and the flat shadow below the chin survive, showing more than just stepped lighting.",
+      "reason": "Bright eye flecks and the broad chin shadow make two distinct cues to follow.",
       "version": 1,
-      "fingerprint": "c278d321fdc7f51adfe9bcb55e995aadf0655ddabccd742d23831df765c290b0",
-      "reviewed": "2026-12-27"
+      "fingerprint": "545b8cb182d567df0db0b166669612b6928be27404141de1478e6057cdd46f12",
+      "reviewed": "2027-01-01"
     },
     "interaction": {
       "status": "verified",
-      "reason": "Across the 125° light sweep both faces change shading. The fixed eye sparkles on the cartoon make it possible to spot a deliberate exception to the lighting cue.",
+      "reason": "Reversed the light from minus 75 to 75. Both cheek shadows reversed while glints stayed fixed and could be faded separately.",
       "version": 1,
       "fingerprint": "4f6079da35ca6bca6601856d0275087a2fb5c0a8ff4e8303528332bd6cd567b2",
-      "reviewed": "2026-12-27"
+      "reviewed": "2027-01-01"
     },
     "engine": {
       "status": "verified",
@@ -46,17 +46,17 @@
     },
     "practice": {
       "status": "verified",
-      "reason": "At a fixed −46 degree key the second setup put white highlights on the right face. The shadow split and left eyes stayed fixed. Both setups also reopened in narrow Studio.",
+      "reason": "At minus 46 degrees the right fox gained two marks per eye and the left kept its plain eyes under the same split.",
       "version": 1,
-      "fingerprint": "c7844a8fd6eca9a57e4606c725023a90007813eebdcd3c2e2df9084f5b669739",
-      "reviewed": "2026-12-30"
+      "fingerprint": "7c82554ff9d694bbe7528050bbaf630541ea58cd808e0eff37a551194ba0c23e",
+      "reviewed": "2027-01-01"
     },
     "accessibility": {
       "status": "verified",
-      "reason": "The glint comparison specifies two added flecks per eye on the drawn side, independent of the light slider. Keyboard at 320 and 1440 px · Light angle -75 to 75, Eye glints 0 to 100.",
+      "reason": "Restored the glints and light offline in article and Studio at 320 and 1440 with WebGL disabled. Both choices and reset worked by keyboard.",
       "version": 1,
-      "fingerprint": "835807958fa45f393968cb41197a58b41fbbd5ff69b671ded4b77708011a11db",
-      "reviewed": "2026-12-30"
+      "fingerprint": "6433965fcbabe50de80381089cee77e92144b5250dfe006e6358de7fe553a28c",
+      "reviewed": "2027-01-01"
     }
   }
 }

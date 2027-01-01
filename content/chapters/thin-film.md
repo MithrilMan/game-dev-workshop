@@ -1,17 +1,17 @@
-## Two paths through a soap bubble
+## Two reflections from one lamp
 
-Light can reflect at the front of a soap film or enter it, reflect at the back and travel out again. The second route is longer. When the waves meet, their relative phase strengthens some wavelengths and weakens others, changing the color the observer receives.
+Some light reflects from the front of the film. Some travels into it, reflects at the back and comes out again. The two waves meet on their way to your eye. What difference could that tiny extra journey make?
 
-Tilt the film and the path difference changes. Let the liquid drain and thickness varies across the bubble, producing bands even under a steady white light. A shader driven only by viewing angle can capture a rim shift, but a thickness map is what lets neighboring patches form different bands.
+Imagine ripples meeting on a pond. Two crests arriving together make a bigger crest. A crest meeting a trough can cancel it. Light waves also add together. In the drawing, change Film thickness. Follow the detour through the film and compare the positions of the crests below it.
 
-## Track the extra distance
+## Why does that make a colour?
 
-In the diagram, one path turns back at the first boundary. The other crosses the film twice. Increase Film thickness and watch which part of the second route grows. Follow the two waves under the drawing. Compare their crests as you change thickness. This sketch tracks a single wavelength and leaves out phase shifts at reflecting boundaries.
+White light contains many wavelengths. The same extra journey can bring the crests of one wavelength together and put another pair out of step. The balance of colours that reaches your eye changes. The drawing follows one wavelength and leaves out the shifts that can also happen when light reflects at a boundary.
 
-Imagine two sets of evenly spaced ripples meeting. A crest arriving with another crest strengthens the disturbance. A crest arriving with a trough can weaken it. The spacing depends on wavelength. One extra distance can favor one part of white light while weakening another. The optical properties of the boundaries also affect the phase.
+Compare the crowns of the two pawns at 100 nm, then try 500 nm. A nanometre is a billionth of a metre. Keep the light still and sweep the right coating towards 900 nm. Watch for a colour that comes back. Thicker doesn't have to mean more colourful.
 
-## A thicker film is a different color experiment
+## Put the bands back on the bubble
 
-Open the studio and keep Light angle fixed. Lower Film thickness to its minimum to give both pieces a simulated thickness of one hundred nanometers. The right-hand piece can reach nine hundred. Sweep slowly through the range. A color can return as the waves move through another cycle. The result need not progress from weak to strong in a straight line.
+Turn the light. The curved pawns show how the tint can vary over one coating even when its thickness is uniform. The material uses an approximation of interference to give you that comparison.
 
-Now compare that uniform coating with a draining bubble. Two nearby patches can have almost identical viewing angles yet show very different colors. A varying thickness field accounts for that pattern. Where many narrow bands fit inside a single pixel, filtered or averaged colors may look much less saturated.
+Now think about two points side by side near the top of the bubble. If liquid has drained away from one more than the other, their colours can differ even at almost the same angle. To let those bands flow, give the shader a map of thickness and change that map over time.

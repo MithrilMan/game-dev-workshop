@@ -1,17 +1,17 @@
-## Privacy glass and a passing silhouette
+## What gets lost first?
 
-Place a hand against a frosted shower screen. Its outline can remain fairly distinct. Move it away and the silhouette diffuses because light arriving from a wider region contributes to each visible patch of glass. Brightness survives farther than recognizable detail.
+Press a hand against frosted glass. You might be able to count the fingers. Pull it away and the fingers can merge into one broad shadow. The glass hasn't become any darker.
 
-In engine menus, translucency may also name a broad rendering category that includes clear glass and smoke. Describe the visual goal precisely when choosing a material. A curtain that glows under backlighting, a blurry window and a transparent shield each reveal a different amount of information about the scene behind them.
+A clear patch of glass gives you a fairly precise view in one direction. A rough surface can redirect light from a range of directions towards your eye. Farther behind the glass those directions reach a wider stretch of the scene. Light from a gap between fingers can end up mixed with light from a finger.
 
-## Try a checkerboard behind the pane
+## Follow the light through the pane
 
-Raise Frost in the diagram. Watch the branch tips disappear while the broad shapes of both trees and the bright disk remain. Imagine replacing those trees with two checkerboards, one coarse and one fine. Light from adjacent bright and dark regions starts contributing to the same patch of the image. Tiny checks average together first. A large shadow can remain visible long after its internal details disappear.
+Increase Frost in the drawing. Watch the narrow branches and the large bright disc behind them. Which one can you still locate when the trees are hard to recognise?
 
-The same average amount of light can reach the eye in a clear image and a heavily softened one. A simple reduction in brightness would instead leave the small checks distinct until they became too dim to see. This is why a dark window can provide less privacy than a bright paper screen.
+Compare Clear pane with Privacy glass. Look at the dark bars on the right, then slide the light across the picture. The broad glow can still tell you where the source is. The example averages nearby colours from the background image to suggest the spread. It has no way to tell how far behind the pane a particular bar stands.
 
-## Look for an edge that should stay sharp
+## Where would you put the blur?
 
-In the painting, compare the wooden frame with the figure behind the screen. The front edge of the wood reaches the viewer directly. Blurring the whole completed picture would soften that edge along with the figure and create the impression that the camera had lost focus.
+In some engines a whole category of materials, including clear glass, is called translucent. Selecting that option and turning down opacity can leave the badge perfectly legible through a faint tint.
 
-A paper lamp shade offers another useful test. You may want the entire shade to brighten on the side facing a bulb while keeping the filament completely hidden. A diffuse transmission model can provide that broad backlighting. A pane that must reveal a moving, recognizable outline behind it needs some representation of the background as well.
+For the guard scene, decide what information the player should get. If the point is to judge when the guard has passed, keep the moving silhouette and lose the badge. Make sure the wooden lattice in front stays crisp. Soften that too and it may look as though the camera has gone out of focus.
